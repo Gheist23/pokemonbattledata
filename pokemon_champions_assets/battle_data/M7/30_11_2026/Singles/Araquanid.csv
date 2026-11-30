@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Araquanid,80,move,1,Sticky Web,87.1%,,,,,,,,
 Araquanid,80,move,2,Mirror Coat,79.1%,,,,,,,,
-Araquanid,80,move,3,Liquidation,58.3%,,,,,,,,
+Araquanid,80,move,3,Liquidation,58.4%,,,,,,,,
 Araquanid,80,move,4,Surf,33.1%,,,,,,,,
 Araquanid,80,move,5,Leech Life,22.3%,,,,,,,,
 Araquanid,80,move,6,Icy Wind,17.5%,,,,,,,,
@@ -31,7 +31,7 @@ Araquanid,80,teammate,9,Mimikyu,,,,,,,,,
 Araquanid,80,teammate,10,Vivillon-Fancy,,,,,,,,,
 Araquanid,80,stat_alignment,1,Adamant,28.2%,Attack,Sp. Atk,,,,,,
 Araquanid,80,stat_alignment,2,Modest,26.5%,Sp. Atk,Attack,,,,,,
-Araquanid,80,stat_alignment,3,Impish,12.9%,Defense,Sp. Atk,,,,,,
+Araquanid,80,stat_alignment,3,Impish,13.0%,Defense,Sp. Atk,,,,,,
 Araquanid,80,stat_alignment,4,Calm,8.8%,Sp. Def,Attack,,,,,,
 Araquanid,80,stat_alignment,5,Careful,8.4%,Sp. Def,Sp. Atk,,,,,,
 Araquanid,80,stat_alignment,6,Bold,3.0%,Defense,Attack,,,,,,
@@ -39,7 +39,7 @@ Araquanid,80,stat_alignment,7,Brave,2.8%,Attack,Speed,,,,,,
 Araquanid,80,stat_alignment,8,Sassy,2.1%,Sp. Def,Speed,,,,,,
 Araquanid,80,stat_alignment,9,Relaxed,2.1%,Defense,Speed,,,,,,
 Araquanid,80,stat_alignment,10,Quiet,2.0%,Sp. Atk,Speed,,,,,,
-Araquanid,80,stat_points,1,,12.8%,,,32,32,2,0,0,0
+Araquanid,80,stat_points,1,,12.9%,,,32,32,2,0,0,0
 Araquanid,80,stat_points,2,,6.8%,,,32,0,0,0,28,6
 Araquanid,80,stat_points,3,,5.7%,,,32,0,32,0,2,0
 Araquanid,80,stat_points,4,,5.5%,,,28,0,0,32,0,6

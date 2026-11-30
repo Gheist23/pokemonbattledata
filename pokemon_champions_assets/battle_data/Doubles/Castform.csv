@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Castform,251,move,1,Weather Ball,97.1%,,,,,,,,
-Castform,251,move,2,Thunder,55.1%,,,,,,,,
+Castform,251,move,1,Weather Ball,97.0%,,,,,,,,
+Castform,251,move,2,Thunder,54.9%,,,,,,,,
 Castform,251,move,3,Protect,35.8%,,,,,,,,
-Castform,251,move,4,Solar Beam,25.8%,,,,,,,,
-Castform,251,move,5,Ice Beam,24.4%,,,,,,,,
-Castform,251,move,6,Blizzard,24.0%,,,,,,,,
-Castform,251,move,7,Hurricane,23.8%,,,,,,,,
-Castform,251,move,8,Icy Wind,15.9%,,,,,,,,
-Castform,251,move,9,Energy Ball,14.3%,,,,,,,,
-Castform,251,move,10,Flamethrower,12.8%,,,,,,,,
-Castform,251,held_item,1,Choice Scarf,28.6%,,,,,,,,
-Castform,251,held_item,2,Life Orb,14.7%,,,,,,,,
-Castform,251,held_item,3,Focus Sash,12.7%,,,,,,,,
-Castform,251,held_item,4,Leftovers,9.7%,,,,,,,,
+Castform,251,move,4,Solar Beam,25.9%,,,,,,,,
+Castform,251,move,5,Ice Beam,24.2%,,,,,,,,
+Castform,251,move,6,Blizzard,24.1%,,,,,,,,
+Castform,251,move,7,Hurricane,24.0%,,,,,,,,
+Castform,251,move,8,Icy Wind,15.8%,,,,,,,,
+Castform,251,move,9,Energy Ball,14.4%,,,,,,,,
+Castform,251,move,10,Flamethrower,12.9%,,,,,,,,
+Castform,251,held_item,1,Choice Scarf,28.5%,,,,,,,,
+Castform,251,held_item,2,Life Orb,14.8%,,,,,,,,
+Castform,251,held_item,3,Focus Sash,12.6%,,,,,,,,
+Castform,251,held_item,4,Leftovers,9.6%,,,,,,,,
 Castform,251,held_item,5,Sitrus Berry,6.6%,,,,,,,,
-Castform,251,held_item,6,Wise Glasses,6.1%,,,,,,,,
-Castform,251,held_item,7,Quick Claw,6.0%,,,,,,,,
+Castform,251,held_item,6,Wise Glasses,6.3%,,,,,,,,
+Castform,251,held_item,7,Quick Claw,5.9%,,,,,,,,
 Castform,251,held_item,8,Expert Belt,4.3%,,,,,,,,
 Castform,251,held_item,9,Focus Band,1.3%,,,,,,,,
 Castform,251,held_item,10,Silk Scarf,1.2%,,,,,,,,
@@ -23,14 +23,14 @@ Castform,251,teammate,1,Pelipper,,,,,,,,,
 Castform,251,teammate,2,Charizard,,,,,,,,,
 Castform,251,teammate,3,Archaludon,,,,,,,,,
 Castform,251,teammate,4,Swampert,,,,,,,,,
-Castform,251,teammate,5,Politoed,,,,,,,,,
-Castform,251,teammate,6,Sableye,,,,,,,,,
+Castform,251,teammate,5,Sableye,,,,,,,,,
+Castform,251,teammate,6,Politoed,,,,,,,,,
 Castform,251,teammate,7,Froslass,,,,,,,,,
 Castform,251,teammate,8,Venusaur,,,,,,,,,
 Castform,251,teammate,9,Rillaboom,,,,,,,,,
 Castform,251,teammate,10,Torkoal,,,,,,,,,
 Castform,251,stat_alignment,1,Modest,55.1%,Sp. Atk,Attack,,,,,,
-Castform,251,stat_alignment,2,Timid,25.6%,Speed,Attack,,,,,,
+Castform,251,stat_alignment,2,Timid,25.7%,Speed,Attack,,,,,,
 Castform,251,stat_alignment,3,Quiet,8.4%,Sp. Atk,Speed,,,,,,
 Castform,251,stat_alignment,4,Bold,3.4%,Defense,Attack,,,,,,
 Castform,251,stat_alignment,5,Sassy,1.9%,Sp. Def,Speed,,,,,,
@@ -39,14 +39,14 @@ Castform,251,stat_alignment,7,Calm,1.2%,Sp. Def,Attack,,,,,,
 Castform,251,stat_alignment,8,Jolly,0.9%,Speed,Sp. Atk,,,,,,
 Castform,251,stat_alignment,9,Hasty,0.7%,Speed,Defense,,,,,,
 Castform,251,stat_alignment,10,Rash,0.7%,Sp. Atk,Sp. Def,,,,,,
-Castform,251,stat_points,1,,28.6%,,,2,0,0,32,0,32
-Castform,251,stat_points,2,,10.1%,,,32,0,0,32,2,0
-Castform,251,stat_points,3,,6.0%,,,0,0,2,32,0,32
-Castform,251,stat_points,4,,4.9%,,,0,0,0,32,2,32
+Castform,251,stat_points,1,,28.4%,,,2,0,0,32,0,32
+Castform,251,stat_points,2,,10.0%,,,32,0,0,32,2,0
+Castform,251,stat_points,3,,5.9%,,,0,0,2,32,0,32
+Castform,251,stat_points,4,,5.0%,,,0,0,0,32,2,32
 Castform,251,stat_points,5,,4.8%,,,14,0,10,32,10,0
 Castform,251,stat_points,6,,4.7%,,,32,0,0,32,0,2
 Castform,251,stat_points,7,,2.9%,,,0,0,0,32,4,30
 Castform,251,stat_points,8,,2.5%,,,32,0,1,32,1,0
 Castform,251,stat_points,9,,2.2%,,,0,0,1,32,1,32
-Castform,251,stat_points,10,,2.1%,,,0,0,2,32,32,0
+Castform,251,stat_points,10,,2.2%,,,15,0,0,24,0,27
 Castform,251,ability,1,Forecast,100.0%,,,,,,,,

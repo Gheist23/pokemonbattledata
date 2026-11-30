@@ -1,18 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pikachu,184,move,1,Fake Out,73.3%,,,,,,,,
-Pikachu,184,move,2,Protect,48.7%,,,,,,,,
-Pikachu,184,move,3,Volt Tackle,33.4%,,,,,,,,
-Pikachu,184,move,4,Thunderbolt,25.3%,,,,,,,,
+Pikachu,184,move,1,Fake Out,73.1%,,,,,,,,
+Pikachu,184,move,2,Protect,48.5%,,,,,,,,
+Pikachu,184,move,3,Volt Tackle,33.1%,,,,,,,,
+Pikachu,184,move,4,Thunderbolt,25.2%,,,,,,,,
 Pikachu,184,move,5,Feint,21.8%,,,,,,,,
 Pikachu,184,move,6,Nuzzle,17.1%,,,,,,,,
-Pikachu,184,move,7,Endeavor,13.9%,,,,,,,,
-Pikachu,184,move,8,Helping Hand,13.4%,,,,,,,,
-Pikachu,184,move,9,Rising Voltage,13.3%,,,,,,,,
-Pikachu,184,move,10,Surf,13.2%,,,,,,,,
+Pikachu,184,move,7,Endeavor,14.0%,,,,,,,,
+Pikachu,184,move,8,Helping Hand,13.6%,,,,,,,,
+Pikachu,184,move,9,Surf,13.4%,,,,,,,,
+Pikachu,184,move,10,Rising Voltage,13.3%,,,,,,,,
 Pikachu,184,held_item,1,Light Ball,81.3%,,,,,,,,
-Pikachu,184,held_item,2,Focus Sash,15.4%,,,,,,,,
+Pikachu,184,held_item,2,Focus Sash,15.3%,,,,,,,,
 Pikachu,184,held_item,3,Air Balloon,0.8%,,,,,,,,
-Pikachu,184,held_item,4,Magnet,0.4%,,,,,,,,
+Pikachu,184,held_item,4,Magnet,0.3%,,,,,,,,
 Pikachu,184,held_item,5,Eject Button,0.3%,,,,,,,,
 Pikachu,184,held_item,6,Choice Scarf,0.3%,,,,,,,,
 Pikachu,184,held_item,7,Focus Band,0.1%,,,,,,,,
@@ -27,27 +27,27 @@ Pikachu,184,teammate,5,Pelipper,,,,,,,,,
 Pikachu,184,teammate,6,Basculegion,,,,,,,,,
 Pikachu,184,teammate,7,Garchomp,,,,,,,,,
 Pikachu,184,teammate,8,Indeedee-F,,,,,,,,,
-Pikachu,184,teammate,9,Staraptor,,,,,,,,,
-Pikachu,184,teammate,10,Sneasler,,,,,,,,,
-Pikachu,184,stat_alignment,1,Timid,31.9%,Speed,Attack,,,,,,
-Pikachu,184,stat_alignment,2,Jolly,30.7%,Speed,Sp. Atk,,,,,,
-Pikachu,184,stat_alignment,3,Modest,12.2%,Sp. Atk,Attack,,,,,,
-Pikachu,184,stat_alignment,4,Naive,5.7%,Speed,Sp. Def,,,,,,
-Pikachu,184,stat_alignment,5,Hasty,5.7%,Speed,Defense,,,,,,
+Pikachu,184,teammate,9,Sneasler,,,,,,,,,
+Pikachu,184,teammate,10,Staraptor,,,,,,,,,
+Pikachu,184,stat_alignment,1,Timid,32.0%,Speed,Attack,,,,,,
+Pikachu,184,stat_alignment,2,Jolly,30.5%,Speed,Sp. Atk,,,,,,
+Pikachu,184,stat_alignment,3,Modest,12.3%,Sp. Atk,Attack,,,,,,
+Pikachu,184,stat_alignment,4,Hasty,5.9%,Speed,Defense,,,,,,
+Pikachu,184,stat_alignment,5,Naive,5.7%,Speed,Sp. Def,,,,,,
 Pikachu,184,stat_alignment,6,Adamant,4.1%,Attack,Sp. Atk,,,,,,
 Pikachu,184,stat_alignment,7,Quiet,2.6%,Sp. Atk,Speed,,,,,,
 Pikachu,184,stat_alignment,8,Brave,1.7%,Attack,Speed,,,,,,
 Pikachu,184,stat_alignment,9,Mild,1.2%,Sp. Atk,Defense,,,,,,
 Pikachu,184,stat_alignment,10,Gentle,1.1%,Sp. Def,Defense,,,,,,
-Pikachu,184,stat_points,1,,18.5%,,,2,0,0,32,0,32
-Pikachu,184,stat_points,2,,13.9%,,,2,32,0,0,0,32
-Pikachu,184,stat_points,3,,8.3%,,,0,0,0,32,0,32
-Pikachu,184,stat_points,4,,8.1%,,,1,32,1,0,0,32
-Pikachu,184,stat_points,5,,6.3%,,,0,0,0,32,2,32
-Pikachu,184,stat_points,6,,3.8%,,,0,0,2,32,0,32
+Pikachu,184,stat_points,1,,18.7%,,,2,0,0,32,0,32
+Pikachu,184,stat_points,2,,13.8%,,,2,32,0,0,0,32
+Pikachu,184,stat_points,3,,8.2%,,,0,0,0,32,0,32
+Pikachu,184,stat_points,4,,8.0%,,,1,32,1,0,0,32
+Pikachu,184,stat_points,5,,6.4%,,,0,0,0,32,2,32
+Pikachu,184,stat_points,6,,3.9%,,,0,0,2,32,0,32
 Pikachu,184,stat_points,7,,3.5%,,,0,0,2,0,32,32
-Pikachu,184,stat_points,8,,3.5%,,,1,0,1,32,0,32
-Pikachu,184,stat_points,9,,2.8%,,,0,32,2,0,0,32
-Pikachu,184,stat_points,10,,2.8%,,,0,2,0,32,0,32
+Pikachu,184,stat_points,8,,3.4%,,,1,0,1,32,0,32
+Pikachu,184,stat_points,9,,3.0%,,,0,2,0,32,0,32
+Pikachu,184,stat_points,10,,2.8%,,,0,32,2,0,0,32
 Pikachu,184,ability,1,Lightning Rod,89.8%,,,,,,,,
 Pikachu,184,ability,2,Static,10.2%,,,,,,,,

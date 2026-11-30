@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Eelektross,111,move,1,Flamethrower,62.3%,,,,,,,,
-Eelektross,111,move,2,Thunderbolt,55.5%,,,,,,,,
+Eelektross,111,move,2,Thunderbolt,55.6%,,,,,,,,
 Eelektross,111,move,3,Dragon Pulse,52.9%,,,,,,,,
 Eelektross,111,move,4,Giga Drain,38.6%,,,,,,,,
-Eelektross,111,move,5,Supercell Slam,27.3%,,,,,,,,
+Eelektross,111,move,5,Supercell Slam,27.4%,,,,,,,,
 Eelektross,111,move,6,Drain Punch,21.6%,,,,,,,,
-Eelektross,111,move,7,Grass Knot,20.5%,,,,,,,,
+Eelektross,111,move,7,Grass Knot,20.4%,,,,,,,,
 Eelektross,111,move,8,Coil,19.9%,,,,,,,,
 Eelektross,111,move,9,Liquidation,8.2%,,,,,,,,
-Eelektross,111,move,10,Discharge,6.8%,,,,,,,,
+Eelektross,111,move,10,Discharge,6.7%,,,,,,,,
 Eelektross,111,held_item,1,Eelektrossite,81.9%,,,,,,,,
 Eelektross,111,held_item,2,Rocky Helmet,5.0%,,,,,,,,
 Eelektross,111,held_item,3,Sitrus Berry,4.2%,,,,,,,,
@@ -32,18 +32,18 @@ Eelektross,111,teammate,10,Charizard,,,,,,,,,
 Eelektross,111,stat_alignment,1,Modest,51.6%,Sp. Atk,Attack,,,,,,
 Eelektross,111,stat_alignment,2,Adamant,15.4%,Attack,Sp. Atk,,,,,,
 Eelektross,111,stat_alignment,3,Quiet,5.1%,Sp. Atk,Speed,,,,,,
-Eelektross,111,stat_alignment,4,Timid,4.5%,Speed,Attack,,,,,,
+Eelektross,111,stat_alignment,4,Timid,4.4%,Speed,Attack,,,,,,
 Eelektross,111,stat_alignment,5,Jolly,4.0%,Speed,Sp. Atk,,,,,,
-Eelektross,111,stat_alignment,6,Bold,3.7%,Defense,Attack,,,,,,
-Eelektross,111,stat_alignment,7,Impish,3.6%,Defense,Sp. Atk,,,,,,
+Eelektross,111,stat_alignment,6,Impish,3.7%,Defense,Sp. Atk,,,,,,
+Eelektross,111,stat_alignment,7,Bold,3.6%,Defense,Attack,,,,,,
 Eelektross,111,stat_alignment,8,Careful,2.9%,Sp. Def,Sp. Atk,,,,,,
 Eelektross,111,stat_alignment,9,Brave,2.5%,Attack,Speed,,,,,,
-Eelektross,111,stat_alignment,10,Sassy,2.1%,Sp. Def,Speed,,,,,,
-Eelektross,111,stat_points,1,,8.6%,,,32,0,2,32,0,0
+Eelektross,111,stat_alignment,10,Sassy,2.0%,Sp. Def,Speed,,,,,,
+Eelektross,111,stat_points,1,,8.7%,,,32,0,2,32,0,0
 Eelektross,111,stat_points,2,,4.3%,,,31,0,0,32,0,3
-Eelektross,111,stat_points,3,,4.3%,,,28,0,0,32,0,6
+Eelektross,111,stat_points,3,,4.2%,,,28,0,0,32,0,6
 Eelektross,111,stat_points,4,,4.1%,,,32,0,0,32,0,2
-Eelektross,111,stat_points,5,,3.8%,,,2,0,0,32,0,32
+Eelektross,111,stat_points,5,,3.9%,,,2,0,0,32,0,32
 Eelektross,111,stat_points,6,,3.5%,,,32,0,0,32,2,0
 Eelektross,111,stat_points,7,,3.0%,,,32,0,32,0,2,0
 Eelektross,111,stat_points,8,,2.8%,,,32,32,0,0,0,2

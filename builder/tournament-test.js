@@ -1061,6 +1061,28 @@ export const TOURNAMENT_SELF_STAT = 0;
 export const TOURNAMENT_LAST_RESORT = 0;
 
 /**
+ * V573: COMMANDER. "When the Pokemon enters a battle, it goes inside the mouth of an ally Dondozo
+ * if one is on the field. The Pokemon then issues commands from there."
+ *
+ * Tatsugiri and Dondozo arrived with Regulation M-D (2 Dec 2026). What the game does, and what
+ * this models, the same way the Companion's rollout does (`mcts/engine.py _commander_check`):
+ *   * the moment a Tatsugiri with Commander and an allied Dondozo stand together -- either one
+ *     arriving second -- Tatsugiri goes in (`m.commanding`, a scalar, so every board copy keeps it)
+ *     and Dondozo's Attack, Defense, Sp. Atk, Sp. Def and Speed each rise by 2 stages, ONCE;
+ *   * a commanding Tatsugiri cannot be hit or targeted (`deal`, `dartLands`, `statusBlock`, and no
+ *     action generator offers it as a target) and does not act (`plannedTurn`, the attack-only
+ *     loop, and `slotCandidates` offers it only a wait);
+ *   * neither of the two can switch out;
+ *   * it ends the moment Dondozo is gone (`commanderRelease`, at the top of every action and
+ *     before every refill), so a Tatsugiri can be hit later in the very turn Dondozo fell.
+ *
+ * 0 by default for the reason every newer rule is: the Tournament Test's numbers are published,
+ * and the Solver and the played game ask for version 1. No registered team brings the pair yet,
+ * so turning it on there would move nothing today -- it is still a decision of its own.
+ */
+export const TOURNAMENT_COMMANDER = 0;
+
+/**
  * The four hazards, packed into ONE integer a side.
  *
  * Packed rather than an object because the board is COPIED in four places and every copy
@@ -1314,6 +1336,10 @@ export function tournamentSelfStatOption(value) {
 
 export function tournamentLastResortOption(value) {
   return ruleVersion(value, TOURNAMENT_LAST_RESORT);
+}
+
+export function tournamentCommanderOption(value) {
+  return ruleVersion(value, TOURNAMENT_COMMANDER);
 }
 
 export function tournamentEffectsOption(value) {
@@ -1815,7 +1841,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1844,6 +1870,7 @@ export class TournamentTest {
     this.actionRollRule = tournamentActionRollOption(actionRollRule);
     this.selfStatRule = tournamentSelfStatOption(selfStatRule);
     this.lastResortRule = tournamentLastResortOption(lastResortRule);
+    this.commanderRule = tournamentCommanderOption(commanderRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
     // rule below asks, so a run with no registry behaves exactly as it did before them.
@@ -1880,6 +1907,8 @@ export class TournamentTest {
     this.selfStatOn = this.selfStatRule >= 1 && this.effectsOn;
     // Last Resort needs no registry: the rule is the move's own text, and the key is enough.
     this.lastResortOn = this.lastResortRule >= 1;
+    // Nor does Commander (TOURNAMENT_COMMANDER): the Ability's name and Dondozo's are the rule.
+    this.commanderOn = this.commanderRule >= 1;
     /**
      * WHETHER TO RECORD WHY A POKEMON'S HEALTH MOVED AT THE END OF A TURN.
      *
@@ -2191,6 +2220,31 @@ export class TournamentTest {
   /** Whether arriving sweeps the screens off both sides (Screen Cleaner). */
   entryClearsScreens(ability) {
     return Boolean(this.abilityOp(ability, "entry_screen_cleaner"));
+  }
+
+  /**
+   * V573: the stage an Ability raises on its OWN holder as it arrives -- Mega Tatsugiri's new
+   * Ability, +1 Sp. Atk on entry. `entry_stage` was already on WEB_ABILITY_OPS with no reader on
+   * this page (Intimidate is applied by name, `intimidateFrom`), so only the "self" form is read
+   * here: Supersweet Syrup's foe-side evasion drop keeps doing exactly what it did before.
+   */
+  entrySelfStageOf(ability) {
+    const fx = this.abilityOp(ability, "entry_stage");
+    if (!fx || !["self", "user"].includes(String(fx.target || ""))) return null;
+    const field = { attack: "atk", defense: "def", sp_attack: "spa", sp_defense: "spd", speed: "spe" }[String(fx.stat || "")];
+    const by = Math.trunc(Number(fx.amount) || 0);
+    return field && by ? { field, by } : null;
+  }
+
+  /** Apply `entrySelfStageOf` to the Pokemon that just arrived or just Mega-Evolved. */
+  raiseOnEntry(m, events) {
+    const boost = m.k.entrySelfStage;
+    if (!this.abilityOpsOn || !boost || !alive(m)) return;
+    const before = Number(m[boost.field]) || 0;
+    m[boost.field] = clampStage(before + boost.by);
+    if (m[boost.field] === before) return;
+    const moved = [{ stat: boost.field, by: m[boost.field] - before, to: m[boost.field] }];
+    events?.push({ s: m.s, kind: "entryboost", actor: m.u, stages: [{ s: m.s, tag: m.tag, moved }] });
   }
 
   /** How much this Ability raises one random stat and lowers another by, at end of turn (Moody). */
@@ -2621,6 +2675,11 @@ export class TournamentTest {
       cureOnSwitchOut: this.curesOnSwitchOut(ability),
       entryClearStages: this.entryClearsStages(ability),
       entryScreenCleaner: this.entryClearsScreens(ability),
+      entrySelfStage: this.entrySelfStageOf(ability),
+      // V573: goes into an allied Dondozo's mouth (TOURNAMENT_COMMANDER). By name, as the
+      // Companion reads it: the registry's `commander` op is not shipped, because this is its
+      // only reader and the name is the whole rule.
+      commander: ability === "commander",
       disableOnDamage: this.disableOnDamageOf(ability),
       contactStage: this.contactStageOf(ability),
       contactAbility: this.contactAbilityOf(ability),
@@ -3444,7 +3503,81 @@ export class TournamentTest {
       // cloneState` shallow-copies a row with `{ ...m }`, so an object would be shared between
       // search lines.
       charged: false,
+      // COMMANDER (TOURNAMENT_COMMANDER): inside an allied Dondozo's mouth. A boolean and not a
+      // reference to the Dondozo, for the reason `charged` is a scalar: a clone would keep
+      // pointing at the PARENT line's Dondozo. Who the partner is is asked of the field.
+      commanding: false,
+      // Whether `enter` has run for it where it stands. Commander forms only between two that
+      // have BOTH arrived: leads are seated before any of them enters, so without this a faster
+      // Tatsugiri went into a Dondozo the log had not yet sent out.
+      entryFired: false,
     };
+  }
+
+  // ---- V573: Commander (TOURNAMENT_COMMANDER) -------------------------------------------------
+
+  /** The allied Dondozo standing beside `m`, or null. */
+  commanderPartner(m, active) {
+    for (const mate of active[m.s] || []) {
+      if (mate && mate !== m && alive(mate) && compact(mate.u.species) === "dondozo") return mate;
+    }
+    return null;
+  }
+
+  /**
+   * Put a Tatsugiri with Commander into the mouth of the Dondozo beside it, if the two stand
+   * together and it is not in there already: Dondozo's five stats rise by 2 stages, once.
+   * `boost: false` is for a board that already carries the stages (a rebuilt board says so).
+   */
+  formCommand(active, s, events, { boost = true } = {}) {
+    if (!this.commanderOn) return;
+    const row = active[s] || [];
+    if (row.some((m) => m && m.commanding)) return;
+    for (const m of row) {
+      if (!m || !alive(m) || !m.k.commander || !m.entryFired) continue;
+      const partner = this.commanderPartner(m, active);
+      // Both have to have ARRIVED (`entryFired`), not merely be seated: see `fresh`.
+      if (!partner || !partner.entryFired) continue;
+      m.commanding = true;
+      // Whatever it was doing is over: a Tatsugiri part-way through a two-turn move does not
+      // finish it from inside Dondozo.
+      m.charging = "";
+      m.chargeSlot = -1;
+      m.chargeTarget = -1;
+      m.hidden = false;
+      const moved = [];
+      if (boost) {
+        for (const stat of ["atk", "def", "spa", "spd", "spe"]) {
+          const before = Number(partner[stat]) || 0;
+          partner[stat] = clampStage(before + 2);
+          if (partner[stat] !== before) moved.push({ stat, by: partner[stat] - before, to: partner[stat] });
+        }
+      }
+      events?.push({ s, kind: "commander", actor: m.u, target: partner.u,
+        stages: moved.length ? [{ s, tag: partner.tag, moved }] : [] });
+      return;
+    }
+  }
+
+  /** A commanding Tatsugiri whose Dondozo is gone comes back out, at once. */
+  commanderRelease(active, events) {
+    if (!this.commanderOn) return;
+    for (let s = 0; s < 2; s += 1) {
+      for (const m of active[s] || []) {
+        if (!m || !m.commanding) continue;
+        if (alive(m) && this.commanderPartner(m, active)) continue;
+        m.commanding = false;
+        if (alive(m)) events?.push({ s, kind: "commanderend", actor: m.u });
+      }
+    }
+  }
+
+  /** Neither half of a Commander pair can switch out. */
+  commandLocked(m, active) {
+    if (!this.commanderOn || !m) return false;
+    if (m.commanding) return true;
+    return compact(m.u.species) === "dondozo"
+      && (active[m.s] || []).some((mate) => mate && mate !== m && mate.commanding && alive(mate));
   }
 
   /**
@@ -3455,6 +3588,8 @@ export class TournamentTest {
    */
   enter(m, active, board, events) {
     const k = m.k;
+    // It has arrived where it stands (TOURNAMENT_COMMANDER reads this; see `fresh`).
+    m.entryFired = true;
     // Nothing has been used since it came in (TOURNAMENT_LAST_RESORT). Every arrival passes
     // through here and a Mega Evolution does not, so the Fake Out of its first turn survives it.
     m.used = 0;
@@ -3492,8 +3627,11 @@ export class TournamentTest {
         }
       }
     }
-    if (!k.intimidate) return;
-    this.intimidateFrom(m, active, events);
+    this.raiseOnEntry(m, events);
+    if (k.intimidate) this.intimidateFrom(m, active, events);
+    // V573: Tatsugiri arriving beside a Dondozo, or a Dondozo arriving beside a Tatsugiri. Every
+    // arrival passes through here, so both orders are caught by the one call.
+    this.formCommand(active, m.s, events);
   }
 
   /**
@@ -3518,6 +3656,9 @@ export class TournamentTest {
       events?.push({ s: m.s, kind: "terrain", actor: m.u, value: k.terrain });
     }
     if (k.intimidate && !hadIntimidate) this.intimidateFrom(m, active, events);
+    // V573: Mega Tatsugiri gains its Ability by Mega Evolving, so this is where it first fires
+    // -- the same rule the Companion's rollout follows (`_mega_evolve` re-runs the entry effects).
+    this.raiseOnEntry(m, events);
   }
 
   /** The Attack drop itself, shared by an entry and a Mega Evolution. */
@@ -3603,6 +3744,8 @@ export class TournamentTest {
     // is not on the field to be hit. The narrowest seam for it -- every landed hit of every
     // caller passes through here, exactly as `target.guard` does for a Protect.
     if (!target || target.out || target.hidden || hit.frac <= 0) return false;
+    // ...and a Tatsugiri inside Dondozo's mouth (TOURNAMENT_COMMANDER), by the same door.
+    if (target.commanding && this.commanderOn) return false;
     // A Protect stops it unless the move's own text says it can hit through one.
     if (target.guard && !(this.effectsOn && att.u.moves[hit.slot]?.bypassProtect)) return false;
     // THE BERRY IS EATEN BY THE HIT IT HALVED (TOURNAMENT_RBERRY). `hit.rberry` is the damage
@@ -5312,7 +5455,7 @@ export class TournamentTest {
    * be decided on this and not on `alive` alone.
    */
   dartLands(m, foe, slot, board, info, pre = m) {
-    if (!alive(foe) || foe.hidden) return false;
+    if (!alive(foe) || foe.hidden || (foe.commanding && this.commanderOn)) return false;
     if (foe.guard && !(this.effectsOn && info.bypassProtect)) return false;
     return this.hitOn(m, foe, slot, board, m.helped, pre).frac > 0;
   }
@@ -5329,6 +5472,8 @@ export class TournamentTest {
     let bestScore = -1;
     for (const foe of foes) {
       if (!alive(foe)) continue;
+      // Not a target while it is inside Dondozo's mouth (TOURNAMENT_COMMANDER).
+      if (foe.commanding && this.commanderOn) continue;
       let hit = this.strike(m.u, foe.u, board, m.atk, m.spa, false, m.burn, m.hp, m.took || 0, this.lastResortReadyFor(m));
       if (partner && hit.frac > 0 && m.u.moves[hit.slot].allyHit) hit = this.spareThePartner(m, foe, hit, foes, partner, board);
       if (first >= 0) hit = this.better(hit, this.hitOn(m, foe, first, board, false));
@@ -6011,6 +6156,8 @@ export class TournamentTest {
   /** Why a status move aimed at a Pokémon fails now ("" when it lands). */
   statusBlock(a, target, board) {
     if (!alive(target)) return "gone";
+    // Inside Dondozo's mouth it cannot be targeted at all (TOURNAMENT_COMMANDER).
+    if (target.commanding && this.commanderOn) return "Commander";
     if (target.guard) return "Protect";
     if (a.pr > 0 && board.quick & (1 << target.s)) return "Quick Guard";
     return "";
@@ -6123,6 +6270,12 @@ export class TournamentTest {
       if (runs && runs[i] === i) freezeRun(actions, runs, i);
       const pre = a.pre || m;
       if (pre.out || pre.flinch) continue;
+      // COMMANDER (TOURNAMENT_COMMANDER): a Tatsugiri whose Dondozo fell earlier this turn is out
+      // again before anyone else acts, and one still inside does not act at all.
+      if (this.commanderOn) {
+        this.commanderRelease(active, events);
+        if (m.commanding) continue;
+      }
       // What this action is worth, from the state as it stood before its run began: the chance
       // it was made to flinch, and every condition that costs it an action. Sleep and freeze
       // cost the whole thing, paralysis a quarter of it.
@@ -6280,7 +6433,11 @@ export class TournamentTest {
     }
     board.wide = 0;
     board.quick = 0;
+    // The last action of the turn can be the one that felled Dondozo.
+    this.commanderRelease(active, events);
     this.endOfTurn(active, events, board);
+    // ...and the end of the turn can be (a poison, a Life Orb, a Rocky Helmet).
+    this.commanderRelease(active, events);
     // What each side actually did, for a caller that wants to report the turn. The Tournament
     // Test ignores it -- every call site drops it -- so this is observationally inert for the
     // recorded vectors; it exists because the Solver's trace has no other way to learn what the
@@ -6679,6 +6836,9 @@ export class TournamentTest {
    */
   refill(active, sides, next, board, { events = null, skipSpent = false } = {}) {
     const arriving = [];
+    // A Dondozo that fell lets its Tatsugiri out before anybody replaces it, so a replacement
+    // Dondozo arriving now is a NEW pairing that `enter` forms (TOURNAMENT_COMMANDER).
+    this.commanderRelease(active, events);
     // EMERGENCY EXIT, before the fainted are replaced (TOURNAMENT_BAIL). The swap is the one
     // `applySwitches` makes -- the leaver goes to the BENCH and keeps its HP, so it can come
     // back -- rather than `refill`'s own replacement, which only ever advances `next[s]` and
@@ -6743,6 +6903,8 @@ export class TournamentTest {
           out.chargeSlot = -1;
           out.chargeTarget = -1;
           out.hidden = false;
+          out.commanding = false;
+          out.entryFired = false;
           if (out.st) out.st.cnf = 0;
           // Off the field, so its entry Ability has not fired where it stands next. Only the
           // Solver and the played game read this (`Solver.applyChosenTurn`); `refill` calls
@@ -6795,6 +6957,9 @@ export class TournamentTest {
           m.chargeSlot = -1;
           m.chargeTarget = -1;
           m.hidden = false;
+          // A fallen Tatsugiri is not commanding anything (TOURNAMENT_COMMANDER).
+          m.commanding = false;
+          m.entryFired = false;
           // And the Electric Boost goes with it: it is a volatile, and a Pokemon that leaves the
           // field loses its volatiles. The Companion does NOT clear it here -- `_switch` zeroes
           // thirteen other volatiles and not this one -- so this is the website being right and
@@ -7064,6 +7229,8 @@ export class TournamentTest {
       for (let s = 0; s < 2; s += 1) {
         for (const m of active[s]) {
           if (!alive(m)) continue;
+          // Inside Dondozo's mouth it picks nothing (TOURNAMENT_COMMANDER).
+          if (m.commanding && this.commanderOn) continue;
           if (m.idle > 0) {
             m.idle -= 1;
             asleep += 1;
@@ -7084,6 +7251,11 @@ export class TournamentTest {
         if (runs && runs[i] === i) freezeRun(actions, runs, i);
         const pre = a.pre || a.m;
         if (pre.out) continue;
+        // The same two lines `plannedTurn` has (TOURNAMENT_COMMANDER).
+        if (this.commanderOn) {
+          this.commanderRelease(active, null);
+          if (a.m.commanding) continue;
+        }
         // From turn 5 the game is attacks only, and this loop never set the action scale -- so
         // sleep, freeze and paralysis cost nothing for the whole back half of the game. The
         // planned turns set it at the top of each action; this is the same line.

@@ -35,7 +35,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { compact, DamageEngine, fieldRequirementOption, koLabelOption, ateDragonizeOption, formTypeOption, gravityPowerOption, auraGuardOption, fairyAuraOption, guardDogOption, moveFlagsOption, movePriorityOption, roomPlanOption, selfStatChangeOption, terrainSeedOption, chargeKoOption} from "../builder/engine.js";
+import { compact, DamageEngine, fieldRequirementOption, koLabelOption, ateDragonizeOption, formTypeOption, gravityPowerOption, auraGuardOption, fairyAuraOption, guardDogOption, moveFlagsOption, movePriorityOption, balancePatchOption, roomPlanOption, selfStatChangeOption, terrainSeedOption, chargeKoOption} from "../builder/engine.js";
 import { TeamEvaluator } from "../builder/team-eval.js";
 import { TeamEvaluation } from "../builder/team-payload.js";
 import { KnownTeams } from "../builder/known-teams.js";
@@ -145,6 +145,12 @@ const roomPlanRule = (testCase) => roomPlanOption(
 const movePriorityStamp = (testCase) => testCase.record?.rules?.move_priority ?? testCase.rules?.move_priority ?? null;
 const movePriorityRule = (testCase) => movePriorityOption(
   process.env.MOVE_PRIORITY === undefined ? movePriorityStamp(testCase) : process.env.MOVE_PRIORITY);
+// V572: the 2 Dec 2026 balance patch moved five accuracies (Rock Slide 95, Screech, Metal
+// Sound, Steel Wing and Frost Breath 100). A recording made before it carries no
+// `balance_patch` stamp and replays with the old ones (builder/engine.js balancePatchOption).
+const balancePatchStamp = (testCase) => testCase.record?.rules?.balance_patch ?? testCase.rules?.balance_patch ?? null;
+const balancePatchRule = (testCase) => balancePatchOption(
+  process.env.BALANCE_PATCH === undefined ? balancePatchStamp(testCase) : process.env.BALANCE_PATCH);
 const moveFlagsStamp = (testCase) => testCase.record?.rules?.move_flags ?? testCase.rules?.move_flags ?? null;
 const moveFlagsRule = (testCase) => moveFlagsOption(
   process.env.MOVE_FLAGS === undefined ? moveFlagsStamp(testCase) : process.env.MOVE_FLAGS);
@@ -247,6 +253,7 @@ for (const testCase of cases) {
   engine.selfStatChange = selfStatRule(testCase);
   engine.moveFlags = moveFlagsRule(testCase);
   engine.movePriority = movePriorityRule(testCase);
+  engine.balancePatch = balancePatchRule(testCase);
   engine.roomPlan = roomPlanRule(testCase);
   engine.ateDragonize = ateDragonizeRule(testCase);
   engine.formType = formTypeRule(testCase);
@@ -325,7 +332,15 @@ for (const testCase of cases) {
   // item a remaining teammate already holds -- 28.8% of the rows a scan produces on the
   // owner's own team. tests/run-item-clause-ranking.mjs is the only suite that exercises
   // the rule ON.
-  const evaluator = new TeamEvaluator(null, engine, "Doubles", replaySettings, { speedAbilityRule: 0, duplicateMegaRule: 0, statProfileRule: 0, fieldDependencyRule: 0, megaExclusivityRule: 0, itemClauseRankingRule: 0, speedPlanRule: 0, speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0, fieldSetterRule: 0, pairedSpreads: pairedRule(testCase), scoreRules: scoreRule(testCase), checkRules: checkRule(testCase), selfCost: selfCostRule(testCase), koLabel: koLabelRule(testCase), chargeKo: chargeKoRule(testCase) });
+  // ...and `threatItemFloorRule` from the recording's `threat_item_floor` stamp, off when there
+  // is none: a recording made before the app's V568 priced its threats -- the ones Suggestions
+  // answers -- on the sub-floor items and moves `commonItems` / `commonMoves` padded back in.
+  // tests/run-threat-item-floor.mjs exercises it ON and asserts this flag is here.
+  // V571 and V570 likewise, from the `ko_odds_items` and `shared_weakness_once` stamps, off when
+  // unstamped: a recording made before them priced a Focus Sash, Sturdy, Sitrus or Leftovers
+  // holder as if it held nothing, and charged a shared weakness from both sides. Their own suites,
+  // tests/run-ko-odds-items.mjs and tests/run-shared-weakness-once.mjs, assert these flags are here.
+  const evaluator = new TeamEvaluator(null, engine, "Doubles", replaySettings, { speedAbilityRule: 0, duplicateMegaRule: 0, statProfileRule: 0, fieldDependencyRule: 0, megaExclusivityRule: 0, itemClauseRankingRule: 0, speedPlanRule: 0, speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0, threatItemFloorRule: testCase?.record?.rules?.threat_item_floor ?? testCase?.rules?.threat_item_floor ?? 0, koOddsItemsRule: testCase?.record?.rules?.ko_odds_items ?? testCase?.rules?.ko_odds_items ?? 0, sharedWeaknessOnceRule: testCase?.record?.rules?.shared_weakness_once ?? testCase?.rules?.shared_weakness_once ?? 0, fieldSetterRule: 0, pairedSpreads: pairedRule(testCase), scoreRules: scoreRule(testCase), checkRules: checkRule(testCase), selfCost: selfCostRule(testCase), koLabel: koLabelRule(testCase), chargeKo: chargeKoRule(testCase) });
   evaluator.setMetaRecords([...records.values()]);
   // Derived from the recording, not named here: the Top-X the site replays must be the Top-X the
   // app recorded, in its order. Everything below is measured against that list, so when a live

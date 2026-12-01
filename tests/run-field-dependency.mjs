@@ -311,9 +311,19 @@ if (quick) {
     + `(${(offAfter.score - offBefore.score).toFixed(1)})`);
   notes.push(`Synergy  rule ON : ${onBefore.score} -> ${onAfter.score} `
     + `(${(onAfter.score - onBefore.score).toFixed(1)})`);
-  ok("with the rule off the sand engine is worth nothing to Synergy",
-    Math.abs(offAfter.score - offBefore.score) < 4.0,
-    `${offBefore.score} -> ${offAfter.score}`);
+  // "Worth nothing" is measured exactly: with the rule off, Synergy is the rule-on score with
+  // V402's term taken back out, for the team as it stands AND for the swap, so the field term
+  // is the only thing the rule changes. This used to be `|off swap cost| < 4.0`, which reads the
+  // cost of the WHOLE swap -- typing and every pair's Top-Meta interaction too -- and was
+  // measured at 3.5 to 3.6. On 1 Dec 2026 V568 (builder/threat-item-floor.js) stopped pricing
+  // threats on sub-floor items, the projected team's weakest pair moved 30.3 -> 29.5, and the
+  // cost became exactly 4.0 with nothing about the sand engine changed (V568 off: 3.6 again).
+  // The size of the rule-off cost is still held, against the rule-on cost, by the next check.
+  const withoutTerm = (payload) => Number(payload.score)
+    - ((Number(payload.calculation?.field_support_bonus) || 0) - (Number(payload.calculation?.unsupported_field_ability_penalty) || 0));
+  ok("with the rule off the sand engine is worth nothing to Synergy: the field term is the only difference",
+    Math.abs(withoutTerm(onBefore) - offBefore.score) <= 0.05 && Math.abs(withoutTerm(onAfter) - offAfter.score) <= 0.05,
+    `team ${offBefore.score} vs ${withoutTerm(onBefore).toFixed(3)}, swap ${offAfter.score} vs ${withoutTerm(onAfter).toFixed(3)}`);
   ok("with it on, losing the sand costs four times as much",
     (onBefore.score - onAfter.score) > 3 * (offBefore.score - offAfter.score),
     `${onBefore.score} -> ${onAfter.score}`);

@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Lucario,55,move,1,Aura Sphere,82.1%,,,,,,,,
-Lucario,55,move,2,Flash Cannon,69.2%,,,,,,,,
+Lucario,55,move,2,Flash Cannon,69.1%,,,,,,,,
 Lucario,55,move,3,Detect,45.6%,,,,,,,,
 Lucario,55,move,4,Protect,30.9%,,,,,,,,
 Lucario,55,move,5,Dark Pulse,30.9%,,,,,,,,
-Lucario,55,move,6,Nasty Plot,17.3%,,,,,,,,
+Lucario,55,move,6,Nasty Plot,17.2%,,,,,,,,
 Lucario,55,move,7,Steel Beam,12.4%,,,,,,,,
 Lucario,55,move,8,Calm Mind,11.3%,,,,,,,,
 Lucario,55,move,9,Close Combat,10.6%,,,,,,,,
-Lucario,55,move,10,Vacuum Wave,10.1%,,,,,,,,
-Lucario,55,held_item,1,Lucarionite Z,79.7%,,,,,,,,
+Lucario,55,move,10,Vacuum Wave,10.2%,,,,,,,,
+Lucario,55,held_item,1,Lucarionite Z,79.6%,,,,,,,,
 Lucario,55,held_item,2,Lucarionite,11.2%,,,,,,,,
 Lucario,55,held_item,3,Focus Sash,2.7%,,,,,,,,
 Lucario,55,held_item,4,Choice Scarf,2.3%,,,,,,,,
@@ -31,7 +31,7 @@ Lucario,55,teammate,9,Milotic,,,,,,,,,
 Lucario,55,teammate,10,Armarouge,,,,,,,,,
 Lucario,55,stat_alignment,1,Modest,40.4%,Sp. Atk,Attack,,,,,,
 Lucario,55,stat_alignment,2,Timid,39.7%,Speed,Attack,,,,,,
-Lucario,55,stat_alignment,3,Jolly,6.9%,Speed,Sp. Atk,,,,,,
+Lucario,55,stat_alignment,3,Jolly,7.0%,Speed,Sp. Atk,,,,,,
 Lucario,55,stat_alignment,4,Adamant,5.8%,Attack,Sp. Atk,,,,,,
 Lucario,55,stat_alignment,5,Naive,1.6%,Speed,Sp. Def,,,,,,
 Lucario,55,stat_alignment,6,Naughty,0.8%,Attack,Sp. Def,,,,,,
@@ -40,12 +40,12 @@ Lucario,55,stat_alignment,8,Mild,0.7%,Sp. Atk,Defense,,,,,,
 Lucario,55,stat_alignment,9,Hasty,0.6%,Speed,Defense,,,,,,
 Lucario,55,stat_alignment,10,Bold,0.5%,Defense,Attack,,,,,,
 Lucario,55,stat_points,1,,35.0%,,,2,0,0,32,0,32
-Lucario,55,stat_points,2,,6.4%,,,2,32,0,0,0,32
+Lucario,55,stat_points,2,,6.5%,,,2,32,0,0,0,32
 Lucario,55,stat_points,3,,4.1%,,,0,0,2,32,0,32
 Lucario,55,stat_points,4,,3.2%,,,0,0,0,32,2,32
 Lucario,55,stat_points,5,,2.3%,,,0,0,0,32,0,32
 Lucario,55,stat_points,6,,1.8%,,,24,0,0,22,0,20
-Lucario,55,stat_points,7,,1.5%,,,32,0,0,2,0,32
+Lucario,55,stat_points,7,,1.4%,,,32,0,0,2,0,32
 Lucario,55,stat_points,8,,1.1%,,,0,32,2,0,0,32
 Lucario,55,stat_points,9,,1.0%,,,0,32,0,0,2,32
 Lucario,55,stat_points,10,,1.0%,,,0,0,1,32,1,32

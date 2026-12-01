@@ -109,7 +109,10 @@ export const CRIT_CHANCE = [1 / 24, 1 / 8, 1 / 2, 1];
  * Deliberately short. A Pokemon that merely HAS Drought has shown nothing; one that has just put
  * the sun up has shown everything.
  */
-const ABILITY_TELLS = new Set(["weather", "terrain", "intimidate", "redirect"]);
+const ABILITY_TELLS = new Set(["weather", "terrain", "intimidate", "redirect",
+  // V573: a Tatsugiri that has gone into Dondozo's mouth has shown Commander, and a Mega
+  // Tatsugiri whose Sp. Atk rose on entry has shown its Ability.
+  "commander", "entryboost"]);
 
 /**
  * Held items that sharpen a critical hit by one stage.
@@ -384,6 +387,9 @@ function monView(m, full, record, engine = null) {
     // Beside `status` and not inside it: a confusion stacks with a major status, so a burned
     // and confused Pokemon has to be able to say both.
     confused: Number(m.st?.cnf) || 0,
+    // Inside Dondozo's mouth (TOURNAMENT_COMMANDER): it cannot be hit and does not act, which is
+    // the first thing anyone looking at the board needs to know about it.
+    commanding: Boolean(m.commanding),
     atk: m.atk || 0,
     spa: m.spa || 0,
     spe: m.spe || 0,
@@ -471,10 +477,14 @@ export class PlayGame {
     // sitting in the back (`possibleBoards`).
     this.playerTeam = player.map((set) => set);
     this.shown = foe.map(() => ({ moves: [] }));
+    // `commanding: false` on every row: this board is DEALT, not described, so nobody has entered
+    // and no Tatsugiri is in any mouth yet. Without it `buildState` would form the pair silently
+    // (the rule for a described board) and `enterLeads` below would find it already formed --
+    // the boost right, and the opening never saying that Commander happened (TOURNAMENT_COMMANDER).
     this.board = {
       sides: [
-        player.slice(0, this.bring).map((set, i) => ({ set, hp: 100, front: i < this.active, justIn: i < this.active })),
-        foe.slice(0, this.bring).map((set, i) => ({ set, hp: 100, front: i < this.active, justIn: i < this.active })),
+        player.slice(0, this.bring).map((set, i) => ({ set, hp: 100, front: i < this.active, justIn: i < this.active, commanding: false })),
+        foe.slice(0, this.bring).map((set, i) => ({ set, hp: 100, front: i < this.active, justIn: i < this.active, commanding: false })),
       ],
       field: {},
     };
@@ -514,7 +524,9 @@ export class PlayGame {
       // was lowered before the person described it. A game has not started yet, so here the
       // leads really have NOT entered, and saying so is what puts the first Intimidate, weather
       // and terrain on the board before anybody chooses anything.
-      for (const m of this.state.active[s]) if (m) { m.entered = false; m.entryDone = false; }
+      // `entryFired` with them (TOURNAMENT_COMMANDER): Commander forms only once BOTH halves of the
+      // pair have come out, which is the order the game says it in.
+      for (const m of this.state.active[s]) if (m) { m.entered = false; m.entryDone = false; m.entryFired = false; }
       for (const m of this.state.active[s]) {
         if (!m || m.entryDone) continue;
         m.entryDone = true;
@@ -741,6 +753,12 @@ export class PlayGame {
     return this.state.active[0].map((m, position) => {
       if (!alive(m)) return { position, empty: true, actions: [] };
       const actions = this.solver.slotCandidates(this.state, 0, position, { cap: 0 });
+      // INSIDE DONDOZO'S MOUTH (TOURNAMENT_COMMANDER): nothing to choose, so the slot is skipped
+      // exactly like an empty one -- `turnReady` waits on every slot that is not `empty`, and a
+      // slot whose only action is a wait would hold the turn forever.
+      if (actions.length && actions.every((a) => a.wait && a.commanding)) {
+        return { position, empty: true, commanding: true, name: this.solver.label(m.u), tag: m.tag, actions: [] };
+      }
       return {
         position,
         empty: false,
@@ -869,6 +887,14 @@ export class PlayGame {
       status: pinnedKey(m) || (m.sleep ? "sleep" : m.frozen ? "freeze" : m.burn ? "burn"
         : m.tox ? "toxic" : m.psn ? "poison" : ""),
       atk: m.atk || 0, spa: m.spa || 0, spe: m.spe || 0, def: m.def || 0,
+      // The Sp. Def stage too, which `buildState` has always read (`unitFor`) and this never
+      // sent -- so a Calm Mind, or the +2 a Dondozo takes from Commander, was gone from every
+      // board the opponent searched while the Defense beside it was not.
+      spd: m.spd || 0,
+      // Inside Dondozo's mouth (TOURNAMENT_COMMANDER). Always a boolean, so `buildState` takes
+      // the board as it is and never forms the pair again -- the stages above already carry
+      // Dondozo's boost, and forming it twice would hand it +4.
+      commanding: Boolean(m.commanding),
       // Protected on the turn just ended, so it cannot protect on this one. Without this every
       // board the opponent searched said it had not, and it protected every turn of the game
       // while the player -- whose options come off the real board -- correctly could not.
@@ -1574,6 +1600,11 @@ export class PlayGame {
           // Part-way through Fly, Dig, Dive, Bounce or Phantom Force: it is not there to be
           // hit, which is a different sentence from "it had no effect on it".
           : target.hidden ? "away"
+          // Inside Dondozo's mouth (TOURNAMENT_COMMANDER): `deal` turns it away by the same door.
+          // `this` is the TournamentTest here -- this wrapper replaces its `deal` -- so the rule
+          // is read off it directly. `this.solver` does not exist on it and threw on the first
+          // spread move that reached a commanding Tatsugiri, which is how the browser found it.
+          : target.commanding && this.commanderOn ? "commanding"
           : !hit || hit.frac <= 0 ? "nothing" : "",
         roll: undefined,
         crit,
@@ -1912,6 +1943,8 @@ export class PlayGame {
           steps.push({ kind: "note", ...who, text: `${this.solver.label(target.u)} blocked ${move}` });
         } else if (event.refused === "away") {
           steps.push({ kind: "note", ...who, text: `${this.solver.label(target.u)} is out of reach` });
+        } else if (event.refused === "commanding") {
+          steps.push({ kind: "note", ...who, text: `${this.solver.label(target.u)} is inside Dondozo's mouth and cannot be hit` });
         } else if (event.refused === "nothing") {
           steps.push({ kind: "note", ...who, text: `${move} had no effect on ${this.solver.label(target.u)}` });
         } else if (!event.refused && event.roll !== undefined && event.roll <= 0) {
@@ -2118,6 +2151,16 @@ export class PlayGame {
       // two. Reported from a played game.
       case "pivot": return `${by} went back after ${event.move || "a pivot move"}`;
       case "intimidate": return `${by} lowered ${list(event.targets)}'s Attack`;
+      // V573. COMMANDER: Tatsugiri goes into an allied Dondozo's mouth and Dondozo's stats rise
+      // sharply; it comes back out the moment Dondozo is gone (TOURNAMENT_COMMANDER).
+      case "commander": return `${by} went into ${name(event.target)}'s mouth, and ${name(event.target)}'s stats rose sharply`;
+      case "commanderend": return `${by} came out of Dondozo's mouth`;
+      // Mega Tatsugiri's +1 Sp. Atk on entry (`TournamentTest.raiseOnEntry`).
+      case "entryboost": {
+        const moved = event.stages?.[0]?.moved?.[0];
+        const stat = { atk: "Attack", def: "Defense", spa: "Sp. Atk", spd: "Sp. Def", spe: "Speed" }[moved?.stat] || "stat";
+        return `${by}'s ${stat} rose`;
+      }
       // The other two outcomes of the same Ability. The silence here is what made a correct
       // Inner Focus look like a missing Intimidate; see intimidateFrom in tournament-test.js.
       case "intimidateblocked": return `${list(event.targets)} was not affected`;
@@ -2264,6 +2307,9 @@ export class PlayGame {
       // The other two ends of Intimidate. Silence here is what made a correct Inner Focus look
       // like an engine that had forgotten the second foe.
       "intimidateblocked", "intimidateraised",
+      // V573: Commander and Mega Tatsugiri's entry boost are entry Abilities too, and a list
+      // that does not name them drops them from the opening, as it once dropped the two above.
+      "commander", "entryboost",
     ]);
     const out = [];
     for (const event of events || []) {

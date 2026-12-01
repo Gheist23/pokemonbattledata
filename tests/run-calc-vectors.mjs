@@ -15,7 +15,7 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { DamageEngine, fieldRequirementOption, makeContext, makeMon, pyFixed, pyRound, ateDragonizeOption, formTypeOption, gravityPowerOption, auraGuardOption, fairyAuraOption, guardDogOption, moveFlagsOption, movePriorityOption, roomPlanOption, selfStatChangeOption, terrainSeedOption } from "../builder/engine.js";
+import { DamageEngine, fieldRequirementOption, makeContext, makeMon, pyFixed, pyRound, ateDragonizeOption, formTypeOption, gravityPowerOption, auraGuardOption, fairyAuraOption, guardDogOption, moveFlagsOption, movePriorityOption, balancePatchOption, roomPlanOption, selfStatChangeOption, terrainSeedOption } from "../builder/engine.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, "..");
@@ -93,6 +93,12 @@ const movePriorityRule = (vector) => movePriorityOption(
   process.env.MOVE_PRIORITY === undefined
     ? (vector.rules?.move_priority ?? vector.record?.rules?.move_priority ?? null)
     : process.env.MOVE_PRIORITY);
+// V572: the 2 Dec 2026 balance patch moved five accuracies (Rock Slide 95, Screech, Metal
+// Sound, Steel Wing and Frost Breath 100). A recording made before it carries no
+// `balance_patch` stamp and replays with the old ones (builder/engine.js balancePatchOption).
+const balancePatchStamp = (testCase) => testCase.record?.rules?.balance_patch ?? testCase.rules?.balance_patch ?? null;
+const balancePatchRule = (testCase) => balancePatchOption(
+  process.env.BALANCE_PATCH === undefined ? balancePatchStamp(testCase) : process.env.BALANCE_PATCH);
 const moveFlagsRule = (vector) => moveFlagsOption(
   process.env.MOVE_FLAGS === undefined
     ? (vector.rules?.move_flags ?? vector.record?.rules?.move_flags ?? null)
@@ -150,6 +156,7 @@ for (const [index, vector] of vectors.entries()) {
   engine.selfStatChange = selfStatRule(vector);
   engine.moveFlags = moveFlagsRule(vector);
   engine.movePriority = movePriorityRule(vector);
+  engine.balancePatch = balancePatchRule(vector);
   engine.roomPlan = roomPlanRule(vector);
   engine.ateDragonize = ateDragonizeRule(vector);
   engine.formType = formTypeRule(vector);

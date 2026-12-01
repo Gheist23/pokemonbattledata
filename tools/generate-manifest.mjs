@@ -6,6 +6,7 @@ import {
 import { isArchivedSeason } from "./archived-seasons.mjs";
 import { writePokemonSets } from "./pokemon-sets.mjs";
 import { writeBuilderMeta, parseCSV } from "./builder-meta.mjs";
+import { ANNOUNCED_FORM_NOTES, announcementFor } from "./new-pokemon.mjs";
 
 const assetRoot = "pokemon_champions_assets";
 const cwd = process.cwd();
@@ -913,7 +914,8 @@ if (existsSync(learnableMovesDir)) {
   const learnsets = csvFilesRecursive(learnableMovesDir).map((file) => {
     const stem = basename(file, ".csv");
     const rows = parseCSV(readFileSync(file, "utf8"));
-    return { stem, moveNames: unique(rows.map((row) => readField(row, ["move_name", "move", "name"])).filter(Boolean)) };
+    // `rows` is kept whole for the preview pages, which print the learnset as a table.
+    return { stem, rows, moveNames: unique(rows.map((row) => readField(row, ["move_name", "move", "name"])).filter(Boolean)) };
   }).sort((a, b) => (a.stem < b.stem ? -1 : a.stem > b.stem ? 1 : 0));
   for (const learnset of learnsets) learnsetByKey.set(recordKey(learnset.stem), learnset);
   for (const learnset of learnsets) {
@@ -1023,8 +1025,16 @@ const spriteIndexes = {
   type: indexSpriteDir("types")
 };
 
-const pokemon = [...records.values()]
-  .filter((record) => record.battleDataCsvs.length)
+/** A species the game has announced (tools/new-pokemon.mjs) that the ladder has not
+ *  seen yet: metadata, no battle data. It is built exactly like every other record so
+ *  its pages read the same stats, sprites and learnsets, then split off below, because
+ *  everything that ranks, aggregates or mirrors usage must never see it. */
+function isAnnouncedPreview(record) {
+  return !record.battleDataCsvs.length && record.metadataRows.length > 0 && Boolean(announcementFor(record.name));
+}
+
+const allPokemonRecords = [...records.values()]
+  .filter((record) => record.battleDataCsvs.length || isAnnouncedPreview(record))
   .map((record) => {
     const recordNameKey = recordKey(record.name);
     // The species row this record is actually about.  A metadata CSV holds
@@ -1094,10 +1104,17 @@ const pokemon = [...records.values()]
         baseStatTotal: metadataStatValue(primary, "base_stat_total") ?? null,
         battleSummary: record.battleSummary,
         dailyBattleSummary: record.dailyBattleSummary
-      }
+      },
+      ...(isAnnouncedPreview(record) ? { announced: announcementFor(record.name) } : {})
     };
   })
   .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }));
+
+// Every ranking, aggregate, API file and meta trend reads `pokemon`, which is the
+// ladder's Pokemon and nothing else. The announced ones get their profile pages, the
+// redirects from their app spellings (/pokemon/mega-heatran/) and the /pokemon/ index.
+const pokemon = allPokemonRecords.filter((record) => !record.announced);
+const announcedPokemon = allPokemonRecords.filter((record) => record.announced);
 
 function escapeHtml(value) {
   return String(value ?? "")
@@ -1229,10 +1246,12 @@ function topSpeedTiers(limit = 50) {
 }
 
 function pageDescription(page) {
+  if (page.sourceRecord?.announced) return announcedDescription(page);
   return `${page.name} Pokemon Champions battle data with usage stats, common moves, held items, abilities, teammates, stat spreads, and learnable moves.`;
 }
 
 function pageKeywords(page) {
+  if (page.sourceRecord?.announced) return announcedKeywords(page);
   // The head terms people actually search are "<name> pokemon champions" and
   // the "<name> pokemon champions <facet>" variants, so those are spelled out
   // per facet rather than left to the generic site-wide terms.
@@ -1628,6 +1647,268 @@ function pokemonStaticContent(page) {
   </section>`;
 }
 
+/* ------------------------------------------------- announced (preview) pages */
+
+// A preview page is the profile page of a Pokemon the game has announced and the ladder
+// has not seen (tools/new-pokemon.mjs). It has no usage to show, so it shows what IS
+// known -- typing, Abilities, stats, Mega Evolution, learnable moves -- and says plainly
+// that the usage arrives with the ladder data. The first snapshot that carries the
+// species replaces it with the ordinary page at the same URL.
+
+/** The name people type: "Mega Heatran", where the page is filed as Heatran-Mega. */
+function spokenName(page) {
+  return page.form?.saved_name || page.sourceRecord?.summary?.primary?.saved_name || page.name;
+}
+
+/** "2 December 2026" from "2026-12-02". */
+function longDate(isoDay) {
+  const date = new Date(`${isoDay}T00:00:00Z`);
+  if (Number.isNaN(date.getTime())) return String(isoDay || "");
+  return date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+function announcedFormRow(page) {
+  return page.form || page.sourceRecord?.summary?.primary || {};
+}
+
+function isMegaRow(row) {
+  return /mega/i.test(row?.form_kind || "");
+}
+
+function announcedDescription(page) {
+  const { regulation, from } = page.sourceRecord.announced;
+  const types = (page.types || []).join("/");
+  const facts = ["base stats", "Abilities", ...(isMegaRow(announcedFormRow(page)) ? ["Mega Stone"] : []), "learnable moves"];
+  return `${spokenName(page)}${types ? ` (${types})` : ""} joins Pokemon Champions in Regulation ${regulation} on ${longDate(from)}. `
+    + `Here are its ${facts.slice(0, -1).join(", ")} and ${facts[facts.length - 1]}; ranked usage follows once the ladder data includes it.`;
+}
+
+function announcedKeywords(page) {
+  const { regulation } = page.sourceRecord.announced;
+  const spoken = spokenName(page);
+  const stone = ANNOUNCED_FORM_NOTES[announcedFormRow(page).saved_name]?.megaStone;
+  return unique([
+    spoken,
+    page.name,
+    `${spoken} Pokemon Champions`,
+    `${spoken} pokemon champions`,
+    `${spoken} pokemon champions stats`,
+    `${spoken} pokemon champions ability`,
+    `${spoken} pokemon champions moveset`,
+    `${spoken} pokemon champions moves`,
+    `${spoken} pokemon champions build`,
+    `${spoken} Regulation ${regulation}`,
+    `${spoken} base stats`,
+    `${spoken} ability`,
+    ...(stone ? [stone, `${stone} Pokemon Champions`] : []),
+    `Pokemon Champions new Pokemon`,
+    `Pokemon Champions Regulation ${regulation} new Pokemon`,
+    ...REGULATION_KEYWORDS,
+    ...(page.types || []).map((type) => `${type} Pokemon Champions`)
+  ]);
+}
+
+function announcedPageTitle(page) {
+  return `${spokenName(page)} Pokemon Champions Stats, Abilities and Moves - Regulation ${page.sourceRecord.announced.regulation}`;
+}
+
+function announcedPageJsonLd(page) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${page.url}#webpage`,
+        url: page.url,
+        name: announcedPageTitle(page),
+        description: page.description,
+        keywords: page.keywords,
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        breadcrumb: {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+            { "@type": "ListItem", position: 2, name: "Pokemon", item: `${siteUrl}/pokemon/` },
+            { "@type": "ListItem", position: 3, name: spokenName(page), item: page.url }
+          ]
+        }
+      }
+    ]
+  };
+}
+
+// Ability text comes from the same hand-kept file the profile pages' click-to-open
+// descriptions are built from, so the two can never say different things.
+const abilityEffectText = (() => {
+  try {
+    return JSON.parse(readFileSync(effectDescriptionsPath, "utf8")).abilities || {};
+  } catch {
+    return {};
+  }
+})();
+
+// A move page exists only for a move somebody on the ladder runs (seo-pages.mjs builds
+// them from these same usage rows), so a learnset row links only when that page will be
+// there. Built on first use, after `pokemon` is complete.
+let movesWithPages = null;
+function movePageExists(name) {
+  movesWithPages ||= new Set(pokemon.flatMap((record) => FORMATS_FOR_SUBPAGES
+    .flatMap((format) => categoryRows(summaryFor(record, format), "move").map(rowName))));
+  return movesWithPages.has(name);
+}
+
+/** The learnable_moves CSVs spell "never misses" as accuracy 101 and a move whose power
+ *  depends on something as power 1; neither is a number to show a player. */
+function displayMoveNumber(value, { kind }) {
+  const text = String(value ?? "").trim();
+  if (!text || text === "-") return "-";
+  if (kind === "accuracy" && Number(text) > 100) return "Never misses";
+  if (kind === "power" && text === "1") return "Varies";
+  return text;
+}
+
+const STAT_LINES = [
+  ["HP", "hp", 75],
+  ["Attack", "attack", 20],
+  ["Defense", "defense", 20],
+  ["Sp. Atk", "sp_attack", 20],
+  ["Sp. Def", "sp_defense", 20],
+  ["Speed", "speed", 20]
+];
+
+/**
+ * The Team Builder block on a preview page. NOT `companionCta`: that one links `tab=auto`, and
+ * Auto Build starts from what is winning on the ladder -- a species the ladder has not seen has
+ * no usage set to start from. `?build=` alone opens the builder with it on a new team (an empty
+ * set, measured 1 Dec 2026), which is what a reader can actually use on the day it arrives. The
+ * BASE species is passed on a Mega's page too: the builder holds the species and its stone.
+ */
+function announcedBuilderCta(page, spoken, notes) {
+  const species = page.sourceRecord?.battleName || page.sourceRecord?.name || page.name;
+  const stone = notes.megaStone ? ` Give it ${notes.megaStone} to Mega Evolve it.` : "";
+  return `<aside class="companion-cta" aria-label="Team Builder">
+      <div>
+        <p class="eyebrow">Free Team Builder</p>
+        <h2>Try ${escapeHtml(spoken)} in a team</h2>
+        <p>${escapeHtml(spoken)} is already in the Team Builder and the Damage Calculator.${escapeHtml(stone)} Pick its moves from the list below, build the other five around it, and score the six against the current meta.</p>
+      </div>
+      <div class="companion-cta-actions">
+        <a class="primary-button" href="/team-builder/?build=${encodeURIComponent(species)}">Open ${escapeHtml(species)} in the Team Builder</a>
+        <a class="ghost-button" href="/damage-calculator/">Open the Damage Calculator</a>
+      </div>
+    </aside>`;
+}
+
+function announcedStaticContent(page) {
+  const record = page.sourceRecord;
+  const { regulation, from } = record.announced;
+  const row = announcedFormRow(page);
+  const spoken = spokenName(page);
+  const notes = ANNOUNCED_FORM_NOTES[row.saved_name] || {};
+  const startDay = longDate(from);
+
+  // Champions prints every stat at level 50 with 31 IVs and no stat points, which is the
+  // base stat + 75 for HP and + 20 for the rest (scrape_data_pokemonzone.py). Both are
+  // shown, because "base stats" is what people search and level 50 is what the game shows.
+  const statRows = STAT_LINES.map(([label, key, offset]) => {
+    const level50 = metadataStatValue(row, key);
+    return [label, Number.isFinite(level50) ? level50 - offset : null, level50];
+  });
+  const complete = statRows.every(([, base, level50]) => Number.isFinite(base) && Number.isFinite(level50));
+  if (complete) {
+    statRows.push(["Total", statRows.reduce((sum, [, base]) => sum + base, 0), statRows.reduce((sum, [, , level50]) => sum + level50, 0)]);
+  }
+
+  const forms = (record.summary?.forms || []).filter((form) => form.slug);
+  const megaForms = forms.filter((form) => isMegaRow(form) && form.slug !== page.slug);
+  const baseForm = isMegaRow(row) ? forms.find((form) => !isMegaRow(form)) : null;
+
+  const facts = [
+    ["Types", (page.types || []).join(" / ") || "-"],
+    ["In Pokemon Champions from", `Regulation ${regulation} (${startDay})`]
+  ];
+  if (baseForm) facts.push(["Mega Evolves from", baseForm.saved_name]);
+  if (notes.megaStone) facts.push(["Mega Stone", notes.megaStone]);
+  for (const form of megaForms) {
+    const stone = ANNOUNCED_FORM_NOTES[form.saved_name]?.megaStone;
+    facts.push(["Mega Evolution", stone ? `${form.saved_name} (holding ${stone})` : form.saved_name]);
+  }
+
+  const abilities = String(row.abilities || "").split("|").map((name) => name.trim()).filter(Boolean);
+  const abilityRows = abilities.map((name) => [name, abilityEffectText[name] || "-"]);
+  if (!abilities.length && notes.pendingAbility) abilityRows.push(["New Ability (English name not announced yet)", notes.pendingAbility]);
+
+  const learnset = learnsetFor(row.saved_name || page.name)?.rows || [];
+  const moveRows = learnset
+    .map((move) => ({
+      name: readField(move, ["move_name", "move", "name"]),
+      type: readField(move, ["type"]),
+      category: readField(move, ["category"]),
+      power: displayMoveNumber(readField(move, ["power"]), { kind: "power" }),
+      accuracy: displayMoveNumber(readField(move, ["accuracy"]), { kind: "accuracy" }),
+      pp: readField(move, ["pp"]) || "-"
+    }))
+    .filter((move) => move.name);
+
+  const moveCell = (name) => movePageExists(name)
+    ? `<a href="/moves/${escapeHtml(slugify(name))}/">${escapeHtml(name)}</a>`
+    : escapeHtml(name);
+
+  const related = [];
+  const seen = new Set([page.slug]);
+  const relate = (slug, label, spriteNames) => {
+    if (!slug || seen.has(slug)) return;
+    seen.add(slug);
+    related.push(`<li><span class="static-name-cell">${spriteImg(lookupSprite("mini", ...spriteNames), { className: "static-mini-sprite" })}<a href="/pokemon/${escapeHtml(slug)}/">${escapeHtml(label)}</a></span></li>`);
+  };
+  for (const form of forms) relate(form.slug, form.saved_name, [form.saved_name, form.showdown_name]);
+  for (const other of announcedPokemon) {
+    if (other.announced?.regulation !== regulation) continue;
+    for (const form of other.summary?.forms || []) relate(form.slug, form.saved_name, [form.saved_name, form.showdown_name]);
+  }
+
+  return `<section class="section-shell static-seo-content" aria-label="${escapeHtml(spoken)} in Pokemon Champions">
+    <div class="content-area static-seo-panel">
+      <p class="eyebrow">New in Regulation ${escapeHtml(regulation)}</p>
+      <h1>${escapeHtml(spoken)} in Pokemon Champions</h1>
+      <p>${escapeHtml(page.description)}</p>
+      <div class="static-hero">
+        ${spriteImg(pokemonSprite(page, "full"), { alt: spoken, className: "static-hero-sprite", eager: true })}
+        <div>
+          <p class="static-hero-types">${typeChips(page.types || [])}</p>
+          ${simpleTable(["Field", "Value"], facts.map(([label, value]) => `<tr><td>${escapeHtml(label)}</td><td>${escapeHtml(value)}</td></tr>`))}
+        </div>
+      </div>
+      ${notes.note ? `<p>${escapeHtml(notes.note)}</p>` : ""}
+      <p class="static-seo-note">${escapeHtml(spoken)} has no ranked usage yet: Regulation ${escapeHtml(regulation)} starts on ${escapeHtml(startDay)}. Its most used moves, held items, teammates and stat spreads appear on this page after the first ladder snapshot that includes it.</p>
+      <h2>${escapeHtml(spoken)} stats</h2>
+      ${complete
+        ? simpleTable(["Stat", "Base", "Level 50"], statRows.map(([label, base, level50]) => `<tr><td>${escapeHtml(label)}</td><td>${escapeHtml(base)}</td><td>${escapeHtml(level50)}</td></tr>`))
+        : "<p>Stats have not been published yet.</p>"}
+      <p>Level 50 is how Pokemon Champions shows every Pokemon: 31 IVs, no stat points and a neutral nature.</p>
+      <h2>${escapeHtml(spoken)} Abilities</h2>
+      ${abilityRows.length
+        ? simpleTable(["Ability", "Effect"], abilityRows.map(([name, text]) => `<tr><td>${escapeHtml(name)}</td><td>${escapeHtml(text)}</td></tr>`))
+        : "<p>Its Abilities have not been announced yet.</p>"}
+      <h2>${escapeHtml(spoken)} learnable moves</h2>
+      ${moveRows.length
+        ? `<p>${escapeHtml(spoken)} can learn ${moveRows.length} moves. The list follows its most recent move pool, limited to moves already in Pokemon Champions, until the update publishes its own.</p>`
+          + simpleTable(["Move", "Type", "Category", "Power", "Accuracy", "PP"], moveRows.map((move) =>
+            `<tr><td>${moveCell(move.name)}</td><td>${typeChips([move.type])}</td><td>${escapeHtml(move.category || "-")}</td><td>${escapeHtml(move.power)}</td><td>${escapeHtml(move.accuracy)}</td><td>${escapeHtml(move.pp)}</td></tr>`))
+        : "<p>Its learnable moves have not been published yet.</p>"}
+      ${announcedBuilderCta(page, spoken, notes)}
+      ${related.length ? `<h2>Also new in Regulation ${escapeHtml(regulation)}</h2><ul class="static-sprite-list">${related.join("")}</ul>` : ""}
+      <h2>More Pokemon Champions data</h2>
+      <ul class="static-link-list">
+        <li><a href="/pokemon/">All Pokemon in Pokemon Champions</a></li>
+        <li><a href="/pokemon-champions-speed-tiers/">Pokemon Champions speed tiers</a></li>
+        <li><a href="/rankings/most-used/">Most used Pokemon Champions Pokemon</a></li>
+        <li><a href="/meta/doubles/">Pokemon Champions Doubles meta</a></li>
+      </ul>
+    </div>
+  </section>`;
+}
+
 /**
  * BRING THE HAND-WRITTEN PAGES' FOOTER FORWARD TO THE CURRENT REGULATION.
  *
@@ -1739,13 +2020,14 @@ function basePageHtml({ title, description, keywords, canonicalUrl, jsonLd, stat
 }
 
 function pokemonPageHtml(page) {
+  const announced = Boolean(page.sourceRecord?.announced);
   return basePageHtml({
-    title: `${page.name} - ${siteName}`,
+    title: announced ? announcedPageTitle(page) : `${page.name} - ${siteName}`,
     description: page.description,
     keywords: page.keywords.join(", "),
     canonicalUrl: page.url,
-    jsonLd: pokemonPageJsonLd(page),
-    staticContent: pokemonStaticContent(page),
+    jsonLd: announced ? announcedPageJsonLd(page) : pokemonPageJsonLd(page),
+    staticContent: announced ? announcedStaticContent(page) : pokemonStaticContent(page),
     pokemonSlug: page.slug
   });
 }
@@ -2118,11 +2400,14 @@ function legacyPokemonRedirects(pokemonRecords) {
   return rules;
 }
 
-const skippedMetadataOnly = [...records.values()].filter((record) => !record.battleDataCsvs.length).map((record) => record.name);
+const skippedMetadataOnly = [...records.values()].filter((record) => !record.battleDataCsvs.length && !isAnnouncedPreview(record)).map((record) => record.name);
 
 const generatedAt = new Date().toISOString();
 const dataVersion = generatedAt.replace(/\D/g, "");
-const pokemonPages = buildPokemonPages(pokemon);
+// Ladder Pokemon first: the first page for a slug wins, and an announced species must
+// never take a slug from one that has real usage.
+const pokemonPages = buildPokemonPages([...pokemon, ...announcedPokemon]);
+const announcedPages = pokemonPages.filter((page) => page.sourceRecord?.announced);
 const topicPages = buildTopicPages();
 
 mkdirSync(join(cwd, "data"), { recursive: true });
@@ -2164,8 +2449,9 @@ const seo = writeSeoPages({
   assetRoot,
   generatedAt,
   pokemon,
+  announcedPages,
   parseCSV,
-  legacyRedirects: () => legacyPokemonRedirects(pokemon),
+  legacyRedirects: () => legacyPokemonRedirects([...pokemon, ...announcedPokemon]),
   helpers: {
     escapeHtml,
     slugify,
@@ -2210,4 +2496,5 @@ console.log(`_redirects: ${seo.counts.legacyRedirects} old-name and ${seo.counts
 console.log(`Builder meta covers ${builderMetaCount} ranked Pokemon across both formats.`);
 console.log(`data/builder/pokemon-sets.json holds ${pokemonSetCount} tournament set(s).`);
 console.log(`data/descriptions.json holds effect text for ${effectDescriptionCounts.items} held item(s) and ${effectDescriptionCounts.abilities} Abilit(y/ies).`);
+if (announcedPages.length) console.log(`${announcedPages.length} preview page(s) for announced Pokemon the ladder has not seen yet: ${announcedPages.map((page) => page.slug).join(", ")}`);
 if (skippedMetadataOnly.length) console.warn(`Skipped ${skippedMetadataOnly.length} metadata-only name(s): ${skippedMetadataOnly.join(", ")}`);

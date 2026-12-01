@@ -104,7 +104,14 @@ else {
   // `speedAnswersRule: 0`: the app recorded this before V565, when Opposing Speed Control counted
   // priority per distinct move and wrote no priority summary line. The rule's own suite is
   // tests/run-speed-answers.mjs, which asserts this flag is still here.
-  const evaluator = new TeamEvaluator(null, engine, "Doubles", testCase.settings, { pairedSpreads: testCase.record?.rules?.paired_spreads ?? null, scoreRules: testCase.record?.rules?.score_composition ?? null, checkRules: testCase.record?.rules?.team_checks ?? null, selfCost: testCase.record?.rules?.self_cost ?? null, speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0 });
+  // `threatItemFloorRule` from the `threat_item_floor` stamp, off without one: these settings carry
+  // no `threat_usage_floor`, so the 5% default applies, and the recording predates V568
+  // (builder/threat-item-floor.js). tests/run-threat-item-floor.mjs asserts this flag is here.
+  // V571 and V570 likewise, from the `ko_odds_items` and `shared_weakness_once` stamps, off when
+  // unstamped: a recording made before them priced a Focus Sash, Sturdy, Sitrus or Leftovers
+  // holder as if it held nothing, and charged a shared weakness from both sides. Their own suites,
+  // tests/run-ko-odds-items.mjs and tests/run-shared-weakness-once.mjs, assert these flags are here.
+  const evaluator = new TeamEvaluator(null, engine, "Doubles", testCase.settings, { pairedSpreads: testCase.record?.rules?.paired_spreads ?? null, scoreRules: testCase.record?.rules?.score_composition ?? null, checkRules: testCase.record?.rules?.team_checks ?? null, selfCost: testCase.record?.rules?.self_cost ?? null, speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0, threatItemFloorRule: testCase?.record?.rules?.threat_item_floor ?? testCase?.rules?.threat_item_floor ?? 0, koOddsItemsRule: testCase?.record?.rules?.ko_odds_items ?? testCase?.rules?.ko_odds_items ?? 0, sharedWeaknessOnceRule: testCase?.record?.rules?.shared_weakness_once ?? testCase?.rules?.shared_weakness_once ?? 0 });
   evaluator.setMetaRecords([...records.values()]);
   const evaluation = new TeamEvaluation(evaluator);
   evaluation.knownTeams = knownTeams;

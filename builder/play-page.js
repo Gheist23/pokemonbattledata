@@ -1470,6 +1470,9 @@ function renderMon(mon, side, position) {
   if (mon.status) chips.push(mon.status);
   // Its own chip, because a confusion is not a major status and can sit beside one.
   if ((mon.confused || 0) > 0) chips.push("Confused");
+  // V573: inside Dondozo's mouth (Commander). It cannot be hit and does not act, and the slot
+  // offers nothing to choose -- this chip is the one place that says why.
+  if (mon.commanding) chips.push("In Dondozo's mouth");
   // Sp. Def was the one stage the tile never showed, although the row has carried it since
   // TOURNAMENT_EFFECTS and `monView` passes it on: an Acid Spray or a Calm Mind moved a stat
   // and the screen said nothing. The detail panel has listed all five all along (`stages`

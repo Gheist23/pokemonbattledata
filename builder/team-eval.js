@@ -11,6 +11,8 @@ import { PAIRED_SPREADS, pairedOption, pointsForNature } from "./nature-spreads.
 import { SELF_COST, selfCostOption, selfKo } from "./self-cost.js";
 import { TEAM_CHECK_RULES, teamCheckRulesOption } from "./team-checks.js";
 import { holdsLastResort, lastResortOn, pricedMoves } from "./last-resort.js";
+import { floorThreatVariants } from "./threat-item-floor.js";
+import { COUNTS as KO_ODDS_COUNTS, LABEL_KEY as KO_ODDS_LABEL_KEY, chanceCurve, defences, flagLeftovers, itemLabel, koOddsItemsOn } from "./ko-odds-items.js";
 
 // --- settings (TEAM_ANALYSIS_DEFAULT_SETTINGS_V35 after every override) ---------
 
@@ -266,10 +268,19 @@ export function chanceForHits(result, hits, accuracy = 1) {
  */
 const KO_CERTAIN = 0.999;
 export function koLineFromRolls(result) {
+  return koLineFromChance((hits) => chanceForHits(result, hits, 1));
+}
+
+/**
+ * The same line from any `chance(hits)`: V523's `label_from_rolls`, which the app hands its odds
+ * as a function. V571 (builder/ko-odds-items.js) asks it for the line its item-aware odds give,
+ * so the two lines come from one sentence-builder and cannot drift apart.
+ */
+export function koLineFromChance(chanceOf) {
   let first = null;
   let certain = null;
   for (const hits of [1, 2, 3, 4]) {
-    const chance = chanceForHits(result, hits, 1);
+    const chance = chanceOf(hits);
     if (!(chance > 0)) continue;
     if (chance >= KO_CERTAIN) { certain = hits; break; }
     if (!first) first = [hits, chance];
@@ -404,7 +415,8 @@ export class TeamEvaluator {
    *   All four are on in production; a run recorded before one of them replays with it off.
    */
   constructor(data, engine, format, settings, { pairedSpreads = PAIRED_SPREADS, scoreRules = SCORE_RULES, checkRules = TEAM_CHECK_RULES, selfCost = SELF_COST, koLabel = KO_LABEL_ON, chargeKo = CHARGE_KO_ON, speedAbilityRule = undefined, duplicateMegaRule = undefined, statProfileRule = undefined, fieldDependencyRule = undefined, speedPlanRule = undefined,
-    speedAnswersRule = undefined, lastResortRule = undefined, fieldSetterRule = undefined, megaExclusivityRule = undefined, itemClauseRankingRule = undefined } = {}) {
+    speedAnswersRule = undefined, lastResortRule = undefined, fieldSetterRule = undefined, megaExclusivityRule = undefined, itemClauseRankingRule = undefined,
+    threatItemFloorRule = undefined, koOddsItemsRule = undefined, sharedWeaknessOnceRule = undefined } = {}) {
     this.pairedSpreads = pairedOption(pairedSpreads);
     this.scoreRules = scoreRulesOption(scoreRules);
     // V514 Team Building Checks. TeamChecks reads it off the evaluator, so nothing
@@ -440,6 +452,23 @@ export class TeamEvaluator {
     this.megaExclusivityRule = megaExclusivityRule;
     // V560: Suggestions rows are scored on the item Use would really give them.
     this.itemClauseRankingRule = itemClauseRankingRule;
+    // V568: a threat is not priced on an item or move the usage floor already ruled out
+    // (builder/threat-item-floor.js). Read by `threatVariants`, which Suggestions and Optimize's
+    // board call too. A recording made before it carries no `threat_item_floor` stamp, so the
+    // replay suites pass 0; absent means production (on).
+    this.threatItemFloorRule = threatItemFloorRule;
+    // V571: a defender's Focus Sash, Sturdy, Sitrus Berry and Leftovers count in the KO odds
+    // (builder/ko-odds-items.js). Read by `koChance`, `calculate` and the KO label, which every
+    // threat row, Suggestions and the old Optimize core price through; the Speed score keeps the
+    // base odds (`rawOdds`). A recording made before it carries no `ko_odds_items` stamp, so the
+    // replay suites pass 0; absent means production (on).
+    this.koOddsItemsRule = koOddsItemsRule;
+    // How many `rawOdds` scopes are open. The worker is single-threaded, so the evaluator holds it.
+    this._rawOddsDepth = 0;
+    // V570: a weakness two partners share is charged once (builder/shared-weakness-once.js). Read
+    // off the evaluator by TeamSynergy. A recording made before it carries no
+    // `shared_weakness_once` stamp, so the replay suites pass 0; absent means production (on).
+    this.sharedWeaknessOnceRule = sharedWeaknessOnceRule;
     // V549: whether a Mega already on the team is kept out of its own candidate list. See
     // `TeamSuggestions.candidates`. Absent means production (on); a recorded replay sends 0.
     this.duplicateMegaRule = duplicateMegaRule;
@@ -569,7 +598,117 @@ export class TeamEvaluator {
     // and they come through untouched, so no score anywhere moves.
     if (!this.koLabel || !summary || summary.label === "No damage") return summary;
     const line = koLineFromRolls(result);
-    return line ? { ...summary, label: line } : summary;
+    // V571, outermost as in the app: V523's line reads the BASE odds (the app's V523 took
+    // `_v175_chance_for_hits` before V571 wrapped it), so where a defender's item or Ability
+    // changes the line it is rebuilt from the item-aware odds and says which.
+    return this.itemAwareLabel(result, line ? { ...summary, label: line } : summary);
+  }
+
+  // --- V571: the defender's Focus Sash, Sturdy, Sitrus Berry and Leftovers (ko-odds-items.js) ---
+
+  /**
+   * `_v175_chance_for_hits` as the app now calls it, wrapped by V571 at its live binding. With the
+   * rule off, inside the Speed score's `rawOdds` scope, or with none of the four in play, this is
+   * the base's answer to the bit; otherwise the chance is walked hit by hit over the HP left.
+   */
+  koChance(result, hits, accuracy = 1) {
+    if (!koOddsItemsOn(this) || !result || typeof result !== "object") return chanceForHits(result, hits, accuracy);
+    if (this._rawOddsDepth > 0) {
+      KO_ODDS_COUNTS.raw_scope += 1;
+      return chanceForHits(result, hits, accuracy);
+    }
+    let found;
+    try {
+      found = defences(result);
+    } catch {
+      found = {};
+    }
+    if (!Object.keys(found).length) {
+      KO_ODDS_COUNTS.base += 1;
+      return chanceForHits(result, hits, accuracy);
+    }
+    try {
+      KO_ODDS_COUNTS.item_aware += 1;
+      return this.itemChance(result, hits, accuracy, found);
+    } catch {
+      return chanceForHits(result, hits, accuracy);
+    }
+  }
+
+  /**
+   * The item-aware chance, from one walk per result. Entry h-1 of `chanceCurve` IS the per-hit
+   * answer, bit for bit (its own contract; tests/run-ko-odds-items.mjs asserts it with `===`), so
+   * the tier walk's 1-4 hits and the full walk's 1-10 read one curve instead of re-walking the
+   * HP for every hit count. Keyed on the result object, so a curve lives exactly as long as the
+   * result it was read off.
+   */
+  itemChance(result, hits, accuracy, found) {
+    const n = Math.max(1, Math.trunc(Number(hits || 1)));
+    const key = `${accuracy}|${found.endure || ""}|${found.sitrus || 0}|${found.leftovers || 0}|${found.max_hp}`;
+    this._oddsCurves ||= new WeakMap();
+    let byKey = this._oddsCurves.get(result);
+    if (!byKey) this._oddsCurves.set(result, (byKey = new Map()));
+    let curve = byKey.get(key);
+    if (!curve || curve.length < n) {
+      curve = chanceCurve(result, n <= 4 ? 4 : Math.max(n, 10), accuracy, rollsForHit, found);
+      byKey.set(key, curve);
+    }
+    return curve.length >= n ? curve[n - 1] : 0;
+  }
+
+  /** Whether the odds are item-aware right now: the rule is on and no `rawOdds` scope is open. */
+  itemOddsActive() {
+    return koOddsItemsOn(this) && !(this._rawOddsDepth > 0);
+  }
+
+  /**
+   * Run `fn` on the base's odds: the app's `raw_odds()`. The Speed score runs inside it
+   * (`TeamSpeed.control`), because its setter knock-outs (v42, V565) ask what removing a setter
+   * means, and V565 counts two OHKO-capable members as a removal -- which, with a Sash, is right:
+   * the first hit breaks it. A depth counter, so a nested scope cannot lapse early.
+   */
+  rawOdds(fn) {
+    this._rawOddsDepth = (this._rawOddsDepth || 0) + 1;
+    try {
+      return fn();
+    } finally {
+      this._rawOddsDepth = Math.max(0, (this._rawOddsDepth || 1) - 1);
+    }
+  }
+
+  /**
+   * What a cache key adds to say its result was computed with the item-aware odds. Empty on the
+   * base's odds -- inside `rawOdds` or switched off -- so those keys are exactly what they were.
+   * The threat list fills `attackCache` before the Speed score runs; in the app, the Speed score
+   * read item-aware results back from such a cache inside its own scope, 3.8 points, until the
+   * keys said which odds they held.
+   */
+  oddsTag() {
+    return this.itemOddsActive() ? "|v571" : "";
+  }
+
+  /**
+   * The app's V571 `ko_summary` wrapper: the row's line rebuilt from these odds with V523's own
+   * sentence-builder, naming what changed it ("Focus Sash prevents the OHKO · Guaranteed 2HKO").
+   * Only `label` moves, and only where one of the four changed the line.
+   */
+  itemAwareLabel(result, summary) {
+    if (!this.itemOddsActive() || !summary || typeof summary !== "object" || !result || typeof result !== "object") return summary;
+    const label = String(summary.label || "");
+    if (!label || label === "No damage") return summary;
+    let text;
+    let reasons;
+    try {
+      const found = defences(result);
+      if (!Object.keys(found).length) return summary;
+      [text, reasons] = itemLabel(result, found, rollsForHit, koLineFromChance, { maxHits: 4, current: label });
+    } catch {
+      return summary;
+    }
+    // Nothing of the four changed the line: V523's own words stand, to the letter.
+    if (!reasons.length || !text || text === label) return summary;
+    KO_ODDS_COUNTS.labels += 1;
+    return { ...summary, label: text, [KO_ODDS_LABEL_KEY]: reasons };
   }
 
   koSummaryTiers(result) {
@@ -580,16 +719,16 @@ export class TeamEvaluator {
     const acc = Math.max(0, Math.min(1, accRaw === undefined || accRaw === null ? 1 : Number(accRaw)));
     let lastPositive = null;
     for (const hits of [1, 2, 3]) {
-      const chance = chanceForHits(result, hits, acc);
+      const chance = this.koChance(result, hits, acc);
       if (chance > 0) lastPositive = [hits, chance];
       if (chance >= 0.5) return { score: koPoints(hits, chance), hits, chance, label: koLabelForHits(hits, chance) };
     }
     if (lastPositive) {
       const nextHits = Math.min(4, lastPositive[0] + 1);
-      const nextChance = chanceForHits(result, nextHits, acc);
+      const nextChance = this.koChance(result, nextHits, acc);
       if (nextHits <= 3 && nextChance >= 0.5) return { score: koPoints(nextHits, nextChance), hits: nextHits, chance: nextChance, label: koLabelForHits(nextHits, nextChance) };
     }
-    const chance4 = chanceForHits(result, 4, acc);
+    const chance4 = this.koChance(result, 4, acc);
     return { score: 8 * Math.max(0.25, chance4), hits: 4, chance: chance4, label: "4HKO+" };
   }
 
@@ -606,7 +745,7 @@ export class TeamEvaluator {
       let chosen = null;
       let lastPositive = null;
       for (let hits = 1; hits <= Math.max(1, maxHits); hits += 1) {
-        const chance = chanceForHits(result, hits, acc);
+        const chance = this.koChance(result, hits, acc);
         if (chance > 0) lastPositive = [hits, chance];
         if (chance >= 0.5) {
           chosen = [hits, chance];
@@ -728,7 +867,9 @@ export class TeamEvaluator {
   }
 
   calculate(attacker, defender, ctx) {
-    return this.engine.calculate(makeMon(attacker), makeMon(defender), { ...ctx, attacker_state: { ...ctx.attacker_state }, defender_state: { ...ctx.defender_state } });
+    const result = this.engine.calculate(makeMon(attacker), makeMon(defender), { ...ctx, attacker_state: { ...ctx.attacker_state }, defender_state: { ...ctx.defender_state } });
+    // V571: the Leftovers flag the engine does not set, the way it sets Sitrus (ko-odds-items.js).
+    return koOddsItemsOn(this) ? flagLeftovers(result, defender, this.engine) : result;
   }
 
   // --- best attack (twelve layers) ------------------------------------------------------
@@ -1256,7 +1397,9 @@ export class TeamEvaluator {
       }
     }
     if (this.perMoveAttacks) return this.bestAttackPerMove(attacker, defender, moves);
-    const cacheKey = `${monSignature(attacker)}>${monSignature(defender)}>${(moves || attacker.moves || []).join(",")}`;
+    // `oddsTag()` (V571): a result priced on the item-aware odds is never served to the Speed
+    // score's `rawOdds` scope, nor the other way round. Empty with the rule off, so the key is as it was.
+    const cacheKey = `${monSignature(attacker)}>${monSignature(defender)}>${(moves || attacker.moves || []).join(",")}${this.oddsTag()}`;
     const cached = this.attackCache.get(cacheKey);
     if (cached) return structuredClone(cached);
     const result = this.bestV447(attacker, defender, moves);
@@ -1821,8 +1964,18 @@ export class TeamEvaluator {
     return `${nature} · ${pts}${pct ? ` · ${pct}` : ""}`;
   }
 
-  /** _v40_threat_variants_with_two_spreads */
+  /**
+   * _v40_threat_variants_with_two_spreads as the app now calls it: wrapped, outermost, by V568.
+   * `paddedThreatVariants` builds the variants and pads their items and moves back up from
+   * unfloored usage; `floorThreatVariants` then drops what the usage floor had already ruled out
+   * (builder/threat-item-floor.js). Every threat-pricing path calls this one.
+   */
   threatVariants(base, topItems, threatMoves) {
+    return floorThreatVariants(this, base, topItems, threatMoves, this.paddedThreatVariants(base, topItems, threatMoves));
+  }
+
+  /** _v40_threat_variants_with_two_spreads: the builder itself, before V568 holds it to the floor. */
+  paddedThreatVariants(base, topItems, threatMoves) {
     const li = this.settings.calc_item_limit;
     const lm = this.settings.calc_move_limit;
     const variants = this.variantsForMon(base, (topItems || []).slice(0, li), (threatMoves || []).slice(0, lm), li, lm);

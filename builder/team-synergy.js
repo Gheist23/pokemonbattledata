@@ -16,6 +16,7 @@
 import { compact, pyFixed } from "./engine.js";
 import { fieldDependencyOn, fieldMember, teamAdjustment } from "./field-dependency.js";
 import { megaExclusivityOn, megaMember, teamAdjustment as megaTeamAdjustment } from "./mega-exclusivity.js";
+import { chargeOnce, sharedWeaknessOnceOn } from "./shared-weakness-once.js";
 
 const TYPES = ["Normal", "Fire", "Water", "Electric", "Grass", "Ice", "Fighting", "Poison", "Ground", "Flying", "Psychic", "Bug", "Rock", "Ghost", "Dragon", "Dark", "Steel", "Fairy"];
 
@@ -504,6 +505,10 @@ export class TeamSynergy {
 
     let rows = stableSorted(interactions, byImpactThenTitle);
     let bad = stableSorted(conflicts, byImpactThenTitle);
+    // V570 (builder/shared-weakness-once.js): the pivot walk above charged a weakness the two share
+    // once from each side, under two titles. Kept once, here on V252's sorted list -- where the
+    // app's rule sits, before V402 and V465 -- and V465 counts and scores the list it is handed.
+    if (sharedWeaknessOnceOn(this.ev)) [bad] = chargeOnce(bad, a.name, b.name);
 
     // V402: a setter paired with the Ability that needs its field is worth 18.
     for (const [setter, beneficiary] of [[a, b], [b, a]]) {

@@ -346,6 +346,36 @@ export function roomPlanOption(value) {
   return true;
 }
 
+/**
+ * V572: the Pokemon Champions balance patch of 2 December 2026, which applies in every
+ * regulation. Five moves changed accuracy -- Rock Slide 90 -> 95, Screech and Metal Sound
+ * 85 -> 100, Steel Wing and Frost Breath 90 -> 100 -- and app-data.json carries the NEW values,
+ * exported from the Companion's patched data. A KO chance is accuracy times the damage roll,
+ * and every recording made before the patch pins the old numbers, so a recording without the
+ * `balance_patch` stamp replays with `PRE_BALANCE_PATCH_V572` restored. The patch's other
+ * parts need no switch here: Rock Slide's flinch chance lives in move-effects.json, which no
+ * recording reads, and the new learnset moves only add options.
+ */
+export const BALANCE_PATCH_ON = true;
+
+/** What the five moves were before the patch: `acc` is the attack accuracy the damage engine
+ *  reads, `accuracy` the one `move_meta` hands status moves and the turn engine. */
+export const PRE_BALANCE_PATCH_V572 = Object.freeze({
+  "Rock Slide": Object.freeze({ acc: 90, accuracy: 90 }),
+  Screech: Object.freeze({ acc: 85, accuracy: 85 }),
+  "Metal Sound": Object.freeze({ acc: 85, accuracy: 85 }),
+  "Steel Wing": Object.freeze({ acc: 90, accuracy: 90 }),
+  "Frost Breath": Object.freeze({ acc: 90, accuracy: 90 })
+});
+
+/** The `balancePatch` option as a flag, the way `moveFlagsOption` reads its own. */
+export function balancePatchOption(value) {
+  if (value === null || value === undefined || value === false) return false;
+  const text = String(value).trim().toLowerCase();
+  if (!text || text === "0" || text === "off" || text === "false" || text === "no" || text === "none") return false;
+  return true;
+}
+
 /** The `movePriority` option as a flag, the way `moveFlagsOption` reads its own. */
 export function movePriorityOption(value) {
   if (value === null || value === undefined || value === false) return false;
@@ -851,7 +881,11 @@ export class DamageEngine {
                         gravityPower = GRAVITY_POWER_ON,
                         auraGuard = AURA_GUARD_ON,
                         guardDog = GUARD_DOG_ON,
-                        fairyAura = FAIRY_AURA_ON } = {}) {
+                        fairyAura = FAIRY_AURA_ON,
+                        balancePatch = BALANCE_PATCH_ON } = {}) {
+    // V572: off only for a recording made before the 2 Dec 2026 balance patch (see
+    // `balancePatchOption`), which then replays with the five old accuracies.
+    this.balancePatch = balancePatchOption(balancePatch);
     // Off only for a recording made before the rule (see `terrainSeedOption`).
     this.terrainSeeds = terrainSeedOption(terrainSeeds);
     // Likewise: off only for a recording made before Steel Roller learned it
@@ -1095,7 +1129,13 @@ export class DamageEngine {
   }
 
   moveRecord(moveName) {
-    return this.moves[this.canonicalMoveName(moveName)] || null;
+    const name = this.canonicalMoveName(moveName);
+    const record = this.moves[name] || null;
+    if (!record || this.balancePatch) return record;
+    // V572 off: a pre-patch recording's own accuracies. Built per call, only on this path,
+    // because a runner flips the switch between vectors and a memo would outlive the flip.
+    const before = PRE_BALANCE_PATCH_V572[name];
+    return before ? { ...record, ...before } : record;
   }
 
   /**
@@ -1160,6 +1200,8 @@ export class DamageEngine {
   moveMeta(ctx) {
     const name = this.canonicalMoveName(ctx.move_name);
     const meta = { ...this.moveMetaBase(name) };
+    // V572 off: the copy, never the memoised base, takes the pre-patch accuracy.
+    if (!this.balancePatch && PRE_BALANCE_PATCH_V572[name]) meta.accuracy = PRE_BALANCE_PATCH_V572[name].accuracy;
     const flags = this.flagsWithTheArchive(name, meta.flags);
     if (flags !== meta.flags) meta.flags = flags;
     const priority = this.priorityWithTheArchive(name, meta.priority);

@@ -378,8 +378,10 @@ for (const format of ["Doubles", "Singles"]) {
 
   // The registry itself: what it carries is what the mechanics read.
   const fx = (name) => test.effectsOf(name);
+  // 20 since the 2 Dec 2026 balance patch (V572); it was 30. The registry is the only place the
+  // turn engine reads it from, which is what this check is about.
   check("a flinch chance is read from the registry",
-    (fx("Rock Slide") || []).some((e) => e.op === "flinch" && e.chance === 30),
+    (fx("Rock Slide") || []).some((e) => e.op === "flinch" && e.chance === 20),
     JSON.stringify(fx("Rock Slide")));
   check("so is a burn chance", (fx("Scald") || []).some((e) => e.op === "status" && e.chance === 30));
   check("so is a stat drop", (fx("Crunch") || []).some((e) => e.op === "stage" && e.chance === 20));

@@ -165,7 +165,9 @@ eq("the cap is two dead stones", WASTE_CAP, 2 * DEAD_STONE_GRADE);
   }
   notes.push(`Mega forms: ${megas.length}, measurable pairs: ${ups.length}, `
     + `upgrades: ${[...new Set(ups)].sort((a, b) => a - b).join("/")}`);
-  ok("there are 81 Mega forms", megas.length === 81, String(megas.length));
+  // 83 since Regulation M-D (2 Dec 2026): Mega Heatran and Mega Tatsugiri. Both are +100 like
+  // every other, which the check below still holds them to.
+  ok("there are 83 Mega forms", megas.length === 83, String(megas.length));
   ok("every measurable one is +100 base-stat points",
     ups.length >= 70 && ups.every((v) => v === MEGA_STAT_UPGRADE),
     `${ups.length} pairs, distinct ${[...new Set(ups)].join("/")}`);

@@ -25,7 +25,11 @@ const HINTS = {
   use_speed_tiers: "Uses priority and effective Speed to decide who acts first. Example: a faster OHKO can prevent the slower Pokémon from moving.",
   weather: "Runs every matchup in the selected weather. Example: Rain boosts Water moves and activates Swift Swim.",
   terrain: "Runs every matchup in the selected terrain. Example: Electric Terrain boosts grounded Electric attacks.",
-  trick_room: "Reverses normal Speed order while enabled. Example: a slower Torkoal can move before a faster attacker.",
+  // V569: what the setting really does. The threat race (`firstResult`, V494) and the condition
+  // banners force it off, so no threat score reads it; Optimize uses it in every Speed context
+  // (optimize-objective.js); `moveOrder` -- the outsped penalty that picks a threat's best answer,
+  // and Suggestions' real-answer check -- still reads it.
+  trick_room: "Assumes a Trick Room is already up. Optimize uses it in every Speed comparison, and the Threats list and Suggestions use it to judge who answers a threat. Threat scores do not: Trick Room costs a turn to set, so who moves first in them is decided without it.",
   tailwind: "Doubles effective Speed for the selected side. Example: My Team Tailwind can let Garchomp move first.",
   reflect: "Reduces physical damage for the selected side. Example: Reflect can turn an OHKO into a 2HKO.",
   light_screen: "Reduces special damage for the selected side. Example: Light Screen can turn an OHKO into a 2HKO.",

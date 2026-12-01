@@ -236,8 +236,20 @@ if (quick) {
   ];
 
   const scan = (rule) => {
+    // `threatItemFloorRule: 0`: this section re-measures the fourteen rows the owner was shown on
+    // 25 Nov 2026, and it NAMES them, so it replays the threat pricing they were measured with --
+    // the way the recorded suites replay a rule they predate. V568 (builder/threat-item-floor.js,
+    // 1 Dec) stops pricing threats on sub-floor items, and that changes this list itself: Pelipper
+    // leaves it, Zoroark-Hisui joins, and Squawkabilly's Life Orb row scores what its Choice Scarf
+    // row did -- five checks below, none of them about V560. tests/run-threat-item-floor.mjs
+    // exercises V568.
+    // `koOddsItemsRule: 0` and `sharedWeaknessOnceRule: 0` for the same reason: V571 (a Focus Sash,
+    // Sturdy, Sitrus or Leftovers holder's KO odds) and V570 (a shared weakness charged once) came
+    // after that list and move it -- with them on, 10 of the 14 rows sit on a teammate's item
+    // instead of 7, and Decidueye no longer rises. tests/run-ko-odds-items.mjs and
+    // tests/run-shared-weakness-once.mjs exercise them, and assert this flag is here.
     const ev = new TeamEvaluator(null, new DamageEngine(appData), "Doubles",
-      normalizeSettings({ ...DEFAULT_SETTINGS }, ranked), { itemClauseRankingRule: rule });
+      normalizeSettings({ ...DEFAULT_SETTINGS }, ranked), { itemClauseRankingRule: rule, threatItemFloorRule: 0, koOddsItemsRule: 0, sharedWeaknessOnceRule: 0 });
     ev.setMetaRecords(meta.pokemon || []);
     const mk = () => { const e = new TeamEvaluation(ev); e.knownTeams = known; return e; };
     const payload = mk().evaluate(Array.from({ length: 6 }, (_, i) => makeSet(SAND[i])), { checkSelection: null });

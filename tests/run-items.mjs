@@ -236,6 +236,11 @@ function owed(item, move) {
   const { s, state, me, foe } = stand(DRAINER(""), TANK());
   const slot = me.u.moves.findIndex((m) => m && m.name === "Giga Drain");
   const hit = s.t.hitOn(me, foe, slot, state.board, false);
+  // THE KNOCKOUT IS MADE, NOT ASSUMED. Until 1 Dec 2026 the TANK, Dondozo, was not in
+  // app-data.json at all, so it stood on placeholder stats and a full-HP Giga Drain happened to
+  // knock it out. Dondozo is real since Regulation M-D (225 HP, and it takes 74% here), so the
+  // target is left with half of what the hit takes off -- the case this block is about.
+  foe.hp = Math.min(foe.hp, hit.frac / 2);
   ok("the probe drain really does knock it out", hit.frac >= foe.hp, `${hit.frac} vs ${foe.hp}`);
   me.resid = 0;
   s.t.deal(me, foe, hit, null, false, me, [me], state.board);

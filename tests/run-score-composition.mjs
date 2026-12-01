@@ -20,7 +20,7 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { DamageEngine, ateDragonizeOption, formTypeOption, gravityPowerOption, auraGuardOption, fairyAuraOption, guardDogOption, moveFlagsOption, movePriorityOption, roomPlanOption, terrainSeedOption } from "../builder/engine.js";
+import { DamageEngine, ateDragonizeOption, formTypeOption, gravityPowerOption, auraGuardOption, fairyAuraOption, guardDogOption, moveFlagsOption, movePriorityOption, balancePatchOption, roomPlanOption, terrainSeedOption } from "../builder/engine.js";
 import { DEFAULT_SETTINGS, SCORE_RULES, TeamEvaluator, normalizeSettings, scoreRulesOption } from "../builder/team-eval.js";
 import { TeamEvaluation } from "../builder/team-payload.js";
 import { TRICK_ROOM_WEIGHTS } from "../builder/team-speed.js";
@@ -78,6 +78,7 @@ function evaluate(testCase, scoreRules) {
   engine.guardDog = guardDogOption(testCase.record?.rules?.guard_dog ?? null);
   // V529: and likewise for turn-order priority, which decides who acts.
   engine.movePriority = movePriorityOption(testCase.record?.rules?.move_priority ?? null);
+  engine.balancePatch = balancePatchOption(testCase.record?.rules?.balance_patch ?? null);  // V572
   // V530: and the Trick Room plan rule, which picks the speed scoring regime.
   engine.roomPlan = roomPlanOption(testCase.record?.rules?.room_plan ?? null);
   const records = new Map();
@@ -98,6 +99,16 @@ function evaluate(testCase, scoreRules) {
     pairedSpreads: testCase.record?.rules?.paired_spreads ?? null,
     scoreRules,
     speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0,
+    // V568 likewise (builder/threat-item-floor.js): these settings carry no `threat_usage_floor`,
+    // so the site's 5% default applies, and the recording priced the sub-floor threat variants
+    // the rule drops. tests/run-threat-item-floor.mjs asserts this flag is here.
+    threatItemFloorRule: testCase?.record?.rules?.threat_item_floor ?? testCase?.rules?.threat_item_floor ?? 0,
+    // V571 and V570 likewise, from the `ko_odds_items` and `shared_weakness_once` stamps, off when
+    // unstamped: a recording made before them priced a Focus Sash, Sturdy, Sitrus or Leftovers
+    // holder as if it held nothing, and charged a shared weakness from both sides. Their own suites,
+    // tests/run-ko-odds-items.mjs and tests/run-shared-weakness-once.mjs, assert these flags are here.
+    koOddsItemsRule: testCase?.record?.rules?.ko_odds_items ?? testCase?.rules?.ko_odds_items ?? 0,
+    sharedWeaknessOnceRule: testCase?.record?.rules?.shared_weakness_once ?? testCase?.rules?.shared_weakness_once ?? 0,
   });
   evaluator.setMetaRecords([...records.values()]);
   const evaluation = new TeamEvaluation(evaluator);

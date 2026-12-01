@@ -159,7 +159,11 @@ const VS_POKEMON_LIMIT = 30; // top N by Doubles rank -> N*(N-1)/2 comparison pa
 export function writeSeoPages(ctx) {
   const {
     cwd, siteUrl, siteName, licenseUrl, assetRoot, generatedAt,
-    pokemon, parseCSV, helpers
+    pokemon, parseCSV, helpers,
+    // Profile pages of Pokemon announced for the game but not yet on the ladder
+    // (tools/new-pokemon.mjs). They have no usage, so nothing here ranks or aggregates
+    // them; the /pokemon/ index links them so they are found before the ladder has them.
+    announcedPages = []
   } = ctx;
   const {
     escapeHtml, slugify, unique, numberOrZero, numberOrNull,
@@ -1349,18 +1353,36 @@ export function writeSeoPages(ctx) {
       `<td><a href="/pokemon/${escapeHtml(record.slug)}/moves/">moves</a> · ` +
       `<a href="/pokemon/${escapeHtml(record.slug)}/items/">items</a> · ` +
       `<a href="/pokemon/${escapeHtml(record.slug)}/teammates/">teammates</a></td></tr>`));
+    // One block per regulation, the newest announcement first. Each entry is named the way
+    // it is searched ("Mega Heatran"), which is the saved_name its metadata row carries.
+    const announcedByRegulation = new Map();
+    for (const page of announcedPages) {
+      const regulation = page.sourceRecord?.announced?.regulation || "";
+      if (!announcedByRegulation.has(regulation)) announcedByRegulation.set(regulation, []);
+      announcedByRegulation.get(regulation).push(page);
+    }
+    const announcedLabel = (page) => page.form?.saved_name || page.sourceRecord?.summary?.primary?.saved_name || page.name;
+    const announcedBlocks = [...announcedByRegulation.entries()].reverse().map(([regulation, pages]) =>
+      `<h2>New in Regulation ${escapeHtml(regulation)}</h2>` +
+      `<p>Announced for Pokemon Champions and not on the ranked ladder yet. Each page has the typing, Abilities, stats and learnable moves, and fills in with usage once the ladder data includes it.</p>` +
+      `<ul class="static-sprite-list">${pages.map((page) => `<li><span class="static-name-cell">${spriteImg(pokemonSprite(page, "mini"), { className: "static-mini-sprite" })}<a href="/pokemon/${escapeHtml(page.slug)}/">${escapeHtml(announcedLabel(page))}</a></span></li>`).join("")}</ul>`
+    ).join("") + (announcedPages.length ? `<h2>On the ranked ladder</h2>` : "");
     writePage({
       dir: ["pokemon"], url, title, description: lead,
-      keywords: ["Pokemon Champions pokemon list", "all pokemon champions pokemon", "Pokemon Champions usage stats", "Pokemon Champions pokedex"],
+      keywords: ["Pokemon Champions pokemon list", "all pokemon champions pokemon", "Pokemon Champions usage stats", "Pokemon Champions pokedex",
+        ...(announcedPages.length ? ["Pokemon Champions new Pokemon"] : [])],
       jsonLd: collectionJsonLd({
         url, title, description: lead, keywords: ["Pokemon Champions pokemon list"],
-        items: ordered.map((record) => ({ name: record.name, url: `${siteUrl}/pokemon/${record.slug}/` }))
+        items: [
+          ...announcedPages.map((page) => ({ name: announcedLabel(page), url: `${siteUrl}/pokemon/${page.slug}/` })),
+          ...ordered.map((record) => ({ name: record.name, url: `${siteUrl}/pokemon/${record.slug}/` }))
+        ]
       }),
       staticContent: shell({
         eyebrow: "Pokemon Champions index",
         h1: title,
         lead,
-        body: table,
+        body: announcedBlocks + table,
         related: linkList("Indexes", [
           { href: "/moves/", label: "All moves" },
           { href: "/items/", label: "All held items" },

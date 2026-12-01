@@ -86,6 +86,23 @@ const TEAMS = {
   // sets for every single run. A scan that builds one array per team and reuses it measures each
   // slot against a team the previous slot's run has already written back into, and the candidate
   // it reports does not reproduce from a clean team.
+  //
+  // RE-PICKED 1 Dec 2026, for V568 (builder/threat-item-floor.js). Optimize's board is built from
+  // the threat-variant builder, and once threats stopped being priced on sub-floor items no member
+  // of any team here gained between MARGINS.minimum and a whole point any more (A/B: with the rule
+  // forced off, `tenth` still passes). `first` is library team #0 (team1.txt), found by the same
+  // scan, run as `runAt` runs it: slot 2 (Sneasler) gains 0.66 and its run suggests nothing while
+  // carrying the trade-off. Each member is on the most used distribution its Nature does not
+  // contradict (`pointsForNature`, paired), the spread the site starts it at. The Companion's
+  // V519 fixture moved with the same rule (`tests/test_optimize_spread_depth_v519.py`).
+  first: [
+    { species: "Golisopod", form: "Golisopod", item: "Golisopite", ability: "Emergency Exit", nature: "Adamant", moves: ["Leech Life", "Iron Head", "Drill Run", "Protect"], bonuses: [32, 32, 0, 0, 2, 0] },
+    { species: "Archaludon", form: "Archaludon", item: "Leftovers", ability: "Stamina", nature: "Modest", moves: ["Electro Shot", "Dragon Pulse", "Flash Cannon", "Protect"], bonuses: [2, 0, 0, 32, 0, 32] },
+    { species: "Sneasler", form: "Sneasler", item: "White Herb", ability: "Unburden", nature: "Adamant", moves: ["Fake Out", "Close Combat", "Dire Claw", "Protect"], bonuses: [2, 32, 0, 0, 0, 32] },
+    { species: "Grimmsnarl", form: "Grimmsnarl", item: "Light Clay", ability: "Prankster", nature: "Careful", moves: ["Reflect", "Light Screen", "Parting Shot", "Spirit Break"], bonuses: [32, 0, 19, 0, 15, 0] },
+    { species: "Delphox", form: "Delphox", item: "Delphoxite", ability: "Blaze", nature: "Timid", moves: ["Heat Wave", "Nasty Plot", "Psychic", "Protect"], bonuses: [2, 0, 0, 32, 0, 32] },
+    { species: "Pelipper", form: "Pelipper", item: "Focus Sash", ability: "Drizzle", nature: "Modest", moves: ["Weather Ball", "Tailwind", "Hurricane", "Protect"], bonuses: [2, 0, 0, 32, 0, 32] },
+  ],
   tenth: [
     { species: "Charizard", form: "Charizard", item: "Charizardite Y", ability: "Blaze", nature: "Timid", moves: ["Heat Wave", "Solar Beam", "Weather Ball", "Protect"], bonuses: [2, 0, 0, 32, 0, 32] },
     { species: "Pelipper", form: "Pelipper", item: "Sitrus Berry", ability: "Drizzle", nature: "Bold", moves: ["Hurricane", "Wide Guard", "Weather Ball", "Tailwind"], bonuses: [2, 0, 0, 32, 0, 32] },
@@ -324,9 +341,10 @@ const cards = [];
   // which member that is depends on data/builder/meta-doubles.json, which is rebuilt every
   // morning from the ladder. Pinning it to five hand-picked slots made a daily refresh look
   // like a regression ("pick another team", the message below says so itself).
-  // gambit/1 is the member the property was found on, so it goes first; the other two keep
-  // the breadth the old list had. Every job scanned is still held to all of B's checks.
-  const preferred = [["tenth", 2], ["sun", 0], ["rough", 0]];
+  // first/2 is the member the property was found on (re-picked for V568), so it goes first;
+  // tenth/2 is where it was found before, and the other two keep the breadth the old list had.
+  // Every job scanned is still held to all of B's checks.
+  const preferred = [["first", 2], ["tenth", 2], ["sun", 0], ["rough", 0]];
   const rest = [];
   for (const name of Object.keys(TEAMS)) {
     for (let slot = 0; slot < teamSets(name).length; slot += 1) {

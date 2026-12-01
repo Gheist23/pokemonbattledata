@@ -1014,17 +1014,26 @@ export class TeamSpeed {
    * @param {object} context  {profiles: synergy profiles, features: archetype features}
    */
   control(team, context) {
-    // V549: held for the length of this run, so every Speed comparison inside it is made at the
-    // Speed the Pokemon really has. Cleared in `finally`: a stale map would boost the next
-    // team's Pokemon, and the instance outlives the call.
-    this._speedAbilityBoost = this.speedAbilityBoosts(team);
-    try {
-      return this.controlInner(team, context);
-    } finally {
-      this._speedAbilityBoost = null;
-      this._v555TailwindOutspeed = null;
-      this._v557RoomPlan = null;
-    }
+    // V571 (builder/ko-odds-items.js): the whole Speed score runs on the base's KO odds, as the
+    // app's `install_speed_scope` runs `speed_control` inside `raw_odds()`. Its setter knock-outs
+    // (v42, V565) ask what removing a Tailwind or Trick Room setter means, and V565 counts two
+    // OHKO-capable members as a removal -- with a Sash that is right, because the first hit breaks
+    // it. Let in, the item-aware odds moved Speed 1.6-9.7 points on six of the owner's teams in the
+    // app, and 5.4 on tests/run-ko-odds-items.mjs's team here (51.16 -> 45.76).
+    const scoped = () => {
+      // V549: held for the length of this run, so every Speed comparison inside it is made at the
+      // Speed the Pokemon really has. Cleared in `finally`: a stale map would boost the next
+      // team's Pokemon, and the instance outlives the call.
+      this._speedAbilityBoost = this.speedAbilityBoosts(team);
+      try {
+        return this.controlInner(team, context);
+      } finally {
+        this._speedAbilityBoost = null;
+        this._v555TailwindOutspeed = null;
+        this._v557RoomPlan = null;
+      }
+    };
+    return typeof this.ev?.rawOdds === "function" ? this.ev.rawOdds(scoped) : scoped();
   }
 
   controlInner(team, context) {

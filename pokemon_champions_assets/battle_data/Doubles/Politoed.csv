@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Politoed,37,move,1,Protect,84.2%,,,,,,,,
 Politoed,37,move,2,Weather Ball,75.9%,,,,,,,,
-Politoed,37,move,3,Muddy Water,50.8%,,,,,,,,
-Politoed,37,move,4,Ice Beam,50.0%,,,,,,,,
-Politoed,37,move,5,Perish Song,41.4%,,,,,,,,
-Politoed,37,move,6,Hypnosis,18.1%,,,,,,,,
+Politoed,37,move,3,Muddy Water,50.7%,,,,,,,,
+Politoed,37,move,4,Ice Beam,49.9%,,,,,,,,
+Politoed,37,move,5,Perish Song,41.5%,,,,,,,,
+Politoed,37,move,6,Hypnosis,18.2%,,,,,,,,
 Politoed,37,move,7,Encore,14.6%,,,,,,,,
-Politoed,37,move,8,Icy Wind,13.8%,,,,,,,,
+Politoed,37,move,8,Icy Wind,13.7%,,,,,,,,
 Politoed,37,move,9,Helping Hand,11.1%,,,,,,,,
 Politoed,37,move,10,Rain Dance,8.5%,,,,,,,,
 Politoed,37,held_item,1,Sitrus Berry,48.9%,,,,,,,,
@@ -31,7 +31,7 @@ Politoed,37,teammate,9,Grimmsnarl,,,,,,,,,
 Politoed,37,teammate,10,Farigiraf,,,,,,,,,
 Politoed,37,stat_alignment,1,Modest,34.5%,Sp. Atk,Attack,,,,,,
 Politoed,37,stat_alignment,2,Calm,25.1%,Sp. Def,Attack,,,,,,
-Politoed,37,stat_alignment,3,Bold,20.4%,Defense,Attack,,,,,,
+Politoed,37,stat_alignment,3,Bold,20.6%,Defense,Attack,,,,,,
 Politoed,37,stat_alignment,4,Timid,8.1%,Speed,Attack,,,,,,
 Politoed,37,stat_alignment,5,Quiet,5.6%,Sp. Atk,Speed,,,,,,
 Politoed,37,stat_alignment,6,Sassy,2.4%,Sp. Def,Speed,,,,,,
@@ -39,7 +39,7 @@ Politoed,37,stat_alignment,7,Relaxed,2.3%,Defense,Speed,,,,,,
 Politoed,37,stat_alignment,8,Mild,0.4%,Sp. Atk,Defense,,,,,,
 Politoed,37,stat_alignment,9,Hasty,0.2%,Speed,Defense,,,,,,
 Politoed,37,stat_alignment,10,Gentle,0.2%,Sp. Def,Defense,,,,,,
-Politoed,37,stat_points,1,,8.2%,,,32,0,2,32,0,0
+Politoed,37,stat_points,1,,8.1%,,,32,0,2,32,0,0
 Politoed,37,stat_points,2,,6.2%,,,31,0,23,0,12,0
 Politoed,37,stat_points,3,,3.4%,,,2,0,0,32,0,32
 Politoed,37,stat_points,4,,3.0%,,,32,0,32,0,2,0

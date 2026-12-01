@@ -641,7 +641,7 @@ export class Solver {
         // already fired where it is standing now", and `applySwitches` clears it on the way out
         // -- so a Pokemon that goes back and later returns sets its weather again, which is what
         // the game does and what a single never-cleared flag made impossible.
-        if (i < onField.length) { m.entered = true; m.entryDone = true; }
+        if (i < onField.length) { m.entered = true; m.entryDone = true; m.entryFired = true; }
         // Part-way through a two-turn move. The live board can be in the middle of one, and a
         // rebuilt board that cannot say so hands the opponent a Pokemon that is free to do
         // anything -- and a Fly user that is standing there to be hit. `hidden` is not carried
@@ -665,6 +665,10 @@ export class Solver {
         // can be in the middle of one, and a rebuilt board that cannot say so prices the
         // opponent's next Electric move at half what it will really do.
         if (row.charged) m.charged = true;
+        // Inside Dondozo's mouth (TOURNAMENT_COMMANDER), when the row says so. A played game's
+        // rebuilt board always says, either way; a described board never does, and is settled
+        // below once both seats are known.
+        if (row.commanding === true && this.t.commanderOn) m.commanding = true;
         // The Defense stage this line has added, on top of the one the board was set up with.
         m.def = 0;
         // Which Pokemon this is, for the whole line. `ix` is where it is STANDING and a switch
@@ -676,6 +680,13 @@ export class Solver {
       // The seats, in order, and an empty one is null. `list` is the ones on the field followed
       // by the bench, so the first `onField.length` of it are exactly the ones standing.
       active.push(Array.from({ length: this.activeCount }, (_, i) => (i < onField.length ? list[i] : null)));
+      // COMMANDER ON A DESCRIBED BOARD (TOURNAMENT_COMMANDER). A Tatsugiri and a Dondozo standing
+      // together are a pair in any position the game can reach: Commander fires the moment the
+      // two meet, and nothing ends it but Dondozo leaving. A board that cannot say so -- the
+      // Solver page has no switch for it -- is given the pair AND Dondozo's +2 on top of the
+      // stages it describes. A row that does say (`commanding`, true or false: the played game's
+      // rebuilt boards always do, and their stages already include the boost) is taken as it is.
+      if (!rows.some((row) => typeof row.commanding === "boolean")) this.t.formCommand?.(active, s, null);
       // The bench begins where the field ends -- the number of Pokemon STANDING, not the number
       // of seats the format has.
       next.push(onField.length);
@@ -805,11 +816,17 @@ export class Solver {
     const m = state.active[s][position];
     if (!alive(m)) return [{ kind: 0, label: "", value: 0, wait: true }];
     const t = this.t;
+    // INSIDE DONDOZO'S MOUTH (TOURNAMENT_COMMANDER): no move, no switch, nothing to choose. The
+    // wait carries `commanding` so the played game can tell the player why the slot is empty.
+    // Feature-tested for the reason `lastResortReady` is: this file and tournament-test.js are
+    // cached apart.
+    if (m.commanding && t.commanderOn) return [{ position, kind: 0, label: "", value: 0, wait: true, commanding: true }];
     const u = m.u;
     const k = m.k;
     const foes = state.active[1 - s];
     const mine = state.active[s];
-    const liveFoes = foes.map((f, i) => [f, i]).filter(([f]) => alive(f));
+    // A Tatsugiri inside Dondozo's mouth is not a foe anybody can aim at.
+    const liveFoes = foes.map((f, i) => [f, i]).filter(([f]) => alive(f) && !(f.commanding && t.commanderOn));
     const out = [];
     const add = (entry) => out.push({ position, ...entry });
 
@@ -995,7 +1012,9 @@ export class Solver {
     // Walking the whole list rather than from `activeCount` also fixes the mirror of that: a
     // Pokemon really on the bench can sit at a low index after a switch swapped it down, and
     // those were never offered at all.
-    for (let i = 0; i < state.sides[s].length; i += 1) {
+    // A Dondozo with a Tatsugiri in its mouth cannot switch out (TOURNAMENT_COMMANDER).
+    const locked = typeof t.commandLocked === "function" && t.commandLocked(m, state.active);
+    for (let i = 0; i < state.sides[s].length && !locked; i += 1) {
       const back = state.sides[s][i];
       if (!alive(back)) continue;
       if (state.active[s].includes(back)) continue;
@@ -1283,6 +1302,11 @@ export class Solver {
       // faint path; this is the other way off the field, and it is the one both the search and
       // the played game take for a CHOSEN switch.
       out.charged = false;
+      // Neither half of a Commander pair is offered a switch (`slotCandidates`), so this is only
+      // ever a board that described something the game cannot reach -- and then it is out of
+      // the mouth it was in (TOURNAMENT_COMMANDER).
+      out.commanding = false;
+      out.entryFired = false;
       // A confusion is a volatile too, and goes with them. The major status does NOT -- that
       // follows a Pokemon to the bench and back, which is why only this one field is wiped.
       if (out.st) out.st.cnf = 0;
@@ -2022,7 +2046,9 @@ export class Solver {
         // prices its Electric moves differently, so the two are not one node.
         // `r`: a Last Resort that is ready offers an action the same Pokemon without it does not
         // (TOURNAMENT_LAST_RESORT). Only a carrier ever writes it, so no other key moves.
-        ? `${m.u.id}${m.out ? "x" : ""}${m.justIn ? "j" : ""}${m.guardedLast ? "g" : ""}${m.charging ? `c${m.charging}` : ""}${m.charged ? "e" : ""}${m.u.lastResortSlot >= 0 && this.t.lastResortReadyFor?.(m) ? "r" : ""}`
+        // `k`: inside Dondozo's mouth (TOURNAMENT_COMMANDER) -- no action and no target, which is
+        // a different node from the same Pokemon standing free.
+        ? `${m.u.id}${m.out ? "x" : ""}${m.justIn ? "j" : ""}${m.guardedLast ? "g" : ""}${m.charging ? `c${m.charging}` : ""}${m.charged ? "e" : ""}${m.u.lastResortSlot >= 0 && this.t.lastResortReadyFor?.(m) ? "r" : ""}${m.commanding ? "k" : ""}`
         : "-")).join("."));
       parts.push(state.sides[s].map((m) => `${m.u.id}${m.out ? "x" : ""}`).join("."));
     }

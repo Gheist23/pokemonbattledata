@@ -17,6 +17,7 @@ import { TeamChecks, tailwindBeneficiaries } from "./team-checks.js";
 import { TeamSpeed } from "./team-speed.js";
 import { TeamSynergy } from "./team-synergy.js";
 import { coloredThreats, percentBounds, koTier, PROTECT_FAMILY_FROM_RULE } from "./team-eval.js";
+import { isEndureLabel } from "./ko-odds-items.js";
 
 const TEAM_SIZE = 6;
 const ORDER_NOTE_KEYS = new Set(["speed_note", "speed_tier_note", "move_order_note", "order_note"]);
@@ -56,9 +57,17 @@ export function cleanKoLabel(text) {
   return String(text ?? "").trim().replace(/\b0(?:\.0+)?%\s+(?:chance\s+)?(?:to\s+)?(OHKO|[2-9]HKO)\b/gi, (_m, ko) => `Less than 1% chance to ${ko}`);
 }
 
-/** team_evaluation_v465.display_result_copy: a >=100% range reads as a Guaranteed OHKO. */
+/**
+ * team_evaluation_v465.display_result_copy: a >=100% range reads as a Guaranteed OHKO.
+ *
+ * V571 (builder/ko-odds-items.js), as the app's `install_display_copy`: a result whose label the
+ * rule rebuilt because a Focus Sash or Sturdy holds is handed back as it is. Through either, a
+ * 100%+ hit is not a KO, and the line printed "Guaranteed OHKO" (with `hits` 1) under a row that
+ * counted it as a 2HKO. Only V571 writes that clause, so with the rule off nothing changes here.
+ */
 export function displayResultCopy(result) {
   const data = { ...(result || {}) };
+  if (isEndureLabel(data.label)) return data;
   const [low] = percentBounds(data.percent);
   if (low >= 100) {
     data.label = "Guaranteed OHKO";

@@ -24,11 +24,13 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { DamageEngine } from "../builder/engine.js";
 import { BuilderData } from "../builder/common.js";
-import { TeamEvaluator, normalizeSettings, DEFAULT_SETTINGS, chanceForHits, koLineFromChance } from "../builder/team-eval.js";
-import { TeamEvaluation } from "../builder/team-payload.js";
+import { TeamEvaluator, normalizeSettings, DEFAULT_SETTINGS, chanceForHits, koLineFromChance, percentBounds } from "../builder/team-eval.js";
+import { TeamEvaluation, displayResultCopy } from "../builder/team-payload.js";
+import { calcTail } from "../builder/calc-format.js";
+import { hitsFromLabel } from "../builder/team-suggest.js";
 import {
-  COUNTS, KO_ODDS_ITEMS, KO_ODDS_ITEMS_STAMP, LABEL_KEY, chanceCurve, chanceWithDefences, defences, itemLabel,
-  koOddsItemsOption, resetCounts,
+  COUNTS, ENDURE_TEXT, KO_ODDS_ITEMS, KO_ODDS_ITEMS_STAMP, LABEL_KEY, chanceCurve, chanceWithDefences, defences, isEndureLabel,
+  itemLabel, koOddsItemsOption, resetCounts,
 } from "../builder/ko-odds-items.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -121,7 +123,18 @@ const fill = (n, value) => new Array(n).fill(value);
   const label = (result, current = null) => itemLabel(result, defences(result), rollsFor, koLineFromChance, { current });
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const sash = { rolls: fill(16, 150), current_hp: 140, max_hp: 140, focus_sash_active: true };
-  ok("2 the Sash is named", same(label(sash), ["Focus Sash prevents the OHKO  ·  Guaranteed 2HKO", ["focus sash"]]), JSON.stringify(label(sash)));
+  ok("2 the Sash is named", same(label(sash), ["Focus Sash prevents the one-hit KO  ·  Guaranteed 2HKO", ["focus sash"]]), JSON.stringify(label(sash)));
+  const sturdy = { rolls: fill(16, 150), current_hp: 140, max_hp: 140, sturdy_active: true };
+  ok("2 Sturdy is named", same(label(sturdy), ["Sturdy prevents the one-hit KO  ·  Guaranteed 2HKO", ["sturdy"]]), JSON.stringify(label(sturdy)));
+  // The label is READ: Suggestions' gap check takes the hits off it (`hitsFromLabel`), which
+  // answers 1 for "OHKO" anywhere. The endure clause must name no KO stage of its own.
+  for (const clause of Object.values(ENDURE_TEXT)) {
+    ok(`2 "${clause}" names no KO stage`, hitsFromLabel(clause) === 99, hitsFromLabel(clause));
+    ok(`2 "${clause}" is recognised as an endure label`, isEndureLabel(`${clause}  ·  Guaranteed 2HKO`));
+  }
+  ok("2 the Sash line reads back as its own 2 hits", hitsFromLabel(label(sash)[0]) === 2, hitsFromLabel(label(sash)[0]));
+  ok("2 the old wording read back as one hit (why it changed)", hitsFromLabel("Focus Sash prevents the OHKO  ·  Guaranteed 2HKO") === 1);
+  ok("2 a plain line is not an endure label", !isEndureLabel("Guaranteed OHKO") && !isEndureLabel("Guaranteed 3HKO  ·  Sitrus Berry heals once"));
   const sitrus = { rolls: fill(16, 110), current_hp: 200, max_hp: 200, sitrus_berry_active: true, sitrus_heal: 50 };
   ok("2 the Sitrus is named", same(label(sitrus), ["Guaranteed 3HKO  ·  Sitrus Berry heals once", ["sitrus"]]), JSON.stringify(label(sitrus)));
   // A Leftovers holder taking a clean OHKO: Leftovers changed nothing, so it is not named.
@@ -172,7 +185,16 @@ const threat = (ev, s) => ({ ...ev.teamMon(s, 0), analysis_side: "threat" });
   ok("4 switched off it is an OHKO", sashOff.summary.hits === 1, JSON.stringify(sashOff.summary));
   ok("4 switched on it is not", sashOn.summary.hits >= 2, JSON.stringify(sashOn.summary));
   ok("4 the full KO count moves too", sashOff.full.hits === 1 && sashOn.full.hits >= 2, `${sashOff.full.hits} -> ${sashOn.full.hits}`);
-  ok("4 the label says why", /^Focus Sash prevents the OHKO  ·  /.test(sashOn.summary.label), sashOn.summary.label);
+  ok("4 the label says why", /^Focus Sash prevents the one-hit KO  ·  /.test(sashOn.summary.label), sashOn.summary.label);
+  ok("4 and reads back as its own hits", hitsFromLabel(sashOn.summary.label) === sashOn.summary.hits, `${hitsFromLabel(sashOn.summary.label)} vs ${sashOn.summary.hits}`);
+  // The display copy writes "Guaranteed OHKO" over any hit whose lowest roll is 100%+; through a
+  // Sash that hit is not a KO, so an endure line is handed back as it is.
+  const shown = { ...sashOn.result, ...sashOn.summary };
+  ok("4 the hit is 100%+ (so the display copy would overwrite it)", percentBounds(shown.percent)[0] >= 100, shown.percent);
+  ok("4 the display copy keeps the endure line and its hits", displayResultCopy(shown).label === shown.label && displayResultCopy(shown).hits === shown.hits, JSON.stringify([displayResultCopy(shown).label, displayResultCopy(shown).hits]));
+  ok("4 the calc line prints it", calcTail(shown).join(" ").includes("Focus Sash prevents the one-hit KO"), calcTail(shown).join(" / "));
+  const offShown = { ...sashOff.result, ...sashOff.summary };
+  ok("4 switched off the display copy is V465's (Guaranteed OHKO)", displayResultCopy(offShown).label === "Guaranteed OHKO" && displayResultCopy(offShown).hits === 1, JSON.stringify(displayResultCopy(offShown).label));
   ok("4 the label names its reason", JSON.stringify(sashOn.summary[LABEL_KEY]) === JSON.stringify(["focus sash"]), JSON.stringify(sashOn.summary[LABEL_KEY]));
   ok("4 switched off the label is V523's", !/Focus Sash/.test(sashOff.summary.label) && !(LABEL_KEY in sashOff.summary), sashOff.summary.label);
 
@@ -299,6 +321,38 @@ const SASH_SETTER_ANSWERS = [
     TeamEvaluator.prototype.oddsTag = tag;
   }
   ok("5 untagged, the scope is served the item-aware result (so the check above can fail)", untagged.inside.hits === untagged.outside.hits && untagged.inside.hits >= 2, `${untagged.inside.hits} vs ${untagged.outside.hits}`);
+}
+
+{
+  // THE LABEL IS READ. Every endure label a real evaluation carries, read the two ways it is
+  // read: by Suggestions' gap check (`hitsFromLabel` off the breakdown labels) and by the display
+  // copy under the row. On a team that holds a Focus Sash itself, so the threats' hits into it are
+  // endured; an answer is priced on a threat's frailest variant, which is often not its Sash one.
+  const SASH_TEAM = [
+    set("Kangaskhan", "Kangaskhan-Mega", "Kangaskhanite", "Scrappy", "Adamant", [2, 32, 0, 0, 0, 32], ["Fake Out", "Double-Edge", "Last Resort", "Sucker Punch"]),
+    set("Whimsicott", "", "Focus Sash", "Prankster", "Timid", [2, 0, 0, 32, 0, 32], ["Tailwind", "Moonblast", "Encore", "Protect"]),
+    set("Incineroar", "", "Sitrus Berry", "Intimidate", "Careful", [32, 0, 0, 0, 32, 2], ["Fake Out", "Flare Blitz", "Parting Shot", "Knock Off"]),
+    set("Garchomp", "", "Life Orb", "Rough Skin", "Jolly", [2, 32, 0, 0, 0, 32], ["Earthquake", "Dragon Claw", "Rock Slide", "Protect"]),
+    set("Talonflame", "", "Sharp Beak", "Gale Wings", "Adamant", [2, 32, 0, 0, 0, 32], ["Brave Bird", "Flare Blitz", "Tailwind", "Protect"]),
+    set("Rotom", "Rotom-Wash", "Sitrus Berry", "Levitate", "Modest", [32, 0, 0, 32, 2, 0], ["Hydro Pump", "Thunderbolt", "Will-O-Wisp", "Protect"]),
+  ];
+  const out = new TeamEvaluation(evaluator()).evaluate(SASH_TEAM, {});
+  const endured = [];
+  for (const t of out.threats) {
+    for (const b of t.breakdown || []) {
+      for (const side of ["incoming", "outgoing"]) {
+        if (isEndureLabel(b[`${side}_label`])) endured.push({ label: b[`${side}_label`], hits: Number(b[`${side}_hits`]), result: b[`${side}_result`] || {} });
+      }
+    }
+  }
+  const misread = endured.filter((e) => hitsFromLabel(e.label) !== e.hits);
+  const overwritten = endured.filter((e) => displayResultCopy(e.result).label !== e.result.label);
+  const atFull = endured.filter((e) => percentBounds(e.result.percent)[0] >= 100);
+  ok("5 the evaluation carries endure labels", endured.length > 0, endured.length);
+  ok("5 some of them are 100%+ hits, which the display copy would overwrite", atFull.length > 0, atFull.length);
+  ok("5 every endure label reads back as its own hits", !misread.length, misread.slice(0, 3).map((e) => `${e.label} vs ${e.hits}`).join("; "));
+  ok("5 no endure label is overwritten on screen", !overwritten.length, overwritten.slice(0, 3).map((e) => e.result.label).join("; "));
+  console.log(`note: ${endured.length} endure labels on the Sash team, ${atFull.length} of them 100%+ hits`);
 }
 
 // --- 6. what it reaches ------------------------------------------------------------------------

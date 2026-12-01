@@ -1,19 +1,19 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Talonflame,160,move,1,Roost,55.5%,,,,,,,,
 Talonflame,160,move,2,Will-O-Wisp,48.0%,,,,,,,,
-Talonflame,160,move,3,Flare Blitz,46.5%,,,,,,,,
-Talonflame,160,move,4,Brave Bird,46.5%,,,,,,,,
+Talonflame,160,move,3,Brave Bird,46.5%,,,,,,,,
+Talonflame,160,move,4,Flare Blitz,46.4%,,,,,,,,
 Talonflame,160,move,5,Taunt,44.1%,,,,,,,,
 Talonflame,160,move,6,Tailwind,20.5%,,,,,,,,
-Talonflame,160,move,7,U-turn,17.2%,,,,,,,,
+Talonflame,160,move,7,U-turn,17.3%,,,,,,,,
 Talonflame,160,move,8,Flamethrower,14.5%,,,,,,,,
 Talonflame,160,move,9,Acrobatics,14.1%,,,,,,,,
 Talonflame,160,move,10,Feather Dance,8.1%,,,,,,,,
-Talonflame,160,held_item,1,Rocky Helmet,31.7%,,,,,,,,
+Talonflame,160,held_item,1,Rocky Helmet,31.8%,,,,,,,,
 Talonflame,160,held_item,2,Sharp Beak,12.7%,,,,,,,,
 Talonflame,160,held_item,3,Life Orb,10.1%,,,,,,,,
-Talonflame,160,held_item,4,Focus Sash,6.3%,,,,,,,,
-Talonflame,160,held_item,5,Sitrus Berry,6.3%,,,,,,,,
+Talonflame,160,held_item,4,Sitrus Berry,6.4%,,,,,,,,
+Talonflame,160,held_item,5,Focus Sash,6.3%,,,,,,,,
 Talonflame,160,held_item,6,Leftovers,6.0%,,,,,,,,
 Talonflame,160,held_item,7,King's Rock,1.5%,,,,,,,,
 Talonflame,160,held_item,8,Eject Button,1.4%,,,,,,,,
@@ -31,15 +31,15 @@ Talonflame,160,teammate,9,Archaludon,,,,,,,,,
 Talonflame,160,teammate,10,Salamence,,,,,,,,,
 Talonflame,160,stat_alignment,1,Adamant,28.3%,Attack,Sp. Atk,,,,,,
 Talonflame,160,stat_alignment,2,Jolly,23.8%,Speed,Sp. Atk,,,,,,
-Talonflame,160,stat_alignment,3,Bold,13.0%,Defense,Attack,,,,,,
-Talonflame,160,stat_alignment,4,Impish,11.9%,Defense,Sp. Atk,,,,,,
-Talonflame,160,stat_alignment,5,Timid,9.4%,Speed,Attack,,,,,,
+Talonflame,160,stat_alignment,3,Bold,13.1%,Defense,Attack,,,,,,
+Talonflame,160,stat_alignment,4,Impish,11.8%,Defense,Sp. Atk,,,,,,
+Talonflame,160,stat_alignment,5,Timid,9.3%,Speed,Attack,,,,,,
 Talonflame,160,stat_alignment,6,Modest,3.5%,Sp. Atk,Attack,,,,,,
 Talonflame,160,stat_alignment,7,Naughty,2.6%,Attack,Sp. Def,,,,,,
 Talonflame,160,stat_alignment,8,Careful,1.9%,Sp. Def,Sp. Atk,,,,,,
 Talonflame,160,stat_alignment,9,Lonely,1.5%,Attack,Defense,,,,,,
 Talonflame,160,stat_alignment,10,Naive,0.9%,Speed,Sp. Def,,,,,,
-Talonflame,160,stat_points,1,,27.8%,,,2,32,0,0,0,32
+Talonflame,160,stat_points,1,,27.7%,,,2,32,0,0,0,32
 Talonflame,160,stat_points,2,,5.8%,,,0,32,2,0,0,32
 Talonflame,160,stat_points,3,,5.7%,,,32,0,32,0,2,0
 Talonflame,160,stat_points,4,,4.7%,,,32,0,32,0,0,2
@@ -49,5 +49,5 @@ Talonflame,160,stat_points,7,,2.3%,,,32,0,31,0,0,3
 Talonflame,160,stat_points,8,,2.1%,,,32,0,32,2,0,0
 Talonflame,160,stat_points,9,,2.0%,,,0,32,0,0,0,32
 Talonflame,160,stat_points,10,,1.9%,,,32,2,32,0,0,0
-Talonflame,160,ability,1,Gale Wings,53.3%,,,,,,,,
-Talonflame,160,ability,2,Flame Body,46.7%,,,,,,,,
+Talonflame,160,ability,1,Gale Wings,53.2%,,,,,,,,
+Talonflame,160,ability,2,Flame Body,46.8%,,,,,,,,

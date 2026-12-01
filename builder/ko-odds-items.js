@@ -30,8 +30,15 @@
 // THE LABEL. The row's words come from V523's two-part line (`koLineFromRolls`), which reads the
 // BASE odds -- in the app, because V523 captured `_v175_chance_for_hits` before this rule was
 // installed. So the line is rebuilt from these odds (`itemLabel`) and says which item or Ability
-// changed it: "Focus Sash prevents the OHKO · Guaranteed 2HKO", "... · Sitrus Berry heals once".
-// A defence is named only when taking it away changes the line.
+// changed it: "Focus Sash prevents the one-hit KO · Guaranteed 2HKO", "... · Sitrus Berry heals
+// once". A defence is named only when taking it away changes the line.
+//
+// THE LABEL IS READ, by code and on screen, so two more things keep it true:
+//   * the endure clause names no KO stage (`ENDURE_TEXT`), because Suggestions reads hits back
+//     off a row's label (`hitsFromLabel`, team-suggest.js) and answers 1 for "OHKO" anywhere;
+//   * `displayResultCopy` (team-payload.js), which writes "Guaranteed OHKO" over any hit whose
+//     lowest roll is 100% or more, hands an endure label back as it is (`isEndureLabel`).
+// Both follow the app's own fix to V571 (`ENDURE_TEXT`, `install_display_copy`).
 //
 // WHAT IT DOES NOT REACH: the Speed score. Its setter knock-outs (v42, V565) keep the base's
 // odds -- V565 counts two OHKO-capable members as removing a Room setter, and with a Sash that is
@@ -212,11 +219,25 @@ export function flagLeftovers(result, defender, engine) {
   return result;
 }
 
-/** What the label says changed it. The endure text is the Matchup Overview's own. */
+/**
+ * What the label says changed it.
+ *
+ * The endure clause names NO KO stage, because a threat-row label is read back: Suggestions' gap
+ * check takes the hits off it (`hitsFromLabel`, team-suggest.js, the app's `hits_from_label`),
+ * and that answers 1 for "OHKO" anywhere in the text. The first wording, the Matchup Overview's
+ * "Focus Sash prevents the OHKO", read back as one hit on every cell it labelled -- in the app,
+ * 53 of 53 on six teams. "one-hit KO" means the same to a reader and is no KO stage to a parser.
+ */
 export const ENDURE_TEXT = Object.freeze({
-  "focus sash": "Focus Sash prevents the OHKO",
-  sturdy: "Sturdy prevents the OHKO",
+  "focus sash": "Focus Sash prevents the one-hit KO",
+  sturdy: "Sturdy prevents the one-hit KO",
 });
+
+/** A label this rule rebuilt because a Focus Sash or Sturdy holds: the app's `is_endure_label`. */
+export function isEndureLabel(label) {
+  const text = String(label ?? "");
+  return Object.values(ENDURE_TEXT).some((clause) => text.startsWith(clause));
+}
 export const HEAL_TEXT = Object.freeze({
   sitrus: "Sitrus Berry heals once",
   leftovers: "Leftovers heals each turn",

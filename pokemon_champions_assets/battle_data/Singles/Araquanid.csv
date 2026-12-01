@@ -1,6 +1,6 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Araquanid,80,move,1,Sticky Web,86.9%,,,,,,,,
-Araquanid,80,move,2,Mirror Coat,79.0%,,,,,,,,
+Araquanid,80,move,2,Mirror Coat,78.9%,,,,,,,,
 Araquanid,80,move,3,Liquidation,58.5%,,,,,,,,
 Araquanid,80,move,4,Surf,33.0%,,,,,,,,
 Araquanid,80,move,5,Leech Life,22.4%,,,,,,,,
@@ -8,7 +8,7 @@ Araquanid,80,move,6,Icy Wind,17.4%,,,,,,,,
 Araquanid,80,move,7,Ice Beam,16.9%,,,,,,,,
 Araquanid,80,move,8,Hydro Pump,11.2%,,,,,,,,
 Araquanid,80,move,9,Lunge,10.8%,,,,,,,,
-Araquanid,80,move,10,Endeavor,8.8%,,,,,,,,
+Araquanid,80,move,10,Endeavor,8.7%,,,,,,,,
 Araquanid,80,held_item,1,Sitrus Berry,46.0%,,,,,,,,
 Araquanid,80,held_item,2,Mystic Water,18.3%,,,,,,,,
 Araquanid,80,held_item,3,Leftovers,6.8%,,,,,,,,
@@ -24,12 +24,12 @@ Araquanid,80,teammate,2,Golisopod,,,,,,,,,
 Araquanid,80,teammate,3,Lucario,,,,,,,,,
 Araquanid,80,teammate,4,Volcarona,,,,,,,,,
 Araquanid,80,teammate,5,Corviknight,,,,,,,,,
-Araquanid,80,teammate,6,Archaludon,,,,,,,,,
-Araquanid,80,teammate,7,Kleavor,,,,,,,,,
+Araquanid,80,teammate,6,Kleavor,,,,,,,,,
+Araquanid,80,teammate,7,Archaludon,,,,,,,,,
 Araquanid,80,teammate,8,Charizard,,,,,,,,,
 Araquanid,80,teammate,9,Mimikyu,,,,,,,,,
 Araquanid,80,teammate,10,Vivillon-Fancy,,,,,,,,,
-Araquanid,80,stat_alignment,1,Adamant,28.3%,Attack,Sp. Atk,,,,,,
+Araquanid,80,stat_alignment,1,Adamant,28.2%,Attack,Sp. Atk,,,,,,
 Araquanid,80,stat_alignment,2,Modest,26.5%,Sp. Atk,Attack,,,,,,
 Araquanid,80,stat_alignment,3,Impish,13.0%,Defense,Sp. Atk,,,,,,
 Araquanid,80,stat_alignment,4,Calm,8.7%,Sp. Def,Attack,,,,,,
@@ -44,8 +44,8 @@ Araquanid,80,stat_points,2,,6.7%,,,32,0,0,0,28,6
 Araquanid,80,stat_points,3,,5.7%,,,32,0,32,0,2,0
 Araquanid,80,stat_points,4,,5.5%,,,28,0,0,32,0,6
 Araquanid,80,stat_points,5,,4.7%,,,32,0,2,32,0,0
-Araquanid,80,stat_points,6,,3.8%,,,32,32,0,0,2,0
-Araquanid,80,stat_points,7,,3.2%,,,26,0,0,32,0,8
+Araquanid,80,stat_points,6,,3.9%,,,32,32,0,0,2,0
+Araquanid,80,stat_points,7,,3.3%,,,26,0,0,32,0,8
 Araquanid,80,stat_points,8,,2.9%,,,32,0,2,0,32,0
 Araquanid,80,stat_points,9,,2.4%,,,32,2,32,0,0,0
 Araquanid,80,stat_points,10,,2.2%,,,32,0,0,32,2,0

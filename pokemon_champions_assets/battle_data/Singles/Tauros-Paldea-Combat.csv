@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Tauros-Paldea-Combat,262,move,1,Raging Bull,75.0%,,,,,,,,
-Tauros-Paldea-Combat,262,move,2,Earthquake,52.8%,,,,,,,,
+Tauros-Paldea-Combat,262,move,2,Earthquake,52.5%,,,,,,,,
 Tauros-Paldea-Combat,262,move,3,Wild Charge,41.3%,,,,,,,,
-Tauros-Paldea-Combat,262,move,4,Close Combat,38.5%,,,,,,,,
+Tauros-Paldea-Combat,262,move,4,Close Combat,38.6%,,,,,,,,
 Tauros-Paldea-Combat,262,move,5,Bulk Up,21.3%,,,,,,,,
-Tauros-Paldea-Combat,262,move,6,Iron Head,20.8%,,,,,,,,
+Tauros-Paldea-Combat,262,move,6,Iron Head,21.0%,,,,,,,,
 Tauros-Paldea-Combat,262,move,7,Stone Edge,16.8%,,,,,,,,
 Tauros-Paldea-Combat,262,move,8,Throat Chop,16.6%,,,,,,,,
 Tauros-Paldea-Combat,262,move,9,Outrage,15.8%,,,,,,,,
-Tauros-Paldea-Combat,262,move,10,Rock Slide,15.5%,,,,,,,,
-Tauros-Paldea-Combat,262,held_item,1,Sitrus Berry,27.9%,,,,,,,,
+Tauros-Paldea-Combat,262,move,10,Rock Slide,15.4%,,,,,,,,
+Tauros-Paldea-Combat,262,held_item,1,Sitrus Berry,28.0%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,2,Choice Scarf,20.9%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,3,Life Orb,11.4%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,4,Focus Sash,9.3%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,5,Lum Berry,6.2%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,6,Expert Belt,5.5%,,,,,,,,
-Tauros-Paldea-Combat,262,held_item,7,Quick Claw,4.7%,,,,,,,,
+Tauros-Paldea-Combat,262,held_item,7,Quick Claw,4.9%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,8,Rocky Helmet,3.8%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,9,White Herb,2.4%,,,,,,,,
 Tauros-Paldea-Combat,262,held_item,10,Focus Band,1.6%,,,,,,,,
@@ -33,22 +33,22 @@ Tauros-Paldea-Combat,262,stat_alignment,1,Adamant,54.1%,Attack,Sp. Atk,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,2,Jolly,29.6%,Speed,Sp. Atk,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,3,Naughty,5.8%,Attack,Sp. Def,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,4,Impish,3.2%,Defense,Sp. Atk,,,,,,
-Tauros-Paldea-Combat,262,stat_alignment,5,Brave,2.8%,Attack,Speed,,,,,,
+Tauros-Paldea-Combat,262,stat_alignment,5,Brave,2.9%,Attack,Speed,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,6,Careful,1.0%,Sp. Def,Sp. Atk,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,7,Hasty,0.9%,Speed,Defense,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,8,Gentle,0.6%,Sp. Def,Defense,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,9,Serious,0.5%,,,,,,,,
 Tauros-Paldea-Combat,262,stat_alignment,10,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Tauros-Paldea-Combat,262,stat_points,1,,26.2%,,,2,32,0,0,0,32
-Tauros-Paldea-Combat,262,stat_points,2,,9.9%,,,1,32,1,0,0,32
-Tauros-Paldea-Combat,262,stat_points,3,,7.5%,,,1,32,0,0,1,32
+Tauros-Paldea-Combat,262,stat_points,1,,26.1%,,,2,32,0,0,0,32
+Tauros-Paldea-Combat,262,stat_points,2,,9.8%,,,1,32,1,0,0,32
+Tauros-Paldea-Combat,262,stat_points,3,,7.4%,,,1,32,0,0,1,32
 Tauros-Paldea-Combat,262,stat_points,4,,7.2%,,,2,32,32,0,0,0
-Tauros-Paldea-Combat,262,stat_points,5,,6.1%,,,0,32,2,0,0,32
+Tauros-Paldea-Combat,262,stat_points,5,,6.0%,,,0,32,2,0,0,32
 Tauros-Paldea-Combat,262,stat_points,6,,4.1%,,,0,32,0,0,2,32
-Tauros-Paldea-Combat,262,stat_points,7,,3.9%,,,7,17,0,0,11,31
+Tauros-Paldea-Combat,262,stat_points,7,,4.0%,,,7,17,0,0,11,31
 Tauros-Paldea-Combat,262,stat_points,8,,3.0%,,,32,32,0,0,0,2
 Tauros-Paldea-Combat,262,stat_points,9,,2.9%,,,11,11,11,11,11,11
 Tauros-Paldea-Combat,262,stat_points,10,,2.8%,,,0,32,32,0,2,0
-Tauros-Paldea-Combat,262,ability,1,Intimidate,63.3%,,,,,,,,
-Tauros-Paldea-Combat,262,ability,2,Cud Chew,18.7%,,,,,,,,
-Tauros-Paldea-Combat,262,ability,3,Anger Point,18.0%,,,,,,,,
+Tauros-Paldea-Combat,262,ability,1,Intimidate,63.2%,,,,,,,,
+Tauros-Paldea-Combat,262,ability,2,Cud Chew,18.9%,,,,,,,,
+Tauros-Paldea-Combat,262,ability,3,Anger Point,17.9%,,,,,,,,

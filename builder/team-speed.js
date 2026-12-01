@@ -19,7 +19,7 @@
 //         redundant setter costs 8
 // The payload then scales the score by active slots / 6 (v47).
 
-import { pyFixed } from "./engine.js";
+import { pyFixed, compact } from "./engine.js";
 import { classifyArchetype, speedAbilityRuleOption } from "./team-checks.js";
 
 const TEAM_SIZE = 6;
@@ -128,6 +128,108 @@ export function speedPlanRuleOption(value) {
 
 function speedPlanRuleOn(ev) {
   return Boolean(speedPlanRuleOption(ev?.speedPlanRule));
+}
+
+/**
+ * V565: SPEED ANSWERS. What a team does about a speed war it would lose, counted the way the
+ * game plays it.
+ *
+ * Three defects, one rule, because all three are the same question -- "who moves first, and
+ * what does that let me do?" -- answered from the wrong evidence.
+ *
+ * 1. A PRIORITY ABILITY WAS NOT PRIORITY. Prankster and Gale Wings put a move in a higher
+ *    bracket, and the engine that PLAYS the game knows it (`tournament-test.js` reads
+ *    `k.prankster` and `galeWingsOf`), but the Speed score read priority off the move table
+ *    alone. A Prankster Whimsicott's Encore and a Gale Wings Talonflame's Brave Bird moved
+ *    first in every simulated game and counted as nothing in all three components.
+ *
+ * 2. TRICK ROOM PAID BEING SLOW ABOVE REMOVING THE SETTER. Trick Room is priority -7, so any
+ *    knockout on its setter lands before the Room goes up, whatever either side's Speed. That
+ *    is the strongest answer a team has, and it was clipped at 28 while `slowTeam * 8` could
+ *    pay 48. Now: knocking out the Top-X's setters is worth up to `TR_ANSWER_CAP`, measured as
+ *    COVERAGE -- each setter counts in full once `TR_ANSWERS_PER_SETTER` members OHKO it, half
+ *    with one -- because three members OHKOing the frailest setter left every other setter
+ *    unanswered and still maxed the old pair count. Moving first under an opposing Room (slow
+ *    enough, or holding a priority move) is `TR_FIRST_STEP` a member.
+ *
+ * NOT CHANGED, and measured so it is not re-derived: the priority list still counts support
+ * priority -- Detect, Wide Guard, Quick Guard, Helping Hand, Rage Powder (`PRIORITY_MOVE_NAMES`
+ * and the move table) -- exactly as before; only Protect is left out, as it always was. Leaving
+ * those out too was tried: over 120 library teams it moved the Speed score by -3.2 on average
+ * and by up to -17 on one team, against +0.2 for everything this rule does. That is a separate
+ * decision about what counts as priority, not part of this one.
+ *
+ * Opposing Speed Control counts priority per MEMBER under this rule, not per distinct move:
+ * Prankster lifts every status move a Pokemon has, and paying each of them would have made one
+ * Whimsicott worth three priority users. One member that still moves first into a Tailwind is
+ * one answer.
+ *
+ * Abilities that double Speed were already COUNTED against an opposing Tailwind (V549's boost
+ * map feeds `finalSpeed`) but the breakdown never said so: Excadrill's line read "outspeeds
+ * into opposing Tailwind: 18/30" with no word of the Sand Rush that made it 280. The lines now
+ * name it, in Standard Speed and in Opposing Speed Control both.
+ *
+ * Every number here is a choice, calibrated against the shipped team library and stated as
+ * such. Recorded vector suites replay with `speedAnswersRule: 0`.
+ */
+export const SPEED_ANSWERS_RULE = 1;
+export const TR_ANSWER_CAP = 48.0;
+export const TR_ANSWERS_PER_SETTER = 2;
+export const TR_FIRST_STEP = 4.0;
+export const TAILWIND_PRIORITY_STEP = 7.0;
+
+/** The Abilities that lift a move into a higher priority bracket, and which moves they lift. */
+export const PRIORITY_ABILITIES = {
+  prankster: { name: "Prankster", lifts: (record) => String(record?.category || "").toLowerCase() === "status" },
+  // At full HP -- which is what a turn-one comparison is.
+  galewings: { name: "Gale Wings", lifts: (record) => String(record?.type || "") === "Flying" },
+};
+
+/** Left out of the priority list, as `priorityMoves` always left it out. Compact ids. */
+export const PRIORITY_NOT_COUNTED = new Set(["protect"]);
+
+/** `speedAnswersRule` as a flag: absent means production (on), an explicit 0/false means off. */
+export function speedAnswersRuleOption(value) {
+  if (value === undefined || value === null) return SPEED_ANSWERS_RULE;
+  if (value === false) return 0;
+  const text = String(value).trim().toLowerCase();
+  if (!text || text === "0" || text === "off" || text === "false" || text === "no" || text === "none") return 0;
+  return 1;
+}
+
+function speedAnswersRuleOn(ev) {
+  return Boolean(speedAnswersRuleOption(ev?.speedAnswersRule));
+}
+
+/**
+ * V565: the general path's Trick Room terms, out of what `v42` measured.
+ *
+ * @param {object} p
+ * @param {number[]} p.trAnswers  per meta Trick Room setter, how many members OHKO it
+ * @param {string[]} p.trickUsers  their names, in the same order
+ * @param {boolean[]} p.slowFlags  per member, slow enough to move first under Trick Room
+ * @param {boolean[]} p.priorityFlags  per member, holds a priority answer
+ */
+export function speedAnswersTerms({ trAnswers = [], trickUsers = [], slowFlags = [], priorityFlags = [] } = {}) {
+  const users = trickUsers.length;
+  const covered = trAnswers.map((n) => Math.min(1, (Number(n) || 0) / TR_ANSWERS_PER_SETTER));
+  const coverage = users ? covered.reduce((s, v) => s + v, 0) / users : 0;
+  const setterTerm = TR_ANSWER_CAP * coverage;
+  const slow = slowFlags.filter(Boolean).length;
+  const first = slowFlags.filter((s, i) => s || priorityFlags[i]).length;
+  const viaPriority = first - slow;
+  const firstTerm = first * TR_FIRST_STEP;
+  const lines = [];
+  if (users) {
+    const each = trickUsers.map((name, i) => {
+      const n = Number(trAnswers[i]) || 0;
+      return `${name} ${n ? `${n} OHKO${n === 1 ? "" : "s"}` : "none"}`;
+    });
+    lines.push(`Trick Room moves last, so a knockout on its setter lands before it goes up. The meta's ${users} setter${users === 1 ? "" : "s"}: ${each.join(", ")} · worth ${pyFixed(setterTerm, 1)} of ${pyG(TR_ANSWER_CAP)}.`);
+  }
+  lines.push(`Moves first under an opposing Trick Room: ${slow} slow member${slow === 1 ? "" : "s"}`
+    + `${viaPriority ? `, ${viaPriority} more with priority` : ""} · worth ${pyFixed(firstTerm, 1)} here.`);
+  return { coverage, setterTerm, slow, first, viaPriority, firstTerm, lines };
 }
 
 /** V549: whether a live Speed Ability counts as real Speed. Off for recorded replays. */
@@ -279,6 +381,49 @@ export class TeamSpeed {
     });
   }
 
+  /** A move's own priority bracket, from the game's table first and the move record after. */
+  basePriority(name, record = this.moveRecord(name)) {
+    const table = this.ev.engine.data?.movePriority || {};
+    const id = compact(name);
+    if (Object.prototype.hasOwnProperty.call(table, id)) return Number(table[id]) || 0;
+    return Number.parseInt(record?.analysis?.priority ?? record?.priority ?? 0, 10) || 0;
+  }
+
+  /**
+   * V565: `priorityMoves`, plus the moves the holder's Ability lifts into a higher bracket.
+   * A lifted move is labelled with it ("Brave Bird (Gale Wings)"), so the breakdown says where
+   * the priority came from. A Prankster Trick Room is -6 and stays out.
+   */
+  priorityAnswers(moves, ability) {
+    const granted = PRIORITY_ABILITIES[compact(ability)] || null;
+    const out = new Map();
+    for (const move of moves || []) {
+      const name = String(move ?? "").trim();
+      if (!name || PRIORITY_NOT_COUNTED.has(compact(name))) continue;
+      const record = this.moveRecord(name);
+      // Membership exactly as `priorityMoves` decides it, so nothing it never counted (Follow
+      // Me is +2 in the game's table and 0 on its record) arrives through this path.
+      const listed = Number.parseInt(record?.analysis?.priority ?? record?.priority ?? 0, 10) || 0;
+      if (this.priorityNames.has(name) || listed > 0) out.set(name.toLowerCase(), name);
+      else if (granted && granted.lifts(record) && this.basePriority(name, record) + 1 > 0) {
+        out.set(name.toLowerCase(), `${name} (${granted.name})`);
+      }
+    }
+    return [...out.values()].sort((a, b) => {
+      const x = a.toLowerCase();
+      const y = b.toLowerCase();
+      return x < y ? -1 : x > y ? 1 : 0;
+    });
+  }
+
+  /** The doubling Ability behind a team member's Speed, as `[name, multiplier]`, or null. */
+  speedAbilityOf(mon) {
+    const multiplier = this._speedAbilityBoost?.get(mon);
+    if (!multiplier) return null;
+    const row = V358_SPEED_ABILITIES[String(mon?.ability || "").trim().toLowerCase()];
+    return row ? [row[0], multiplier, row[1]] : null;
+  }
+
   /** _v65_is_speed_disruption_move (the app's own answer, exported per move) */
   isSpeedDisruption(move) {
     const name = String(move ?? "").trim();
@@ -380,11 +525,14 @@ export class TeamSpeed {
     const avg = metaSpeeds.reduce((s, v) => s + v, 0) / Math.max(1, metaSpeeds.length);
     const metaCount = Math.max(1, metaSpeeds.length);
 
+    // V565: priority is what acts on an opponent first, the Ability's own lift included.
+    const answersOn = speedAnswersRuleOn(this.ev);
+    const priorityOf = (mon) => (answersOn ? this.priorityAnswers(mon.moves, mon.ability) : this.priorityMoves(mon.moves));
     const priorityMoves = [];
     const priorityLines = [];
     const seenPriority = new Set();
     for (const mon of teamMons) {
-      const own = this.priorityMoves(mon.moves);
+      const own = priorityOf(mon);
       if (own.length) priorityLines.push(`${this.ev.display(mon)}: ${own.join(", ")}`);
       for (const move of own) {
         const k = move.trim().toLowerCase();
@@ -404,13 +552,20 @@ export class TeamSpeed {
     let outspeedTotal = 0;
     // V555: the Tailwind outspeed count, kept instead of only printed (see `outspeedTerm`).
     let twOutspeedTotal = 0;
+    // V565: how many members OHKO each of the meta's Trick Room setters, setter by setter.
+    const trAnswers = trickUsers.map(() => 0);
+    const priorityMembers = [];
     for (const mon of teamMons) {
       const speed = this.finalSpeed(mon);
-      const own = this.priorityMoves(mon.moves);
+      const own = priorityOf(mon);
+      if (own.length) priorityMembers.push(mon);
       const moves = this.ev.commonMoves(mon.pokemon_name, mon.moves, 6);
-      const ohkos = (users) => users.filter((threat) => this.ev.bestAttack(mon, threat, moves).hits === 1).map((threat) => this.ev.display(threat));
-      const tr = ohkos(trickUsers);
-      const tw = ohkos(tailwindUsers);
+      const ohkoFlags = (users) => users.map((threat) => this.ev.bestAttack(mon, threat, moves).hits === 1);
+      const trFlags = ohkoFlags(trickUsers);
+      trFlags.forEach((hit, i) => { if (hit) trAnswers[i] += 1; });
+      const tr = trickUsers.filter((_, i) => trFlags[i]).map((threat) => this.ev.display(threat));
+      const twFlags = ohkoFlags(tailwindUsers);
+      const tw = tailwindUsers.filter((_, i) => twFlags[i]).map((threat) => this.ev.display(threat));
       trOhkos += tr.length;
       twOhkos += tw.length;
       const outspeeds = metaSpeeds.filter((s) => speed > s).length;
@@ -419,10 +574,13 @@ export class TeamSpeed {
       const trickBits = [];
       if (tr.length) trickBits.push(`OHKOs TR users: ${tr.slice(0, 3).join(", ")}${tr.length > 3 ? ` +${tr.length - 3}` : ""}`);
       if (moveNames(mon).has("Trick Room")) trickBits.push("can reverse Trick Room");
-      if (own.length) trickBits.push(`priority: ${own.slice(0, 3).join(", ")}`);
+      if (own.length) trickBits.push(`${answersOn ? "priority still moves first" : "priority"}: ${own.slice(0, 3).join(", ")}`);
       trickBits.push(`TR speed: ${slower}/${metaCount} meta slower-matchups`);
       trickLines.push(`${this.ev.display(mon)}: ${trickBits.join(" · ")}`);
       const twBits = [];
+      // V565: name the Ability behind a doubled Speed, which this line is already counting.
+      const doubler = answersOn ? this.speedAbilityOf(mon) : null;
+      if (doubler) twBits.push(`${doubler[0]} ${pyG(doubler[1])}× Speed in ${doubler[2]}: SPE ${speed}`);
       if (tw.length) twBits.push(`OHKOs Tailwind users: ${tw.slice(0, 3).join(", ")}${tw.length > 3 ? ` +${tw.length - 3}` : ""}`);
       if (moveNames(mon).has("Tailwind")) twBits.push("own Tailwind");
       if (moveNames(mon).has("Trick Room")) twBits.push("Trick Room answer");
@@ -488,7 +646,11 @@ export class TeamSpeed {
     // worth something to the slow half, and it is never worth all of it to a team hedging.
     const dropMoves = this.dropStage || {};
     const hasSpeedDrop = teamMons.some((m) => [...moveNames(m)].some((n) => dropMoves[n] !== undefined));
-    const liveDoublers = Object.keys(this._speedAbilityBoost || {}).length;
+    // The boost map is a Map: `Object.keys` of one is always empty, so this read 0 for every team
+    // and a live Sand Rush never counted as a competing plan here, while the Companion's
+    // `competing_pieces` (reading V555's dict) always counted it.
+    const liveDoublers = this._speedAbilityBoost instanceof Map ? this._speedAbilityBoost.size
+      : Object.keys(this._speedAbilityBoost || {}).length;
     const competing = (ownTailwind ? 1 : 0) + (hasSpeedDrop ? 1 : 0) + Math.min(1, liveDoublers);
     // WEIGHED AGAINST THE ROOM'S OWN COMMITMENT, which is the correction the recorded suites
     // forced twice. A six carrying THREE Trick Room setters and one Icy Wind is a committed Room
@@ -500,12 +662,29 @@ export class TeamSpeed {
     const hedging = competing > 0 && setters > 0 && competing >= setters;
     const roomFactor = !ownTrickRoom || roomUnusable ? 0
       : ruleOn && hedging ? Math.max(0.5, 1 - 0.25 * competing) : 1;
-    const trickRoom = clamp(OWN_TRICK_ROOM_CREDIT * roomFactor
+    let trickRoom = clamp(OWN_TRICK_ROOM_CREDIT * roomFactor
       + slowTeam * 8 + trFactor + priorityMoves.length * 4);
     const ratio = outspeedTotal / Math.max(1, teamMons.length * metaCount);
     const standard = clamp(25 + fastTeam * 10 + Math.min(35, ratio * 70));
-    const opposingTailwind = clamp((ownTailwind ? 22 : 0)
+    let opposingTailwind = clamp((ownTailwind ? 22 : 0)
       + OWN_TRICK_ROOM_TAILWIND_CREDIT * roomFactor + twFactor + priorityMoves.length * 7);
+    if (answersOn) {
+      // V565: the setter removed before the Room goes up, then whoever still moves first in it.
+      const answers = speedAnswersTerms({
+        trAnswers, trickUsers: trickUsers.map((m) => this.ev.display(m)),
+        slowFlags: teamMons.map((m) => this.finalSpeed(m) <= avg * 0.72),
+        priorityFlags: teamMons.map((m) => priorityMembers.includes(m)),
+      });
+      trickRoom = clamp(OWN_TRICK_ROOM_CREDIT * roomFactor + answers.setterTerm + answers.firstTerm);
+      opposingTailwind = clamp((ownTailwind ? 22 : 0) + OWN_TRICK_ROOM_TAILWIND_CREDIT * roomFactor
+        + twFactor + priorityMembers.length * TAILWIND_PRIORITY_STEP);
+      const names = (list) => list.map((m) => `${this.ev.display(m)} (${priorityOf(m).slice(0, 3).join(", ")})`).join(", ");
+      trickLines.unshift(...answers.lines);
+      if (priorityMembers.length) {
+        tailwindLines.unshift(`Priority moves first into an opposing Tailwind: ${names(priorityMembers)}`
+          + ` · worth ${pyFixed(priorityMembers.length * TAILWIND_PRIORITY_STEP, 1)} here.`);
+      }
+    }
     if (ownTrickRoom && !roomUnusable && roomFactor < 1) {
       const share = Math.round((1 - roomFactor) * 100);
       const note = `Trick Room shares this team with ${competing} way${competing === 1 ? "" : "s"} of`
@@ -551,11 +730,15 @@ export class TeamSpeed {
     if (teamMons.length && metaSpeeds.length) {
       let total = 0;
       const lines = [];
+      const answersOn = speedAnswersRuleOn(this.ev);
       for (const mon of teamMons) {
         const spe = this.finalSpeed(mon);
         const outruns = metaSpeeds.filter((s) => spe > s).length;
         total += outruns;
-        lines.push(`${this.ev.display(mon)}: SPE ${roundInt(spe)} · outspeeds ${outruns}/${metaSpeeds.length} meta threats`);
+        // V565: a doubled Speed says which Ability doubled it.
+        const doubler = answersOn ? this.speedAbilityOf(mon) : null;
+        const via = doubler ? ` (${doubler[0]} ${pyG(doubler[1])}× in ${doubler[2]})` : "";
+        lines.push(`${this.ev.display(mon)}: SPE ${roundInt(spe)}${via} · outspeeds ${outruns}/${metaSpeeds.length} meta threats`);
       }
       speed.standard = clamp((100.0 * total) / Math.max(1.0, TEAM_SIZE * metaSpeeds.length));
       speed.standard_lines = lines;
@@ -704,6 +887,13 @@ export class TeamSpeed {
     if (lines.length) {
       speed.standard_lines = [...lines, ...(speed.standard_lines || [])];
       speed.speed_ability_lines = lines;
+      if (speedAnswersRuleOn(this.ev)) {
+        // V565: the same Abilities, where they decide a speed war against a Tailwind. Worded
+        // apart from the Standard Speed line on purpose: `dedupeLines` drops a repeat across
+        // the lists, and the Trick Room path would otherwise lose it from Standard Speed.
+        const tw = lines.map((line) => `Against an opposing Tailwind -- ${line}`);
+        speed.tailwind_lines = [...tw, ...(speed.tailwind_lines || [])];
+      }
       if (enabled) {
         const bonus = Math.min(22.0, enabled * 7.0);
         const standardBonus = Math.min(22.0, Math.max(0, enabled - countedAsSpeed) * 7.0);

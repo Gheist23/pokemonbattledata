@@ -1,16 +1,17 @@
 // Where a Team Evaluation score STANDS, next to where it sits on the 0-100 dial.
 //
 // THE PROBLEM THIS SOLVES. Measured over all 1945 complete library teams the shipped table is
-// cut from (26 Nov 2026), the four scores occupy about a sixth of 0-100, and their ends are
+// cut from (1 Dec 2026, re-cut after V565 changed the Speed score), the four scores occupy
+// about a sixth of 0-100, and their ends are
 // structurally unreachable rather than merely unoccupied: Offense tops out near 60 because
 // scoring 100 would need every member's two best moves to average 100% damage against all
 // 30 meta Pokemon, and Defense tops out there for the mirror reason. So:
 //
 //   axis      min   p25   med   p75   max      `scoreTone` across that distribution
-//   synergy  30.9  59.8  62.7  65.4  77.7       3% green /  97% amber /   1% red
-//   offense  25.6  46.4  50.3  53.0  63.6       0% green /  53% amber /  48% red
-//   defense  29.1  45.5  48.1  50.2  61.4       0% green /  27% amber /  74% red
-//   speed    33.4  60.6  67.0  72.0  87.9      38% green /  59% amber /   4% red
+//   synergy  30.9  59.8  62.7  65.5  77.7       3% green /  97% amber /   1% red
+//   offense  25.7  47.2  51.1  53.8  64.1       0% green /  58% amber /  43% red
+//   defense  28.4  44.8  47.6  49.7  60.7       0% green /  24% amber /  77% red
+//   speed    35.0  59.7  67.5  73.7  86.9      38% green /  58% amber /   5% red
 //
 // No real team could ever show a green Offense or Defense, three quarters of them were shown a
 // red Defense, and Synergy was amber for 96%. A score's place on the dial and its place among

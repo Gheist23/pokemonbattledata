@@ -32,6 +32,7 @@ import {
   fieldGainSentence, fieldMember, problemCredit, removalLoads, strandSentence, teamAdjustment,
 } from "./field-dependency.js";
 import { GUARANTEED_MOVE_SHARE, describeChanges, enforce, lockedMoves, moveShares, shareOption } from "./guaranteed-moves.js";
+import { describeLastResort, lastResortOn, lastResortSet } from "./last-resort.js";
 import { PAIRED_SPREADS, pairedOption, spreadPointsForNature } from "./nature-spreads.js";
 import { FOUND_IN_TEAM_NOTE } from "./known-teams.js";
 import { classifyArchetype, tailwindBeneficiaries } from "./team-checks.js";
@@ -1180,6 +1181,11 @@ export class TeamSuggestions {
    * collects the plain-English lines for a log.
    */
   guaranteeSet(name, set, teamEntries, protect = [], notes = null) {
+    const guaranteed = this.guaranteeSetMoves(name, set, teamEntries, protect, notes);
+    return this.lastResortShape(name, guaranteed, teamEntries, protect, notes);
+  }
+
+  guaranteeSetMoves(name, set, teamEntries, protect = [], notes = null) {
     if (!(this.guaranteedShare > 0) || !set) return set;
     const locked = this.lockedMoves(name, set, teamEntries);
     if (!locked.length) return set;
@@ -1187,6 +1193,20 @@ export class TeamSuggestions {
     if (!changes.length) return set;
     if (notes) notes.push(...describeChanges(String(name || ""), changes));
     return { ...set, moves };
+  }
+
+  /**
+   * A set this puts forward that holds Last Resort beside two or more other moves becomes the way
+   * the move is run: Last Resort and one partner, the rest empty (builder/last-resort.js). The
+   * guaranteed moves and `protect` stay. The same object when nothing changes.
+   */
+  lastResortShape(name, set, teamEntries, protect = [], notes = null) {
+    if (!set || !lastResortOn(this.ev)) return set;
+    const keep = [...(protect || []), ...(this.guaranteedShare > 0 ? this.lockedMoves(name, set, teamEntries).map((l) => l.move) : [])];
+    const change = lastResortSet(set.moves || [], moveShares(this, name), keep);
+    if (!change.changed) return set;
+    if (notes) notes.push(describeLastResort(String(name || ""), change));
+    return { ...set, moves: change.moves };
   }
 
   // --- candidates -----------------------------------------------------------------
@@ -3585,7 +3605,7 @@ export class TeamSuggestions {
    * where it was offered); sets that become the same are kept once and renumbered.
    */
   guaranteeSets(name, sets, fieldEntries) {
-    if (!(this.guaranteedShare > 0) || !sets.length) return sets;
+    if ((!(this.guaranteedShare > 0) && !lastResortOn(this.ev)) || !sets.length) return sets;
     let changed = false;
     const out = [];
     const seen = new Set();

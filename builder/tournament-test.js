@@ -1038,6 +1038,29 @@ export const TOURNAMENT_ACTION_ROLL = 0;
 export const TOURNAMENT_SELF_STAT = 0;
 
 /**
+ * LAST RESORT: "This move fails unless the user has already used all the other moves it knows."
+ *
+ * Nothing on the website asked. Last Resort was a 140 BP Normal attack from turn one, so a Mega
+ * Kangaskhan carrying it beside Fake Out, Double-Edge and Sucker Punch -- which in the game cannot
+ * use it before turn four -- was searched, played and priced as if it led with it. The Companion's
+ * engine has always checked (`mcts/engine.py _basic_move_requirements`).
+ *
+ * The rule, as the game's own text states it:
+ *   * every OTHER move the Pokemon knows must have been used since it last came in. `used` is a
+ *     bit per move slot on the Pokemon's state, set when a move is used and cleared by `enter`,
+ *     which every arrival passes through -- and not by `megaEnter`, so Mega Evolving on turn two
+ *     does not forget the Fake Out of turn one;
+ *   * a Pokemon whose only move is Last Resort has no other move to wait for and may use it at
+ *     once -- which is why it is run alone, or beside Fake Out with the two other slots empty;
+ *   * offered by no action generator until ready (`solver.js slotCandidates`), skipped by the
+ *     planner's `strike` until ready, and refused at the moment of play if it gets there anyway.
+ *
+ * 0 by default, ON PURPOSE: it changes which actions the Tournament Test can choose, and its
+ * numbers are published. The Solver and the played game ask for version 1.
+ */
+export const TOURNAMENT_LAST_RESORT = 0;
+
+/**
  * The four hazards, packed into ONE integer a side.
  *
  * Packed rather than an object because the board is COPIED in four places and every copy
@@ -1289,6 +1312,10 @@ export function tournamentSelfStatOption(value) {
   return ruleVersion(value, TOURNAMENT_SELF_STAT);
 }
 
+export function tournamentLastResortOption(value) {
+  return ruleVersion(value, TOURNAMENT_LAST_RESORT);
+}
+
 export function tournamentEffectsOption(value) {
   return ruleVersion(value, TOURNAMENT_EFFECTS);
 }
@@ -1399,6 +1426,13 @@ const PRIORITY_BLOCKERS = new Set(["armortail", "dazzling", "queenlymajesty"]);
 const MOLD_BREAKERS = new Set(["moldbreaker", "teravolt", "turboblaze"]);
 const FLINCH_PROOF = new Set(["innerfocus", "shielddust"]);
 const FIRST_TURN_ONLY = new Set(["fakeout", "firstimpression"]);
+
+/** How many bits are set: the moves a Last Resort still waits for. */
+function bitCount(bits) {
+  let n = 0;
+  for (let b = bits >>> 0; b; b &= b - 1) n += 1;
+  return n;
+}
 // Priorities the move table lists as 0: First Impression is +2, Helping Hand +5, Quick Guard +3.
 const PRIORITY_FIX = { firstimpression: 2, helpinghand: 5, quickguard: 3, wideguard: 3 };
 const ELECTRIC = TERRAINS.indexOf("Electric");
@@ -1781,7 +1815,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1809,6 +1843,7 @@ export class TournamentTest {
     this.selfRollRule = tournamentSelfRollOption(selfRollRule);
     this.actionRollRule = tournamentActionRollOption(actionRollRule);
     this.selfStatRule = tournamentSelfStatOption(selfStatRule);
+    this.lastResortRule = tournamentLastResortOption(lastResortRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
     // rule below asks, so a run with no registry behaves exactly as it did before them.
@@ -1843,6 +1878,8 @@ export class TournamentTest {
     this.selfRollOn = this.selfRollRule >= 1;
     this.actionRollOn = this.actionRollRule >= 1;
     this.selfStatOn = this.selfStatRule >= 1 && this.effectsOn;
+    // Last Resort needs no registry: the rule is the move's own text, and the key is enough.
+    this.lastResortOn = this.lastResortRule >= 1;
     /**
      * WHETHER TO RECORD WHY A POKEMON'S HEALTH MOVED AT THE END OF A TURN.
      *
@@ -1909,6 +1946,8 @@ export class TournamentTest {
     this.screenedHits = [];
     this.best = new Map();
     this.bestSafe = new Map();
+    this.bestNoLr = new Map();
+    this.bestSafeNoLr = new Map();
     this.speeds = new Map();
     this.cells = new Map();
     this.calcs = 0;
@@ -2439,6 +2478,18 @@ export class TournamentTest {
     // The attacks that leave the partner alone, and whether any does not.
     unit.safeAttacks = unit.attacks.filter((slot) => !unit.moves[slot].allyHit);
     unit.allyHits = unit.safeAttacks.length < unit.attacks.length;
+    // LAST RESORT (TOURNAMENT_LAST_RESORT): its slot, the bits of every OTHER move it waits for,
+    // and the two attack lists without it, for `strike` while it is not yet ready. `lrReach`
+    // is the static answer for a caller with no Pokemon state to ask -- reachable when it has
+    // at most one other move, which is how the move is run.
+    unit.lastResortSlot = unit.moves.findIndex((info) => info?.key === "lastresort");
+    unit.lrOthers = 0;
+    if (unit.lastResortSlot >= 0) {
+      unit.moves.forEach((info, slot) => { if (info?.name && slot !== unit.lastResortSlot) unit.lrOthers |= 1 << slot; });
+      unit.attacksNoLr = unit.attacks.filter((slot) => slot !== unit.lastResortSlot);
+      unit.safeAttacksNoLr = unit.safeAttacks.filter((slot) => slot !== unit.lastResortSlot);
+    }
+    unit.lrReach = unit.lastResortSlot < 0 || bitCount(unit.lrOthers) <= 1;
     // Whether ANY of its attacks reads its own HP, so `strike`'s cache key only widens for the
     // units that need it (TOURNAMENT_FALLOFF).
     unit.readsOwnHp = unit.attacks.some((slot) => unit.moves[slot].hpPower);
@@ -3066,18 +3117,23 @@ export class TournamentTest {
    * The attacker's best attack into the defender on this board (ties go to the higher priority).
    * `safe`: only the attacks that leave the attacker's partner alone. `burned`: the attacker is burned.
    */
-  strike(att, def, board, atk = 0, spa = 0, safe = false, burned = false, hp = 1, took = 0) {
+  strike(att, def, board, atk = 0, spa = 0, safe = false, burned = false, hp = 1, took = 0, lr = undefined) {
     // `took` joins the key, bucketed the way the HP share is: a retaliation move is worth what
     // its user has taken, so a key that ignored it would hand back the answer for an untouched
     // Pokemon for the rest of the run. Every other move ignores it, so their key merely shifts.
     const tookBucket = this.effectsOn && att.kit?.hasCounter ? hpBucket(Math.max(0, Math.min(1, took))) : HP_BUCKETS - 1;
     const key = ((((((att.id * ID_SPAN + def.id) * 8 + board.w) * 8 + board.t) * 169 + (atk + 6) * 13 + spa + 6) * 2 + (burned ? 1 : 0)) * HP_BUCKETS + (this.falloffRule >= 1 && att.readsOwnHp ? hpBucket(hp) : HP_BUCKETS - 1)) * HP_BUCKETS + tookBucket;
-    const cache = safe ? this.bestSafe : this.best;
+    // LAST RESORT not yet ready (TOURNAMENT_LAST_RESORT): the same search over the list without
+    // it, filed in its own caches so the key above needs no new factor. `lr` is the Pokemon's own
+    // answer where the caller has one; without it the unit's static reach decides.
+    const lrBlocked = this.lastResortOn && att.lastResortSlot >= 0 && !(lr ?? att.lrReach);
+    const cache = lrBlocked ? (safe ? this.bestSafeNoLr : this.bestNoLr) : (safe ? this.bestSafe : this.best);
     let best = cache.get(key);
     if (best !== undefined) return best;
     best = NO_HIT;
     const fx = burned ? 2 : 0;
-    for (const slot of safe ? att.safeAttacks : att.attacks) best = this.better(best, this.moveHit(att, def, slot, board, atk, spa, fx, hp, 0, took));
+    const list = lrBlocked ? (safe ? att.safeAttacksNoLr : att.attacksNoLr) : (safe ? att.safeAttacks : att.attacks);
+    for (const slot of list) best = this.better(best, this.moveHit(att, def, slot, board, atk, spa, fx, hp, 0, took));
     cache.set(key, best);
     return best;
   }
@@ -3135,7 +3191,7 @@ export class TournamentTest {
   /** The most damage a Pokémon's best attack does to any of these (a share of their HP). */
   threatTo(foe, list, board) {
     let danger = 0;
-    for (const own of list) if (alive(own)) danger = Math.max(danger, Math.min(own.hp, this.strike(foe.u, own.u, board, foe.atk, foe.spa, false, foe.burn, foe.hp, foe.took || 0).frac));
+    for (const own of list) if (alive(own)) danger = Math.max(danger, Math.min(own.hp, this.strike(foe.u, own.u, board, foe.atk, foe.spa, false, foe.burn, foe.hp, foe.took || 0, this.lastResortReadyFor(foe)).frac));
     return danger;
   }
 
@@ -3313,6 +3369,9 @@ export class TournamentTest {
       // described board is the same shape either way; with the rule off nothing reads them.
       pp: (unit.moves || []).map((info) => Math.max(0, Math.trunc(Number(info?.pp) || 0))),
       leppa: Boolean(unit.kit.leppa),
+      // A bit per move slot used since this Pokemon last came in (TOURNAMENT_LAST_RESORT).
+      // Seeded whatever the rule says, like `pp`; with the rule off nothing reads it.
+      used: 0,
       // Whether the resistance berry is still uneaten (TOURNAMENT_RBERRY).
       rberry: Boolean(unit.kit.rberry),
       // Set by a hit that took this Pokemon below half and consumed by `refill` at the end
@@ -3396,6 +3455,9 @@ export class TournamentTest {
    */
   enter(m, active, board, events) {
     const k = m.k;
+    // Nothing has been used since it came in (TOURNAMENT_LAST_RESORT). Every arrival passes
+    // through here and a Mega Evolution does not, so the Fake Out of its first turn survives it.
+    m.used = 0;
     if (k.weather) {
       board.w = WEATHERS.indexOf(k.weather);
       board.wt = this.fieldLength(m.u, k.weather);
@@ -4851,6 +4913,33 @@ export class TournamentTest {
     if (m.disabledTurns <= 0) { m.disabledTurns = 0; m.disabledSlot = -1; }
   }
 
+  /**
+   * Can Last Resort be used from `slot` now? (TOURNAMENT_LAST_RESORT)
+   *
+   * True for every other slot and whenever the rule is off, so every caller keeps the list it
+   * had. A Pokemon whose only move is Last Resort waits for nothing.
+   */
+  lastResortReady(m, slot) {
+    if (!this.lastResortOn || !m || !m.u) return true;
+    const lr = m.u.lastResortSlot;
+    if (!(lr >= 0) || slot !== lr) return true;
+    const others = m.u.lrOthers || 0;
+    return ((m.used || 0) & others) === others;
+  }
+
+  /** Whether this Pokemon's Last Resort, if it has one, may be used now. */
+  lastResortReadyFor(m) {
+    return !m || !m.u || !(m.u.lastResortSlot >= 0) ? true : this.lastResortReady(m, m.u.lastResortSlot);
+  }
+
+  /** The move behind this action counts as used since entry (TOURNAMENT_LAST_RESORT). */
+  markUsed(m, a) {
+    if (!this.lastResortOn || !m || !m.u || !a) return;
+    let slot = a.hit ? a.hit.slot : a.slot;
+    if (!(slot >= 0) && a.move) slot = m.u.moves.findIndex((info) => info?.name === a.move);
+    if (slot >= 0) m.used = (m.used || 0) | (1 << slot);
+  }
+
   hasPp(m, slot) {
     if (!this.ppOn || !m || !Array.isArray(m.pp)) return true;
     const left = m.pp[slot];
@@ -5240,7 +5329,7 @@ export class TournamentTest {
     let bestScore = -1;
     for (const foe of foes) {
       if (!alive(foe)) continue;
-      let hit = this.strike(m.u, foe.u, board, m.atk, m.spa, false, m.burn, m.hp, m.took || 0);
+      let hit = this.strike(m.u, foe.u, board, m.atk, m.spa, false, m.burn, m.hp, m.took || 0, this.lastResortReadyFor(m));
       if (partner && hit.frac > 0 && m.u.moves[hit.slot].allyHit) hit = this.spareThePartner(m, foe, hit, foes, partner, board);
       if (first >= 0) hit = this.better(hit, this.hitOn(m, foe, first, board, false));
       if (hit.frac <= 0) continue;
@@ -5267,7 +5356,7 @@ export class TournamentTest {
       if (h.spread) for (const other of foes) if (alive(other) && other !== foe) value += this.hitScore(this.hitOn(m, other, h.slot, board, false).frac, other);
       return value;
     };
-    const safe = this.strike(m.u, foe.u, board, m.atk, m.spa, true, m.burn, m.hp, m.took || 0);
+    const safe = this.strike(m.u, foe.u, board, m.atk, m.spa, true, m.burn, m.hp, m.took || 0, this.lastResortReadyFor(m));
     return worth(hit) - this.hitScore(own, partner) > worth(safe) ? hit : safe;
   }
 
@@ -5414,7 +5503,7 @@ export class TournamentTest {
       let saved = 0;
       for (const own of mine) {
         if (!alive(own)) continue;
-        const hit = this.strike(foe.u, own.u, board, foe.atk, foe.spa, false, foe.burn, foe.hp, foe.took || 0);
+        const hit = this.strike(foe.u, own.u, board, foe.atk, foe.spa, false, foe.burn, foe.hp, foe.took || 0, this.lastResortReadyFor(foe));
         if (hit.frac <= 0) continue;
         const move = foe.u.moves[hit.slot];
         let cut = 0;
@@ -5448,7 +5537,7 @@ export class TournamentTest {
       let saved = 0;
       for (const own of mine) {
         if (!alive(own)) continue;
-        const hit = this.strike(foe.u, own.u, board, foe.atk, foe.spa, false, false, foe.hp);
+        const hit = this.strike(foe.u, own.u, board, foe.atk, foe.spa, false, false, foe.hp, 0, this.lastResortReadyFor(foe));
         if (hit.frac > 0 && foe.u.moves[hit.slot].physical) saved = Math.max(saved, Math.min(hit.frac, own.hp) * 0.5 * 2);
       }
       const value = saved + 0.12;
@@ -5630,7 +5719,7 @@ export class TournamentTest {
         bump(1 / Math.max(1, carriers), "fakeout");
       }
       // Knocked out first: only the foes that move before this lead at this priority count.
-      const best = this.strike(foe.u, m.u, board, foe.atk, foe.spa, false, foe.burn, foe.hp, foe.took || 0);
+      const best = this.strike(foe.u, m.u, board, foe.atk, foe.spa, false, foe.burn, foe.hp, foe.took || 0, this.lastResortReadyFor(foe));
       const before = best.priority > pr || (best.priority === pr && this.speed(foe, board) > sp);
       // `strike` is cached per attacker/defender and has no idea how many of OUR side are
       // standing, so a split move comes back as both darts into this one lead. It is not:
@@ -6070,6 +6159,19 @@ export class TournamentTest {
       // it is skipped -- the charge turn, where `charging` is not yet set, is the one that
       // paid.
       if (this.ppOn && !m.charging) this.spendPp(m, a.hit ? a.hit.slot : a.slot);
+      // LAST RESORT (TOURNAMENT_LAST_RESORT): refused if it got here before every other move
+      // was used -- no generator offers it, but a cached or planned action can still arrive --
+      // and otherwise this move now counts as used. Read before the mark, so Last Resort's own
+      // use never satisfies itself.
+      if (this.lastResortOn) {
+        const slot = a.hit ? a.hit.slot : a.slot;
+        if (slot >= 0 && !this.lastResortReady(m, slot)) {
+          events?.push({ s, kind: "fails", actor: m.u, target: a.target?.u, move: m.u.moves[slot]?.name || a.move });
+          m.acted = a.kind;
+          continue;
+        }
+        if (!m.charging) this.markUsed(m, a);
+      }
       // A move that does not finish this turn (TOURNAMENT_CHARGE). The charge turn is ordered
       // and spent exactly like any other action -- it simply deals no damage. Read from `pre`,
       // like every other condition, so a run of simultaneous actions sees the state its run

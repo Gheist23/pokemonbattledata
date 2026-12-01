@@ -1617,7 +1617,7 @@ async function musicForBattle(on) {
 /**
  * Why the game will not take this move this turn, or "" when it will.
  *
- * Only the two rules that really remove a move are named; anything else gets the plain sentence
+ * Only the three rules that really remove a move are named; anything else gets the plain sentence
  * rather than a guess at a reason.
  */
 function whyRefused(move, mon) {
@@ -1628,6 +1628,9 @@ function whyRefused(move, mon) {
   }
   if (!mon.justIn && (name === "fakeout" || name === "firstimpression")) {
     return "Only on the turn it comes in";
+  }
+  if (name === "lastresort" && (mon.lastResortWaits || []).length) {
+    return `Use ${mon.lastResortWaits.join(", ")} first`;
   }
   return "Not available this turn";
 }

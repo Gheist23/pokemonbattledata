@@ -587,6 +587,20 @@ export class Solver {
           ? Math.max(1, Math.trunc(Number(row.toxTurns) || 1))
           : 0;
         m.justIn = Boolean(row.justIn);
+        // WHICH MOVES IT HAS USED SINCE IT CAME IN (TOURNAMENT_LAST_RESORT). A row that says so --
+        // the played game's rebuilt boards, by move NAME because a rolled set's slots differ -- is
+        // believed. A described board does not say, so a Pokemon that has been in counts as
+        // having spent its first-turn moves: Fake Out and First Impression can only ever be used
+        // on its first turn, so anything that has stood a turn has either used them or lost them.
+        // That is what makes Fake Out + Last Resort ready from a board, and leaves a Last Resort
+        // beside three other moves waiting, as the game does.
+        m.used = 0;
+        const usedNames = Array.isArray(row.used) ? new Set(row.used.map((n) => String(n))) : null;
+        m.u.moves.forEach((info, slot) => {
+          if (!info?.name) return;
+          const spent = usedNames ? usedNames.has(info.name) : (!m.justIn && (info.key === "fakeout" || info.key === "firstimpression"));
+          if (spent) m.used |= 1 << slot;
+        });
         // Protected on the turn just ended, so it cannot protect on this one (TOURNAMENT_GUARD).
         // `slotCandidates` reads this; without it every searched board offered Protect again.
         m.guardedLast = Boolean(row.guardedLast);
@@ -833,6 +847,11 @@ export class Solver {
       if (!t.hasPp(m, slot)) return;
       // Shut off by a Cursed Body (TOURNAMENT_ABILITY_OPS), the same way and in the same place.
       if (t.slotDisabled(m, slot)) return;
+      // Last Resort before every other move has been used since it came in
+      // (TOURNAMENT_LAST_RESORT). Always true for every other move and with the rule off.
+      // Feature-tested: this file and tournament-test.js are cached apart for up to four hours,
+      // and a fresh solver.js meeting a stale engine must not throw on every move.
+      if (typeof t.lastResortReady === "function" && !t.lastResortReady(m, slot)) return;
       const key = info.key;
       if (key === "fakeout") {
         if (!m.justIn) return;
@@ -1249,6 +1268,9 @@ export class Solver {
       out.ix = action.into;
       into.ix = outIx;
       into.justIn = true;
+      // Nothing used since it came in (TOURNAMENT_LAST_RESORT); `enter` says so too, but a
+      // replacement that is not entered this turn would otherwise carry its old bits.
+      into.used = 0;
       // Stat stages are lost the moment a Pokemon leaves the field. Nothing cleared them, so a
       // Pokemon that had been lowered or boosted kept it on the bench and brought it back in.
       // The stage the BOARD was set up with stays on the unit: that is the person's description
@@ -1998,7 +2020,9 @@ export class Solver {
         // one node's statistics for both.
         // `charged` joins it for the same reason: the same Pokemon with and without the boost
         // prices its Electric moves differently, so the two are not one node.
-        ? `${m.u.id}${m.out ? "x" : ""}${m.justIn ? "j" : ""}${m.guardedLast ? "g" : ""}${m.charging ? `c${m.charging}` : ""}${m.charged ? "e" : ""}`
+        // `r`: a Last Resort that is ready offers an action the same Pokemon without it does not
+        // (TOURNAMENT_LAST_RESORT). Only a carrier ever writes it, so no other key moves.
+        ? `${m.u.id}${m.out ? "x" : ""}${m.justIn ? "j" : ""}${m.guardedLast ? "g" : ""}${m.charging ? `c${m.charging}` : ""}${m.charged ? "e" : ""}${m.u.lastResortSlot >= 0 && this.t.lastResortReadyFor?.(m) ? "r" : ""}`
         : "-")).join("."));
       parts.push(state.sides[s].map((m) => `${m.u.id}${m.out ? "x" : ""}`).join("."));
     }

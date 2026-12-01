@@ -100,7 +100,11 @@ else {
   // `run-autobuild-vectors.mjs` and `run-optimize-vectors.mjs` already guard it this way.
   if (!records.size) for (const record of siteMeta.pokemon) records.set(record.name, record);
 
-  const evaluator = new TeamEvaluator(null, engine, "Doubles", testCase.settings, { pairedSpreads: testCase.record?.rules?.paired_spreads ?? null, scoreRules: testCase.record?.rules?.score_composition ?? null, checkRules: testCase.record?.rules?.team_checks ?? null, selfCost: testCase.record?.rules?.self_cost ?? null });
+  // `lastResortRule: 0` likewise predates the Last Resort rule (tests/run-last-resort-sets.mjs).
+  // `speedAnswersRule: 0`: the app recorded this before V565, when Opposing Speed Control counted
+  // priority per distinct move and wrote no priority summary line. The rule's own suite is
+  // tests/run-speed-answers.mjs, which asserts this flag is still here.
+  const evaluator = new TeamEvaluator(null, engine, "Doubles", testCase.settings, { pairedSpreads: testCase.record?.rules?.paired_spreads ?? null, scoreRules: testCase.record?.rules?.score_composition ?? null, checkRules: testCase.record?.rules?.team_checks ?? null, selfCost: testCase.record?.rules?.self_cost ?? null, speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0 });
   evaluator.setMetaRecords([...records.values()]);
   const evaluation = new TeamEvaluation(evaluator);
   evaluation.knownTeams = knownTeams;

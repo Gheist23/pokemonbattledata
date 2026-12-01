@@ -10,6 +10,7 @@ import { DamageEngine, PINCH_ABILITIES, applyChainedModifiers, compact, defensiv
 import { PAIRED_SPREADS, pairedOption, pointsForNature } from "./nature-spreads.js";
 import { SELF_COST, selfCostOption, selfKo } from "./self-cost.js";
 import { TEAM_CHECK_RULES, teamCheckRulesOption } from "./team-checks.js";
+import { holdsLastResort, lastResortOn, pricedMoves } from "./last-resort.js";
 
 // --- settings (TEAM_ANALYSIS_DEFAULT_SETTINGS_V35 after every override) ---------
 
@@ -403,7 +404,7 @@ export class TeamEvaluator {
    *   All four are on in production; a run recorded before one of them replays with it off.
    */
   constructor(data, engine, format, settings, { pairedSpreads = PAIRED_SPREADS, scoreRules = SCORE_RULES, checkRules = TEAM_CHECK_RULES, selfCost = SELF_COST, koLabel = KO_LABEL_ON, chargeKo = CHARGE_KO_ON, speedAbilityRule = undefined, duplicateMegaRule = undefined, statProfileRule = undefined, fieldDependencyRule = undefined, speedPlanRule = undefined,
-    fieldSetterRule = undefined, megaExclusivityRule = undefined, itemClauseRankingRule = undefined } = {}) {
+    speedAnswersRule = undefined, lastResortRule = undefined, fieldSetterRule = undefined, megaExclusivityRule = undefined, itemClauseRankingRule = undefined } = {}) {
     this.pairedSpreads = pairedOption(pairedSpreads);
     this.scoreRules = scoreRulesOption(scoreRules);
     // V514 Team Building Checks. TeamChecks reads it off the evaluator, so nothing
@@ -417,6 +418,14 @@ export class TeamEvaluator {
     // V557: whether an unusable Trick Room is still paid for as a speed plan. Every recorded
     // vector was made while it was, so those suites pass 0.
     this.speedPlanRule = speedPlanRule;
+    // V565: priority Abilities, priority that acts on an opponent, and knocking out the Trick
+    // Room setter counted above being slow. Every recorded vector predates it, so those suites
+    // pass 0; absent means production (on).
+    this.speedAnswersRule = speedAnswersRule;
+    // Last Resort is priced only where the set can reach it, and a set holding it keeps its
+    // empty slots (builder/last-resort.js). Read off the evaluator by Suggestions and Auto Build
+    // too. Every recorded vector predates it, so those suites pass 0; absent means production.
+    this.lastResortRule = lastResortRule;
     // V558: whether a weather or terrain archetype asks for the Ability rather than the move.
     // Every recorded vector predates it, so those suites pass 0.
     this.fieldSetterRule = fieldSetterRule;
@@ -1236,6 +1245,16 @@ export class TeamEvaluator {
   }
 
   bestAttack(attacker, defender, moves = null) {
+    // LAST RESORT, only where the set can use it (builder/last-resort.js): beside two or more
+    // other moves it is a move that waits until turn four, not this Pokemon's best attack.
+    if (lastResortOn(this)) {
+      const given = moves || attacker.moves || [];
+      const priced = pricedMoves(given, attacker.moves);
+      if (priced !== given) {
+        if (!priced.length) return { score: 0, label: "No damage", full_label: "No damage", move: "—", hits: 99, chance: 0, full_hits: 99, full_chance: 0, percent: "0-0%" };
+        moves = priced;
+      }
+    }
     if (this.perMoveAttacks) return this.bestAttackPerMove(attacker, defender, moves);
     const cacheKey = `${monSignature(attacker)}>${monSignature(defender)}>${(moves || attacker.moves || []).join(",")}`;
     const cached = this.attackCache.get(cacheKey);
@@ -1681,6 +1700,13 @@ export class TeamEvaluator {
   /** common_moves (V61 over V35 over V33) */
   commonMoves(name, selected, limit) {
     const cap = Math.min(limit, this.settings.calc_move_limit);
+    // A set holding Last Resort keeps its empty slots: they are what make the move usable, so
+    // topping them up with usage moves would price moves it does not have AND a Last Resort it
+    // could then never reach (builder/last-resort.js).
+    if (lastResortOn(this) && holdsLastResort(selected)) {
+      return uniqueTa((selected || []).map((m) => String(m ?? "").trim()).filter(Boolean))
+        .filter((m) => !this.excludedMoves.has(String(m).trim().toLowerCase())).slice(0, cap);
+    }
     const inner = Math.max(cap, 8);
     const moves = uniqueTa([...(selected || []), ...this.usagePairs(name, "move", inner).map(([m]) => m)]).slice(0, inner);
     return moves.filter((m) => !this.excludedMoves.has(String(m).trim().toLowerCase())).slice(0, cap);

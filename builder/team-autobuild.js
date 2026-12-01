@@ -29,6 +29,7 @@
 
 import { compact } from "./engine.js";
 import { GUARANTEED_MOVE_SHARE, describeChanges, effectiveAbility, enforce, formatShare, lockedKeys, moveShares } from "./guaranteed-moves.js";
+import { holdsLastResort, lastResortOn } from "./last-resort.js";
 import { AutoBuildSearch, additionForPage } from "./autobuild-search.js";
 import { AutoBuildArchetype, archetypeDisplay, archetypeKey, candidateKey, manualArchetype, resolveAutomaticArchetype, topMetaKeys } from "./autobuild-archetype.js";
 import { metaPriorityOption, promoteMetaTier } from "./autobuild-meta-priority.js";
@@ -146,6 +147,9 @@ export class TeamAutoBuild {
     const locked = own.length < 4 ? this.lockedMoves({ pokemon, item, ability }, teamEntries || [{ pokemon, item, ability, moves: own }]).map((l) => l.move) : [];
     let moves = uniqueNames([...(entry.moves || []), ...locked, ...(common.moves || []), ...this.sg.usage(pokemon, "move", 20)], 4);
     if (moves.length < 4) moves = uniqueNames([...moves, ...this.learnable(pokemon, form)], 4);
+    // A set holding Last Resort keeps its empty slots: they are what make it usable
+    // (builder/last-resort.js). Only a guaranteed move it lacks is added.
+    if (lastResortOn(this.ev) && holdsLastResort(own)) moves = uniqueNames([...own, ...locked], 4);
     if (!item) item = "Sitrus Berry";
     const clean = { pokemon, item, form, ability, moves: moves.slice(0, 4) };
     return [clean, this.completeSpread(pokemon, spread)];
@@ -689,6 +693,31 @@ export class TeamAutoBuild {
       this.refineSets(entries, spreads, log, preferredMode);
     }
     this.guaranteeFinished(entries, before, userSlots, log, anchorArchetype);
+    this.lastResortFinished(entries, before, userSlots, log, anchorArchetype);
+  }
+
+  /**
+   * The last word on Last Resort (builder/last-resort.js): a member Auto Build added or changed
+   * that holds it beside two or more other moves is made into Last Resort and one partner, the
+   * guaranteed moves and the archetype's anchor kept. A member of the user's that no step
+   * changed stays as the user wrote it.
+   */
+  lastResortFinished(entries, before, userSlots, log, anchorArchetype = null) {
+    // Feature-tested: team-suggest.js is cached apart from this file, and a stale copy of it has
+    // no `lastResortShape` -- the build must finish without the reshape rather than throw.
+    if (!lastResortOn(this.ev) || typeof this.sg?.lastResortShape !== "function") return;
+    const user = new Set(userSlots || entries.map((_, i) => i));
+    const anchorKeys = new Set((anchorArchetype?.anchor?.moves || []).map(compact));
+    const movesKey = (moves) => (moves || []).map(compact).join(",");
+    entries.forEach((entry, i) => {
+      if (!valid(entry)) return;
+      const was = before[i];
+      const same = Boolean(was) && compact(was.pokemon) === compact(entry.pokemon);
+      if (user.has(i) && same && movesKey(was.moves) === movesKey(entry.moves)) return;
+      const protect = (entry.moves || []).filter((m) => anchorKeys.has(compact(m)));
+      const next = this.sg.lastResortShape(entry.pokemon, entry, entries.filter(valid), protect, log);
+      if (next !== entry) entries[i] = next;
+    });
   }
 
   /**

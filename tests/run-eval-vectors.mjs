@@ -231,6 +231,12 @@ for (const testCase of cases) {
   // ...and `fieldDependencyRule: 0`: no recording carries a `field_dependency` stamp, so every
   // one of them was made before a field was worth what it switches on. tests/run-field-dependency.mjs
   // is the only suite that exercises the rule ON.
+  // ...and `lastResortRule: 0`: recorded while Last Resort was priced beside any number of other
+  // moves and a suggested set could hold it with three of them. tests/run-last-resort-sets.mjs
+  // exercises it ON and asserts this flag is here.
+  // ...and `speedAnswersRule: 0`: these were recorded while Prankster and Gale Wings lifted
+  // nothing in the Speed score and Trick Room paid being slow above knocking out its setter.
+  // V565 changes both; tests/run-speed-answers.mjs exercises it ON and asserts this flag is here.
   // ...and `speedPlanRule: 0`: the flat credit for OWNING Trick Room was paid
   // unconditionally when these were recorded, so they replay under that. V557 withholds
   // part of it from a team hedging between two speed plans; tests/run-speed-plan.mjs is the
@@ -240,7 +246,7 @@ for (const testCase of cases) {
   // item a remaining teammate already holds -- 28.8% of the rows a scan produces on the
   // owner's own team. tests/run-item-clause-ranking.mjs is the only suite that exercises
   // the rule ON.
-  const evaluator = new TeamEvaluator(null, engine, "Doubles", settings, { speedAbilityRule: 0, fieldDependencyRule: 0, megaExclusivityRule: 0, itemClauseRankingRule: 0, speedPlanRule: 0, pairedSpreads: pairedRule(testCase), scoreRules: scoreRule(testCase), checkRules: checkRule(testCase), selfCost: selfCostRule(testCase), koLabel: koLabelRule(testCase), chargeKo: chargeKoRule(testCase) });
+  const evaluator = new TeamEvaluator(null, engine, "Doubles", settings, { speedAbilityRule: 0, fieldDependencyRule: 0, megaExclusivityRule: 0, itemClauseRankingRule: 0, speedPlanRule: 0, speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0, pairedSpreads: pairedRule(testCase), scoreRules: scoreRule(testCase), checkRules: checkRule(testCase), selfCost: selfCostRule(testCase), koLabel: koLabelRule(testCase), chargeKo: chargeKoRule(testCase) });
   // The app's meta rows carry their raw battle-data rows; build the site's meta
   // records from exactly those, so data freshness cannot hide a logic difference.
   const metaRows = testCase.record.meta[0]?.rows || [];

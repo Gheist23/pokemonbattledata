@@ -309,6 +309,17 @@ export function teamFromKnown(data, format, team) {
  */
 const PINNED_SAID = [["slp", "Asleep", "sleep"], ["frz", "Frozen", "freeze"], ["brn", "Burned", "burn"],
   ["tox", "Badly poisoned", "toxic"], ["psn", "Poisoned", "poison"], ["par", "Paralysed", "paralysis"]];
+/**
+ * The moves this Pokemon's Last Resort is still waiting for, by name: every OTHER move it knows
+ * that it has not used since it came in. Empty without a Last Resort, and once it is ready.
+ */
+function lastResortWaits(m) {
+  const lr = m?.u?.lastResortSlot;
+  if (!(lr >= 0)) return [];
+  return (m.u.moves || []).filter((info, slot) => info?.name && slot !== lr && !((m.used || 0) & (1 << slot)))
+    .map((info) => info.name);
+}
+
 /** The same condition as the key a row carries into `buildState`. */
 function pinnedKey(m) {
   const st = m.st;
@@ -367,6 +378,9 @@ function monView(m, full, record, engine = null) {
     // Why a move may be refused this turn, so the screen can say so rather than dropping it.
     guardedLast: Boolean(m.guardedLast),
     justIn: Boolean(m.justIn),
+    // The moves a Last Resort is still waiting for, by name, so the screen can say which
+    // (TOURNAMENT_LAST_RESORT). Empty for every Pokemon without one, and once it is ready.
+    lastResortWaits: full ? lastResortWaits(m) : [],
     // Beside `status` and not inside it: a confusion stacks with a major status, so a burned
     // and confused Pokemon has to be able to say both.
     confused: Number(m.st?.cnf) || 0,
@@ -859,6 +873,11 @@ export class PlayGame {
       // board the opponent searched said it had not, and it protected every turn of the game
       // while the player -- whose options come off the real board -- correctly could not.
       guardedLast: Boolean(m.guardedLast),
+      // The moves it has used since it came in, by NAME (TOURNAMENT_LAST_RESORT): a rolled set's
+      // slots are not the live set's, and a name it does not carry simply matches nothing.
+      // Without this every board the opponent searched handed its Last Resort back to waiting,
+      // or -- for the player's Pokemon -- never knew the Fake Out had been used.
+      used: (m.u?.moves || []).filter((info, slot) => info?.name && ((m.used || 0) & (1 << slot))).map((info) => info.name),
       // A Focus Sash is used once and a Sitrus Berry is eaten once. `fresh` reads both off the
       // KIT, which is a fact about the set rather than about this battle, so every board the
       // opponent searched handed them back -- and it planned around a Sash that had already

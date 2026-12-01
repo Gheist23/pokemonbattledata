@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pyroar,93,move,1,Heat Wave,97.3%,,,,,,,,
 Pyroar,93,move,2,Protect,96.3%,,,,,,,,
-Pyroar,93,move,3,Overheat,73.4%,,,,,,,,
-Pyroar,93,move,4,Sunny Day,31.4%,,,,,,,,
-Pyroar,93,move,5,Solar Beam,26.1%,,,,,,,,
+Pyroar,93,move,3,Overheat,73.3%,,,,,,,,
+Pyroar,93,move,4,Sunny Day,31.3%,,,,,,,,
+Pyroar,93,move,5,Solar Beam,26.2%,,,,,,,,
 Pyroar,93,move,6,Hyper Voice,19.8%,,,,,,,,
 Pyroar,93,move,7,Scorching Sands,18.6%,,,,,,,,
-Pyroar,93,move,8,Flamethrower,11.2%,,,,,,,,
+Pyroar,93,move,8,Flamethrower,11.3%,,,,,,,,
 Pyroar,93,move,9,Snarl,8.2%,,,,,,,,
 Pyroar,93,move,10,Dark Pulse,4.9%,,,,,,,,
 Pyroar,93,held_item,1,Pyroarite,98.5%,,,,,,,,
@@ -40,7 +40,7 @@ Pyroar,93,stat_alignment,8,Jolly,0.1%,Speed,Sp. Atk,,,,,,
 Pyroar,93,stat_alignment,9,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
 Pyroar,93,stat_alignment,10,Gentle,0.0%,Sp. Def,Defense,,,,,,
 Pyroar,93,stat_points,1,,66.2%,,,2,0,0,32,0,32
-Pyroar,93,stat_points,2,,8.0%,,,0,0,2,32,0,32
+Pyroar,93,stat_points,2,,8.1%,,,0,0,2,32,0,32
 Pyroar,93,stat_points,3,,4.5%,,,0,0,0,32,2,32
 Pyroar,93,stat_points,4,,1.9%,,,1,0,0,32,1,32
 Pyroar,93,stat_points,5,,1.7%,,,0,0,0,32,0,32
@@ -49,6 +49,6 @@ Pyroar,93,stat_points,7,,1.0%,,,4,0,0,32,0,30
 Pyroar,93,stat_points,8,,0.7%,,,3,0,0,32,2,29
 Pyroar,93,stat_points,9,,0.6%,,,6,0,0,32,0,28
 Pyroar,93,stat_points,10,,0.5%,,,0,0,7,32,0,27
-Pyroar,93,ability,1,Unnerve,85.6%,,,,,,,,
+Pyroar,93,ability,1,Unnerve,85.5%,,,,,,,,
 Pyroar,93,ability,2,Moxie,7.4%,,,,,,,,
 Pyroar,93,ability,3,Rivalry,7.1%,,,,,,,,

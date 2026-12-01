@@ -91,9 +91,13 @@ function evaluate(testCase, scoreRules) {
   // whenever the daily data moves, and a real regression would be lost in that noise.
   // `run-autobuild-vectors.mjs` and `run-optimize-vectors.mjs` already guard it this way.
   if (!records.size) for (const record of siteMeta.pokemon) records.set(record.name, record);
+  // `speedAnswersRule` / `lastResortRule` from the recording's own stamps, off when unstamped,
+  // as every other replay suite reads them: this recording predates V565, whose support-priority
+  // part takes the Trick Room six's Helping Hand out of its Speed score.
   const evaluator = new TeamEvaluator(null, engine, "Doubles", testCase.settings, {
     pairedSpreads: testCase.record?.rules?.paired_spreads ?? null,
     scoreRules,
+    speedAnswersRule: testCase?.record?.rules?.speed_answers ?? testCase?.rules?.speed_answers ?? 0, lastResortRule: testCase?.record?.rules?.last_resort ?? testCase?.rules?.last_resort ?? 0,
   });
   evaluator.setMetaRecords([...records.values()]);
   const evaluation = new TeamEvaluation(evaluator);

@@ -23,7 +23,7 @@ import { TeamEvaluator, normalizeSettings, DEFAULT_SETTINGS } from "../builder/t
 import { TeamEvaluation } from "../builder/team-payload.js";
 import {
   PRIORITY_ABILITIES, SPEED_ANSWERS_RULE, TR_ANSWER_CAP, TR_ANSWERS_PER_SETTER, TR_FIRST_STEP,
-  TAILWIND_PRIORITY_STEP, speedAnswersRuleOption, speedAnswersTerms,
+  TAILWIND_PRIORITY_STEP, speedAnswersRuleOption, speedAnswersTerms, speedSummarySentence,
 } from "../builder/team-speed.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -102,9 +102,14 @@ const has = (lines, pattern) => (lines || []).some((line) => pattern.test(String
   ok("Gale Wings does not lift a Fire attack", answers(["Flare Blitz"], "Gale Wings").length === 0);
   ok("without the Ability nothing is lifted", answers(["Encore", "Brave Bird", "Tailwind"], "Infiltrator").length === 0);
   ok("a move already priority keeps its plain name", answers(["Fake Out"], "Prankster").join() === "Fake Out", answers(["Fake Out"], "Prankster").join());
-  const old = speed.priorityMoves(["Fake Out", "Helping Hand", "Detect", "Protect", "Sucker Punch"]);
-  const now = answers(["Fake Out", "Helping Hand", "Detect", "Protect", "Sucker Punch"], "");
-  ok("with no priority Ability the list is exactly the old one", JSON.stringify(old) === JSON.stringify(now), `${old} / ${now}`);
+  // SUPPORT PRIORITY IS NOT SPEED (the owner's decision, 1 Dec 2026). The old list counted all
+  // of these; the new one keeps only the moves that act on an opponent.
+  const support = ["Fake Out", "Helping Hand", "Detect", "Wide Guard", "Quick Guard", "Rage Powder", "Protect", "Sucker Punch"];
+  const old = speed.priorityMoves(support);
+  ok("the old list counted support priority", ["Helping Hand", "Detect", "Wide Guard", "Quick Guard", "Rage Powder"].every((m) => old.includes(m)), old.join());
+  ok("the new list keeps only what acts on an opponent", JSON.stringify(answers(support, "")) === JSON.stringify(["Fake Out", "Sucker Punch"]), answers(support, "").join());
+  ok("Prankster cannot bring support back", JSON.stringify(answers(["Follow Me", "Ally Switch", "Helping Hand", "Encore"], "Prankster")) === JSON.stringify(["Encore (Prankster)"]),
+    answers(["Follow Me", "Ally Switch", "Helping Hand", "Encore"], "Prankster").join());
   ok("Follow Me does not arrive through the table (record says 0, it never counted)", answers(["Follow Me"], "").length === 0);
 }
 
@@ -150,6 +155,13 @@ const has = (lines, pattern) => (lines || []).some((line) => pattern.test(String
   ok("the Trick Room part opens with the setters, one by one",
     has(on.trick_lines, /^Trick Room moves last, so a knockout on its setter lands before it goes up\. The meta's \d+ setters?: /), (on.trick_lines || [])[0]);
   ok("the Speed Abilities did not move this team's Standard Speed", near(on.standard, off.standard), `${on.standard} / ${off.standard}`);
+  // The summary line said "Standard Speed uses raw Speed only, no priority moves" over a number
+  // that adds both, and "N Trick Room users" for the META's setters.
+  ok("the summary says what Standard Speed really adds", String(on.summary).startsWith(speedSummarySentence(30, (on.trick_users || []).length)),
+    String(on.summary));
+  ok("and no longer claims raw Speed only", !/raw Speed only/.test(String(on.summary)) && /of them run/.test(String(on.summary)));
+  ok("rule off: the old sentence, which every recording carries", /Standard Speed uses raw Speed only, no priority moves\./.test(String(off.summary)));
+  ok("one setter reads in the singular", /1 of them runs Trick Room/.test(speedSummarySentence(30, 1)));
 
   const pOn = speedOf(PRIORITY).speed;
   const pOff = speedOf(PRIORITY, { speedAnswersRule: 0 }).speed;
@@ -164,6 +176,25 @@ const has = (lines, pattern) => (lines || []).some((line) => pattern.test(String
   ok("rule off: no Ability lifts anything", !has(pOff.standard_lines, /\(Prankster\)|\(Gale Wings\)/));
   ok("priority Abilities raise Opposing Speed Control", pOn.opposing_tailwind > pOff.opposing_tailwind, `${pOn.opposing_tailwind} / ${pOff.opposing_tailwind}`);
   ok("and Standard Speed", pOn.standard > pOff.standard, `${pOn.standard} / ${pOff.standard}`);
+
+  // Support priority: the six the owner's decision is about, in miniature.
+  const SUPPORT = [
+    set("Indeedee", "Indeedee-F", "Psychic Seed", "Psychic Surge", "Bold", [32, 0, 32, 0, 2, 0], ["Helping Hand", "Follow Me", "Psychic", "Protect"]),
+    set("Amoonguss", "", "Rocky Helmet", "Regenerator", "Relaxed", [32, 0, 32, 0, 2, 0], ["Rage Powder", "Spore", "Pollen Puff", "Protect"]),
+    set("Garchomp", "", "Life Orb", "Rough Skin", "Jolly", [2, 32, 0, 0, 0, 32], ["Earthquake", "Dragon Claw", "Rock Slide", "Detect"]),
+    set("Incineroar", "", "Sitrus Berry", "Intimidate", "Careful", [32, 0, 0, 0, 32, 2], ["Fake Out", "Flare Blitz", "Parting Shot", "Knock Off"]),
+    set("Rotom", "Rotom-Wash", "Sitrus Berry", "Levitate", "Modest", [32, 0, 0, 32, 2, 0], ["Hydro Pump", "Thunderbolt", "Will-O-Wisp", "Protect"]),
+    set("Gholdengo", "", "Choice Specs", "Good as Gold", "Modest", [2, 0, 0, 32, 0, 32], ["Make It Rain", "Shadow Ball", "Nasty Plot", "Protect"]),
+  ];
+  const sOn = speedOf(SUPPORT).speed;
+  const sOff = speedOf(SUPPORT, { speedAnswersRule: 0 }).speed;
+  const pressure = (speed) => (speed.standard_lines || []).filter((line) => String(line).startsWith("Priority pressure: "));
+  ok("rule off: Helping Hand, Rage Powder and Detect were priority pressure",
+    /Helping Hand/.test(pressure(sOff).join()) && /Rage Powder/.test(pressure(sOff).join()) && /Detect/.test(pressure(sOff).join()), pressure(sOff).join());
+  ok("rule on: only the Fake Out is", JSON.stringify(pressure(sOn)) === JSON.stringify(["Priority pressure: Incineroar: Fake Out"]), pressure(sOn).join());
+  ok("and no part of the breakdown calls them priority",
+    !["standard_lines", "tailwind_lines", "trick_lines"].some((k) => (sOn[k] || []).some((line) => /Helping Hand|Rage Powder|Detect/.test(String(line)))));
+  ok("support priority no longer pays into Speed", sOn.standard < sOff.standard && sOn.score < sOff.score, `${sOn.score} / ${sOff.score}`);
 }
 
 // --- 6. V557 sees a live doubler ------------------------------------------------------------------
@@ -193,7 +224,7 @@ const has = (lines, pattern) => (lines || []).some((line) => pattern.test(String
 
 // --- 7. the recorded suites replay the world they were recorded in ---------------------------------
 {
-  for (const name of ["run-eval-vectors.mjs", "run-suggest-vectors.mjs", "run-autobuild-vectors.mjs", "run-trick-room-speed.mjs"]) {
+  for (const name of ["run-eval-vectors.mjs", "run-suggest-vectors.mjs", "run-autobuild-vectors.mjs", "run-trick-room-speed.mjs", "run-score-composition.mjs"]) {
     const source = readFileSync(join(here, name), "utf8");
     ok(`${name} replays each recording under its own speed_answers stamp, off when unstamped`,
       /speedAnswersRule: testCase\?\.record\?\.rules\?\.speed_answers \?\? testCase\?\.rules\?\.speed_answers \?\? 0[,} ]/.test(source));

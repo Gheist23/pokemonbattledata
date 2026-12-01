@@ -1,7 +1,7 @@
 // Where a Team Evaluation score STANDS, next to where it sits on the 0-100 dial.
 //
 // THE PROBLEM THIS SOLVES. Measured over all 1945 complete library teams the shipped table is
-// cut from (1 Dec 2026, re-cut after V565 changed the Speed score), the four scores occupy
+// cut from (1 Dec 2026, re-cut after V565 stopped counting support priority as Speed), the four scores occupy
 // about a sixth of 0-100, and their ends are
 // structurally unreachable rather than merely unoccupied: Offense tops out near 60 because
 // scoring 100 would need every member's two best moves to average 100% damage against all
@@ -11,7 +11,7 @@
 //   synergy  30.9  59.8  62.7  65.5  77.7       3% green /  97% amber /   1% red
 //   offense  25.7  47.2  51.1  53.8  64.1       0% green /  58% amber /  43% red
 //   defense  28.4  44.8  47.6  49.7  60.7       0% green /  24% amber /  77% red
-//   speed    35.0  59.7  67.5  73.7  86.9      38% green /  58% amber /   5% red
+//   speed    29.6  56.9  64.1  69.9  85.9      23% green /  68% amber /  10% red
 //
 // No real team could ever show a green Offense or Defense, three quarters of them were shown a
 // red Defense, and Synergy was amber for 96%. A score's place on the dial and its place among

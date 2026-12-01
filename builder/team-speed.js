@@ -152,12 +152,13 @@ function speedPlanRuleOn(ev) {
  *    unanswered and still maxed the old pair count. Moving first under an opposing Room (slow
  *    enough, or holding a priority move) is `TR_FIRST_STEP` a member.
  *
- * NOT CHANGED, and measured so it is not re-derived: the priority list still counts support
- * priority -- Detect, Wide Guard, Quick Guard, Helping Hand, Rage Powder (`PRIORITY_MOVE_NAMES`
- * and the move table) -- exactly as before; only Protect is left out, as it always was. Leaving
- * those out too was tried: over 120 library teams it moved the Speed score by -3.2 on average
- * and by up to -17 on one team, against +0.2 for everything this rule does. That is a separate
- * decision about what counts as priority, not part of this one.
+ * 3. SUPPORT PRIORITY IS NOT SPEED. `PRIORITY_MOVE_NAMES` and the move table count Helping
+ *    Hand, Detect, Wide Guard, Quick Guard and Rage Powder as priority, so each paid into all
+ *    three components -- "Priority pressure: Indeedee-F: Helping Hand", worth 6.19 Speed on the
+ *    owner's team (34th -> 4th percentile without it). They move first and act on no opponent.
+ *    The owner decided on 1 Dec 2026 that they stop counting: `PRIORITY_NOT_COUNTED` is every
+ *    move that acts on nobody, including what Prankster lifts. Measured over 120 library teams:
+ *    -3.2 on the mean Speed score, -17 on the team that leaned on it most.
  *
  * Opposing Speed Control counts priority per MEMBER under this rule, not per distinct move:
  * Prankster lifts every status move a Pokemon has, and paying each of them would have made one
@@ -185,8 +186,17 @@ export const PRIORITY_ABILITIES = {
   galewings: { name: "Gale Wings", lifts: (record) => String(record?.type || "") === "Flying" },
 };
 
-/** Left out of the priority list, as `priorityMoves` always left it out. Compact ids. */
-export const PRIORITY_NOT_COUNTED = new Set(["protect"]);
+/**
+ * Priority moves that act on no opponent: protection, support and redirection. Never counted as
+ * Speed priority, whether the move table or an Ability puts them in a higher bracket -- a
+ * Prankster Follow Me would otherwise bring back exactly what this leaves out. Compact ids; the
+ * Companion's `speed_answers_v565.PRIORITY_NOT_COUNTED` is the same set.
+ */
+export const PRIORITY_NOT_COUNTED = new Set([
+  "protect", "detect", "spikyshield", "kingsshield", "banefulbunker", "burningbulwark",
+  "silktrap", "obstruct", "maxguard", "endure", "wideguard", "quickguard", "craftyshield",
+  "helpinghand", "allyswitch", "followme", "ragepowder", "spotlight", "magiccoat", "snatch",
+]);
 
 /** `speedAnswersRule` as a flag: absent means production (on), an explicit 0/false means off. */
 export function speedAnswersRuleOption(value) {
@@ -230,6 +240,16 @@ export function speedAnswersTerms({ trAnswers = [], trickUsers = [], slowFlags =
   lines.push(`Moves first under an opposing Trick Room: ${slow} slow member${slow === 1 ? "" : "s"}`
     + `${viaPriority ? `, ${viaPriority} more with priority` : ""} · worth ${pyFixed(firstTerm, 1)} here.`);
   return { coverage, setterTerm, slow, first, viaPriority, firstTerm, lines };
+}
+
+/**
+ * V565: the Speed section's summary line, true this time. The Companion writes the same words
+ * (`speed_answers_v565.summary_sentence`), and its test diffs the two.
+ */
+export function speedSummarySentence(topMeta, metaSetters) {
+  const n = Number(metaSetters) || 0;
+  return `Top ${topMeta} Meta - ${n} of them run${n === 1 ? "s" : ""} Trick Room - Standard Speed is how much of that meta`
+    + " your team outspeeds, plus credit for priority moves and Speed-lowering moves.";
 }
 
 /** V549: whether a live Speed Ability counts as real Speed. Off for recorded replays. */
@@ -390,9 +410,10 @@ export class TeamSpeed {
   }
 
   /**
-   * V565: `priorityMoves`, plus the moves the holder's Ability lifts into a higher bracket.
-   * A lifted move is labelled with it ("Brave Bird (Gale Wings)"), so the breakdown says where
-   * the priority came from. A Prankster Trick Room is -6 and stays out.
+   * V565: `priorityMoves` less support priority (`PRIORITY_NOT_COUNTED`), plus the moves the
+   * holder's Ability lifts into a higher bracket. A lifted move is labelled with it ("Brave Bird
+   * (Gale Wings)"), so the breakdown says where the priority came from. A Prankster Trick Room is
+   * -6 and stays out.
    */
   priorityAnswers(moves, ability) {
     const granted = PRIORITY_ABILITIES[compact(ability)] || null;
@@ -749,7 +770,12 @@ export class TeamSpeed {
     const factor = Math.max(0, Math.min(1, teamMons.length / TEAM_SIZE));
     for (const k of ["trick_room", "opposing_tailwind", "priority"]) speed[k] = clamp((Number(speed[k]) || 0) * factor);
     speed.score = clamp(speed.standard * 0.42 + speed.opposing_tailwind * 0.24 + speed.trick_room * 0.2 + speed.priority * 0.14);
-    speed.summary = `Top ${this.ev.settings.top_meta} Meta - ${(speed.trick_users || []).length} Trick Room users - Standard Speed uses raw Speed only, no priority moves.`;
+    // V565: the old sentence was false twice over. Standard Speed is NOT raw Speed only -- `v65`
+    // adds the Speed-lowering moves and `v67` adds priority on top of the outspeed share -- and
+    // "N Trick Room users" counts the META's setters, which read as the team's own.
+    speed.summary = speedAnswersRuleOn(this.ev)
+      ? speedSummarySentence(this.ev.settings.top_meta, (speed.trick_users || []).length)
+      : `Top ${this.ev.settings.top_meta} Meta - ${(speed.trick_users || []).length} Trick Room users - Standard Speed uses raw Speed only, no priority moves.`;
     return speed;
   }
 

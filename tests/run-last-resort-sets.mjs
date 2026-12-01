@@ -167,7 +167,7 @@ function evaluator(extra = {}) {
 
 // --- 6. the recorded suites replay with the rule off -------------------------------------------------
 {
-  for (const name of ["run-eval-vectors.mjs", "run-suggest-vectors.mjs", "run-autobuild-vectors.mjs", "run-trick-room-speed.mjs"]) {
+  for (const name of ["run-eval-vectors.mjs", "run-suggest-vectors.mjs", "run-autobuild-vectors.mjs", "run-trick-room-speed.mjs", "run-score-composition.mjs"]) {
     const source = readFileSync(join(here, name), "utf8");
     ok(`${name} replays each recording under its own last_resort stamp, off when unstamped`,
       /lastResortRule: testCase\?\.record\?\.rules\?\.last_resort \?\? testCase\?\.rules\?\.last_resort \?\? 0[,} ]/.test(source));

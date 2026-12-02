@@ -368,10 +368,17 @@ check("the dialogs fall back the same way",
     .includes("const ring = has && Number.isFinite(standing.ring) ? standing.ring : score;"),
   "evaluation-view.js standingRing");
 check("the line under the title comes from the calibration, not from the score",
-  page.includes("const note = calibration ? (calibration.note || calibration.label"),
+  page.includes("const note = calibration && !ranked ? (calibration.note || calibration.label"),
   "builder-page.js scoreText");
 check("an empty note draws no line at all, not an empty one",
   page.includes(`note ? h("small", { class: "bd-score-pct"`),
+  "builder-page.js scoreText");
+// THE SKEW THE OWNER SAW. A browser holding the previous score-calibration.js gets
+// note: "percentile" with every ranking, so the card itself has to refuse a line whenever its ring
+// shows a ranking -- not trust `note` to be empty.
+check("a card whose ring shows a ranking writes no line, whatever the calibration's note says",
+  page.includes("const ranked = Number.isFinite(calibration?.percentile);")
+    && page.includes(`const note = calibration && !ranked ? (calibration.note || calibration.label || "") : "";`),
   "builder-page.js scoreText");
 // The hover that explained the number used to hang on the word "percentile". With the word gone
 // it has to be somewhere a pointer can reach, and the ring is where the number is.

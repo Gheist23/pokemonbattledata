@@ -143,8 +143,11 @@
        Cloudflare whatever _headers says, so without a new URL a returning visitor can
        read the old price in the gate for four hours after a price change while the
        checkout already charges the new one. Keyed on the price, not a date, so that
-       tests/run-pricing.mjs can refuse a price change that forgets to bump it. -->
-  <script type="module" src="/builder/builder-page.js?v=p9-89"></script>
+       tests/run-pricing.mjs can refuse a price change that forgets to bump it.
+       The optional ".N" after the price is a plain refresh: bump it to make every returning
+       visitor load a changed page module at once without the price moving. .1 (2 Dec 2026)
+       took the word "percentile" off the score cards, which cached copies went on showing. -->
+  <script type="module" src="/builder/builder-page.js?v=p9-89.1"></script>
   <script>
   // A stale-module guard. The site asks Cloudflare for `no-cache` on /builder/*; measured on
   // the live site it answers `max-age=14400`, so a returning visitor pairs today's HTML with

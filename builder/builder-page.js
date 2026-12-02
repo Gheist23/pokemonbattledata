@@ -1247,9 +1247,16 @@ function ensureScoreAnchors() {
  * A complete team writes nothing under the title: its `note` is empty (score-calibration.js
  * RING_NOTE), and the word "percentile" that used to sit there was removed on the owner's call.
  * The hover that explained the number moved to the ring itself -- see `axisRing`.
+ *
+ * DECIDED HERE, NOT ONLY BY `note`. /builder/*.js is served max-age=14400, so a browser can pair
+ * this file with a cached score-calibration.js from before the word was removed, whose `note` is
+ * still "percentile" -- and the owner saw exactly that after the change went live. So a card
+ * whose ring shows a ranking writes no line whatever `note` says, and only a calibration with no
+ * ranking (a partial team's "needs 6") gets one.
  */
 function scoreText(label, calibration, details) {
-  const note = calibration ? (calibration.note || calibration.label || "") : "";
+  const ranked = Number.isFinite(calibration?.percentile);
+  const note = calibration && !ranked ? (calibration.note || calibration.label || "") : "";
   return h("span", { class: "bd-score-text" },
     h("strong", {}, label),
     note ? h("small", { class: "bd-score-pct", title: calibration.title || null }, note) : null,

@@ -190,13 +190,17 @@ ok("the plans page still spells out that cancelling inside it costs nothing",
 // new one, which is the exact failure this whole suite exists to prevent. The ?v= token is part
 // of the module's URL, so bumping it fetches the new module at once. It is keyed on the PRICE
 // rather than on a date precisely so that this suite can refuse a price change that forgets it.
+// An optional ".N" after the price is a refresh for a non-price change (2 Dec 2026: .1 shipped
+// the score cards without the word "percentile"). It cannot stand in for a price bump: the
+// price part still has to match, so a forgotten price change fails exactly as before.
 const BUST = `p${MONTHLY}-${YEARLY}`;
 for (const [page, text, mod] of [
   ["team-builder/index.html", teamBuilderPage, "builder-page.js"],
   ["solver/index.html", solverPage, "solver-page.js"],
 ]) {
+  const tagged = new RegExp(`src="/builder/${mod.replace(/\./g, "\\.")}\\?v=${BUST}(?:\\.\\d+)?"`);
   ok(`${page} loads its module with the current price's cache-bust token`,
-    text.includes(`src="/builder/${mod}?v=${BUST}"`), `expected src="/builder/${mod}?v=${BUST}"`);
+    tagged.test(text), `expected src="/builder/${mod}?v=${BUST}" (optionally .N)`);
   ok(`${page} loads that module exactly once`,
     (text.match(new RegExp(`src="/builder/${mod}`, "g")) || []).length === 1);
   ok(`${page} records why the token is there`, /max-age=14400/.test(text));

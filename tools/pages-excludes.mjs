@@ -17,11 +17,12 @@ import { archivedSeasonPaths, parkedSnapshotPaths } from "./archived-seasons.mjs
 export const devOnlyPaths = [".claude", ".dev.vars", ".license-private-key.txt", "tests"];
 
 /**
- * Those, plus the archived seasons, plus the live season's older dated snapshots.
+ * Those, plus the archived seasons, plus every dated snapshot the upload does not need.
  *
  * The last of these is what keeps a deployment under Cloudflare's 20,000-file cap without
- * anyone having to remember a flag: `parkedSnapshotPaths` keeps the newest few days of each
- * season and leaves out the rest, so the upload stays a fixed size however long a season runs.
+ * anyone having to remember a flag: `parkedSnapshotPaths` keeps the newest few days of the
+ * live season and only the closing day of every finished one, and leaves out the rest, so the
+ * upload stays a fixed size however long a season runs and grows by one snapshot per season.
  *
  * `listDirectory` is passed in rather than imported so a caller can hand over its own reader,
  * and `root` is the tree being published, with forward slashes.

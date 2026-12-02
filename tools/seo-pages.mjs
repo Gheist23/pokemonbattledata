@@ -19,6 +19,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
+import { REGULATION_DETAILS, currentSeasonKeywords, newInCurrentRegulation, regulationSlug } from "./new-pokemon.mjs";
 
 const USAGE_CATEGORIES = { move: "move", held_item: "held_item", ability: "ability" };
 const FORMATS = ["Doubles", "Singles"];
@@ -46,11 +47,13 @@ const FORMATS = ["Doubles", "Singles"];
 // Adding the next one: move the started regulation into REGULATIONS and put the
 // next in NEXT_REGULATION. tests/run-regulations.mjs fails if the two disagree
 // with the keyword set or the note.
-export const REGULATIONS = ["M-A", "M-B", "M-C"];
+// M-D moved in on the day it started (2 Dec 2026, live until 3 Mar 2027). No successor has been
+// announced, so NEXT_REGULATION is null until one is.
+export const REGULATIONS = ["M-A", "M-B", "M-C", "M-D"];
 
 /** The ruleset that has not started yet, and the day it does (`YYYY-MM-DD`, the
  *  official start). Null when there is no announced next one. */
-export const NEXT_REGULATION = { name: "M-D", from: "2026-12-02" };
+export const NEXT_REGULATION = null;
 
 /** Every regulation the ladder has actually been played under, as of `on`. */
 export function startedRegulations(on = new Date()) {
@@ -498,6 +501,14 @@ export function writeSeoPages(ctx) {
         if (learners) factRows.push(["Pokemon that can learn it", String(learners.size)]);
       }
       if (owners.length) factRows.push(["Pokemon with this ability", String(owners.length)]);
+      // An item the regulation in force added keeps saying so once it has usage: the page
+      // stops being a placeholder the day the ladder records it, which is the week people
+      // search "<item> Regulation M-D" (tools/new-pokemon.mjs newInCurrentRegulation).
+      const added = category === "held_item" ? newInCurrentRegulation(entry.name) : null;
+      if (added) {
+        const day = new Date(`${added.from}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+        factRows.push(["New in", `Regulation ${added.regulation} (${day})`]);
+      }
       factRows.push(["Pokemon using it in ranked play", String(users)]);
       const topUser = (label, best) => best && factRows.push([
         label,
@@ -510,7 +521,7 @@ export function writeSeoPages(ctx) {
       const lead = category === "move"
         ? `${entry.name} usage in Pokemon Champions: which Pokemon run ${entry.name}, how often they carry it, and the move's type, power and accuracy.`
         : category === "held_item"
-          ? `${entry.name} usage in Pokemon Champions: every Pokemon that commonly holds ${entry.name} in ranked Doubles and Singles, with usage percentages.`
+          ? `${entry.name} usage in Pokemon Champions${added ? `, new in Regulation ${added.regulation}` : ""}: every Pokemon that commonly holds ${entry.name} in ranked Doubles and Singles, with usage percentages.`
           : `${entry.name} usage in Pokemon Champions: which Pokemon run ${entry.name} in ranked play and how often, plus every species that can have the ability.`;
 
       // Items have their own artwork; a move leads with its type icon instead.
@@ -552,6 +563,7 @@ export function writeSeoPages(ctx) {
       ].join("");
 
       const related = linkList(`More Pokemon Champions ${plural}`, [
+        ...(added ? [{ href: `/${added.slug}/`, label: `Everything new in Regulation ${added.regulation}` }] : []),
         { href: `/${dirName}/`, label: `All ${plural}` },
         { href: "/rankings/most-used/", label: "Most used Pokemon" },
         { href: "/meta/doubles/", label: "Doubles meta" },
@@ -592,7 +604,8 @@ export function writeSeoPages(ctx) {
           `${entry.name} usage stats`,
           `${entry.name} best users`,
           `Pokemon Champions ${plural}`,
-          `Pokemon Champions ${singular.toLowerCase()} usage`
+          `Pokemon Champions ${singular.toLowerCase()} usage`,
+          ...(added ? [`${entry.name} Regulation ${added.regulation}`, `Pokemon Champions Regulation ${added.regulation} items`] : [])
         ],
         jsonLd,
         staticContent: shell({
@@ -611,11 +624,34 @@ export function writeSeoPages(ctx) {
     // deserve a page: the item is real, people search for it, and the page can
     // say plainly that no ranked usage has been recorded yet.
     if (category === "held_item" && typeof spriteNames === "function") {
+      // An item a regulation just added is exactly what people search for the week it lands,
+      // so its page says when it arrived and what it does (tools/new-pokemon.mjs and the same
+      // effect-descriptions.json the profile pages read).
+      const itemTexts = (() => {
+        try {
+          return JSON.parse(readFileSync(join(cwd, "tools", "effect-descriptions.json"), "utf8")).items || {};
+        } catch {
+          return {};
+        }
+      })();
+      const addedIn = (item) => {
+        for (const [regulation, details] of Object.entries(REGULATION_DETAILS)) {
+          if ((details.newItems || []).includes(item) || (details.newMegas || []).some((mega) => mega.stone === item)) {
+            return { regulation, from: details.from, mega: (details.newMegas || []).find((mega) => mega.stone === item)?.form || "" };
+          }
+        }
+        return null;
+      };
+      const longDay = (isoDay) => new Date(`${isoDay}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
       for (const name of spriteNames("item")) {
         if (byName.has(name)) continue;
         const slug = entitySlug(dirName, name);
         const url = `${siteUrl}/${dirName}/${slug}/`;
-        const lead = `${name} in Pokemon Champions. This held item is in the game, but no ranked Doubles or Singles usage has been recorded for it yet.`;
+        const effect = itemTexts[name] || "";
+        const added = addedIn(name);
+        const lead = added
+          ? `${name} is new in Pokemon Champions Regulation ${added.regulation} (from ${longDay(added.from)}).${added.mega ? ` It is the Mega Stone for ${added.mega}.` : ""}${effect && !added.mega ? ` ${effect}` : ""} No ranked Doubles or Singles usage has been recorded for it yet.`
+          : `${name} in Pokemon Champions. This held item is in the game, but no ranked Doubles or Singles usage has been recorded for it yet.`;
         const jsonLd = collectionJsonLd({
           url, title: `${name} - Pokemon Champions Item`, description: lead,
           keywords: [name, `${name} Pokemon Champions`, `${name} pokemon champions item`]
@@ -629,7 +665,8 @@ export function writeSeoPages(ctx) {
           dir: [dirName, slug], url,
           title: `${name} - Pokemon Champions Item`,
           description: lead,
-          keywords: [name, `${name} Pokemon Champions`, `${name} pokemon champions`, `${name} usage`, "Pokemon Champions held items"],
+          keywords: [name, `${name} Pokemon Champions`, `${name} pokemon champions`, `${name} usage`, "Pokemon Champions held items",
+            ...(added ? [`${name} Regulation ${added.regulation}`, `Pokemon Champions Regulation ${added.regulation} items`] : [])],
           jsonLd,
           staticContent: shell({
             eyebrow: "Pokemon Champions Item",
@@ -639,11 +676,14 @@ export function writeSeoPages(ctx) {
               `<div><h2>${escapeHtml(name)} at a glance</h2>` +
               factTable([
                 ["Item", name],
+                ...(effect ? [["Effect", effect]] : []),
+                ...(added ? [["New in", `Regulation ${added.regulation} (${longDay(added.from)})`]] : []),
                 ["Pokemon using it in ranked play", "0 so far"],
                 ["Tracked in", "Doubles and Singles ranked battle data"]
               ]) + "</div></div>" +
               `<p>Usage is rebuilt from ladder snapshots every day. As soon as a ranked Pokemon is recorded holding ${escapeHtml(name)}, it will appear here.</p>`,
             related: linkList("Pokemon Champions items", [
+              ...(added ? [{ href: `/${regulationSlug(added.regulation)}/`, label: `Everything new in Regulation ${added.regulation}` }] : []),
               { href: `/${dirName}/`, label: "All held items" },
               { href: "/rankings/most-used-items/", label: "Most used items" },
               { href: "/meta/doubles/", label: "Doubles meta" }
@@ -1194,7 +1234,7 @@ export function writeSeoPages(ctx) {
         "Pokemon Champions tier list",
         "Pokemon Champions usage stats",
         "Pokemon Champions most used pokemon",
-        "Pokemon Champions M5"
+        ...currentSeasonKeywords()
       ],
       jsonLd,
       staticContent: shell({

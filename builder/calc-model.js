@@ -456,7 +456,7 @@ export class CalcModel {
     const species = `${mon.pokemon_name} ${mon.form_name}`.toLowerCase().replace(/[^a-z0-9]+/g, "");
     const extra = { hp: [], attack: [], defense: [], sp_attack: [], sp_defense: [], speed: [] };
     if (ability === "gorilla tactics") extra.attack.push(["", 1.5]);
-    if (ability === "toxic boost" && ["Poisoned", "Badly Poisoned"].includes(status)) extra.attack.push(["", 1.5]);
+    if (ability === "toxic boost" && ["Poisoned", "Badly Poisoned"].includes(status)) extra.attack.push(["", 2.0]); // Champions: x2
     if (ability === "slow start" && !sideState.slow_start_ended) extra.attack.push(["", 0.5]);
     if (ability === "orichalcum pulse" && weather === "Sun") extra.attack.push(["", 4 / 3]);
     if (ability === "hadron engine" && terrain === "Electric") extra.sp_attack.push(["", 4 / 3]);

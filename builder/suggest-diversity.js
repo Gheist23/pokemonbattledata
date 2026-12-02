@@ -63,9 +63,15 @@ export function perTargetCap(limit, targets) {
   return Math.ceil(rows / buckets);
 }
 
-/** score desc, then position, then name -- the order the list already sorts by. */
-const better = (a, b) => (b.score - a.score) || (a.position - b.position)
+/**
+ * score desc, then position, then name -- the order the list already sorts by. `rankOf`
+ * replaces the score in that order and nowhere else: V575 hands in the score before the
+ * 0-100 limit (`TeamSuggestions.rankOf`), so rows the cap put on 100.0 keep the deep pass's
+ * order instead of falling back to usage (`position`).
+ */
+const orderBy = (rankOf) => (a, b) => (rankOf(b) - rankOf(a)) || (a.position - b.position)
   || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0);
+const better = orderBy((row) => row.score);
 
 /**
  * Shape a ranked row list so no swap target takes more than its share.
@@ -79,9 +85,14 @@ const better = (a, b) => (b.score - a.score) || (a.position - b.position)
  * @param {object|null} report  filled with {cap, offered, limit, yielded} -- `yielded` is one
  *        [taken, best_allowed] pair per time the cap gave way (`best_allowed` null: nothing
  *        admissible was left). A test can then check the rule's own definition on a real team.
+ * @param {((row: object) => number)|null} rankOf  V575: what the rows are ORDERED by -- which
+ *        row is a candidate's best, which is picked first, and the order of the result. The
+ *        margin test keeps reading the shown `score`: it was tuned on that scale. Null keeps
+ *        the score, which is what an unstamped recording replays with.
  * @returns {Array<object>} the shaped list, same length, ordered by merit
  */
-export function selectDiverse(rows, alternates, limit, margin, keyOf, report = null) {
+export function selectDiverse(rows, alternates, limit, margin, keyOf, report = null, rankOf = null) {
+  const order = rankOf ? orderBy(rankOf) : better;
   const take = Math.min(Math.max(0, Math.trunc(limit)), rows.length);
   if (report) Object.assign(report, { cap: take, offered: 0, limit: take, yielded: [] });
   if (take <= 0) return [];
@@ -93,7 +104,7 @@ export function selectDiverse(rows, alternates, limit, margin, keyOf, report = n
     if (seen.has(key)) continue;
     seen.add(key);
     const others = (alternates?.get(key) || []).filter((r) => r && r !== row && Number.isFinite(r.score));
-    byCandidate.push({ key, rows: [row, ...others].sort(better) });
+    byCandidate.push({ key, rows: [row, ...others].sort(order) });
   }
   // How many targets really have a viable row: this is what makes the cap inert on a one-sided
   // team and on an open slot (one pseudo-target "").
@@ -111,9 +122,9 @@ export function selectDiverse(rows, alternates, limit, margin, keyOf, report = n
     let forbidden = null;
     for (const { key, rows: list } of byCandidate) {
       if (taken.has(key)) continue;
-      if (!forbidden || better(list[0], forbidden.row) < 0) forbidden = { key, row: list[0] };
+      if (!forbidden || order(list[0], forbidden.row) < 0) forbidden = { key, row: list[0] };
       const open = list.find((row) => (used.get(targetOf(row)) || 0) < cap);
-      if (open && (!admissible || better(open, admissible.row) < 0)) admissible = { key, row: open };
+      if (open && (!admissible || order(open, admissible.row) < 0)) admissible = { key, row: open };
     }
     // Every target full, or the cap costs more than stage two could ever move a row: yield.
     const pickForbidden = !admissible
@@ -126,5 +137,5 @@ export function selectDiverse(rows, alternates, limit, margin, keyOf, report = n
     used.set(target, (used.get(target) || 0) + 1);
     out.push(pick.row);
   }
-  return out.sort(better);
+  return out.sort(order);
 }

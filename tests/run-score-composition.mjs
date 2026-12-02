@@ -107,8 +107,12 @@ function evaluate(testCase, scoreRules) {
     // unstamped: a recording made before them priced a Focus Sash, Sturdy, Sitrus or Leftovers
     // holder as if it held nothing, and charged a shared weakness from both sides. Their own suites,
     // tests/run-ko-odds-items.mjs and tests/run-shared-weakness-once.mjs, assert these flags are here.
+    // V575 likewise, from the `suggestion_cap_order` stamp, off when unstamped: a recording made
+    // before it ordered the rows the 0-100 limit put on 100.0 by usage. TeamSuggestions reads it off
+    // this evaluator; tests/run-suggest-cap-order.mjs asserts the flag is here.
     koOddsItemsRule: testCase?.record?.rules?.ko_odds_items ?? testCase?.rules?.ko_odds_items ?? 0,
     sharedWeaknessOnceRule: testCase?.record?.rules?.shared_weakness_once ?? testCase?.rules?.shared_weakness_once ?? 0,
+    suggestionCapOrderRule: testCase?.record?.rules?.suggestion_cap_order ?? testCase?.rules?.suggestion_cap_order ?? 0,
   });
   evaluator.setMetaRecords([...records.values()]);
   const evaluation = new TeamEvaluation(evaluator);

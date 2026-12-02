@@ -1,53 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tyranitar,34,move,1,Knock Off,77.8%,,,,,,,,
-Tyranitar,34,move,2,Stealth Rock,47.8%,,,,,,,,
-Tyranitar,34,move,3,Ice Punch,42.2%,,,,,,,,
-Tyranitar,34,move,4,Stone Edge,41.5%,,,,,,,,
-Tyranitar,34,move,5,Earthquake,32.1%,,,,,,,,
-Tyranitar,34,move,6,Rock Tomb,29.1%,,,,,,,,
-Tyranitar,34,move,7,Dragon Dance,16.4%,,,,,,,,
-Tyranitar,34,move,8,Taunt,15.3%,,,,,,,,
-Tyranitar,34,move,9,Rock Slide,11.5%,,,,,,,,
-Tyranitar,34,move,10,Ice Beam,9.8%,,,,,,,,
-Tyranitar,34,held_item,1,Tyranitarite,39.5%,,,,,,,,
-Tyranitar,34,held_item,2,Smooth Rock,18.8%,,,,,,,,
-Tyranitar,34,held_item,3,Leftovers,11.1%,,,,,,,,
-Tyranitar,34,held_item,4,Sitrus Berry,10.1%,,,,,,,,
-Tyranitar,34,held_item,5,Chesto Berry,6.0%,,,,,,,,
-Tyranitar,34,held_item,6,Chople Berry,2.7%,,,,,,,,
-Tyranitar,34,held_item,7,Lum Berry,1.7%,,,,,,,,
-Tyranitar,34,held_item,8,Expert Belt,1.6%,,,,,,,,
-Tyranitar,34,held_item,9,Shuca Berry,1.4%,,,,,,,,
-Tyranitar,34,held_item,10,Focus Sash,1.4%,,,,,,,,
-Tyranitar,34,teammate,1,Garchomp,,,,,,,,,
-Tyranitar,34,teammate,2,Golisopod,,,,,,,,,
-Tyranitar,34,teammate,3,Excadrill,,,,,,,,,
-Tyranitar,34,teammate,4,Corviknight,,,,,,,,,
-Tyranitar,34,teammate,5,Primarina,,,,,,,,,
-Tyranitar,34,teammate,6,Salamence,,,,,,,,,
-Tyranitar,34,teammate,7,Rillaboom,,,,,,,,,
-Tyranitar,34,teammate,8,Scovillain,,,,,,,,,
-Tyranitar,34,teammate,9,Gholdengo,,,,,,,,,
-Tyranitar,34,teammate,10,Gyarados,,,,,,,,,
-Tyranitar,34,stat_alignment,1,Adamant,39.8%,Attack,Sp. Atk,,,,,,
-Tyranitar,34,stat_alignment,2,Careful,30.0%,Sp. Def,Sp. Atk,,,,,,
-Tyranitar,34,stat_alignment,3,Jolly,9.6%,Speed,Sp. Atk,,,,,,
-Tyranitar,34,stat_alignment,4,Impish,7.7%,Defense,Sp. Atk,,,,,,
-Tyranitar,34,stat_alignment,5,Bold,4.0%,Defense,Attack,,,,,,
-Tyranitar,34,stat_alignment,6,Modest,3.8%,Sp. Atk,Attack,,,,,,
-Tyranitar,34,stat_alignment,7,Sassy,1.5%,Sp. Def,Speed,,,,,,
-Tyranitar,34,stat_alignment,8,Brave,1.4%,Attack,Speed,,,,,,
-Tyranitar,34,stat_alignment,9,Calm,0.6%,Sp. Def,Attack,,,,,,
-Tyranitar,34,stat_alignment,10,Relaxed,0.5%,Defense,Speed,,,,,,
-Tyranitar,34,stat_points,1,,14.9%,,,32,0,2,0,32,0
-Tyranitar,34,stat_points,2,,9.5%,,,32,32,0,0,2,0
-Tyranitar,34,stat_points,3,,6.4%,,,32,2,0,0,32,0
-Tyranitar,34,stat_points,4,,5.4%,,,2,32,0,0,0,32
-Tyranitar,34,stat_points,5,,4.8%,,,32,32,2,0,0,0
-Tyranitar,34,stat_points,6,,3.1%,,,20,0,4,10,0,32
-Tyranitar,34,stat_points,7,,2.8%,,,32,32,0,0,0,2
-Tyranitar,34,stat_points,8,,1.9%,,,32,0,0,0,12,22
-Tyranitar,34,stat_points,9,,1.8%,,,32,19,6,0,2,7
-Tyranitar,34,stat_points,10,,1.7%,,,32,0,0,0,32,2
-Tyranitar,34,ability,1,Sand Stream,99.5%,,,,,,,,
-Tyranitar,34,ability,2,Unnerve,0.5%,,,,,,,,
+Tyranitar,29,move,1,Knock Off,91.1%,,,,,,,,
+Tyranitar,29,move,2,Stone Edge,65.4%,,,,,,,,
+Tyranitar,29,move,3,Earthquake,64.0%,,,,,,,,
+Tyranitar,29,move,4,Ice Punch,63.0%,,,,,,,,
+Tyranitar,29,move,5,Stealth Rock,16.5%,,,,,,,,
+Tyranitar,29,move,6,Superpower,15.7%,,,,,,,,
+Tyranitar,29,move,7,Dragon Dance,15.0%,,,,,,,,
+Tyranitar,29,move,8,Rock Tomb,10.5%,,,,,,,,
+Tyranitar,29,move,9,Rock Slide,9.2%,,,,,,,,
+Tyranitar,29,move,10,Rock Blast,9.2%,,,,,,,,
+Tyranitar,29,held_item,1,Assault Vest,39.1%,,,,,,,,
+Tyranitar,29,held_item,2,Tyranitarite,35.2%,,,,,,,,
+Tyranitar,29,held_item,3,Smooth Rock,6.3%,,,,,,,,
+Tyranitar,29,held_item,4,Weakness Policy,6.0%,,,,,,,,
+Tyranitar,29,held_item,5,Chople Berry,4.7%,,,,,,,,
+Tyranitar,29,held_item,6,Leftovers,2.9%,,,,,,,,
+Tyranitar,29,held_item,7,Choice Band,2.1%,,,,,,,,
+Tyranitar,29,held_item,8,Eject Button,1.8%,,,,,,,,
+Tyranitar,29,held_item,9,Chesto Berry,1.6%,,,,,,,,
+Tyranitar,29,held_item,10,Choice Scarf,0.3%,,,,,,,,
+Tyranitar,29,teammate,1,Heatran,,,,,,,,,
+Tyranitar,29,teammate,2,Gyarados,,,,,,,,,
+Tyranitar,29,teammate,3,Latios,,,,,,,,,
+Tyranitar,29,teammate,4,Primarina,,,,,,,,,
+Tyranitar,29,teammate,5,Golisopod,,,,,,,,,
+Tyranitar,29,teammate,6,Meganium,,,,,,,,,
+Tyranitar,29,teammate,7,Garchomp,,,,,,,,,
+Tyranitar,29,teammate,8,Salamence,,,,,,,,,
+Tyranitar,29,teammate,9,Excadrill,,,,,,,,,
+Tyranitar,29,teammate,10,Corviknight,,,,,,,,,
+Tyranitar,29,stat_alignment,1,Adamant,69.8%,Attack,Sp. Atk,,,,,,
+Tyranitar,29,stat_alignment,2,Careful,17.1%,Sp. Def,Sp. Atk,,,,,,
+Tyranitar,29,stat_alignment,3,Jolly,4.7%,Speed,Sp. Atk,,,,,,
+Tyranitar,29,stat_alignment,4,Impish,2.6%,Defense,Sp. Atk,,,,,,
+Tyranitar,29,stat_alignment,5,Relaxed,1.8%,Defense,Speed,,,,,,
+Tyranitar,29,stat_alignment,6,Brave,1.0%,Attack,Speed,,,,,,
+Tyranitar,29,stat_alignment,7,Sassy,1.0%,Sp. Def,Speed,,,,,,
+Tyranitar,29,stat_alignment,8,Bold,1.0%,Defense,Attack,,,,,,
+Tyranitar,29,stat_alignment,9,Modest,0.5%,Sp. Atk,Attack,,,,,,
+Tyranitar,29,stat_alignment,10,Calm,0.3%,Sp. Def,Attack,,,,,,
+Tyranitar,29,stat_points,1,,27.8%,,,32,32,0,0,2,0
+Tyranitar,29,stat_points,2,,6.6%,,,0,32,0,0,32,2
+Tyranitar,29,stat_points,3,,5.0%,,,11,32,0,0,0,23
+Tyranitar,29,stat_points,4,,4.7%,,,32,32,2,0,0,0
+Tyranitar,29,stat_points,5,,4.2%,,,26,9,0,0,31,0
+Tyranitar,29,stat_points,6,,3.9%,,,2,32,0,0,0,32
+Tyranitar,29,stat_points,7,,3.7%,,,32,2,0,0,32,0
+Tyranitar,29,stat_points,8,,3.7%,,,32,32,0,0,0,2
+Tyranitar,29,stat_points,9,,3.4%,,,32,0,2,0,32,0
+Tyranitar,29,stat_points,10,,3.4%,,,32,2,0,0,0,32
+Tyranitar,29,ability,1,Sand Stream,100.0%,,,,,,,,

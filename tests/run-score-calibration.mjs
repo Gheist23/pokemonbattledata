@@ -215,9 +215,13 @@ check("ordinals read correctly, including the teens",
     [21, "21st"], [22, "22nd"], [23, "23rd"], [100, "100th"], [101, "101st"], [111, "111th"]]
     .every(([value, want]) => ordinal(value) === want),
   [1, 2, 3, 11, 12, 13, 21, 111].map((v) => ordinal(v)).join(" "));
-// The ring holds the percentile, so the word under it has to say that is what it is. Without it
-// the card reads "Offense 23" in the same place it used to read "Offense 46".
-check("the word under the ring says what the ring is", RING_NOTE === "percentile");
+// The ring holds the percentile and a complete team's card writes nothing under its title: the
+// word "percentile" was removed on the owner's call (2 Dec 2026). What the number is lives in the
+// ring's hover and spoken label instead -- checked in section 7.
+check("a complete team's card writes no word under its title", RING_NOTE === "",
+  JSON.stringify(RING_NOTE));
+check("and a complete team's calibration carries that empty note",
+  calibrate(table, "offense", 50, 6)?.note === "", JSON.stringify(calibrate(table, "offense", 50, 6)));
 
 // THE VISIBLE LINE. One sentence, no date, no range, no clause about stat spreads -- all of
 // which are still in the hover below. Pinned by length as well as by content, because the way
@@ -363,9 +367,18 @@ check("the dialogs fall back the same way",
   readFileSync(join(root, "builder", "evaluation-view.js"), "utf8")
     .includes("const ring = has && Number.isFinite(standing.ring) ? standing.ring : score;"),
   "evaluation-view.js standingRing");
-check("the word under the ring comes from the calibration, not from the score",
-  page.includes("}, calibration.note || calibration.label"),
+check("the line under the title comes from the calibration, not from the score",
+  page.includes("const note = calibration ? (calibration.note || calibration.label"),
   "builder-page.js scoreText");
+check("an empty note draws no line at all, not an empty one",
+  page.includes(`note ? h("small", { class: "bd-score-pct"`),
+  "builder-page.js scoreText");
+// The hover that explained the number used to hang on the word "percentile". With the word gone
+// it has to be somewhere a pointer can reach, and the ring is where the number is.
+check("the ring carries the hover that says what its number is",
+  page.includes(`title: standing ? (calibration.title || "") : ""`)
+    && /title: title \|\| null/.test(readFileSync(join(root, "builder", "ui.js"), "utf8")),
+  "builder-page.js axisRing -> ui.js scoreRing");
 const view = readFileSync(join(root, "builder", "evaluation-view.js"), "utf8");
 check("the dialogs' rings do the same, so a card and its dialog cannot disagree",
   view.includes("scoreRing(ring, label, { tone: has ? standing.tone"),

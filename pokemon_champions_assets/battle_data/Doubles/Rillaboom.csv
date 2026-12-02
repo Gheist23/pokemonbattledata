@@ -1,53 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rillaboom,2,move,1,Grassy Glide,97.7%,,,,,,,,
-Rillaboom,2,move,2,Fake Out,95.7%,,,,,,,,
-Rillaboom,2,move,3,Wood Hammer,77.6%,,,,,,,,
-Rillaboom,2,move,4,High Horsepower,52.8%,,,,,,,,
-Rillaboom,2,move,5,U-turn,41.0%,,,,,,,,
-Rillaboom,2,move,6,Protect,18.2%,,,,,,,,
-Rillaboom,2,move,7,Knock Off,5.5%,,,,,,,,
-Rillaboom,2,move,8,Drum Beating,2.5%,,,,,,,,
-Rillaboom,2,move,9,Superpower,1.7%,,,,,,,,
-Rillaboom,2,move,10,Drain Punch,1.4%,,,,,,,,
-Rillaboom,2,held_item,1,Miracle Seed,55.6%,,,,,,,,
-Rillaboom,2,held_item,2,Life Orb,21.4%,,,,,,,,
-Rillaboom,2,held_item,3,Occa Berry,4.9%,,,,,,,,
-Rillaboom,2,held_item,4,Grassy Seed,4.6%,,,,,,,,
-Rillaboom,2,held_item,5,Sitrus Berry,3.5%,,,,,,,,
-Rillaboom,2,held_item,6,Eject Button,3.3%,,,,,,,,
-Rillaboom,2,held_item,7,Leftovers,2.3%,,,,,,,,
-Rillaboom,2,held_item,8,Expert Belt,0.7%,,,,,,,,
-Rillaboom,2,held_item,9,Terrain Extender,0.6%,,,,,,,,
-Rillaboom,2,held_item,10,Rocky Helmet,0.5%,,,,,,,,
-Rillaboom,2,teammate,1,Incineroar,,,,,,,,,
-Rillaboom,2,teammate,2,Sneasler,,,,,,,,,
-Rillaboom,2,teammate,3,Raichu,,,,,,,,,
-Rillaboom,2,teammate,4,Garchomp,,,,,,,,,
-Rillaboom,2,teammate,5,Kingambit,,,,,,,,,
-Rillaboom,2,teammate,6,Salamence,,,,,,,,,
-Rillaboom,2,teammate,7,Basculegion,,,,,,,,,
-Rillaboom,2,teammate,8,Gholdengo,,,,,,,,,
-Rillaboom,2,teammate,9,Milotic,,,,,,,,,
-Rillaboom,2,teammate,10,Farigiraf,,,,,,,,,
-Rillaboom,2,stat_alignment,1,Adamant,81.5%,Attack,Sp. Atk,,,,,,
-Rillaboom,2,stat_alignment,2,Brave,5.9%,Attack,Speed,,,,,,
-Rillaboom,2,stat_alignment,3,Sassy,4.5%,Sp. Def,Speed,,,,,,
-Rillaboom,2,stat_alignment,4,Careful,3.2%,Sp. Def,Sp. Atk,,,,,,
-Rillaboom,2,stat_alignment,5,Jolly,2.1%,Speed,Sp. Atk,,,,,,
-Rillaboom,2,stat_alignment,6,Relaxed,1.2%,Defense,Speed,,,,,,
-Rillaboom,2,stat_alignment,7,Impish,1.0%,Defense,Sp. Atk,,,,,,
-Rillaboom,2,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Rillaboom,2,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
-Rillaboom,2,stat_alignment,10,Naive,0.1%,Speed,Sp. Def,,,,,,
-Rillaboom,2,stat_points,1,,10.6%,,,32,32,0,0,0,2
-Rillaboom,2,stat_points,2,,7.6%,,,32,32,0,0,2,0
-Rillaboom,2,stat_points,3,,3.3%,,,24,32,1,0,1,8
-Rillaboom,2,stat_points,4,,2.7%,,,32,25,5,0,3,1
-Rillaboom,2,stat_points,5,,2.7%,,,32,32,2,0,0,0
-Rillaboom,2,stat_points,6,,2.3%,,,2,32,0,0,0,32
-Rillaboom,2,stat_points,7,,1.9%,,,26,30,1,0,4,5
-Rillaboom,2,stat_points,8,,1.9%,,,32,25,0,0,0,9
-Rillaboom,2,stat_points,9,,1.7%,,,32,15,0,0,19,0
-Rillaboom,2,stat_points,10,,1.7%,,,32,0,4,0,30,0
-Rillaboom,2,ability,1,Grassy Surge,99.9%,,,,,,,,
-Rillaboom,2,ability,2,Overgrow,0.1%,,,,,,,,
+Rillaboom,1,move,1,Fake Out,97.9%,,,,,,,,
+Rillaboom,1,move,2,Grassy Glide,97.2%,,,,,,,,
+Rillaboom,1,move,3,Wood Hammer,94.1%,,,,,,,,
+Rillaboom,1,move,4,High Horsepower,69.1%,,,,,,,,
+Rillaboom,1,move,5,U-turn,33.6%,,,,,,,,
+Rillaboom,1,move,6,Protect,3.6%,,,,,,,,
+Rillaboom,1,move,7,Knock Off,1.2%,,,,,,,,
+Rillaboom,1,move,8,Drum Beating,1.0%,,,,,,,,
+Rillaboom,1,move,9,Hammer Arm,0.9%,,,,,,,,
+Rillaboom,1,move,10,Sunny Day,0.4%,,,,,,,,
+Rillaboom,1,held_item,1,Assault Vest,71.0%,,,,,,,,
+Rillaboom,1,held_item,2,Miracle Seed,15.2%,,,,,,,,
+Rillaboom,1,held_item,3,Life Orb,8.7%,,,,,,,,
+Rillaboom,1,held_item,4,Choice Band,1.7%,,,,,,,,
+Rillaboom,1,held_item,5,Occa Berry,1.5%,,,,,,,,
+Rillaboom,1,held_item,6,Eject Button,1.5%,,,,,,,,
+Rillaboom,1,held_item,7,Grassy Seed,0.3%,,,,,,,,
+Rillaboom,1,held_item,8,Sitrus Berry,0.1%,,,,,,,,
+Rillaboom,1,teammate,1,Heatran,,,,,,,,,
+Rillaboom,1,teammate,2,Regidrago,,,,,,,,,
+Rillaboom,1,teammate,3,Whimsicott,,,,,,,,,
+Rillaboom,1,teammate,4,Sneasler,,,,,,,,,
+Rillaboom,1,teammate,5,Garchomp,,,,,,,,,
+Rillaboom,1,teammate,6,Incineroar,,,,,,,,,
+Rillaboom,1,teammate,7,Primarina,,,,,,,,,
+Rillaboom,1,teammate,8,Raichu,,,,,,,,,
+Rillaboom,1,teammate,9,Regieleki,,,,,,,,,
+Rillaboom,1,teammate,10,Froslass,,,,,,,,,
+Rillaboom,1,stat_alignment,1,Adamant,89.5%,Attack,Sp. Atk,,,,,,
+Rillaboom,1,stat_alignment,2,Brave,5.4%,Attack,Speed,,,,,,
+Rillaboom,1,stat_alignment,3,Sassy,3.9%,Sp. Def,Speed,,,,,,
+Rillaboom,1,stat_alignment,4,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
+Rillaboom,1,stat_alignment,5,Impish,0.3%,Defense,Sp. Atk,,,,,,
+Rillaboom,1,stat_alignment,6,Jolly,0.2%,Speed,Sp. Atk,,,,,,
+Rillaboom,1,stat_alignment,7,Relaxed,0.2%,Defense,Speed,,,,,,
+Rillaboom,1,stat_points,1,,4.8%,,,32,32,0,0,0,2
+Rillaboom,1,stat_points,2,,4.6%,,,32,32,0,0,2,0
+Rillaboom,1,stat_points,3,,3.0%,,,32,25,0,0,9,0
+Rillaboom,1,stat_points,4,,2.4%,,,22,32,10,0,2,0
+Rillaboom,1,stat_points,5,,2.4%,,,32,15,1,0,16,2
+Rillaboom,1,stat_points,6,,2.3%,,,32,15,4,0,6,9
+Rillaboom,1,stat_points,7,,2.1%,,,24,32,1,0,1,8
+Rillaboom,1,stat_points,8,,1.7%,,,14,25,0,0,1,26
+Rillaboom,1,stat_points,9,,1.7%,,,17,25,0,0,11,13
+Rillaboom,1,stat_points,10,,1.7%,,,32,15,3,0,8,8
+Rillaboom,1,ability,1,Grassy Surge,100.0%,,,,,,,,

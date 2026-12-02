@@ -1,12 +1,12 @@
 import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, readSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { basename, extname, join, relative, sep } from "node:path";
 import {
-  writeSeoPages, REGULATION_KEYWORDS, REGULATION_FOOTER_PATTERN, regulationFooter,
+  writeSeoPages, REGULATION_KEYWORDS, REGULATION_FOOTER_PATTERN, currentRegulation, regulationFooter,
 } from "./seo-pages.mjs";
 import { isArchivedSeason } from "./archived-seasons.mjs";
 import { writePokemonSets } from "./pokemon-sets.mjs";
 import { writeBuilderMeta, parseCSV } from "./builder-meta.mjs";
-import { ANNOUNCED_FORM_NOTES, announcementFor } from "./new-pokemon.mjs";
+import { ANNOUNCED_FORM_NOTES, ANNOUNCED_POKEMON, REGULATION_DETAILS, announcementFor, currentSeasonKeywords, newInCurrentRegulation, regulationSlug } from "./new-pokemon.mjs";
 
 const assetRoot = "pokemon_champions_assets";
 const cwd = process.cwd();
@@ -201,6 +201,16 @@ function showdownNameCandidates(name) {
 
   match = raw.match(/^(Fan|Frost|Heat|Mow|Wash)\s+Rotom$/i);
   if (match) add(`Rotom-${titleCase(match[1])}`);
+
+  // Tatsugiri's sprites are filed "Tatsugiri Droopy Form" / "Tatsugiri Stretchy Form" while the
+  // ladder names them Tatsugiri-Droopy / Tatsugiri-Stretchy (978_1 / 978_2): without this the
+  // first harvest that ranks them would show the Curly form's icon for all three.
+  match = raw.match(/^Tatsugiri\s+(Curly|Droopy|Stretchy)\s+Form$/i);
+  if (match) add(match[1].toLowerCase() === "curly" ? "Tatsugiri" : `Tatsugiri-${titleCase(match[1])}`);
+
+  // The app's "Greninja Battle Bond" is Showdown's Greninja-Bond, harvested as 658_1.
+  match = raw.match(/^(.+?)\s+Battle\s+Bond$/i) || raw.match(/^Battle\s+Bond\s+(.+)$/i);
+  if (match) add(`${titleCase(match[1])}-Bond`);
 
   match = raw.match(/^(.+?)\s+(Rainy|Snowy|Sunny)\s+Form$/i);
   if (match) add(`${titleCase(match[1])}-${titleCase(match[2])}`);
@@ -596,9 +606,20 @@ function lightweightPokemonRecord(record) {
     ...record,
     summary: {
       ...summary,
+      ...(summary.forms ? { forms: summary.forms.map(flagAnnouncedForm) } : {}),
       battleSummary: battleSummaryBySeason
     }
   };
+}
+
+/** A form the game announced and the ladder has not ranked yet (Greninja's Battle Bond form) has
+ *  a preview page of its own. Flag it in the index, so the Explorer opens that page instead of its
+ *  species' usage under the form's name (app.js findProfileRecordBySlug and the forms table). */
+let announcedRecordKeys = null;
+function flagAnnouncedForm(form) {
+  announcedRecordKeys ||= new Set(announcedPokemon.map((record) => recordKey(record.name)));
+  const key = recordKey(form?.showdown_name || "");
+  return key && announcedRecordKeys.has(key) ? { ...form, announced: true } : form;
 }
 
 function apiSecondaryAliases(record) {
@@ -1025,6 +1046,25 @@ const spriteIndexes = {
   type: indexSpriteDir("types")
 };
 
+// An announced FORM of a species the ladder already has -- Greninja's Battle Bond form, filed in
+// metadata/Greninja.csv -- has no record of its own until the ladder carries it, because the
+// metadata loop keys one record per file. Without one it is only a form page of Greninja, and a
+// form page shows its species' usage: Protean as the top Ability of a Pokemon that has Battle
+// Bond. Its own record makes it a preview like any other new Pokemon, and the first harvest
+// that ranks it takes the same record over with real data.
+for (const entry of ANNOUNCED_POKEMON) {
+  for (const name of entry.forms || []) {
+    const key = recordKey(name);
+    if (records.has(key)) continue;
+    const match = lookupKeys(name, recordKey).map((candidate) => metadataBySavedName.get(candidate)).find(Boolean);
+    if (!match) continue;
+    const record = ensureRecord(key, name);
+    record.name = name;
+    record.metadataCsv = match.metadataCsv;
+    record.metadataRows = match.metadataRows;
+  }
+}
+
 /** A species the game has announced (tools/new-pokemon.mjs) that the ladder has not
  *  seen yet: metadata, no battle data. It is built exactly like every other record so
  *  its pages read the same stats, sprites and learnsets, then split off below, because
@@ -1245,13 +1285,25 @@ function topSpeedTiers(limit = 50) {
     .slice(0, limit);
 }
 
+/** The regulation in force that added this page's Pokemon, or null (see newInCurrentRegulation).
+ *  Asked by name, form and base species, so Mega Latias and Tatsugiri-Droopy count and Greninja
+ *  and Mega Greninja -- forms of a species that was already here -- do not. */
+function newInRegulationFor(page) {
+  return newInCurrentRegulation([page.name, page.form?.saved_name, page.form?.showdown_name, page.baseName]);
+}
+
 function pageDescription(page) {
   if (page.sourceRecord?.announced) return announcedDescription(page);
+  const added = newInRegulationFor(page);
+  if (added) {
+    return `${page.name} Pokemon Champions battle data, new in Regulation ${added.regulation}: usage stats, common moves, held items, abilities, teammates, stat spreads, and learnable moves.`;
+  }
   return `${page.name} Pokemon Champions battle data with usage stats, common moves, held items, abilities, teammates, stat spreads, and learnable moves.`;
 }
 
 function pageKeywords(page) {
   if (page.sourceRecord?.announced) return announcedKeywords(page);
+  const added = newInRegulationFor(page);
   // The head terms people actually search are "<name> pokemon champions" and
   // the "<name> pokemon champions <facet>" variants, so those are spelled out
   // per facet rather than left to the generic site-wide terms.
@@ -1271,6 +1323,7 @@ function pageKeywords(page) {
     "Pokemon Champions battle data",
     "Pokemon Champions meta",
     "Pokemon Champions API",
+    ...(added ? [`${page.name} Regulation ${added.regulation}`, `Pokemon Champions Regulation ${added.regulation} new Pokemon`] : []),
     ...REGULATION_KEYWORDS,
     ...(page.types || []).map((type) => `${type} Pokemon Champions`)
   ]);
@@ -1619,9 +1672,11 @@ function pokemonStaticContent(page) {
       return true;
     })
     .slice(0, 16);
+  const added = newInRegulationFor(page);
+  if (added) rows.unshift(["New in", `Regulation ${added.regulation} (${longDate(added.from)})`]);
   return `<section class="section-shell static-seo-content" aria-label="${escapeHtml(page.name)} static battle data">
     <div class="content-area static-seo-panel">
-      <p class="eyebrow">Pokemon Champions profile</p>
+      <p class="eyebrow">${added ? `New in Regulation ${escapeHtml(added.regulation)}` : "Pokemon Champions profile"}</p>
       <h1>${escapeHtml(page.name)} Pokemon Champions Battle Data</h1>
       <p>${escapeHtml(page.description)}</p>
       <div class="static-hero">
@@ -1639,6 +1694,7 @@ function pokemonStaticContent(page) {
       ${forms.length ? `<h2>Related forms</h2><ul class="static-sprite-list">${forms.map((form) => `<li><span class="static-name-cell">${spriteImg(lookupSprite("mini", form.savedName, form.name), { className: "static-mini-sprite" })}<a href="/pokemon/${escapeHtml(form.slug)}/">${escapeHtml(form.name)}</a></span></li>`).join("")}</ul>` : ""}
       <h2>More ${escapeHtml(page.name)} data</h2>
       <ul class="static-link-list">
+        ${added ? `<li><a href="/${escapeHtml(added.slug)}/">Everything new in Regulation ${escapeHtml(added.regulation)}</a></li>` : ""}
         ${subpageLinks(record, page).join("\n        ")}
         <li><a href="/rankings/most-used/">Most used Pokemon Champions Pokemon</a></li>
         <li><a href="/meta/doubles/">Pokemon Champions Doubles meta</a></li>
@@ -1675,11 +1731,21 @@ function isMegaRow(row) {
   return /mega/i.test(row?.form_kind || "");
 }
 
+/** Whether a regulation's official start day (`YYYY-MM-DD`, UTC) has come. The daily build
+ *  regenerates every page, so the wording turns from "joins" to "is new" on the day itself. */
+function regulationStarted(from, on = new Date()) {
+  const start = Date.parse(`${from}T00:00:00Z`);
+  return Number.isFinite(start) && on.getTime() >= start;
+}
+
 function announcedDescription(page) {
   const { regulation, from } = page.sourceRecord.announced;
   const types = (page.types || []).join("/");
   const facts = ["base stats", "Abilities", ...(isMegaRow(announcedFormRow(page)) ? ["Mega Stone"] : []), "learnable moves"];
-  return `${spokenName(page)}${types ? ` (${types})` : ""} joins Pokemon Champions in Regulation ${regulation} on ${longDate(from)}. `
+  const subject = `${spokenName(page)}${types ? ` (${types})` : ""}`;
+  return (regulationStarted(from)
+    ? `${subject} is new in Pokemon Champions Regulation ${regulation}, live since ${longDate(from)}. `
+    : `${subject} joins Pokemon Champions in Regulation ${regulation} on ${longDate(from)}. `)
     + `Here are its ${facts.slice(0, -1).join(", ")} and ${facts[facts.length - 1]}; ranked usage follows once the ladder data includes it.`;
 }
 
@@ -1861,10 +1927,15 @@ function announcedStaticContent(page) {
     seen.add(slug);
     related.push(`<li><span class="static-name-cell">${spriteImg(lookupSprite("mini", ...spriteNames), { className: "static-mini-sprite" })}<a href="/pokemon/${escapeHtml(slug)}/">${escapeHtml(label)}</a></span></li>`);
   };
-  for (const form of forms) relate(form.slug, form.saved_name, [form.saved_name, form.showdown_name]);
+  // An announced FORM's record carries its whole species' metadata (Greninja-Bond holds Greninja
+  // and Mega Greninja too), and neither of those is new: such a record contributes only itself.
+  const newFormsOf = (candidate) => (ANNOUNCED_POKEMON.some((entry) => (entry.forms || []).some((name) => recordKey(name) === recordKey(candidate.name)))
+    ? [candidate.summary?.primary].filter(Boolean)
+    : candidate.summary?.forms || []);
+  for (const form of newFormsOf(record)) relate(form.slug, form.saved_name, [form.saved_name, form.showdown_name]);
   for (const other of announcedPokemon) {
     if (other.announced?.regulation !== regulation) continue;
-    for (const form of other.summary?.forms || []) relate(form.slug, form.saved_name, [form.saved_name, form.showdown_name]);
+    for (const form of newFormsOf(other)) relate(form.slug, form.saved_name, [form.saved_name, form.showdown_name]);
   }
 
   return `<section class="section-shell static-seo-content" aria-label="${escapeHtml(spoken)} in Pokemon Champions">
@@ -1880,7 +1951,9 @@ function announcedStaticContent(page) {
         </div>
       </div>
       ${notes.note ? `<p>${escapeHtml(notes.note)}</p>` : ""}
-      <p class="static-seo-note">${escapeHtml(spoken)} has no ranked usage yet: Regulation ${escapeHtml(regulation)} starts on ${escapeHtml(startDay)}. Its most used moves, held items, teammates and stat spreads appear on this page after the first ladder snapshot that includes it.</p>
+      <p class="static-seo-note">${regulationStarted(from)
+        ? `${escapeHtml(spoken)} has no ranked usage on this site yet: Regulation ${escapeHtml(regulation)} started on ${escapeHtml(startDay)}, and its most used moves, held items, teammates and stat spreads appear on this page with the first ladder snapshot that includes it.`
+        : `${escapeHtml(spoken)} has no ranked usage yet: Regulation ${escapeHtml(regulation)} starts on ${escapeHtml(startDay)}. Its most used moves, held items, teammates and stat spreads appear on this page after the first ladder snapshot that includes it.`}</p>
       <h2>${escapeHtml(spoken)} stats</h2>
       ${complete
         ? simpleTable(["Stat", "Base", "Level 50"], statRows.map(([label, base, level50]) => `<tr><td>${escapeHtml(label)}</td><td>${escapeHtml(base)}</td><td>${escapeHtml(level50)}</td></tr>`))
@@ -1892,7 +1965,7 @@ function announcedStaticContent(page) {
         : "<p>Its Abilities have not been announced yet.</p>"}
       <h2>${escapeHtml(spoken)} learnable moves</h2>
       ${moveRows.length
-        ? `<p>${escapeHtml(spoken)} can learn ${moveRows.length} moves. The list follows its most recent move pool, limited to moves already in Pokemon Champions, until the update publishes its own.</p>`
+        ? `<p>${escapeHtml(spoken)} can learn ${moveRows.length} moves in Pokemon Champions.</p>`
           + simpleTable(["Move", "Type", "Category", "Power", "Accuracy", "PP"], moveRows.map((move) =>
             `<tr><td>${moveCell(move.name)}</td><td>${typeChips([move.type])}</td><td>${escapeHtml(move.category || "-")}</td><td>${escapeHtml(move.power)}</td><td>${escapeHtml(move.accuracy)}</td><td>${escapeHtml(move.pp)}</td></tr>`))
         : "<p>Its learnable moves have not been published yet.</p>"}
@@ -1900,6 +1973,7 @@ function announcedStaticContent(page) {
       ${related.length ? `<h2>Also new in Regulation ${escapeHtml(regulation)}</h2><ul class="static-sprite-list">${related.join("")}</ul>` : ""}
       <h2>More Pokemon Champions data</h2>
       <ul class="static-link-list">
+        ${REGULATION_DETAILS[regulation] ? `<li><a href="/${escapeHtml(regulationSlug(regulation))}/">Everything new in Regulation ${escapeHtml(regulation)}</a></li>` : ""}
         <li><a href="/pokemon/">All Pokemon in Pokemon Champions</a></li>
         <li><a href="/pokemon-champions-speed-tiers/">Pokemon Champions speed tiers</a></li>
         <li><a href="/rankings/most-used/">Most used Pokemon Champions Pokemon</a></li>
@@ -1940,10 +2014,12 @@ function announcedStaticContent(page) {
  */
 function syncRegulationFooters({ templateOnly = false } = {}) {
   const want = regulationFooter();
+  const news = regulationNewsLink();
   const changed = [];
   const rewrite = (path) => {
     const before = readFileSync(path, "utf8");
     let after = before.replace(REGULATION_FOOTER_PATTERN, want);
+    if (news) after = after.replace(REGULATION_NEWS_PATTERN, news);
     // AND THE KEYWORDS, which on a hand-written page are hand-written too. The
     // home page -- the largest single surface on the site -- listed M-A, M-B and
     // M-C and would have gone into a new regulation naming none of it.
@@ -1984,6 +2060,17 @@ function syncRegulationFooters({ templateOnly = false } = {}) {
   };
   walk(cwd, 1);
   return changed;
+}
+
+// The landing page's "New in Regulation X" button (index.html, inside the home-only signpost
+// that basePageHtml strips from every generated page). Pointed at the regulation being played
+// whenever that regulation has a landing page, so it moves on by itself like the footer does.
+const REGULATION_NEWS_PATTERN = /<a class="ghost-button regulation-news" href="[^"]*">[^<]*<\/a>/;
+function regulationNewsLink() {
+  const name = currentRegulation();
+  return REGULATION_DETAILS[name]
+    ? `<a class="ghost-button regulation-news" href="/${regulationSlug(name)}/">New in Regulation ${name}</a>`
+    : "";
 }
 
 function basePageHtml({ title, description, keywords, canonicalUrl, jsonLd, staticContent, pokemonSlug = "" }) {
@@ -2225,6 +2312,147 @@ const topicPageDefinitions = [
   }
 ];
 
+/* ------------------------------------------------- regulation landing pages */
+
+// A regulation's own page answers the one question every player types the week it starts:
+// "what is new in Regulation M-D". It names every Pokemon, Mega Evolution, held item and
+// Ability the regulation added and links each to its own page -- which is also how the preview
+// pages get found. Everything on it is read from tools/new-pokemon.mjs, the same lists the
+// preview pages use, so the two cannot disagree.
+
+const itemEffectText = (() => {
+  try {
+    return JSON.parse(readFileSync(effectDescriptionsPath, "utf8")).items || {};
+  } catch {
+    return {};
+  }
+})();
+
+let pagesBySavedName = null;
+/** The profile page filed for a metadata saved_name ("Mega Latias" -> /pokemon/latias-mega/).
+ *  Only called while pages are written, after `pokemonPages` exists. */
+function pageForSavedName(savedName) {
+  if (!pagesBySavedName) {
+    pagesBySavedName = new Map();
+    for (const page of pokemonPages) {
+      const names = [page.form?.saved_name, page.isForm ? "" : page.sourceRecord?.summary?.primary?.saved_name, page.name];
+      for (const name of names) {
+        const key = spriteKey(name);
+        if (key && !pagesBySavedName.has(key)) pagesBySavedName.set(key, page);
+      }
+    }
+  }
+  return pagesBySavedName.get(spriteKey(savedName)) || null;
+}
+
+/** The metadata row behind a page: its own form row, or the record's primary row. */
+function pageRow(page) {
+  return page?.form || page?.sourceRecord?.summary?.primary || {};
+}
+
+function regulationPokemonCell(page, label) {
+  if (!page) return escapeHtml(label);
+  const icon = spriteImg(lookupSprite("mini", pageRow(page).saved_name, page.name, label), { className: "static-mini-sprite" });
+  return `<span class="static-name-cell">${icon}<a href="/pokemon/${escapeHtml(page.slug)}/">${escapeHtml(label)}</a></span>`;
+}
+
+function regulationItemCell(name) {
+  return `<span class="static-name-cell">${itemImg(name)}<a href="/items/${escapeHtml(slugify(name))}/">${escapeHtml(name)}</a></span>`;
+}
+
+function abilityList(row) {
+  return String(row.abilities || "").split("|").map((name) => name.trim()).filter(Boolean).join(", ") || "-";
+}
+
+function regulationPageRender(name, details) {
+  const announcement = ANNOUNCED_POKEMON.find((entry) => entry.regulation === name);
+  const species = announcement?.species || [];
+  const newCount = species.length + (details.newForms || []).length;
+  const seasons = (details.seasons || []).map((season) => `Season ${season.name} (${longDate(season.from)} to ${longDate(season.to)})`).join(", ");
+  const facts = [
+    ["Regulation", `Regulation ${name}`],
+    ["Dates", `${longDate(details.from)} to ${longDate(details.to)}`],
+    ...(seasons ? [["Ranked seasons", seasons]] : []),
+    ["Formats", "Ranked Singles and Ranked Doubles"],
+    ["Newly usable Pokemon", String(newCount)],
+    ["New Mega Evolutions", (details.newMegas || []).map((mega) => mega.form).join(", ") || "-"],
+    ["New held items", (details.newItems || []).join(", ") || "-"]
+  ];
+
+  const pokemonRows = [
+    ...species.map((label) => ({ label, page: pageForSavedName(label), note: "" })),
+    ...(details.newForms || []).map((form) => ({ label: form.label, page: pageForSavedName(form.saved_name), note: form.note || "" }))
+  ].map(({ label, page, note }) => {
+    const row = pageRow(page);
+    const types = page?.types?.length ? page.types : row.types || [];
+    return `<tr><td>${regulationPokemonCell(page, label)}</td><td>${typeChips(types)}</td><td>${escapeHtml(abilityList(row))}${note ? `<br><small>${escapeHtml(note)}</small>` : ""}</td></tr>`;
+  });
+
+  const megaRows = (details.newMegas || []).map((mega) => {
+    const page = pageForSavedName(mega.form);
+    const row = pageRow(page);
+    return `<tr><td>${regulationPokemonCell(page, mega.form)}</td><td>${regulationItemCell(mega.stone)}</td><td>${escapeHtml(abilityList(row))}</td><td>${typeChips(page?.types?.length ? page.types : row.types || [])}</td></tr>`;
+  });
+
+  const itemRows = (details.newItems || []).map((item) =>
+    `<tr><td>${regulationItemCell(item)}</td><td>${escapeHtml(itemEffectText[item] || "-")}</td></tr>`);
+  const abilityRows = (details.newAbilities || []).map((ability) =>
+    `<tr><td>${escapeHtml(ability)}</td><td>${escapeHtml(abilityEffectText[ability] || "-")}</td></tr>`);
+  const changeRows = (details.balanceChanges || []).map(([what, change]) =>
+    `<tr><td>${escapeHtml(what)}</td><td>${escapeHtml(change)}</td></tr>`);
+
+  return `
+      ${details.summary ? `<p>${escapeHtml(details.summary)}</p>` : ""}
+      ${simpleTable(["Field", "Value"], facts.map(([label, value]) => `<tr><td>${escapeHtml(label)}</td><td>${escapeHtml(value)}</td></tr>`))}
+      <h2>New Pokemon in Regulation ${escapeHtml(name)}</h2>
+      <p>${newCount} Pokemon and forms can be used in ranked battles for the first time. Each links to its stats, Abilities and learnable moves, and to its ranked usage once the ladder data includes it.</p>
+      ${simpleTable(["Pokemon", "Types", "Abilities"], pokemonRows)}
+      <h2>New Mega Evolutions</h2>
+      ${simpleTable(["Mega Evolution", "Mega Stone", "Ability", "Types"], megaRows)}
+      <h2>New held items</h2>
+      ${simpleTable(["Item", "Effect"], itemRows)}
+      <h2>New Abilities in Pokemon Champions</h2>
+      <p>No Pokemon in the game had these Abilities before Regulation ${escapeHtml(name)}.</p>
+      ${simpleTable(["Ability", "Effect"], abilityRows)}
+      ${changeRows.length ? `<h2>Balance changes</h2><p>The first Pokemon Champions balance patch ships with Regulation ${escapeHtml(name)} and applies in every regulation.</p>${simpleTable(["Move or Ability", "Change"], changeRows)}` : ""}
+      <h2>Most used Pokemon right now</h2>
+      <p>Ranked usage is rebuilt from a new ladder snapshot every day.</p>
+      <h3>Doubles</h3>${rankedPokemonTable("Doubles", 15)}
+      <h3>Singles</h3>${rankedPokemonTable("Singles", 15)}
+      <h2>Build for Regulation ${escapeHtml(name)}</h2>
+      <ul class="static-link-list">
+        <li><a href="/team-builder/">Team Builder</a>: every new Pokemon, Mega Stone and item is in it.</li>
+        <li><a href="/damage-calculator/">Damage Calculator</a> with the new Pokemon, Abilities and items.</li>
+        <li><a href="/pokemon-champions-speed-tiers/">Speed tiers</a> and <a href="/pokemon/">every Pokemon in the game</a>.</li>
+      </ul>`;
+}
+
+// One landing page per regulation with details, newest first and ahead of every other topic
+// page, so each topic page's "related" list links the current regulation.
+topicPageDefinitions.unshift(...Object.entries(REGULATION_DETAILS).reverse().map(([name, details]) => {
+  const newCount = (ANNOUNCED_POKEMON.find((entry) => entry.regulation === name)?.species.length || 0) + (details.newForms || []).length;
+  const megas = (details.newMegas || []).map((mega) => mega.form);
+  return {
+    slug: regulationSlug(name),
+    query: `pokemon champions regulation ${name.toLowerCase()}`,
+    title: `Pokemon Champions Regulation ${name}: New Pokemon, Megas, Items and Rules`,
+    description: `Everything new in Pokemon Champions Regulation ${name} (${longDate(details.from)} to ${longDate(details.to)}): `
+      + `${newCount} newly usable Pokemon, ${megas.length} new Mega Evolutions (${megas.join(", ")}), `
+      + `${(details.newItems || []).length} new held items, the balance patch and live ranked usage.`,
+    keywords: [
+      `Regulation ${name} new Pokemon`,
+      `Pokemon Champions Regulation ${name} new Pokemon`,
+      `Pokemon Champions Regulation ${name} rules`,
+      `Pokemon Champions Regulation ${name} Mega Evolutions`,
+      `Pokemon Champions Regulation ${name} items`,
+      ...(details.seasons || []).map((season) => `Pokemon Champions Season ${season.name}`),
+      ...megas.map((form) => `${form} Pokemon Champions`),
+      ...(details.newItems || []).map((item) => `${item} Pokemon Champions`)
+    ],
+    render: () => regulationPageRender(name, details)
+  };
+}));
+
 function topicPageJsonLd(page) {
   return {
     "@context": "https://schema.org",
@@ -2284,7 +2512,8 @@ function buildTopicPages() {
       "Pokemon Champions ranked usage",
       "Pokemon Champions usage stats",
       "Pokemon Champions tier list",
-      "Pokemon Champions M5",
+      ...currentSeasonKeywords(),
+      ...(definition.keywords || []),
       ...REGULATION_KEYWORDS
     ])
   }));

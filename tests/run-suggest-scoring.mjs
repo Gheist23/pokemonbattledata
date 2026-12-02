@@ -903,9 +903,62 @@ if (quick) {
   ok("every shown row was measured against the team's worst threats",
     after.rows.every((row) => Number(row.threats_measured_v511) > 0), `${after.rows.filter((r) => !r.threats_measured_v511).map((r) => r.name).join(", ")}`);
   ok("the shown rows are in score order", after.rows.every((row, i) => i === 0 || after.rows[i - 1].score >= row.score));
+  // RESTATED 2 Dec 2026, with the V571 website port. This used to compare the first shown row's
+  // score minus the twentieth's with the old list's. The V511 score is clamped at 100 (`clamp` on
+  // the answers/gaps/vulnerable line of the V511 scorer, as the app's
+  // suggestion_scoring_v511.py:1248), so on this team that difference was "100 minus the
+  // twentieth row", and it measured the wrong thing twice over:
+  //   * a BETTER twentieth row read as a tighter list. On 1 Dec it went red on the 18:30 data
+  //     (11.2 against 12.4, because V571 let Beartic @ Focus Sash in at 88.8 over Grapploct's
+  //     84.1) and green on the 22:50 data (13.8 against 12.4), with no code changed in between;
+  //   * it read two rows, so it passed with NINE of the twenty on exactly 100.0. Unclamped they
+  //     run from 100.8 to 117.7, and the list orders them by meta usage rank (`position`, the
+  //     sort's tie-break). That is the complaint's own shape ("seven tied at exactly 90.9"), and
+  //     it is there with V571 off as well (eight rows).
+  // RESTATED AGAIN 2 Dec 2026, with V575 (`suggestion_cap_order`), on the owner's decision.
+  // The owner chose to keep the shown score on its 0-100 scale, so the reader still SEES those
+  // nine rows at 100.0 here: the number before the cap is only in the row's hover title
+  // ("Capped at 100 (uncapped X)", suggest-view.js) and in the "How the score is built" line.
+  // What V575 changed is the ORDER: the deep pass and V517 sort on the score before the cap
+  // (`CAP_ORDER_KEY`, which IS the shown score below 100), so those nine come out by what they
+  // scored instead of by usage. So "sitting in one point" -- a list ordered by nothing at all,
+  // the complaint's own shape ("seven tied at exactly 90.9") -- is now measured on the number
+  // the list is SORTED BY, against the same day's old list, and a second check says the rows
+  // that do share a shown score come in that number's order rather than by usage.
+  // The floor of three is chance: twenty one-decimal scores over a 15-30 point range often
+  // share a value two ways, now and then three ways, four ways practically never (birthday
+  // arithmetic), so a bare "no more than the old list" would go red on any day the old list
+  // happened to hold no pair. On 2 Dec: two rows on one sort value (104.8, a real tie that
+  // usage breaks like any tie below 100) against the old list's two. The two checks catch
+  // DIFFERENT reverts, and each was shown red by its own mutant in the V575 port
+  // (RELEASE_V575_WEB_SUGGESTION_CAP_ORDER.md):
+  //   * the sort key clamped back to the shown score: nine rows share 100.0, so the tie count
+  //     goes red (9 vs 2) -- and the order check stays green, because nine equal keys are never
+  //     out of order;
+  //   * the key kept but the list sorted on the shown score again: the order check goes red --
+  //     and the tie count stays green, because the keys it reads are still distinct.
+  // The note line below prints the count on the shown score every run.
+  const sortValue = (row) => Number(row[suggest.CAP_ORDER_KEY] ?? row.score);
+  const biggestTie = (rows, value) => {
+    const counts = new Map();
+    for (const row of rows) {
+      const shown = value(row).toFixed(1);
+      counts.set(shown, (counts.get(shown) || 0) + 1);
+    }
+    return [...counts].sort((a, b) => b[1] - a[1] || Number(b[0]) - Number(a[0]))[0] || ["", 0];
+  };
+  const [tiedAfterOn, tiedAfter] = biggestTie(after.rows, sortValue);
+  const [, tiedBefore] = biggestTie(before.rows, sortValue);
+  const [, tiedShown] = biggestTie(after.rows, (row) => Number(row.score));
+  const cut = after.rows.filter((row) => sortValue(row) > Number(row.score) + 0.05);
+  notes.push(`  most shown rows on one sort value: old ${tiedBefore}, V511 ${tiedAfter} (on ${tiedAfterOn}); on one SHOWN score: ${tiedShown}, of which ${cut.length} cut by the cap; first-to-last: old ${(before.rows[0].score - before.rows.at(-1).score).toFixed(1)}, V511 ${(after.rows[0].score - after.rows.at(-1).score).toFixed(1)}`);
   ok("the list spreads out rather than sitting in one point",
-    after.rows[0].score - after.rows.at(-1).score > before.rows[0].score - before.rows.at(-1).score,
-    `before ${(before.rows[0].score - before.rows.at(-1).score).toFixed(1)}, after ${(after.rows[0].score - after.rows.at(-1).score).toFixed(1)}`);
+    tiedAfter <= Math.max(tiedBefore, 3),
+    `${tiedAfter} of the ${after.rows.length} shown rows share the sort value ${tiedAfterOn}; the old list puts at most ${tiedBefore} on one score`);
+  const byUsage = after.rows.filter((row, i) => i > 0 && Number(after.rows[i - 1].score) === Number(row.score)
+    && sortValue(after.rows[i - 1]) < sortValue(row));
+  ok("rows that show the same score come in the order of their score before the cap, not by usage",
+    !byUsage.length, byUsage.map((row) => `${row.name} ${sortValue(row)}`).join(", "));
   ok("the closed row's \"Helps vs\" list is the calc-backed one",
     after.rows.every((row) => !(row.threat_answers_v511 || []).length
       || (row.answers || []).every((name) => (row.threat_answers_v511 || []).some((e) => e.threat === name))));

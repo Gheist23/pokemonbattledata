@@ -1,53 +1,27 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blaziken,49,move,1,Detect,70.8%,,,,,,,,
-Blaziken,49,move,2,Close Combat,51.1%,,,,,,,,
-Blaziken,49,move,3,Flare Blitz,46.8%,,,,,,,,
-Blaziken,49,move,4,Heat Wave,40.0%,,,,,,,,
-Blaziken,49,move,5,Aura Sphere,39.4%,,,,,,,,
-Blaziken,49,move,6,Rock Slide,36.7%,,,,,,,,
-Blaziken,49,move,7,Coaching,32.2%,,,,,,,,
-Blaziken,49,move,8,Protect,26.3%,,,,,,,,
-Blaziken,49,move,9,Thunder Punch,6.9%,,,,,,,,
-Blaziken,49,move,10,Blaze Kick,6.7%,,,,,,,,
-Blaziken,49,held_item,1,Blazikenite,40.0%,,,,,,,,
-Blaziken,49,held_item,2,Focus Sash,37.9%,,,,,,,,
-Blaziken,49,held_item,3,Life Orb,10.2%,,,,,,,,
-Blaziken,49,held_item,4,Charcoal,1.6%,,,,,,,,
-Blaziken,49,held_item,5,Expert Belt,1.4%,,,,,,,,
-Blaziken,49,held_item,6,Wide Lens,1.4%,,,,,,,,
-Blaziken,49,held_item,7,White Herb,1.2%,,,,,,,,
-Blaziken,49,held_item,8,Sitrus Berry,0.9%,,,,,,,,
-Blaziken,49,held_item,9,Leftovers,0.7%,,,,,,,,
-Blaziken,49,held_item,10,Muscle Band,0.6%,,,,,,,,
-Blaziken,49,teammate,1,Rillaboom,,,,,,,,,
-Blaziken,49,teammate,2,Kingambit,,,,,,,,,
-Blaziken,49,teammate,3,Garchomp,,,,,,,,,
-Blaziken,49,teammate,4,Salamence,,,,,,,,,
-Blaziken,49,teammate,5,Primarina,,,,,,,,,
-Blaziken,49,teammate,6,Indeedee-F,,,,,,,,,
-Blaziken,49,teammate,7,Metagross,,,,,,,,,
-Blaziken,49,teammate,8,Sneasler,,,,,,,,,
-Blaziken,49,teammate,9,Basculegion,,,,,,,,,
-Blaziken,49,teammate,10,Milotic,,,,,,,,,
-Blaziken,49,stat_alignment,1,Adamant,45.6%,Attack,Sp. Atk,,,,,,
-Blaziken,49,stat_alignment,2,Modest,33.6%,Sp. Atk,Attack,,,,,,
-Blaziken,49,stat_alignment,3,Jolly,8.1%,Speed,Sp. Atk,,,,,,
-Blaziken,49,stat_alignment,4,Timid,4.7%,Speed,Attack,,,,,,
-Blaziken,49,stat_alignment,5,Naive,1.2%,Speed,Sp. Def,,,,,,
-Blaziken,49,stat_alignment,6,Naughty,1.0%,Attack,Sp. Def,,,,,,
-Blaziken,49,stat_alignment,7,Rash,0.9%,Sp. Atk,Sp. Def,,,,,,
-Blaziken,49,stat_alignment,8,Careful,0.9%,Sp. Def,Sp. Atk,,,,,,
-Blaziken,49,stat_alignment,9,Hasty,0.7%,Speed,Defense,,,,,,
-Blaziken,49,stat_alignment,10,Mild,0.7%,Sp. Atk,Defense,,,,,,
-Blaziken,49,stat_points,1,,29.1%,,,2,0,0,32,0,32
-Blaziken,49,stat_points,2,,26.3%,,,2,32,0,0,0,32
-Blaziken,49,stat_points,3,,3.1%,,,0,32,2,0,0,32
-Blaziken,49,stat_points,4,,2.5%,,,32,32,0,0,0,2
-Blaziken,49,stat_points,5,,2.2%,,,0,32,0,0,2,32
-Blaziken,49,stat_points,6,,1.6%,,,0,32,0,0,0,32
-Blaziken,49,stat_points,7,,1.4%,,,0,0,2,32,0,32
-Blaziken,49,stat_points,8,,1.2%,,,0,0,0,32,0,32
-Blaziken,49,stat_points,9,,1.1%,,,4,32,0,0,0,30
-Blaziken,49,stat_points,10,,1.0%,,,0,0,0,32,2,32
-Blaziken,49,ability,1,Speed Boost,98.5%,,,,,,,,
-Blaziken,49,ability,2,Blaze,1.5%,,,,,,,,
+Blaziken,70,move,1,Close Combat,100.0%,,,,,,,,
+Blaziken,70,move,2,Flare Blitz,100.0%,,,,,,,,
+Blaziken,70,move,3,Rock Slide,89.5%,,,,,,,,
+Blaziken,70,move,4,Detect,52.6%,,,,,,,,
+Blaziken,70,move,5,Protect,47.4%,,,,,,,,
+Blaziken,70,move,6,Knock Off,5.3%,,,,,,,,
+Blaziken,70,move,7,Coaching,5.3%,,,,,,,,
+Blaziken,70,held_item,1,Blazikenite,94.7%,,,,,,,,
+Blaziken,70,held_item,2,Focus Sash,5.3%,,,,,,,,
+Blaziken,70,teammate,1,Rillaboom,,,,,,,,,
+Blaziken,70,teammate,2,Basculegion,,,,,,,,,
+Blaziken,70,teammate,3,Whimsicott,,,,,,,,,
+Blaziken,70,teammate,4,Primarina,,,,,,,,,
+Blaziken,70,teammate,5,Regidrago,,,,,,,,,
+Blaziken,70,teammate,6,Gholdengo,,,,,,,,,
+Blaziken,70,teammate,7,Regieleki,,,,,,,,,
+Blaziken,70,teammate,8,Farigiraf,,,,,,,,,
+Blaziken,70,teammate,9,Kingambit,,,,,,,,,
+Blaziken,70,teammate,10,Torkoal,,,,,,,,,
+Blaziken,70,stat_alignment,1,Adamant,100.0%,Attack,Sp. Atk,,,,,,
+Blaziken,70,stat_points,1,,47.4%,,,12,30,0,0,0,24
+Blaziken,70,stat_points,2,,26.3%,,,14,24,0,0,2,26
+Blaziken,70,stat_points,3,,21.1%,,,2,32,0,0,0,32
+Blaziken,70,stat_points,4,,5.3%,,,9,23,0,0,4,30
+Blaziken,70,ability,1,Speed Boost,94.7%,,,,,,,,
+Blaziken,70,ability,2,Blaze,5.3%,,,,,,,,

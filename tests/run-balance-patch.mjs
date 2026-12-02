@@ -73,10 +73,12 @@ const formsOf = (name) => (species.get(name)?.forms || []).map((form) => form.fo
 ok("Heatran has its Mega", JSON.stringify(formsOf("Heatran")) === JSON.stringify(["Heatran", "Mega Heatran"]), formsOf("Heatran").join());
 ok("Tatsugiri has its Mega", JSON.stringify(formsOf("Tatsugiri")) === JSON.stringify(["Tatsugiri", "Mega Tatsugiri"]), formsOf("Tatsugiri").join());
 ok("both stones are Mega Stones", ["Heatranite", "Tatsugirinite"].every((stone) => appData.items.some((item) => item.name === stone && item.mega)));
-ok("Heatran learns 52 moves and no Tera Blast", (appData.learnsets["Heatran|Heatran"] || []).length === 52
+// 58 since V574: the game's own Champions learnset (Serebii) adds Magma Storm, Payback, Round,
+// Self-Destruct, Snore and Uproar to the 52 V573 approximated from an older move pool.
+ok("Heatran learns 58 moves and no Tera Blast", (appData.learnsets["Heatran|Heatran"] || []).length === 58
   && !learns("Heatran|Heatran", "Tera Blast"), String((appData.learnsets["Heatran|Heatran"] || []).length));
 for (const [holder, stone, form, ability] of [["Heatran", "Heatranite", "Mega Heatran", "Water Compaction"],
-  ["Tatsugiri", "Tatsugirinite", "Mega Tatsugiri", "Unannounced Ability"]]) {
+  ["Tatsugiri", "Tatsugirinite", "Mega Tatsugiri", "Special Order"]]) {
   const mon = makeMon({ pokemon_name: holder, form_name: holder, item: stone, ability: "", nature_name: "Modest" });
   const effective = on.effectiveMegaMon(mon);
   ok(`${stone} makes ${form}`, effective.form_name === form && effective.ability === ability, `${effective.form_name} / ${effective.ability}`);
@@ -87,7 +89,7 @@ ok("Mega Heatran's level-50 stats", JSON.stringify(megaHeatran) === JSON.stringi
 
 // The turn engine's entry boost, read straight off the shipped effect table.
 const fx = { abilityEffects: effects.abilities, abilityOp: TournamentTest.prototype.abilityOp };
-const boost = TournamentTest.prototype.entrySelfStageOf.call(fx, "unannouncedability");
+const boost = TournamentTest.prototype.entrySelfStageOf.call(fx, "specialorder");
 ok("Mega Tatsugiri's Ability is +1 Sp. Atk on its holder", boost?.field === "spa" && boost?.by === 1, JSON.stringify(boost));
 ok("Supersweet Syrup's foe-side entry drop is not read as a self boost",
   TournamentTest.prototype.entrySelfStageOf.call(fx, "supersweetsyrup") === null);

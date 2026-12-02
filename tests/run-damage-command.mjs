@@ -296,8 +296,10 @@ ok("an over-budget spread still parses", parse("32 hp, 32 atk, 32 def").unread.l
 ok("a level is refused with a reason", parse("level 100").unread.join(" ").includes("always 50"));
 check("a refused word swallows its number", parse("level 100").unread.length, 1);
 ok("EVs are named as not existing", parse("252 evs").unread.join(" ").includes("no EVs"));
+// Choice Band was the example until Regulation M-D added it (2 Dec 2026); Heavy-Duty Boots is
+// still not in the game.
 ok("an unknown multi-word name says the game has no such thing",
-  parse("Choice Band").unread.join(" ").includes("no held item"));
+  parse("Heavy-Duty Boots").unread.join(" ").includes("no held item"));
 ok("a near miss suggests the real name", parse("Lif Orb").unread.join(" ").includes("Life Orb"));
 ok("a battlefield switch in a set box is sent to the right box",
   parse("spikes 2").unread.join(" ").includes("`field`"));
@@ -402,8 +404,8 @@ ok("the move box completes from the attacker", SUBJECT_OPTIONS.includes("attacke
 ok("every option description fits Discord's 100 characters",
   (definition.options || []).every((option) => option.description.length <= 100));
 ok("the description says the default out loud", /most used/i.test(definition.description));
-// The examples in the option descriptions have to name things this game holds:
-// there is no Choice Band and no Assault Vest in Pokemon Champions.
+// The examples in the option descriptions have to name things this game holds (Choice Band and
+// Assault Vest only arrived with Regulation M-D).
 for (const option of definition.options || []) {
   for (const quoted of option.description.match(/"([^"]+)"/g) || []) {
     const text = quoted.replace(/"/g, "");

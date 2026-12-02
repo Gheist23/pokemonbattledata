@@ -42,8 +42,9 @@
 //
 // THE RING SHOWS THE STANDING. A card used to show the score in the ring and the standing in
 // small text under it, which is two numbers for one fact with the less useful one drawn big.
-// The ring now shows the percentile and says so underneath; the score it came from is in the
-// hover, with the range and the date. Where there is no standing -- a partial team, a format
+// The ring now shows the percentile and nothing is written under it -- the owner's call
+// (2 Dec 2026): the word "percentile" under every title was removed. The score it came from is
+// in the ring's hover, with the range and the date. Where there is no standing -- a partial team, a format
 // with no table -- the ring keeps the raw score, so `ring` is null in that case rather than a
 // number that would mean something else in the same place.
 //
@@ -159,8 +160,14 @@ export function ordinal(value) {
   return `${n}${suffix}`;
 }
 
-/** The word under the ring, because the ring's number is the standing and not the score. */
-export const RING_NOTE = "percentile";
+/**
+ * What a complete team's card writes under its title: nothing. The ring's number is the
+ * standing, and it used to be labelled "percentile"; the owner had the word removed from the
+ * cards (2 Dec 2026). What the number is stays in the ring's hover (`title` below) and in its
+ * spoken label (`aria`). A partial team still writes PARTIAL_LABEL, because its ring holds the
+ * raw score instead and says so.
+ */
+export const RING_NOTE = "";
 
 /**
  * Where the score stands, in one short sentence -- the line a reader actually gets.

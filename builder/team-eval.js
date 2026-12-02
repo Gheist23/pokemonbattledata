@@ -416,7 +416,7 @@ export class TeamEvaluator {
    */
   constructor(data, engine, format, settings, { pairedSpreads = PAIRED_SPREADS, scoreRules = SCORE_RULES, checkRules = TEAM_CHECK_RULES, selfCost = SELF_COST, koLabel = KO_LABEL_ON, chargeKo = CHARGE_KO_ON, speedAbilityRule = undefined, duplicateMegaRule = undefined, statProfileRule = undefined, fieldDependencyRule = undefined, speedPlanRule = undefined,
     speedAnswersRule = undefined, lastResortRule = undefined, fieldSetterRule = undefined, megaExclusivityRule = undefined, itemClauseRankingRule = undefined,
-    threatItemFloorRule = undefined, koOddsItemsRule = undefined, sharedWeaknessOnceRule = undefined } = {}) {
+    threatItemFloorRule = undefined, koOddsItemsRule = undefined, sharedWeaknessOnceRule = undefined, suggestionCapOrderRule = undefined } = {}) {
     this.pairedSpreads = pairedOption(pairedSpreads);
     this.scoreRules = scoreRulesOption(scoreRules);
     // V514 Team Building Checks. TeamChecks reads it off the evaluator, so nothing
@@ -463,6 +463,12 @@ export class TeamEvaluator {
     // base odds (`rawOdds`). A recording made before it carries no `ko_odds_items` stamp, so the
     // replay suites pass 0; absent means production (on).
     this.koOddsItemsRule = koOddsItemsRule;
+    // V575: rows the 0-100 limit cut are ordered by the score before the cut (team-suggest.js
+    // `rankOf`). Nothing here reads it: every TeamSuggestions built on this evaluator does, so a
+    // replay's internal ones (Auto Build's, Optimize's, the Tournament Test's) follow the
+    // recording too. A recording made before it carries no `suggestion_cap_order` stamp, so the
+    // replay suites pass 0; absent means production (on).
+    this.suggestionCapOrderRule = suggestionCapOrderRule;
     // How many `rawOdds` scopes are open. The worker is single-threaded, so the evaluator holds it.
     this._rawOddsDepth = 0;
     // V570: a weakness two partners share is charged once (builder/shared-weakness-once.js). Read

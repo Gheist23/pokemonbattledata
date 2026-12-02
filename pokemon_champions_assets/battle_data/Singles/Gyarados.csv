@@ -1,53 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gyarados,18,move,1,Earthquake,73.1%,,,,,,,,
-Gyarados,18,move,2,Dragon Dance,61.6%,,,,,,,,
-Gyarados,18,move,3,Power Whip,55.9%,,,,,,,,
-Gyarados,18,move,4,Waterfall,55.9%,,,,,,,,
-Gyarados,18,move,5,Ice Fang,47.3%,,,,,,,,
-Gyarados,18,move,6,Taunt,28.8%,,,,,,,,
-Gyarados,18,move,7,Avalanche,24.9%,,,,,,,,
-Gyarados,18,move,8,Temper Flare,15.2%,,,,,,,,
-Gyarados,18,move,9,Crunch,13.0%,,,,,,,,
-Gyarados,18,move,10,Aqua Tail,4.0%,,,,,,,,
-Gyarados,18,held_item,1,Gyaradosite,50.3%,,,,,,,,
-Gyarados,18,held_item,2,Rocky Helmet,19.2%,,,,,,,,
-Gyarados,18,held_item,3,Leftovers,9.6%,,,,,,,,
-Gyarados,18,held_item,4,Lum Berry,7.5%,,,,,,,,
-Gyarados,18,held_item,5,Expert Belt,5.7%,,,,,,,,
-Gyarados,18,held_item,6,Sitrus Berry,4.3%,,,,,,,,
-Gyarados,18,held_item,7,Focus Sash,0.8%,,,,,,,,
-Gyarados,18,held_item,8,Life Orb,0.7%,,,,,,,,
-Gyarados,18,held_item,9,Wacan Berry,0.2%,,,,,,,,
-Gyarados,18,held_item,10,Muscle Band,0.2%,,,,,,,,
-Gyarados,18,teammate,1,Garchomp,,,,,,,,,
-Gyarados,18,teammate,2,Lucario,,,,,,,,,
-Gyarados,18,teammate,3,Archaludon,,,,,,,,,
-Gyarados,18,teammate,4,Mimikyu,,,,,,,,,
-Gyarados,18,teammate,5,Gholdengo,,,,,,,,,
-Gyarados,18,teammate,6,Hippowdon,,,,,,,,,
-Gyarados,18,teammate,7,Blaziken,,,,,,,,,
-Gyarados,18,teammate,8,Primarina,,,,,,,,,
-Gyarados,18,teammate,9,Golisopod,,,,,,,,,
-Gyarados,18,teammate,10,Meowscarada,,,,,,,,,
-Gyarados,18,stat_alignment,1,Adamant,51.2%,Attack,Sp. Atk,,,,,,
-Gyarados,18,stat_alignment,2,Jolly,25.0%,Speed,Sp. Atk,,,,,,
-Gyarados,18,stat_alignment,3,Impish,17.6%,Defense,Sp. Atk,,,,,,
-Gyarados,18,stat_alignment,4,Careful,3.0%,Sp. Def,Sp. Atk,,,,,,
-Gyarados,18,stat_alignment,5,Mild,1.4%,Sp. Atk,Defense,,,,,,
-Gyarados,18,stat_alignment,6,Modest,0.3%,Sp. Atk,Attack,,,,,,
-Gyarados,18,stat_alignment,7,Brave,0.2%,Attack,Speed,,,,,,
-Gyarados,18,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Gyarados,18,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
-Gyarados,18,stat_alignment,10,Relaxed,0.1%,Defense,Speed,,,,,,
-Gyarados,18,stat_points,1,,13.7%,,,1,32,1,0,0,32
-Gyarados,18,stat_points,2,,12.4%,,,2,32,0,0,0,32
-Gyarados,18,stat_points,3,,3.4%,,,32,2,32,0,0,0
-Gyarados,18,stat_points,4,,2.5%,,,31,32,3,0,0,0
-Gyarados,18,stat_points,5,,2.4%,,,21,10,8,0,1,26
-Gyarados,18,stat_points,6,,2.2%,,,5,32,0,0,0,29
-Gyarados,18,stat_points,7,,2.0%,,,32,0,32,0,2,0
-Gyarados,18,stat_points,8,,2.0%,,,0,32,2,0,0,32
-Gyarados,18,stat_points,9,,1.7%,,,9,25,0,0,0,32
-Gyarados,18,stat_points,10,,1.7%,,,32,32,2,0,0,0
-Gyarados,18,ability,1,Intimidate,98.5%,,,,,,,,
-Gyarados,18,ability,2,Moxie,1.5%,,,,,,,,
+Gyarados,19,move,1,Earthquake,79.1%,,,,,,,,
+Gyarados,19,move,2,Power Whip,75.6%,,,,,,,,
+Gyarados,19,move,3,Dragon Dance,57.4%,,,,,,,,
+Gyarados,19,move,4,Ice Fang,47.9%,,,,,,,,
+Gyarados,19,move,5,Waterfall,29.0%,,,,,,,,
+Gyarados,19,move,6,Avalanche,25.4%,,,,,,,,
+Gyarados,19,move,7,Taunt,21.8%,,,,,,,,
+Gyarados,19,move,8,Crunch,18.4%,,,,,,,,
+Gyarados,19,move,9,Temper Flare,17.3%,,,,,,,,
+Gyarados,19,move,10,Aqua Tail,14.6%,,,,,,,,
+Gyarados,19,held_item,1,Gyaradosite,52.1%,,,,,,,,
+Gyarados,19,held_item,2,Rocky Helmet,17.2%,,,,,,,,
+Gyarados,19,held_item,3,Choice Band,10.0%,,,,,,,,
+Gyarados,19,held_item,4,Expert Belt,8.1%,,,,,,,,
+Gyarados,19,held_item,5,Lum Berry,5.2%,,,,,,,,
+Gyarados,19,held_item,6,Leftovers,2.6%,,,,,,,,
+Gyarados,19,held_item,7,Assault Vest,2.4%,,,,,,,,
+Gyarados,19,held_item,8,Sitrus Berry,1.6%,,,,,,,,
+Gyarados,19,held_item,9,Choice Specs,0.8%,,,,,,,,
+Gyarados,19,teammate,1,Heatran,,,,,,,,,
+Gyarados,19,teammate,2,Garchomp,,,,,,,,,
+Gyarados,19,teammate,3,Latios,,,,,,,,,
+Gyarados,19,teammate,4,Primarina,,,,,,,,,
+Gyarados,19,teammate,5,Archaludon,,,,,,,,,
+Gyarados,19,teammate,6,Golisopod,,,,,,,,,
+Gyarados,19,teammate,7,Tyranitar,,,,,,,,,
+Gyarados,19,teammate,8,Blaziken,,,,,,,,,
+Gyarados,19,teammate,9,Mimikyu,,,,,,,,,
+Gyarados,19,teammate,10,Latias,,,,,,,,,
+Gyarados,19,stat_alignment,1,Adamant,67.2%,Attack,Sp. Atk,,,,,,
+Gyarados,19,stat_alignment,2,Jolly,20.2%,Speed,Sp. Atk,,,,,,
+Gyarados,19,stat_alignment,3,Impish,9.7%,Defense,Sp. Atk,,,,,,
+Gyarados,19,stat_alignment,4,Mild,1.1%,Sp. Atk,Defense,,,,,,
+Gyarados,19,stat_alignment,5,Modest,0.8%,Sp. Atk,Attack,,,,,,
+Gyarados,19,stat_alignment,6,Careful,0.8%,Sp. Def,Sp. Atk,,,,,,
+Gyarados,19,stat_alignment,7,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
+Gyarados,19,stat_points,1,,19.6%,,,1,32,1,0,0,32
+Gyarados,19,stat_points,2,,11.7%,,,2,32,0,0,0,32
+Gyarados,19,stat_points,3,,7.9%,,,31,32,3,0,0,0
+Gyarados,19,stat_points,4,,4.0%,,,11,22,1,0,0,32
+Gyarados,19,stat_points,5,,4.0%,,,32,2,32,0,0,0
+Gyarados,19,stat_points,6,,3.2%,,,5,32,0,0,0,29
+Gyarados,19,stat_points,7,,2.9%,,,32,32,2,0,0,0
+Gyarados,19,stat_points,8,,2.8%,,,29,7,0,0,30,0
+Gyarados,19,stat_points,9,,2.6%,,,1,32,0,0,0,32
+Gyarados,19,stat_points,10,,2.6%,,,1,32,3,0,0,30
+Gyarados,19,ability,1,Intimidate,98.7%,,,,,,,,
+Gyarados,19,ability,2,Moxie,1.3%,,,,,,,,

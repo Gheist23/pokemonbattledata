@@ -1,54 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Clefable,39,move,1,Moonblast,82.4%,,,,,,,,
-Clefable,39,move,2,Moonlight,69.4%,,,,,,,,
-Clefable,39,move,3,Flamethrower,53.7%,,,,,,,,
-Clefable,39,move,4,Cosmic Power,40.9%,,,,,,,,
-Clefable,39,move,5,Calm Mind,28.3%,,,,,,,,
-Clefable,39,move,6,Stored Power,25.7%,,,,,,,,
-Clefable,39,move,7,Stealth Rock,22.6%,,,,,,,,
-Clefable,39,move,8,Encore,14.8%,,,,,,,,
-Clefable,39,move,9,Thunder Wave,10.1%,,,,,,,,
-Clefable,39,move,10,Baton Pass,9.4%,,,,,,,,
-Clefable,39,held_item,1,Clefablite,77.0%,,,,,,,,
-Clefable,39,held_item,2,Leftovers,11.1%,,,,,,,,
-Clefable,39,held_item,3,Sitrus Berry,5.7%,,,,,,,,
-Clefable,39,held_item,4,Life Orb,2.3%,,,,,,,,
-Clefable,39,held_item,5,Rocky Helmet,1.1%,,,,,,,,
-Clefable,39,held_item,6,Focus Sash,0.5%,,,,,,,,
-Clefable,39,held_item,7,Babiri Berry,0.4%,,,,,,,,
-Clefable,39,held_item,8,Red Card,0.2%,,,,,,,,
-Clefable,39,held_item,9,Bright Powder,0.2%,,,,,,,,
-Clefable,39,held_item,10,Quick Claw,0.2%,,,,,,,,
-Clefable,39,teammate,1,Garchomp,,,,,,,,,
-Clefable,39,teammate,2,Basculegion,,,,,,,,,
-Clefable,39,teammate,3,Golisopod,,,,,,,,,
-Clefable,39,teammate,4,Volcarona,,,,,,,,,
-Clefable,39,teammate,5,Lucario,,,,,,,,,
-Clefable,39,teammate,6,Archaludon,,,,,,,,,
-Clefable,39,teammate,7,Dragonite,,,,,,,,,
-Clefable,39,teammate,8,Pawmot,,,,,,,,,
-Clefable,39,teammate,9,Indeedee,,,,,,,,,
-Clefable,39,teammate,10,Gyarados,,,,,,,,,
-Clefable,39,stat_alignment,1,Bold,50.3%,Defense,Attack,,,,,,
-Clefable,39,stat_alignment,2,Modest,32.2%,Sp. Atk,Attack,,,,,,
-Clefable,39,stat_alignment,3,Calm,14.7%,Sp. Def,Attack,,,,,,
-Clefable,39,stat_alignment,4,Timid,1.4%,Speed,Attack,,,,,,
-Clefable,39,stat_alignment,5,Relaxed,0.3%,Defense,Speed,,,,,,
-Clefable,39,stat_alignment,6,Quiet,0.3%,Sp. Atk,Speed,,,,,,
-Clefable,39,stat_alignment,7,Sassy,0.2%,Sp. Def,Speed,,,,,,
-Clefable,39,stat_alignment,8,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Clefable,39,stat_alignment,9,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Clefable,39,stat_alignment,10,Serious,0.1%,,,,,,,,
-Clefable,39,stat_points,1,,17.5%,,,32,0,32,0,2,0
-Clefable,39,stat_points,2,,3.6%,,,31,0,32,0,3,0
-Clefable,39,stat_points,3,,3.2%,,,26,0,0,17,0,23
-Clefable,39,stat_points,4,,3.1%,,,31,0,1,0,11,23
-Clefable,39,stat_points,5,,2.7%,,,31,0,27,0,8,0
-Clefable,39,stat_points,6,,2.5%,,,29,0,32,0,0,5
-Clefable,39,stat_points,7,,2.4%,,,32,0,2,0,32,0
-Clefable,39,stat_points,8,,2.4%,,,25,0,0,17,0,24
-Clefable,39,stat_points,9,,1.9%,,,32,0,32,0,0,2
-Clefable,39,stat_points,10,,1.7%,,,21,0,0,18,0,27
-Clefable,39,ability,1,Unaware,85.9%,,,,,,,,
-Clefable,39,ability,2,Magic Guard,13.3%,,,,,,,,
-Clefable,39,ability,3,Cute Charm,0.8%,,,,,,,,
+Clefable,48,move,1,Moonlight,80.8%,,,,,,,,
+Clefable,48,move,2,Moonblast,74.7%,,,,,,,,
+Clefable,48,move,3,Flamethrower,54.5%,,,,,,,,
+Clefable,48,move,4,Calm Mind,41.4%,,,,,,,,
+Clefable,48,move,5,Cosmic Power,28.8%,,,,,,,,
+Clefable,48,move,6,Stored Power,25.8%,,,,,,,,
+Clefable,48,move,7,Stealth Rock,16.7%,,,,,,,,
+Clefable,48,move,8,Encore,15.7%,,,,,,,,
+Clefable,48,move,9,Baton Pass,9.6%,,,,,,,,
+Clefable,48,move,10,Mystical Fire,8.6%,,,,,,,,
+Clefable,48,held_item,1,Clefablite,86.4%,,,,,,,,
+Clefable,48,held_item,2,Leftovers,10.1%,,,,,,,,
+Clefable,48,held_item,3,Sitrus Berry,2.5%,,,,,,,,
+Clefable,48,held_item,4,Life Orb,0.5%,,,,,,,,
+Clefable,48,held_item,5,Focus Sash,0.5%,,,,,,,,
+Clefable,48,teammate,1,Garchomp,,,,,,,,,
+Clefable,48,teammate,2,Heatran,,,,,,,,,
+Clefable,48,teammate,3,Corviknight,,,,,,,,,
+Clefable,48,teammate,4,Meowscarada,,,,,,,,,
+Clefable,48,teammate,5,Basculegion,,,,,,,,,
+Clefable,48,teammate,6,Gholdengo,,,,,,,,,
+Clefable,48,teammate,7,Rillaboom,,,,,,,,,
+Clefable,48,teammate,8,Espathra,,,,,,,,,
+Clefable,48,teammate,9,Slowking-Galar,,,,,,,,,
+Clefable,48,teammate,10,Salamence,,,,,,,,,
+Clefable,48,stat_alignment,1,Bold,41.9%,Defense,Attack,,,,,,
+Clefable,48,stat_alignment,2,Modest,37.4%,Sp. Atk,Attack,,,,,,
+Clefable,48,stat_alignment,3,Calm,13.1%,Sp. Def,Attack,,,,,,
+Clefable,48,stat_alignment,4,Timid,7.6%,Speed,Attack,,,,,,
+Clefable,48,stat_points,1,,9.1%,,,32,0,32,0,2,0
+Clefable,48,stat_points,2,,7.6%,,,32,0,12,0,0,22
+Clefable,48,stat_points,3,,6.6%,,,1,0,32,32,1,0
+Clefable,48,stat_points,4,,6.1%,,,31,0,16,0,9,10
+Clefable,48,stat_points,5,,6.1%,,,32,0,0,32,0,2
+Clefable,48,stat_points,6,,5.6%,,,2,0,32,0,32,0
+Clefable,48,stat_points,7,,5.6%,,,32,0,26,8,0,0
+Clefable,48,stat_points,8,,5.1%,,,21,0,8,22,2,13
+Clefable,48,stat_points,9,,4.5%,,,32,0,2,0,32,0
+Clefable,48,stat_points,10,,4.0%,,,31,0,24,0,0,11
+Clefable,48,ability,1,Unaware,92.4%,,,,,,,,
+Clefable,48,ability,2,Magic Guard,7.6%,,,,,,,,

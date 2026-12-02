@@ -1,53 +1,31 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meganium,79,move,1,Solar Beam,95.8%,,,,,,,,
-Meganium,79,move,2,Weather Ball,92.9%,,,,,,,,
-Meganium,79,move,3,Dazzling Gleam,91.0%,,,,,,,,
-Meganium,79,move,4,Protect,78.8%,,,,,,,,
-Meganium,79,move,5,Synthesis,14.3%,,,,,,,,
-Meganium,79,move,6,Earth Power,12.1%,,,,,,,,
-Meganium,79,move,7,Giga Drain,3.1%,,,,,,,,
-Meganium,79,move,8,Ancient Power,2.9%,,,,,,,,
-Meganium,79,move,9,Pollen Puff,2.3%,,,,,,,,
-Meganium,79,move,10,Leech Seed,0.9%,,,,,,,,
-Meganium,79,held_item,1,Meganiumite,98.7%,,,,,,,,
-Meganium,79,held_item,2,Miracle Seed,0.2%,,,,,,,,
-Meganium,79,held_item,3,Rocky Helmet,0.2%,,,,,,,,
-Meganium,79,held_item,4,Life Orb,0.1%,,,,,,,,
-Meganium,79,held_item,5,Sitrus Berry,0.1%,,,,,,,,
-Meganium,79,held_item,6,Leftovers,0.1%,,,,,,,,
-Meganium,79,held_item,7,Shell Bell,0.1%,,,,,,,,
-Meganium,79,held_item,8,Big Root,0.1%,,,,,,,,
-Meganium,79,held_item,9,Focus Sash,0.0%,,,,,,,,
-Meganium,79,held_item,10,Light Clay,0.0%,,,,,,,,
-Meganium,79,teammate,1,Pelipper,,,,,,,,,
-Meganium,79,teammate,2,Archaludon,,,,,,,,,
-Meganium,79,teammate,3,Sneasler,,,,,,,,,
-Meganium,79,teammate,4,Indeedee-F,,,,,,,,,
-Meganium,79,teammate,5,Garchomp,,,,,,,,,
-Meganium,79,teammate,6,Incineroar,,,,,,,,,
-Meganium,79,teammate,7,Tyranitar,,,,,,,,,
-Meganium,79,teammate,8,Farigiraf,,,,,,,,,
-Meganium,79,teammate,9,Basculegion,,,,,,,,,
-Meganium,79,teammate,10,Gholdengo,,,,,,,,,
-Meganium,79,stat_alignment,1,Modest,76.6%,Sp. Atk,Attack,,,,,,
-Meganium,79,stat_alignment,2,Timid,11.3%,Speed,Attack,,,,,,
-Meganium,79,stat_alignment,3,Quiet,7.7%,Sp. Atk,Speed,,,,,,
-Meganium,79,stat_alignment,4,Calm,1.5%,Sp. Def,Attack,,,,,,
-Meganium,79,stat_alignment,5,Bold,1.1%,Defense,Attack,,,,,,
-Meganium,79,stat_alignment,6,Mild,0.4%,Sp. Atk,Defense,,,,,,
-Meganium,79,stat_alignment,7,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Meganium,79,stat_alignment,8,Relaxed,0.3%,Defense,Speed,,,,,,
-Meganium,79,stat_alignment,9,Adamant,0.1%,Attack,Sp. Atk,,,,,,
-Meganium,79,stat_alignment,10,Brave,0.1%,Attack,Speed,,,,,,
-Meganium,79,stat_points,1,,16.5%,,,32,0,0,32,0,2
-Meganium,79,stat_points,2,,11.9%,,,2,0,0,32,0,32
-Meganium,79,stat_points,3,,7.0%,,,32,0,2,32,0,0
-Meganium,79,stat_points,4,,5.4%,,,32,0,0,32,2,0
-Meganium,79,stat_points,5,,3.3%,,,32,0,1,32,1,0
-Meganium,79,stat_points,6,,3.0%,,,26,0,0,32,0,8
-Meganium,79,stat_points,7,,2.3%,,,12,0,0,27,0,27
-Meganium,79,stat_points,8,,2.3%,,,4,0,0,26,5,31
-Meganium,79,stat_points,9,,1.2%,,,21,0,0,32,0,13
-Meganium,79,stat_points,10,,1.2%,,,10,0,0,31,0,25
-Meganium,79,ability,1,Overgrow,50.5%,,,,,,,,
-Meganium,79,ability,2,Leaf Guard,49.5%,,,,,,,,
+Meganium,52,move,1,Solar Beam,100.0%,,,,,,,,
+Meganium,52,move,2,Protect,94.9%,,,,,,,,
+Meganium,52,move,3,Weather Ball,76.9%,,,,,,,,
+Meganium,52,move,4,Earth Power,51.3%,,,,,,,,
+Meganium,52,move,5,Dazzling Gleam,48.7%,,,,,,,,
+Meganium,52,move,6,Pollen Puff,23.1%,,,,,,,,
+Meganium,52,move,7,Synthesis,5.1%,,,,,,,,
+Meganium,52,held_item,1,Meganiumite,100.0%,,,,,,,,
+Meganium,52,teammate,1,Indeedee-F,,,,,,,,,
+Meganium,52,teammate,2,Raichu,,,,,,,,,
+Meganium,52,teammate,3,Slowking-Galar,,,,,,,,,
+Meganium,52,teammate,4,Toxtricity,,,,,,,,,
+Meganium,52,teammate,5,Grapploct,,,,,,,,,
+Meganium,52,teammate,6,Regidrago,,,,,,,,,
+Meganium,52,teammate,7,Charizard,,,,,,,,,
+Meganium,52,teammate,8,Whimsicott,,,,,,,,,
+Meganium,52,teammate,9,Terrakion,,,,,,,,,
+Meganium,52,teammate,10,Tinkaton,,,,,,,,,
+Meganium,52,stat_alignment,1,Modest,97.4%,Sp. Atk,Attack,,,,,,
+Meganium,52,stat_alignment,2,Timid,2.6%,Speed,Attack,,,,,,
+Meganium,52,stat_points,1,,51.3%,,,32,0,1,32,1,0
+Meganium,52,stat_points,2,,23.1%,,,19,0,15,17,5,10
+Meganium,52,stat_points,3,,7.7%,,,21,0,0,27,0,18
+Meganium,52,stat_points,4,,5.1%,,,16,0,3,32,3,12
+Meganium,52,stat_points,5,,5.1%,,,25,0,17,7,17,0
+Meganium,52,stat_points,6,,2.6%,,,2,0,0,32,0,32
+Meganium,52,stat_points,7,,2.6%,,,12,0,0,32,0,22
+Meganium,52,stat_points,8,,2.6%,,,32,0,0,17,9,8
+Meganium,52,ability,1,Overgrow,79.5%,,,,,,,,
+Meganium,52,ability,2,Leaf Guard,20.5%,,,,,,,,

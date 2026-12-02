@@ -1,54 +1,25 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arcanine-Hisui,40,move,1,Flare Blitz,98.7%,,,,,,,,
-Arcanine-Hisui,40,move,2,Head Smash,89.5%,,,,,,,,
-Arcanine-Hisui,40,move,3,Protect,86.4%,,,,,,,,
-Arcanine-Hisui,40,move,4,Extreme Speed,81.5%,,,,,,,,
-Arcanine-Hisui,40,move,5,Rock Slide,17.1%,,,,,,,,
-Arcanine-Hisui,40,move,6,Wild Charge,8.7%,,,,,,,,
-Arcanine-Hisui,40,move,7,Close Combat,6.7%,,,,,,,,
-Arcanine-Hisui,40,move,8,Psychic Fangs,1.8%,,,,,,,,
-Arcanine-Hisui,40,move,9,Iron Head,0.9%,,,,,,,,
-Arcanine-Hisui,40,move,10,Snarl,0.7%,,,,,,,,
-Arcanine-Hisui,40,held_item,1,Focus Sash,80.7%,,,,,,,,
-Arcanine-Hisui,40,held_item,2,Choice Scarf,6.6%,,,,,,,,
-Arcanine-Hisui,40,held_item,3,Life Orb,4.2%,,,,,,,,
-Arcanine-Hisui,40,held_item,4,Sitrus Berry,1.5%,,,,,,,,
-Arcanine-Hisui,40,held_item,5,Wide Lens,1.1%,,,,,,,,
-Arcanine-Hisui,40,held_item,6,Chople Berry,0.8%,,,,,,,,
-Arcanine-Hisui,40,held_item,7,Air Balloon,0.7%,,,,,,,,
-Arcanine-Hisui,40,held_item,8,Charcoal,0.5%,,,,,,,,
-Arcanine-Hisui,40,held_item,9,Expert Belt,0.5%,,,,,,,,
-Arcanine-Hisui,40,held_item,10,Rocky Helmet,0.4%,,,,,,,,
-Arcanine-Hisui,40,teammate,1,Rillaboom,,,,,,,,,
-Arcanine-Hisui,40,teammate,2,Raichu,,,,,,,,,
-Arcanine-Hisui,40,teammate,3,Gholdengo,,,,,,,,,
-Arcanine-Hisui,40,teammate,4,Staraptor,,,,,,,,,
-Arcanine-Hisui,40,teammate,5,Sneasler,,,,,,,,,
-Arcanine-Hisui,40,teammate,6,Kingambit,,,,,,,,,
-Arcanine-Hisui,40,teammate,7,Primarina,,,,,,,,,
-Arcanine-Hisui,40,teammate,8,Salamence,,,,,,,,,
-Arcanine-Hisui,40,teammate,9,Milotic,,,,,,,,,
-Arcanine-Hisui,40,teammate,10,Sylveon,,,,,,,,,
-Arcanine-Hisui,40,stat_alignment,1,Jolly,65.0%,Speed,Sp. Atk,,,,,,
-Arcanine-Hisui,40,stat_alignment,2,Adamant,31.3%,Attack,Sp. Atk,,,,,,
-Arcanine-Hisui,40,stat_alignment,3,Brave,0.7%,Attack,Speed,,,,,,
-Arcanine-Hisui,40,stat_alignment,4,Naughty,0.6%,Attack,Sp. Def,,,,,,
-Arcanine-Hisui,40,stat_alignment,5,Lonely,0.4%,Attack,Defense,,,,,,
-Arcanine-Hisui,40,stat_alignment,6,Modest,0.4%,Sp. Atk,Attack,,,,,,
-Arcanine-Hisui,40,stat_alignment,7,Naive,0.4%,Speed,Sp. Def,,,,,,
-Arcanine-Hisui,40,stat_alignment,8,Hasty,0.3%,Speed,Defense,,,,,,
-Arcanine-Hisui,40,stat_alignment,9,Impish,0.3%,Defense,Sp. Atk,,,,,,
-Arcanine-Hisui,40,stat_alignment,10,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
-Arcanine-Hisui,40,stat_points,1,,49.9%,,,2,32,0,0,0,32
-Arcanine-Hisui,40,stat_points,2,,13.6%,,,1,32,0,0,1,32
-Arcanine-Hisui,40,stat_points,3,,8.8%,,,1,32,1,0,0,32
-Arcanine-Hisui,40,stat_points,4,,5.4%,,,0,32,2,0,0,32
-Arcanine-Hisui,40,stat_points,5,,4.9%,,,0,32,1,0,1,32
-Arcanine-Hisui,40,stat_points,6,,4.1%,,,0,32,0,0,2,32
-Arcanine-Hisui,40,stat_points,7,,1.9%,,,32,32,0,0,0,2
-Arcanine-Hisui,40,stat_points,8,,1.6%,,,0,32,0,0,0,32
-Arcanine-Hisui,40,stat_points,9,,0.6%,,,32,32,2,0,0,0
-Arcanine-Hisui,40,stat_points,10,,0.5%,,,32,32,0,0,2,0
-Arcanine-Hisui,40,ability,1,Rock Head,94.8%,,,,,,,,
-Arcanine-Hisui,40,ability,2,Intimidate,4.6%,,,,,,,,
-Arcanine-Hisui,40,ability,3,Flash Fire,0.6%,,,,,,,,
+Arcanine-Hisui,73,move,1,Flare Blitz,100.0%,,,,,,,,
+Arcanine-Hisui,73,move,2,Extreme Speed,94.4%,,,,,,,,
+Arcanine-Hisui,73,move,3,Head Smash,88.9%,,,,,,,,
+Arcanine-Hisui,73,move,4,Protect,66.7%,,,,,,,,
+Arcanine-Hisui,73,move,5,Rock Slide,50.0%,,,,,,,,
+Arcanine-Hisui,73,held_item,1,Choice Band,38.9%,,,,,,,,
+Arcanine-Hisui,73,held_item,2,Focus Sash,33.3%,,,,,,,,
+Arcanine-Hisui,73,held_item,3,White Herb,27.8%,,,,,,,,
+Arcanine-Hisui,73,teammate,1,Regieleki,,,,,,,,,
+Arcanine-Hisui,73,teammate,2,Whimsicott,,,,,,,,,
+Arcanine-Hisui,73,teammate,3,Gholdengo,,,,,,,,,
+Arcanine-Hisui,73,teammate,4,Rillaboom,,,,,,,,,
+Arcanine-Hisui,73,teammate,5,Staraptor,,,,,,,,,
+Arcanine-Hisui,73,teammate,6,Meowscarada,,,,,,,,,
+Arcanine-Hisui,73,teammate,7,Tatsugiri,,,,,,,,,
+Arcanine-Hisui,73,teammate,8,Tatsugiri-Droopy,,,,,,,,,
+Arcanine-Hisui,73,teammate,9,Pelipper,,,,,,,,,
+Arcanine-Hisui,73,teammate,10,Froslass,,,,,,,,,
+Arcanine-Hisui,73,stat_alignment,1,Jolly,55.6%,Speed,Sp. Atk,,,,,,
+Arcanine-Hisui,73,stat_alignment,2,Adamant,44.4%,Attack,Sp. Atk,,,,,,
+Arcanine-Hisui,73,stat_points,1,,72.2%,,,2,32,0,0,0,32
+Arcanine-Hisui,73,stat_points,2,,22.2%,,,1,32,1,0,0,32
+Arcanine-Hisui,73,stat_points,3,,5.6%,,,1,32,0,0,1,32
+Arcanine-Hisui,73,ability,1,Rock Head,100.0%,,,,,,,,

@@ -1784,7 +1784,8 @@ body.page-team-builder { --max-width: 1520px; }
 }
 
 /* --- how a score stands among real teams (builder/score-calibration.js) ------------------ */
-/* The percentile line under a Team Evaluation score. It is NOT the "Details ›" affordance,
+/* The "needs 6" line under a partial team's Team Evaluation score (a complete team's card has
+   none since the word "percentile" was removed). It is NOT the "Details ›" affordance,
    so it keeps its own colour when the card is hovered -- otherwise both lines turn brand
    and the standing reads as another "click me". */
 .bd-score-text .bd-score-pct {

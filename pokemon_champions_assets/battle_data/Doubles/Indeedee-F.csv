@@ -1,54 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Indeedee-F,8,move,1,Follow Me,98.2%,,,,,,,,
-Indeedee-F,8,move,2,Helping Hand,78.8%,,,,,,,,
-Indeedee-F,8,move,3,Psychic,76.6%,,,,,,,,
-Indeedee-F,8,move,4,Trick Room,74.8%,,,,,,,,
-Indeedee-F,8,move,5,Protect,23.2%,,,,,,,,
-Indeedee-F,8,move,6,Imprison,8.3%,,,,,,,,
-Indeedee-F,8,move,7,Terrain Pulse,7.4%,,,,,,,,
-Indeedee-F,8,move,8,Heal Pulse,5.1%,,,,,,,,
-Indeedee-F,8,move,9,Mystical Fire,4.7%,,,,,,,,
-Indeedee-F,8,move,10,Fake Out,3.2%,,,,,,,,
-Indeedee-F,8,held_item,1,Rocky Helmet,41.5%,,,,,,,,
-Indeedee-F,8,held_item,2,Psychic Seed,17.3%,,,,,,,,
-Indeedee-F,8,held_item,3,Colbur Berry,16.8%,,,,,,,,
-Indeedee-F,8,held_item,4,Sitrus Berry,15.0%,,,,,,,,
-Indeedee-F,8,held_item,5,Focus Sash,3.0%,,,,,,,,
-Indeedee-F,8,held_item,6,Terrain Extender,2.0%,,,,,,,,
-Indeedee-F,8,held_item,7,Eject Button,1.3%,,,,,,,,
-Indeedee-F,8,held_item,8,Leftovers,1.0%,,,,,,,,
-Indeedee-F,8,held_item,9,Mental Herb,0.4%,,,,,,,,
-Indeedee-F,8,held_item,10,Red Card,0.3%,,,,,,,,
-Indeedee-F,8,teammate,1,Sneasler,,,,,,,,,
-Indeedee-F,8,teammate,2,Gardevoir,,,,,,,,,
-Indeedee-F,8,teammate,3,Armarouge,,,,,,,,,
-Indeedee-F,8,teammate,4,Garchomp,,,,,,,,,
-Indeedee-F,8,teammate,5,Kingambit,,,,,,,,,
-Indeedee-F,8,teammate,6,Charizard,,,,,,,,,
-Indeedee-F,8,teammate,7,Incineroar,,,,,,,,,
-Indeedee-F,8,teammate,8,Torkoal,,,,,,,,,
-Indeedee-F,8,teammate,9,Pelipper,,,,,,,,,
-Indeedee-F,8,teammate,10,Whimsicott,,,,,,,,,
-Indeedee-F,8,stat_alignment,1,Bold,42.3%,Defense,Attack,,,,,,
-Indeedee-F,8,stat_alignment,2,Relaxed,40.5%,Defense,Speed,,,,,,
-Indeedee-F,8,stat_alignment,3,Calm,6.5%,Sp. Def,Attack,,,,,,
-Indeedee-F,8,stat_alignment,4,Sassy,4.4%,Sp. Def,Speed,,,,,,
-Indeedee-F,8,stat_alignment,5,Modest,2.5%,Sp. Atk,Attack,,,,,,
-Indeedee-F,8,stat_alignment,6,Quiet,1.8%,Sp. Atk,Speed,,,,,,
-Indeedee-F,8,stat_alignment,7,Timid,1.2%,Speed,Attack,,,,,,
-Indeedee-F,8,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
-Indeedee-F,8,stat_alignment,9,Mild,0.2%,Sp. Atk,Defense,,,,,,
-Indeedee-F,8,stat_alignment,10,Gentle,0.1%,Sp. Def,Defense,,,,,,
-Indeedee-F,8,stat_points,1,,54.4%,,,32,0,32,0,2,0
-Indeedee-F,8,stat_points,2,,5.4%,,,32,0,25,0,9,0
-Indeedee-F,8,stat_points,3,,3.0%,,,32,0,32,2,0,0
-Indeedee-F,8,stat_points,4,,2.7%,,,31,0,32,0,3,0
-Indeedee-F,8,stat_points,5,,1.9%,,,2,0,32,0,32,0
-Indeedee-F,8,stat_points,6,,1.8%,,,32,0,28,0,6,0
-Indeedee-F,8,stat_points,7,,1.4%,,,32,0,32,0,0,0
-Indeedee-F,8,stat_points,8,,1.2%,,,32,0,32,0,0,2
-Indeedee-F,8,stat_points,9,,1.0%,,,32,0,29,0,5,0
-Indeedee-F,8,stat_points,10,,0.8%,,,32,0,2,0,32,0
-Indeedee-F,8,ability,1,Psychic Surge,99.3%,,,,,,,,
-Indeedee-F,8,ability,2,Synchronize,0.6%,,,,,,,,
-Indeedee-F,8,ability,3,Own Tempo,0.1%,,,,,,,,
+Indeedee-F,12,move,1,Follow Me,100.0%,,,,,,,,
+Indeedee-F,12,move,2,Helping Hand,95.7%,,,,,,,,
+Indeedee-F,12,move,3,Psychic,83.2%,,,,,,,,
+Indeedee-F,12,move,4,Trick Room,77.3%,,,,,,,,
+Indeedee-F,12,move,5,Protect,19.6%,,,,,,,,
+Indeedee-F,12,move,6,Psyshock,9.9%,,,,,,,,
+Indeedee-F,12,move,7,Imprison,6.2%,,,,,,,,
+Indeedee-F,12,move,8,Skill Swap,5.0%,,,,,,,,
+Indeedee-F,12,move,9,Terrain Pulse,1.2%,,,,,,,,
+Indeedee-F,12,move,10,Mystical Fire,0.9%,,,,,,,,
+Indeedee-F,12,held_item,1,Rocky Helmet,68.3%,,,,,,,,
+Indeedee-F,12,held_item,2,Psychic Seed,10.9%,,,,,,,,
+Indeedee-F,12,held_item,3,Sitrus Berry,10.2%,,,,,,,,
+Indeedee-F,12,held_item,4,Colbur Berry,6.8%,,,,,,,,
+Indeedee-F,12,held_item,5,Mirror Herb,3.4%,,,,,,,,
+Indeedee-F,12,held_item,6,Eject Button,0.3%,,,,,,,,
+Indeedee-F,12,teammate,1,Gardevoir,,,,,,,,,
+Indeedee-F,12,teammate,2,Sneasler,,,,,,,,,
+Indeedee-F,12,teammate,3,Regidrago,,,,,,,,,
+Indeedee-F,12,teammate,4,Armarouge,,,,,,,,,
+Indeedee-F,12,teammate,5,Whimsicott,,,,,,,,,
+Indeedee-F,12,teammate,6,Garchomp,,,,,,,,,
+Indeedee-F,12,teammate,7,Basculegion,,,,,,,,,
+Indeedee-F,12,teammate,8,Talonflame,,,,,,,,,
+Indeedee-F,12,teammate,9,Charizard,,,,,,,,,
+Indeedee-F,12,teammate,10,Metagross,,,,,,,,,
+Indeedee-F,12,stat_alignment,1,Bold,47.8%,Defense,Attack,,,,,,
+Indeedee-F,12,stat_alignment,2,Relaxed,46.9%,Defense,Speed,,,,,,
+Indeedee-F,12,stat_alignment,3,Sassy,2.5%,Sp. Def,Speed,,,,,,
+Indeedee-F,12,stat_alignment,4,Calm,1.9%,Sp. Def,Attack,,,,,,
+Indeedee-F,12,stat_alignment,5,Modest,0.9%,Sp. Atk,Attack,,,,,,
+Indeedee-F,12,stat_points,1,,60.6%,,,32,0,32,0,2,0
+Indeedee-F,12,stat_points,2,,9.3%,,,31,0,32,0,3,0
+Indeedee-F,12,stat_points,3,,6.5%,,,32,0,25,0,9,0
+Indeedee-F,12,stat_points,4,,5.3%,,,32,0,32,0,0,2
+Indeedee-F,12,stat_points,5,,4.7%,,,30,0,32,0,4,0
+Indeedee-F,12,stat_points,6,,4.0%,,,32,0,32,0,1,1
+Indeedee-F,12,stat_points,7,,3.1%,,,32,0,31,0,2,1
+Indeedee-F,12,stat_points,8,,1.2%,,,32,0,32,0,1,0
+Indeedee-F,12,stat_points,9,,0.9%,,,30,0,25,1,10,0
+Indeedee-F,12,stat_points,10,,0.9%,,,31,0,30,0,0,5
+Indeedee-F,12,ability,1,Psychic Surge,100.0%,,,,,,,,

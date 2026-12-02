@@ -1241,11 +1241,18 @@ function ensureScoreAnchors() {
   loadScoreAnchors(format()).then((table) => { if (table) renderMain(); });
 }
 
-/** The word under the ring saying what its number is, and the "Details ›" affordance. */
+/**
+ * The title, the "Details ›" affordance, and on a partial team the "needs 6" line.
+ *
+ * A complete team writes nothing under the title: its `note` is empty (score-calibration.js
+ * RING_NOTE), and the word "percentile" that used to sit there was removed on the owner's call.
+ * The hover that explained the number moved to the ring itself -- see `axisRing`.
+ */
 function scoreText(label, calibration, details) {
+  const note = calibration ? (calibration.note || calibration.label || "") : "";
   return h("span", { class: "bd-score-text" },
     h("strong", {}, label),
-    calibration ? h("small", { class: "bd-score-pct", title: calibration.title }, calibration.note || calibration.label || "") : null,
+    note ? h("small", { class: "bd-score-pct", title: calibration.title || null }, note) : null,
     details ? h("small", {}, "Details ›") : null);
 }
 
@@ -1270,6 +1277,11 @@ function axisRing(label, value, calibration) {
   return scoreRing(ring, label, {
     tone: standing ? calibration.tone : "",
     aria: standing ? (calibration.aria || "") : "",
+    // What the number in the ring is, and the score it was read from. It hung on the word
+    // "percentile" under the title until that word was removed; on the ring it explains the
+    // number where the number is. Innermost title wins, so the card's "Open ..." still shows
+    // everywhere else on the button.
+    title: standing ? (calibration.title || "") : "",
   });
 }
 
@@ -1784,8 +1796,8 @@ function restoreEvaluation() {
 // caches; a slower device can take up to about twice as long.
 const AUTO_DEPTHS = [
   ["fast", "Fast", "Screens the 40 most-used Pokémon for each open slot, then builds one other team and compares both with the full Team Evaluation. About 10 seconds for the first build, a few seconds after that."],
-  ["medium", "Medium", "Screens the 100 most-used Pokémon for each slot, then compares up to three complete teams (two sets tried for each other pick) and swaps up to two Pokémon it added while that balances the four scores better. About 25 seconds for the first build, less after that."],
-  ["deep", "Deep", "Screens every ranked Pokémon for each slot, then compares up to four complete teams (three sets tried for each other pick) and swaps up to three Pokémon it added while that balances the four scores better. Up to about a minute for the first build and less after that, longer on a slower device; Stop keeps the best team found so far."],
+  ["medium", "Medium", "Screens the 100 most-used Pokémon for each slot, compares up to three full teams (two sets tried per other pick) and swaps up to two Pokémon it added if that balances the four scores better. The first build takes about 25 seconds, later ones less."],
+  ["deep", "Deep", "Screens every ranked Pokémon for each slot, compares up to four full teams (three sets tried per other pick) and swaps up to three Pokémon it added if that balances the four scores better. The first build takes up to about a minute, later ones less, slower devices longer. Stop keeps the best team so far."],
 ];
 
 /** What the compared teams are called on the result. */
@@ -1797,7 +1809,7 @@ function renderAuto() {
   const locked = sets().filter((s) => s.species);
   hosts.main.append(h("div", { class: "bd-panel-head" },
     h("div", {}, h("h2", {}, "Auto Build Team"),
-      h("p", {}, "Fills the open slots one at a time: every candidate is scored on the enabled Team Building Checks first and on the Suggestions score second, and the best one is taken. Then other picks are tried for each slot, the complete teams are finished (Megas, weather, speed mode and sets) and compared with the full Team Evaluation, and the best team is kept — judged on where all four scores stand among real tournament teams, so one high score cannot carry three low ones. Medium and Deep then swap Pokémon they added while that balances the team better."))));
+      h("p", {}, "Fills the open slots one at a time with the Pokémon that best meets your enabled Team Building Checks, using the Suggestions score to break ties. It then tries other picks, completes each team (Megas, weather, speed mode and sets) and keeps the one whose four Team Evaluation scores rank best among real tournament teams, so one high score cannot make up for three low ones. Medium and Deep also swap out Pokémon they added if that balances the team better."))));
   if (auto.running) {
     hosts.main.append(h("div", { class: "bd-progress bd-auto-progress" },
       h("div", { class: "bd-progress-bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": "100", "aria-valuenow": String(Math.round(auto.fraction * 100)) }, h("i", { style: { width: `${Math.round(auto.fraction * 100)}%` } })),
@@ -2057,15 +2069,15 @@ function renderTournament() {
   hosts.main.append(h("div", { class: "bd-panel-head" },
     h("div", {}, h("h2", {}, "Test against Tournament Teams"),
       h("p", {}, singles
-        ? "Plays your team against real recent tournament teams, three against three and one at a time: four full turns with Fake Out, Tailwind, Trick Room, Intimidate, Protect, sleep moves, Taunt and more, each side taking the path that holds up best against the other, then the fight that follows. Shows how often you are favoured, which of yours to bring, how your Pokémon match up 1 vs 1, and which teams and Pokémon give you trouble."
-        : "Plays your team against real recent tournament teams, 2 vs 2 from the leads on: four full turns with Fake Out, Tailwind, Trick Room, Intimidate, Protect, Helping Hand, Wide Guard and more, each side taking the path that holds up best against the other, then the fight that follows. Shows how often you are favoured, which of yours to bring, how your lead pairs match up against theirs, and which teams and Pokémon give you trouble."),
+        ? "Plays your team 3 vs 3 against real recent tournament teams, one Pokémon at a time. Both sides play the first four turns as well as they can against each other (Fake Out, Tailwind, Trick Room, Intimidate, Protect, sleep moves, Taunt and more), then play out the rest. Shows how often you are favoured, which Pokémon to bring, how your Pokémon match up 1 vs 1, and which teams and Pokémon give you trouble."
+        : "Plays your team 2 vs 2 against real recent tournament teams, starting from the leads. Both sides play the first four turns as well as they can against each other (Fake Out, Tailwind, Trick Room, Intimidate, Protect, Helping Hand, Wide Guard and more), then play out the rest. Shows how often you are favoured, which Pokémon to bring, how your lead pairs match up against theirs, and which teams and Pokémon give you trouble."),
       // Two things a reader has to know BEFORE pressing Run, and this is now the only place that
       // says either: the explainer used to carry them and no longer does. Nobody switching out is
       // the one real simplification left in the model, and a Field setting that is silently
       // ignored is its own bug -- the results card names the ones a run ignored, but only after it
       // has already run.
       h("p", { class: "bd-note" },
-        "Nobody switches out mid-game, and every game sets its own field from the Pokémon in it, so the Field settings are not used here."))));
+        "Nobody switches out mid-game. Each game sets its own field from the Pokémon in it, so your Field settings are ignored here."))));
   // The explanation leads until there is a result; after that it is one click away. A team
   // shorter than a full bring brings everyone, so the explanation says the real number.
   const how = tournamentExplainer({ teams: tour.snapshot?.library || 1945, format: format(), bring: tour.snapshot?.bring ?? Math.min(list.length, singles ? 3 : 4) });

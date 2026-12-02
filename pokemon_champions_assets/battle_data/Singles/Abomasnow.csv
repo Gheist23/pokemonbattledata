@@ -1,53 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Abomasnow,169,move,1,Blizzard,87.3%,,,,,,,,
-Abomasnow,169,move,2,Giga Drain,58.6%,,,,,,,,
-Abomasnow,169,move,3,Ice Shard,52.8%,,,,,,,,
-Abomasnow,169,move,4,Earth Power,42.5%,,,,,,,,
-Abomasnow,169,move,5,Aurora Veil,42.2%,,,,,,,,
-Abomasnow,169,move,6,Leech Seed,29.0%,,,,,,,,
-Abomasnow,169,move,7,Leaf Storm,13.0%,,,,,,,,
-Abomasnow,169,move,8,Sheer Cold,11.1%,,,,,,,,
-Abomasnow,169,move,9,Wood Hammer,8.4%,,,,,,,,
-Abomasnow,169,move,10,Energy Ball,8.1%,,,,,,,,
-Abomasnow,169,held_item,1,Abomasite,50.9%,,,,,,,,
-Abomasnow,169,held_item,2,Light Clay,11.8%,,,,,,,,
-Abomasnow,169,held_item,3,Leftovers,10.7%,,,,,,,,
-Abomasnow,169,held_item,4,Focus Sash,9.9%,,,,,,,,
-Abomasnow,169,held_item,5,Quick Claw,6.2%,,,,,,,,
-Abomasnow,169,held_item,6,Sitrus Berry,2.1%,,,,,,,,
-Abomasnow,169,held_item,7,Occa Berry,1.7%,,,,,,,,
-Abomasnow,169,held_item,8,Life Orb,1.1%,,,,,,,,
-Abomasnow,169,held_item,9,Icy Rock,0.9%,,,,,,,,
-Abomasnow,169,held_item,10,Expert Belt,0.8%,,,,,,,,
-Abomasnow,169,teammate,1,Garchomp,,,,,,,,,
-Abomasnow,169,teammate,2,Hydreigon,,,,,,,,,
-Abomasnow,169,teammate,3,Snorlax,,,,,,,,,
-Abomasnow,169,teammate,4,Kingambit,,,,,,,,,
-Abomasnow,169,teammate,5,Gyarados,,,,,,,,,
-Abomasnow,169,teammate,6,Mimikyu,,,,,,,,,
-Abomasnow,169,teammate,7,Beedrill,,,,,,,,,
-Abomasnow,169,teammate,8,Corviknight,,,,,,,,,
-Abomasnow,169,teammate,9,Hawlucha,,,,,,,,,
-Abomasnow,169,teammate,10,Basculegion,,,,,,,,,
-Abomasnow,169,stat_alignment,1,Quiet,35.6%,Sp. Atk,Speed,,,,,,
-Abomasnow,169,stat_alignment,2,Modest,32.0%,Sp. Atk,Attack,,,,,,
-Abomasnow,169,stat_alignment,3,Bold,6.7%,Defense,Attack,,,,,,
-Abomasnow,169,stat_alignment,4,Relaxed,5.4%,Defense,Speed,,,,,,
-Abomasnow,169,stat_alignment,5,Brave,4.2%,Attack,Speed,,,,,,
-Abomasnow,169,stat_alignment,6,Calm,3.6%,Sp. Def,Attack,,,,,,
-Abomasnow,169,stat_alignment,7,Adamant,3.5%,Attack,Sp. Atk,,,,,,
-Abomasnow,169,stat_alignment,8,Sassy,3.1%,Sp. Def,Speed,,,,,,
-Abomasnow,169,stat_alignment,9,Timid,2.4%,Speed,Attack,,,,,,
-Abomasnow,169,stat_alignment,10,Impish,0.9%,Defense,Sp. Atk,,,,,,
-Abomasnow,169,stat_points,1,,18.0%,,,32,0,2,32,0,0
-Abomasnow,169,stat_points,2,,17.5%,,,32,0,0,32,0,2
-Abomasnow,169,stat_points,3,,5.0%,,,32,0,0,32,2,0
-Abomasnow,169,stat_points,4,,3.5%,,,32,2,0,32,0,0
-Abomasnow,169,stat_points,5,,2.9%,,,32,0,1,32,1,0
-Abomasnow,169,stat_points,6,,2.4%,,,32,0,32,2,0,0
-Abomasnow,169,stat_points,7,,2.4%,,,2,0,32,32,0,0
-Abomasnow,169,stat_points,8,,2.2%,,,32,0,32,0,2,0
-Abomasnow,169,stat_points,9,,1.7%,,,32,32,2,0,0,0
-Abomasnow,169,stat_points,10,,1.6%,,,32,0,2,0,32,0
-Abomasnow,169,ability,1,Snow Warning,93.1%,,,,,,,,
-Abomasnow,169,ability,2,Soundproof,6.9%,,,,,,,,
+Abomasnow,146,move,1,Earth Power,100.0%,,,,,,,,
+Abomasnow,146,move,2,Grass Knot,100.0%,,,,,,,,
+Abomasnow,146,move,3,Blizzard,100.0%,,,,,,,,
+Abomasnow,146,move,4,Aurora Veil,100.0%,,,,,,,,
+Abomasnow,146,held_item,1,Focus Sash,100.0%,,,,,,,,
+Abomasnow,146,teammate,1,Charizard,,,,,,,,,
+Abomasnow,146,teammate,2,Lucario,,,,,,,,,
+Abomasnow,146,teammate,3,Cryogonal,,,,,,,,,
+Abomasnow,146,teammate,4,Avalugg,,,,,,,,,
+Abomasnow,146,teammate,5,Kingambit,,,,,,,,,
+Abomasnow,146,stat_alignment,1,Modest,100.0%,Sp. Atk,Attack,,,,,,
+Abomasnow,146,stat_points,1,,100.0%,,,0,0,2,32,0,32
+Abomasnow,146,ability,1,Snow Warning,100.0%,,,,,,,,

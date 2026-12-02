@@ -426,7 +426,9 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
       types,
       types_raw: readField(form, ["types_raw", ...METADATA_ALIASES.types]) || types.join("/"),
       abilities: readField(form, METADATA_ALIASES.abilities) || "",
-      hidden_ability: readField(form, METADATA_ALIASES.hidden_ability) || ""
+      hidden_ability: readField(form, METADATA_ALIASES.hidden_ability) || "",
+      // A newly announced form with a preview page of its own (tools/new-pokemon.mjs).
+      ...(form.announced ? { announced: true } : {})
     };
     Object.keys(STAT_ALIASES).forEach((key) => {
       normalized[key] = metadataStatValue(form, key);
@@ -1591,11 +1593,16 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
       row.tabIndex = 0;
       row.setAttribute("role", "button");
       row.setAttribute("aria-label", `Open ${formProfileName(form)} profile`);
-      row.addEventListener("click", () => openDetail(formProfileRecord(record, form)));
+      // An announced form has no usage of its own yet, and its species' usage under its name
+      // would be wrong (Protean as Battle Bond Greninja's top Ability): open its preview page.
+      const open = () => (form?.announced
+        ? window.location.assign(`/pokemon/${form.slug || slugify(formProfileName(form))}/`)
+        : openDetail(formProfileRecord(record, form)));
+      row.addEventListener("click", open);
       row.addEventListener("keydown", (event) => {
         if (event.key !== "Enter" && event.key !== " ") return;
         event.preventDefault();
-        openDetail(formProfileRecord(record, form));
+        open();
       });
     });
     return outer;
@@ -1695,6 +1702,8 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
     }
     for (const record of state.pokemon) {
       for (const form of record.forms || []) {
+        // An announced form's URL is its own preview page; nothing to open over it.
+        if (form?.announced) continue;
         const formSlug = form?.slug || slugify(formProfileName(form));
         if (formSlug === target) return formProfileRecord(record, form);
       }

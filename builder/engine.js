@@ -1775,7 +1775,9 @@ export class DamageEngine {
       if (atkAbility === "hustle") atkMods.push([attacker.ability, 1.5]);
       if (atkAbility === "guts" && status) atkMods.push([attacker.ability, 1.5]);
       if (atkAbility === "gorilla tactics") atkMods.push([attacker.ability, 1.5]);
-      if (atkAbility === "toxic boost" && (status === "Poisoned" || status === "Badly Poisoned")) atkMods.push([attacker.ability, 1.5]);
+      // Champions doubles Toxic Boost (x2, the main games' x1.5): Serebii "Updated Abilities", 2 Dec 2026.
+      // Zangoose (Regulation M-D) is its first holder. Same number as the app's part_022.
+      if (atkAbility === "toxic boost" && (status === "Poisoned" || status === "Badly Poisoned")) atkMods.push([attacker.ability, 2.0]);
       if (atkAbility === "slow start" && !atkState.slow_start_ended) atkMods.push([attacker.ability, 0.5]);
       if (atkAbility === "orichalcum pulse" && weather === "Sun") atkMods.push([attacker.ability, 4 / 3]);
       if (atkItem === "choice band") atkMods.push([attacker.item, 1.5]);

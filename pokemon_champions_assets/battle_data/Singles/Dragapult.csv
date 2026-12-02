@@ -1,54 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragapult,60,move,1,Dragon Darts,58.2%,,,,,,,,
-Dragapult,60,move,2,Phantom Force,36.7%,,,,,,,,
-Dragapult,60,move,3,Shadow Ball,36.5%,,,,,,,,
-Dragapult,60,move,4,U-turn,34.1%,,,,,,,,
-Dragapult,60,move,5,Sucker Punch,31.8%,,,,,,,,
-Dragapult,60,move,6,Draco Meteor,30.4%,,,,,,,,
-Dragapult,60,move,7,Flamethrower,24.1%,,,,,,,,
-Dragapult,60,move,8,Will-O-Wisp,17.5%,,,,,,,,
-Dragapult,60,move,9,Curse,17.2%,,,,,,,,
-Dragapult,60,move,10,Thunderbolt,16.4%,,,,,,,,
-Dragapult,60,held_item,1,Life Orb,35.3%,,,,,,,,
-Dragapult,60,held_item,2,Focus Sash,20.1%,,,,,,,,
-Dragapult,60,held_item,3,Choice Scarf,17.6%,,,,,,,,
-Dragapult,60,held_item,4,Light Clay,11.8%,,,,,,,,
-Dragapult,60,held_item,5,Dragon Fang,2.8%,,,,,,,,
-Dragapult,60,held_item,6,Expert Belt,1.6%,,,,,,,,
-Dragapult,60,held_item,7,Leftovers,1.3%,,,,,,,,
-Dragapult,60,held_item,8,Sitrus Berry,1.2%,,,,,,,,
-Dragapult,60,held_item,9,Lum Berry,1.0%,,,,,,,,
-Dragapult,60,held_item,10,White Herb,0.6%,,,,,,,,
-Dragapult,60,teammate,1,Garchomp,,,,,,,,,
-Dragapult,60,teammate,2,Golisopod,,,,,,,,,
-Dragapult,60,teammate,3,Primarina,,,,,,,,,
-Dragapult,60,teammate,4,Charizard,,,,,,,,,
-Dragapult,60,teammate,5,Archaludon,,,,,,,,,
-Dragapult,60,teammate,6,Lucario,,,,,,,,,
-Dragapult,60,teammate,7,Meowscarada,,,,,,,,,
-Dragapult,60,teammate,8,Gyarados,,,,,,,,,
-Dragapult,60,teammate,9,Mimikyu,,,,,,,,,
-Dragapult,60,teammate,10,Cinderace,,,,,,,,,
-Dragapult,60,stat_alignment,1,Timid,20.9%,Speed,Attack,,,,,,
-Dragapult,60,stat_alignment,2,Adamant,20.7%,Attack,Sp. Atk,,,,,,
-Dragapult,60,stat_alignment,3,Jolly,19.6%,Speed,Sp. Atk,,,,,,
-Dragapult,60,stat_alignment,4,Modest,14.3%,Sp. Atk,Attack,,,,,,
-Dragapult,60,stat_alignment,5,Naive,9.3%,Speed,Sp. Def,,,,,,
-Dragapult,60,stat_alignment,6,Naughty,4.5%,Attack,Sp. Def,,,,,,
-Dragapult,60,stat_alignment,7,Rash,3.0%,Sp. Atk,Sp. Def,,,,,,
-Dragapult,60,stat_alignment,8,Hasty,2.8%,Speed,Defense,,,,,,
-Dragapult,60,stat_alignment,9,Lonely,1.6%,Attack,Defense,,,,,,
-Dragapult,60,stat_alignment,10,Mild,0.9%,Sp. Atk,Defense,,,,,,
-Dragapult,60,stat_points,1,,24.5%,,,2,32,0,0,0,32
-Dragapult,60,stat_points,2,,19.5%,,,2,0,0,32,0,32
-Dragapult,60,stat_points,3,,4.3%,,,0,32,2,0,0,32
-Dragapult,60,stat_points,4,,3.4%,,,0,32,0,0,2,32
-Dragapult,60,stat_points,5,,2.4%,,,0,32,0,2,0,32
-Dragapult,60,stat_points,6,,1.7%,,,0,2,0,32,0,32
-Dragapult,60,stat_points,7,,1.6%,,,0,32,0,0,0,32
-Dragapult,60,stat_points,8,,1.5%,,,32,0,2,0,0,32
-Dragapult,60,stat_points,9,,1.4%,,,0,0,2,32,0,32
-Dragapult,60,stat_points,10,,1.2%,,,0,15,0,25,0,26
-Dragapult,60,ability,1,Infiltrator,65.6%,,,,,,,,
-Dragapult,60,ability,2,Clear Body,18.7%,,,,,,,,
-Dragapult,60,ability,3,Cursed Body,15.6%,,,,,,,,
+Dragapult,63,move,1,U-turn,60.2%,,,,,,,,
+Dragapult,63,move,2,Dragon Darts,58.6%,,,,,,,,
+Dragapult,63,move,3,Curse,28.9%,,,,,,,,
+Dragapult,63,move,4,Shadow Ball,28.9%,,,,,,,,
+Dragapult,63,move,5,Psychic Fangs,28.9%,,,,,,,,
+Dragapult,63,move,6,Steel Wing,28.1%,,,,,,,,
+Dragapult,63,move,7,Phantom Force,27.3%,,,,,,,,
+Dragapult,63,move,8,Light Screen,24.2%,,,,,,,,
+Dragapult,63,move,9,Will-O-Wisp,23.4%,,,,,,,,
+Dragapult,63,move,10,Draco Meteor,18.0%,,,,,,,,
+Dragapult,63,held_item,1,Choice Band,45.3%,,,,,,,,
+Dragapult,63,held_item,2,Choice Specs,17.2%,,,,,,,,
+Dragapult,63,held_item,3,Light Clay,14.8%,,,,,,,,
+Dragapult,63,held_item,4,Choice Scarf,11.7%,,,,,,,,
+Dragapult,63,held_item,5,Focus Sash,10.2%,,,,,,,,
+Dragapult,63,held_item,6,Life Orb,0.8%,,,,,,,,
+Dragapult,63,teammate,1,Garchomp,,,,,,,,,
+Dragapult,63,teammate,2,Primarina,,,,,,,,,
+Dragapult,63,teammate,3,Golisopod,,,,,,,,,
+Dragapult,63,teammate,4,Swampert,,,,,,,,,
+Dragapult,63,teammate,5,Volcarona,,,,,,,,,
+Dragapult,63,teammate,6,Archaludon,,,,,,,,,
+Dragapult,63,teammate,7,Blaziken,,,,,,,,,
+Dragapult,63,teammate,8,Blastoise,,,,,,,,,
+Dragapult,63,teammate,9,Scolipede,,,,,,,,,
+Dragapult,63,teammate,10,Barbaracle,,,,,,,,,
+Dragapult,63,stat_alignment,1,Adamant,31.3%,Attack,Sp. Atk,,,,,,
+Dragapult,63,stat_alignment,2,Jolly,28.9%,Speed,Sp. Atk,,,,,,
+Dragapult,63,stat_alignment,3,Timid,25.8%,Speed,Attack,,,,,,
+Dragapult,63,stat_alignment,4,Naughty,10.2%,Attack,Sp. Def,,,,,,
+Dragapult,63,stat_alignment,5,Modest,2.3%,Sp. Atk,Attack,,,,,,
+Dragapult,63,stat_alignment,6,Hasty,0.8%,Speed,Defense,,,,,,
+Dragapult,63,stat_alignment,7,Naive,0.8%,Speed,Sp. Def,,,,,,
+Dragapult,63,stat_points,1,,28.1%,,,1,32,0,0,0,32
+Dragapult,63,stat_points,2,,21.1%,,,2,0,0,32,0,32
+Dragapult,63,stat_points,3,,18.0%,,,2,32,0,0,0,32
+Dragapult,63,stat_points,4,,13.3%,,,32,0,1,0,1,32
+Dragapult,63,stat_points,5,,10.2%,,,0,32,0,3,0,31
+Dragapult,63,stat_points,6,,5.5%,,,8,0,0,32,0,26
+Dragapult,63,stat_points,7,,0.8%,,,0,8,0,32,0,26
+Dragapult,63,stat_points,8,,0.8%,,,0,13,0,32,0,21
+Dragapult,63,stat_points,9,,0.8%,,,0,32,2,0,0,32
+Dragapult,63,stat_points,10,,0.8%,,,31,0,3,0,0,32
+Dragapult,63,ability,1,Infiltrator,61.7%,,,,,,,,
+Dragapult,63,ability,2,Cursed Body,24.2%,,,,,,,,
+Dragapult,63,ability,3,Clear Body,14.1%,,,,,,,,

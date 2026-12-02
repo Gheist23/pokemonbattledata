@@ -166,8 +166,9 @@ eq("the cap is two dead stones", WASTE_CAP, 2 * DEAD_STONE_GRADE);
   notes.push(`Mega forms: ${megas.length}, measurable pairs: ${ups.length}, `
     + `upgrades: ${[...new Set(ups)].sort((a, b) => a - b).join("/")}`);
   // 83 since Regulation M-D (2 Dec 2026): Mega Heatran and Mega Tatsugiri. Both are +100 like
-  // every other, which the check below still holds them to.
-  ok("there are 83 Mega forms", megas.length === 83, String(megas.length));
+  // every other, which the check below still holds them to. 85 since the rest of the M-D roster
+  // (V574): Mega Latias and Mega Latios, +100 as well.
+  ok("there are 85 Mega forms", megas.length === 85, String(megas.length));
   ok("every measurable one is +100 base-stat points",
     ups.length >= 70 && ups.every((v) => v === MEGA_STAT_UPGRADE),
     `${ups.length} pairs, distinct ${[...new Set(ups)].join("/")}`);

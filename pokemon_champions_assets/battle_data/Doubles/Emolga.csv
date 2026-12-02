@@ -1,53 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Emolga,224,move,1,Air Slash,43.9%,,,,,,,,
-Emolga,224,move,2,Nuzzle,38.7%,,,,,,,,
-Emolga,224,move,3,Encore,31.1%,,,,,,,,
-Emolga,224,move,4,Discharge,28.0%,,,,,,,,
-Emolga,224,move,5,Protect,26.5%,,,,,,,,
-Emolga,224,move,6,Speed Swap,24.4%,,,,,,,,
-Emolga,224,move,7,Electroweb,21.7%,,,,,,,,
-Emolga,224,move,8,Volt Switch,21.6%,,,,,,,,
-Emolga,224,move,9,Taunt,19.0%,,,,,,,,
-Emolga,224,move,10,Energy Ball,16.2%,,,,,,,,
-Emolga,224,held_item,1,Focus Sash,42.5%,,,,,,,,
-Emolga,224,held_item,2,Sitrus Berry,9.1%,,,,,,,,
-Emolga,224,held_item,3,Choice Scarf,8.1%,,,,,,,,
-Emolga,224,held_item,4,Bright Powder,7.6%,,,,,,,,
-Emolga,224,held_item,5,King's Rock,5.7%,,,,,,,,
-Emolga,224,held_item,6,Magnet,4.3%,,,,,,,,
-Emolga,224,held_item,7,Life Orb,3.0%,,,,,,,,
-Emolga,224,held_item,8,Charti Berry,2.2%,,,,,,,,
-Emolga,224,held_item,9,Leftovers,2.0%,,,,,,,,
-Emolga,224,held_item,10,Wise Glasses,1.6%,,,,,,,,
-Emolga,224,teammate,1,Garchomp,,,,,,,,,
-Emolga,224,teammate,2,Raichu,,,,,,,,,
-Emolga,224,teammate,3,Bellibolt,,,,,,,,,
-Emolga,224,teammate,4,Pawmot,,,,,,,,,
-Emolga,224,teammate,5,Incineroar,,,,,,,,,
-Emolga,224,teammate,6,Rillaboom,,,,,,,,,
-Emolga,224,teammate,7,Sceptile,,,,,,,,,
-Emolga,224,teammate,8,Indeedee-F,,,,,,,,,
-Emolga,224,teammate,9,Eelektross,,,,,,,,,
-Emolga,224,teammate,10,Milotic,,,,,,,,,
-Emolga,224,stat_alignment,1,Timid,51.6%,Speed,Attack,,,,,,
-Emolga,224,stat_alignment,2,Modest,19.7%,Sp. Atk,Attack,,,,,,
-Emolga,224,stat_alignment,3,Jolly,11.8%,Speed,Sp. Atk,,,,,,
-Emolga,224,stat_alignment,4,Adamant,3.8%,Attack,Sp. Atk,,,,,,
-Emolga,224,stat_alignment,5,Naive,2.2%,Speed,Sp. Def,,,,,,
-Emolga,224,stat_alignment,6,Hasty,2.2%,Speed,Defense,,,,,,
-Emolga,224,stat_alignment,7,Lax,1.8%,Defense,Sp. Def,,,,,,
-Emolga,224,stat_alignment,8,Impish,1.6%,Defense,Sp. Atk,,,,,,
-Emolga,224,stat_alignment,9,Bold,1.5%,Defense,Attack,,,,,,
-Emolga,224,stat_alignment,10,Rash,0.8%,Sp. Atk,Sp. Def,,,,,,
-Emolga,224,stat_points,1,,27.1%,,,2,0,0,32,0,32
-Emolga,224,stat_points,2,,6.6%,,,32,0,0,32,2,0
-Emolga,224,stat_points,3,,5.3%,,,2,32,0,0,0,32
-Emolga,224,stat_points,4,,5.1%,,,0,0,0,32,0,32
-Emolga,224,stat_points,5,,4.2%,,,2,0,16,0,16,32
-Emolga,224,stat_points,6,,4.1%,,,0,0,2,32,0,32
-Emolga,224,stat_points,7,,4.0%,,,32,0,2,0,0,32
-Emolga,224,stat_points,8,,3.5%,,,32,0,1,0,1,32
-Emolga,224,stat_points,9,,3.3%,,,0,0,0,32,2,32
-Emolga,224,stat_points,10,,2.0%,,,0,32,2,0,0,32
-Emolga,224,ability,1,Motor Drive,72.7%,,,,,,,,
-Emolga,224,ability,2,Static,27.3%,,,,,,,,
+Emolga,137,move,1,Encore,100.0%,,,,,,,,
+Emolga,137,move,2,Taunt,100.0%,,,,,,,,
+Emolga,137,move,3,Tailwind,100.0%,,,,,,,,
+Emolga,137,move,4,Nuzzle,100.0%,,,,,,,,
+Emolga,137,held_item,1,Focus Sash,100.0%,,,,,,,,
+Emolga,137,teammate,1,Incineroar,,,,,,,,,
+Emolga,137,teammate,2,Rillaboom,,,,,,,,,
+Emolga,137,teammate,3,Glimmora,,,,,,,,,
+Emolga,137,teammate,4,Dondozo,,,,,,,,,
+Emolga,137,teammate,5,Tatsugiri,,,,,,,,,
+Emolga,137,stat_alignment,1,Jolly,100.0%,Speed,Sp. Atk,,,,,,
+Emolga,137,stat_points,1,,100.0%,,,31,0,1,0,2,32
+Emolga,137,ability,1,Motor Drive,100.0%,,,,,,,,

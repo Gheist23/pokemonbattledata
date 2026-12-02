@@ -664,10 +664,13 @@ export function scoreTone(score) {
  * `aria` replaces the spoken label outright, for a ring whose number is not a score out of 100:
  * the four axes now draw the percentile in the ring, and "Offense 23 out of 100" would be the
  * old sentence read over a new number.
+ *
+ * `title` is the ring's hover: the four axes put there what the drawn number is and which score
+ * it was read from.
  */
-export function scoreRing(score, label = "", { tone = "", note = "", aria = "" } = {}) {
+export function scoreRing(score, label = "", { tone = "", note = "", aria = "", title = "" } = {}) {
   const value = Math.max(0, Math.min(100, Math.round(score || 0)));
-  const ring = h("span", { class: `bd-ring bd-ring-${tone || scoreTone(value)}`, style: { "--value": value }, role: "img", "aria-label": aria || `${label ? `${label} ` : ""}${value} out of 100${note ? `, ${note}` : ""}` }, h("b", {}, value));
+  const ring = h("span", { class: `bd-ring bd-ring-${tone || scoreTone(value)}`, style: { "--value": value }, role: "img", "aria-label": aria || `${label ? `${label} ` : ""}${value} out of 100${note ? `, ${note}` : ""}`, title: title || null }, h("b", {}, value));
   return ring;
 }
 

@@ -1,53 +1,26 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Polteageist,84,move,1,Shell Smash,98.6%,,,,,,,,
-Polteageist,84,move,2,Shadow Ball,79.5%,,,,,,,,
-Polteageist,84,move,3,Stored Power,73.5%,,,,,,,,
-Polteageist,84,move,4,Baton Pass,50.1%,,,,,,,,
-Polteageist,84,move,5,Strength Sap,39.9%,,,,,,,,
-Polteageist,84,move,6,Giga Drain,39.7%,,,,,,,,
-Polteageist,84,move,7,Substitute,3.2%,,,,,,,,
-Polteageist,84,move,8,Dark Pulse,2.8%,,,,,,,,
-Polteageist,84,move,9,Sucker Punch,2.3%,,,,,,,,
-Polteageist,84,move,10,Will-O-Wisp,2.1%,,,,,,,,
-Polteageist,84,held_item,1,White Herb,50.5%,,,,,,,,
-Polteageist,84,held_item,2,Focus Sash,47.2%,,,,,,,,
-Polteageist,84,held_item,3,Sitrus Berry,0.4%,,,,,,,,
-Polteageist,84,held_item,4,Leftovers,0.4%,,,,,,,,
-Polteageist,84,held_item,5,Mental Herb,0.3%,,,,,,,,
-Polteageist,84,held_item,6,Rocky Helmet,0.2%,,,,,,,,
-Polteageist,84,held_item,7,Life Orb,0.1%,,,,,,,,
-Polteageist,84,held_item,8,Lum Berry,0.1%,,,,,,,,
-Polteageist,84,held_item,9,Colbur Berry,0.1%,,,,,,,,
-Polteageist,84,held_item,10,Spell Tag,0.1%,,,,,,,,
-Polteageist,84,teammate,1,Indeedee,,,,,,,,,
-Polteageist,84,teammate,2,Clefable,,,,,,,,,
-Polteageist,84,teammate,3,Golisopod,,,,,,,,,
-Polteageist,84,teammate,4,Garchomp,,,,,,,,,
-Polteageist,84,teammate,5,Grimmsnarl,,,,,,,,,
-Polteageist,84,teammate,6,Hippowdon,,,,,,,,,
-Polteageist,84,teammate,7,Lucario,,,,,,,,,
-Polteageist,84,teammate,8,Heracross,,,,,,,,,
-Polteageist,84,teammate,9,Archaludon,,,,,,,,,
-Polteageist,84,teammate,10,Gyarados,,,,,,,,,
-Polteageist,84,stat_alignment,1,Modest,35.3%,Sp. Atk,Attack,,,,,,
-Polteageist,84,stat_alignment,2,Bold,31.9%,Defense,Attack,,,,,,
-Polteageist,84,stat_alignment,3,Timid,27.1%,Speed,Attack,,,,,,
-Polteageist,84,stat_alignment,4,Calm,3.1%,Sp. Def,Attack,,,,,,
-Polteageist,84,stat_alignment,5,Mild,1.0%,Sp. Atk,Defense,,,,,,
-Polteageist,84,stat_alignment,6,Rash,0.3%,Sp. Atk,Sp. Def,,,,,,
-Polteageist,84,stat_alignment,7,Relaxed,0.3%,Defense,Speed,,,,,,
-Polteageist,84,stat_alignment,8,Hasty,0.3%,Speed,Defense,,,,,,
-Polteageist,84,stat_alignment,9,Naive,0.2%,Speed,Sp. Def,,,,,,
-Polteageist,84,stat_alignment,10,Quiet,0.1%,Sp. Atk,Speed,,,,,,
-Polteageist,84,stat_points,1,,36.6%,,,2,0,0,32,0,32
-Polteageist,84,stat_points,2,,10.0%,,,19,0,25,0,0,22
-Polteageist,84,stat_points,3,,3.3%,,,32,0,32,0,2,0
-Polteageist,84,stat_points,4,,2.8%,,,0,0,2,32,0,32
-Polteageist,84,stat_points,5,,2.6%,,,0,0,0,32,2,32
-Polteageist,84,stat_points,6,,2.0%,,,14,0,26,0,0,26
-Polteageist,84,stat_points,7,,1.6%,,,0,0,0,32,0,32
-Polteageist,84,stat_points,8,,1.3%,,,32,0,2,0,0,32
-Polteageist,84,stat_points,9,,1.2%,,,32,0,32,0,0,2
-Polteageist,84,stat_points,10,,1.1%,,,32,0,12,0,0,22
-Polteageist,84,ability,1,Weak Armor,50.7%,,,,,,,,
-Polteageist,84,ability,2,Cursed Body,49.3%,,,,,,,,
+Polteageist,129,move,1,Shell Smash,100.0%,,,,,,,,
+Polteageist,129,move,2,Stored Power,95.2%,,,,,,,,
+Polteageist,129,move,3,Shadow Ball,61.9%,,,,,,,,
+Polteageist,129,move,4,Giga Drain,57.1%,,,,,,,,
+Polteageist,129,move,5,Baton Pass,42.9%,,,,,,,,
+Polteageist,129,move,6,Strength Sap,42.9%,,,,,,,,
+Polteageist,129,held_item,1,Focus Sash,61.9%,,,,,,,,
+Polteageist,129,held_item,2,White Herb,38.1%,,,,,,,,
+Polteageist,129,teammate,1,Charizard,,,,,,,,,
+Polteageist,129,teammate,2,Garchomp,,,,,,,,,
+Polteageist,129,teammate,3,Lucario,,,,,,,,,
+Polteageist,129,teammate,4,Primarina,,,,,,,,,
+Polteageist,129,teammate,5,Indeedee,,,,,,,,,
+Polteageist,129,teammate,6,Gyarados,,,,,,,,,
+Polteageist,129,teammate,7,Clefable,,,,,,,,,
+Polteageist,129,teammate,8,Salamence,,,,,,,,,
+Polteageist,129,teammate,9,Grimmsnarl,,,,,,,,,
+Polteageist,129,teammate,10,Glimmora,,,,,,,,,
+Polteageist,129,stat_alignment,1,Modest,61.9%,Sp. Atk,Attack,,,,,,
+Polteageist,129,stat_alignment,2,Bold,38.1%,Defense,Attack,,,,,,
+Polteageist,129,stat_points,1,,57.1%,,,2,0,0,32,0,32
+Polteageist,129,stat_points,2,,38.1%,,,14,0,25,0,0,27
+Polteageist,129,stat_points,3,,4.8%,,,0,0,2,32,0,32
+Polteageist,129,ability,1,Weak Armor,57.1%,,,,,,,,
+Polteageist,129,ability,2,Cursed Body,42.9%,,,,,,,,

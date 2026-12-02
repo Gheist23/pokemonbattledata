@@ -1,53 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Charizard,6,move,1,Protect,93.3%,,,,,,,,
-Charizard,6,move,2,Heat Wave,92.8%,,,,,,,,
-Charizard,6,move,3,Weather Ball,74.5%,,,,,,,,
-Charizard,6,move,4,Solar Beam,62.7%,,,,,,,,
-Charizard,6,move,5,Ancient Power,25.2%,,,,,,,,
-Charizard,6,move,6,Hurricane,9.0%,,,,,,,,
-Charizard,6,move,7,Air Slash,6.3%,,,,,,,,
-Charizard,6,move,8,Dragon Pulse,4.7%,,,,,,,,
-Charizard,6,move,9,Scorching Sands,3.1%,,,,,,,,
-Charizard,6,move,10,Dragon Claw,2.6%,,,,,,,,
-Charizard,6,held_item,1,Charizardite Y,93.3%,,,,,,,,
-Charizard,6,held_item,2,Charizardite X,5.1%,,,,,,,,
-Charizard,6,held_item,3,Choice Scarf,0.3%,,,,,,,,
-Charizard,6,held_item,4,Charcoal,0.3%,,,,,,,,
-Charizard,6,held_item,5,Life Orb,0.2%,,,,,,,,
-Charizard,6,held_item,6,Focus Sash,0.0%,,,,,,,,
-Charizard,6,held_item,7,Wise Glasses,0.0%,,,,,,,,
-Charizard,6,held_item,8,Sitrus Berry,0.0%,,,,,,,,
-Charizard,6,held_item,9,Quick Claw,0.0%,,,,,,,,
-Charizard,6,held_item,10,Wide Lens,0.0%,,,,,,,,
-Charizard,6,teammate,1,Garchomp,,,,,,,,,
-Charizard,6,teammate,2,Whimsicott,,,,,,,,,
-Charizard,6,teammate,3,Sneasler,,,,,,,,,
-Charizard,6,teammate,4,Kingambit,,,,,,,,,
-Charizard,6,teammate,5,Basculegion,,,,,,,,,
-Charizard,6,teammate,6,Venusaur,,,,,,,,,
-Charizard,6,teammate,7,Incineroar,,,,,,,,,
-Charizard,6,teammate,8,Rillaboom,,,,,,,,,
-Charizard,6,teammate,9,Archaludon,,,,,,,,,
-Charizard,6,teammate,10,Sylveon,,,,,,,,,
-Charizard,6,stat_alignment,1,Modest,58.1%,Sp. Atk,Attack,,,,,,
-Charizard,6,stat_alignment,2,Timid,32.8%,Speed,Attack,,,,,,
-Charizard,6,stat_alignment,3,Adamant,3.6%,Attack,Sp. Atk,,,,,,
-Charizard,6,stat_alignment,4,Jolly,1.4%,Speed,Sp. Atk,,,,,,
-Charizard,6,stat_alignment,5,Bold,1.0%,Defense,Attack,,,,,,
-Charizard,6,stat_alignment,6,Quiet,0.8%,Sp. Atk,Speed,,,,,,
-Charizard,6,stat_alignment,7,Mild,0.4%,Sp. Atk,Defense,,,,,,
-Charizard,6,stat_alignment,8,Calm,0.4%,Sp. Def,Attack,,,,,,
-Charizard,6,stat_alignment,9,Hasty,0.4%,Speed,Defense,,,,,,
-Charizard,6,stat_alignment,10,Naive,0.3%,Speed,Sp. Def,,,,,,
-Charizard,6,stat_points,1,,22.6%,,,2,0,0,32,0,32
-Charizard,6,stat_points,2,,5.0%,,,0,0,2,32,0,32
-Charizard,6,stat_points,3,,4.2%,,,20,0,32,1,0,13
-Charizard,6,stat_points,4,,2.7%,,,30,0,31,1,0,4
-Charizard,6,stat_points,5,,2.1%,,,0,0,0,32,2,32
-Charizard,6,stat_points,6,,2.1%,,,12,0,12,9,1,32
-Charizard,6,stat_points,7,,1.7%,,,2,32,0,0,0,32
-Charizard,6,stat_points,8,,1.6%,,,28,0,14,3,0,21
-Charizard,6,stat_points,9,,1.4%,,,15,0,18,1,0,32
-Charizard,6,stat_points,10,,1.2%,,,32,0,9,3,0,22
-Charizard,6,ability,1,Blaze,77.8%,,,,,,,,
-Charizard,6,ability,2,Solar Power,22.2%,,,,,,,,
+Charizard,10,move,1,Heat Wave,100.0%,,,,,,,,
+Charizard,10,move,2,Protect,99.4%,,,,,,,,
+Charizard,10,move,3,Weather Ball,91.5%,,,,,,,,
+Charizard,10,move,4,Solar Beam,82.4%,,,,,,,,
+Charizard,10,move,5,Scorching Sands,11.2%,,,,,,,,
+Charizard,10,move,6,Ancient Power,5.9%,,,,,,,,
+Charizard,10,move,7,Air Slash,3.8%,,,,,,,,
+Charizard,10,move,8,Air Cutter,2.6%,,,,,,,,
+Charizard,10,move,9,Helping Hand,2.1%,,,,,,,,
+Charizard,10,move,10,Hurricane,0.6%,,,,,,,,
+Charizard,10,held_item,1,Charizardite Y,99.7%,,,,,,,,
+Charizard,10,held_item,2,Choice Scarf,0.3%,,,,,,,,
+Charizard,10,teammate,1,Whimsicott,,,,,,,,,
+Charizard,10,teammate,2,Regidrago,,,,,,,,,
+Charizard,10,teammate,3,Sneasler,,,,,,,,,
+Charizard,10,teammate,4,Garchomp,,,,,,,,,
+Charizard,10,teammate,5,Rillaboom,,,,,,,,,
+Charizard,10,teammate,6,Heatran,,,,,,,,,
+Charizard,10,teammate,7,Basculegion,,,,,,,,,
+Charizard,10,teammate,8,Kingambit,,,,,,,,,
+Charizard,10,teammate,9,Gholdengo,,,,,,,,,
+Charizard,10,teammate,10,Farigiraf,,,,,,,,,
+Charizard,10,stat_alignment,1,Modest,81.5%,Sp. Atk,Attack,,,,,,
+Charizard,10,stat_alignment,2,Timid,17.9%,Speed,Attack,,,,,,
+Charizard,10,stat_alignment,3,Quiet,0.3%,Sp. Atk,Speed,,,,,,
+Charizard,10,stat_alignment,4,Bold,0.3%,Defense,Attack,,,,,,
+Charizard,10,stat_points,1,,15.3%,,,2,0,0,32,0,32
+Charizard,10,stat_points,2,,10.6%,,,20,0,32,1,0,13
+Charizard,10,stat_points,3,,5.0%,,,22,0,23,10,0,11
+Charizard,10,stat_points,4,,4.1%,,,32,0,12,1,0,21
+Charizard,10,stat_points,5,,3.2%,,,0,0,2,32,0,32
+Charizard,10,stat_points,6,,2.9%,,,22,0,20,11,0,13
+Charizard,10,stat_points,7,,2.9%,,,26,0,15,1,0,24
+Charizard,10,stat_points,8,,2.6%,,,19,0,17,11,0,19
+Charizard,10,stat_points,9,,2.6%,,,20,0,25,5,0,16
+Charizard,10,stat_points,10,,2.6%,,,28,0,12,3,0,23
+Charizard,10,ability,1,Blaze,92.6%,,,,,,,,
+Charizard,10,ability,2,Solar Power,7.4%,,,,,,,,

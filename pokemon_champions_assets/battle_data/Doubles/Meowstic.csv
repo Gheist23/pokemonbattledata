@@ -1,54 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowstic,108,move,1,Fake Out,41.5%,,,,,,,,
-Meowstic,108,move,2,Expanding Force,30.6%,,,,,,,,
-Meowstic,108,move,3,Light Screen,28.9%,,,,,,,,
-Meowstic,108,move,4,Rain Dance,26.8%,,,,,,,,
-Meowstic,108,move,5,Reflect,23.7%,,,,,,,,
-Meowstic,108,move,6,Fake Tears,22.9%,,,,,,,,
-Meowstic,108,move,7,Charm,19.6%,,,,,,,,
-Meowstic,108,move,8,Sunny Day,19.4%,,,,,,,,
-Meowstic,108,move,9,Psychic,18.8%,,,,,,,,
-Meowstic,108,move,10,Psychic Terrain,15.5%,,,,,,,,
-Meowstic,108,held_item,1,Light Clay,18.3%,,,,,,,,
-Meowstic,108,held_item,2,Sitrus Berry,14.0%,,,,,,,,
-Meowstic,108,held_item,3,Focus Sash,13.6%,,,,,,,,
-Meowstic,108,held_item,4,Colbur Berry,12.0%,,,,,,,,
-Meowstic,108,held_item,5,Meowsticite,10.3%,,,,,,,,
-Meowstic,108,held_item,6,Mental Herb,5.6%,,,,,,,,
-Meowstic,108,held_item,7,Bright Powder,4.5%,,,,,,,,
-Meowstic,108,held_item,8,Rocky Helmet,3.1%,,,,,,,,
-Meowstic,108,held_item,9,Leftovers,2.6%,,,,,,,,
-Meowstic,108,held_item,10,Psychic Seed,2.4%,,,,,,,,
-Meowstic,108,teammate,1,Staraptor,,,,,,,,,
-Meowstic,108,teammate,2,Archaludon,,,,,,,,,
-Meowstic,108,teammate,3,Sneasler,,,,,,,,,
-Meowstic,108,teammate,4,Indeedee-F,,,,,,,,,
-Meowstic,108,teammate,5,Overqwil,,,,,,,,,
-Meowstic,108,teammate,6,Pelipper,,,,,,,,,
-Meowstic,108,teammate,7,Garchomp,,,,,,,,,
-Meowstic,108,teammate,8,Sinistcha,,,,,,,,,
-Meowstic,108,teammate,9,Rillaboom,,,,,,,,,
-Meowstic,108,teammate,10,Delphox,,,,,,,,,
-Meowstic,108,stat_alignment,1,Bold,32.2%,Defense,Attack,,,,,,
-Meowstic,108,stat_alignment,2,Timid,20.6%,Speed,Attack,,,,,,
-Meowstic,108,stat_alignment,3,Calm,19.5%,Sp. Def,Attack,,,,,,
-Meowstic,108,stat_alignment,4,Modest,12.4%,Sp. Atk,Attack,,,,,,
-Meowstic,108,stat_alignment,5,Impish,4.5%,Defense,Sp. Atk,,,,,,
-Meowstic,108,stat_alignment,6,Careful,2.8%,Sp. Def,Sp. Atk,,,,,,
-Meowstic,108,stat_alignment,7,Relaxed,2.2%,Defense,Speed,,,,,,
-Meowstic,108,stat_alignment,8,Sassy,1.9%,Sp. Def,Speed,,,,,,
-Meowstic,108,stat_alignment,9,Quiet,1.9%,Sp. Atk,Speed,,,,,,
-Meowstic,108,stat_alignment,10,Jolly,0.7%,Speed,Sp. Atk,,,,,,
-Meowstic,108,stat_points,1,,9.3%,,,2,0,0,32,0,32
-Meowstic,108,stat_points,2,,7.7%,,,32,0,24,0,10,0
-Meowstic,108,stat_points,3,,6.4%,,,32,0,32,0,2,0
-Meowstic,108,stat_points,4,,6.0%,,,32,0,14,0,20,0
-Meowstic,108,stat_points,5,,5.1%,,,32,0,25,0,9,0
-Meowstic,108,stat_points,6,,5.0%,,,2,0,32,0,32,0
-Meowstic,108,stat_points,7,,3.2%,,,32,0,2,0,32,0
-Meowstic,108,stat_points,8,,2.2%,,,0,0,2,32,0,32
-Meowstic,108,stat_points,9,,2.2%,,,32,0,2,32,0,0
-Meowstic,108,stat_points,10,,2.2%,,,32,0,2,0,0,32
-Meowstic,108,ability,1,Prankster,97.2%,,,,,,,,
-Meowstic,108,ability,2,Infiltrator,2.3%,,,,,,,,
-Meowstic,108,ability,3,Keen Eye,0.5%,,,,,,,,
+Meowstic,140,move,1,Sunny Day,100.0%,,,,,,,,
+Meowstic,140,move,2,Fake Out,100.0%,,,,,,,,
+Meowstic,140,move,3,Expanding Force,100.0%,,,,,,,,
+Meowstic,140,move,4,Thunderbolt,100.0%,,,,,,,,
+Meowstic,140,held_item,1,Colbur Berry,100.0%,,,,,,,,
+Meowstic,140,teammate,1,Gengar,,,,,,,,,
+Meowstic,140,teammate,2,Gardevoir,,,,,,,,,
+Meowstic,140,teammate,3,Garchomp,,,,,,,,,
+Meowstic,140,teammate,4,Indeedee-F,,,,,,,,,
+Meowstic,140,teammate,5,Sneasler,,,,,,,,,
+Meowstic,140,stat_alignment,1,Bold,100.0%,Defense,Attack,,,,,,
+Meowstic,140,stat_points,1,,100.0%,,,32,0,16,8,10,0
+Meowstic,140,ability,1,Prankster,100.0%,,,,,,,,

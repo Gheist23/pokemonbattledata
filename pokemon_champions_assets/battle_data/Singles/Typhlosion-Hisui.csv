@@ -1,53 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Typhlosion-Hisui,150,move,1,Eruption,74.4%,,,,,,,,
-Typhlosion-Hisui,150,move,2,Infernal Parade,72.7%,,,,,,,,
-Typhlosion-Hisui,150,move,3,Focus Blast,41.8%,,,,,,,,
-Typhlosion-Hisui,150,move,4,Shadow Ball,39.9%,,,,,,,,
-Typhlosion-Hisui,150,move,5,Flamethrower,23.3%,,,,,,,,
-Typhlosion-Hisui,150,move,6,Will-O-Wisp,19.0%,,,,,,,,
-Typhlosion-Hisui,150,move,7,Burn Up,16.9%,,,,,,,,
-Typhlosion-Hisui,150,move,8,Extrasensory,13.8%,,,,,,,,
-Typhlosion-Hisui,150,move,9,Overheat,12.3%,,,,,,,,
-Typhlosion-Hisui,150,move,10,Curse,12.1%,,,,,,,,
-Typhlosion-Hisui,150,held_item,1,Choice Scarf,55.8%,,,,,,,,
-Typhlosion-Hisui,150,held_item,2,Focus Sash,14.4%,,,,,,,,
-Typhlosion-Hisui,150,held_item,3,Sitrus Berry,4.1%,,,,,,,,
-Typhlosion-Hisui,150,held_item,4,Charcoal,3.0%,,,,,,,,
-Typhlosion-Hisui,150,held_item,5,Life Orb,1.9%,,,,,,,,
-Typhlosion-Hisui,150,held_item,6,Air Balloon,1.6%,,,,,,,,
-Typhlosion-Hisui,150,held_item,7,Wise Glasses,1.6%,,,,,,,,
-Typhlosion-Hisui,150,held_item,8,Leftovers,1.4%,,,,,,,,
-Typhlosion-Hisui,150,held_item,9,Colbur Berry,1.1%,,,,,,,,
-Typhlosion-Hisui,150,held_item,10,Quick Claw,1.1%,,,,,,,,
-Typhlosion-Hisui,150,teammate,1,Garchomp,,,,,,,,,
-Typhlosion-Hisui,150,teammate,2,Charizard,,,,,,,,,
-Typhlosion-Hisui,150,teammate,3,Basculegion,,,,,,,,,
-Typhlosion-Hisui,150,teammate,4,Rillaboom,,,,,,,,,
-Typhlosion-Hisui,150,teammate,5,Golisopod,,,,,,,,,
-Typhlosion-Hisui,150,teammate,6,Primarina,,,,,,,,,
-Typhlosion-Hisui,150,teammate,7,Baxcalibur,,,,,,,,,
-Typhlosion-Hisui,150,teammate,8,Sneasler,,,,,,,,,
-Typhlosion-Hisui,150,teammate,9,Weavile,,,,,,,,,
-Typhlosion-Hisui,150,teammate,10,Meowscarada,,,,,,,,,
-Typhlosion-Hisui,150,stat_alignment,1,Timid,59.4%,Speed,Attack,,,,,,
-Typhlosion-Hisui,150,stat_alignment,2,Modest,30.9%,Sp. Atk,Attack,,,,,,
-Typhlosion-Hisui,150,stat_alignment,3,Mild,2.9%,Sp. Atk,Defense,,,,,,
-Typhlosion-Hisui,150,stat_alignment,4,Bold,2.2%,Defense,Attack,,,,,,
-Typhlosion-Hisui,150,stat_alignment,5,Naive,0.9%,Speed,Sp. Def,,,,,,
-Typhlosion-Hisui,150,stat_alignment,6,Hasty,0.9%,Speed,Defense,,,,,,
-Typhlosion-Hisui,150,stat_alignment,7,Rash,0.7%,Sp. Atk,Sp. Def,,,,,,
-Typhlosion-Hisui,150,stat_alignment,8,Calm,0.6%,Sp. Def,Attack,,,,,,
-Typhlosion-Hisui,150,stat_alignment,9,Quiet,0.6%,Sp. Atk,Speed,,,,,,
-Typhlosion-Hisui,150,stat_alignment,10,Gentle,0.3%,Sp. Def,Defense,,,,,,
-Typhlosion-Hisui,150,stat_points,1,,34.1%,,,2,0,0,32,0,32
-Typhlosion-Hisui,150,stat_points,2,,9.6%,,,0,0,2,32,0,32
-Typhlosion-Hisui,150,stat_points,3,,8.0%,,,1,0,0,32,0,32
-Typhlosion-Hisui,150,stat_points,4,,7.7%,,,1,0,1,32,0,32
-Typhlosion-Hisui,150,stat_points,5,,6.9%,,,0,0,0,32,2,32
-Typhlosion-Hisui,150,stat_points,6,,3.6%,,,1,0,0,32,1,32
-Typhlosion-Hisui,150,stat_points,7,,1.6%,,,0,0,0,32,0,32
-Typhlosion-Hisui,150,stat_points,8,,1.5%,,,11,0,1,32,0,22
-Typhlosion-Hisui,150,stat_points,9,,1.2%,,,12,0,0,32,0,22
-Typhlosion-Hisui,150,stat_points,10,,1.1%,,,0,0,32,32,0,2
-Typhlosion-Hisui,150,ability,1,Frisk,71.2%,,,,,,,,
-Typhlosion-Hisui,150,ability,2,Blaze,28.8%,,,,,,,,
+Typhlosion-Hisui,150,move,1,Eruption,100.0%,,,,,,,,
+Typhlosion-Hisui,150,move,2,Flamethrower,100.0%,,,,,,,,
+Typhlosion-Hisui,150,move,3,Infernal Parade,100.0%,,,,,,,,
+Typhlosion-Hisui,150,move,4,Focus Blast,90.9%,,,,,,,,
+Typhlosion-Hisui,150,move,5,Shadow Ball,9.1%,,,,,,,,
+Typhlosion-Hisui,150,held_item,1,Choice Scarf,100.0%,,,,,,,,
+Typhlosion-Hisui,150,teammate,1,Dragalge,,,,,,,,,
+Typhlosion-Hisui,150,teammate,2,Clefable,,,,,,,,,
+Typhlosion-Hisui,150,teammate,3,Garchomp,,,,,,,,,
+Typhlosion-Hisui,150,teammate,4,Primarina,,,,,,,,,
+Typhlosion-Hisui,150,teammate,5,Corviknight,,,,,,,,,
+Typhlosion-Hisui,150,teammate,6,Slowking,,,,,,,,,
+Typhlosion-Hisui,150,teammate,7,Skarmory,,,,,,,,,
+Typhlosion-Hisui,150,teammate,8,Incineroar,,,,,,,,,
+Typhlosion-Hisui,150,teammate,9,Grimmsnarl,,,,,,,,,
+Typhlosion-Hisui,150,stat_alignment,1,Timid,100.0%,Speed,Attack,,,,,,
+Typhlosion-Hisui,150,stat_points,1,,90.9%,,,2,0,0,32,0,32
+Typhlosion-Hisui,150,stat_points,2,,9.1%,,,11,0,1,32,0,22
+Typhlosion-Hisui,150,ability,1,Frisk,100.0%,,,,,,,,

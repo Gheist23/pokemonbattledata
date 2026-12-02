@@ -31,17 +31,35 @@ export function isArchivedSeason(season) {
 // `--exclude` would have fixed exactly one of them.
 //
 // So the retention is computed rather than listed: the newest KEEP_DAILY_SNAPSHOTS dated
-// snapshots of each season go up and the older ones are parked. Nothing is deleted -- the
-// files stay on disk and in git -- and nothing is lost, because every row in them is
-// mirrored inside data/api/pokemon/<slug>.json, which is what
-// functions/api/_common.js:getEmbeddedDailyRows answers a dated request from. That mirror
-// was written for this. Verified before switching it on: all 8,326 CSVs in the 16 oldest M6
-// snapshots are mirrored, with no gaps.
+// snapshots of the LIVE season go up, every FINISHED season sends only its closing snapshot,
+// and everything else is parked. Nothing is deleted -- the files stay on disk and in git --
+// and nothing is lost, because every row in them is mirrored inside
+// data/api/pokemon/<slug>.json, which is what functions/api/_common.js:getEmbeddedDailyRows
+// answers a dated request from. That mirror was written for this. Verified before switching
+// it on: all 8,326 CSVs in the 16 oldest M6 snapshots are mirrored, with no gaps.
 //
-// 7 keeps the upload around 12,200 files, which is about fifteen days of headroom. Raise it
-// if you want a longer raw history on the CDN and the file count allows; the deploy prints
-// the count and refuses above 20,000 either way.
+// Raise KEEP_DAILY_SNAPSHOTS if you want a longer raw history of the live season on the CDN
+// and the file count allows; the deploy prints the count and refuses above 20,000 either way.
 export const KEEP_DAILY_SNAPSHOTS = 7;
+
+// --- finished seasons -------------------------------------------------------------------
+//
+// Until 2 Dec 2026 the seven-day allowance above applied to EVERY season, so each season that
+// ended kept seven snapshots (7 x 524 = 3,668 files) on the CDN for good. With M6 and M7
+// already holding seven each, the upload stood at 16,189 files; splitting Season M-8 out of
+// the M7 folder (the publisher had filed it there for four weeks) measured 19,857, and the
+// first M-9 snapshot would have taken the deploy over the cap. Even without that split, seven
+// days of M-9 would have left about 143 files of headroom.
+//
+// One snapshot is enough for a finished season because nothing reads an older day of it from
+// the CDN: the Explorer loads a season's first-listed source, which generate-manifest sorts
+// newest first; /meta/ and the Discord bot read data/meta/<season>/<date>/*.json; and the API
+// answers dated requests from the mirror above. M1-M5 have only ever had their closing day.
+//
+// WHICH season is live is read off the dates, not the folder names (a name sort puts M10
+// before M9): it is the one holding the newest snapshot of all. Two seasons that share that
+// newest day -- one harvest either side of a season change -- are both treated as live.
+export const KEEP_FINISHED_SNAPSHOTS = 1;
 
 /** A dated folder name (`03_10_2026`) as a sortable number, or null if it is not one. */
 function snapshotOrder(name) {
@@ -51,7 +69,8 @@ function snapshotOrder(name) {
 
 /**
  * The dated snapshot folders to leave out of an upload: everything but the newest
- * KEEP_DAILY_SNAPSHOTS of each season.
+ * KEEP_DAILY_SNAPSHOTS of the live season and the newest KEEP_FINISHED_SNAPSHOTS of every
+ * finished one.
  *
  * @param {(path: string) => string[]} listDirectory  readdirSync, injected so this file stays
  *   importable from anywhere without reaching for the filesystem itself.
@@ -65,7 +84,9 @@ export function parkedSnapshotPaths(listDirectory, root) {
   } catch {
     return [];
   }
-  const parked = [];
+  // Each season's dated snapshots, newest first. Doubles/ and Singles/ hold the live CSVs and
+  // no dated folders, so they never enter this list and nothing of theirs is ever parked.
+  const datedBySeason = [];
   for (const season of seasons) {
     let dated = [];
     try {
@@ -76,7 +97,13 @@ export function parkedSnapshotPaths(listDirectory, root) {
     } catch {
       continue;
     }
-    for (const [name] of dated.slice(KEEP_DAILY_SNAPSHOTS)) {
+    if (dated.length) datedBySeason.push([season, dated]);
+  }
+  const newest = Math.max(...datedBySeason.map(([, dated]) => dated[0][1]));
+  const parked = [];
+  for (const [season, dated] of datedBySeason) {
+    const keep = dated[0][1] === newest ? KEEP_DAILY_SNAPSHOTS : KEEP_FINISHED_SNAPSHOTS;
+    for (const [name] of dated.slice(keep)) {
       parked.push(`pokemon_champions_assets/battle_data/${season}/${name}`);
     }
   }

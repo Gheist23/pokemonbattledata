@@ -1,53 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Araquanid,80,move,1,Sticky Web,86.9%,,,,,,,,
-Araquanid,80,move,2,Mirror Coat,78.9%,,,,,,,,
-Araquanid,80,move,3,Liquidation,58.5%,,,,,,,,
-Araquanid,80,move,4,Surf,33.0%,,,,,,,,
-Araquanid,80,move,5,Leech Life,22.4%,,,,,,,,
-Araquanid,80,move,6,Icy Wind,17.4%,,,,,,,,
-Araquanid,80,move,7,Ice Beam,16.9%,,,,,,,,
-Araquanid,80,move,8,Hydro Pump,11.2%,,,,,,,,
-Araquanid,80,move,9,Lunge,10.8%,,,,,,,,
-Araquanid,80,move,10,Endeavor,8.7%,,,,,,,,
-Araquanid,80,held_item,1,Sitrus Berry,46.0%,,,,,,,,
-Araquanid,80,held_item,2,Mystic Water,18.3%,,,,,,,,
-Araquanid,80,held_item,3,Leftovers,6.8%,,,,,,,,
-Araquanid,80,held_item,4,Focus Sash,6.5%,,,,,,,,
-Araquanid,80,held_item,5,Red Card,5.9%,,,,,,,,
-Araquanid,80,held_item,6,Life Orb,3.7%,,,,,,,,
-Araquanid,80,held_item,7,Rocky Helmet,2.6%,,,,,,,,
-Araquanid,80,held_item,8,Quick Claw,2.1%,,,,,,,,
-Araquanid,80,held_item,9,Lum Berry,1.2%,,,,,,,,
-Araquanid,80,held_item,10,Mental Herb,1.0%,,,,,,,,
-Araquanid,80,teammate,1,Garchomp,,,,,,,,,
-Araquanid,80,teammate,2,Golisopod,,,,,,,,,
-Araquanid,80,teammate,3,Lucario,,,,,,,,,
-Araquanid,80,teammate,4,Volcarona,,,,,,,,,
-Araquanid,80,teammate,5,Corviknight,,,,,,,,,
-Araquanid,80,teammate,6,Kleavor,,,,,,,,,
-Araquanid,80,teammate,7,Archaludon,,,,,,,,,
-Araquanid,80,teammate,8,Charizard,,,,,,,,,
-Araquanid,80,teammate,9,Mimikyu,,,,,,,,,
-Araquanid,80,teammate,10,Vivillon-Fancy,,,,,,,,,
-Araquanid,80,stat_alignment,1,Adamant,28.2%,Attack,Sp. Atk,,,,,,
-Araquanid,80,stat_alignment,2,Modest,26.5%,Sp. Atk,Attack,,,,,,
-Araquanid,80,stat_alignment,3,Impish,13.0%,Defense,Sp. Atk,,,,,,
-Araquanid,80,stat_alignment,4,Calm,8.7%,Sp. Def,Attack,,,,,,
-Araquanid,80,stat_alignment,5,Careful,8.4%,Sp. Def,Sp. Atk,,,,,,
-Araquanid,80,stat_alignment,6,Bold,3.0%,Defense,Attack,,,,,,
-Araquanid,80,stat_alignment,7,Brave,2.8%,Attack,Speed,,,,,,
-Araquanid,80,stat_alignment,8,Sassy,2.1%,Sp. Def,Speed,,,,,,
-Araquanid,80,stat_alignment,9,Relaxed,2.1%,Defense,Speed,,,,,,
-Araquanid,80,stat_alignment,10,Quiet,2.0%,Sp. Atk,Speed,,,,,,
-Araquanid,80,stat_points,1,,12.9%,,,32,32,2,0,0,0
-Araquanid,80,stat_points,2,,6.7%,,,32,0,0,0,28,6
-Araquanid,80,stat_points,3,,5.7%,,,32,0,32,0,2,0
-Araquanid,80,stat_points,4,,5.5%,,,28,0,0,32,0,6
-Araquanid,80,stat_points,5,,4.7%,,,32,0,2,32,0,0
-Araquanid,80,stat_points,6,,3.9%,,,32,32,0,0,2,0
-Araquanid,80,stat_points,7,,3.3%,,,26,0,0,32,0,8
-Araquanid,80,stat_points,8,,2.9%,,,32,0,2,0,32,0
-Araquanid,80,stat_points,9,,2.4%,,,32,2,32,0,0,0
-Araquanid,80,stat_points,10,,2.2%,,,32,0,0,32,2,0
-Araquanid,80,ability,1,Water Bubble,98.8%,,,,,,,,
-Araquanid,80,ability,2,Water Absorb,1.2%,,,,,,,,
+Araquanid,97,move,1,Sticky Web,98.0%,,,,,,,,
+Araquanid,97,move,2,Mirror Coat,95.9%,,,,,,,,
+Araquanid,97,move,3,Surf,65.3%,,,,,,,,
+Araquanid,97,move,4,Ice Beam,44.9%,,,,,,,,
+Araquanid,97,move,5,Liquidation,34.7%,,,,,,,,
+Araquanid,97,move,6,Icy Wind,26.5%,,,,,,,,
+Araquanid,97,move,7,Lunge,14.3%,,,,,,,,
+Araquanid,97,move,8,Scary Face,8.2%,,,,,,,,
+Araquanid,97,move,9,Leech Life,6.1%,,,,,,,,
+Araquanid,97,move,10,Crunch,2.0%,,,,,,,,
+Araquanid,97,held_item,1,Sitrus Berry,53.1%,,,,,,,,
+Araquanid,97,held_item,2,Expert Belt,40.8%,,,,,,,,
+Araquanid,97,held_item,3,Wacan Berry,2.0%,,,,,,,,
+Araquanid,97,held_item,4,Choice Band,2.0%,,,,,,,,
+Araquanid,97,held_item,5,Life Orb,2.0%,,,,,,,,
+Araquanid,97,teammate,1,Heatran,,,,,,,,,
+Araquanid,97,teammate,2,Basculegion,,,,,,,,,
+Araquanid,97,teammate,3,Dragonite,,,,,,,,,
+Araquanid,97,teammate,4,Lucario,,,,,,,,,
+Araquanid,97,teammate,5,Hatterene,,,,,,,,,
+Araquanid,97,teammate,6,Latias,,,,,,,,,
+Araquanid,97,teammate,7,Zangoose,,,,,,,,,
+Araquanid,97,teammate,8,Lopunny,,,,,,,,,
+Araquanid,97,teammate,9,Garchomp,,,,,,,,,
+Araquanid,97,teammate,10,Meganium,,,,,,,,,
+Araquanid,97,stat_alignment,1,Modest,63.3%,Sp. Atk,Attack,,,,,,
+Araquanid,97,stat_alignment,2,Careful,14.3%,Sp. Def,Sp. Atk,,,,,,
+Araquanid,97,stat_alignment,3,Adamant,8.2%,Attack,Sp. Atk,,,,,,
+Araquanid,97,stat_alignment,4,Sassy,6.1%,Sp. Def,Speed,,,,,,
+Araquanid,97,stat_alignment,5,Impish,4.1%,Defense,Sp. Atk,,,,,,
+Araquanid,97,stat_alignment,6,Serious,2.0%,,,,,,,,
+Araquanid,97,stat_alignment,7,Bold,2.0%,Defense,Attack,,,,,,
+Araquanid,97,stat_points,1,,42.9%,,,26,0,0,32,0,8
+Araquanid,97,stat_points,2,,18.4%,,,28,0,0,32,0,6
+Araquanid,97,stat_points,3,,14.3%,,,32,21,3,0,4,6
+Araquanid,97,stat_points,4,,6.1%,,,32,0,2,0,32,0
+Araquanid,97,stat_points,5,,4.1%,,,30,30,0,0,0,6
+Araquanid,97,stat_points,6,,4.1%,,,32,16,18,0,0,0
+Araquanid,97,stat_points,7,,4.1%,,,32,30,4,0,0,0
+Araquanid,97,stat_points,8,,2.0%,,,32,0,2,32,0,0
+Araquanid,97,stat_points,9,,2.0%,,,32,0,6,22,0,6
+Araquanid,97,stat_points,10,,2.0%,,,32,32,2,0,0,0
+Araquanid,97,ability,1,Water Bubble,100.0%,,,,,,,,

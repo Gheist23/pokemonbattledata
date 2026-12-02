@@ -308,8 +308,10 @@ function breakdown(row, helpers, result) {
         item.detail ? h("small", { class: "bd-sg-ledger-detail" }, text(item.detail)) : null))),
       h("p", { class: "bd-note" }, [
         `Score ${Number(row.score).toFixed(1)}${capped ? `, capped at 100 (${fixed1(row.score_uncapped)} before the cap)` : ""}.`,
+        // V575: a measured row the cap put on 100 is ordered by its score before the cap, so the
+        // sentence says so wherever the rule ordered the list (`cap_order`).
         Number(row.threats_measured) || 0
-          ? "Equal scores are ordered by meta rank. The last three terms come from the calcs above, so a Pokémon that carries the team's archetype move but answers nothing is ranked behind one that answers the threats."
+          ? `${row.cap_order ? "Equal scores are ordered by meta rank, and scores capped at 100 by their score before the cap." : "Equal scores are ordered by meta rank."} The last three terms come from the calcs above, so a Pokémon that carries the team's archetype move but answers nothing is ranked behind one that answers the threats.`
           : "Equal scores are ordered by meta rank. A suggestion whose speed plan fights the team's (for example Trick Room on a Tailwind team) goes after the others, and one that fixes Speed Control goes first.",
         Number(row.threats_measured) || 0 ? "" : row.speed_conflict ? "This one has such a conflict, so it is listed later." : row.role_fixes ? "This one fixes Speed Control, so it is listed earlier." : "",
       ].filter(Boolean).join(" "))));

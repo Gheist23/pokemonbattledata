@@ -1,53 +1,37 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Delphox,50,move,1,Flamethrower,70.6%,,,,,,,,
-Delphox,50,move,2,Nasty Plot,54.8%,,,,,,,,
-Delphox,50,move,3,Psychic,51.6%,,,,,,,,
-Delphox,50,move,4,Substitute,45.1%,,,,,,,,
-Delphox,50,move,5,Psyshock,33.9%,,,,,,,,
-Delphox,50,move,6,Dazzling Gleam,30.9%,,,,,,,,
-Delphox,50,move,7,Encore,28.2%,,,,,,,,
-Delphox,50,move,8,Mystical Fire,17.0%,,,,,,,,
-Delphox,50,move,9,Will-O-Wisp,11.7%,,,,,,,,
-Delphox,50,move,10,Psychic Noise,10.8%,,,,,,,,
-Delphox,50,held_item,1,Delphoxite,96.7%,,,,,,,,
-Delphox,50,held_item,2,Choice Scarf,0.8%,,,,,,,,
-Delphox,50,held_item,3,Focus Sash,0.6%,,,,,,,,
-Delphox,50,held_item,4,Sitrus Berry,0.3%,,,,,,,,
-Delphox,50,held_item,5,Life Orb,0.1%,,,,,,,,
-Delphox,50,held_item,6,Air Balloon,0.1%,,,,,,,,
-Delphox,50,held_item,7,Charcoal,0.1%,,,,,,,,
-Delphox,50,held_item,8,Wise Glasses,0.1%,,,,,,,,
-Delphox,50,held_item,9,Red Card,0.1%,,,,,,,,
-Delphox,50,held_item,10,Light Clay,0.1%,,,,,,,,
-Delphox,50,teammate,1,Garchomp,,,,,,,,,
-Delphox,50,teammate,2,Primarina,,,,,,,,,
-Delphox,50,teammate,3,Archaludon,,,,,,,,,
-Delphox,50,teammate,4,Meowscarada,,,,,,,,,
-Delphox,50,teammate,5,Mimikyu,,,,,,,,,
-Delphox,50,teammate,6,Hippowdon,,,,,,,,,
-Delphox,50,teammate,7,Golisopod,,,,,,,,,
-Delphox,50,teammate,8,Corviknight,,,,,,,,,
-Delphox,50,teammate,9,Salamence,,,,,,,,,
-Delphox,50,teammate,10,Kingambit,,,,,,,,,
-Delphox,50,stat_alignment,1,Timid,83.1%,Speed,Attack,,,,,,
-Delphox,50,stat_alignment,2,Modest,14.0%,Sp. Atk,Attack,,,,,,
-Delphox,50,stat_alignment,3,Bold,1.0%,Defense,Attack,,,,,,
-Delphox,50,stat_alignment,4,Calm,0.8%,Sp. Def,Attack,,,,,,
-Delphox,50,stat_alignment,5,Mild,0.3%,Sp. Atk,Defense,,,,,,
-Delphox,50,stat_alignment,6,Hasty,0.3%,Speed,Defense,,,,,,
-Delphox,50,stat_alignment,7,Quiet,0.1%,Sp. Atk,Speed,,,,,,
-Delphox,50,stat_alignment,8,Naive,0.1%,Speed,Sp. Def,,,,,,
-Delphox,50,stat_alignment,9,Sassy,0.1%,Sp. Def,Speed,,,,,,
-Delphox,50,stat_alignment,10,Jolly,0.1%,Speed,Sp. Atk,,,,,,
-Delphox,50,stat_points,1,,22.0%,,,2,0,0,32,0,32
-Delphox,50,stat_points,2,,12.0%,,,1,0,1,32,0,32
-Delphox,50,stat_points,3,,4.1%,,,0,0,2,32,0,32
-Delphox,50,stat_points,4,,4.0%,,,0,0,0,32,2,32
-Delphox,50,stat_points,5,,3.4%,,,1,0,0,32,1,32
-Delphox,50,stat_points,6,,3.2%,,,1,0,4,32,0,29
-Delphox,50,stat_points,7,,3.1%,,,31,0,31,0,0,4
-Delphox,50,stat_points,8,,3.0%,,,5,0,0,32,0,29
-Delphox,50,stat_points,9,,2.3%,,,9,0,7,21,0,29
-Delphox,50,stat_points,10,,1.7%,,,9,0,0,28,0,29
-Delphox,50,ability,1,Blaze,89.8%,,,,,,,,
-Delphox,50,ability,2,Magician,10.2%,,,,,,,,
+Delphox,77,move,1,Nasty Plot,79.5%,,,,,,,,
+Delphox,77,move,2,Flamethrower,69.2%,,,,,,,,
+Delphox,77,move,3,Psyshock,59.0%,,,,,,,,
+Delphox,77,move,4,Substitute,39.7%,,,,,,,,
+Delphox,77,move,5,Dazzling Gleam,24.4%,,,,,,,,
+Delphox,77,move,6,Psychic,21.8%,,,,,,,,
+Delphox,77,move,7,Mystical Fire,19.2%,,,,,,,,
+Delphox,77,move,8,Psychic Noise,19.2%,,,,,,,,
+Delphox,77,move,9,Protect,14.1%,,,,,,,,
+Delphox,77,move,10,Encore,14.1%,,,,,,,,
+Delphox,77,held_item,1,Delphoxite,100.0%,,,,,,,,
+Delphox,77,teammate,1,Garchomp,,,,,,,,,
+Delphox,77,teammate,2,Primarina,,,,,,,,,
+Delphox,77,teammate,3,Golisopod,,,,,,,,,
+Delphox,77,teammate,4,Archaludon,,,,,,,,,
+Delphox,77,teammate,5,Meowscarada,,,,,,,,,
+Delphox,77,teammate,6,Rillaboom,,,,,,,,,
+Delphox,77,teammate,7,Mimikyu,,,,,,,,,
+Delphox,77,teammate,8,Aegislash,,,,,,,,,
+Delphox,77,teammate,9,Gyarados,,,,,,,,,
+Delphox,77,teammate,10,Tyranitar,,,,,,,,,
+Delphox,77,stat_alignment,1,Timid,60.3%,Speed,Attack,,,,,,
+Delphox,77,stat_alignment,2,Modest,33.3%,Sp. Atk,Attack,,,,,,
+Delphox,77,stat_alignment,3,Calm,6.4%,Sp. Def,Attack,,,,,,
+Delphox,77,stat_points,1,,15.4%,,,17,0,0,19,0,30
+Delphox,77,stat_points,2,,14.1%,,,7,0,0,29,0,30
+Delphox,77,stat_points,3,,9.0%,,,1,0,3,32,0,30
+Delphox,77,stat_points,4,,9.0%,,,2,0,0,32,0,32
+Delphox,77,stat_points,5,,9.0%,,,15,0,7,14,0,30
+Delphox,77,stat_points,6,,9.0%,,,31,0,17,1,0,17
+Delphox,77,stat_points,7,,6.4%,,,1,0,5,31,0,29
+Delphox,77,stat_points,8,,6.4%,,,31,0,18,1,15,1
+Delphox,77,stat_points,9,,5.1%,,,1,0,4,31,0,30
+Delphox,77,stat_points,10,,2.6%,,,0,0,0,32,2,32
+Delphox,77,ability,1,Blaze,85.9%,,,,,,,,
+Delphox,77,ability,2,Magician,14.1%,,,,,,,,

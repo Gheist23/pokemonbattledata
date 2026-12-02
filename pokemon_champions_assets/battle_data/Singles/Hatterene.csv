@@ -1,54 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hatterene,54,move,1,Trick Room,76.1%,,,,,,,,
-Hatterene,54,move,2,Draining Kiss,69.5%,,,,,,,,
-Hatterene,54,move,3,Psychic Noise,45.5%,,,,,,,,
-Hatterene,54,move,4,Mystical Fire,42.0%,,,,,,,,
-Hatterene,54,move,5,Calm Mind,38.8%,,,,,,,,
-Hatterene,54,move,6,Psychic,29.7%,,,,,,,,
-Hatterene,54,move,7,Healing Wish,28.7%,,,,,,,,
-Hatterene,54,move,8,Dazzling Gleam,17.4%,,,,,,,,
-Hatterene,54,move,9,Misty Explosion,11.7%,,,,,,,,
-Hatterene,54,move,10,Giga Drain,8.4%,,,,,,,,
-Hatterene,54,held_item,1,Sitrus Berry,49.6%,,,,,,,,
-Hatterene,54,held_item,2,Air Balloon,17.0%,,,,,,,,
-Hatterene,54,held_item,3,Focus Sash,11.3%,,,,,,,,
-Hatterene,54,held_item,4,Leftovers,8.0%,,,,,,,,
-Hatterene,54,held_item,5,Big Root,2.8%,,,,,,,,
-Hatterene,54,held_item,6,Life Orb,1.8%,,,,,,,,
-Hatterene,54,held_item,7,Babiri Berry,1.8%,,,,,,,,
-Hatterene,54,held_item,8,Light Clay,1.1%,,,,,,,,
-Hatterene,54,held_item,9,Red Card,0.8%,,,,,,,,
-Hatterene,54,held_item,10,Rocky Helmet,0.7%,,,,,,,,
-Hatterene,54,teammate,1,Charizard,,,,,,,,,
-Hatterene,54,teammate,2,Garchomp,,,,,,,,,
-Hatterene,54,teammate,3,Golisopod,,,,,,,,,
-Hatterene,54,teammate,4,Basculegion,,,,,,,,,
-Hatterene,54,teammate,5,Hippowdon,,,,,,,,,
-Hatterene,54,teammate,6,Gholdengo,,,,,,,,,
-Hatterene,54,teammate,7,Starmie,,,,,,,,,
-Hatterene,54,teammate,8,Snorlax,,,,,,,,,
-Hatterene,54,teammate,9,Dragonite,,,,,,,,,
-Hatterene,54,teammate,10,Archaludon,,,,,,,,,
-Hatterene,54,stat_alignment,1,Bold,38.7%,Defense,Attack,,,,,,
-Hatterene,54,stat_alignment,2,Modest,30.1%,Sp. Atk,Attack,,,,,,
-Hatterene,54,stat_alignment,3,Quiet,14.4%,Sp. Atk,Speed,,,,,,
-Hatterene,54,stat_alignment,4,Relaxed,8.1%,Defense,Speed,,,,,,
-Hatterene,54,stat_alignment,5,Calm,5.8%,Sp. Def,Attack,,,,,,
-Hatterene,54,stat_alignment,6,Sassy,2.3%,Sp. Def,Speed,,,,,,
-Hatterene,54,stat_alignment,7,Timid,0.3%,Speed,Attack,,,,,,
-Hatterene,54,stat_alignment,8,Impish,0.1%,Defense,Sp. Atk,,,,,,
-Hatterene,54,stat_alignment,9,Mild,0.0%,Sp. Atk,Defense,,,,,,
-Hatterene,54,stat_alignment,10,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
-Hatterene,54,stat_points,1,,27.8%,,,32,0,32,0,2,0
-Hatterene,54,stat_points,2,,11.0%,,,32,0,31,0,3,0
-Hatterene,54,stat_points,3,,8.1%,,,32,0,2,32,0,0
-Hatterene,54,stat_points,4,,4.3%,,,32,0,32,2,0,0
-Hatterene,54,stat_points,5,,4.2%,,,31,0,32,0,3,0
-Hatterene,54,stat_points,6,,3.3%,,,32,0,0,32,2,0
-Hatterene,54,stat_points,7,,2.0%,,,32,0,2,0,32,0
-Hatterene,54,stat_points,8,,1.2%,,,32,0,25,0,9,0
-Hatterene,54,stat_points,9,,1.1%,,,32,0,32,0,0,0
-Hatterene,54,stat_points,10,,1.1%,,,31,0,3,32,0,0
-Hatterene,54,ability,1,Magic Bounce,99.3%,,,,,,,,
-Hatterene,54,ability,2,Healer,0.4%,,,,,,,,
-Hatterene,54,ability,3,Anticipation,0.3%,,,,,,,,
+Hatterene,65,move,1,Draining Kiss,88.0%,,,,,,,,
+Hatterene,65,move,2,Trick Room,81.2%,,,,,,,,
+Hatterene,65,move,3,Psychic Noise,65.0%,,,,,,,,
+Hatterene,65,move,4,Healing Wish,37.6%,,,,,,,,
+Hatterene,65,move,5,Calm Mind,35.0%,,,,,,,,
+Hatterene,65,move,6,Mystical Fire,29.1%,,,,,,,,
+Hatterene,65,move,7,Giga Drain,17.9%,,,,,,,,
+Hatterene,65,move,8,Psychic,17.9%,,,,,,,,
+Hatterene,65,move,9,Psyshock,10.3%,,,,,,,,
+Hatterene,65,move,10,Dazzling Gleam,10.3%,,,,,,,,
+Hatterene,65,held_item,1,Sitrus Berry,39.3%,,,,,,,,
+Hatterene,65,held_item,2,Air Balloon,17.9%,,,,,,,,
+Hatterene,65,held_item,3,Kasib Berry,17.1%,,,,,,,,
+Hatterene,65,held_item,4,Leftovers,11.1%,,,,,,,,
+Hatterene,65,held_item,5,Babiri Berry,8.5%,,,,,,,,
+Hatterene,65,held_item,6,Assault Vest,3.4%,,,,,,,,
+Hatterene,65,held_item,7,Fairy Feather,0.9%,,,,,,,,
+Hatterene,65,held_item,8,Expert Belt,0.9%,,,,,,,,
+Hatterene,65,held_item,9,Focus Sash,0.9%,,,,,,,,
+Hatterene,65,teammate,1,Charizard,,,,,,,,,
+Hatterene,65,teammate,2,Dragonite,,,,,,,,,
+Hatterene,65,teammate,3,Heatran,,,,,,,,,
+Hatterene,65,teammate,4,Basculegion,,,,,,,,,
+Hatterene,65,teammate,5,Garchomp,,,,,,,,,
+Hatterene,65,teammate,6,Baxcalibur,,,,,,,,,
+Hatterene,65,teammate,7,Lucario,,,,,,,,,
+Hatterene,65,teammate,8,Hippowdon,,,,,,,,,
+Hatterene,65,teammate,9,Snorlax,,,,,,,,,
+Hatterene,65,teammate,10,Araquanid,,,,,,,,,
+Hatterene,65,stat_alignment,1,Modest,44.4%,Sp. Atk,Attack,,,,,,
+Hatterene,65,stat_alignment,2,Bold,43.6%,Defense,Attack,,,,,,
+Hatterene,65,stat_alignment,3,Calm,11.1%,Sp. Def,Attack,,,,,,
+Hatterene,65,stat_alignment,4,Relaxed,0.9%,Defense,Speed,,,,,,
+Hatterene,65,stat_points,1,,17.1%,,,19,0,15,32,0,0
+Hatterene,65,stat_points,2,,17.1%,,,32,0,32,0,2,0
+Hatterene,65,stat_points,3,,14.5%,,,32,0,31,0,3,0
+Hatterene,65,stat_points,4,,12.8%,,,31,0,32,3,0,0
+Hatterene,65,stat_points,5,,8.5%,,,32,0,27,0,7,0
+Hatterene,65,stat_points,6,,7.7%,,,27,0,20,0,0,19
+Hatterene,65,stat_points,7,,6.8%,,,31,0,11,24,0,0
+Hatterene,65,stat_points,8,,3.4%,,,31,0,26,8,1,0
+Hatterene,65,stat_points,9,,3.4%,,,32,0,2,32,0,0
+Hatterene,65,stat_points,10,,2.6%,,,31,0,32,0,3,0
+Hatterene,65,ability,1,Magic Bounce,100.0%,,,,,,,,

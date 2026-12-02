@@ -632,6 +632,36 @@ export function suggestionScoringOption(value) {
 }
 
 /**
+ * V575 (`suggestion_cap_order_v575.py`): rows the 0-100 limit cut are ordered by what they
+ * scored, not by usage.
+ *
+ * Stage two clamps the score it shows to 0..100 (`scoreOnCalcs`), and `deepRank` then sorted on
+ * score and `position`, the meta usage rank. So every row the cap put on 100.0 came out in usage
+ * order: on 2 Dec 2026 the Trick Room team of tests/run-suggest-scoring.mjs had 9 of its 20 rows
+ * on 100.0, 100.8 to 117.7 before the cut, and Rillaboom (108.3) led Mega Golisopod (117.7).
+ * The shown score does not change. Stage two also keeps the sum it cut (`CAP_ORDER_KEY`, rounded
+ * once, like the score), and the deep pass and V517's order read that. Below the cap it IS the
+ * shown score, so only rows the limit cut can move.
+ */
+export const SUGGESTION_CAP_ORDER = 1;
+/** The key the app stamps a recording with (`rules.suggestion_cap_order`). */
+export const SUGGESTION_CAP_ORDER_STAMP = "suggestion_cap_order";
+/** The row field stage two writes under the rule: the score before the 0-100 limit. */
+export const CAP_ORDER_KEY = "score_before_cap_v575";
+
+/** `undefined` keeps production; null / 0 / false / "off" switch the rule off. */
+export function suggestionCapOrderOption(value) {
+  if (value === undefined) return SUGGESTION_CAP_ORDER;
+  if (value === null || value === "" || value === false) return 0;
+  if (value === true) return SUGGESTION_CAP_ORDER;
+  const text = String(value).trim().toLowerCase();
+  if (["off", "false", "no", "none", "0"].includes(text)) return 0;
+  const version = Number.parseInt(text, 10);
+  if (Number.isFinite(version)) return version > 0 ? version : 0;
+  return SUGGESTION_CAP_ORDER;
+}
+
+/**
  * suggestion_scoring_v511.rule_table: the damping table the given version scored with. An
  * unknown (newer) version uses production's, so a recording from a build ahead of this one is
  * replayed on the newest weights rather than refused.
@@ -1042,7 +1072,11 @@ export function suggestionForPage(sg, row, selected = null) {
   const inBox = row._candidate_meta_v378?.candidate_source === "Pokemon Box";
   return {
     key: String(row.action || row.name), name: row.name, action: row.action, action_kind: row.action_kind, slot_index: row.slot_index, swap_target: row.swap_target,
-    score: row.score, score_uncapped: row.score_uncapped ?? row.score, ledger: row.score_ledger || [],
+    // V575: a measured row's "before the cap" is the number the list is sorted by (`rankOf`), not
+    // `score_uncapped`, which re-adds the ledger's rounded items and is up to 0.1 off it -- enough
+    // to show "104.8" above "104.9". `cap_order` tells the view that capped rows are ordered so.
+    score: row.score, score_uncapped: row[CAP_ORDER_KEY] !== undefined && sg.suggestionCapOrder ? sg.rankOf(row) : (row.score_uncapped ?? row.score),
+    cap_order: sg.suggestionCapOrder ? 1 : 0, ledger: row.score_ledger || [],
     position: row.position, meta_rank: sg.metaPosition(row.form || row.name) || (inBox ? 0 : row.position), source: inBox ? "box" : "meta",
     item: row.item, ability: row.ability, moves: row.moves, spread_label: row.spread_label,
     answers: row.answers, details: row.details, severities: row._v104_detail_severities, candidate_entry: row.candidate_entry,
@@ -1084,11 +1118,15 @@ export class TeamSuggestions {
    *   calc-backed ranking terms); null (a recording made before the rule) switches it off.
    *   `suggestionDiversity`: the presentation rule that stops one swap target taking the
    *   whole shown list (builder/suggest-diversity.js); null switches it off.
+   *   `suggestionCapOrder`: V575, rows the 0-100 limit cut are ordered by the score before the
+   *   cut. Left out, the evaluator's `suggestionCapOrderRule` decides (so every TeamSuggestions
+   *   built on a replay's evaluator follows the recording's stamp), and without that, production.
    */
-  constructor(evaluation, { guaranteedMoveShare = GUARANTEED_MOVE_SHARE, pairedSpreads, suggestionScoring, suggestionDiversity } = {}) {
+  constructor(evaluation, { guaranteedMoveShare = GUARANTEED_MOVE_SHARE, pairedSpreads, suggestionScoring, suggestionDiversity, suggestionCapOrder } = {}) {
     this.guaranteedShare = shareOption(guaranteedMoveShare);
     this.suggestionScoring = suggestionScoringOption(suggestionScoring);
     this.suggestionDiversity = diversityOption(suggestionDiversity);
+    this.suggestionCapOrder = suggestionCapOrderOption(suggestionCapOrder === undefined ? evaluation?.ev?.suggestionCapOrderRule : suggestionCapOrder);
     this.evaluation = evaluation;
     this.ev = evaluation.ev;
     this.pairedSpreads = pairedSpreads === undefined ? (this.ev.pairedSpreads ?? PAIRED_SPREADS) : pairedOption(pairedSpreads);
@@ -1236,6 +1274,18 @@ export class TeamSuggestions {
   /** suggestionForPage for this engine. */
   forPage(row, selected = null) {
     return suggestionForPage(this, row, selected);
+  }
+
+  /**
+   * V575: what the Suggestions list is ordered by -- the score before the 0-100 limit, where
+   * stage two wrote one under the rule, and the shown score for every other row (one stage two
+   * never measured, the rule off, a synthetic row), so each reader falls back to what it read
+   * before. `suggestion_cap_order_v575.rank_value` in the app.
+   */
+  rankOf(row) {
+    const raw = this.suggestionCapOrder ? row?.[CAP_ORDER_KEY] : undefined;
+    const before = raw === undefined || raw === null || raw === "" ? NaN : Number(raw);
+    return Number.isFinite(before) ? before : Number(row?.score) || 0;
   }
 
   /** The meta rank of a Pokemon (its own name, or the species a Mega is filed under); 0 when unranked. */
@@ -2872,7 +2922,12 @@ export class TeamSuggestions {
     if (gapTerm) ledger.push({ key: "gaps_v511", label: "Covers what the team is missing", delta: r1(gapTerm), raw: r1(gapTerm), detail: `${row.gaps_filled_v511} of those are threats nothing on the team answers today.` });
     if (vulnerableTerm) ledger.push({ key: "vulnerable_v511", label: "Survives the same threats", delta: r1(vulnerableTerm), raw: r1(vulnerableTerm), detail: `${removedFirst} of them ${removedFirst === 1 ? "removes" : "remove"} it first.` });
     row.score_ledger = ledger;
-    row.score = r1(clamp((Number(row.score) || 0) + answerTerm + gapTerm + vulnerableTerm));
+    const uncapped = (Number(row.score) || 0) + answerTerm + gapTerm + vulnerableTerm;
+    // V575: the shown score is clamped exactly as before; the sum the clamp cut is kept beside
+    // it, rounded once, so the rows the cap puts on 100.0 can still be ordered by what they
+    // scored. `score_uncapped` below re-adds the ledger's ROUNDED items and is up to 0.1 off it.
+    if (this.suggestionCapOrder) row[CAP_ORDER_KEY] = r1(uncapped);
+    row.score = r1(clamp(uncapped));
     row.score_uncapped = r1(ledger.reduce((sum, item) => sum + (item.value ?? item.raw ?? item.delta ?? 0), 0));
     row.total_component = row.score;
     row.answered_threat_component_v511 = r1(clamp(answeredShare));
@@ -2909,7 +2964,10 @@ export class TeamSuggestions {
       this.scoreOnCalcs(row, ...basisOf(row));
       onProgress?.(index + 1, shortlist.length, row.name);
     });
-    let ranked = [...shortlist].sort((a, b) => b.score - a.score || a.position - b.position
+    // V575: rows the 0-100 limit cut are ordered by the sum it cut, not by usage (`position`);
+    // below the cap that sum IS the shown score, so nothing else moves.
+    const rankOf = (row) => this.rankOf(row);
+    let ranked = [...shortlist].sort((a, b) => rankOf(b) - rankOf(a) || a.position - b.position
       || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
     // V517: no swap target takes more than its share of the shown rows. The three terms above
     // are a pure function of the candidate's own profile, the threats and the gaps -- they never
@@ -2919,7 +2977,10 @@ export class TeamSuggestions {
       for (const row of shortlist) {
         for (const alt of alternates.get(candidateKeyOf(row)) || []) this.scoreOnCalcs(alt, ...basisOf(alt));
       }
-      ranked = selectDiverse(ranked, alternates, Math.min(limit, ranked.length), ANSWER_SPAN, candidateKeyOf, this._diversityReport);
+      // V575: V517 orders by the same number, or it would put the cut rows back into usage
+      // order; its 18-point test keeps the shown score.
+      ranked = selectDiverse(ranked, alternates, Math.min(limit, ranked.length), ANSWER_SPAN, candidateKeyOf, this._diversityReport,
+        this.suggestionCapOrder ? rankOf : null);
     }
     return [...ranked, ...tail].slice(0, limit).map((row) => this.namedAction(row));
   }

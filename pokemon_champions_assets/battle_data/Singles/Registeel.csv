@@ -1,35 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Registeel,105,move,1,Body Press,97.4%,,,,,,,,
-Registeel,105,move,2,Iron Defense,89.5%,,,,,,,,
-Registeel,105,move,3,Amnesia,47.4%,,,,,,,,
-Registeel,105,move,4,Iron Head,42.1%,,,,,,,,
-Registeel,105,move,5,Heavy Slam,36.8%,,,,,,,,
-Registeel,105,move,6,Metal Burst,28.9%,,,,,,,,
-Registeel,105,move,7,Stealth Rock,21.1%,,,,,,,,
-Registeel,105,move,8,Substitute,10.5%,,,,,,,,
-Registeel,105,move,9,Rest,7.9%,,,,,,,,
-Registeel,105,move,10,Curse,7.9%,,,,,,,,
-Registeel,105,held_item,1,Leftovers,89.5%,,,,,,,,
-Registeel,105,held_item,2,Sitrus Berry,7.9%,,,,,,,,
-Registeel,105,held_item,3,Assault Vest,2.6%,,,,,,,,
-Registeel,105,teammate,1,Regice,,,,,,,,,
-Registeel,105,teammate,2,Rillaboom,,,,,,,,,
-Registeel,105,teammate,3,Regieleki,,,,,,,,,
-Registeel,105,teammate,4,Regirock,,,,,,,,,
-Registeel,105,teammate,5,Regidrago,,,,,,,,,
-Registeel,105,teammate,6,Regigigas,,,,,,,,,
-Registeel,105,teammate,7,Latios,,,,,,,,,
-Registeel,105,teammate,8,Zangoose,,,,,,,,,
-Registeel,105,teammate,9,Garchomp,,,,,,,,,
-Registeel,105,teammate,10,Charizard,,,,,,,,,
-Registeel,105,stat_alignment,1,Impish,89.5%,Defense,Sp. Atk,,,,,,
-Registeel,105,stat_alignment,2,Careful,7.9%,Sp. Def,Sp. Atk,,,,,,
-Registeel,105,stat_alignment,3,Adamant,2.6%,Attack,Sp. Atk,,,,,,
-Registeel,105,stat_points,1,,52.6%,,,32,0,32,0,2,0
-Registeel,105,stat_points,2,,13.2%,,,32,0,20,0,14,0
-Registeel,105,stat_points,3,,10.5%,,,32,0,21,0,6,7
-Registeel,105,stat_points,4,,10.5%,,,32,0,32,0,0,2
-Registeel,105,stat_points,5,,7.9%,,,32,0,0,0,32,2
-Registeel,105,stat_points,6,,2.6%,,,32,0,24,0,10,0
-Registeel,105,stat_points,7,,2.6%,,,32,32,0,0,0,2
-Registeel,105,ability,1,Clear Body,100.0%,,,,,,,,
+Registeel,88,move,1,Body Press,97.1%,,,,,,,,
+Registeel,88,move,2,Iron Defense,94.9%,,,,,,,,
+Registeel,88,move,3,Metal Burst,45.6%,,,,,,,,
+Registeel,88,move,4,Amnesia,43.4%,,,,,,,,
+Registeel,88,move,5,Iron Head,27.2%,,,,,,,,
+Registeel,88,move,6,Rest,23.5%,,,,,,,,
+Registeel,88,move,7,Stealth Rock,21.3%,,,,,,,,
+Registeel,88,move,8,Heavy Slam,13.2%,,,,,,,,
+Registeel,88,move,9,Ice Spinner,11.0%,,,,,,,,
+Registeel,88,move,10,Sand Tomb,8.8%,,,,,,,,
+Registeel,88,held_item,1,Leftovers,69.1%,,,,,,,,
+Registeel,88,held_item,2,Chesto Berry,19.1%,,,,,,,,
+Registeel,88,held_item,3,Sitrus Berry,7.4%,,,,,,,,
+Registeel,88,held_item,4,Rocky Helmet,2.9%,,,,,,,,
+Registeel,88,held_item,5,Air Balloon,0.7%,,,,,,,,
+Registeel,88,held_item,6,Assault Vest,0.7%,,,,,,,,
+Registeel,88,teammate,1,Heatran,,,,,,,,,
+Registeel,88,teammate,2,Rillaboom,,,,,,,,,
+Registeel,88,teammate,3,Primarina,,,,,,,,,
+Registeel,88,teammate,4,Latias,,,,,,,,,
+Registeel,88,teammate,5,Latios,,,,,,,,,
+Registeel,88,teammate,6,Regirock,,,,,,,,,
+Registeel,88,teammate,7,Garchomp,,,,,,,,,
+Registeel,88,teammate,8,Golisopod,,,,,,,,,
+Registeel,88,teammate,9,Meowscarada,,,,,,,,,
+Registeel,88,teammate,10,Dondozo,,,,,,,,,
+Registeel,88,stat_alignment,1,Impish,85.3%,Defense,Sp. Atk,,,,,,
+Registeel,88,stat_alignment,2,Timid,7.4%,Speed,Attack,,,,,,
+Registeel,88,stat_alignment,3,Careful,3.7%,Sp. Def,Sp. Atk,,,,,,
+Registeel,88,stat_alignment,4,Bold,2.2%,Defense,Attack,,,,,,
+Registeel,88,stat_alignment,5,Calm,0.7%,Sp. Def,Attack,,,,,,
+Registeel,88,stat_alignment,6,Adamant,0.7%,Attack,Sp. Atk,,,,,,
+Registeel,88,stat_points,1,,44.1%,,,32,0,32,0,2,0
+Registeel,88,stat_points,2,,18.4%,,,32,0,32,0,0,2
+Registeel,88,stat_points,3,,12.5%,,,32,0,20,0,14,0
+Registeel,88,stat_points,4,,4.4%,,,32,0,12,0,0,22
+Registeel,88,stat_points,5,,4.4%,,,32,0,21,0,6,7
+Registeel,88,stat_points,6,,4.4%,,,32,0,24,0,10,0
+Registeel,88,stat_points,7,,2.2%,,,32,0,0,0,32,2
+Registeel,88,stat_points,8,,2.2%,,,32,0,21,0,0,13
+Registeel,88,stat_points,9,,2.2%,,,32,0,30,0,4,0
+Registeel,88,stat_points,10,,0.7%,,,26,0,20,0,20,0
+Registeel,88,ability,1,Clear Body,100.0%,,,,,,,,

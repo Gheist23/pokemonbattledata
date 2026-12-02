@@ -1,36 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Metagross,27,move,1,Psychic Fangs,99.2%,,,,,,,,
-Metagross,27,move,2,Stomping Tantrum,70.5%,,,,,,,,
-Metagross,27,move,3,Protect,64.8%,,,,,,,,
-Metagross,27,move,4,Steel Roller,53.3%,,,,,,,,
-Metagross,27,move,5,Iron Head,36.1%,,,,,,,,
-Metagross,27,move,6,Ice Punch,17.2%,,,,,,,,
-Metagross,27,move,7,Explosion,15.6%,,,,,,,,
-Metagross,27,move,8,Body Press,14.8%,,,,,,,,
-Metagross,27,move,9,Hard Press,9.0%,,,,,,,,
-Metagross,27,move,10,Bullet Punch,8.2%,,,,,,,,
-Metagross,27,held_item,1,Metagrossite,83.6%,,,,,,,,
-Metagross,27,held_item,2,Choice Band,16.4%,,,,,,,,
-Metagross,27,teammate,1,Regidrago,,,,,,,,,
-Metagross,27,teammate,2,Whimsicott,,,,,,,,,
-Metagross,27,teammate,3,Rillaboom,,,,,,,,,
-Metagross,27,teammate,4,Sneasler,,,,,,,,,
-Metagross,27,teammate,5,Dondozo,,,,,,,,,
-Metagross,27,teammate,6,Tatsugiri,,,,,,,,,
-Metagross,27,teammate,7,Indeedee-F,,,,,,,,,
-Metagross,27,teammate,8,Armarouge,,,,,,,,,
-Metagross,27,teammate,9,Flamigo,,,,,,,,,
-Metagross,27,teammate,10,Charizard,,,,,,,,,
-Metagross,27,stat_alignment,1,Adamant,61.5%,Attack,Sp. Atk,,,,,,
-Metagross,27,stat_alignment,2,Jolly,38.5%,Speed,Sp. Atk,,,,,,
-Metagross,27,stat_points,1,,37.7%,,,2,32,0,0,0,32
-Metagross,27,stat_points,2,,8.2%,,,32,32,0,0,0,2
-Metagross,27,stat_points,3,,7.4%,,,14,20,0,0,0,32
-Metagross,27,stat_points,4,,5.7%,,,31,25,1,0,1,8
-Metagross,27,stat_points,5,,5.7%,,,32,32,0,0,1,1
-Metagross,27,stat_points,6,,4.9%,,,0,26,8,0,0,32
-Metagross,27,stat_points,7,,4.9%,,,20,25,0,0,0,21
-Metagross,27,stat_points,8,,4.1%,,,16,25,0,0,0,25
-Metagross,27,stat_points,9,,3.3%,,,19,20,0,0,2,25
-Metagross,27,stat_points,10,,2.5%,,,10,24,0,0,0,32
-Metagross,27,ability,1,Clear Body,100.0%,,,,,,,,
+Metagross,30,move,1,Psychic Fangs,95.1%,,,,,,,,
+Metagross,30,move,2,Protect,67.8%,,,,,,,,
+Metagross,30,move,3,Iron Head,63.1%,,,,,,,,
+Metagross,30,move,4,Stomping Tantrum,57.7%,,,,,,,,
+Metagross,30,move,5,Steel Roller,26.8%,,,,,,,,
+Metagross,30,move,6,Bullet Punch,17.2%,,,,,,,,
+Metagross,30,move,7,Body Press,16.4%,,,,,,,,
+Metagross,30,move,8,Explosion,13.7%,,,,,,,,
+Metagross,30,move,9,Hammer Arm,13.4%,,,,,,,,
+Metagross,30,move,10,Ice Punch,13.1%,,,,,,,,
+Metagross,30,held_item,1,Metagrossite,85.8%,,,,,,,,
+Metagross,30,held_item,2,Choice Band,13.9%,,,,,,,,
+Metagross,30,held_item,3,Assault Vest,0.3%,,,,,,,,
+Metagross,30,teammate,1,Regidrago,,,,,,,,,
+Metagross,30,teammate,2,Whimsicott,,,,,,,,,
+Metagross,30,teammate,3,Rillaboom,,,,,,,,,
+Metagross,30,teammate,4,Sneasler,,,,,,,,,
+Metagross,30,teammate,5,Dondozo,,,,,,,,,
+Metagross,30,teammate,6,Indeedee-F,,,,,,,,,
+Metagross,30,teammate,7,Tatsugiri,,,,,,,,,
+Metagross,30,teammate,8,Glimmora,,,,,,,,,
+Metagross,30,teammate,9,Charizard,,,,,,,,,
+Metagross,30,teammate,10,Flamigo,,,,,,,,,
+Metagross,30,stat_alignment,1,Adamant,53.0%,Attack,Sp. Atk,,,,,,
+Metagross,30,stat_alignment,2,Jolly,45.4%,Speed,Sp. Atk,,,,,,
+Metagross,30,stat_alignment,3,Impish,1.1%,Defense,Sp. Atk,,,,,,
+Metagross,30,stat_alignment,4,Brave,0.3%,Attack,Speed,,,,,,
+Metagross,30,stat_alignment,5,Naughty,0.3%,Attack,Sp. Def,,,,,,
+Metagross,30,stat_points,1,,24.0%,,,2,32,0,0,0,32
+Metagross,30,stat_points,2,,10.1%,,,32,32,0,0,1,1
+Metagross,30,stat_points,3,,6.6%,,,2,21,11,0,0,32
+Metagross,30,stat_points,4,,6.6%,,,32,25,0,0,1,8
+Metagross,30,stat_points,5,,4.9%,,,14,20,0,0,0,32
+Metagross,30,stat_points,6,,4.1%,,,0,32,0,0,2,32
+Metagross,30,stat_points,7,,4.1%,,,31,25,1,0,1,8
+Metagross,30,stat_points,8,,3.6%,,,18,25,0,0,0,23
+Metagross,30,stat_points,9,,3.6%,,,19,15,1,0,1,30
+Metagross,30,stat_points,10,,3.0%,,,16,25,0,0,0,25
+Metagross,30,ability,1,Clear Body,100.0%,,,,,,,,

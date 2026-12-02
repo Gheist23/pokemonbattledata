@@ -1,35 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Venusaur,43,move,1,Sludge Bomb,100.0%,,,,,,,,
-Venusaur,43,move,2,Leaf Storm,98.1%,,,,,,,,
-Venusaur,43,move,3,Earth Power,72.2%,,,,,,,,
-Venusaur,43,move,4,Protect,55.6%,,,,,,,,
-Venusaur,43,move,5,Grass Knot,37.0%,,,,,,,,
-Venusaur,43,move,6,Sleep Powder,29.6%,,,,,,,,
-Venusaur,43,move,7,Weather Ball,5.6%,,,,,,,,
-Venusaur,43,move,8,Giga Drain,1.9%,,,,,,,,
-Venusaur,43,held_item,1,Life Orb,38.9%,,,,,,,,
-Venusaur,43,held_item,2,Assault Vest,37.0%,,,,,,,,
-Venusaur,43,held_item,3,Focus Sash,13.0%,,,,,,,,
-Venusaur,43,held_item,4,Wide Lens,7.4%,,,,,,,,
-Venusaur,43,held_item,5,Occa Berry,1.9%,,,,,,,,
-Venusaur,43,held_item,6,Venusaurite,1.9%,,,,,,,,
-Venusaur,43,teammate,1,Charizard,,,,,,,,,
-Venusaur,43,teammate,2,Whimsicott,,,,,,,,,
-Venusaur,43,teammate,3,Basculegion,,,,,,,,,
-Venusaur,43,teammate,4,Heatran,,,,,,,,,
-Venusaur,43,teammate,5,Garchomp,,,,,,,,,
-Venusaur,43,teammate,6,Farigiraf,,,,,,,,,
-Venusaur,43,teammate,7,Regidrago,,,,,,,,,
-Venusaur,43,teammate,8,Torkoal,,,,,,,,,
-Venusaur,43,teammate,9,Sneasler,,,,,,,,,
-Venusaur,43,teammate,10,Metagross,,,,,,,,,
-Venusaur,43,stat_alignment,1,Modest,68.5%,Sp. Atk,Attack,,,,,,
-Venusaur,43,stat_alignment,2,Timid,31.5%,Speed,Attack,,,,,,
-Venusaur,43,stat_points,1,,37.0%,,,0,0,0,30,4,32
-Venusaur,43,stat_points,2,,29.6%,,,2,0,0,32,0,32
-Venusaur,43,stat_points,3,,20.4%,,,0,0,0,32,2,32
-Venusaur,43,stat_points,4,,5.6%,,,4,0,0,30,0,32
-Venusaur,43,stat_points,5,,3.7%,,,1,0,0,32,1,32
-Venusaur,43,stat_points,6,,1.9%,,,28,0,0,20,6,12
-Venusaur,43,stat_points,7,,1.9%,,,32,0,0,18,0,16
-Venusaur,43,ability,1,Chlorophyll,100.0%,,,,,,,,
+Venusaur,52,move,1,Sludge Bomb,97.7%,,,,,,,,
+Venusaur,52,move,2,Protect,79.4%,,,,,,,,
+Venusaur,52,move,3,Leaf Storm,73.3%,,,,,,,,
+Venusaur,52,move,4,Earth Power,64.9%,,,,,,,,
+Venusaur,52,move,5,Sleep Powder,38.2%,,,,,,,,
+Venusaur,52,move,6,Giga Drain,17.6%,,,,,,,,
+Venusaur,52,move,7,Grass Knot,15.3%,,,,,,,,
+Venusaur,52,move,8,Solar Beam,8.4%,,,,,,,,
+Venusaur,52,move,9,Weather Ball,3.1%,,,,,,,,
+Venusaur,52,move,10,Synthesis,0.8%,,,,,,,,
+Venusaur,52,held_item,1,Life Orb,32.1%,,,,,,,,
+Venusaur,52,held_item,2,Focus Sash,22.1%,,,,,,,,
+Venusaur,52,held_item,3,Venusaurite,18.3%,,,,,,,,
+Venusaur,52,held_item,4,Assault Vest,15.3%,,,,,,,,
+Venusaur,52,held_item,5,Wide Lens,8.4%,,,,,,,,
+Venusaur,52,held_item,6,Sitrus Berry,1.5%,,,,,,,,
+Venusaur,52,held_item,7,Occa Berry,0.8%,,,,,,,,
+Venusaur,52,held_item,8,Coba Berry,0.8%,,,,,,,,
+Venusaur,52,held_item,9,Choice Specs,0.8%,,,,,,,,
+Venusaur,52,teammate,1,Charizard,,,,,,,,,
+Venusaur,52,teammate,2,Regidrago,,,,,,,,,
+Venusaur,52,teammate,3,Whimsicott,,,,,,,,,
+Venusaur,52,teammate,4,Garchomp,,,,,,,,,
+Venusaur,52,teammate,5,Basculegion,,,,,,,,,
+Venusaur,52,teammate,6,Farigiraf,,,,,,,,,
+Venusaur,52,teammate,7,Heatran,,,,,,,,,
+Venusaur,52,teammate,8,Dondozo,,,,,,,,,
+Venusaur,52,teammate,9,Incineroar,,,,,,,,,
+Venusaur,52,teammate,10,Torkoal,,,,,,,,,
+Venusaur,52,stat_alignment,1,Modest,67.9%,Sp. Atk,Attack,,,,,,
+Venusaur,52,stat_alignment,2,Timid,28.2%,Speed,Attack,,,,,,
+Venusaur,52,stat_alignment,3,Quiet,2.3%,Sp. Atk,Speed,,,,,,
+Venusaur,52,stat_alignment,4,Calm,1.5%,Sp. Def,Attack,,,,,,
+Venusaur,52,stat_points,1,,35.1%,,,2,0,0,32,0,32
+Venusaur,52,stat_points,2,,15.3%,,,0,0,0,30,4,32
+Venusaur,52,stat_points,3,,13.0%,,,0,0,0,32,2,32
+Venusaur,52,stat_points,4,,9.9%,,,32,0,8,18,0,8
+Venusaur,52,stat_points,5,,4.6%,,,20,0,1,24,0,21
+Venusaur,52,stat_points,6,,3.8%,,,24,0,0,10,0,32
+Venusaur,52,stat_points,7,,3.1%,,,32,0,0,10,0,24
+Venusaur,52,stat_points,8,,2.3%,,,4,0,0,30,0,32
+Venusaur,52,stat_points,9,,2.3%,,,32,0,2,32,0,0
+Venusaur,52,stat_points,10,,1.5%,,,0,0,2,32,0,32
+Venusaur,52,ability,1,Chlorophyll,96.9%,,,,,,,,
+Venusaur,52,ability,2,Overgrow,3.1%,,,,,,,,

@@ -1,31 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grafaiai,75,move,1,Encore,80.0%,,,,,,,,
-Grafaiai,75,move,2,Toxic,73.3%,,,,,,,,
-Grafaiai,75,move,3,Endeavor,53.3%,,,,,,,,
-Grafaiai,75,move,4,Poison Jab,53.3%,,,,,,,,
-Grafaiai,75,move,5,Super Fang,40.0%,,,,,,,,
-Grafaiai,75,move,6,Doodle,26.7%,,,,,,,,
-Grafaiai,75,move,7,Helping Hand,20.0%,,,,,,,,
-Grafaiai,75,move,8,Toxic Spikes,20.0%,,,,,,,,
-Grafaiai,75,move,9,Parting Shot,20.0%,,,,,,,,
-Grafaiai,75,move,10,Scary Face,6.7%,,,,,,,,
-Grafaiai,75,held_item,1,Focus Sash,53.3%,,,,,,,,
-Grafaiai,75,held_item,2,Sitrus Berry,26.7%,,,,,,,,
-Grafaiai,75,held_item,3,Air Balloon,20.0%,,,,,,,,
-Grafaiai,75,teammate,1,Zangoose,,,,,,,,,
-Grafaiai,75,teammate,2,Latios,,,,,,,,,
-Grafaiai,75,teammate,3,Whimsicott,,,,,,,,,
-Grafaiai,75,teammate,4,Terrakion,,,,,,,,,
-Grafaiai,75,teammate,5,Gholdengo,,,,,,,,,
-Grafaiai,75,teammate,6,Heatran,,,,,,,,,
-Grafaiai,75,teammate,7,Regigigas,,,,,,,,,
-Grafaiai,75,teammate,8,Cofagrigus,,,,,,,,,
-Grafaiai,75,teammate,9,Greninja-Bond,,,,,,,,,
-Grafaiai,75,teammate,10,Grimmsnarl,,,,,,,,,
-Grafaiai,75,stat_alignment,1,Impish,60.0%,Defense,Sp. Atk,,,,,,
-Grafaiai,75,stat_alignment,2,Jolly,40.0%,Speed,Sp. Atk,,,,,,
-Grafaiai,75,stat_points,1,,53.3%,,,32,0,20,0,14,0
-Grafaiai,75,stat_points,2,,20.0%,,,27,0,18,0,11,10
-Grafaiai,75,stat_points,3,,20.0%,,,32,0,8,0,1,25
-Grafaiai,75,stat_points,4,,6.7%,,,32,0,32,0,2,0
-Grafaiai,75,ability,1,Prankster,100.0%,,,,,,,,
+Grafaiai,78,move,1,Super Fang,68.8%,,,,,,,,
+Grafaiai,78,move,2,Encore,64.6%,,,,,,,,
+Grafaiai,78,move,3,Doodle,58.3%,,,,,,,,
+Grafaiai,78,move,4,Parting Shot,56.3%,,,,,,,,
+Grafaiai,78,move,5,Toxic,41.7%,,,,,,,,
+Grafaiai,78,move,6,Poison Jab,27.1%,,,,,,,,
+Grafaiai,78,move,7,Helping Hand,25.0%,,,,,,,,
+Grafaiai,78,move,8,Toxic Spikes,22.9%,,,,,,,,
+Grafaiai,78,move,9,Endeavor,16.7%,,,,,,,,
+Grafaiai,78,move,10,Scary Face,14.6%,,,,,,,,
+Grafaiai,78,held_item,1,Sitrus Berry,37.5%,,,,,,,,
+Grafaiai,78,held_item,2,Focus Sash,31.3%,,,,,,,,
+Grafaiai,78,held_item,3,Air Balloon,25.0%,,,,,,,,
+Grafaiai,78,held_item,4,Bright Powder,4.2%,,,,,,,,
+Grafaiai,78,held_item,5,Mirror Herb,2.1%,,,,,,,,
+Grafaiai,78,teammate,1,Regigigas,,,,,,,,,
+Grafaiai,78,teammate,2,Zangoose,,,,,,,,,
+Grafaiai,78,teammate,3,Gholdengo,,,,,,,,,
+Grafaiai,78,teammate,4,Regidrago,,,,,,,,,
+Grafaiai,78,teammate,5,Cofagrigus,,,,,,,,,
+Grafaiai,78,teammate,6,Grimmsnarl,,,,,,,,,
+Grafaiai,78,teammate,7,Dondozo,,,,,,,,,
+Grafaiai,78,teammate,8,Tatsugiri,,,,,,,,,
+Grafaiai,78,teammate,9,Tyranitar,,,,,,,,,
+Grafaiai,78,teammate,10,Excadrill,,,,,,,,,
+Grafaiai,78,stat_alignment,1,Jolly,60.4%,Speed,Sp. Atk,,,,,,
+Grafaiai,78,stat_alignment,2,Impish,18.8%,Defense,Sp. Atk,,,,,,
+Grafaiai,78,stat_alignment,3,Adamant,10.4%,Attack,Sp. Atk,,,,,,
+Grafaiai,78,stat_alignment,4,Timid,8.3%,Speed,Attack,,,,,,
+Grafaiai,78,stat_alignment,5,Careful,2.1%,Sp. Def,Sp. Atk,,,,,,
+Grafaiai,78,stat_points,1,,25.0%,,,27,0,18,0,11,10
+Grafaiai,78,stat_points,2,,22.9%,,,32,0,8,0,1,25
+Grafaiai,78,stat_points,3,,16.7%,,,32,0,20,0,14,0
+Grafaiai,78,stat_points,4,,12.5%,,,6,0,32,0,3,25
+Grafaiai,78,stat_points,5,,10.4%,,,0,32,2,0,0,32
+Grafaiai,78,stat_points,6,,8.3%,,,32,0,2,0,0,32
+Grafaiai,78,stat_points,7,,2.1%,,,32,0,28,0,6,0
+Grafaiai,78,stat_points,8,,2.1%,,,32,0,32,0,2,0
+Grafaiai,78,ability,1,Prankster,100.0%,,,,,,,,

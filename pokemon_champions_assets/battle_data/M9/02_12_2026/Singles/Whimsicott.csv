@@ -1,37 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Whimsicott,110,move,1,Moonblast,100.0%,,,,,,,,
-Whimsicott,110,move,2,Encore,80.6%,,,,,,,,
-Whimsicott,110,move,3,Tailwind,80.6%,,,,,,,,
-Whimsicott,110,move,4,Endeavor,55.6%,,,,,,,,
-Whimsicott,110,move,5,Shadow Ball,19.4%,,,,,,,,
-Whimsicott,110,move,6,Memento,19.4%,,,,,,,,
-Whimsicott,110,move,7,Leech Seed,19.4%,,,,,,,,
-Whimsicott,110,move,8,Cotton Guard,11.1%,,,,,,,,
-Whimsicott,110,move,9,Substitute,8.3%,,,,,,,,
-Whimsicott,110,move,10,Giga Drain,5.6%,,,,,,,,
-Whimsicott,110,held_item,1,Focus Sash,61.1%,,,,,,,,
-Whimsicott,110,held_item,2,Eject Button,16.7%,,,,,,,,
-Whimsicott,110,held_item,3,Leftovers,13.9%,,,,,,,,
-Whimsicott,110,held_item,4,Rocky Helmet,8.3%,,,,,,,,
-Whimsicott,110,teammate,1,Golisopod,,,,,,,,,
-Whimsicott,110,teammate,2,Basculegion,,,,,,,,,
-Whimsicott,110,teammate,3,Heatran,,,,,,,,,
-Whimsicott,110,teammate,4,Garchomp,,,,,,,,,
-Whimsicott,110,teammate,5,Hydreigon,,,,,,,,,
-Whimsicott,110,teammate,6,Mimikyu,,,,,,,,,
-Whimsicott,110,teammate,7,Corviknight,,,,,,,,,
-Whimsicott,110,teammate,8,Indeedee,,,,,,,,,
-Whimsicott,110,teammate,9,Pawmot,,,,,,,,,
-Whimsicott,110,teammate,10,Lopunny,,,,,,,,,
-Whimsicott,110,stat_alignment,1,Timid,58.3%,Speed,Attack,,,,,,
-Whimsicott,110,stat_alignment,2,Modest,27.8%,Sp. Atk,Attack,,,,,,
-Whimsicott,110,stat_alignment,3,Bold,11.1%,Defense,Attack,,,,,,
-Whimsicott,110,stat_alignment,4,Calm,2.8%,Sp. Def,Attack,,,,,,
-Whimsicott,110,stat_points,1,,50.0%,,,0,0,0,32,2,32
-Whimsicott,110,stat_points,2,,16.7%,,,2,0,0,32,0,32
-Whimsicott,110,stat_points,3,,11.1%,,,0,0,2,32,0,32
-Whimsicott,110,stat_points,4,,8.3%,,,12,0,16,0,6,32
-Whimsicott,110,stat_points,5,,8.3%,,,32,0,32,0,2,0
-Whimsicott,110,stat_points,6,,2.8%,,,32,0,2,0,32,0
-Whimsicott,110,stat_points,7,,2.8%,,,32,0,32,2,0,0
-Whimsicott,110,ability,1,Prankster,100.0%,,,,,,,,
+Whimsicott,103,move,1,Moonblast,100.0%,,,,,,,,
+Whimsicott,103,move,2,Tailwind,84.5%,,,,,,,,
+Whimsicott,103,move,3,Encore,66.0%,,,,,,,,
+Whimsicott,103,move,4,Endeavor,47.4%,,,,,,,,
+Whimsicott,103,move,5,Memento,33.0%,,,,,,,,
+Whimsicott,103,move,6,Shadow Ball,30.9%,,,,,,,,
+Whimsicott,103,move,7,Leech Seed,12.4%,,,,,,,,
+Whimsicott,103,move,8,Substitute,8.2%,,,,,,,,
+Whimsicott,103,move,9,Energy Ball,5.2%,,,,,,,,
+Whimsicott,103,move,10,Cotton Guard,4.1%,,,,,,,,
+Whimsicott,103,held_item,1,Focus Sash,50.5%,,,,,,,,
+Whimsicott,103,held_item,2,Eject Button,33.0%,,,,,,,,
+Whimsicott,103,held_item,3,Leftovers,10.3%,,,,,,,,
+Whimsicott,103,held_item,4,Rocky Helmet,3.1%,,,,,,,,
+Whimsicott,103,held_item,5,Choice Specs,2.1%,,,,,,,,
+Whimsicott,103,held_item,6,Mental Herb,1.0%,,,,,,,,
+Whimsicott,103,teammate,1,Golisopod,,,,,,,,,
+Whimsicott,103,teammate,2,Basculegion,,,,,,,,,
+Whimsicott,103,teammate,3,Zangoose,,,,,,,,,
+Whimsicott,103,teammate,4,Heatran,,,,,,,,,
+Whimsicott,103,teammate,5,Garchomp,,,,,,,,,
+Whimsicott,103,teammate,6,Indeedee,,,,,,,,,
+Whimsicott,103,teammate,7,Pawmot,,,,,,,,,
+Whimsicott,103,teammate,8,Hydreigon,,,,,,,,,
+Whimsicott,103,teammate,9,Araquanid,,,,,,,,,
+Whimsicott,103,teammate,10,Gholdengo,,,,,,,,,
+Whimsicott,103,stat_alignment,1,Timid,45.4%,Speed,Attack,,,,,,
+Whimsicott,103,stat_alignment,2,Modest,44.3%,Sp. Atk,Attack,,,,,,
+Whimsicott,103,stat_alignment,3,Bold,9.3%,Defense,Attack,,,,,,
+Whimsicott,103,stat_alignment,4,Calm,1.0%,Sp. Def,Attack,,,,,,
+Whimsicott,103,stat_points,1,,43.3%,,,0,0,0,32,2,32
+Whimsicott,103,stat_points,2,,27.8%,,,2,0,0,32,0,32
+Whimsicott,103,stat_points,3,,13.4%,,,0,0,2,32,0,32
+Whimsicott,103,stat_points,4,,6.2%,,,32,0,32,0,2,0
+Whimsicott,103,stat_points,5,,3.1%,,,12,0,16,0,6,32
+Whimsicott,103,stat_points,6,,2.1%,,,32,0,0,17,13,4
+Whimsicott,103,stat_points,7,,2.1%,,,32,0,32,0,0,2
+Whimsicott,103,stat_points,8,,1.0%,,,32,0,2,0,32,0
+Whimsicott,103,stat_points,9,,1.0%,,,32,0,32,2,0,0
+Whimsicott,103,ability,1,Prankster,97.9%,,,,,,,,
+Whimsicott,103,ability,2,Infiltrator,2.1%,,,,,,,,

@@ -1,35 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tatsugiri-Stretchy,60,move,1,Muddy Water,100.0%,,,,,,,,
-Tatsugiri-Stretchy,60,move,2,Protect,96.6%,,,,,,,,
-Tatsugiri-Stretchy,60,move,3,Dragon Pulse,69.0%,,,,,,,,
-Tatsugiri-Stretchy,60,move,4,Draco Meteor,69.0%,,,,,,,,
-Tatsugiri-Stretchy,60,move,5,Icy Wind,37.9%,,,,,,,,
-Tatsugiri-Stretchy,60,move,6,Nasty Plot,24.1%,,,,,,,,
-Tatsugiri-Stretchy,60,move,7,Hydro Pump,3.4%,,,,,,,,
-Tatsugiri-Stretchy,60,held_item,1,Tatsugirinite,82.8%,,,,,,,,
-Tatsugiri-Stretchy,60,held_item,2,Roseli Berry,13.8%,,,,,,,,
-Tatsugiri-Stretchy,60,held_item,3,Choice Scarf,3.4%,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,1,Rillaboom,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,2,Dondozo,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,3,Gholdengo,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,4,Incineroar,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,5,Dragonite,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,6,Floette-Eternal,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,7,Charizard,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,8,Regidrago,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,9,Sneasler,,,,,,,,,
-Tatsugiri-Stretchy,60,teammate,10,Whimsicott,,,,,,,,,
-Tatsugiri-Stretchy,60,stat_alignment,1,Timid,41.4%,Speed,Attack,,,,,,
-Tatsugiri-Stretchy,60,stat_alignment,2,Hasty,31.0%,Speed,Defense,,,,,,
-Tatsugiri-Stretchy,60,stat_alignment,3,Modest,13.8%,Sp. Atk,Attack,,,,,,
-Tatsugiri-Stretchy,60,stat_alignment,4,Bold,13.8%,Defense,Attack,,,,,,
-Tatsugiri-Stretchy,60,stat_points,1,,31.0%,,,32,0,0,2,0,32
-Tatsugiri-Stretchy,60,stat_points,2,,24.1%,,,32,0,19,0,0,15
-Tatsugiri-Stretchy,60,stat_points,3,,13.8%,,,32,0,32,0,2,0
-Tatsugiri-Stretchy,60,stat_points,4,,10.3%,,,0,0,24,32,0,10
-Tatsugiri-Stretchy,60,stat_points,5,,10.3%,,,2,0,0,32,0,32
-Tatsugiri-Stretchy,60,stat_points,6,,3.4%,,,0,0,0,32,2,32
-Tatsugiri-Stretchy,60,stat_points,7,,3.4%,,,1,0,1,32,0,32
-Tatsugiri-Stretchy,60,stat_points,8,,3.4%,,,12,0,22,8,0,24
-Tatsugiri-Stretchy,60,ability,1,Commander,72.4%,,,,,,,,
-Tatsugiri-Stretchy,60,ability,2,Storm Drain,27.6%,,,,,,,,
+Tatsugiri-Stretchy,57,move,1,Muddy Water,100.0%,,,,,,,,
+Tatsugiri-Stretchy,57,move,2,Protect,91.8%,,,,,,,,
+Tatsugiri-Stretchy,57,move,3,Draco Meteor,63.3%,,,,,,,,
+Tatsugiri-Stretchy,57,move,4,Dragon Pulse,48.0%,,,,,,,,
+Tatsugiri-Stretchy,57,move,5,Icy Wind,42.9%,,,,,,,,
+Tatsugiri-Stretchy,57,move,6,Nasty Plot,24.5%,,,,,,,,
+Tatsugiri-Stretchy,57,move,7,Endure,17.3%,,,,,,,,
+Tatsugiri-Stretchy,57,move,8,Hydro Pump,9.2%,,,,,,,,
+Tatsugiri-Stretchy,57,move,9,Taunt,2.0%,,,,,,,,
+Tatsugiri-Stretchy,57,move,10,Helping Hand,1.0%,,,,,,,,
+Tatsugiri-Stretchy,57,held_item,1,Tatsugirinite,77.6%,,,,,,,,
+Tatsugiri-Stretchy,57,held_item,2,Toxic Orb,17.3%,,,,,,,,
+Tatsugiri-Stretchy,57,held_item,3,Roseli Berry,4.1%,,,,,,,,
+Tatsugiri-Stretchy,57,held_item,4,Choice Scarf,1.0%,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,1,Dondozo,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,2,Rillaboom,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,3,Gholdengo,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,4,Floette-Eternal,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,5,Incineroar,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,6,Sneasler,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,7,Regidrago,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,8,Flamigo,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,9,Raichu,,,,,,,,,
+Tatsugiri-Stretchy,57,teammate,10,Charizard,,,,,,,,,
+Tatsugiri-Stretchy,57,stat_alignment,1,Timid,46.9%,Speed,Attack,,,,,,
+Tatsugiri-Stretchy,57,stat_alignment,2,Modest,34.7%,Sp. Atk,Attack,,,,,,
+Tatsugiri-Stretchy,57,stat_alignment,3,Hasty,9.2%,Speed,Defense,,,,,,
+Tatsugiri-Stretchy,57,stat_alignment,4,Bold,9.2%,Defense,Attack,,,,,,
+Tatsugiri-Stretchy,57,stat_points,1,,20.4%,,,32,0,19,0,0,15
+Tatsugiri-Stretchy,57,stat_points,2,,10.2%,,,0,0,0,32,2,32
+Tatsugiri-Stretchy,57,stat_points,3,,10.2%,,,0,0,2,32,0,32
+Tatsugiri-Stretchy,57,stat_points,4,,9.2%,,,32,0,0,2,0,32
+Tatsugiri-Stretchy,57,stat_points,5,,8.2%,,,0,0,24,32,0,10
+Tatsugiri-Stretchy,57,stat_points,6,,8.2%,,,28,0,7,5,0,26
+Tatsugiri-Stretchy,57,stat_points,7,,7.1%,,,0,0,1,32,1,32
+Tatsugiri-Stretchy,57,stat_points,8,,7.1%,,,2,0,0,32,0,32
+Tatsugiri-Stretchy,57,stat_points,9,,6.1%,,,0,0,0,32,0,32
+Tatsugiri-Stretchy,57,stat_points,10,,4.1%,,,32,0,30,2,2,0
+Tatsugiri-Stretchy,57,ability,1,Commander,67.3%,,,,,,,,
+Tatsugiri-Stretchy,57,ability,2,Storm Drain,32.7%,,,,,,,,

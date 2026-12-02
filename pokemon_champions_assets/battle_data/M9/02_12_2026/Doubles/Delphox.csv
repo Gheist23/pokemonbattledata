@@ -1,21 +1,34 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Delphox,123,move,1,Protect,100.0%,,,,,,,,
-Delphox,123,move,2,Heat Wave,100.0%,,,,,,,,
-Delphox,123,move,3,Nasty Plot,100.0%,,,,,,,,
-Delphox,123,move,4,Psyshock,50.0%,,,,,,,,
-Delphox,123,move,5,Psychic,50.0%,,,,,,,,
-Delphox,123,held_item,1,Delphoxite,100.0%,,,,,,,,
-Delphox,123,teammate,1,Registeel,,,,,,,,,
-Delphox,123,teammate,2,Lucario,,,,,,,,,
-Delphox,123,teammate,3,Whimsicott,,,,,,,,,
-Delphox,123,teammate,4,Krookodile,,,,,,,,,
-Delphox,123,teammate,5,Kommo-o,,,,,,,,,
-Delphox,123,teammate,6,Rillaboom,,,,,,,,,
-Delphox,123,teammate,7,Corviknight,,,,,,,,,
-Delphox,123,teammate,8,Regidrago,,,,,,,,,
-Delphox,123,teammate,9,Meowscarada,,,,,,,,,
-Delphox,123,teammate,10,Farigiraf,,,,,,,,,
-Delphox,123,stat_alignment,1,Timid,100.0%,Speed,Attack,,,,,,
-Delphox,123,stat_points,1,,50.0%,,,11,0,0,23,0,32
-Delphox,123,stat_points,2,,50.0%,,,15,0,16,6,0,29
-Delphox,123,ability,1,Blaze,100.0%,,,,,,,,
+Delphox,81,move,1,Protect,100.0%,,,,,,,,
+Delphox,81,move,2,Heat Wave,100.0%,,,,,,,,
+Delphox,81,move,3,Psychic,75.6%,,,,,,,,
+Delphox,81,move,4,Nasty Plot,66.7%,,,,,,,,
+Delphox,81,move,5,Encore,22.2%,,,,,,,,
+Delphox,81,move,6,Psyshock,22.2%,,,,,,,,
+Delphox,81,move,7,Scorching Sands,8.9%,,,,,,,,
+Delphox,81,move,8,Mystical Fire,2.2%,,,,,,,,
+Delphox,81,move,9,Expanding Force,2.2%,,,,,,,,
+Delphox,81,held_item,1,Delphoxite,100.0%,,,,,,,,
+Delphox,81,teammate,1,Whimsicott,,,,,,,,,
+Delphox,81,teammate,2,Regidrago,,,,,,,,,
+Delphox,81,teammate,3,Gholdengo,,,,,,,,,
+Delphox,81,teammate,4,Sneasler,,,,,,,,,
+Delphox,81,teammate,5,Staraptor,,,,,,,,,
+Delphox,81,teammate,6,Tsareena,,,,,,,,,
+Delphox,81,teammate,7,Rillaboom,,,,,,,,,
+Delphox,81,teammate,8,Incineroar,,,,,,,,,
+Delphox,81,teammate,9,Floette-Eternal,,,,,,,,,
+Delphox,81,teammate,10,Indeedee-F,,,,,,,,,
+Delphox,81,stat_alignment,1,Timid,86.7%,Speed,Attack,,,,,,
+Delphox,81,stat_alignment,2,Modest,13.3%,Sp. Atk,Attack,,,,,,
+Delphox,81,stat_points,1,,20.0%,,,2,0,0,32,0,32
+Delphox,81,stat_points,2,,15.6%,,,9,0,21,4,0,32
+Delphox,81,stat_points,3,,11.1%,,,0,0,2,32,0,32
+Delphox,81,stat_points,4,,11.1%,,,11,0,4,19,0,32
+Delphox,81,stat_points,5,,11.1%,,,18,0,0,29,0,19
+Delphox,81,stat_points,6,,8.9%,,,0,0,5,32,0,29
+Delphox,81,stat_points,7,,4.4%,,,15,0,14,11,0,26
+Delphox,81,stat_points,8,,2.2%,,,0,0,0,32,2,32
+Delphox,81,stat_points,9,,2.2%,,,7,0,11,16,0,32
+Delphox,81,stat_points,10,,2.2%,,,7,0,11,17,0,31
+Delphox,81,ability,1,Blaze,100.0%,,,,,,,,

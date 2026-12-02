@@ -1,43 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pelipper,73,move,1,Hurricane,100.0%,,,,,,,,
-Pelipper,73,move,2,U-turn,98.9%,,,,,,,,
-Pelipper,73,move,3,Ice Beam,58.5%,,,,,,,,
-Pelipper,73,move,4,Surf,55.3%,,,,,,,,
-Pelipper,73,move,5,Roost,40.4%,,,,,,,,
-Pelipper,73,move,6,Weather Ball,26.6%,,,,,,,,
-Pelipper,73,move,7,Tailwind,12.8%,,,,,,,,
-Pelipper,73,move,8,Icy Wind,3.2%,,,,,,,,
-Pelipper,73,move,9,Rain Dance,3.2%,,,,,,,,
-Pelipper,73,move,10,Blizzard,1.1%,,,,,,,,
-Pelipper,73,held_item,1,Damp Rock,74.5%,,,,,,,,
-Pelipper,73,held_item,2,Focus Sash,17.0%,,,,,,,,
-Pelipper,73,held_item,3,Eject Button,5.3%,,,,,,,,
-Pelipper,73,held_item,4,Choice Specs,2.1%,,,,,,,,
-Pelipper,73,held_item,5,Rocky Helmet,1.1%,,,,,,,,
-Pelipper,73,teammate,1,Archaludon,,,,,,,,,
-Pelipper,73,teammate,2,Swampert,,,,,,,,,
-Pelipper,73,teammate,3,Golisopod,,,,,,,,,
-Pelipper,73,teammate,4,Dragonite,,,,,,,,,
-Pelipper,73,teammate,5,Baxcalibur,,,,,,,,,
-Pelipper,73,teammate,6,Ninetales-Alola,,,,,,,,,
-Pelipper,73,teammate,7,Basculegion,,,,,,,,,
-Pelipper,73,teammate,8,Tyranitar,,,,,,,,,
-Pelipper,73,teammate,9,Gliscor,,,,,,,,,
-Pelipper,73,teammate,10,Cinderace,,,,,,,,,
-Pelipper,73,stat_alignment,1,Relaxed,48.9%,Defense,Speed,,,,,,
-Pelipper,73,stat_alignment,2,Modest,14.9%,Sp. Atk,Attack,,,,,,
-Pelipper,73,stat_alignment,3,Timid,10.6%,Speed,Attack,,,,,,
-Pelipper,73,stat_alignment,4,Calm,9.6%,Sp. Def,Attack,,,,,,
-Pelipper,73,stat_alignment,5,Bold,9.6%,Defense,Attack,,,,,,
-Pelipper,73,stat_alignment,6,Quiet,6.4%,Sp. Atk,Speed,,,,,,
-Pelipper,73,stat_points,1,,30.9%,,,32,0,32,0,2,0
-Pelipper,73,stat_points,2,,18.1%,,,32,0,16,0,18,0
-Pelipper,73,stat_points,3,,12.8%,,,2,0,0,32,0,32
-Pelipper,73,stat_points,4,,9.6%,,,32,0,2,0,32,0
-Pelipper,73,stat_points,5,,7.4%,,,32,0,2,32,0,0
-Pelipper,73,stat_points,6,,5.3%,,,32,0,32,2,0,0
-Pelipper,73,stat_points,7,,3.2%,,,0,0,0,32,2,32
-Pelipper,73,stat_points,8,,3.2%,,,32,0,0,32,0,2
-Pelipper,73,stat_points,9,,1.1%,,,1,0,1,32,0,32
-Pelipper,73,stat_points,10,,1.1%,,,16,0,0,32,0,18
-Pelipper,73,ability,1,Drizzle,100.0%,,,,,,,,
+Pelipper,77,move,1,Hurricane,99.5%,,,,,,,,
+Pelipper,77,move,2,U-turn,99.0%,,,,,,,,
+Pelipper,77,move,3,Surf,71.8%,,,,,,,,
+Pelipper,77,move,4,Ice Beam,48.2%,,,,,,,,
+Pelipper,77,move,5,Roost,22.1%,,,,,,,,
+Pelipper,77,move,6,Weather Ball,18.5%,,,,,,,,
+Pelipper,77,move,7,Rain Dance,17.4%,,,,,,,,
+Pelipper,77,move,8,Tailwind,11.3%,,,,,,,,
+Pelipper,77,move,9,Quick Attack,7.2%,,,,,,,,
+Pelipper,77,move,10,Knock Off,2.1%,,,,,,,,
+Pelipper,77,held_item,1,Damp Rock,70.3%,,,,,,,,
+Pelipper,77,held_item,2,Focus Sash,16.4%,,,,,,,,
+Pelipper,77,held_item,3,Choice Specs,5.1%,,,,,,,,
+Pelipper,77,held_item,4,Choice Scarf,3.1%,,,,,,,,
+Pelipper,77,held_item,5,Eject Button,2.6%,,,,,,,,
+Pelipper,77,held_item,6,Sitrus Berry,1.5%,,,,,,,,
+Pelipper,77,held_item,7,Rocky Helmet,1.0%,,,,,,,,
+Pelipper,77,teammate,1,Archaludon,,,,,,,,,
+Pelipper,77,teammate,2,Swampert,,,,,,,,,
+Pelipper,77,teammate,3,Golisopod,,,,,,,,,
+Pelipper,77,teammate,4,Basculegion,,,,,,,,,
+Pelipper,77,teammate,5,Dragonite,,,,,,,,,
+Pelipper,77,teammate,6,Meowscarada,,,,,,,,,
+Pelipper,77,teammate,7,Meganium,,,,,,,,,
+Pelipper,77,teammate,8,Ninetales-Alola,,,,,,,,,
+Pelipper,77,teammate,9,Rillaboom,,,,,,,,,
+Pelipper,77,teammate,10,Pawmot,,,,,,,,,
+Pelipper,77,stat_alignment,1,Relaxed,34.9%,Defense,Speed,,,,,,
+Pelipper,77,stat_alignment,2,Modest,34.4%,Sp. Atk,Attack,,,,,,
+Pelipper,77,stat_alignment,3,Quiet,9.7%,Sp. Atk,Speed,,,,,,
+Pelipper,77,stat_alignment,4,Calm,6.7%,Sp. Def,Attack,,,,,,
+Pelipper,77,stat_alignment,5,Timid,6.2%,Speed,Attack,,,,,,
+Pelipper,77,stat_alignment,6,Bold,5.6%,Defense,Attack,,,,,,
+Pelipper,77,stat_alignment,7,Sassy,2.6%,Sp. Def,Speed,,,,,,
+Pelipper,77,stat_points,1,,19.5%,,,32,0,32,0,2,0
+Pelipper,77,stat_points,2,,15.9%,,,16,0,0,32,0,18
+Pelipper,77,stat_points,3,,14.9%,,,32,0,16,0,18,0
+Pelipper,77,stat_points,4,,14.4%,,,32,0,2,32,0,0
+Pelipper,77,stat_points,5,,12.3%,,,2,0,0,32,0,32
+Pelipper,77,stat_points,6,,9.2%,,,32,0,2,0,32,0
+Pelipper,77,stat_points,7,,2.6%,,,32,0,0,32,0,2
+Pelipper,77,stat_points,8,,2.6%,,,32,0,32,2,0,0
+Pelipper,77,stat_points,9,,1.5%,,,0,0,0,32,2,32
+Pelipper,77,stat_points,10,,1.5%,,,24,0,1,32,1,8
+Pelipper,77,ability,1,Drizzle,100.0%,,,,,,,,

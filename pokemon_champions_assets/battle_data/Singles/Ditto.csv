@@ -1,36 +1,37 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ditto,81,move,1,Transform,100.0%,,,,,,,,
-Ditto,81,held_item,1,Choice Scarf,88.6%,,,,,,,,
-Ditto,81,held_item,2,Focus Sash,5.7%,,,,,,,,
-Ditto,81,held_item,3,Red Card,4.3%,,,,,,,,
-Ditto,81,held_item,4,Quick Claw,1.4%,,,,,,,,
-Ditto,81,teammate,1,Golisopod,,,,,,,,,
-Ditto,81,teammate,2,Primarina,,,,,,,,,
-Ditto,81,teammate,3,Heatran,,,,,,,,,
-Ditto,81,teammate,4,Rillaboom,,,,,,,,,
-Ditto,81,teammate,5,Aegislash,,,,,,,,,
-Ditto,81,teammate,6,Greninja-Bond,,,,,,,,,
-Ditto,81,teammate,7,Hippowdon,,,,,,,,,
-Ditto,81,teammate,8,Heracross,,,,,,,,,
-Ditto,81,teammate,9,Lycanroc-Dusk,,,,,,,,,
-Ditto,81,teammate,10,Charizard,,,,,,,,,
-Ditto,81,stat_alignment,1,Relaxed,38.6%,Defense,Speed,,,,,,
-Ditto,81,stat_alignment,2,Brave,24.3%,Attack,Speed,,,,,,
-Ditto,81,stat_alignment,3,Bold,8.6%,Defense,Attack,,,,,,
-Ditto,81,stat_alignment,4,Jolly,5.7%,Speed,Sp. Atk,,,,,,
-Ditto,81,stat_alignment,5,Rash,5.7%,Sp. Atk,Sp. Def,,,,,,
-Ditto,81,stat_alignment,6,Sassy,5.7%,Sp. Def,Speed,,,,,,
-Ditto,81,stat_alignment,7,Careful,4.3%,Sp. Def,Sp. Atk,,,,,,
-Ditto,81,stat_alignment,8,Docile,2.9%,,,,,,,,
-Ditto,81,stat_alignment,9,Impish,2.9%,Defense,Sp. Atk,,,,,,
-Ditto,81,stat_alignment,10,Gentle,1.4%,Sp. Def,Defense,,,,,,
-Ditto,81,stat_points,1,,30.0%,,,32,2,32,0,0,0
-Ditto,81,stat_points,2,,24.3%,,,32,32,2,0,0,0
-Ditto,81,stat_points,3,,11.4%,,,32,0,32,0,2,0
-Ditto,81,stat_points,4,,8.6%,,,32,0,0,0,0,0
-Ditto,81,stat_points,5,,8.6%,,,32,0,2,0,0,32
-Ditto,81,stat_points,6,,8.6%,,,32,0,32,0,0,2
-Ditto,81,stat_points,7,,4.3%,,,32,0,2,0,32,0
-Ditto,81,stat_points,8,,2.9%,,,32,2,0,0,32,0
-Ditto,81,stat_points,9,,1.4%,,,32,0,0,0,0,32
-Ditto,81,ability,1,Imposter,100.0%,,,,,,,,
+Ditto,70,move,1,Transform,100.0%,,,,,,,,
+Ditto,70,held_item,1,Choice Scarf,85.3%,,,,,,,,
+Ditto,70,held_item,2,Quick Claw,6.7%,,,,,,,,
+Ditto,70,held_item,3,Focus Sash,4.0%,,,,,,,,
+Ditto,70,held_item,4,Red Card,4.0%,,,,,,,,
+Ditto,70,teammate,1,Garchomp,,,,,,,,,
+Ditto,70,teammate,2,Heatran,,,,,,,,,
+Ditto,70,teammate,3,Rillaboom,,,,,,,,,
+Ditto,70,teammate,4,Golisopod,,,,,,,,,
+Ditto,70,teammate,5,Corviknight,,,,,,,,,
+Ditto,70,teammate,6,Greninja-Bond,,,,,,,,,
+Ditto,70,teammate,7,Primarina,,,,,,,,,
+Ditto,70,teammate,8,Hippowdon,,,,,,,,,
+Ditto,70,teammate,9,Charizard,,,,,,,,,
+Ditto,70,teammate,10,Floette-Eternal,,,,,,,,,
+Ditto,70,stat_alignment,1,Relaxed,21.0%,Defense,Speed,,,,,,
+Ditto,70,stat_alignment,2,Brave,17.0%,Attack,Speed,,,,,,
+Ditto,70,stat_alignment,3,Jolly,12.9%,Speed,Sp. Atk,,,,,,
+Ditto,70,stat_alignment,4,Careful,10.3%,Sp. Def,Sp. Atk,,,,,,
+Ditto,70,stat_alignment,5,Docile,9.8%,,,,,,,,
+Ditto,70,stat_alignment,6,Sassy,6.7%,Sp. Def,Speed,,,,,,
+Ditto,70,stat_alignment,7,Naive,5.8%,Speed,Sp. Def,,,,,,
+Ditto,70,stat_alignment,8,Timid,3.6%,Speed,Attack,,,,,,
+Ditto,70,stat_alignment,9,Mild,3.1%,Sp. Atk,Defense,,,,,,
+Ditto,70,stat_alignment,10,Rash,2.7%,Sp. Atk,Sp. Def,,,,,,
+Ditto,70,stat_points,1,,18.8%,,,32,2,32,0,0,0
+Ditto,70,stat_points,2,,12.1%,,,32,32,2,0,0,0
+Ditto,70,stat_points,3,,11.6%,,,32,0,2,0,0,32
+Ditto,70,stat_points,4,,7.1%,,,32,0,0,0,23,11
+Ditto,70,stat_points,5,,7.1%,,,32,0,32,0,2,0
+Ditto,70,stat_points,6,,6.7%,,,32,11,4,7,3,0
+Ditto,70,stat_points,7,,4.9%,,,32,2,0,0,0,32
+Ditto,70,stat_points,8,,4.5%,,,32,0,0,0,0,0
+Ditto,70,stat_points,9,,4.0%,,,32,0,20,0,14,0
+Ditto,70,stat_points,10,,3.6%,,,32,0,0,0,1,32
+Ditto,70,ability,1,Imposter,100.0%,,,,,,,,

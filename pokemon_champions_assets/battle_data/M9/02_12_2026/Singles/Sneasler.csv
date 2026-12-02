@@ -1,43 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sneasler,47,move,1,Close Combat,100.0%,,,,,,,,
-Sneasler,47,move,2,Dire Claw,86.9%,,,,,,,,
-Sneasler,47,move,3,Throat Chop,47.1%,,,,,,,,
-Sneasler,47,move,4,U-turn,36.9%,,,,,,,,
-Sneasler,47,move,5,Swords Dance,35.4%,,,,,,,,
-Sneasler,47,move,6,Fake Out,28.2%,,,,,,,,
-Sneasler,47,move,7,Fire Punch,16.5%,,,,,,,,
-Sneasler,47,move,8,Gunk Shot,12.6%,,,,,,,,
-Sneasler,47,move,9,Switcheroo,11.2%,,,,,,,,
-Sneasler,47,move,10,Toxic Spikes,9.7%,,,,,,,,
-Sneasler,47,held_item,1,Focus Sash,21.4%,,,,,,,,
-Sneasler,47,held_item,2,Normal Gem,14.6%,,,,,,,,
-Sneasler,47,held_item,3,Choice Band,14.1%,,,,,,,,
-Sneasler,47,held_item,4,Air Balloon,12.6%,,,,,,,,
-Sneasler,47,held_item,5,Choice Scarf,12.1%,,,,,,,,
-Sneasler,47,held_item,6,White Herb,11.7%,,,,,,,,
-Sneasler,47,held_item,7,Grassy Seed,7.8%,,,,,,,,
-Sneasler,47,held_item,8,Psychic Seed,5.8%,,,,,,,,
-Sneasler,47,teammate,1,Garchomp,,,,,,,,,
-Sneasler,47,teammate,2,Primarina,,,,,,,,,
-Sneasler,47,teammate,3,Heatran,,,,,,,,,
-Sneasler,47,teammate,4,Archaludon,,,,,,,,,
-Sneasler,47,teammate,5,Latios,,,,,,,,,
-Sneasler,47,teammate,6,Golisopod,,,,,,,,,
-Sneasler,47,teammate,7,Dragonite,,,,,,,,,
-Sneasler,47,teammate,8,Kingambit,,,,,,,,,
-Sneasler,47,teammate,9,Salamence,,,,,,,,,
-Sneasler,47,teammate,10,Tatsugiri-Droopy,,,,,,,,,
-Sneasler,47,stat_alignment,1,Adamant,65.0%,Attack,Sp. Atk,,,,,,
-Sneasler,47,stat_alignment,2,Jolly,35.0%,Speed,Sp. Atk,,,,,,
-Sneasler,47,stat_points,1,,60.2%,,,2,32,0,0,0,32
-Sneasler,47,stat_points,2,,6.8%,,,29,13,19,0,4,1
-Sneasler,47,stat_points,3,,5.8%,,,0,32,0,0,2,32
-Sneasler,47,stat_points,4,,4.9%,,,20,30,11,0,0,5
-Sneasler,47,stat_points,5,,2.9%,,,4,32,0,0,0,30
-Sneasler,47,stat_points,6,,2.9%,,,24,32,10,0,0,0
-Sneasler,47,stat_points,7,,2.9%,,,28,32,1,0,0,5
-Sneasler,47,stat_points,8,,2.9%,,,30,32,0,0,0,4
-Sneasler,47,stat_points,9,,2.4%,,,0,32,2,0,0,32
-Sneasler,47,stat_points,10,,1.9%,,,0,30,21,0,0,15
-Sneasler,47,ability,1,Unburden,61.2%,,,,,,,,
-Sneasler,47,ability,2,Poison Touch,38.8%,,,,,,,,
+Sneasler,54,move,1,Close Combat,99.7%,,,,,,,,
+Sneasler,54,move,2,Dire Claw,86.5%,,,,,,,,
+Sneasler,54,move,3,Throat Chop,46.7%,,,,,,,,
+Sneasler,54,move,4,Fake Out,42.0%,,,,,,,,
+Sneasler,54,move,5,Swords Dance,35.9%,,,,,,,,
+Sneasler,54,move,6,U-turn,22.2%,,,,,,,,
+Sneasler,54,move,7,Fire Punch,15.0%,,,,,,,,
+Sneasler,54,move,8,Toxic Spikes,10.0%,,,,,,,,
+Sneasler,54,move,9,Acrobatics,9.2%,,,,,,,,
+Sneasler,54,move,10,Gunk Shot,7.9%,,,,,,,,
+Sneasler,54,held_item,1,Normal Gem,25.6%,,,,,,,,
+Sneasler,54,held_item,2,Focus Sash,22.2%,,,,,,,,
+Sneasler,54,held_item,3,Air Balloon,11.9%,,,,,,,,
+Sneasler,54,held_item,4,White Herb,9.0%,,,,,,,,
+Sneasler,54,held_item,5,Grassy Seed,9.0%,,,,,,,,
+Sneasler,54,held_item,6,Choice Band,8.4%,,,,,,,,
+Sneasler,54,held_item,7,Choice Scarf,7.7%,,,,,,,,
+Sneasler,54,held_item,8,Psychic Seed,6.1%,,,,,,,,
+Sneasler,54,held_item,9,Sitrus Berry,0.3%,,,,,,,,
+Sneasler,54,teammate,1,Garchomp,,,,,,,,,
+Sneasler,54,teammate,2,Primarina,,,,,,,,,
+Sneasler,54,teammate,3,Heatran,,,,,,,,,
+Sneasler,54,teammate,4,Archaludon,,,,,,,,,
+Sneasler,54,teammate,5,Latios,,,,,,,,,
+Sneasler,54,teammate,6,Dragonite,,,,,,,,,
+Sneasler,54,teammate,7,Golisopod,,,,,,,,,
+Sneasler,54,teammate,8,Charizard,,,,,,,,,
+Sneasler,54,teammate,9,Rillaboom,,,,,,,,,
+Sneasler,54,teammate,10,Armarouge,,,,,,,,,
+Sneasler,54,stat_alignment,1,Adamant,71.5%,Attack,Sp. Atk,,,,,,
+Sneasler,54,stat_alignment,2,Jolly,25.6%,Speed,Sp. Atk,,,,,,
+Sneasler,54,stat_alignment,3,Naughty,2.9%,Attack,Sp. Def,,,,,,
+Sneasler,54,stat_points,1,,42.7%,,,2,32,0,0,0,32
+Sneasler,54,stat_points,2,,4.2%,,,24,32,0,0,10,0
+Sneasler,54,stat_points,3,,4.0%,,,0,32,0,0,0,32
+Sneasler,54,stat_points,4,,4.0%,,,0,32,2,0,0,32
+Sneasler,54,stat_points,5,,4.0%,,,30,32,4,0,0,0
+Sneasler,54,stat_points,6,,3.7%,,,28,10,0,0,28,0
+Sneasler,54,stat_points,7,,3.7%,,,29,13,19,0,4,1
+Sneasler,54,stat_points,8,,3.7%,,,32,32,2,0,0,0
+Sneasler,54,stat_points,9,,3.2%,,,0,32,0,0,2,32
+Sneasler,54,stat_points,10,,2.6%,,,20,30,11,0,0,5
+Sneasler,54,ability,1,Unburden,73.9%,,,,,,,,
+Sneasler,54,ability,2,Poison Touch,26.1%,,,,,,,,

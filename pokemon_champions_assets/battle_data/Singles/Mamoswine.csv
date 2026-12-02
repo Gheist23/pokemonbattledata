@@ -1,37 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mamoswine,75,move,1,Earthquake,98.8%,,,,,,,,
-Mamoswine,75,move,2,Ice Shard,97.6%,,,,,,,,
-Mamoswine,75,move,3,Rock Tomb,61.9%,,,,,,,,
-Mamoswine,75,move,4,Icicle Crash,56.0%,,,,,,,,
-Mamoswine,75,move,5,Icicle Spear,40.5%,,,,,,,,
-Mamoswine,75,move,6,Stealth Rock,16.7%,,,,,,,,
-Mamoswine,75,move,7,Endeavor,15.5%,,,,,,,,
-Mamoswine,75,move,8,Rock Slide,8.3%,,,,,,,,
-Mamoswine,75,move,9,Smack Down,2.4%,,,,,,,,
-Mamoswine,75,move,10,Rest,1.2%,,,,,,,,
-Mamoswine,75,held_item,1,Focus Sash,96.4%,,,,,,,,
-Mamoswine,75,held_item,2,Chesto Berry,1.2%,,,,,,,,
-Mamoswine,75,held_item,3,Choice Band,1.2%,,,,,,,,
-Mamoswine,75,held_item,4,Assault Vest,1.2%,,,,,,,,
-Mamoswine,75,teammate,1,Heatran,,,,,,,,,
-Mamoswine,75,teammate,2,Primarina,,,,,,,,,
-Mamoswine,75,teammate,3,Salamence,,,,,,,,,
-Mamoswine,75,teammate,4,Regieleki,,,,,,,,,
-Mamoswine,75,teammate,5,Gengar,,,,,,,,,
-Mamoswine,75,teammate,6,Charizard,,,,,,,,,
-Mamoswine,75,teammate,7,Porygon-Z,,,,,,,,,
-Mamoswine,75,teammate,8,Mimikyu,,,,,,,,,
-Mamoswine,75,teammate,9,Hydreigon,,,,,,,,,
-Mamoswine,75,teammate,10,Basculegion,,,,,,,,,
-Mamoswine,75,stat_alignment,1,Adamant,97.6%,Attack,Sp. Atk,,,,,,
-Mamoswine,75,stat_alignment,2,Jolly,1.2%,Speed,Sp. Atk,,,,,,
-Mamoswine,75,stat_alignment,3,Impish,1.2%,Defense,Sp. Atk,,,,,,
-Mamoswine,75,stat_points,1,,65.5%,,,2,32,0,0,0,32
-Mamoswine,75,stat_points,2,,15.5%,,,0,32,2,0,0,32
-Mamoswine,75,stat_points,3,,14.3%,,,0,32,1,0,1,32
-Mamoswine,75,stat_points,4,,1.2%,,,0,32,0,0,0,32
-Mamoswine,75,stat_points,5,,1.2%,,,0,32,0,0,2,32
-Mamoswine,75,stat_points,6,,1.2%,,,6,30,0,0,26,4
-Mamoswine,75,stat_points,7,,1.2%,,,32,0,32,0,0,2
-Mamoswine,75,ability,1,Oblivious,53.6%,,,,,,,,
-Mamoswine,75,ability,2,Thick Fat,46.4%,,,,,,,,
+Mamoswine,73,move,1,Earthquake,99.5%,,,,,,,,
+Mamoswine,73,move,2,Ice Shard,99.0%,,,,,,,,
+Mamoswine,73,move,3,Icicle Crash,68.3%,,,,,,,,
+Mamoswine,73,move,4,Rock Tomb,46.2%,,,,,,,,
+Mamoswine,73,move,5,Icicle Spear,27.1%,,,,,,,,
+Mamoswine,73,move,6,Stealth Rock,21.6%,,,,,,,,
+Mamoswine,73,move,7,Endeavor,16.1%,,,,,,,,
+Mamoswine,73,move,8,Superpower,13.6%,,,,,,,,
+Mamoswine,73,move,9,Rock Slide,3.5%,,,,,,,,
+Mamoswine,73,move,10,Knock Off,1.0%,,,,,,,,
+Mamoswine,73,held_item,1,Focus Sash,80.9%,,,,,,,,
+Mamoswine,73,held_item,2,Weakness Policy,13.6%,,,,,,,,
+Mamoswine,73,held_item,3,Assault Vest,2.5%,,,,,,,,
+Mamoswine,73,held_item,4,Life Orb,2.0%,,,,,,,,
+Mamoswine,73,held_item,5,Chesto Berry,0.5%,,,,,,,,
+Mamoswine,73,held_item,6,Choice Band,0.5%,,,,,,,,
+Mamoswine,73,teammate,1,Heatran,,,,,,,,,
+Mamoswine,73,teammate,2,Regieleki,,,,,,,,,
+Mamoswine,73,teammate,3,Primarina,,,,,,,,,
+Mamoswine,73,teammate,4,Salamence,,,,,,,,,
+Mamoswine,73,teammate,5,Mimikyu,,,,,,,,,
+Mamoswine,73,teammate,6,Charizard,,,,,,,,,
+Mamoswine,73,teammate,7,Staraptor,,,,,,,,,
+Mamoswine,73,teammate,8,Ninetales-Alola,,,,,,,,,
+Mamoswine,73,teammate,9,Latios,,,,,,,,,
+Mamoswine,73,teammate,10,Delphox,,,,,,,,,
+Mamoswine,73,stat_alignment,1,Adamant,95.5%,Attack,Sp. Atk,,,,,,
+Mamoswine,73,stat_alignment,2,Jolly,4.0%,Speed,Sp. Atk,,,,,,
+Mamoswine,73,stat_alignment,3,Impish,0.5%,Defense,Sp. Atk,,,,,,
+Mamoswine,73,stat_points,1,,51.3%,,,2,32,0,0,0,32
+Mamoswine,73,stat_points,2,,23.1%,,,0,32,2,0,0,32
+Mamoswine,73,stat_points,3,,13.6%,,,32,32,0,0,0,2
+Mamoswine,73,stat_points,4,,6.0%,,,0,32,1,0,1,32
+Mamoswine,73,stat_points,5,,2.0%,,,0,32,0,0,2,32
+Mamoswine,73,stat_points,6,,1.0%,,,0,32,0,0,0,32
+Mamoswine,73,stat_points,7,,0.5%,,,0,32,2,0,15,17
+Mamoswine,73,stat_points,8,,0.5%,,,1,32,0,0,0,32
+Mamoswine,73,stat_points,9,,0.5%,,,2,32,0,0,32,0
+Mamoswine,73,stat_points,10,,0.5%,,,4,32,0,0,1,29
+Mamoswine,73,ability,1,Oblivious,53.3%,,,,,,,,
+Mamoswine,73,ability,2,Thick Fat,43.7%,,,,,,,,
+Mamoswine,73,ability,3,Snow Cloak,3.0%,,,,,,,,

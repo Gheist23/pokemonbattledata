@@ -1,28 +1,35 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cryogonal,117,move,1,Sheer Cold,100.0%,,,,,,,,
-Cryogonal,117,move,2,Freeze-Dry,100.0%,,,,,,,,
-Cryogonal,117,move,3,Flash Cannon,65.5%,,,,,,,,
-Cryogonal,117,move,4,Water Pulse,44.8%,,,,,,,,
-Cryogonal,117,move,5,Recover,34.5%,,,,,,,,
-Cryogonal,117,move,6,Substitute,34.5%,,,,,,,,
-Cryogonal,117,move,7,Chilling Water,20.7%,,,,,,,,
-Cryogonal,117,held_item,1,Assault Vest,44.8%,,,,,,,,
-Cryogonal,117,held_item,2,Bright Powder,34.5%,,,,,,,,
-Cryogonal,117,held_item,3,Focus Sash,20.7%,,,,,,,,
-Cryogonal,117,teammate,1,Charizard,,,,,,,,,
-Cryogonal,117,teammate,2,Lucario,,,,,,,,,
-Cryogonal,117,teammate,3,Abomasnow,,,,,,,,,
-Cryogonal,117,teammate,4,Avalugg,,,,,,,,,
-Cryogonal,117,teammate,5,Kingambit,,,,,,,,,
-Cryogonal,117,teammate,6,Absol,,,,,,,,,
-Cryogonal,117,teammate,7,Cobalion,,,,,,,,,
-Cryogonal,117,teammate,8,Ariados,,,,,,,,,
-Cryogonal,117,teammate,9,Zangoose,,,,,,,,,
-Cryogonal,117,teammate,10,Garchomp,,,,,,,,,
-Cryogonal,117,stat_alignment,1,Timid,55.2%,Speed,Attack,,,,,,
-Cryogonal,117,stat_alignment,2,Calm,44.8%,Sp. Def,Attack,,,,,,
-Cryogonal,117,stat_points,1,,44.8%,,,32,0,0,0,32,2
-Cryogonal,117,stat_points,2,,20.7%,,,2,0,0,32,0,32
-Cryogonal,117,stat_points,3,,20.7%,,,32,0,0,0,2,32
-Cryogonal,117,stat_points,4,,13.8%,,,22,0,0,2,12,30
-Cryogonal,117,ability,1,Levitate,100.0%,,,,,,,,
+Cryogonal,131,move,1,Sheer Cold,100.0%,,,,,,,,
+Cryogonal,131,move,2,Freeze-Dry,100.0%,,,,,,,,
+Cryogonal,131,move,3,Recover,50.0%,,,,,,,,
+Cryogonal,131,move,4,Flash Cannon,45.2%,,,,,,,,
+Cryogonal,131,move,5,Substitute,40.5%,,,,,,,,
+Cryogonal,131,move,6,Water Pulse,31.0%,,,,,,,,
+Cryogonal,131,move,7,Haze,14.3%,,,,,,,,
+Cryogonal,131,move,8,Chilling Water,14.3%,,,,,,,,
+Cryogonal,131,move,9,Acid Armor,4.8%,,,,,,,,
+Cryogonal,131,held_item,1,Assault Vest,31.0%,,,,,,,,
+Cryogonal,131,held_item,2,Leftovers,26.2%,,,,,,,,
+Cryogonal,131,held_item,3,Bright Powder,23.8%,,,,,,,,
+Cryogonal,131,held_item,4,Focus Sash,14.3%,,,,,,,,
+Cryogonal,131,held_item,5,Sitrus Berry,4.8%,,,,,,,,
+Cryogonal,131,teammate,1,Charizard,,,,,,,,,
+Cryogonal,131,teammate,2,Primarina,,,,,,,,,
+Cryogonal,131,teammate,3,Lucario,,,,,,,,,
+Cryogonal,131,teammate,4,Abomasnow,,,,,,,,,
+Cryogonal,131,teammate,5,Avalugg,,,,,,,,,
+Cryogonal,131,teammate,6,Kingambit,,,,,,,,,
+Cryogonal,131,teammate,7,Absol,,,,,,,,,
+Cryogonal,131,teammate,8,Zangoose,,,,,,,,,
+Cryogonal,131,teammate,9,Cobalion,,,,,,,,,
+Cryogonal,131,teammate,10,Dragonite,,,,,,,,,
+Cryogonal,131,stat_alignment,1,Timid,54.8%,Speed,Attack,,,,,,
+Cryogonal,131,stat_alignment,2,Calm,45.2%,Sp. Def,Attack,,,,,,
+Cryogonal,131,stat_points,1,,31.0%,,,32,0,0,0,32,2
+Cryogonal,131,stat_points,2,,14.3%,,,2,0,0,32,0,32
+Cryogonal,131,stat_points,3,,14.3%,,,32,0,0,0,2,32
+Cryogonal,131,stat_points,4,,14.3%,,,32,0,2,0,32,0
+Cryogonal,131,stat_points,5,,11.9%,,,32,0,0,0,4,30
+Cryogonal,131,stat_points,6,,9.5%,,,22,0,0,2,12,30
+Cryogonal,131,stat_points,7,,4.8%,,,22,0,12,0,0,32
+Cryogonal,131,ability,1,Levitate,100.0%,,,,,,,,

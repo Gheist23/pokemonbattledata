@@ -1,34 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Regigigas,100,move,1,Protect,100.0%,,,,,,,,
-Regigigas,100,move,2,Crush Grip,71.4%,,,,,,,,
-Regigigas,100,move,3,Knock Off,57.1%,,,,,,,,
-Regigigas,100,move,4,Heat Crash,42.9%,,,,,,,,
-Regigigas,100,move,5,Double-Edge,28.6%,,,,,,,,
-Regigigas,100,move,6,Drain Punch,28.6%,,,,,,,,
-Regigigas,100,move,7,High Horsepower,28.6%,,,,,,,,
-Regigigas,100,move,8,Rock Slide,14.3%,,,,,,,,
-Regigigas,100,move,9,Wide Guard,14.3%,,,,,,,,
-Regigigas,100,move,10,Thunder Wave,14.3%,,,,,,,,
-Regigigas,100,held_item,1,Life Orb,57.1%,,,,,,,,
-Regigigas,100,held_item,2,Sitrus Berry,14.3%,,,,,,,,
-Regigigas,100,held_item,3,White Herb,14.3%,,,,,,,,
-Regigigas,100,held_item,4,Leftovers,14.3%,,,,,,,,
-Regigigas,100,teammate,1,Heatran,,,,,,,,,
-Regigigas,100,teammate,2,Grafaiai,,,,,,,,,
-Regigigas,100,teammate,3,Greninja-Bond,,,,,,,,,
-Regigigas,100,teammate,4,Dondozo,,,,,,,,,
-Regigigas,100,teammate,5,Tatsugiri,,,,,,,,,
-Regigigas,100,teammate,6,Starmie,,,,,,,,,
-Regigigas,100,teammate,7,Indeedee-F,,,,,,,,,
-Regigigas,100,teammate,8,Sneasler,,,,,,,,,
-Regigigas,100,teammate,9,Raichu,,,,,,,,,
-Regigigas,100,teammate,10,Regirock,,,,,,,,,
-Regigigas,100,stat_alignment,1,Jolly,71.4%,Speed,Sp. Atk,,,,,,
-Regigigas,100,stat_alignment,2,Adamant,14.3%,Attack,Sp. Atk,,,,,,
-Regigigas,100,stat_alignment,3,Impish,14.3%,Defense,Sp. Atk,,,,,,
-Regigigas,100,stat_points,1,,42.9%,,,4,30,0,0,0,32
-Regigigas,100,stat_points,2,,14.3%,,,2,32,0,0,0,32
-Regigigas,100,stat_points,3,,14.3%,,,14,20,0,0,0,32
-Regigigas,100,stat_points,4,,14.3%,,,31,0,20,0,15,0
-Regigigas,100,stat_points,5,,14.3%,,,32,32,0,0,0,2
-Regigigas,100,ability,1,Slow Start,100.0%,,,,,,,,
+Regigigas,51,move,1,Protect,74.2%,,,,,,,,
+Regigigas,51,move,2,Crush Grip,66.7%,,,,,,,,
+Regigigas,51,move,3,Rock Slide,43.9%,,,,,,,,
+Regigigas,51,move,4,Heat Crash,37.1%,,,,,,,,
+Regigigas,51,move,5,Knock Off,33.3%,,,,,,,,
+Regigigas,51,move,6,Wide Guard,31.8%,,,,,,,,
+Regigigas,51,move,7,Earthquake,25.0%,,,,,,,,
+Regigigas,51,move,8,Drain Punch,22.0%,,,,,,,,
+Regigigas,51,move,9,Darkest Lariat,13.6%,,,,,,,,
+Regigigas,51,move,10,High Horsepower,9.8%,,,,,,,,
+Regigigas,51,held_item,1,Leftovers,37.9%,,,,,,,,
+Regigigas,51,held_item,2,Life Orb,34.1%,,,,,,,,
+Regigigas,51,held_item,3,White Herb,9.8%,,,,,,,,
+Regigigas,51,held_item,4,Sitrus Berry,6.1%,,,,,,,,
+Regigigas,51,held_item,5,Expert Belt,3.8%,,,,,,,,
+Regigigas,51,held_item,6,Chople Berry,2.3%,,,,,,,,
+Regigigas,51,held_item,7,Grassy Seed,2.3%,,,,,,,,
+Regigigas,51,held_item,8,Silk Scarf,1.5%,,,,,,,,
+Regigigas,51,held_item,9,Assault Vest,1.5%,,,,,,,,
+Regigigas,51,held_item,10,Adrenaline Orb,0.8%,,,,,,,,
+Regigigas,51,teammate,1,Regidrago,,,,,,,,,
+Regigigas,51,teammate,2,Whimsicott,,,,,,,,,
+Regigigas,51,teammate,3,Rillaboom,,,,,,,,,
+Regigigas,51,teammate,4,Sinistcha,,,,,,,,,
+Regigigas,51,teammate,5,Regieleki,,,,,,,,,
+Regigigas,51,teammate,6,Registeel,,,,,,,,,
+Regigigas,51,teammate,7,Charizard,,,,,,,,,
+Regigigas,51,teammate,8,Metagross,,,,,,,,,
+Regigigas,51,teammate,9,Regirock,,,,,,,,,
+Regigigas,51,teammate,10,Regice,,,,,,,,,
+Regigigas,51,stat_alignment,1,Adamant,48.5%,Attack,Sp. Atk,,,,,,
+Regigigas,51,stat_alignment,2,Jolly,38.6%,Speed,Sp. Atk,,,,,,
+Regigigas,51,stat_alignment,3,Impish,12.9%,Defense,Sp. Atk,,,,,,
+Regigigas,51,stat_points,1,,18.2%,,,1,32,0,0,1,32
+Regigigas,51,stat_points,2,,13.6%,,,31,0,20,0,15,0
+Regigigas,51,stat_points,3,,12.1%,,,32,32,0,0,0,2
+Regigigas,51,stat_points,4,,9.1%,,,2,30,1,0,1,32
+Regigigas,51,stat_points,5,,9.1%,,,2,32,0,0,0,32
+Regigigas,51,stat_points,6,,8.3%,,,4,30,0,0,0,32
+Regigigas,51,stat_points,7,,5.3%,,,32,32,2,0,0,0
+Regigigas,51,stat_points,8,,3.8%,,,32,20,4,0,10,0
+Regigigas,51,stat_points,9,,3.0%,,,32,0,18,0,16,0
+Regigigas,51,stat_points,10,,3.0%,,,32,2,0,0,0,32
+Regigigas,51,ability,1,Slow Start,100.0%,,,,,,,,

@@ -1,20 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hippowdon,90,move,1,Protect,100.0%,,,,,,,,
-Hippowdon,90,move,2,Yawn,100.0%,,,,,,,,
-Hippowdon,90,move,3,Stone Edge,100.0%,,,,,,,,
-Hippowdon,90,move,4,High Horsepower,100.0%,,,,,,,,
-Hippowdon,90,held_item,1,Leftovers,66.7%,,,,,,,,
-Hippowdon,90,held_item,2,Sitrus Berry,33.3%,,,,,,,,
-Hippowdon,90,teammate,1,Rillaboom,,,,,,,,,
-Hippowdon,90,teammate,2,Gengar,,,,,,,,,
-Hippowdon,90,teammate,3,Incineroar,,,,,,,,,
-Hippowdon,90,teammate,4,Primarina,,,,,,,,,
-Hippowdon,90,teammate,5,Heatran,,,,,,,,,
-Hippowdon,90,teammate,6,Flamigo,,,,,,,,,
-Hippowdon,90,teammate,7,Dragapult,,,,,,,,,
-Hippowdon,90,teammate,8,Regidrago,,,,,,,,,
-Hippowdon,90,teammate,9,Sinistcha,,,,,,,,,
-Hippowdon,90,stat_alignment,1,Careful,100.0%,Sp. Def,Sp. Atk,,,,,,
-Hippowdon,90,stat_points,1,,66.7%,,,30,0,5,0,31,0
-Hippowdon,90,stat_points,2,,33.3%,,,32,0,2,0,32,0
-Hippowdon,90,ability,1,Sand Stream,100.0%,,,,,,,,
+Hippowdon,115,move,1,Protect,100.0%,,,,,,,,
+Hippowdon,115,move,2,Yawn,100.0%,,,,,,,,
+Hippowdon,115,move,3,Stone Edge,100.0%,,,,,,,,
+Hippowdon,115,move,4,High Horsepower,100.0%,,,,,,,,
+Hippowdon,115,held_item,1,Leftovers,81.3%,,,,,,,,
+Hippowdon,115,held_item,2,Sitrus Berry,18.8%,,,,,,,,
+Hippowdon,115,teammate,1,Rillaboom,,,,,,,,,
+Hippowdon,115,teammate,2,Gengar,,,,,,,,,
+Hippowdon,115,teammate,3,Incineroar,,,,,,,,,
+Hippowdon,115,teammate,4,Primarina,,,,,,,,,
+Hippowdon,115,teammate,5,Heatran,,,,,,,,,
+Hippowdon,115,teammate,6,Sneasler,,,,,,,,,
+Hippowdon,115,teammate,7,Flamigo,,,,,,,,,
+Hippowdon,115,teammate,8,Dragapult,,,,,,,,,
+Hippowdon,115,teammate,9,Regidrago,,,,,,,,,
+Hippowdon,115,teammate,10,Sinistcha,,,,,,,,,
+Hippowdon,115,stat_alignment,1,Careful,93.8%,Sp. Def,Sp. Atk,,,,,,
+Hippowdon,115,stat_alignment,2,Impish,6.3%,Defense,Sp. Atk,,,,,,
+Hippowdon,115,stat_points,1,,62.5%,,,30,0,5,0,31,0
+Hippowdon,115,stat_points,2,,25.0%,,,32,0,2,0,32,0
+Hippowdon,115,stat_points,3,,6.3%,,,26,6,2,0,32,0
+Hippowdon,115,stat_points,4,,6.3%,,,32,0,6,0,28,0
+Hippowdon,115,ability,1,Sand Stream,100.0%,,,,,,,,

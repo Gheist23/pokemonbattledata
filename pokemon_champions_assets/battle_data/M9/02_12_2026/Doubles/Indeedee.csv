@@ -1,31 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Indeedee,42,move,1,Expanding Force,100.0%,,,,,,,,
-Indeedee,42,move,2,Mystical Fire,67.2%,,,,,,,,
-Indeedee,42,move,3,Trick,63.8%,,,,,,,,
-Indeedee,42,move,4,Imprison,32.8%,,,,,,,,
-Indeedee,42,move,5,Trick Room,29.3%,,,,,,,,
-Indeedee,42,move,6,Protect,24.1%,,,,,,,,
-Indeedee,42,move,7,Helping Hand,22.4%,,,,,,,,
-Indeedee,42,move,8,Dazzling Gleam,22.4%,,,,,,,,
-Indeedee,42,move,9,Hyper Voice,15.5%,,,,,,,,
-Indeedee,42,move,10,After You,13.8%,,,,,,,,
-Indeedee,42,held_item,1,Choice Scarf,67.2%,,,,,,,,
-Indeedee,42,held_item,2,Focus Sash,22.4%,,,,,,,,
-Indeedee,42,held_item,3,Choice Specs,10.3%,,,,,,,,
-Indeedee,42,teammate,1,Whimsicott,,,,,,,,,
-Indeedee,42,teammate,2,Staraptor,,,,,,,,,
-Indeedee,42,teammate,3,Sneasler,,,,,,,,,
-Indeedee,42,teammate,4,Regieleki,,,,,,,,,
-Indeedee,42,teammate,5,Terrakion,,,,,,,,,
-Indeedee,42,teammate,6,Regidrago,,,,,,,,,
-Indeedee,42,teammate,7,Gardevoir,,,,,,,,,
-Indeedee,42,teammate,8,Metagross,,,,,,,,,
-Indeedee,42,teammate,9,Dragapult,,,,,,,,,
-Indeedee,42,teammate,10,Tatsugiri,,,,,,,,,
-Indeedee,42,stat_alignment,1,Modest,51.7%,Sp. Atk,Attack,,,,,,
-Indeedee,42,stat_alignment,2,Timid,48.3%,Speed,Attack,,,,,,
-Indeedee,42,stat_points,1,,50.0%,,,2,0,0,32,0,32
-Indeedee,42,stat_points,2,,19.0%,,,0,0,2,32,0,32
-Indeedee,42,stat_points,3,,19.0%,,,4,0,1,32,0,29
-Indeedee,42,stat_points,4,,12.1%,,,0,0,0,32,2,32
-Indeedee,42,ability,1,Psychic Surge,100.0%,,,,,,,,
+Indeedee,40,move,1,Expanding Force,100.0%,,,,,,,,
+Indeedee,40,move,2,Imprison,47.3%,,,,,,,,
+Indeedee,40,move,3,Trick Room,46.9%,,,,,,,,
+Indeedee,40,move,4,Mystical Fire,46.9%,,,,,,,,
+Indeedee,40,move,5,Trick,42.4%,,,,,,,,
+Indeedee,40,move,6,Protect,37.9%,,,,,,,,
+Indeedee,40,move,7,Hyper Voice,28.1%,,,,,,,,
+Indeedee,40,move,8,Dazzling Gleam,22.3%,,,,,,,,
+Indeedee,40,move,9,Helping Hand,9.4%,,,,,,,,
+Indeedee,40,move,10,After You,6.7%,,,,,,,,
+Indeedee,40,held_item,1,Choice Scarf,47.3%,,,,,,,,
+Indeedee,40,held_item,2,Focus Sash,31.3%,,,,,,,,
+Indeedee,40,held_item,3,Choice Specs,12.1%,,,,,,,,
+Indeedee,40,held_item,4,Twisted Spoon,6.3%,,,,,,,,
+Indeedee,40,held_item,5,Psychic Seed,1.3%,,,,,,,,
+Indeedee,40,held_item,6,Rocky Helmet,0.9%,,,,,,,,
+Indeedee,40,held_item,7,Eject Button,0.9%,,,,,,,,
+Indeedee,40,teammate,1,Whimsicott,,,,,,,,,
+Indeedee,40,teammate,2,Sneasler,,,,,,,,,
+Indeedee,40,teammate,3,Regidrago,,,,,,,,,
+Indeedee,40,teammate,4,Charizard,,,,,,,,,
+Indeedee,40,teammate,5,Dondozo,,,,,,,,,
+Indeedee,40,teammate,6,Garchomp,,,,,,,,,
+Indeedee,40,teammate,7,Staraptor,,,,,,,,,
+Indeedee,40,teammate,8,Terrakion,,,,,,,,,
+Indeedee,40,teammate,9,Tatsugiri,,,,,,,,,
+Indeedee,40,teammate,10,Glimmora,,,,,,,,,
+Indeedee,40,stat_alignment,1,Timid,58.5%,Speed,Attack,,,,,,
+Indeedee,40,stat_alignment,2,Modest,40.2%,Sp. Atk,Attack,,,,,,
+Indeedee,40,stat_alignment,3,Sassy,1.3%,Sp. Def,Speed,,,,,,
+Indeedee,40,stat_points,1,,64.7%,,,2,0,0,32,0,32
+Indeedee,40,stat_points,2,,17.0%,,,0,0,2,32,0,32
+Indeedee,40,stat_points,3,,8.9%,,,0,0,0,32,2,32
+Indeedee,40,stat_points,4,,4.9%,,,4,0,1,32,0,29
+Indeedee,40,stat_points,5,,1.3%,,,16,0,32,0,0,18
+Indeedee,40,stat_points,6,,1.3%,,,30,0,31,0,5,0
+Indeedee,40,stat_points,7,,0.9%,,,0,0,1,32,1,32
+Indeedee,40,stat_points,8,,0.9%,,,32,0,0,32,0,2
+Indeedee,40,ability,1,Psychic Surge,100.0%,,,,,,,,

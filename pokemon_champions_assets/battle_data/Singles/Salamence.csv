@@ -1,47 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Salamence,7,move,1,Earthquake,80.8%,,,,,,,,
-Salamence,7,move,2,Double-Edge,70.7%,,,,,,,,
-Salamence,7,move,3,Dragon Dance,68.9%,,,,,,,,
-Salamence,7,move,4,Roost,47.0%,,,,,,,,
-Salamence,7,move,5,Draco Meteor,27.9%,,,,,,,,
-Salamence,7,move,6,Fire Blast,22.1%,,,,,,,,
-Salamence,7,move,7,Flamethrower,16.0%,,,,,,,,
-Salamence,7,move,8,Substitute,15.7%,,,,,,,,
-Salamence,7,move,9,Thrash,14.5%,,,,,,,,
-Salamence,7,move,10,Hyper Voice,7.6%,,,,,,,,
-Salamence,7,held_item,1,Salamencite,94.3%,,,,,,,,
-Salamence,7,held_item,2,Choice Specs,4.0%,,,,,,,,
-Salamence,7,held_item,3,Choice Scarf,1.4%,,,,,,,,
-Salamence,7,held_item,4,Life Orb,0.4%,,,,,,,,
+Salamence,7,move,1,Earthquake,76.7%,,,,,,,,
+Salamence,7,move,2,Double-Edge,72.7%,,,,,,,,
+Salamence,7,move,3,Dragon Dance,64.9%,,,,,,,,
+Salamence,7,move,4,Roost,48.4%,,,,,,,,
+Salamence,7,move,5,Draco Meteor,32.0%,,,,,,,,
+Salamence,7,move,6,Fire Blast,23.6%,,,,,,,,
+Salamence,7,move,7,Flamethrower,22.0%,,,,,,,,
+Salamence,7,move,8,Substitute,12.9%,,,,,,,,
+Salamence,7,move,9,Thrash,11.4%,,,,,,,,
+Salamence,7,move,10,Hyper Voice,8.0%,,,,,,,,
+Salamence,7,held_item,1,Salamencite,94.4%,,,,,,,,
+Salamence,7,held_item,2,Choice Specs,2.9%,,,,,,,,
+Salamence,7,held_item,3,Choice Scarf,1.5%,,,,,,,,
+Salamence,7,held_item,4,Life Orb,0.9%,,,,,,,,
+Salamence,7,held_item,5,Lum Berry,0.3%,,,,,,,,
 Salamence,7,teammate,1,Primarina,,,,,,,,,
 Salamence,7,teammate,2,Heatran,,,,,,,,,
-Salamence,7,teammate,3,Garchomp,,,,,,,,,
-Salamence,7,teammate,4,Hippowdon,,,,,,,,,
-Salamence,7,teammate,5,Golisopod,,,,,,,,,
+Salamence,7,teammate,3,Golisopod,,,,,,,,,
+Salamence,7,teammate,4,Garchomp,,,,,,,,,
+Salamence,7,teammate,5,Hippowdon,,,,,,,,,
 Salamence,7,teammate,6,Rillaboom,,,,,,,,,
 Salamence,7,teammate,7,Gholdengo,,,,,,,,,
 Salamence,7,teammate,8,Latios,,,,,,,,,
 Salamence,7,teammate,9,Meowscarada,,,,,,,,,
 Salamence,7,teammate,10,Lucario,,,,,,,,,
-Salamence,7,stat_alignment,1,Adamant,47.6%,Attack,Sp. Atk,,,,,,
-Salamence,7,stat_alignment,2,Jolly,16.2%,Speed,Sp. Atk,,,,,,
-Salamence,7,stat_alignment,3,Naive,16.2%,Speed,Sp. Def,,,,,,
-Salamence,7,stat_alignment,4,Modest,9.3%,Sp. Atk,Attack,,,,,,
-Salamence,7,stat_alignment,5,Naughty,7.3%,Attack,Sp. Def,,,,,,
-Salamence,7,stat_alignment,6,Timid,1.9%,Speed,Attack,,,,,,
-Salamence,7,stat_alignment,7,Bold,1.1%,Defense,Attack,,,,,,
-Salamence,7,stat_alignment,8,Calm,0.2%,Sp. Def,Attack,,,,,,
-Salamence,7,stat_alignment,9,Hasty,0.1%,Speed,Defense,,,,,,
-Salamence,7,stat_alignment,10,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Salamence,7,stat_points,1,,21.2%,,,1,32,1,0,0,32
-Salamence,7,stat_points,2,,5.6%,,,2,32,0,0,0,32
-Salamence,7,stat_points,3,,5.3%,,,25,9,0,0,0,32
-Salamence,7,stat_points,4,,3.2%,,,1,32,0,0,0,32
-Salamence,7,stat_points,5,,3.0%,,,21,15,0,0,0,30
-Salamence,7,stat_points,6,,2.6%,,,1,0,0,32,1,32
-Salamence,7,stat_points,7,,2.6%,,,1,32,0,0,1,32
-Salamence,7,stat_points,8,,2.6%,,,29,5,0,0,0,32
-Salamence,7,stat_points,9,,2.5%,,,25,25,1,0,0,15
-Salamence,7,stat_points,10,,2.2%,,,2,26,0,6,0,32
-Salamence,7,ability,1,Intimidate,98.1%,,,,,,,,
-Salamence,7,ability,2,Moxie,1.9%,,,,,,,,
+Salamence,7,stat_alignment,1,Adamant,40.0%,Attack,Sp. Atk,,,,,,
+Salamence,7,stat_alignment,2,Naive,23.8%,Speed,Sp. Def,,,,,,
+Salamence,7,stat_alignment,3,Jolly,17.2%,Speed,Sp. Atk,,,,,,
+Salamence,7,stat_alignment,4,Modest,9.0%,Sp. Atk,Attack,,,,,,
+Salamence,7,stat_alignment,5,Naughty,5.7%,Attack,Sp. Def,,,,,,
+Salamence,7,stat_alignment,6,Timid,2.2%,Speed,Attack,,,,,,
+Salamence,7,stat_alignment,7,Rash,0.6%,Sp. Atk,Sp. Def,,,,,,
+Salamence,7,stat_alignment,8,Bold,0.5%,Defense,Attack,,,,,,
+Salamence,7,stat_alignment,9,Serious,0.3%,,,,,,,,
+Salamence,7,stat_alignment,10,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
+Salamence,7,stat_points,1,,16.8%,,,1,32,1,0,0,32
+Salamence,7,stat_points,2,,5.5%,,,25,9,0,0,0,32
+Salamence,7,stat_points,3,,4.5%,,,1,19,0,14,0,32
+Salamence,7,stat_points,4,,4.3%,,,1,32,0,0,1,32
+Salamence,7,stat_points,5,,3.9%,,,2,32,0,0,0,32
+Salamence,7,stat_points,6,,2.7%,,,0,32,0,0,2,32
+Salamence,7,stat_points,7,,2.5%,,,21,15,0,0,0,30
+Salamence,7,stat_points,8,,2.4%,,,2,26,0,6,0,32
+Salamence,7,stat_points,9,,2.0%,,,31,0,0,32,0,3
+Salamence,7,stat_points,10,,1.9%,,,1,20,0,13,0,32
+Salamence,7,ability,1,Intimidate,99.1%,,,,,,,,
+Salamence,7,ability,2,Moxie,0.9%,,,,,,,,

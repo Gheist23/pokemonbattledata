@@ -1,44 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grimmsnarl,67,move,1,Light Screen,80.4%,,,,,,,,
-Grimmsnarl,67,move,2,Reflect,80.4%,,,,,,,,
-Grimmsnarl,67,move,3,Spirit Break,80.4%,,,,,,,,
-Grimmsnarl,67,move,4,Parting Shot,54.5%,,,,,,,,
-Grimmsnarl,67,move,5,Foul Play,41.1%,,,,,,,,
-Grimmsnarl,67,move,6,Taunt,25.9%,,,,,,,,
-Grimmsnarl,67,move,7,Sucker Punch,11.6%,,,,,,,,
-Grimmsnarl,67,move,8,Bulk Up,10.7%,,,,,,,,
-Grimmsnarl,67,move,9,Fake Out,9.8%,,,,,,,,
-Grimmsnarl,67,move,10,Throat Chop,2.7%,,,,,,,,
-Grimmsnarl,67,held_item,1,Light Clay,80.4%,,,,,,,,
-Grimmsnarl,67,held_item,2,Leftovers,16.1%,,,,,,,,
-Grimmsnarl,67,held_item,3,Expert Belt,1.8%,,,,,,,,
-Grimmsnarl,67,held_item,4,Black Glasses,0.9%,,,,,,,,
-Grimmsnarl,67,held_item,5,Life Orb,0.9%,,,,,,,,
-Grimmsnarl,67,teammate,1,Gholdengo,,,,,,,,,
-Grimmsnarl,67,teammate,2,Gyarados,,,,,,,,,
-Grimmsnarl,67,teammate,3,Garchomp,,,,,,,,,
-Grimmsnarl,67,teammate,4,Archaludon,,,,,,,,,
-Grimmsnarl,67,teammate,5,Salamence,,,,,,,,,
-Grimmsnarl,67,teammate,6,Primarina,,,,,,,,,
-Grimmsnarl,67,teammate,7,Basculegion,,,,,,,,,
-Grimmsnarl,67,teammate,8,Swampert,,,,,,,,,
-Grimmsnarl,67,teammate,9,Dragalge,,,,,,,,,
-Grimmsnarl,67,teammate,10,Charizard,,,,,,,,,
-Grimmsnarl,67,stat_alignment,1,Impish,63.4%,Defense,Sp. Atk,,,,,,
-Grimmsnarl,67,stat_alignment,2,Adamant,18.8%,Attack,Sp. Atk,,,,,,
-Grimmsnarl,67,stat_alignment,3,Careful,8.0%,Sp. Def,Sp. Atk,,,,,,
-Grimmsnarl,67,stat_alignment,4,Bold,6.3%,Defense,Attack,,,,,,
-Grimmsnarl,67,stat_alignment,5,Jolly,1.8%,Speed,Sp. Atk,,,,,,
-Grimmsnarl,67,stat_alignment,6,Calm,0.9%,Sp. Def,Attack,,,,,,
-Grimmsnarl,67,stat_alignment,7,Sassy,0.9%,Sp. Def,Speed,,,,,,
-Grimmsnarl,67,stat_points,1,,17.0%,,,32,0,32,0,2,0
-Grimmsnarl,67,stat_points,2,,14.3%,,,18,20,15,0,0,13
-Grimmsnarl,67,stat_points,3,,9.8%,,,32,32,2,0,0,0
-Grimmsnarl,67,stat_points,4,,8.9%,,,23,0,29,0,14,0
-Grimmsnarl,67,stat_points,5,,7.1%,,,31,0,22,0,9,4
-Grimmsnarl,67,stat_points,6,,6.3%,,,31,0,28,0,7,0
-Grimmsnarl,67,stat_points,7,,3.6%,,,30,0,16,0,16,4
-Grimmsnarl,67,stat_points,8,,3.6%,,,31,0,23,0,12,0
-Grimmsnarl,67,stat_points,9,,3.6%,,,31,32,3,0,0,0
-Grimmsnarl,67,stat_points,10,,3.6%,,,32,0,25,0,9,0
-Grimmsnarl,67,ability,1,Prankster,100.0%,,,,,,,,
+Grimmsnarl,64,move,1,Spirit Break,76.8%,,,,,,,,
+Grimmsnarl,64,move,2,Light Screen,74.6%,,,,,,,,
+Grimmsnarl,64,move,3,Reflect,74.6%,,,,,,,,
+Grimmsnarl,64,move,4,Parting Shot,59.5%,,,,,,,,
+Grimmsnarl,64,move,5,Foul Play,51.4%,,,,,,,,
+Grimmsnarl,64,move,6,Taunt,17.6%,,,,,,,,
+Grimmsnarl,64,move,7,Fake Out,15.5%,,,,,,,,
+Grimmsnarl,64,move,8,Sucker Punch,15.1%,,,,,,,,
+Grimmsnarl,64,move,9,Bulk Up,6.0%,,,,,,,,
+Grimmsnarl,64,move,10,Stomping Tantrum,4.6%,,,,,,,,
+Grimmsnarl,64,held_item,1,Light Clay,74.3%,,,,,,,,
+Grimmsnarl,64,held_item,2,Leftovers,15.1%,,,,,,,,
+Grimmsnarl,64,held_item,3,Black Glasses,4.6%,,,,,,,,
+Grimmsnarl,64,held_item,4,Choice Band,2.5%,,,,,,,,
+Grimmsnarl,64,held_item,5,Rocky Helmet,1.1%,,,,,,,,
+Grimmsnarl,64,held_item,6,Sitrus Berry,0.7%,,,,,,,,
+Grimmsnarl,64,held_item,7,Expert Belt,0.7%,,,,,,,,
+Grimmsnarl,64,held_item,8,Life Orb,0.4%,,,,,,,,
+Grimmsnarl,64,held_item,9,Air Balloon,0.4%,,,,,,,,
+Grimmsnarl,64,held_item,10,Eject Button,0.4%,,,,,,,,
+Grimmsnarl,64,teammate,1,Primarina,,,,,,,,,
+Grimmsnarl,64,teammate,2,Garchomp,,,,,,,,,
+Grimmsnarl,64,teammate,3,Golisopod,,,,,,,,,
+Grimmsnarl,64,teammate,4,Archaludon,,,,,,,,,
+Grimmsnarl,64,teammate,5,Gliscor,,,,,,,,,
+Grimmsnarl,64,teammate,6,Gholdengo,,,,,,,,,
+Grimmsnarl,64,teammate,7,Swampert,,,,,,,,,
+Grimmsnarl,64,teammate,8,Rillaboom,,,,,,,,,
+Grimmsnarl,64,teammate,9,Dragalge,,,,,,,,,
+Grimmsnarl,64,teammate,10,Corviknight,,,,,,,,,
+Grimmsnarl,64,stat_alignment,1,Impish,58.5%,Defense,Sp. Atk,,,,,,
+Grimmsnarl,64,stat_alignment,2,Careful,17.3%,Sp. Def,Sp. Atk,,,,,,
+Grimmsnarl,64,stat_alignment,3,Adamant,16.5%,Attack,Sp. Atk,,,,,,
+Grimmsnarl,64,stat_alignment,4,Calm,2.8%,Sp. Def,Attack,,,,,,
+Grimmsnarl,64,stat_alignment,5,Bold,2.8%,Defense,Attack,,,,,,
+Grimmsnarl,64,stat_alignment,6,Relaxed,1.1%,Defense,Speed,,,,,,
+Grimmsnarl,64,stat_alignment,7,Jolly,0.7%,Speed,Sp. Atk,,,,,,
+Grimmsnarl,64,stat_alignment,8,Sassy,0.4%,Sp. Def,Speed,,,,,,
+Grimmsnarl,64,stat_points,1,,12.3%,,,32,0,32,0,2,0
+Grimmsnarl,64,stat_points,2,,6.0%,,,31,0,25,0,10,0
+Grimmsnarl,64,stat_points,3,,5.6%,,,18,20,15,0,0,13
+Grimmsnarl,64,stat_points,4,,5.3%,,,30,0,16,0,16,4
+Grimmsnarl,64,stat_points,5,,5.3%,,,32,32,2,0,0,0
+Grimmsnarl,64,stat_points,6,,4.9%,,,23,0,29,0,14,0
+Grimmsnarl,64,stat_points,7,,4.6%,,,32,0,16,0,18,0
+Grimmsnarl,64,stat_points,8,,4.6%,,,32,2,32,0,0,0
+Grimmsnarl,64,stat_points,9,,4.2%,,,31,0,30,0,5,0
+Grimmsnarl,64,stat_points,10,,4.2%,,,31,20,15,0,0,0
+Grimmsnarl,64,ability,1,Prankster,99.3%,,,,,,,,
+Grimmsnarl,64,ability,2,Frisk,0.7%,,,,,,,,

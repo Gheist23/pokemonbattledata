@@ -1,31 +1,35 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Basculegion-F,48,move,1,Shadow Ball,100.0%,,,,,,,,
-Basculegion-F,48,move,2,Ice Beam,100.0%,,,,,,,,
-Basculegion-F,48,move,3,Muddy Water,97.7%,,,,,,,,
-Basculegion-F,48,move,4,Protect,50.0%,,,,,,,,
-Basculegion-F,48,move,5,Icy Wind,29.5%,,,,,,,,
-Basculegion-F,48,move,6,Flip Turn,20.5%,,,,,,,,
-Basculegion-F,48,move,7,Aqua Jet,2.3%,,,,,,,,
-Basculegion-F,48,held_item,1,Choice Scarf,50.0%,,,,,,,,
-Basculegion-F,48,held_item,2,Focus Sash,45.5%,,,,,,,,
-Basculegion-F,48,held_item,3,Life Orb,4.5%,,,,,,,,
-Basculegion-F,48,teammate,1,Rillaboom,,,,,,,,,
-Basculegion-F,48,teammate,2,Pelipper,,,,,,,,,
-Basculegion-F,48,teammate,3,Archaludon,,,,,,,,,
-Basculegion-F,48,teammate,4,Raichu,,,,,,,,,
-Basculegion-F,48,teammate,5,Golisopod,,,,,,,,,
-Basculegion-F,48,teammate,6,Regieleki,,,,,,,,,
-Basculegion-F,48,teammate,7,Garchomp,,,,,,,,,
-Basculegion-F,48,teammate,8,Floette-Eternal,,,,,,,,,
-Basculegion-F,48,teammate,9,Incineroar,,,,,,,,,
-Basculegion-F,48,teammate,10,Sneasler,,,,,,,,,
-Basculegion-F,48,stat_alignment,1,Modest,95.5%,Sp. Atk,Attack,,,,,,
-Basculegion-F,48,stat_alignment,2,Timid,4.5%,Speed,Attack,,,,,,
-Basculegion-F,48,stat_points,1,,31.8%,,,2,0,0,32,0,32
-Basculegion-F,48,stat_points,2,,29.5%,,,0,0,3,31,0,32
-Basculegion-F,48,stat_points,3,,20.5%,,,0,0,1,32,1,32
-Basculegion-F,48,stat_points,4,,13.6%,,,0,0,2,32,0,32
-Basculegion-F,48,stat_points,5,,2.3%,,,0,0,16,32,2,16
-Basculegion-F,48,stat_points,6,,2.3%,,,1,0,0,32,1,32
-Basculegion-F,48,ability,1,Adaptability,54.5%,,,,,,,,
-Basculegion-F,48,ability,2,Swift Swim,45.5%,,,,,,,,
+Basculegion-F,60,move,1,Shadow Ball,100.0%,,,,,,,,
+Basculegion-F,60,move,2,Ice Beam,100.0%,,,,,,,,
+Basculegion-F,60,move,3,Muddy Water,98.9%,,,,,,,,
+Basculegion-F,60,move,4,Protect,69.2%,,,,,,,,
+Basculegion-F,60,move,5,Icy Wind,16.5%,,,,,,,,
+Basculegion-F,60,move,6,Flip Turn,14.3%,,,,,,,,
+Basculegion-F,60,move,7,Aqua Jet,1.1%,,,,,,,,
+Basculegion-F,60,held_item,1,Focus Sash,64.8%,,,,,,,,
+Basculegion-F,60,held_item,2,Choice Scarf,28.6%,,,,,,,,
+Basculegion-F,60,held_item,3,Life Orb,4.4%,,,,,,,,
+Basculegion-F,60,held_item,4,Choice Specs,2.2%,,,,,,,,
+Basculegion-F,60,teammate,1,Pelipper,,,,,,,,,
+Basculegion-F,60,teammate,2,Archaludon,,,,,,,,,
+Basculegion-F,60,teammate,3,Raichu,,,,,,,,,
+Basculegion-F,60,teammate,4,Golisopod,,,,,,,,,
+Basculegion-F,60,teammate,5,Sneasler,,,,,,,,,
+Basculegion-F,60,teammate,6,Rillaboom,,,,,,,,,
+Basculegion-F,60,teammate,7,Regieleki,,,,,,,,,
+Basculegion-F,60,teammate,8,Tsareena,,,,,,,,,
+Basculegion-F,60,teammate,9,Garchomp,,,,,,,,,
+Basculegion-F,60,teammate,10,Floette-Eternal,,,,,,,,,
+Basculegion-F,60,stat_alignment,1,Modest,96.7%,Sp. Atk,Attack,,,,,,
+Basculegion-F,60,stat_alignment,2,Timid,3.3%,Speed,Attack,,,,,,
+Basculegion-F,60,stat_points,1,,36.3%,,,2,0,0,32,0,32
+Basculegion-F,60,stat_points,2,,29.7%,,,0,0,1,32,1,32
+Basculegion-F,60,stat_points,3,,14.3%,,,0,0,2,32,0,32
+Basculegion-F,60,stat_points,4,,14.3%,,,0,0,3,31,0,32
+Basculegion-F,60,stat_points,5,,1.1%,,,0,0,0,32,20,14
+Basculegion-F,60,stat_points,6,,1.1%,,,0,0,16,30,6,14
+Basculegion-F,60,stat_points,7,,1.1%,,,0,0,16,32,2,16
+Basculegion-F,60,stat_points,8,,1.1%,,,1,0,0,32,1,32
+Basculegion-F,60,stat_points,9,,1.1%,,,4,0,2,32,0,28
+Basculegion-F,60,ability,1,Swift Swim,68.1%,,,,,,,,
+Basculegion-F,60,ability,2,Adaptability,31.9%,,,,,,,,

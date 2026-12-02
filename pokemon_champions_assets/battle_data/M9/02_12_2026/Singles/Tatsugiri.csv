@@ -1,39 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tatsugiri,70,move,1,Surf,72.1%,,,,,,,,
-Tatsugiri,70,move,2,Dragon Pulse,64.4%,,,,,,,,
-Tatsugiri,70,move,3,Draco Meteor,53.8%,,,,,,,,
-Tatsugiri,70,move,4,Baton Pass,51.0%,,,,,,,,
-Tatsugiri,70,move,5,Hydro Pump,31.7%,,,,,,,,
-Tatsugiri,70,move,6,Rapid Spin,27.9%,,,,,,,,
-Tatsugiri,70,move,7,Taunt,27.9%,,,,,,,,
-Tatsugiri,70,move,8,Icy Wind,22.1%,,,,,,,,
-Tatsugiri,70,move,9,Mirror Coat,19.2%,,,,,,,,
-Tatsugiri,70,move,10,Substitute,11.5%,,,,,,,,
-Tatsugiri,70,held_item,1,Tatsugirinite,99.0%,,,,,,,,
-Tatsugiri,70,held_item,2,Focus Sash,1.0%,,,,,,,,
-Tatsugiri,70,teammate,1,Garchomp,,,,,,,,,
-Tatsugiri,70,teammate,2,Primarina,,,,,,,,,
-Tatsugiri,70,teammate,3,Heatran,,,,,,,,,
-Tatsugiri,70,teammate,4,Rillaboom,,,,,,,,,
-Tatsugiri,70,teammate,5,Slowking-Galar,,,,,,,,,
-Tatsugiri,70,teammate,6,Archaludon,,,,,,,,,
-Tatsugiri,70,teammate,7,Scizor,,,,,,,,,
-Tatsugiri,70,teammate,8,Blaziken,,,,,,,,,
-Tatsugiri,70,teammate,9,Basculegion,,,,,,,,,
-Tatsugiri,70,teammate,10,Latias,,,,,,,,,
-Tatsugiri,70,stat_alignment,1,Timid,45.2%,Speed,Attack,,,,,,
-Tatsugiri,70,stat_alignment,2,Modest,43.3%,Sp. Atk,Attack,,,,,,
-Tatsugiri,70,stat_alignment,3,Quiet,9.6%,Sp. Atk,Speed,,,,,,
-Tatsugiri,70,stat_alignment,4,Bold,1.9%,Defense,Attack,,,,,,
-Tatsugiri,70,stat_points,1,,44.2%,,,2,0,0,32,0,32
-Tatsugiri,70,stat_points,2,,16.3%,,,32,0,0,21,0,13
-Tatsugiri,70,stat_points,3,,14.4%,,,32,0,2,32,0,0
-Tatsugiri,70,stat_points,4,,3.8%,,,0,0,0,32,2,32
-Tatsugiri,70,stat_points,5,,3.8%,,,32,0,0,32,0,0
-Tatsugiri,70,stat_points,6,,2.9%,,,20,0,0,20,0,26
-Tatsugiri,70,stat_points,7,,1.9%,,,32,0,0,31,0,1
-Tatsugiri,70,stat_points,8,,1.9%,,,32,0,0,32,0,2
-Tatsugiri,70,stat_points,9,,1.0%,,,0,0,2,32,0,32
-Tatsugiri,70,stat_points,10,,1.0%,,,16,0,0,18,0,32
-Tatsugiri,70,ability,1,Storm Drain,89.4%,,,,,,,,
-Tatsugiri,70,ability,2,Commander,10.6%,,,,,,,,
+Tatsugiri,65,move,1,Surf,82.1%,,,,,,,,
+Tatsugiri,65,move,2,Draco Meteor,61.3%,,,,,,,,
+Tatsugiri,65,move,3,Baton Pass,58.8%,,,,,,,,
+Tatsugiri,65,move,4,Dragon Pulse,47.1%,,,,,,,,
+Tatsugiri,65,move,5,Rapid Spin,30.7%,,,,,,,,
+Tatsugiri,65,move,6,Taunt,29.2%,,,,,,,,
+Tatsugiri,65,move,7,Mirror Coat,25.2%,,,,,,,,
+Tatsugiri,65,move,8,Hydro Pump,20.4%,,,,,,,,
+Tatsugiri,65,move,9,Counter,14.6%,,,,,,,,
+Tatsugiri,65,move,10,Icy Wind,13.1%,,,,,,,,
+Tatsugiri,65,held_item,1,Tatsugirinite,85.8%,,,,,,,,
+Tatsugiri,65,held_item,2,Focus Sash,12.8%,,,,,,,,
+Tatsugiri,65,teammate,1,Primarina,,,,,,,,,
+Tatsugiri,65,teammate,2,Heatran,,,,,,,,,
+Tatsugiri,65,teammate,3,Slowking-Galar,,,,,,,,,
+Tatsugiri,65,teammate,4,Rillaboom,,,,,,,,,
+Tatsugiri,65,teammate,5,Golisopod,,,,,,,,,
+Tatsugiri,65,teammate,6,Gholdengo,,,,,,,,,
+Tatsugiri,65,teammate,7,Blaziken,,,,,,,,,
+Tatsugiri,65,teammate,8,Garchomp,,,,,,,,,
+Tatsugiri,65,teammate,9,Scizor,,,,,,,,,
+Tatsugiri,65,teammate,10,Gliscor,,,,,,,,,
+Tatsugiri,65,stat_alignment,1,Modest,46.0%,Sp. Atk,Attack,,,,,,
+Tatsugiri,65,stat_alignment,2,Timid,34.3%,Speed,Attack,,,,,,
+Tatsugiri,65,stat_alignment,3,Jolly,12.0%,Speed,Sp. Atk,,,,,,
+Tatsugiri,65,stat_alignment,4,Quiet,3.6%,Sp. Atk,Speed,,,,,,
+Tatsugiri,65,stat_alignment,5,Calm,2.9%,Sp. Def,Attack,,,,,,
+Tatsugiri,65,stat_alignment,6,Bold,1.1%,Defense,Attack,,,,,,
+Tatsugiri,65,stat_points,1,,43.1%,,,2,0,0,32,0,32
+Tatsugiri,65,stat_points,2,,13.5%,,,32,0,0,21,0,13
+Tatsugiri,65,stat_points,3,,12.0%,,,8,0,0,32,0,26
+Tatsugiri,65,stat_points,4,,7.3%,,,32,0,2,32,0,0
+Tatsugiri,65,stat_points,5,,3.3%,,,32,0,3,18,0,13
+Tatsugiri,65,stat_points,6,,2.9%,,,32,0,0,2,0,32
+Tatsugiri,65,stat_points,7,,2.6%,,,32,0,0,32,0,0
+Tatsugiri,65,stat_points,8,,2.2%,,,26,0,0,10,24,6
+Tatsugiri,65,stat_points,9,,1.8%,,,20,0,0,20,0,26
+Tatsugiri,65,stat_points,10,,1.8%,,,32,0,0,32,0,2
+Tatsugiri,65,ability,1,Storm Drain,96.0%,,,,,,,,
+Tatsugiri,65,ability,2,Commander,4.0%,,,,,,,,

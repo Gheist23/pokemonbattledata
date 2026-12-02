@@ -1,33 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Talonflame,41,move,1,Tailwind,100.0%,,,,,,,,
-Talonflame,41,move,2,Flare Blitz,82.3%,,,,,,,,
-Talonflame,41,move,3,Brave Bird,75.8%,,,,,,,,
-Talonflame,41,move,4,Protect,72.6%,,,,,,,,
-Talonflame,41,move,5,Quick Guard,24.2%,,,,,,,,
-Talonflame,41,move,6,Dual Wingbeat,21.0%,,,,,,,,
-Talonflame,41,move,7,Taunt,12.9%,,,,,,,,
-Talonflame,41,move,8,Will-O-Wisp,8.1%,,,,,,,,
-Talonflame,41,move,9,Rain Dance,1.6%,,,,,,,,
-Talonflame,41,move,10,Acrobatics,1.6%,,,,,,,,
-Talonflame,41,held_item,1,Sharp Beak,74.2%,,,,,,,,
-Talonflame,41,held_item,2,Focus Sash,16.1%,,,,,,,,
-Talonflame,41,held_item,3,Life Orb,6.5%,,,,,,,,
-Talonflame,41,held_item,4,Expert Belt,1.6%,,,,,,,,
-Talonflame,41,teammate,1,Indeedee-F,,,,,,,,,
-Talonflame,41,teammate,2,Gardevoir,,,,,,,,,
-Talonflame,41,teammate,3,Regidrago,,,,,,,,,
-Talonflame,41,teammate,4,Basculegion,,,,,,,,,
-Talonflame,41,teammate,5,Garchomp,,,,,,,,,
-Talonflame,41,teammate,6,Regieleki,,,,,,,,,
-Talonflame,41,teammate,7,Sneasler,,,,,,,,,
-Talonflame,41,teammate,8,Raichu,,,,,,,,,
-Talonflame,41,teammate,9,Rillaboom,,,,,,,,,
-Talonflame,41,teammate,10,Latios,,,,,,,,,
-Talonflame,41,stat_alignment,1,Jolly,91.9%,Speed,Sp. Atk,,,,,,
-Talonflame,41,stat_alignment,2,Adamant,8.1%,Attack,Sp. Atk,,,,,,
-Talonflame,41,stat_points,1,,53.2%,,,2,32,0,0,0,32
-Talonflame,41,stat_points,2,,41.9%,,,3,31,0,0,0,32
-Talonflame,41,stat_points,3,,1.6%,,,0,32,0,0,2,32
-Talonflame,41,stat_points,4,,1.6%,,,4,26,6,0,0,30
-Talonflame,41,stat_points,5,,1.6%,,,10,32,0,0,0,24
-Talonflame,41,ability,1,Gale Wings,100.0%,,,,,,,,
+Talonflame,39,move,1,Tailwind,98.4%,,,,,,,,
+Talonflame,39,move,2,Flare Blitz,82.3%,,,,,,,,
+Talonflame,39,move,3,Protect,75.4%,,,,,,,,
+Talonflame,39,move,4,Brave Bird,51.2%,,,,,,,,
+Talonflame,39,move,5,Dual Wingbeat,33.9%,,,,,,,,
+Talonflame,39,move,6,Quick Guard,25.8%,,,,,,,,
+Talonflame,39,move,7,Acrobatics,14.1%,,,,,,,,
+Talonflame,39,move,8,Upper Hand,5.6%,,,,,,,,
+Talonflame,39,move,9,Taunt,4.8%,,,,,,,,
+Talonflame,39,move,10,Will-O-Wisp,3.2%,,,,,,,,
+Talonflame,39,held_item,1,Sharp Beak,48.8%,,,,,,,,
+Talonflame,39,held_item,2,Focus Sash,15.7%,,,,,,,,
+Talonflame,39,held_item,3,Life Orb,14.5%,,,,,,,,
+Talonflame,39,held_item,4,Charcoal,2.0%,,,,,,,,
+Talonflame,39,held_item,5,Expert Belt,2.0%,,,,,,,,
+Talonflame,39,held_item,6,Choice Band,1.6%,,,,,,,,
+Talonflame,39,held_item,7,White Herb,0.8%,,,,,,,,
+Talonflame,39,held_item,8,Leftovers,0.4%,,,,,,,,
+Talonflame,39,teammate,1,Regidrago,,,,,,,,,
+Talonflame,39,teammate,2,Garchomp,,,,,,,,,
+Talonflame,39,teammate,3,Indeedee-F,,,,,,,,,
+Talonflame,39,teammate,4,Gardevoir,,,,,,,,,
+Talonflame,39,teammate,5,Basculegion,,,,,,,,,
+Talonflame,39,teammate,6,Dondozo,,,,,,,,,
+Talonflame,39,teammate,7,Gholdengo,,,,,,,,,
+Talonflame,39,teammate,8,Rillaboom,,,,,,,,,
+Talonflame,39,teammate,9,Tatsugiri,,,,,,,,,
+Talonflame,39,teammate,10,Glimmora,,,,,,,,,
+Talonflame,39,stat_alignment,1,Jolly,93.5%,Speed,Sp. Atk,,,,,,
+Talonflame,39,stat_alignment,2,Adamant,5.2%,Attack,Sp. Atk,,,,,,
+Talonflame,39,stat_alignment,3,Timid,1.2%,Speed,Attack,,,,,,
+Talonflame,39,stat_points,1,,60.1%,,,2,32,0,0,0,32
+Talonflame,39,stat_points,2,,23.4%,,,3,31,0,0,0,32
+Talonflame,39,stat_points,3,,3.6%,,,10,32,0,0,0,24
+Talonflame,39,stat_points,4,,2.4%,,,0,32,0,0,2,32
+Talonflame,39,stat_points,5,,2.4%,,,0,32,7,0,0,27
+Talonflame,39,stat_points,6,,1.6%,,,0,32,2,0,0,32
+Talonflame,39,stat_points,7,,1.6%,,,4,26,6,0,0,30
+Talonflame,39,stat_points,8,,1.2%,,,1,32,0,0,0,32
+Talonflame,39,stat_points,9,,1.2%,,,1,32,1,0,0,32
+Talonflame,39,stat_points,10,,1.2%,,,2,0,0,32,0,32
+Talonflame,39,ability,1,Gale Wings,100.0%,,,,,,,,

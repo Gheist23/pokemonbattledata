@@ -1,23 +1,28 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Baxcalibur,101,move,1,Protect,100.0%,,,,,,,,
-Baxcalibur,101,move,2,Ice Shard,100.0%,,,,,,,,
-Baxcalibur,101,move,3,Glaive Rush,100.0%,,,,,,,,
-Baxcalibur,101,move,4,Swords Dance,85.7%,,,,,,,,
-Baxcalibur,101,move,5,High Horsepower,14.3%,,,,,,,,
-Baxcalibur,101,held_item,1,Baxcalibrite,100.0%,,,,,,,,
-Baxcalibur,101,teammate,1,Regieleki,,,,,,,,,
-Baxcalibur,101,teammate,2,Tyranitar,,,,,,,,,
-Baxcalibur,101,teammate,3,Excadrill,,,,,,,,,
-Baxcalibur,101,teammate,4,Whimsicott,,,,,,,,,
-Baxcalibur,101,teammate,5,Regidrago,,,,,,,,,
-Baxcalibur,101,teammate,6,Rillaboom,,,,,,,,,
-Baxcalibur,101,teammate,7,Raichu,,,,,,,,,
-Baxcalibur,101,teammate,8,Milotic,,,,,,,,,
-Baxcalibur,101,teammate,9,Salamence,,,,,,,,,
-Baxcalibur,101,teammate,10,Heatran,,,,,,,,,
-Baxcalibur,101,stat_alignment,1,Adamant,100.0%,Attack,Sp. Atk,,,,,,
-Baxcalibur,101,stat_points,1,,71.4%,,,17,31,0,0,0,18
-Baxcalibur,101,stat_points,2,,14.3%,,,2,32,0,0,0,32
-Baxcalibur,101,stat_points,3,,14.3%,,,18,25,1,0,17,5
-Baxcalibur,101,ability,1,Thermal Exchange,85.7%,,,,,,,,
-Baxcalibur,101,ability,2,Ice Body,14.3%,,,,,,,,
+Baxcalibur,133,move,1,Glaive Rush,100.0%,,,,,,,,
+Baxcalibur,133,move,2,Ice Shard,90.9%,,,,,,,,
+Baxcalibur,133,move,3,Protect,72.7%,,,,,,,,
+Baxcalibur,133,move,4,Swords Dance,54.5%,,,,,,,,
+Baxcalibur,133,move,5,High Horsepower,45.5%,,,,,,,,
+Baxcalibur,133,move,6,Icicle Crash,36.4%,,,,,,,,
+Baxcalibur,133,held_item,1,Baxcalibrite,72.7%,,,,,,,,
+Baxcalibur,133,held_item,2,Choice Band,27.3%,,,,,,,,
+Baxcalibur,133,teammate,1,Regidrago,,,,,,,,,
+Baxcalibur,133,teammate,2,Regieleki,,,,,,,,,
+Baxcalibur,133,teammate,3,Tyranitar,,,,,,,,,
+Baxcalibur,133,teammate,4,Excadrill,,,,,,,,,
+Baxcalibur,133,teammate,5,Whimsicott,,,,,,,,,
+Baxcalibur,133,teammate,6,Rillaboom,,,,,,,,,
+Baxcalibur,133,teammate,7,Raichu,,,,,,,,,
+Baxcalibur,133,teammate,8,Heatran,,,,,,,,,
+Baxcalibur,133,teammate,9,Empoleon,,,,,,,,,
+Baxcalibur,133,teammate,10,Talonflame,,,,,,,,,
+Baxcalibur,133,stat_alignment,1,Adamant,81.8%,Attack,Sp. Atk,,,,,,
+Baxcalibur,133,stat_alignment,2,Jolly,18.2%,Speed,Sp. Atk,,,,,,
+Baxcalibur,133,stat_points,1,,45.5%,,,17,31,0,0,0,18
+Baxcalibur,133,stat_points,2,,27.3%,,,2,32,0,0,0,32
+Baxcalibur,133,stat_points,3,,9.1%,,,0,32,2,0,0,32
+Baxcalibur,133,stat_points,4,,9.1%,,,18,25,1,0,17,5
+Baxcalibur,133,stat_points,5,,9.1%,,,25,15,0,0,0,26
+Baxcalibur,133,ability,1,Thermal Exchange,90.9%,,,,,,,,
+Baxcalibur,133,ability,2,Ice Body,9.1%,,,,,,,,

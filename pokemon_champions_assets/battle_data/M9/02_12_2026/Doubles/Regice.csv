@@ -1,36 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Regice,78,move,1,Blizzard,91.7%,,,,,,,,
-Regice,78,move,2,Thunderbolt,83.3%,,,,,,,,
-Regice,78,move,3,Focus Blast,66.7%,,,,,,,,
-Regice,78,move,4,Ice Beam,66.7%,,,,,,,,
-Regice,78,move,5,Icy Wind,33.3%,,,,,,,,
-Regice,78,move,6,Protect,16.7%,,,,,,,,
-Regice,78,move,7,Mirror Coat,16.7%,,,,,,,,
-Regice,78,move,8,Ancient Power,8.3%,,,,,,,,
-Regice,78,move,9,Flash Cannon,8.3%,,,,,,,,
-Regice,78,move,10,Charge Beam,8.3%,,,,,,,,
-Regice,78,held_item,1,Choice Specs,58.3%,,,,,,,,
-Regice,78,held_item,2,Assault Vest,25.0%,,,,,,,,
-Regice,78,held_item,3,Leftovers,8.3%,,,,,,,,
-Regice,78,held_item,4,Weakness Policy,8.3%,,,,,,,,
-Regice,78,teammate,1,Froslass,,,,,,,,,
-Regice,78,teammate,2,Heatran,,,,,,,,,
-Regice,78,teammate,3,Rillaboom,,,,,,,,,
-Regice,78,teammate,4,Sneasler,,,,,,,,,
-Regice,78,teammate,5,Primarina,,,,,,,,,
-Regice,78,teammate,6,Regieleki,,,,,,,,,
-Regice,78,teammate,7,Regidrago,,,,,,,,,
-Regice,78,teammate,8,Regirock,,,,,,,,,
-Regice,78,teammate,9,Registeel,,,,,,,,,
-Regice,78,teammate,10,Gallade,,,,,,,,,
-Regice,78,stat_alignment,1,Modest,83.3%,Sp. Atk,Attack,,,,,,
-Regice,78,stat_alignment,2,Calm,8.3%,Sp. Def,Attack,,,,,,
-Regice,78,stat_alignment,3,Bold,8.3%,Defense,Attack,,,,,,
-Regice,78,stat_points,1,,50.0%,,,32,0,2,32,0,0
-Regice,78,stat_points,2,,16.7%,,,32,0,0,32,0,2
-Regice,78,stat_points,3,,8.3%,,,31,0,0,32,2,1
-Regice,78,stat_points,4,,8.3%,,,32,0,1,2,10,21
-Regice,78,stat_points,5,,8.3%,,,32,0,1,32,0,1
-Regice,78,stat_points,6,,8.3%,,,32,0,32,0,2,0
-Regice,78,ability,1,Ice Body,91.7%,,,,,,,,
-Regice,78,ability,2,Clear Body,8.3%,,,,,,,,
+Regice,65,move,1,Blizzard,85.7%,,,,,,,,
+Regice,65,move,2,Ice Beam,72.9%,,,,,,,,
+Regice,65,move,3,Thunderbolt,67.1%,,,,,,,,
+Regice,65,move,4,Focus Blast,57.1%,,,,,,,,
+Regice,65,move,5,Icy Wind,40.0%,,,,,,,,
+Regice,65,move,6,Mirror Coat,24.3%,,,,,,,,
+Regice,65,move,7,Ancient Power,17.1%,,,,,,,,
+Regice,65,move,8,Charge Beam,17.1%,,,,,,,,
+Regice,65,move,9,Body Press,11.4%,,,,,,,,
+Regice,65,move,10,Protect,5.7%,,,,,,,,
+Regice,65,held_item,1,Choice Specs,42.9%,,,,,,,,
+Regice,65,held_item,2,Assault Vest,32.9%,,,,,,,,
+Regice,65,held_item,3,Weakness Policy,20.0%,,,,,,,,
+Regice,65,held_item,4,Never-Melt Ice,2.9%,,,,,,,,
+Regice,65,held_item,5,Leftovers,1.4%,,,,,,,,
+Regice,65,teammate,1,Froslass,,,,,,,,,
+Regice,65,teammate,2,Regieleki,,,,,,,,,
+Regice,65,teammate,3,Heatran,,,,,,,,,
+Regice,65,teammate,4,Regidrago,,,,,,,,,
+Regice,65,teammate,5,Regirock,,,,,,,,,
+Regice,65,teammate,6,Registeel,,,,,,,,,
+Regice,65,teammate,7,Regigigas,,,,,,,,,
+Regice,65,teammate,8,Sneasler,,,,,,,,,
+Regice,65,teammate,9,Rillaboom,,,,,,,,,
+Regice,65,teammate,10,Tatsugiri,,,,,,,,,
+Regice,65,stat_alignment,1,Modest,74.3%,Sp. Atk,Attack,,,,,,
+Regice,65,stat_alignment,2,Bold,17.1%,Defense,Attack,,,,,,
+Regice,65,stat_alignment,3,Calm,8.6%,Sp. Def,Attack,,,,,,
+Regice,65,stat_points,1,,48.6%,,,32,0,2,32,0,0
+Regice,65,stat_points,2,,17.1%,,,32,0,32,0,2,0
+Regice,65,stat_points,3,,8.6%,,,21,0,0,22,0,23
+Regice,65,stat_points,4,,8.6%,,,32,0,1,2,10,21
+Regice,65,stat_points,5,,7.1%,,,2,0,32,32,0,0
+Regice,65,stat_points,6,,4.3%,,,32,0,0,32,0,2
+Regice,65,stat_points,7,,1.4%,,,21,0,0,30,0,15
+Regice,65,stat_points,8,,1.4%,,,31,0,0,32,2,1
+Regice,65,stat_points,9,,1.4%,,,32,0,1,32,0,1
+Regice,65,stat_points,10,,1.4%,,,32,0,4,30,0,0
+Regice,65,ability,1,Ice Body,55.7%,,,,,,,,
+Regice,65,ability,2,Clear Body,44.3%,,,,,,,,

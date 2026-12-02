@@ -1,27 +1,35 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blaziken,70,move,1,Close Combat,100.0%,,,,,,,,
-Blaziken,70,move,2,Flare Blitz,100.0%,,,,,,,,
-Blaziken,70,move,3,Rock Slide,89.5%,,,,,,,,
-Blaziken,70,move,4,Detect,52.6%,,,,,,,,
-Blaziken,70,move,5,Protect,47.4%,,,,,,,,
-Blaziken,70,move,6,Knock Off,5.3%,,,,,,,,
-Blaziken,70,move,7,Coaching,5.3%,,,,,,,,
-Blaziken,70,held_item,1,Blazikenite,94.7%,,,,,,,,
-Blaziken,70,held_item,2,Focus Sash,5.3%,,,,,,,,
-Blaziken,70,teammate,1,Rillaboom,,,,,,,,,
-Blaziken,70,teammate,2,Basculegion,,,,,,,,,
-Blaziken,70,teammate,3,Whimsicott,,,,,,,,,
-Blaziken,70,teammate,4,Primarina,,,,,,,,,
-Blaziken,70,teammate,5,Regidrago,,,,,,,,,
-Blaziken,70,teammate,6,Gholdengo,,,,,,,,,
-Blaziken,70,teammate,7,Regieleki,,,,,,,,,
-Blaziken,70,teammate,8,Farigiraf,,,,,,,,,
-Blaziken,70,teammate,9,Kingambit,,,,,,,,,
-Blaziken,70,teammate,10,Torkoal,,,,,,,,,
-Blaziken,70,stat_alignment,1,Adamant,100.0%,Attack,Sp. Atk,,,,,,
-Blaziken,70,stat_points,1,,47.4%,,,12,30,0,0,0,24
-Blaziken,70,stat_points,2,,26.3%,,,14,24,0,0,2,26
-Blaziken,70,stat_points,3,,21.1%,,,2,32,0,0,0,32
-Blaziken,70,stat_points,4,,5.3%,,,9,23,0,0,4,30
-Blaziken,70,ability,1,Speed Boost,94.7%,,,,,,,,
-Blaziken,70,ability,2,Blaze,5.3%,,,,,,,,
+Blaziken,73,move,1,Close Combat,88.2%,,,,,,,,
+Blaziken,73,move,2,Flare Blitz,88.2%,,,,,,,,
+Blaziken,73,move,3,Detect,68.6%,,,,,,,,
+Blaziken,73,move,4,Rock Slide,51.0%,,,,,,,,
+Blaziken,73,move,5,Protect,31.4%,,,,,,,,
+Blaziken,73,move,6,Vacuum Wave,21.6%,,,,,,,,
+Blaziken,73,move,7,Coaching,17.6%,,,,,,,,
+Blaziken,73,move,8,Baton Pass,11.8%,,,,,,,,
+Blaziken,73,move,9,Heat Wave,11.8%,,,,,,,,
+Blaziken,73,move,10,Rock Tomb,3.9%,,,,,,,,
+Blaziken,73,held_item,1,Blazikenite,80.4%,,,,,,,,
+Blaziken,73,held_item,2,Focus Sash,17.6%,,,,,,,,
+Blaziken,73,held_item,3,Muscle Band,2.0%,,,,,,,,
+Blaziken,73,teammate,1,Rillaboom,,,,,,,,,
+Blaziken,73,teammate,2,Regidrago,,,,,,,,,
+Blaziken,73,teammate,3,Regieleki,,,,,,,,,
+Blaziken,73,teammate,4,Basculegion,,,,,,,,,
+Blaziken,73,teammate,5,Raichu,,,,,,,,,
+Blaziken,73,teammate,6,Whimsicott,,,,,,,,,
+Blaziken,73,teammate,7,Dragonite,,,,,,,,,
+Blaziken,73,teammate,8,Garchomp,,,,,,,,,
+Blaziken,73,teammate,9,Primarina,,,,,,,,,
+Blaziken,73,teammate,10,Farigiraf,,,,,,,,,
+Blaziken,73,stat_alignment,1,Adamant,88.2%,Attack,Sp. Atk,,,,,,
+Blaziken,73,stat_alignment,2,Timid,11.8%,Speed,Attack,,,,,,
+Blaziken,73,stat_points,1,,54.9%,,,2,32,0,0,0,32
+Blaziken,73,stat_points,2,,17.6%,,,12,30,0,0,0,24
+Blaziken,73,stat_points,3,,11.8%,,,16,0,1,32,1,16
+Blaziken,73,stat_points,4,,9.8%,,,14,24,0,0,2,26
+Blaziken,73,stat_points,5,,2.0%,,,3,30,1,0,0,32
+Blaziken,73,stat_points,6,,2.0%,,,9,23,0,0,4,30
+Blaziken,73,stat_points,7,,2.0%,,,27,20,0,0,0,19
+Blaziken,73,ability,1,Speed Boost,98.0%,,,,,,,,
+Blaziken,73,ability,2,Blaze,2.0%,,,,,,,,

@@ -1,44 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slowking-Galar,59,move,1,Ice Beam,90.1%,,,,,,,,
-Slowking-Galar,59,move,2,Sludge Bomb,76.8%,,,,,,,,
-Slowking-Galar,59,move,3,Flamethrower,75.4%,,,,,,,,
-Slowking-Galar,59,move,4,Psychic Noise,33.1%,,,,,,,,
-Slowking-Galar,59,move,5,Chilly Reception,29.6%,,,,,,,,
-Slowking-Galar,59,move,6,Trick Room,16.9%,,,,,,,,
-Slowking-Galar,59,move,7,Sludge Wave,12.7%,,,,,,,,
-Slowking-Galar,59,move,8,Earthquake,12.0%,,,,,,,,
-Slowking-Galar,59,move,9,Toxic Spikes,10.6%,,,,,,,,
-Slowking-Galar,59,move,10,Yawn,9.2%,,,,,,,,
-Slowking-Galar,59,held_item,1,Shuca Berry,41.5%,,,,,,,,
-Slowking-Galar,59,held_item,2,Assault Vest,28.9%,,,,,,,,
-Slowking-Galar,59,held_item,3,Leftovers,18.3%,,,,,,,,
-Slowking-Galar,59,held_item,4,Sitrus Berry,8.5%,,,,,,,,
-Slowking-Galar,59,held_item,5,Kasib Berry,1.4%,,,,,,,,
-Slowking-Galar,59,held_item,6,Expert Belt,1.4%,,,,,,,,
-Slowking-Galar,59,teammate,1,Garchomp,,,,,,,,,
-Slowking-Galar,59,teammate,2,Corviknight,,,,,,,,,
-Slowking-Galar,59,teammate,3,Heatran,,,,,,,,,
-Slowking-Galar,59,teammate,4,Primarina,,,,,,,,,
-Slowking-Galar,59,teammate,5,Scizor,,,,,,,,,
-Slowking-Galar,59,teammate,6,Dondozo,,,,,,,,,
-Slowking-Galar,59,teammate,7,Latios,,,,,,,,,
-Slowking-Galar,59,teammate,8,Rillaboom,,,,,,,,,
-Slowking-Galar,59,teammate,9,Clefable,,,,,,,,,
-Slowking-Galar,59,teammate,10,Salamence,,,,,,,,,
-Slowking-Galar,59,stat_alignment,1,Calm,39.4%,Sp. Def,Attack,,,,,,
-Slowking-Galar,59,stat_alignment,2,Modest,30.3%,Sp. Atk,Attack,,,,,,
-Slowking-Galar,59,stat_alignment,3,Sassy,17.6%,Sp. Def,Speed,,,,,,
-Slowking-Galar,59,stat_alignment,4,Quiet,7.0%,Sp. Atk,Speed,,,,,,
-Slowking-Galar,59,stat_alignment,5,Bold,3.5%,Defense,Attack,,,,,,
-Slowking-Galar,59,stat_alignment,6,Relaxed,2.1%,Defense,Speed,,,,,,
-Slowking-Galar,59,stat_points,1,,13.4%,,,31,0,10,25,0,0
-Slowking-Galar,59,stat_points,2,,12.7%,,,31,0,3,32,0,0
-Slowking-Galar,59,stat_points,3,,12.7%,,,32,0,2,0,32,0
-Slowking-Galar,59,stat_points,4,,12.0%,,,31,0,0,3,32,0
-Slowking-Galar,59,stat_points,5,,7.0%,,,31,0,0,14,21,0
-Slowking-Galar,59,stat_points,6,,6.3%,,,31,0,9,0,26,0
-Slowking-Galar,59,stat_points,7,,5.6%,,,31,0,0,5,30,0
-Slowking-Galar,59,stat_points,8,,5.6%,,,32,0,0,5,29,0
-Slowking-Galar,59,stat_points,9,,4.2%,,,32,0,0,4,30,0
-Slowking-Galar,59,stat_points,10,,3.5%,,,1,0,12,29,0,24
-Slowking-Galar,59,ability,1,Regenerator,100.0%,,,,,,,,
+Slowking-Galar,46,move,1,Flamethrower,76.5%,,,,,,,,
+Slowking-Galar,46,move,2,Ice Beam,76.1%,,,,,,,,
+Slowking-Galar,46,move,3,Sludge Bomb,71.0%,,,,,,,,
+Slowking-Galar,46,move,4,Chilly Reception,34.9%,,,,,,,,
+Slowking-Galar,46,move,5,Psychic Noise,33.5%,,,,,,,,
+Slowking-Galar,46,move,6,Toxic Spikes,13.2%,,,,,,,,
+Slowking-Galar,46,move,7,Trick Room,11.8%,,,,,,,,
+Slowking-Galar,46,move,8,Acid Spray,11.8%,,,,,,,,
+Slowking-Galar,46,move,9,Toxic,10.1%,,,,,,,,
+Slowking-Galar,46,move,10,Surf,8.9%,,,,,,,,
+Slowking-Galar,46,held_item,1,Shuca Berry,41.8%,,,,,,,,
+Slowking-Galar,46,held_item,2,Assault Vest,30.2%,,,,,,,,
+Slowking-Galar,46,held_item,3,Sitrus Berry,12.0%,,,,,,,,
+Slowking-Galar,46,held_item,4,Leftovers,9.9%,,,,,,,,
+Slowking-Galar,46,held_item,5,Kasib Berry,2.2%,,,,,,,,
+Slowking-Galar,46,held_item,6,Choice Specs,1.4%,,,,,,,,
+Slowking-Galar,46,held_item,7,Quick Claw,1.0%,,,,,,,,
+Slowking-Galar,46,held_item,8,Air Balloon,1.0%,,,,,,,,
+Slowking-Galar,46,held_item,9,Expert Belt,0.4%,,,,,,,,
+Slowking-Galar,46,teammate,1,Garchomp,,,,,,,,,
+Slowking-Galar,46,teammate,2,Heatran,,,,,,,,,
+Slowking-Galar,46,teammate,3,Golisopod,,,,,,,,,
+Slowking-Galar,46,teammate,4,Dondozo,,,,,,,,,
+Slowking-Galar,46,teammate,5,Latios,,,,,,,,,
+Slowking-Galar,46,teammate,6,Primarina,,,,,,,,,
+Slowking-Galar,46,teammate,7,Rillaboom,,,,,,,,,
+Slowking-Galar,46,teammate,8,Corviknight,,,,,,,,,
+Slowking-Galar,46,teammate,9,Scizor,,,,,,,,,
+Slowking-Galar,46,teammate,10,Tatsugiri,,,,,,,,,
+Slowking-Galar,46,stat_alignment,1,Calm,37.1%,Sp. Def,Attack,,,,,,
+Slowking-Galar,46,stat_alignment,2,Modest,32.9%,Sp. Atk,Attack,,,,,,
+Slowking-Galar,46,stat_alignment,3,Bold,12.8%,Defense,Attack,,,,,,
+Slowking-Galar,46,stat_alignment,4,Sassy,9.7%,Sp. Def,Speed,,,,,,
+Slowking-Galar,46,stat_alignment,5,Quiet,6.9%,Sp. Atk,Speed,,,,,,
+Slowking-Galar,46,stat_alignment,6,Relaxed,0.6%,Defense,Speed,,,,,,
+Slowking-Galar,46,stat_points,1,,9.1%,,,32,0,2,0,32,0
+Slowking-Galar,46,stat_points,2,,8.5%,,,31,0,10,25,0,0
+Slowking-Galar,46,stat_points,3,,8.1%,,,31,0,3,32,0,0
+Slowking-Galar,46,stat_points,4,,7.9%,,,31,0,0,32,3,0
+Slowking-Galar,46,stat_points,5,,6.7%,,,32,0,0,4,30,0
+Slowking-Galar,46,stat_points,6,,6.7%,,,32,0,25,4,5,0
+Slowking-Galar,46,stat_points,7,,5.1%,,,31,0,0,3,32,0
+Slowking-Galar,46,stat_points,8,,4.1%,,,1,0,12,29,0,24
+Slowking-Galar,46,stat_points,9,,3.9%,,,32,0,0,10,24,0
+Slowking-Galar,46,stat_points,10,,3.7%,,,31,0,4,18,13,0
+Slowking-Galar,46,ability,1,Regenerator,98.6%,,,,,,,,
+Slowking-Galar,46,ability,2,Own Tempo,1.4%,,,,,,,,

@@ -1,25 +1,29 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Toxapex,80,move,1,Wide Guard,100.0%,,,,,,,,
-Toxapex,80,move,2,Toxic,100.0%,,,,,,,,
-Toxapex,80,move,3,Infestation,83.3%,,,,,,,,
-Toxapex,80,move,4,Baneful Bunker,83.3%,,,,,,,,
-Toxapex,80,move,5,Recover,16.7%,,,,,,,,
-Toxapex,80,move,6,Haze,16.7%,,,,,,,,
-Toxapex,80,held_item,1,Leftovers,100.0%,,,,,,,,
-Toxapex,80,teammate,1,Rillaboom,,,,,,,,,
-Toxapex,80,teammate,2,Froslass,,,,,,,,,
-Toxapex,80,teammate,3,Diggersby,,,,,,,,,
-Toxapex,80,teammate,4,Regieleki,,,,,,,,,
-Toxapex,80,teammate,5,Sableye,,,,,,,,,
-Toxapex,80,teammate,6,Garchomp,,,,,,,,,
-Toxapex,80,teammate,7,Heatran,,,,,,,,,
-Toxapex,80,teammate,8,Sylveon,,,,,,,,,
-Toxapex,80,teammate,9,Staraptor,,,,,,,,,
-Toxapex,80,teammate,10,Charizard,,,,,,,,,
-Toxapex,80,stat_alignment,1,Calm,50.0%,Sp. Def,Attack,,,,,,
-Toxapex,80,stat_alignment,2,Sassy,33.3%,Sp. Def,Speed,,,,,,
-Toxapex,80,stat_alignment,3,Impish,16.7%,Defense,Sp. Atk,,,,,,
-Toxapex,80,stat_points,1,,50.0%,,,32,0,14,0,20,0
-Toxapex,80,stat_points,2,,33.3%,,,32,0,2,0,32,0
-Toxapex,80,stat_points,3,,16.7%,,,32,0,28,0,6,0
-Toxapex,80,ability,1,Regenerator,100.0%,,,,,,,,
+Toxapex,76,move,1,Toxic,100.0%,,,,,,,,
+Toxapex,76,move,2,Baneful Bunker,89.6%,,,,,,,,
+Toxapex,76,move,3,Wide Guard,81.3%,,,,,,,,
+Toxapex,76,move,4,Infestation,81.3%,,,,,,,,
+Toxapex,76,move,5,Haze,37.5%,,,,,,,,
+Toxapex,76,move,6,Recover,10.4%,,,,,,,,
+Toxapex,76,held_item,1,Leftovers,100.0%,,,,,,,,
+Toxapex,76,teammate,1,Rillaboom,,,,,,,,,
+Toxapex,76,teammate,2,Garchomp,,,,,,,,,
+Toxapex,76,teammate,3,Incineroar,,,,,,,,,
+Toxapex,76,teammate,4,Froslass,,,,,,,,,
+Toxapex,76,teammate,5,Regieleki,,,,,,,,,
+Toxapex,76,teammate,6,Charizard,,,,,,,,,
+Toxapex,76,teammate,7,Heatran,,,,,,,,,
+Toxapex,76,teammate,8,Whimsicott,,,,,,,,,
+Toxapex,76,teammate,9,Gengar,,,,,,,,,
+Toxapex,76,teammate,10,Sableye,,,,,,,,,
+Toxapex,76,stat_alignment,1,Impish,33.3%,Defense,Sp. Atk,,,,,,
+Toxapex,76,stat_alignment,2,Bold,22.9%,Defense,Attack,,,,,,
+Toxapex,76,stat_alignment,3,Calm,20.8%,Sp. Def,Attack,,,,,,
+Toxapex,76,stat_alignment,4,Sassy,14.6%,Sp. Def,Speed,,,,,,
+Toxapex,76,stat_alignment,5,Relaxed,8.3%,Defense,Speed,,,,,,
+Toxapex,76,stat_points,1,,31.3%,,,32,0,18,0,16,0
+Toxapex,76,stat_points,2,,22.9%,,,32,0,2,0,32,0
+Toxapex,76,stat_points,3,,22.9%,,,32,0,8,0,26,0
+Toxapex,76,stat_points,4,,12.5%,,,32,0,14,0,20,0
+Toxapex,76,stat_points,5,,10.4%,,,32,0,28,0,6,0
+Toxapex,76,ability,1,Regenerator,100.0%,,,,,,,,

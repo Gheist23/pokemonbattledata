@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rotom-Wash,40,move,1,Hydro Pump,100.0%,,,,,,,,
-Rotom-Wash,40,move,2,Volt Switch,85.6%,,,,,,,,
-Rotom-Wash,40,move,3,Thunderbolt,58.6%,,,,,,,,
-Rotom-Wash,40,move,4,Will-O-Wisp,48.3%,,,,,,,,
-Rotom-Wash,40,move,5,Pain Split,31.9%,,,,,,,,
-Rotom-Wash,40,move,6,Trick,23.2%,,,,,,,,
-Rotom-Wash,40,move,7,Foul Play,15.2%,,,,,,,,
-Rotom-Wash,40,move,8,Nasty Plot,10.6%,,,,,,,,
-Rotom-Wash,40,move,9,Discharge,7.2%,,,,,,,,
-Rotom-Wash,40,move,10,Substitute,6.5%,,,,,,,,
-Rotom-Wash,40,held_item,1,Choice Specs,25.9%,,,,,,,,
-Rotom-Wash,40,held_item,2,Leftovers,22.1%,,,,,,,,
-Rotom-Wash,40,held_item,3,Sitrus Berry,14.8%,,,,,,,,
-Rotom-Wash,40,held_item,4,Assault Vest,12.5%,,,,,,,,
-Rotom-Wash,40,held_item,5,Rocky Helmet,11.4%,,,,,,,,
-Rotom-Wash,40,held_item,6,Choice Scarf,7.2%,,,,,,,,
-Rotom-Wash,40,held_item,7,Magnet,3.4%,,,,,,,,
-Rotom-Wash,40,held_item,8,Light Clay,2.7%,,,,,,,,
-Rotom-Wash,40,teammate,1,Heatran,,,,,,,,,
-Rotom-Wash,40,teammate,2,Garchomp,,,,,,,,,
-Rotom-Wash,40,teammate,3,Golisopod,,,,,,,,,
-Rotom-Wash,40,teammate,4,Dragonite,,,,,,,,,
-Rotom-Wash,40,teammate,5,Mimikyu,,,,,,,,,
-Rotom-Wash,40,teammate,6,Blaziken,,,,,,,,,
-Rotom-Wash,40,teammate,7,Rillaboom,,,,,,,,,
-Rotom-Wash,40,teammate,8,Primarina,,,,,,,,,
-Rotom-Wash,40,teammate,9,Aegislash,,,,,,,,,
-Rotom-Wash,40,teammate,10,Gyarados,,,,,,,,,
-Rotom-Wash,40,stat_alignment,1,Bold,48.3%,Defense,Attack,,,,,,
-Rotom-Wash,40,stat_alignment,2,Modest,44.9%,Sp. Atk,Attack,,,,,,
-Rotom-Wash,40,stat_alignment,3,Calm,4.9%,Sp. Def,Attack,,,,,,
-Rotom-Wash,40,stat_alignment,4,Timid,1.9%,Speed,Attack,,,,,,
-Rotom-Wash,40,stat_points,1,,9.5%,,,32,0,0,30,0,4
-Rotom-Wash,40,stat_points,2,,9.1%,,,32,0,0,32,2,0
-Rotom-Wash,40,stat_points,3,,8.7%,,,32,0,13,0,21,0
-Rotom-Wash,40,stat_points,4,,8.4%,,,32,0,14,0,20,0
-Rotom-Wash,40,stat_points,5,,7.2%,,,32,0,32,2,0,0
-Rotom-Wash,40,stat_points,6,,6.1%,,,32,0,20,6,0,8
-Rotom-Wash,40,stat_points,7,,5.3%,,,2,0,0,32,0,32
-Rotom-Wash,40,stat_points,8,,5.3%,,,32,0,0,32,0,2
-Rotom-Wash,40,stat_points,9,,4.6%,,,32,0,2,15,17,0
-Rotom-Wash,40,stat_points,10,,4.2%,,,32,0,2,32,0,0
-Rotom-Wash,40,ability,1,Levitate,100.0%,,,,,,,,
+Rotom-Wash,37,move,1,Hydro Pump,99.8%,,,,,,,,
+Rotom-Wash,37,move,2,Volt Switch,88.4%,,,,,,,,
+Rotom-Wash,37,move,3,Will-O-Wisp,55.4%,,,,,,,,
+Rotom-Wash,37,move,4,Thunderbolt,53.8%,,,,,,,,
+Rotom-Wash,37,move,5,Pain Split,37.9%,,,,,,,,
+Rotom-Wash,37,move,6,Trick,22.1%,,,,,,,,
+Rotom-Wash,37,move,7,Foul Play,16.1%,,,,,,,,
+Rotom-Wash,37,move,8,Nasty Plot,8.4%,,,,,,,,
+Rotom-Wash,37,move,9,Substitute,4.9%,,,,,,,,
+Rotom-Wash,37,move,10,Discharge,4.7%,,,,,,,,
+Rotom-Wash,37,held_item,1,Leftovers,25.1%,,,,,,,,
+Rotom-Wash,37,held_item,2,Choice Specs,23.8%,,,,,,,,
+Rotom-Wash,37,held_item,3,Rocky Helmet,17.4%,,,,,,,,
+Rotom-Wash,37,held_item,4,Sitrus Berry,13.1%,,,,,,,,
+Rotom-Wash,37,held_item,5,Assault Vest,10.7%,,,,,,,,
+Rotom-Wash,37,held_item,6,Choice Scarf,6.4%,,,,,,,,
+Rotom-Wash,37,held_item,7,Magnet,2.2%,,,,,,,,
+Rotom-Wash,37,held_item,8,Light Clay,1.2%,,,,,,,,
+Rotom-Wash,37,held_item,9,Chesto Berry,0.2%,,,,,,,,
+Rotom-Wash,37,teammate,1,Garchomp,,,,,,,,,
+Rotom-Wash,37,teammate,2,Heatran,,,,,,,,,
+Rotom-Wash,37,teammate,3,Golisopod,,,,,,,,,
+Rotom-Wash,37,teammate,4,Mimikyu,,,,,,,,,
+Rotom-Wash,37,teammate,5,Primarina,,,,,,,,,
+Rotom-Wash,37,teammate,6,Hippowdon,,,,,,,,,
+Rotom-Wash,37,teammate,7,Latios,,,,,,,,,
+Rotom-Wash,37,teammate,8,Blaziken,,,,,,,,,
+Rotom-Wash,37,teammate,9,Dragonite,,,,,,,,,
+Rotom-Wash,37,teammate,10,Salamence,,,,,,,,,
+Rotom-Wash,37,stat_alignment,1,Bold,47.9%,Defense,Attack,,,,,,
+Rotom-Wash,37,stat_alignment,2,Modest,37.0%,Sp. Atk,Attack,,,,,,
+Rotom-Wash,37,stat_alignment,3,Timid,7.7%,Speed,Attack,,,,,,
+Rotom-Wash,37,stat_alignment,4,Calm,7.2%,Sp. Def,Attack,,,,,,
+Rotom-Wash,37,stat_alignment,5,Sassy,0.2%,Sp. Def,Speed,,,,,,
+Rotom-Wash,37,stat_points,1,,10.1%,,,32,0,32,2,0,0
+Rotom-Wash,37,stat_points,2,,9.2%,,,32,0,14,0,20,0
+Rotom-Wash,37,stat_points,3,,7.9%,,,32,0,0,32,0,2
+Rotom-Wash,37,stat_points,4,,7.4%,,,2,0,0,32,0,32
+Rotom-Wash,37,stat_points,5,,6.4%,,,32,0,0,32,2,0
+Rotom-Wash,37,stat_points,6,,4.7%,,,32,0,32,0,2,0
+Rotom-Wash,37,stat_points,7,,4.2%,,,32,0,0,30,0,4
+Rotom-Wash,37,stat_points,8,,3.9%,,,32,0,13,0,21,0
+Rotom-Wash,37,stat_points,9,,3.5%,,,32,0,20,6,0,8
+Rotom-Wash,37,stat_points,10,,2.7%,,,32,0,2,32,0,0
+Rotom-Wash,37,ability,1,Levitate,100.0%,,,,,,,,

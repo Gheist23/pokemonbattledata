@@ -1,21 +1,37 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Lucario,111,move,1,Aura Sphere,100.0%,,,,,,,,
-Lucario,111,move,2,Nasty Plot,100.0%,,,,,,,,
-Lucario,111,move,3,Flash Cannon,100.0%,,,,,,,,
-Lucario,111,move,4,Protect,66.7%,,,,,,,,
-Lucario,111,move,5,Vacuum Wave,33.3%,,,,,,,,
-Lucario,111,held_item,1,Lucarionite Z,100.0%,,,,,,,,
-Lucario,111,teammate,1,Metagross,,,,,,,,,
-Lucario,111,teammate,2,Heatran,,,,,,,,,
-Lucario,111,teammate,3,Whimsicott,,,,,,,,,
-Lucario,111,teammate,4,Indeedee-F,,,,,,,,,
-Lucario,111,teammate,5,Regidrago,,,,,,,,,
-Lucario,111,teammate,6,Krookodile,,,,,,,,,
-Lucario,111,teammate,7,Delphox,,,,,,,,,
-Lucario,111,teammate,8,Kommo-o,,,,,,,,,
-Lucario,111,teammate,9,Corviknight,,,,,,,,,
-Lucario,111,teammate,10,Meowscarada,,,,,,,,,
-Lucario,111,stat_alignment,1,Modest,66.7%,Sp. Atk,Attack,,,,,,
-Lucario,111,stat_alignment,2,Timid,33.3%,Speed,Attack,,,,,,
-Lucario,111,stat_points,1,,100.0%,,,2,0,0,32,0,32
-Lucario,111,ability,1,Inner Focus,100.0%,,,,,,,,
+Lucario,74,move,1,Aura Sphere,98.0%,,,,,,,,
+Lucario,74,move,2,Flash Cannon,95.9%,,,,,,,,
+Lucario,74,move,3,Nasty Plot,46.9%,,,,,,,,
+Lucario,74,move,4,Detect,34.7%,,,,,,,,
+Lucario,74,move,5,Dark Pulse,34.7%,,,,,,,,
+Lucario,74,move,6,Calm Mind,26.5%,,,,,,,,
+Lucario,74,move,7,Protect,20.4%,,,,,,,,
+Lucario,74,move,8,Shadow Ball,14.3%,,,,,,,,
+Lucario,74,move,9,Vacuum Wave,8.2%,,,,,,,,
+Lucario,74,move,10,Psychic,6.1%,,,,,,,,
+Lucario,74,held_item,1,Lucarionite Z,98.0%,,,,,,,,
+Lucario,74,held_item,2,Focus Sash,2.0%,,,,,,,,
+Lucario,74,teammate,1,Rillaboom,,,,,,,,,
+Lucario,74,teammate,2,Meganium,,,,,,,,,
+Lucario,74,teammate,3,Drampa,,,,,,,,,
+Lucario,74,teammate,4,Farigiraf,,,,,,,,,
+Lucario,74,teammate,5,Mamoswine,,,,,,,,,
+Lucario,74,teammate,6,Incineroar,,,,,,,,,
+Lucario,74,teammate,7,Whimsicott,,,,,,,,,
+Lucario,74,teammate,8,Regieleki,,,,,,,,,
+Lucario,74,teammate,9,Regidrago,,,,,,,,,
+Lucario,74,teammate,10,Salamence,,,,,,,,,
+Lucario,74,stat_alignment,1,Timid,59.2%,Speed,Attack,,,,,,
+Lucario,74,stat_alignment,2,Modest,38.8%,Sp. Atk,Attack,,,,,,
+Lucario,74,stat_alignment,3,Adamant,2.0%,Attack,Sp. Atk,,,,,,
+Lucario,74,stat_points,1,,34.7%,,,0,0,0,32,2,32
+Lucario,74,stat_points,2,,16.3%,,,15,0,5,6,10,30
+Lucario,74,stat_points,3,,14.3%,,,2,0,0,32,0,32
+Lucario,74,stat_points,4,,10.2%,,,32,0,0,32,0,2
+Lucario,74,stat_points,5,,8.2%,,,18,0,0,16,0,32
+Lucario,74,stat_points,6,,6.1%,,,0,0,2,32,0,32
+Lucario,74,stat_points,7,,6.1%,,,0,0,10,14,10,32
+Lucario,74,stat_points,8,,2.0%,,,2,32,0,0,0,32
+Lucario,74,stat_points,9,,2.0%,,,8,0,0,32,0,26
+Lucario,74,ability,1,Inner Focus,98.0%,,,,,,,,
+Lucario,74,ability,2,Steadfast,2.0%,,,,,,,,

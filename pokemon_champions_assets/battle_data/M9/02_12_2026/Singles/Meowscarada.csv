@@ -1,46 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowscarada,17,move,1,Flower Trick,91.2%,,,,,,,,
-Meowscarada,17,move,2,Triple Axel,84.9%,,,,,,,,
-Meowscarada,17,move,3,U-turn,55.9%,,,,,,,,
-Meowscarada,17,move,4,Knock Off,43.8%,,,,,,,,
-Meowscarada,17,move,5,Sucker Punch,23.2%,,,,,,,,
-Meowscarada,17,move,6,Low Kick,21.6%,,,,,,,,
-Meowscarada,17,move,7,Thunder Punch,21.3%,,,,,,,,
-Meowscarada,17,move,8,Foul Play,16.4%,,,,,,,,
-Meowscarada,17,move,9,Toxic Spikes,10.7%,,,,,,,,
-Meowscarada,17,move,10,Play Rough,9.1%,,,,,,,,
-Meowscarada,17,held_item,1,Choice Band,36.0%,,,,,,,,
-Meowscarada,17,held_item,2,Choice Scarf,33.4%,,,,,,,,
-Meowscarada,17,held_item,3,Focus Sash,14.8%,,,,,,,,
-Meowscarada,17,held_item,4,Life Orb,12.4%,,,,,,,,
-Meowscarada,17,held_item,5,Expert Belt,3.0%,,,,,,,,
-Meowscarada,17,held_item,6,Wide Lens,0.3%,,,,,,,,
-Meowscarada,17,held_item,7,Assault Vest,0.1%,,,,,,,,
-Meowscarada,17,teammate,1,Heatran,,,,,,,,,
-Meowscarada,17,teammate,2,Garchomp,,,,,,,,,
-Meowscarada,17,teammate,3,Primarina,,,,,,,,,
-Meowscarada,17,teammate,4,Golisopod,,,,,,,,,
-Meowscarada,17,teammate,5,Latios,,,,,,,,,
-Meowscarada,17,teammate,6,Latias,,,,,,,,,
-Meowscarada,17,teammate,7,Salamence,,,,,,,,,
-Meowscarada,17,teammate,8,Dragonite,,,,,,,,,
-Meowscarada,17,teammate,9,Hippowdon,,,,,,,,,
-Meowscarada,17,teammate,10,Lucario,,,,,,,,,
-Meowscarada,17,stat_alignment,1,Jolly,61.7%,Speed,Sp. Atk,,,,,,
-Meowscarada,17,stat_alignment,2,Adamant,32.9%,Attack,Sp. Atk,,,,,,
-Meowscarada,17,stat_alignment,3,Timid,2.7%,Speed,Attack,,,,,,
-Meowscarada,17,stat_alignment,4,Rash,1.8%,Sp. Atk,Sp. Def,,,,,,
-Meowscarada,17,stat_alignment,5,Naive,0.7%,Speed,Sp. Def,,,,,,
-Meowscarada,17,stat_alignment,6,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Meowscarada,17,stat_points,1,,65.4%,,,2,32,0,0,0,32
-Meowscarada,17,stat_points,2,,13.9%,,,0,32,2,0,0,32
-Meowscarada,17,stat_points,3,,5.3%,,,0,32,0,0,2,32
-Meowscarada,17,stat_points,4,,2.7%,,,0,0,0,32,2,32
-Meowscarada,17,stat_points,5,,2.3%,,,4,30,18,0,0,14
-Meowscarada,17,stat_points,6,,1.8%,,,15,0,23,0,18,10
-Meowscarada,17,stat_points,7,,1.4%,,,1,32,3,0,0,30
-Meowscarada,17,stat_points,8,,1.0%,,,20,29,0,0,2,15
-Meowscarada,17,stat_points,9,,0.9%,,,0,32,1,0,1,32
-Meowscarada,17,stat_points,10,,0.7%,,,0,0,1,32,1,32
-Meowscarada,17,ability,1,Protean,89.2%,,,,,,,,
-Meowscarada,17,ability,2,Overgrow,10.8%,,,,,,,,
+Meowscarada,14,move,1,Flower Trick,91.4%,,,,,,,,
+Meowscarada,14,move,2,Triple Axel,88.8%,,,,,,,,
+Meowscarada,14,move,3,U-turn,53.6%,,,,,,,,
+Meowscarada,14,move,4,Knock Off,47.3%,,,,,,,,
+Meowscarada,14,move,5,Sucker Punch,28.2%,,,,,,,,
+Meowscarada,14,move,6,Thunder Punch,20.8%,,,,,,,,
+Meowscarada,14,move,7,Low Kick,16.8%,,,,,,,,
+Meowscarada,14,move,8,Foul Play,12.5%,,,,,,,,
+Meowscarada,14,move,9,Toxic Spikes,9.0%,,,,,,,,
+Meowscarada,14,move,10,Play Rough,6.6%,,,,,,,,
+Meowscarada,14,held_item,1,Choice Scarf,37.7%,,,,,,,,
+Meowscarada,14,held_item,2,Choice Band,25.3%,,,,,,,,
+Meowscarada,14,held_item,3,Focus Sash,21.8%,,,,,,,,
+Meowscarada,14,held_item,4,Life Orb,13.5%,,,,,,,,
+Meowscarada,14,held_item,5,Expert Belt,1.5%,,,,,,,,
+Meowscarada,14,held_item,6,Wide Lens,0.1%,,,,,,,,
+Meowscarada,14,held_item,7,Assault Vest,0.1%,,,,,,,,
+Meowscarada,14,teammate,1,Primarina,,,,,,,,,
+Meowscarada,14,teammate,2,Heatran,,,,,,,,,
+Meowscarada,14,teammate,3,Garchomp,,,,,,,,,
+Meowscarada,14,teammate,4,Golisopod,,,,,,,,,
+Meowscarada,14,teammate,5,Latios,,,,,,,,,
+Meowscarada,14,teammate,6,Hippowdon,,,,,,,,,
+Meowscarada,14,teammate,7,Salamence,,,,,,,,,
+Meowscarada,14,teammate,8,Charizard,,,,,,,,,
+Meowscarada,14,teammate,9,Latias,,,,,,,,,
+Meowscarada,14,teammate,10,Dragonite,,,,,,,,,
+Meowscarada,14,stat_alignment,1,Jolly,58.0%,Speed,Sp. Atk,,,,,,
+Meowscarada,14,stat_alignment,2,Adamant,35.4%,Attack,Sp. Atk,,,,,,
+Meowscarada,14,stat_alignment,3,Rash,3.9%,Sp. Atk,Sp. Def,,,,,,
+Meowscarada,14,stat_alignment,4,Timid,1.3%,Speed,Attack,,,,,,
+Meowscarada,14,stat_alignment,5,Naive,1.0%,Speed,Sp. Def,,,,,,
+Meowscarada,14,stat_alignment,6,Mild,0.3%,Sp. Atk,Defense,,,,,,
+Meowscarada,14,stat_alignment,7,Modest,0.1%,Sp. Atk,Attack,,,,,,
+Meowscarada,14,stat_alignment,8,Naughty,0.1%,Attack,Sp. Def,,,,,,
+Meowscarada,14,stat_points,1,,64.1%,,,2,32,0,0,0,32
+Meowscarada,14,stat_points,2,,12.3%,,,0,32,2,0,0,32
+Meowscarada,14,stat_points,3,,5.7%,,,0,32,0,0,2,32
+Meowscarada,14,stat_points,4,,2.6%,,,0,2,0,32,0,32
+Meowscarada,14,stat_points,5,,2.4%,,,4,30,18,0,0,14
+Meowscarada,14,stat_points,6,,2.1%,,,0,32,1,0,1,32
+Meowscarada,14,stat_points,7,,1.5%,,,0,0,0,32,2,32
+Meowscarada,14,stat_points,8,,1.0%,,,0,0,1,32,1,32
+Meowscarada,14,stat_points,9,,1.0%,,,20,29,0,0,2,15
+Meowscarada,14,stat_points,10,,1.0%,,,1,32,1,0,0,32
+Meowscarada,14,ability,1,Protean,84.4%,,,,,,,,
+Meowscarada,14,ability,2,Overgrow,15.6%,,,,,,,,

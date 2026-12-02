@@ -1,42 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hippowdon,9,move,1,Earthquake,99.2%,,,,,,,,
-Hippowdon,9,move,2,Yawn,97.1%,,,,,,,,
-Hippowdon,9,move,3,Stealth Rock,71.4%,,,,,,,,
-Hippowdon,9,move,4,Slack Off,60.0%,,,,,,,,
-Hippowdon,9,move,5,Whirlwind,41.3%,,,,,,,,
-Hippowdon,9,move,6,Ice Fang,20.5%,,,,,,,,
-Hippowdon,9,move,7,Protect,9.3%,,,,,,,,
-Hippowdon,9,move,8,Stone Edge,0.8%,,,,,,,,
-Hippowdon,9,move,9,Roar,0.2%,,,,,,,,
-Hippowdon,9,move,10,Rock Tomb,0.1%,,,,,,,,
-Hippowdon,9,held_item,1,Sitrus Berry,47.5%,,,,,,,,
-Hippowdon,9,held_item,2,Leftovers,33.8%,,,,,,,,
-Hippowdon,9,held_item,3,Rocky Helmet,17.1%,,,,,,,,
-Hippowdon,9,held_item,4,Focus Sash,0.2%,,,,,,,,
-Hippowdon,9,held_item,5,Mental Herb,0.1%,,,,,,,,
-Hippowdon,9,teammate,1,Primarina,,,,,,,,,
-Hippowdon,9,teammate,2,Golisopod,,,,,,,,,
-Hippowdon,9,teammate,3,Heatran,,,,,,,,,
-Hippowdon,9,teammate,4,Salamence,,,,,,,,,
-Hippowdon,9,teammate,5,Latios,,,,,,,,,
-Hippowdon,9,teammate,6,Lucario,,,,,,,,,
-Hippowdon,9,teammate,7,Garchomp,,,,,,,,,
-Hippowdon,9,teammate,8,Gholdengo,,,,,,,,,
-Hippowdon,9,teammate,9,Rillaboom,,,,,,,,,
-Hippowdon,9,teammate,10,Aegislash,,,,,,,,,
-Hippowdon,9,stat_alignment,1,Impish,67.9%,Defense,Sp. Atk,,,,,,
-Hippowdon,9,stat_alignment,2,Careful,23.0%,Sp. Def,Sp. Atk,,,,,,
-Hippowdon,9,stat_alignment,3,Relaxed,6.2%,Defense,Speed,,,,,,
-Hippowdon,9,stat_alignment,4,Bold,2.3%,Defense,Attack,,,,,,
-Hippowdon,9,stat_alignment,5,Sassy,0.6%,Sp. Def,Speed,,,,,,
-Hippowdon,9,stat_points,1,,20.9%,,,32,0,2,0,32,0
-Hippowdon,9,stat_points,2,,14.8%,,,32,0,32,0,2,0
-Hippowdon,9,stat_points,3,,14.5%,,,32,0,12,0,22,0
-Hippowdon,9,stat_points,4,,11.3%,,,32,0,22,0,12,0
-Hippowdon,9,stat_points,5,,9.2%,,,32,0,6,0,28,0
-Hippowdon,9,stat_points,6,,3.0%,,,32,0,15,0,19,0
-Hippowdon,9,stat_points,7,,2.2%,,,32,0,13,0,21,0
-Hippowdon,9,stat_points,8,,2.1%,,,0,32,12,0,22,0
-Hippowdon,9,stat_points,9,,2.1%,,,32,0,16,0,18,0
-Hippowdon,9,stat_points,10,,2.0%,,,32,0,20,0,14,0
-Hippowdon,9,ability,1,Sand Stream,100.0%,,,,,,,,
+Hippowdon,8,move,1,Earthquake,99.5%,,,,,,,,
+Hippowdon,8,move,2,Yawn,97.2%,,,,,,,,
+Hippowdon,8,move,3,Stealth Rock,71.9%,,,,,,,,
+Hippowdon,8,move,4,Slack Off,58.7%,,,,,,,,
+Hippowdon,8,move,5,Whirlwind,43.4%,,,,,,,,
+Hippowdon,8,move,6,Ice Fang,16.8%,,,,,,,,
+Hippowdon,8,move,7,Protect,10.1%,,,,,,,,
+Hippowdon,8,move,8,Roar,1.7%,,,,,,,,
+Hippowdon,8,move,9,Stone Edge,0.4%,,,,,,,,
+Hippowdon,8,move,10,Rock Tomb,0.1%,,,,,,,,
+Hippowdon,8,held_item,1,Sitrus Berry,50.8%,,,,,,,,
+Hippowdon,8,held_item,2,Leftovers,30.5%,,,,,,,,
+Hippowdon,8,held_item,3,Rocky Helmet,17.7%,,,,,,,,
+Hippowdon,8,held_item,4,Focus Sash,0.1%,,,,,,,,
+Hippowdon,8,held_item,5,Bright Powder,0.1%,,,,,,,,
+Hippowdon,8,held_item,6,Mental Herb,0.1%,,,,,,,,
+Hippowdon,8,held_item,7,Smooth Rock,0.1%,,,,,,,,
+Hippowdon,8,held_item,8,Red Card,0.1%,,,,,,,,
+Hippowdon,8,teammate,1,Primarina,,,,,,,,,
+Hippowdon,8,teammate,2,Golisopod,,,,,,,,,
+Hippowdon,8,teammate,3,Heatran,,,,,,,,,
+Hippowdon,8,teammate,4,Latios,,,,,,,,,
+Hippowdon,8,teammate,5,Salamence,,,,,,,,,
+Hippowdon,8,teammate,6,Lucario,,,,,,,,,
+Hippowdon,8,teammate,7,Garchomp,,,,,,,,,
+Hippowdon,8,teammate,8,Meowscarada,,,,,,,,,
+Hippowdon,8,teammate,9,Gholdengo,,,,,,,,,
+Hippowdon,8,teammate,10,Rillaboom,,,,,,,,,
+Hippowdon,8,stat_alignment,1,Impish,64.5%,Defense,Sp. Atk,,,,,,
+Hippowdon,8,stat_alignment,2,Careful,22.9%,Sp. Def,Sp. Atk,,,,,,
+Hippowdon,8,stat_alignment,3,Relaxed,8.4%,Defense,Speed,,,,,,
+Hippowdon,8,stat_alignment,4,Bold,2.6%,Defense,Attack,,,,,,
+Hippowdon,8,stat_alignment,5,Sassy,1.6%,Sp. Def,Speed,,,,,,
+Hippowdon,8,stat_points,1,,22.0%,,,32,0,2,0,32,0
+Hippowdon,8,stat_points,2,,21.6%,,,32,0,32,0,2,0
+Hippowdon,8,stat_points,3,,15.4%,,,32,0,12,0,22,0
+Hippowdon,8,stat_points,4,,8.9%,,,32,0,22,0,12,0
+Hippowdon,8,stat_points,5,,6.9%,,,32,0,6,0,28,0
+Hippowdon,8,stat_points,6,,2.2%,,,32,0,15,0,19,0
+Hippowdon,8,stat_points,7,,1.9%,,,32,0,20,0,14,0
+Hippowdon,8,stat_points,8,,1.7%,,,32,0,5,0,28,1
+Hippowdon,8,stat_points,9,,1.6%,,,32,0,18,0,16,0
+Hippowdon,8,stat_points,10,,1.4%,,,32,0,16,0,18,0
+Hippowdon,8,ability,1,Sand Stream,99.7%,,,,,,,,
+Hippowdon,8,ability,2,Sand Force,0.3%,,,,,,,,

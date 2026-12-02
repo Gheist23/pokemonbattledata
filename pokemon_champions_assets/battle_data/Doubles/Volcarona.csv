@@ -1,41 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Volcarona,59,move,1,Rage Powder,93.1%,,,,,,,,
-Volcarona,59,move,2,Struggle Bug,93.1%,,,,,,,,
-Volcarona,59,move,3,Quiver Dance,51.7%,,,,,,,,
-Volcarona,59,move,4,Overheat,44.8%,,,,,,,,
-Volcarona,59,move,5,Fiery Dance,44.8%,,,,,,,,
-Volcarona,59,move,6,Tailwind,31.0%,,,,,,,,
-Volcarona,59,move,7,Protect,24.1%,,,,,,,,
-Volcarona,59,move,8,Heat Wave,10.3%,,,,,,,,
-Volcarona,59,move,9,Bug Buzz,6.9%,,,,,,,,
-Volcarona,59,held_item,1,Sitrus Berry,48.3%,,,,,,,,
-Volcarona,59,held_item,2,Charti Berry,31.0%,,,,,,,,
-Volcarona,59,held_item,3,Rocky Helmet,10.3%,,,,,,,,
-Volcarona,59,held_item,4,Leftovers,3.4%,,,,,,,,
-Volcarona,59,held_item,5,Focus Sash,3.4%,,,,,,,,
-Volcarona,59,held_item,6,Grassy Seed,3.4%,,,,,,,,
-Volcarona,59,teammate,1,Regidrago,,,,,,,,,
-Volcarona,59,teammate,2,Rillaboom,,,,,,,,,
-Volcarona,59,teammate,3,Tyranitar,,,,,,,,,
-Volcarona,59,teammate,4,Excadrill,,,,,,,,,
-Volcarona,59,teammate,5,Floette-Eternal,,,,,,,,,
-Volcarona,59,teammate,6,Sneasler,,,,,,,,,
-Volcarona,59,teammate,7,Gardevoir,,,,,,,,,
-Volcarona,59,teammate,8,Indeedee-F,,,,,,,,,
-Volcarona,59,teammate,9,Basculegion,,,,,,,,,
-Volcarona,59,teammate,10,Froslass,,,,,,,,,
-Volcarona,59,stat_alignment,1,Timid,58.6%,Speed,Attack,,,,,,
-Volcarona,59,stat_alignment,2,Bold,31.0%,Defense,Attack,,,,,,
-Volcarona,59,stat_alignment,3,Modest,6.9%,Sp. Atk,Attack,,,,,,
-Volcarona,59,stat_alignment,4,Calm,3.4%,Sp. Def,Attack,,,,,,
-Volcarona,59,stat_points,1,,44.8%,,,17,0,32,0,0,17
-Volcarona,59,stat_points,2,,13.8%,,,32,0,21,0,0,13
-Volcarona,59,stat_points,3,,13.8%,,,32,0,25,0,0,9
-Volcarona,59,stat_points,4,,10.3%,,,32,0,23,5,1,5
-Volcarona,59,stat_points,5,,3.4%,,,1,0,1,32,0,32
-Volcarona,59,stat_points,6,,3.4%,,,26,0,32,0,8,0
-Volcarona,59,stat_points,7,,3.4%,,,32,0,4,5,1,24
-Volcarona,59,stat_points,8,,3.4%,,,32,0,5,0,6,23
-Volcarona,59,stat_points,9,,3.4%,,,32,0,22,10,2,0
-Volcarona,59,ability,1,Flame Body,96.6%,,,,,,,,
-Volcarona,59,ability,2,Swarm,3.4%,,,,,,,,
+Volcarona,54,move,1,Struggle Bug,71.4%,,,,,,,,
+Volcarona,54,move,2,Rage Powder,55.5%,,,,,,,,
+Volcarona,54,move,3,Quiver Dance,55.5%,,,,,,,,
+Volcarona,54,move,4,Protect,47.1%,,,,,,,,
+Volcarona,54,move,5,Heat Wave,43.7%,,,,,,,,
+Volcarona,54,move,6,Fiery Dance,38.7%,,,,,,,,
+Volcarona,54,move,7,Overheat,25.2%,,,,,,,,
+Volcarona,54,move,8,Tailwind,21.8%,,,,,,,,
+Volcarona,54,move,9,Bug Buzz,21.0%,,,,,,,,
+Volcarona,54,move,10,Giga Drain,16.0%,,,,,,,,
+Volcarona,54,held_item,1,Leftovers,30.3%,,,,,,,,
+Volcarona,54,held_item,2,Sitrus Berry,21.0%,,,,,,,,
+Volcarona,54,held_item,3,Grassy Seed,13.4%,,,,,,,,
+Volcarona,54,held_item,4,Rocky Helmet,12.6%,,,,,,,,
+Volcarona,54,held_item,5,Charti Berry,10.1%,,,,,,,,
+Volcarona,54,held_item,6,Choice Specs,8.4%,,,,,,,,
+Volcarona,54,held_item,7,Focus Sash,4.2%,,,,,,,,
+Volcarona,54,teammate,1,Rillaboom,,,,,,,,,
+Volcarona,54,teammate,2,Regidrago,,,,,,,,,
+Volcarona,54,teammate,3,Basculegion,,,,,,,,,
+Volcarona,54,teammate,4,Floette-Eternal,,,,,,,,,
+Volcarona,54,teammate,5,Raichu,,,,,,,,,
+Volcarona,54,teammate,6,Whimsicott,,,,,,,,,
+Volcarona,54,teammate,7,Sneasler,,,,,,,,,
+Volcarona,54,teammate,8,Froslass,,,,,,,,,
+Volcarona,54,teammate,9,Kingambit,,,,,,,,,
+Volcarona,54,teammate,10,Tyranitar,,,,,,,,,
+Volcarona,54,stat_alignment,1,Modest,37.0%,Sp. Atk,Attack,,,,,,
+Volcarona,54,stat_alignment,2,Timid,34.5%,Speed,Attack,,,,,,
+Volcarona,54,stat_alignment,3,Bold,27.7%,Defense,Attack,,,,,,
+Volcarona,54,stat_alignment,4,Calm,0.8%,Sp. Def,Attack,,,,,,
+Volcarona,54,stat_points,1,,16.0%,,,17,0,32,0,0,17
+Volcarona,54,stat_points,2,,12.6%,,,32,0,10,5,1,18
+Volcarona,54,stat_points,3,,9.2%,,,2,0,0,32,0,32
+Volcarona,54,stat_points,4,,6.7%,,,10,0,0,24,0,32
+Volcarona,54,stat_points,5,,5.9%,,,32,0,21,0,0,13
+Volcarona,54,stat_points,6,,5.0%,,,17,0,19,5,1,24
+Volcarona,54,stat_points,7,,5.0%,,,32,0,2,0,0,32
+Volcarona,54,stat_points,8,,5.0%,,,32,0,32,0,0,0
+Volcarona,54,stat_points,9,,5.0%,,,32,0,32,0,2,0
+Volcarona,54,stat_points,10,,4.2%,,,32,0,25,0,0,9
+Volcarona,54,ability,1,Flame Body,99.2%,,,,,,,,
+Volcarona,54,ability,2,Swarm,0.8%,,,,,,,,

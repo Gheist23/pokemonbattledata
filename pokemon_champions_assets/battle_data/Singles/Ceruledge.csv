@@ -1,40 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ceruledge,62,move,1,Poltergeist,96.3%,,,,,,,,
-Ceruledge,62,move,2,Shadow Sneak,88.1%,,,,,,,,
-Ceruledge,62,move,3,Swords Dance,87.3%,,,,,,,,
-Ceruledge,62,move,4,Bitter Blade,82.8%,,,,,,,,
-Ceruledge,62,move,5,Close Combat,35.1%,,,,,,,,
-Ceruledge,62,move,6,Bulk Up,7.5%,,,,,,,,
-Ceruledge,62,move,7,Will-O-Wisp,3.0%,,,,,,,,
-Ceruledge,62,held_item,1,Focus Sash,88.8%,,,,,,,,
-Ceruledge,62,held_item,2,Leftovers,3.0%,,,,,,,,
-Ceruledge,62,held_item,3,Weakness Policy,2.2%,,,,,,,,
-Ceruledge,62,held_item,4,Assault Vest,2.2%,,,,,,,,
-Ceruledge,62,held_item,5,Shuca Berry,1.5%,,,,,,,,
-Ceruledge,62,held_item,6,Life Orb,1.5%,,,,,,,,
-Ceruledge,62,held_item,7,Grassy Seed,0.7%,,,,,,,,
-Ceruledge,62,teammate,1,Golisopod,,,,,,,,,
-Ceruledge,62,teammate,2,Dragonite,,,,,,,,,
-Ceruledge,62,teammate,3,Primarina,,,,,,,,,
-Ceruledge,62,teammate,4,Garchomp,,,,,,,,,
-Ceruledge,62,teammate,5,Archaludon,,,,,,,,,
-Ceruledge,62,teammate,6,Hippowdon,,,,,,,,,
-Ceruledge,62,teammate,7,Latios,,,,,,,,,
-Ceruledge,62,teammate,8,Lucario,,,,,,,,,
-Ceruledge,62,teammate,9,Gallade,,,,,,,,,
-Ceruledge,62,teammate,10,Salamence,,,,,,,,,
-Ceruledge,62,stat_alignment,1,Adamant,85.1%,Attack,Sp. Atk,,,,,,
-Ceruledge,62,stat_alignment,2,Jolly,13.4%,Speed,Sp. Atk,,,,,,
-Ceruledge,62,stat_alignment,3,Impish,1.5%,Defense,Sp. Atk,,,,,,
-Ceruledge,62,stat_points,1,,28.4%,,,2,32,0,0,0,32
-Ceruledge,62,stat_points,2,,27.6%,,,1,32,1,0,0,32
-Ceruledge,62,stat_points,3,,14.9%,,,0,32,2,0,0,32
-Ceruledge,62,stat_points,4,,10.4%,,,1,32,0,0,1,32
-Ceruledge,62,stat_points,5,,4.5%,,,1,32,0,0,3,30
-Ceruledge,62,stat_points,6,,2.2%,,,1,32,0,0,0,32
-Ceruledge,62,stat_points,7,,2.2%,,,30,31,4,0,1,0
-Ceruledge,62,stat_points,8,,1.5%,,,25,25,8,0,0,8
-Ceruledge,62,stat_points,9,,1.5%,,,31,0,32,0,0,3
-Ceruledge,62,stat_points,10,,1.5%,,,32,0,21,0,13,0
-Ceruledge,62,ability,1,Weak Armor,79.1%,,,,,,,,
-Ceruledge,62,ability,2,Flash Fire,20.9%,,,,,,,,
+Ceruledge,58,move,1,Shadow Sneak,92.0%,,,,,,,,
+Ceruledge,58,move,2,Bitter Blade,91.4%,,,,,,,,
+Ceruledge,58,move,3,Poltergeist,82.0%,,,,,,,,
+Ceruledge,58,move,4,Swords Dance,78.4%,,,,,,,,
+Ceruledge,58,move,5,Close Combat,33.4%,,,,,,,,
+Ceruledge,58,move,6,Bulk Up,13.3%,,,,,,,,
+Ceruledge,58,move,7,Destiny Bond,3.3%,,,,,,,,
+Ceruledge,58,move,8,Psycho Cut,3.0%,,,,,,,,
+Ceruledge,58,move,9,Iron Head,1.5%,,,,,,,,
+Ceruledge,58,move,10,Will-O-Wisp,1.2%,,,,,,,,
+Ceruledge,58,held_item,1,Focus Sash,69.5%,,,,,,,,
+Ceruledge,58,held_item,2,Leftovers,8.0%,,,,,,,,
+Ceruledge,58,held_item,3,Life Orb,7.4%,,,,,,,,
+Ceruledge,58,held_item,4,Weakness Policy,3.8%,,,,,,,,
+Ceruledge,58,held_item,5,Grassy Seed,3.8%,,,,,,,,
+Ceruledge,58,held_item,6,Assault Vest,2.7%,,,,,,,,
+Ceruledge,58,held_item,7,Sitrus Berry,2.1%,,,,,,,,
+Ceruledge,58,held_item,8,Air Balloon,1.2%,,,,,,,,
+Ceruledge,58,held_item,9,Shuca Berry,0.9%,,,,,,,,
+Ceruledge,58,held_item,10,Rindo Berry,0.6%,,,,,,,,
+Ceruledge,58,teammate,1,Golisopod,,,,,,,,,
+Ceruledge,58,teammate,2,Latios,,,,,,,,,
+Ceruledge,58,teammate,3,Primarina,,,,,,,,,
+Ceruledge,58,teammate,4,Garchomp,,,,,,,,,
+Ceruledge,58,teammate,5,Lucario,,,,,,,,,
+Ceruledge,58,teammate,6,Hippowdon,,,,,,,,,
+Ceruledge,58,teammate,7,Dragonite,,,,,,,,,
+Ceruledge,58,teammate,8,Dondozo,,,,,,,,,
+Ceruledge,58,teammate,9,Greninja,,,,,,,,,
+Ceruledge,58,teammate,10,Corviknight,,,,,,,,,
+Ceruledge,58,stat_alignment,1,Adamant,84.0%,Attack,Sp. Atk,,,,,,
+Ceruledge,58,stat_alignment,2,Jolly,12.4%,Speed,Sp. Atk,,,,,,
+Ceruledge,58,stat_alignment,3,Impish,2.7%,Defense,Sp. Atk,,,,,,
+Ceruledge,58,stat_alignment,4,Careful,0.9%,Sp. Def,Sp. Atk,,,,,,
+Ceruledge,58,stat_points,1,,26.9%,,,2,32,0,0,0,32
+Ceruledge,58,stat_points,2,,20.1%,,,1,32,1,0,0,32
+Ceruledge,58,stat_points,3,,7.1%,,,0,32,2,0,0,32
+Ceruledge,58,stat_points,4,,5.0%,,,1,30,0,0,3,32
+Ceruledge,58,stat_points,5,,4.7%,,,1,32,0,0,1,32
+Ceruledge,58,stat_points,6,,4.1%,,,0,32,0,0,2,32
+Ceruledge,58,stat_points,7,,4.1%,,,1,32,32,0,0,1
+Ceruledge,58,stat_points,8,,3.8%,,,17,22,15,0,0,12
+Ceruledge,58,stat_points,9,,3.0%,,,0,32,0,0,0,32
+Ceruledge,58,stat_points,10,,3.0%,,,31,25,1,0,0,9
+Ceruledge,58,ability,1,Weak Armor,64.8%,,,,,,,,
+Ceruledge,58,ability,2,Flash Fire,35.2%,,,,,,,,

@@ -1,35 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slurpuff,113,move,1,Yawn,100.0%,,,,,,,,
-Slurpuff,113,move,2,Sticky Web,100.0%,,,,,,,,
-Slurpuff,113,move,3,Misty Explosion,63.6%,,,,,,,,
-Slurpuff,113,move,4,Wish,36.4%,,,,,,,,
-Slurpuff,113,move,5,Copycat,36.4%,,,,,,,,
-Slurpuff,113,move,6,Dazzling Gleam,33.3%,,,,,,,,
-Slurpuff,113,move,7,Endeavor,21.2%,,,,,,,,
-Slurpuff,113,move,8,Draining Kiss,6.1%,,,,,,,,
-Slurpuff,113,move,9,Flamethrower,3.0%,,,,,,,,
-Slurpuff,113,held_item,1,Red Card,75.8%,,,,,,,,
-Slurpuff,113,held_item,2,Sitrus Berry,18.2%,,,,,,,,
-Slurpuff,113,held_item,3,Oran Berry,3.0%,,,,,,,,
-Slurpuff,113,held_item,4,Focus Sash,3.0%,,,,,,,,
-Slurpuff,113,teammate,1,Gyarados,,,,,,,,,
-Slurpuff,113,teammate,2,Zangoose,,,,,,,,,
-Slurpuff,113,teammate,3,Latias,,,,,,,,,
-Slurpuff,113,teammate,4,Volcarona,,,,,,,,,
-Slurpuff,113,teammate,5,Terrakion,,,,,,,,,
-Slurpuff,113,teammate,6,Toxtricity-Low-Key,,,,,,,,,
-Slurpuff,113,teammate,7,Tatsugiri,,,,,,,,,
-Slurpuff,113,teammate,8,Garchomp,,,,,,,,,
-Slurpuff,113,teammate,9,Absol,,,,,,,,,
-Slurpuff,113,teammate,10,Infernape,,,,,,,,,
-Slurpuff,113,stat_alignment,1,Bold,57.6%,Defense,Attack,,,,,,
-Slurpuff,113,stat_alignment,2,Jolly,36.4%,Speed,Sp. Atk,,,,,,
-Slurpuff,113,stat_alignment,3,Mild,3.0%,Sp. Atk,Defense,,,,,,
-Slurpuff,113,stat_alignment,4,Calm,3.0%,Sp. Def,Attack,,,,,,
-Slurpuff,113,stat_points,1,,36.4%,,,32,0,0,0,12,22
-Slurpuff,113,stat_points,2,,27.3%,,,32,0,11,0,3,20
-Slurpuff,113,stat_points,3,,24.2%,,,32,0,4,0,19,11
-Slurpuff,113,stat_points,4,,6.1%,,,32,0,11,0,1,22
-Slurpuff,113,stat_points,5,,3.0%,,,0,0,0,32,0,32
-Slurpuff,113,stat_points,6,,3.0%,,,24,0,2,0,31,9
-Slurpuff,113,ability,1,Unburden,100.0%,,,,,,,,
+Slurpuff,132,move,1,Sticky Web,100.0%,,,,,,,,
+Slurpuff,132,move,2,Yawn,92.7%,,,,,,,,
+Slurpuff,132,move,3,Misty Explosion,56.1%,,,,,,,,
+Slurpuff,132,move,4,Dazzling Gleam,36.6%,,,,,,,,
+Slurpuff,132,move,5,Endeavor,34.1%,,,,,,,,
+Slurpuff,132,move,6,Wish,29.3%,,,,,,,,
+Slurpuff,132,move,7,Copycat,29.3%,,,,,,,,
+Slurpuff,132,move,8,Flamethrower,9.8%,,,,,,,,
+Slurpuff,132,move,9,Substitute,7.3%,,,,,,,,
+Slurpuff,132,move,10,Draining Kiss,4.9%,,,,,,,,
+Slurpuff,132,held_item,1,Red Card,68.3%,,,,,,,,
+Slurpuff,132,held_item,2,Sitrus Berry,24.4%,,,,,,,,
+Slurpuff,132,held_item,3,Focus Sash,4.9%,,,,,,,,
+Slurpuff,132,held_item,4,Oran Berry,2.4%,,,,,,,,
+Slurpuff,132,teammate,1,Zangoose,,,,,,,,,
+Slurpuff,132,teammate,2,Gyarados,,,,,,,,,
+Slurpuff,132,teammate,3,Latias,,,,,,,,,
+Slurpuff,132,teammate,4,Absol,,,,,,,,,
+Slurpuff,132,teammate,5,Garchomp,,,,,,,,,
+Slurpuff,132,teammate,6,Heatran,,,,,,,,,
+Slurpuff,132,teammate,7,Volcarona,,,,,,,,,
+Slurpuff,132,teammate,8,Terrakion,,,,,,,,,
+Slurpuff,132,teammate,9,Toxtricity-Low-Key,,,,,,,,,
+Slurpuff,132,teammate,10,Tatsugiri,,,,,,,,,
+Slurpuff,132,stat_alignment,1,Bold,56.1%,Defense,Attack,,,,,,
+Slurpuff,132,stat_alignment,2,Jolly,29.3%,Speed,Sp. Atk,,,,,,
+Slurpuff,132,stat_alignment,3,Timid,9.8%,Speed,Attack,,,,,,
+Slurpuff,132,stat_alignment,4,Mild,2.4%,Sp. Atk,Defense,,,,,,
+Slurpuff,132,stat_alignment,5,Calm,2.4%,Sp. Def,Attack,,,,,,
+Slurpuff,132,stat_points,1,,29.3%,,,32,0,0,0,12,22
+Slurpuff,132,stat_points,2,,24.4%,,,32,0,4,0,19,11
+Slurpuff,132,stat_points,3,,22.0%,,,32,0,11,0,3,20
+Slurpuff,132,stat_points,4,,7.3%,,,32,0,0,2,0,32
+Slurpuff,132,stat_points,5,,4.9%,,,0,0,0,32,0,32
+Slurpuff,132,stat_points,6,,4.9%,,,32,0,11,0,1,22
+Slurpuff,132,stat_points,7,,4.9%,,,32,0,16,0,0,18
+Slurpuff,132,stat_points,8,,2.4%,,,24,0,2,0,31,9
+Slurpuff,132,ability,1,Unburden,100.0%,,,,,,,,

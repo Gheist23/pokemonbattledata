@@ -1,40 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Latios,36,move,1,Draco Meteor,92.6%,,,,,,,,
-Latios,36,move,2,Luster Purge,85.2%,,,,,,,,
-Latios,36,move,3,Protect,54.3%,,,,,,,,
-Latios,36,move,4,Tailwind,42.0%,,,,,,,,
-Latios,36,move,5,Aura Sphere,38.3%,,,,,,,,
-Latios,36,move,6,Ice Beam,28.4%,,,,,,,,
-Latios,36,move,7,Flip Turn,13.6%,,,,,,,,
-Latios,36,move,8,Thunder,12.3%,,,,,,,,
-Latios,36,move,9,Calm Mind,11.1%,,,,,,,,
-Latios,36,move,10,Grass Knot,8.6%,,,,,,,,
-Latios,36,held_item,1,Latiosite,27.2%,,,,,,,,
-Latios,36,held_item,2,Choice Scarf,24.7%,,,,,,,,
-Latios,36,held_item,3,Life Orb,19.8%,,,,,,,,
-Latios,36,held_item,4,Choice Specs,19.8%,,,,,,,,
-Latios,36,held_item,5,Focus Sash,6.2%,,,,,,,,
-Latios,36,held_item,6,Grassy Seed,2.5%,,,,,,,,
-Latios,36,teammate,1,Rillaboom,,,,,,,,,
-Latios,36,teammate,2,Heatran,,,,,,,,,
-Latios,36,teammate,3,Incineroar,,,,,,,,,
-Latios,36,teammate,4,Floette-Eternal,,,,,,,,,
-Latios,36,teammate,5,Sneasler,,,,,,,,,
-Latios,36,teammate,6,Farigiraf,,,,,,,,,
-Latios,36,teammate,7,Excadrill,,,,,,,,,
-Latios,36,teammate,8,Regieleki,,,,,,,,,
-Latios,36,teammate,9,Kingambit,,,,,,,,,
-Latios,36,teammate,10,Gholdengo,,,,,,,,,
-Latios,36,stat_alignment,1,Timid,82.7%,Speed,Attack,,,,,,
-Latios,36,stat_alignment,2,Modest,17.3%,Sp. Atk,Attack,,,,,,
-Latios,36,stat_points,1,,44.4%,,,2,0,0,32,0,32
-Latios,36,stat_points,2,,16.0%,,,1,0,1,32,0,32
-Latios,36,stat_points,3,,13.6%,,,24,0,0,10,0,32
-Latios,36,stat_points,4,,9.9%,,,0,0,2,32,0,32
-Latios,36,stat_points,5,,6.2%,,,2,0,27,5,0,32
-Latios,36,stat_points,6,,3.7%,,,32,0,18,10,0,6
-Latios,36,stat_points,7,,2.5%,,,14,0,0,32,0,20
-Latios,36,stat_points,8,,1.2%,,,0,0,0,32,2,32
-Latios,36,stat_points,9,,1.2%,,,8,0,1,32,0,25
-Latios,36,stat_points,10,,1.2%,,,12,0,2,32,0,20
+Latios,36,move,1,Luster Purge,92.8%,,,,,,,,
+Latios,36,move,2,Draco Meteor,89.9%,,,,,,,,
+Latios,36,move,3,Protect,54.0%,,,,,,,,
+Latios,36,move,4,Tailwind,35.3%,,,,,,,,
+Latios,36,move,5,Aura Sphere,31.7%,,,,,,,,
+Latios,36,move,6,Ice Beam,17.6%,,,,,,,,
+Latios,36,move,7,Flip Turn,13.3%,,,,,,,,
+Latios,36,move,8,Dragon Pulse,12.2%,,,,,,,,
+Latios,36,move,9,Trick,9.0%,,,,,,,,
+Latios,36,move,10,Thunderbolt,8.6%,,,,,,,,
+Latios,36,held_item,1,Life Orb,21.9%,,,,,,,,
+Latios,36,held_item,2,Choice Specs,21.6%,,,,,,,,
+Latios,36,held_item,3,Latiosite,20.9%,,,,,,,,
+Latios,36,held_item,4,Choice Scarf,15.1%,,,,,,,,
+Latios,36,held_item,5,Focus Sash,8.3%,,,,,,,,
+Latios,36,held_item,6,Assault Vest,6.1%,,,,,,,,
+Latios,36,held_item,7,Mirror Herb,1.4%,,,,,,,,
+Latios,36,held_item,8,Colbur Berry,1.4%,,,,,,,,
+Latios,36,held_item,9,Grassy Seed,1.4%,,,,,,,,
+Latios,36,held_item,10,Haban Berry,1.1%,,,,,,,,
+Latios,36,teammate,1,Heatran,,,,,,,,,
+Latios,36,teammate,2,Rillaboom,,,,,,,,,
+Latios,36,teammate,3,Sneasler,,,,,,,,,
+Latios,36,teammate,4,Whimsicott,,,,,,,,,
+Latios,36,teammate,5,Kingambit,,,,,,,,,
+Latios,36,teammate,6,Floette-Eternal,,,,,,,,,
+Latios,36,teammate,7,Basculegion,,,,,,,,,
+Latios,36,teammate,8,Farigiraf,,,,,,,,,
+Latios,36,teammate,9,Incineroar,,,,,,,,,
+Latios,36,teammate,10,Primarina,,,,,,,,,
+Latios,36,stat_alignment,1,Timid,77.7%,Speed,Attack,,,,,,
+Latios,36,stat_alignment,2,Modest,22.3%,Sp. Atk,Attack,,,,,,
+Latios,36,stat_points,1,,55.8%,,,2,0,0,32,0,32
+Latios,36,stat_points,2,,4.7%,,,1,0,1,32,0,32
+Latios,36,stat_points,3,,4.7%,,,4,0,17,20,0,25
+Latios,36,stat_points,4,,4.0%,,,0,0,2,32,0,32
+Latios,36,stat_points,5,,4.0%,,,4,0,0,32,0,30
+Latios,36,stat_points,6,,4.0%,,,24,0,0,10,0,32
+Latios,36,stat_points,7,,3.2%,,,10,0,1,26,1,28
+Latios,36,stat_points,8,,3.2%,,,12,0,10,32,1,11
+Latios,36,stat_points,9,,2.5%,,,1,0,0,32,0,32
+Latios,36,stat_points,10,,1.8%,,,2,0,27,5,0,32
 Latios,36,ability,1,Levitate,100.0%,,,,,,,,

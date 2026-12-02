@@ -1,40 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Vanilluxe,64,move,1,Blizzard,95.2%,,,,,,,,
-Vanilluxe,64,move,2,Freeze-Dry,77.6%,,,,,,,,
-Vanilluxe,64,move,3,Ice Shard,72.8%,,,,,,,,
-Vanilluxe,64,move,4,Sheer Cold,48.8%,,,,,,,,
-Vanilluxe,64,move,5,Mirror Coat,45.6%,,,,,,,,
-Vanilluxe,64,move,6,Aurora Veil,37.6%,,,,,,,,
-Vanilluxe,64,move,7,Taunt,20.8%,,,,,,,,
-Vanilluxe,64,move,8,Flash Cannon,1.6%,,,,,,,,
-Vanilluxe,64,held_item,1,Never-Melt Ice,35.2%,,,,,,,,
-Vanilluxe,64,held_item,2,Light Clay,27.2%,,,,,,,,
-Vanilluxe,64,held_item,3,Focus Sash,26.4%,,,,,,,,
-Vanilluxe,64,held_item,4,Assault Vest,9.6%,,,,,,,,
-Vanilluxe,64,held_item,5,Choice Scarf,1.6%,,,,,,,,
-Vanilluxe,64,teammate,1,Garchomp,,,,,,,,,
-Vanilluxe,64,teammate,2,Lucario,,,,,,,,,
-Vanilluxe,64,teammate,3,Basculegion,,,,,,,,,
-Vanilluxe,64,teammate,4,Primarina,,,,,,,,,
-Vanilluxe,64,teammate,5,Dragonite,,,,,,,,,
-Vanilluxe,64,teammate,6,Golisopod,,,,,,,,,
-Vanilluxe,64,teammate,7,Gengar,,,,,,,,,
-Vanilluxe,64,teammate,8,Charizard,,,,,,,,,
-Vanilluxe,64,teammate,9,Mimikyu,,,,,,,,,
-Vanilluxe,64,teammate,10,Starmie,,,,,,,,,
-Vanilluxe,64,stat_alignment,1,Modest,50.4%,Sp. Atk,Attack,,,,,,
-Vanilluxe,64,stat_alignment,2,Calm,20.0%,Sp. Def,Attack,,,,,,
-Vanilluxe,64,stat_alignment,3,Rash,17.6%,Sp. Atk,Sp. Def,,,,,,
-Vanilluxe,64,stat_alignment,4,Timid,10.4%,Speed,Attack,,,,,,
-Vanilluxe,64,stat_alignment,5,Bold,1.6%,Defense,Attack,,,,,,
-Vanilluxe,64,stat_points,1,,20.0%,,,32,0,24,0,10,0
-Vanilluxe,64,stat_points,2,,16.8%,,,1,0,1,32,0,32
-Vanilluxe,64,stat_points,3,,13.6%,,,27,0,0,29,0,10
-Vanilluxe,64,stat_points,4,,9.6%,,,2,0,0,32,0,32
-Vanilluxe,64,stat_points,5,,8.0%,,,23,0,0,23,0,20
-Vanilluxe,64,stat_points,6,,7.2%,,,32,0,0,32,0,2
-Vanilluxe,64,stat_points,7,,4.8%,,,0,0,0,20,16,30
-Vanilluxe,64,stat_points,8,,3.2%,,,25,0,0,32,1,8
-Vanilluxe,64,stat_points,9,,3.2%,,,25,0,1,25,0,15
-Vanilluxe,64,stat_points,10,,2.4%,,,31,0,2,32,0,1
-Vanilluxe,64,ability,1,Snow Warning,100.0%,,,,,,,,
+Vanilluxe,67,move,1,Freeze-Dry,88.6%,,,,,,,,
+Vanilluxe,67,move,2,Blizzard,81.6%,,,,,,,,
+Vanilluxe,67,move,3,Ice Shard,72.7%,,,,,,,,
+Vanilluxe,67,move,4,Aurora Veil,50.6%,,,,,,,,
+Vanilluxe,67,move,5,Sheer Cold,40.8%,,,,,,,,
+Vanilluxe,67,move,6,Mirror Coat,30.6%,,,,,,,,
+Vanilluxe,67,move,7,Taunt,24.1%,,,,,,,,
+Vanilluxe,67,move,8,Substitute,10.2%,,,,,,,,
+Vanilluxe,67,move,9,Flash Cannon,0.8%,,,,,,,,
+Vanilluxe,67,held_item,1,Never-Melt Ice,44.5%,,,,,,,,
+Vanilluxe,67,held_item,2,Focus Sash,18.4%,,,,,,,,
+Vanilluxe,67,held_item,3,Light Clay,17.6%,,,,,,,,
+Vanilluxe,67,held_item,4,Leftovers,10.2%,,,,,,,,
+Vanilluxe,67,held_item,5,Assault Vest,6.9%,,,,,,,,
+Vanilluxe,67,held_item,6,Choice Scarf,1.2%,,,,,,,,
+Vanilluxe,67,held_item,7,Life Orb,0.8%,,,,,,,,
+Vanilluxe,67,held_item,8,Sitrus Berry,0.4%,,,,,,,,
+Vanilluxe,67,teammate,1,Garchomp,,,,,,,,,
+Vanilluxe,67,teammate,2,Heatran,,,,,,,,,
+Vanilluxe,67,teammate,3,Starmie,,,,,,,,,
+Vanilluxe,67,teammate,4,Golisopod,,,,,,,,,
+Vanilluxe,67,teammate,5,Basculegion,,,,,,,,,
+Vanilluxe,67,teammate,6,Gholdengo,,,,,,,,,
+Vanilluxe,67,teammate,7,Dragonite,,,,,,,,,
+Vanilluxe,67,teammate,8,Mimikyu,,,,,,,,,
+Vanilluxe,67,teammate,9,Lucario,,,,,,,,,
+Vanilluxe,67,teammate,10,Charizard,,,,,,,,,
+Vanilluxe,67,stat_alignment,1,Modest,54.7%,Sp. Atk,Attack,,,,,,
+Vanilluxe,67,stat_alignment,2,Bold,13.1%,Defense,Attack,,,,,,
+Vanilluxe,67,stat_alignment,3,Timid,10.6%,Speed,Attack,,,,,,
+Vanilluxe,67,stat_alignment,4,Calm,10.6%,Sp. Def,Attack,,,,,,
+Vanilluxe,67,stat_alignment,5,Rash,9.0%,Sp. Atk,Sp. Def,,,,,,
+Vanilluxe,67,stat_alignment,6,Quiet,2.0%,Sp. Atk,Speed,,,,,,
+Vanilluxe,67,stat_points,1,,12.2%,,,25,0,1,25,0,15
+Vanilluxe,67,stat_points,2,,10.2%,,,31,0,32,0,0,3
+Vanilluxe,67,stat_points,3,,10.2%,,,32,0,24,0,10,0
+Vanilluxe,67,stat_points,4,,9.0%,,,1,0,1,32,0,32
+Vanilluxe,67,stat_points,5,,6.9%,,,0,0,0,20,16,30
+Vanilluxe,67,stat_points,6,,6.9%,,,27,0,0,29,0,10
+Vanilluxe,67,stat_points,7,,5.3%,,,2,0,0,32,0,32
+Vanilluxe,67,stat_points,8,,5.3%,,,25,0,0,32,1,8
+Vanilluxe,67,stat_points,9,,4.5%,,,23,0,0,23,0,20
+Vanilluxe,67,stat_points,10,,4.1%,,,31,0,3,32,0,0
+Vanilluxe,67,ability,1,Snow Warning,100.0%,,,,,,,,

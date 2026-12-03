@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slowbro,115,move,1,Scald,90.4%,,,,,,,,
-Slowbro,115,move,2,Ice Beam,57.3%,,,,,,,,
-Slowbro,115,move,3,Slack Off,44.6%,,,,,,,,
-Slowbro,115,move,4,Iron Defense,43.3%,,,,,,,,
-Slowbro,115,move,5,Flamethrower,28.0%,,,,,,,,
-Slowbro,115,move,6,Trick Room,24.8%,,,,,,,,
-Slowbro,115,move,7,Yawn,24.2%,,,,,,,,
-Slowbro,115,move,8,Calm Mind,24.2%,,,,,,,,
-Slowbro,115,move,9,Psychic,21.7%,,,,,,,,
-Slowbro,115,move,10,Body Press,14.6%,,,,,,,,
-Slowbro,115,held_item,1,Slowbronite,44.6%,,,,,,,,
-Slowbro,115,held_item,2,Leftovers,24.2%,,,,,,,,
-Slowbro,115,held_item,3,Choice Specs,17.2%,,,,,,,,
-Slowbro,115,held_item,4,Assault Vest,13.4%,,,,,,,,
-Slowbro,115,held_item,5,Sitrus Berry,0.6%,,,,,,,,
-Slowbro,115,teammate,1,Garchomp,,,,,,,,,
-Slowbro,115,teammate,2,Heatran,,,,,,,,,
-Slowbro,115,teammate,3,Tyranitar,,,,,,,,,
-Slowbro,115,teammate,4,Rillaboom,,,,,,,,,
-Slowbro,115,teammate,5,Mawile,,,,,,,,,
-Slowbro,115,teammate,6,Porygon-Z,,,,,,,,,
-Slowbro,115,teammate,7,Golisopod,,,,,,,,,
-Slowbro,115,teammate,8,Regieleki,,,,,,,,,
-Slowbro,115,teammate,9,Gholdengo,,,,,,,,,
-Slowbro,115,teammate,10,Gliscor,,,,,,,,,
-Slowbro,115,stat_alignment,1,Bold,37.6%,Defense,Attack,,,,,,
-Slowbro,115,stat_alignment,2,Modest,28.7%,Sp. Atk,Attack,,,,,,
-Slowbro,115,stat_alignment,3,Relaxed,24.2%,Defense,Speed,,,,,,
-Slowbro,115,stat_alignment,4,Calm,9.6%,Sp. Def,Attack,,,,,,
-Slowbro,115,stat_points,1,,24.2%,,,6,0,32,0,28,0
-Slowbro,115,stat_points,2,,18.5%,,,32,0,24,0,10,0
-Slowbro,115,stat_points,3,,10.8%,,,31,0,5,30,0,0
-Slowbro,115,stat_points,4,,8.9%,,,32,0,2,0,32,0
-Slowbro,115,stat_points,5,,8.3%,,,31,0,3,32,0,0
-Slowbro,115,stat_points,6,,7.0%,,,32,0,32,0,2,0
-Slowbro,115,stat_points,7,,5.1%,,,29,0,32,0,5,0
-Slowbro,115,stat_points,8,,5.1%,,,31,0,16,19,0,0
-Slowbro,115,stat_points,9,,4.5%,,,31,0,22,8,4,1
-Slowbro,115,stat_points,10,,4.5%,,,32,0,20,0,14,0
-Slowbro,115,ability,1,Regenerator,91.1%,,,,,,,,
-Slowbro,115,ability,2,Oblivious,8.9%,,,,,,,,
+Slowbro,117,move,1,Scald,91.4%,,,,,,,,
+Slowbro,117,move,2,Ice Beam,66.2%,,,,,,,,
+Slowbro,117,move,3,Slack Off,39.5%,,,,,,,,
+Slowbro,117,move,4,Iron Defense,37.6%,,,,,,,,
+Slowbro,117,move,5,Flamethrower,34.2%,,,,,,,,
+Slowbro,117,move,6,Trick Room,24.1%,,,,,,,,
+Slowbro,117,move,7,Yawn,23.3%,,,,,,,,
+Slowbro,117,move,8,Psychic,19.5%,,,,,,,,
+Slowbro,117,move,9,Body Press,16.9%,,,,,,,,
+Slowbro,117,move,10,Calm Mind,15.8%,,,,,,,,
+Slowbro,117,held_item,1,Slowbronite,38.3%,,,,,,,,
+Slowbro,117,held_item,2,Leftovers,23.3%,,,,,,,,
+Slowbro,117,held_item,3,Choice Specs,22.9%,,,,,,,,
+Slowbro,117,held_item,4,Assault Vest,13.9%,,,,,,,,
+Slowbro,117,held_item,5,Sitrus Berry,0.8%,,,,,,,,
+Slowbro,117,held_item,6,Rocky Helmet,0.8%,,,,,,,,
+Slowbro,117,teammate,1,Garchomp,,,,,,,,,
+Slowbro,117,teammate,2,Heatran,,,,,,,,,
+Slowbro,117,teammate,3,Tyranitar,,,,,,,,,
+Slowbro,117,teammate,4,Rillaboom,,,,,,,,,
+Slowbro,117,teammate,5,Mawile,,,,,,,,,
+Slowbro,117,teammate,6,Porygon-Z,,,,,,,,,
+Slowbro,117,teammate,7,Golisopod,,,,,,,,,
+Slowbro,117,teammate,8,Gliscor,,,,,,,,,
+Slowbro,117,teammate,9,Salamence,,,,,,,,,
+Slowbro,117,teammate,10,Regieleki,,,,,,,,,
+Slowbro,117,stat_alignment,1,Modest,36.1%,Sp. Atk,Attack,,,,,,
+Slowbro,117,stat_alignment,2,Bold,34.2%,Defense,Attack,,,,,,
+Slowbro,117,stat_alignment,3,Relaxed,23.3%,Defense,Speed,,,,,,
+Slowbro,117,stat_alignment,4,Calm,6.4%,Sp. Def,Attack,,,,,,
+Slowbro,117,stat_points,1,,23.3%,,,6,0,32,0,28,0
+Slowbro,117,stat_points,2,,12.0%,,,32,0,24,0,10,0
+Slowbro,117,stat_points,3,,12.0%,,,32,0,32,0,2,0
+Slowbro,117,stat_points,4,,7.9%,,,32,0,0,32,2,0
+Slowbro,117,stat_points,5,,6.8%,,,32,0,2,0,32,0
+Slowbro,117,stat_points,6,,6.4%,,,31,0,5,30,0,0
+Slowbro,117,stat_points,7,,5.3%,,,31,0,16,19,0,0
+Slowbro,117,stat_points,8,,4.9%,,,13,0,0,32,21,0
+Slowbro,117,stat_points,9,,4.9%,,,31,0,3,32,0,0
+Slowbro,117,stat_points,10,,4.5%,,,31,0,22,8,4,1
+Slowbro,117,ability,1,Regenerator,94.7%,,,,,,,,
+Slowbro,117,ability,2,Oblivious,5.3%,,,,,,,,

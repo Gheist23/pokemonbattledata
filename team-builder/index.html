@@ -39,13 +39,13 @@
     "isPartOf": { "@id": "https://championsbattledata.com/#website" }
   }
   </script>
-  <link rel="stylesheet" href="/styles.css?v=3ee8a6f263" />
+  <link rel="stylesheet" href="/styles.css?v=b02e489b10" />
   <link rel="stylesheet" href="/builder/builder.css?v=cd997ebec2" />
   <link rel="stylesheet" href="/builder/tournament.css?v=cc6cd9c755" />
   <link rel="stylesheet" href="/builder/optimize.css?v=cc1c962961" />
   <link rel="stylesheet" href="/builder/suggest.css?v=cf537323e9" />
-  <link rel="modulepreload" href="/builder/engine.js" />
-  <link rel="modulepreload" href="/builder/common.js" />
+  <link rel="modulepreload" href="/builder/v/5ad5bce40d/engine.js" />
+  <link rel="modulepreload" href="/builder/v/5ad5bce40d/common.js" />
 </head>
 <body class="page-builder page-team-builder">
   <a class="skip-link" href="#builderApp">Skip to the Team Builder</a>
@@ -139,15 +139,28 @@
     <p>This fan-made project is not affiliated with, endorsed by, or sponsored by Pokemon, Nintendo, Game Freak, or Creatures Inc. <a href="/license.html">License</a>.</p>
   </footer>
 
-  <!-- ?v= is the PRICE this module quotes. /builder/*.js is served max-age=14400 by
-       Cloudflare whatever _headers says, so without a new URL a returning visitor can
-       read the old price in the gate for four hours after a price change while the
-       checkout already charges the new one. Keyed on the price, not a date, so that
-       tests/run-pricing.mjs can refuse a price change that forgets to bump it.
-       The optional ".N" after the price is a plain refresh: bump it to make every returning
-       visitor load a changed page module at once without the price moving. .1 (2 Dec 2026)
-       took the word "percentile" off the score cards, which cached copies went on showing. -->
-  <script type="module" src="/builder/builder-page.js?v=p9-89.1"></script>
+  <!-- /builder/v/<version>/ is ONE version for the whole module graph, and the hash of
+       every module's name and bytes. /builder/*.js is served max-age=14400 by Cloudflare
+       whatever _headers says, so without a new URL a returning visitor runs the previous
+       deploy for four hours -- reading the old price in the gate while the checkout
+       already charges the new one.
+
+       The version is in the PATH and not a ?v= query because a relative specifier
+       resolves against the importer's URL with the query DROPPED: a token on this entry
+       refreshed only this file, leaving `./engine.js` and the other 69 modules on the old
+       cached copies, and a stale import whose exports no longer match refuses the WHOLE
+       graph -- the page then never runs and nor does its own error handling. A path
+       segment is inherited instead, so the 70 static imports, the dynamic
+       import("./screenshot-import.js") and the Worker URL all come from this one version.
+       The worker is the case that forced this: analysis-worker.js has 16 imports of its
+       own and new Worker(new URL(…, import.meta.url)) drops a query too, so versioning
+       only the page would have put a fresh page against a stale worker.
+
+       Written by tools/stamp-assets.mjs; do not hand-edit. It replaced a hand-turned
+       ?v=p<monthly>-<yearly>[.N] token on 3 Dec 2026 -- computed from the bytes, so it
+       cannot be forgotten the way that one could. tests/run-pricing.mjs pins it to the
+       current hash. Served by functions/builder/v/[version]/[[path]].js. -->
+  <script type="module" src="/builder/v/5ad5bce40d/builder-page.js"></script>
   <script>
   // A stale-module guard. The site asks Cloudflare for `no-cache` on /builder/*; measured on
   // the live site it answers `max-age=14400`, so a returning visitor pairs today's HTML with

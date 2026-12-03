@@ -231,7 +231,22 @@ createServer(async (req, res) => {
       if (req.method === "GET") return send(res, await campaign.onRequestGet({ request, params, env }));
       return send(res, new Response("", { status: 405 }));
     }
-    let path = normalize(decodeURIComponent(url.pathname)).replace(/^([/\\])+/, "");
+    // --- the module graph's version lives in the PATH ---
+    // In production `/builder/v/<version>/<file>` is served by
+    // functions/builder/v/[version]/[[path]].js, which exists so that relative
+    // imports, the dynamic import and the Worker URL all INHERIT the version
+    // instead of dropping it the way a `?v=` query does. Here the version is
+    // simply stripped and the real file served, which is the same thing that
+    // Function does -- it ignores the version too.
+    //
+    // Note what this does NOT do: the browser still keys its module map on the
+    // REQUEST url, so a page loaded from `/builder/v/<v>/` and an
+    // `import("/builder/store.js")` typed by a test are two different module
+    // instances with two different copies of module state. Anything driving a
+    // page here must resolve against the page's own entry (tests/run-scroll-anchor.mjs
+    // does, via __bd()).
+    const versioned = url.pathname.match(/^\/builder\/v\/[0-9a-f]+\/([A-Za-z0-9_-]+\.(?:js|css))$/);
+    let path = normalize(decodeURIComponent(versioned ? `/builder/${versioned[1]}` : url.pathname)).replace(/^([/\\])+/, "");
     let file = join(root, path);
     let info = await stat(file).catch(() => null);
     if (info?.isDirectory()) {

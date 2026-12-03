@@ -390,8 +390,23 @@ async function measure(label, place, fraction, action, still = false) {
 
 const TEAM = JSON.parse(readFileSync(join(here, "scroll-anchor-team.json"), "utf8"));
 
+/**
+ * Resolves a builder module against the PAGE'S OWN entry module URL.
+ *
+ * The graph is served under a version in the path -- `/builder/v/<version>/…` --
+ * so that relative imports and the Worker URL inherit it (see
+ * functions/builder/v/[version]/[[path]].js). A bare `import("/builder/store.js")`
+ * would still load and still work, which is exactly what makes it dangerous
+ * here: the browser keys its module map on the REQUEST url, so that would be a
+ * SECOND instance of store.js with its own module state, and "reaches the store
+ * the same way the page does" would quietly stop being true. Resolving against
+ * the page's entry keeps one instance whatever the version is, and needs no
+ * knowledge of the version in this file.
+ */
+const BD = `const __bd = (f) => new URL(f, document.querySelector('script[type="module"]').src).href;`;
+
 /** Reaches the store the same way the page does, so an action changes real state. */
-const withStore = (body) => `(async () => { const s = await import("/builder/store.js"); const { makeSet } = await import("/builder/common.js"); const list = s.teamSets(s.currentTeam(), window.__data); ${body} })()`;
+const withStore = (body) => `(async () => { ${BD} const s = await import(__bd("store.js")); const { makeSet } = await import(__bd("common.js")); const list = s.teamSets(s.currentTeam(), window.__data); ${body} })()`;
 const tab = (name) => `(() => { const b = [...document.querySelectorAll(".bd-toolbar .bd-tab")].find((x) => x.textContent.trim() === ${JSON.stringify(name)}); if (!b) return "no ${name} tab"; b.click(); return true; })()`;
 const subtab = (name) => `(() => { const b = [...document.querySelectorAll(".bd-overview-bar .bd-subtabs .bd-tab")].find((x) => x.textContent.trim() === ${JSON.stringify(name)}); if (!b) return "no ${name} sub-tab"; b.click(); return true; })()`;
 const slotTool = (glyph, nth) => `(() => { const b = [...document.querySelectorAll(".bd-team-col .bd-slot .bd-slot-tools button")].filter((x) => x.textContent === ${JSON.stringify(glyph)})[${nth}]; if (!b) return "no ${glyph} button"; b.click(); return true; })()`;
@@ -461,11 +476,12 @@ try {
 
     // --- Team Builder
     await open("/team-builder/");
-    await evaluate(`(async () => { const { BuilderData } = await import("/builder/common.js"); window.__data = await BuilderData.load(); await window.__data.loadMeta("Doubles"); return true; })()`);
+    await evaluate(`(async () => { ${BD} const { BuilderData } = await import(__bd("common.js")); window.__data = await BuilderData.load(); await window.__data.loadMeta("Doubles"); return true; })()`);
     for (const fraction of [0.35, 0.7]) {
       await evaluate(`(async () => {
-        const s = await import("/builder/store.js");
-        const { makeSet } = await import("/builder/common.js");
+        ${BD}
+        const s = await import(__bd("store.js"));
+        const { makeSet } = await import(__bd("common.js"));
         s.setTeamSets(${JSON.stringify(TEAM)}.map(makeSet), window.__data, { title: "Anchor Team" });
         const state = s.getState();
         const box = state.boxes.find((b) => b.id === state.currentBoxId) || state.boxes[0];

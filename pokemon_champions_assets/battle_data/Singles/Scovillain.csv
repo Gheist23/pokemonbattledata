@@ -1,44 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Scovillain,82,move,1,Flamethrower,87.0%,,,,,,,,
-Scovillain,82,move,2,Protect,68.5%,,,,,,,,
-Scovillain,82,move,3,Leech Seed,61.4%,,,,,,,,
-Scovillain,82,move,4,Giga Drain,46.4%,,,,,,,,
-Scovillain,82,move,5,Leaf Storm,35.9%,,,,,,,,
-Scovillain,82,move,6,Overheat,27.6%,,,,,,,,
-Scovillain,82,move,7,Substitute,27.0%,,,,,,,,
-Scovillain,82,move,8,Solar Beam,26.8%,,,,,,,,
-Scovillain,82,move,9,Burning Jealousy,10.9%,,,,,,,,
-Scovillain,82,move,10,Endeavor,3.9%,,,,,,,,
-Scovillain,82,held_item,1,Scovillainite,47.8%,,,,,,,,
-Scovillain,82,held_item,2,Life Orb,27.0%,,,,,,,,
-Scovillain,82,held_item,3,Leftovers,24.1%,,,,,,,,
-Scovillain,82,held_item,4,Focus Sash,0.2%,,,,,,,,
-Scovillain,82,teammate,1,Garchomp,,,,,,,,,
-Scovillain,82,teammate,2,Primarina,,,,,,,,,
-Scovillain,82,teammate,3,Charizard,,,,,,,,,
-Scovillain,82,teammate,4,Mimikyu,,,,,,,,,
-Scovillain,82,teammate,5,Meowscarada,,,,,,,,,
-Scovillain,82,teammate,6,Archaludon,,,,,,,,,
-Scovillain,82,teammate,7,Zoroark-Hisui,,,,,,,,,
-Scovillain,82,teammate,8,Tyranitar,,,,,,,,,
-Scovillain,82,teammate,9,Salamence,,,,,,,,,
-Scovillain,82,teammate,10,Golisopod,,,,,,,,,
-Scovillain,82,stat_alignment,1,Modest,35.7%,Sp. Atk,Attack,,,,,,
-Scovillain,82,stat_alignment,2,Timid,24.3%,Speed,Attack,,,,,,
-Scovillain,82,stat_alignment,3,Bold,20.2%,Defense,Attack,,,,,,
-Scovillain,82,stat_alignment,4,Calm,15.1%,Sp. Def,Attack,,,,,,
-Scovillain,82,stat_alignment,5,Mild,4.3%,Sp. Atk,Defense,,,,,,
-Scovillain,82,stat_alignment,6,Naughty,0.4%,Attack,Sp. Def,,,,,,
-Scovillain,82,stat_points,1,,23.1%,,,2,0,0,32,0,32
-Scovillain,82,stat_points,2,,6.8%,,,32,0,32,0,2,0
-Scovillain,82,stat_points,3,,5.6%,,,5,0,0,32,18,11
-Scovillain,82,stat_points,4,,4.7%,,,31,0,23,12,0,0
-Scovillain,82,stat_points,5,,4.3%,,,5,0,32,0,14,15
-Scovillain,82,stat_points,6,,4.3%,,,31,0,4,20,0,11
-Scovillain,82,stat_points,7,,3.9%,,,32,0,2,0,32,0
-Scovillain,82,stat_points,8,,3.7%,,,1,0,0,32,1,32
-Scovillain,82,stat_points,9,,3.7%,,,29,0,0,0,31,6
-Scovillain,82,stat_points,10,,3.5%,,,32,0,2,0,0,32
-Scovillain,82,ability,1,Moody,46.8%,,,,,,,,
-Scovillain,82,ability,2,Chlorophyll,27.2%,,,,,,,,
-Scovillain,82,ability,3,Insomnia,26.0%,,,,,,,,
+Scovillain,75,move,1,Flamethrower,78.6%,,,,,,,,
+Scovillain,75,move,2,Leech Seed,73.1%,,,,,,,,
+Scovillain,75,move,3,Protect,71.9%,,,,,,,,
+Scovillain,75,move,4,Giga Drain,49.6%,,,,,,,,
+Scovillain,75,move,5,Leaf Storm,29.1%,,,,,,,,
+Scovillain,75,move,6,Substitute,28.4%,,,,,,,,
+Scovillain,75,move,7,Overheat,22.4%,,,,,,,,
+Scovillain,75,move,8,Solar Beam,18.1%,,,,,,,,
+Scovillain,75,move,9,Burning Jealousy,15.5%,,,,,,,,
+Scovillain,75,move,10,Thunder Fang,3.3%,,,,,,,,
+Scovillain,75,held_item,1,Scovillainite,59.1%,,,,,,,,
+Scovillain,75,held_item,2,Leftovers,22.2%,,,,,,,,
+Scovillain,75,held_item,3,Life Orb,18.0%,,,,,,,,
+Scovillain,75,held_item,4,Focus Sash,0.1%,,,,,,,,
+Scovillain,75,teammate,1,Garchomp,,,,,,,,,
+Scovillain,75,teammate,2,Primarina,,,,,,,,,
+Scovillain,75,teammate,3,Charizard,,,,,,,,,
+Scovillain,75,teammate,4,Tyranitar,,,,,,,,,
+Scovillain,75,teammate,5,Archaludon,,,,,,,,,
+Scovillain,75,teammate,6,Golisopod,,,,,,,,,
+Scovillain,75,teammate,7,Dondozo,,,,,,,,,
+Scovillain,75,teammate,8,Baxcalibur,,,,,,,,,
+Scovillain,75,teammate,9,Mimikyu,,,,,,,,,
+Scovillain,75,teammate,10,Meowscarada,,,,,,,,,
+Scovillain,75,stat_alignment,1,Modest,30.6%,Sp. Atk,Attack,,,,,,
+Scovillain,75,stat_alignment,2,Bold,29.8%,Defense,Attack,,,,,,
+Scovillain,75,stat_alignment,3,Timid,21.2%,Speed,Attack,,,,,,
+Scovillain,75,stat_alignment,4,Calm,14.5%,Sp. Def,Attack,,,,,,
+Scovillain,75,stat_alignment,5,Mild,3.0%,Sp. Atk,Defense,,,,,,
+Scovillain,75,stat_alignment,6,Quiet,0.7%,Sp. Atk,Speed,,,,,,
+Scovillain,75,stat_alignment,7,Naughty,0.2%,Attack,Sp. Def,,,,,,
+Scovillain,75,stat_points,1,,15.3%,,,2,0,0,32,0,32
+Scovillain,75,stat_points,2,,9.4%,,,32,0,32,0,2,0
+Scovillain,75,stat_points,3,,5.2%,,,5,0,32,0,18,11
+Scovillain,75,stat_points,4,,4.6%,,,32,0,10,0,24,0
+Scovillain,75,stat_points,5,,3.5%,,,32,0,32,0,0,2
+Scovillain,75,stat_points,6,,3.3%,,,5,0,32,0,14,15
+Scovillain,75,stat_points,7,,3.3%,,,32,0,32,0,0,0
+Scovillain,75,stat_points,8,,3.1%,,,32,0,2,0,32,0
+Scovillain,75,stat_points,9,,2.8%,,,1,0,0,32,1,32
+Scovillain,75,stat_points,10,,2.8%,,,5,0,0,32,18,11
+Scovillain,75,ability,1,Moody,48.1%,,,,,,,,
+Scovillain,75,ability,2,Insomnia,30.4%,,,,,,,,
+Scovillain,75,ability,3,Chlorophyll,21.5%,,,,,,,,

@@ -1676,13 +1676,12 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
         ${tableHeader(labels)}
         <tbody>
           ${forms.map((form) => {
-            const abilities = combinedAbilityLabel(form);
             const formName = formProfileName(form);
             const targetKind = findRecordByBattleName(formName) ? "exact" : "base";
             return `<tr>
               ${tableCell("Form", `<button class="form-profile-button" type="button" data-form-name="${escapeHtml(formName)}" data-battle-source="${escapeHtml(targetKind)}">${escapeHtml(formName || "—")}</button>`)}
               ${tableCell("Types", typeListMarkup(form.types))}
-              ${tableCell("Abilities", escapeHtml(abilities || "—"))}
+              ${tableCell("Abilities", `<span class="form-ability-list">—</span>`)}
               ${tableCell("Stats", `<span class="form-stat-line">${FORM_STATS.map(([key, label]) => `<span>${escapeHtml(label)} ${escapeHtml(metadataStatValue(form, key) ?? "—")}</span>`).join("")}</span>`)}
             </tr>`;
           }).join("")}
@@ -1692,6 +1691,26 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
     outer.append(desktopWrap);
     desktopWrap.querySelectorAll(".forms-table tbody tr").forEach((row, index) => {
       const form = forms[index];
+      // Each Ability opens its own description, the same card the Battle data
+      // Abilities open. The button stops its click there, so pressing an
+      // Ability never also switches the profile to that form.
+      const abilityList = row.querySelector(".form-ability-list");
+      const abilities = formAbilities(form);
+      if (abilityList && abilities.length) {
+        abilityList.textContent = "";
+        abilities.forEach(({ name, hidden }, position) => {
+          if (position) abilityList.append(document.createTextNode(" / "));
+          const description = effectDescription("abilities", name);
+          abilityList.append(infoButton({
+            label: name,
+            title: name,
+            kind: hidden ? "Hidden Ability" : "Ability",
+            description,
+            note: description ? "" : "No effect text for this Ability is on file yet."
+          }));
+          if (hidden) abilityList.append(document.createTextNode(" (Hidden)"));
+        });
+      }
       row.classList.add("form-profile-row");
       row.tabIndex = 0;
       row.setAttribute("role", "button");
@@ -1704,6 +1723,9 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
       row.addEventListener("click", open);
       row.addEventListener("keydown", (event) => {
         if (event.key !== "Enter" && event.key !== " ") return;
+        // Enter on an Ability button belongs to that button: letting it reach
+        // here would cancel its click and open the form instead.
+        if (event.target.closest?.(".move-info-button")) return;
         event.preventDefault();
         open();
       });
@@ -1846,12 +1868,12 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
     return `<span class="nature-label"><span>${name}</span>${natureName ? natureChangeMarkup(natureName) : ""}</span>`;
   }
 
-  function combinedAbilityLabel(form) {
-    const baseAbilities = splitListValue(form.abilities);
-    const hiddenAbilities = splitListValue(form.hidden_ability);
+  function formAbilities(form) {
+    const baseAbilities = splitListValue(form?.abilities);
+    const hiddenAbilities = splitListValue(form?.hidden_ability);
     const hiddenSet = new Set(hiddenAbilities.map((ability) => ability.toLowerCase()));
-    const merged = unique([...baseAbilities, ...hiddenAbilities]);
-    return merged.map((ability) => hiddenSet.has(ability.toLowerCase()) ? `${ability} (Hidden)` : ability).join(" / ");
+    return unique([...baseAbilities, ...hiddenAbilities])
+      .map((name) => ({ name, hidden: hiddenSet.has(name.toLowerCase()) }));
   }
 
   function typeChip(type, loading = "lazy") {

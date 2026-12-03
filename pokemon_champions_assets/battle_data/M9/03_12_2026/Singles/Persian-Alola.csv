@@ -1,32 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Persian-Alola,147,move,1,Foul Play,100.0%,,,,,,,,
-Persian-Alola,147,move,2,Parting Shot,100.0%,,,,,,,,
-Persian-Alola,147,move,3,Taunt,91.5%,,,,,,,,
-Persian-Alola,147,move,4,Fake Out,83.1%,,,,,,,,
-Persian-Alola,147,move,5,Thunder Wave,11.3%,,,,,,,,
-Persian-Alola,147,move,6,Endeavor,8.5%,,,,,,,,
-Persian-Alola,147,move,7,Protect,5.6%,,,,,,,,
-Persian-Alola,147,held_item,1,Leftovers,59.2%,,,,,,,,
-Persian-Alola,147,held_item,2,Sitrus Berry,32.4%,,,,,,,,
-Persian-Alola,147,held_item,3,Focus Sash,8.5%,,,,,,,,
-Persian-Alola,147,teammate,1,Golisopod,,,,,,,,,
-Persian-Alola,147,teammate,2,Latios,,,,,,,,,
-Persian-Alola,147,teammate,3,Garchomp,,,,,,,,,
-Persian-Alola,147,teammate,4,Toxapex,,,,,,,,,
-Persian-Alola,147,teammate,5,Meowscarada,,,,,,,,,
-Persian-Alola,147,teammate,6,Slowking-Galar,,,,,,,,,
-Persian-Alola,147,teammate,7,Starmie,,,,,,,,,
-Persian-Alola,147,teammate,8,Rillaboom,,,,,,,,,
-Persian-Alola,147,teammate,9,Corviknight,,,,,,,,,
-Persian-Alola,147,teammate,10,Primarina,,,,,,,,,
-Persian-Alola,147,stat_alignment,1,Jolly,67.6%,Speed,Sp. Atk,,,,,,
-Persian-Alola,147,stat_alignment,2,Impish,23.9%,Defense,Sp. Atk,,,,,,
-Persian-Alola,147,stat_alignment,3,Bold,8.5%,Defense,Attack,,,,,,
-Persian-Alola,147,stat_points,1,,63.4%,,,31,0,29,0,0,6
-Persian-Alola,147,stat_points,2,,9.9%,,,32,0,32,0,0,2
-Persian-Alola,147,stat_points,3,,8.5%,,,31,0,32,0,0,3
-Persian-Alola,147,stat_points,4,,5.6%,,,0,0,20,0,15,31
-Persian-Alola,147,stat_points,5,,4.2%,,,13,0,32,0,0,21
-Persian-Alola,147,stat_points,6,,4.2%,,,31,0,32,0,3,0
-Persian-Alola,147,stat_points,7,,4.2%,,,32,0,32,0,2,0
-Persian-Alola,147,ability,1,Fur Coat,100.0%,,,,,,,,
+Persian-Alola,153,move,1,Foul Play,100.0%,,,,,,,,
+Persian-Alola,153,move,2,Parting Shot,100.0%,,,,,,,,
+Persian-Alola,153,move,3,Taunt,90.9%,,,,,,,,
+Persian-Alola,153,move,4,Fake Out,76.4%,,,,,,,,
+Persian-Alola,153,move,5,Thunder Wave,10.0%,,,,,,,,
+Persian-Alola,153,move,6,Icy Wind,8.2%,,,,,,,,
+Persian-Alola,153,move,7,Endeavor,5.5%,,,,,,,,
+Persian-Alola,153,move,8,Protect,4.5%,,,,,,,,
+Persian-Alola,153,move,9,Switcheroo,2.7%,,,,,,,,
+Persian-Alola,153,move,10,Feint,1.8%,,,,,,,,
+Persian-Alola,153,held_item,1,Leftovers,62.7%,,,,,,,,
+Persian-Alola,153,held_item,2,Sitrus Berry,26.4%,,,,,,,,
+Persian-Alola,153,held_item,3,Focus Sash,5.5%,,,,,,,,
+Persian-Alola,153,held_item,4,Choice Band,1.8%,,,,,,,,
+Persian-Alola,153,held_item,5,Rocky Helmet,1.8%,,,,,,,,
+Persian-Alola,153,held_item,6,Black Glasses,0.9%,,,,,,,,
+Persian-Alola,153,held_item,7,Choice Scarf,0.9%,,,,,,,,
+Persian-Alola,153,teammate,1,Golisopod,,,,,,,,,
+Persian-Alola,153,teammate,2,Slowking-Galar,,,,,,,,,
+Persian-Alola,153,teammate,3,Latios,,,,,,,,,
+Persian-Alola,153,teammate,4,Garchomp,,,,,,,,,
+Persian-Alola,153,teammate,5,Tyranitar,,,,,,,,,
+Persian-Alola,153,teammate,6,Toxapex,,,,,,,,,
+Persian-Alola,153,teammate,7,Salamence,,,,,,,,,
+Persian-Alola,153,teammate,8,Meowscarada,,,,,,,,,
+Persian-Alola,153,teammate,9,Rotom-Wash,,,,,,,,,
+Persian-Alola,153,teammate,10,Aegislash,,,,,,,,,
+Persian-Alola,153,stat_alignment,1,Jolly,49.1%,Speed,Sp. Atk,,,,,,
+Persian-Alola,153,stat_alignment,2,Impish,31.8%,Defense,Sp. Atk,,,,,,
+Persian-Alola,153,stat_alignment,3,Bold,16.4%,Defense,Attack,,,,,,
+Persian-Alola,153,stat_alignment,4,Timid,2.7%,Speed,Attack,,,,,,
+Persian-Alola,153,stat_points,1,,40.9%,,,31,0,29,0,0,6
+Persian-Alola,153,stat_points,2,,22.7%,,,32,0,32,0,0,2
+Persian-Alola,153,stat_points,3,,10.9%,,,31,0,32,0,0,3
+Persian-Alola,153,stat_points,4,,7.3%,,,31,0,32,0,3,0
+Persian-Alola,153,stat_points,5,,5.5%,,,13,0,32,0,0,21
+Persian-Alola,153,stat_points,6,,3.6%,,,0,0,20,0,15,31
+Persian-Alola,153,stat_points,7,,2.7%,,,32,0,29,0,0,5
+Persian-Alola,153,stat_points,8,,2.7%,,,32,0,32,0,2,0
+Persian-Alola,153,stat_points,9,,1.8%,,,32,0,2,0,0,32
+Persian-Alola,153,stat_points,10,,0.9%,,,32,0,0,2,0,32
+Persian-Alola,153,ability,1,Fur Coat,100.0%,,,,,,,,

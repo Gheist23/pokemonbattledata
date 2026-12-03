@@ -1,40 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cobalion,77,move,1,Body Press,91.4%,,,,,,,,
-Cobalion,77,move,2,Protect,89.1%,,,,,,,,
-Cobalion,77,move,3,Iron Defense,74.7%,,,,,,,,
-Cobalion,77,move,4,Iron Head,59.2%,,,,,,,,
-Cobalion,77,move,5,Heavy Slam,20.1%,,,,,,,,
-Cobalion,77,move,6,Helping Hand,13.2%,,,,,,,,
-Cobalion,77,move,7,Sacred Sword,13.2%,,,,,,,,
-Cobalion,77,move,8,Quick Guard,10.9%,,,,,,,,
-Cobalion,77,move,9,Taunt,7.5%,,,,,,,,
-Cobalion,77,move,10,Stone Edge,7.5%,,,,,,,,
-Cobalion,77,held_item,1,Grassy Seed,46.0%,,,,,,,,
-Cobalion,77,held_item,2,Electric Seed,19.5%,,,,,,,,
-Cobalion,77,held_item,3,Leftovers,17.2%,,,,,,,,
-Cobalion,77,held_item,4,Sitrus Berry,9.8%,,,,,,,,
-Cobalion,77,held_item,5,Assault Vest,6.3%,,,,,,,,
-Cobalion,77,held_item,6,Rocky Helmet,1.1%,,,,,,,,
-Cobalion,77,teammate,1,Rillaboom,,,,,,,,,
-Cobalion,77,teammate,2,Raichu,,,,,,,,,
-Cobalion,77,teammate,3,Incineroar,,,,,,,,,
-Cobalion,77,teammate,4,Primarina,,,,,,,,,
-Cobalion,77,teammate,5,Floette-Eternal,,,,,,,,,
-Cobalion,77,teammate,6,Regieleki,,,,,,,,,
-Cobalion,77,teammate,7,Regidrago,,,,,,,,,
-Cobalion,77,teammate,8,Latias,,,,,,,,,
-Cobalion,77,teammate,9,Gengar,,,,,,,,,
-Cobalion,77,teammate,10,Sinistcha,,,,,,,,,
-Cobalion,77,stat_alignment,1,Impish,61.5%,Defense,Sp. Atk,,,,,,
-Cobalion,77,stat_alignment,2,Jolly,38.5%,Speed,Sp. Atk,,,,,,
-Cobalion,77,stat_points,1,,13.8%,,,32,0,21,0,13,0
-Cobalion,77,stat_points,2,,9.2%,,,6,0,30,0,0,30
-Cobalion,77,stat_points,3,,8.0%,,,20,5,22,0,1,18
-Cobalion,77,stat_points,4,,6.3%,,,2,32,0,0,0,32
-Cobalion,77,stat_points,5,,6.3%,,,32,0,0,0,18,16
-Cobalion,77,stat_points,6,,5.7%,,,20,0,0,0,19,27
-Cobalion,77,stat_points,7,,5.7%,,,32,0,0,0,32,2
-Cobalion,77,stat_points,8,,5.2%,,,22,0,31,0,13,0
-Cobalion,77,stat_points,9,,4.6%,,,27,0,11,0,0,28
-Cobalion,77,stat_points,10,,4.6%,,,30,0,21,0,1,14
-Cobalion,77,ability,1,Justified,100.0%,,,,,,,,
+Cobalion,75,move,1,Protect,88.0%,,,,,,,,
+Cobalion,75,move,2,Body Press,87.3%,,,,,,,,
+Cobalion,75,move,3,Iron Defense,68.9%,,,,,,,,
+Cobalion,75,move,4,Iron Head,60.7%,,,,,,,,
+Cobalion,75,move,5,Heavy Slam,21.7%,,,,,,,,
+Cobalion,75,move,6,Sacred Sword,14.6%,,,,,,,,
+Cobalion,75,move,7,Stone Edge,12.0%,,,,,,,,
+Cobalion,75,move,8,Helping Hand,8.6%,,,,,,,,
+Cobalion,75,move,9,Taunt,7.9%,,,,,,,,
+Cobalion,75,move,10,Quick Guard,7.5%,,,,,,,,
+Cobalion,75,held_item,1,Grassy Seed,49.8%,,,,,,,,
+Cobalion,75,held_item,2,Electric Seed,18.0%,,,,,,,,
+Cobalion,75,held_item,3,Leftovers,13.9%,,,,,,,,
+Cobalion,75,held_item,4,Sitrus Berry,7.5%,,,,,,,,
+Cobalion,75,held_item,5,Assault Vest,7.5%,,,,,,,,
+Cobalion,75,held_item,6,Life Orb,1.5%,,,,,,,,
+Cobalion,75,held_item,7,Rocky Helmet,0.7%,,,,,,,,
+Cobalion,75,held_item,8,Lum Berry,0.4%,,,,,,,,
+Cobalion,75,held_item,9,Occa Berry,0.4%,,,,,,,,
+Cobalion,75,held_item,10,Psychic Seed,0.4%,,,,,,,,
+Cobalion,75,teammate,1,Rillaboom,,,,,,,,,
+Cobalion,75,teammate,2,Raichu,,,,,,,,,
+Cobalion,75,teammate,3,Incineroar,,,,,,,,,
+Cobalion,75,teammate,4,Primarina,,,,,,,,,
+Cobalion,75,teammate,5,Regidrago,,,,,,,,,
+Cobalion,75,teammate,6,Heatran,,,,,,,,,
+Cobalion,75,teammate,7,Latias,,,,,,,,,
+Cobalion,75,teammate,8,Regieleki,,,,,,,,,
+Cobalion,75,teammate,9,Floette-Eternal,,,,,,,,,
+Cobalion,75,teammate,10,Whimsicott,,,,,,,,,
+Cobalion,75,stat_alignment,1,Impish,58.1%,Defense,Sp. Atk,,,,,,
+Cobalion,75,stat_alignment,2,Jolly,37.5%,Speed,Sp. Atk,,,,,,
+Cobalion,75,stat_alignment,3,Careful,2.2%,Sp. Def,Sp. Atk,,,,,,
+Cobalion,75,stat_alignment,4,Relaxed,1.5%,Defense,Speed,,,,,,
+Cobalion,75,stat_alignment,5,Adamant,0.7%,Attack,Sp. Atk,,,,,,
+Cobalion,75,stat_points,1,,10.9%,,,6,0,30,0,0,30
+Cobalion,75,stat_points,2,,10.5%,,,32,0,21,0,13,0
+Cobalion,75,stat_points,3,,7.5%,,,20,5,22,0,1,18
+Cobalion,75,stat_points,4,,6.4%,,,2,32,0,0,0,32
+Cobalion,75,stat_points,5,,6.4%,,,22,0,31,0,13,0
+Cobalion,75,stat_points,6,,4.5%,,,32,0,0,0,18,16
+Cobalion,75,stat_points,7,,3.7%,,,2,30,0,0,2,32
+Cobalion,75,stat_points,8,,3.7%,,,20,0,0,0,19,27
+Cobalion,75,stat_points,9,,3.7%,,,21,0,31,0,0,14
+Cobalion,75,stat_points,10,,3.7%,,,26,0,7,0,20,13
+Cobalion,75,ability,1,Justified,100.0%,,,,,,,,

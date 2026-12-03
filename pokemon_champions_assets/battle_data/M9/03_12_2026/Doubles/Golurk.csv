@@ -1,35 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Golurk,128,move,1,Poltergeist,100.0%,,,,,,,,
-Golurk,128,move,2,Protect,78.6%,,,,,,,,
-Golurk,128,move,3,Headlong Rush,78.6%,,,,,,,,
-Golurk,128,move,4,Ice Punch,73.8%,,,,,,,,
-Golurk,128,move,5,Self-Destruct,21.4%,,,,,,,,
-Golurk,128,move,6,Trick,21.4%,,,,,,,,
-Golurk,128,move,7,High Horsepower,21.4%,,,,,,,,
-Golurk,128,move,8,Rock Slide,4.8%,,,,,,,,
-Golurk,128,held_item,1,Golurkite,73.8%,,,,,,,,
-Golurk,128,held_item,2,Choice Scarf,21.4%,,,,,,,,
-Golurk,128,held_item,3,Life Orb,2.4%,,,,,,,,
-Golurk,128,held_item,4,Focus Sash,2.4%,,,,,,,,
-Golurk,128,teammate,1,Rillaboom,,,,,,,,,
-Golurk,128,teammate,2,Primarina,,,,,,,,,
-Golurk,128,teammate,3,Farigiraf,,,,,,,,,
-Golurk,128,teammate,4,Whimsicott,,,,,,,,,
-Golurk,128,teammate,5,Regidrago,,,,,,,,,
-Golurk,128,teammate,6,Heatran,,,,,,,,,
-Golurk,128,teammate,7,Gardevoir,,,,,,,,,
-Golurk,128,teammate,8,Indeedee-F,,,,,,,,,
-Golurk,128,teammate,9,Flamigo,,,,,,,,,
-Golurk,128,teammate,10,Dondozo,,,,,,,,,
-Golurk,128,stat_alignment,1,Adamant,76.2%,Attack,Sp. Atk,,,,,,
-Golurk,128,stat_alignment,2,Jolly,21.4%,Speed,Sp. Atk,,,,,,
-Golurk,128,stat_alignment,3,Brave,2.4%,Attack,Speed,,,,,,
-Golurk,128,stat_points,1,,69.0%,,,32,32,0,0,2,0
-Golurk,128,stat_points,2,,21.4%,,,2,32,0,0,0,32
-Golurk,128,stat_points,3,,2.4%,,,0,32,2,0,0,32
-Golurk,128,stat_points,4,,2.4%,,,32,28,0,0,0,6
-Golurk,128,stat_points,5,,2.4%,,,32,32,1,0,1,0
-Golurk,128,stat_points,6,,2.4%,,,32,32,2,0,0,0
-Golurk,128,ability,1,Iron Fist,95.2%,,,,,,,,
-Golurk,128,ability,2,Klutz,2.4%,,,,,,,,
-Golurk,128,ability,3,No Guard,2.4%,,,,,,,,
+Golurk,118,move,1,Poltergeist,98.8%,,,,,,,,
+Golurk,118,move,2,Headlong Rush,84.1%,,,,,,,,
+Golurk,118,move,3,Protect,72.0%,,,,,,,,
+Golurk,118,move,4,Ice Punch,45.1%,,,,,,,,
+Golurk,118,move,5,Stone Edge,24.4%,,,,,,,,
+Golurk,118,move,6,Rock Slide,20.7%,,,,,,,,
+Golurk,118,move,7,Self-Destruct,17.1%,,,,,,,,
+Golurk,118,move,8,Trick,11.0%,,,,,,,,
+Golurk,118,move,9,High Horsepower,11.0%,,,,,,,,
+Golurk,118,move,10,Dynamic Punch,4.9%,,,,,,,,
+Golurk,118,held_item,1,Golurkite,50.0%,,,,,,,,
+Golurk,118,held_item,2,Focus Sash,14.6%,,,,,,,,
+Golurk,118,held_item,3,Life Orb,13.4%,,,,,,,,
+Golurk,118,held_item,4,Choice Scarf,11.0%,,,,,,,,
+Golurk,118,held_item,5,Assault Vest,6.1%,,,,,,,,
+Golurk,118,held_item,6,Choice Band,4.9%,,,,,,,,
+Golurk,118,teammate,1,Rillaboom,,,,,,,,,
+Golurk,118,teammate,2,Primarina,,,,,,,,,
+Golurk,118,teammate,3,Farigiraf,,,,,,,,,
+Golurk,118,teammate,4,Heatran,,,,,,,,,
+Golurk,118,teammate,5,Whimsicott,,,,,,,,,
+Golurk,118,teammate,6,Regidrago,,,,,,,,,
+Golurk,118,teammate,7,Indeedee-F,,,,,,,,,
+Golurk,118,teammate,8,Gardevoir,,,,,,,,,
+Golurk,118,teammate,9,Flamigo,,,,,,,,,
+Golurk,118,teammate,10,Dondozo,,,,,,,,,
+Golurk,118,stat_alignment,1,Adamant,67.1%,Attack,Sp. Atk,,,,,,
+Golurk,118,stat_alignment,2,Brave,22.0%,Attack,Speed,,,,,,
+Golurk,118,stat_alignment,3,Jolly,11.0%,Speed,Sp. Atk,,,,,,
+Golurk,118,stat_points,1,,36.6%,,,32,32,0,0,2,0
+Golurk,118,stat_points,2,,20.7%,,,32,32,1,0,1,0
+Golurk,118,stat_points,3,,13.4%,,,0,32,2,0,0,32
+Golurk,118,stat_points,4,,11.0%,,,2,32,0,0,0,32
+Golurk,118,stat_points,5,,7.3%,,,32,28,0,0,0,6
+Golurk,118,stat_points,6,,4.9%,,,32,4,15,0,15,0
+Golurk,118,stat_points,7,,4.9%,,,32,32,0,0,0,2
+Golurk,118,stat_points,8,,1.2%,,,32,32,2,0,0,0
+Golurk,118,ability,1,Iron Fist,68.3%,,,,,,,,
+Golurk,118,ability,2,No Guard,30.5%,,,,,,,,
+Golurk,118,ability,3,Klutz,1.2%,,,,,,,,

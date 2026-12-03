@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Scizor,106,move,1,Bullet Punch,100.0%,,,,,,,,
-Scizor,106,move,2,Bug Bite,71.1%,,,,,,,,
-Scizor,106,move,3,Close Combat,64.5%,,,,,,,,
-Scizor,106,move,4,Protect,48.7%,,,,,,,,
-Scizor,106,move,5,Swords Dance,40.8%,,,,,,,,
-Scizor,106,move,6,U-turn,38.2%,,,,,,,,
-Scizor,106,move,7,Iron Head,15.8%,,,,,,,,
-Scizor,106,move,8,Knock Off,13.2%,,,,,,,,
-Scizor,106,move,9,Feint,2.6%,,,,,,,,
-Scizor,106,move,10,Tailwind,1.3%,,,,,,,,
-Scizor,106,held_item,1,Life Orb,39.5%,,,,,,,,
-Scizor,106,held_item,2,Scizorite,26.3%,,,,,,,,
-Scizor,106,held_item,3,Assault Vest,17.1%,,,,,,,,
-Scizor,106,held_item,4,Choice Band,11.8%,,,,,,,,
-Scizor,106,held_item,5,Occa Berry,5.3%,,,,,,,,
-Scizor,106,teammate,1,Rillaboom,,,,,,,,,
-Scizor,106,teammate,2,Tsareena,,,,,,,,,
-Scizor,106,teammate,3,Sylveon,,,,,,,,,
-Scizor,106,teammate,4,Pelipper,,,,,,,,,
-Scizor,106,teammate,5,Salamence,,,,,,,,,
-Scizor,106,teammate,6,Incineroar,,,,,,,,,
-Scizor,106,teammate,7,Primarina,,,,,,,,,
-Scizor,106,teammate,8,Milotic,,,,,,,,,
-Scizor,106,teammate,9,Cinderace,,,,,,,,,
-Scizor,106,teammate,10,Raichu,,,,,,,,,
-Scizor,106,stat_alignment,1,Adamant,96.1%,Attack,Sp. Atk,,,,,,
-Scizor,106,stat_alignment,2,Brave,2.6%,Attack,Speed,,,,,,
-Scizor,106,stat_alignment,3,Jolly,1.3%,Speed,Sp. Atk,,,,,,
-Scizor,106,stat_points,1,,31.6%,,,32,32,0,0,0,2
-Scizor,106,stat_points,2,,18.4%,,,32,32,2,0,0,0
-Scizor,106,stat_points,3,,15.8%,,,30,19,0,0,6,11
-Scizor,106,stat_points,4,,9.2%,,,31,30,0,0,0,5
-Scizor,106,stat_points,5,,7.9%,,,30,17,14,0,5,0
-Scizor,106,stat_points,6,,5.3%,,,20,28,1,0,1,16
-Scizor,106,stat_points,7,,3.9%,,,30,30,4,0,1,1
-Scizor,106,stat_points,8,,3.9%,,,32,32,0,0,2,0
-Scizor,106,stat_points,9,,1.3%,,,1,32,1,0,0,32
-Scizor,106,stat_points,10,,1.3%,,,2,32,0,0,0,32
-Scizor,106,ability,1,Technician,100.0%,,,,,,,,
+Scizor,104,move,1,Bullet Punch,100.0%,,,,,,,,
+Scizor,104,move,2,Bug Bite,75.7%,,,,,,,,
+Scizor,104,move,3,Close Combat,65.2%,,,,,,,,
+Scizor,104,move,4,Protect,53.9%,,,,,,,,
+Scizor,104,move,5,Swords Dance,40.9%,,,,,,,,
+Scizor,104,move,6,U-turn,30.4%,,,,,,,,
+Scizor,104,move,7,Knock Off,12.2%,,,,,,,,
+Scizor,104,move,8,Iron Head,10.4%,,,,,,,,
+Scizor,104,move,9,Feint,4.3%,,,,,,,,
+Scizor,104,move,10,Dual Wingbeat,2.6%,,,,,,,,
+Scizor,104,held_item,1,Life Orb,47.0%,,,,,,,,
+Scizor,104,held_item,2,Scizorite,25.2%,,,,,,,,
+Scizor,104,held_item,3,Assault Vest,12.2%,,,,,,,,
+Scizor,104,held_item,4,Choice Band,11.3%,,,,,,,,
+Scizor,104,held_item,5,Occa Berry,3.5%,,,,,,,,
+Scizor,104,held_item,6,Sitrus Berry,0.9%,,,,,,,,
+Scizor,104,teammate,1,Rillaboom,,,,,,,,,
+Scizor,104,teammate,2,Tsareena,,,,,,,,,
+Scizor,104,teammate,3,Sylveon,,,,,,,,,
+Scizor,104,teammate,4,Incineroar,,,,,,,,,
+Scizor,104,teammate,5,Salamence,,,,,,,,,
+Scizor,104,teammate,6,Primarina,,,,,,,,,
+Scizor,104,teammate,7,Pelipper,,,,,,,,,
+Scizor,104,teammate,8,Cinderace,,,,,,,,,
+Scizor,104,teammate,9,Milotic,,,,,,,,,
+Scizor,104,teammate,10,Regidrago,,,,,,,,,
+Scizor,104,stat_alignment,1,Adamant,96.5%,Attack,Sp. Atk,,,,,,
+Scizor,104,stat_alignment,2,Brave,2.6%,Attack,Speed,,,,,,
+Scizor,104,stat_alignment,3,Jolly,0.9%,Speed,Sp. Atk,,,,,,
+Scizor,104,stat_points,1,,28.7%,,,32,32,0,0,0,2
+Scizor,104,stat_points,2,,14.8%,,,32,32,2,0,0,0
+Scizor,104,stat_points,3,,11.3%,,,32,32,0,0,2,0
+Scizor,104,stat_points,4,,10.4%,,,30,19,0,0,6,11
+Scizor,104,stat_points,5,,6.1%,,,20,28,1,0,1,16
+Scizor,104,stat_points,6,,6.1%,,,31,30,0,0,0,5
+Scizor,104,stat_points,7,,5.2%,,,0,32,0,0,2,32
+Scizor,104,stat_points,8,,5.2%,,,2,32,0,0,0,32
+Scizor,104,stat_points,9,,5.2%,,,30,17,14,0,5,0
+Scizor,104,stat_points,10,,2.6%,,,30,30,4,0,1,1
+Scizor,104,ability,1,Technician,100.0%,,,,,,,,

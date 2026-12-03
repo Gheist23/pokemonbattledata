@@ -1,38 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Camerupt,50,move,1,Earth Power,100.0%,,,,,,,,
-Camerupt,50,move,2,Ancient Power,95.2%,,,,,,,,
-Camerupt,50,move,3,Protect,93.1%,,,,,,,,
-Camerupt,50,move,4,Heat Wave,88.9%,,,,,,,,
-Camerupt,50,move,5,Eruption,14.9%,,,,,,,,
-Camerupt,50,move,6,Flash Cannon,3.8%,,,,,,,,
-Camerupt,50,move,7,Fissure,3.8%,,,,,,,,
-Camerupt,50,move,8,Overheat,0.2%,,,,,,,,
-Camerupt,50,move,9,Flamethrower,0.2%,,,,,,,,
-Camerupt,50,held_item,1,Cameruptite,98.5%,,,,,,,,
-Camerupt,50,teammate,1,Farigiraf,,,,,,,,,
-Camerupt,50,teammate,2,Rillaboom,,,,,,,,,
-Camerupt,50,teammate,3,Incineroar,,,,,,,,,
-Camerupt,50,teammate,4,Regidrago,,,,,,,,,
-Camerupt,50,teammate,5,Raichu,,,,,,,,,
-Camerupt,50,teammate,6,Sylveon,,,,,,,,,
-Camerupt,50,teammate,7,Primarina,,,,,,,,,
-Camerupt,50,teammate,8,Kingambit,,,,,,,,,
-Camerupt,50,teammate,9,Golisopod,,,,,,,,,
-Camerupt,50,teammate,10,Zangoose,,,,,,,,,
-Camerupt,50,stat_alignment,1,Quiet,93.5%,Sp. Atk,Speed,,,,,,
-Camerupt,50,stat_alignment,2,Relaxed,4.0%,Defense,Speed,,,,,,
-Camerupt,50,stat_alignment,3,Modest,2.1%,Sp. Atk,Attack,,,,,,
-Camerupt,50,stat_alignment,4,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Camerupt,50,stat_points,1,,55.5%,,,32,0,2,32,0,0
-Camerupt,50,stat_points,2,,13.0%,,,32,0,0,32,2,0
-Camerupt,50,stat_points,3,,9.9%,,,25,0,6,25,10,0
-Camerupt,50,stat_points,4,,4.2%,,,25,0,7,32,2,0
-Camerupt,50,stat_points,5,,4.2%,,,32,0,1,32,1,0
-Camerupt,50,stat_points,6,,3.2%,,,31,0,2,32,1,0
-Camerupt,50,stat_points,7,,2.3%,,,32,0,5,29,0,0
-Camerupt,50,stat_points,8,,2.1%,,,31,0,0,32,0,3
-Camerupt,50,stat_points,9,,2.1%,,,32,0,17,7,4,6
-Camerupt,50,stat_points,10,,1.9%,,,32,0,9,25,0,0
-Camerupt,50,ability,1,Solid Rock,93.7%,,,,,,,,
-Camerupt,50,ability,2,Anger Point,4.6%,,,,,,,,
-Camerupt,50,ability,3,Magma Armor,1.7%,,,,,,,,
+Camerupt,48,move,1,Earth Power,100.0%,,,,,,,,
+Camerupt,48,move,2,Protect,91.4%,,,,,,,,
+Camerupt,48,move,3,Heat Wave,90.4%,,,,,,,,
+Camerupt,48,move,4,Ancient Power,88.6%,,,,,,,,
+Camerupt,48,move,5,Eruption,22.5%,,,,,,,,
+Camerupt,48,move,6,Flash Cannon,2.5%,,,,,,,,
+Camerupt,48,move,7,Fissure,2.5%,,,,,,,,
+Camerupt,48,move,8,Fire Blast,0.7%,,,,,,,,
+Camerupt,48,move,9,Roar,0.6%,,,,,,,,
+Camerupt,48,move,10,Overheat,0.3%,,,,,,,,
+Camerupt,48,held_item,1,Cameruptite,98.5%,,,,,,,,
+Camerupt,48,teammate,1,Farigiraf,,,,,,,,,
+Camerupt,48,teammate,2,Rillaboom,,,,,,,,,
+Camerupt,48,teammate,3,Incineroar,,,,,,,,,
+Camerupt,48,teammate,4,Regidrago,,,,,,,,,
+Camerupt,48,teammate,5,Raichu,,,,,,,,,
+Camerupt,48,teammate,6,Sylveon,,,,,,,,,
+Camerupt,48,teammate,7,Primarina,,,,,,,,,
+Camerupt,48,teammate,8,Kingambit,,,,,,,,,
+Camerupt,48,teammate,9,Zangoose,,,,,,,,,
+Camerupt,48,teammate,10,Conkeldurr,,,,,,,,,
+Camerupt,48,stat_alignment,1,Quiet,94.8%,Sp. Atk,Speed,,,,,,
+Camerupt,48,stat_alignment,2,Relaxed,3.4%,Defense,Speed,,,,,,
+Camerupt,48,stat_alignment,3,Modest,1.5%,Sp. Atk,Attack,,,,,,
+Camerupt,48,stat_alignment,4,Sassy,0.3%,Sp. Def,Speed,,,,,,
+Camerupt,48,stat_points,1,,60.0%,,,32,0,2,32,0,0
+Camerupt,48,stat_points,2,,14.3%,,,32,0,0,32,2,0
+Camerupt,48,stat_points,3,,6.6%,,,25,0,6,25,10,0
+Camerupt,48,stat_points,4,,5.5%,,,25,0,7,32,2,0
+Camerupt,48,stat_points,5,,3.7%,,,32,0,1,32,1,0
+Camerupt,48,stat_points,6,,2.7%,,,31,0,2,32,1,0
+Camerupt,48,stat_points,7,,1.5%,,,32,0,5,29,0,0
+Camerupt,48,stat_points,8,,1.4%,,,31,0,0,32,0,3
+Camerupt,48,stat_points,9,,1.4%,,,32,0,17,7,4,6
+Camerupt,48,stat_points,10,,1.3%,,,32,0,9,25,0,0
+Camerupt,48,ability,1,Solid Rock,94.4%,,,,,,,,
+Camerupt,48,ability,2,Anger Point,3.9%,,,,,,,,
+Camerupt,48,ability,3,Magma Armor,1.7%,,,,,,,,

@@ -21,10 +21,11 @@
 //
 // Source text, no browser and no network. Not deployed: tests/ is in deploy.mjs's devOnlyPaths.
 
-import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-import { assetToken, stampAssetRefs, VERSIONED_ASSETS } from "../tools/asset-version.mjs";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { assetToken, graphVersion, stampAssetRefs, VERSIONED_ASSETS } from "../tools/asset-version.mjs";
 import { pageFiles, stampAssets } from "../tools/stamp-assets.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -104,39 +105,130 @@ ok("stamping a page only ever inserts tokens, never removes or alters content",
 ok("stamping is idempotent", notIdempotent === 0, `${notIdempotent} page(s) changed on a second pass`);
 notes.push(`${pages.length} page(s) walked`);
 
-/* ------------------------------------------------- 5. the module graph is left alone, on purpose */
-// `/builder/*.js` is an ES module graph and is deliberately NOT in VERSIONED_ASSETS. A token on
-// the entry refreshes ONLY the entry: relative specifiers resolve against the entry's URL with
-// the query DROPPED, so `./engine.js` is fetched unversioned and a fresh entry meets stale
-// imports -- and an import whose exports no longer match makes the browser refuse EVERY module
-// in the graph, so the page never runs and its own error handling never runs either.
-// `builder/analysis-worker.js` imports 16 modules of its own and
-// `new Worker(new URL("./analysis-worker.js", import.meta.url))` drops the query too, so a
-// half-versioned graph would also put a fresh page against a stale worker.
+/* ------------------------------------------------- 5. the module graph: one version, in the path */
+// A query cannot version a module graph. A relative specifier resolves against the importer's
+// URL with the query DROPPED, so `?v=` on an entry refreshes ONLY the entry: `./engine.js` is
+// fetched unversioned, a fresh entry meets stale imports, and an import whose exports no longer
+// match makes the browser refuse EVERY module in the graph -- the page never runs and nor does
+// its own error handling. The worker is the case that settles the design:
+// `builder/analysis-worker.js` has 16 imports of its own and
+// `new Worker(new URL("./analysis-worker.js", import.meta.url))` drops a query too.
 //
-// So this check exists to fail if somebody "finishes the job" by adding a content token to a
-// module entry. Covering the graph needs ONE version shared by the page, the worker and
-// everything either imports -- a different change, not an extension of this one.
-ok("no module is in the content-token list",
-  VERSIONED_ASSETS.every((asset) => !/^builder\/.*\.js$/.test(asset)));
+// So the version is a PATH segment, which every relative resolution inherits. These checks pin
+// the three ways that can silently come undone.
+const VERSION = graphVersion(root);
+notes.push(`module graph: /builder/v/${VERSION}/ (${readdirSync(join(root, "builder")).filter((n) => n.endsWith(".js")).length} modules)`);
+
+ok("no module is in the per-file content-token list",
+  VERSIONED_ASSETS.every((asset) => !/^builder\/.*\.js$/.test(asset)),
+  "a per-file token on a module would version the entry and leave its imports stale");
+
 for (const page of ["team-builder/index.html", "solver/index.html", "damage-calculator/index.html", "play/index.html"]) {
   const text = read(page);
-  const moduleRefs = text.match(/(?:src|href)="\/builder\/[a-z0-9-]+\.js(\?[^"]*)?"/g) || [];
-  for (const ref of moduleRefs) {
-    // `?v=p9-89[.N]` is the hand-turned price lever and is allowed; a hex content token is not.
-    ok(`${page}: ${ref} carries no content token`, !/\?v=[0-9a-f]{10}"/.test(ref),
-      "a content token on a module entry refreshes the entry only and leaves its imports stale");
+  const refs = text.match(/(?:src|href)="\/builder\/[^"]*\.js[^"]*"/g) || [];
+  ok(`${page} names at least one module`, refs.length > 0);
+  for (const ref of refs) {
+    // (a) at the current version -- a module edited without re-stamping leaves the old hash in
+    // the HTML and returning visitors keep the whole old graph.
+    ok(`${page}: ${ref} is at the current graph version`,
+      ref.includes(`/builder/v/${VERSION}/`),
+      `expected /builder/v/${VERSION}/ -- run: node tools/stamp-assets.mjs`);
+    // (b) never at the bare path, which would be a second module instance with its own state
+    // AND back on the four-hour cache.
+    ok(`${page}: ${ref} is not at the unversioned path`,
+      !/"\/builder\/[A-Za-z0-9_-]+\.js/.test(ref));
+    // (c) and carries no query, so nobody re-adds the lever the path replaced.
+    ok(`${page}: ${ref} carries no query`, !ref.includes("?"));
   }
 }
 
-/* ------------------------------------------------- 6. the price lever still works */
-// tests/run-pricing.mjs owns this, but the stamper runs over the same two files and must not
-// have eaten the token it pins.
-ok("the module entries keep their price cache-bust token",
-  /src="\/builder\/builder-page\.js\?v=p\d+-\d+(?:\.\d+)?"/.test(read("team-builder", "index.html"))
-  && /src="\/builder\/solver-page\.js\?v=p\d+-\d+(?:\.\d+)?"/.test(read("solver", "index.html")));
+/* ------------------------------------------------- 6. the version tracks the graph's shape too */
+// A graph is only consistent if its SHAPE is versioned, not just its contents: adding or
+// renaming a module has to move the version as surely as editing one does.
+const dir = join(root, "builder");
+const names = readdirSync(dir).filter((n) => n.endsWith(".js")).sort();
+const hashOf = (entries) => {
+  const h = createHash("sha256");
+  for (const [name, text] of entries) { h.update(name, "utf8"); h.update("\0", "utf8"); h.update(text, "utf8"); h.update("\0", "utf8"); }
+  return h.digest("hex").slice(0, 10);
+};
+const real = names.map((n) => [n, readFileSync(join(dir, n)).toString("utf8").replace(/\r\n/g, "\n")]);
+ok("graphVersion reproduces the documented hash", hashOf(real) === VERSION);
+ok("editing one module moves the version",
+  hashOf(real.map(([n, t], i) => i === 0 ? [n, `${t}\n/* */\n`] : [n, t])) !== VERSION);
+ok("renaming a module moves the version",
+  hashOf(real.map(([n, t], i) => i === 0 ? [`zz-${n}`, t] : [n, t]).sort((a, b) => a[0] < b[0] ? -1 : 1)) !== VERSION);
+ok("adding a module moves the version", hashOf([...real, ["zz-new.js", "export const x = 1;\n"]]) !== VERSION);
+// ...and a stylesheet change does NOT, so the six builder .css keep their own per-file tokens
+// and a CSS fix does not make 70 modules refetch.
+ok("a builder stylesheet is not part of the graph version",
+  !names.some((n) => n.endsWith(".css")) && VERSIONED_ASSETS.includes("builder/builder.css"));
 
-/* ------------------------------------------------- 7. an out-of-date token is really detected */
+/* ------------------------------------------------- 7. the Function that serves the prefix */
+// preflight.mjs proves this file IMPORTS; nothing proved it SERVES. It is the single point of
+// failure for all four app pages -- if it answers wrongly, every module 404s and no page runs --
+// so it is exercised here against a stub asset binding.
+{
+  const mod = await import(pathToFileURL(join(root, "functions/builder/v/[version]/[[path]].js")).href);
+  let asked = null;
+  const env = {
+    ASSETS: {
+      async fetch(request) {
+        asked = new URL(request.url).pathname;
+        if (asked === "/builder/engine.js") {
+          return new Response("export const x = 1;", { status: 200, headers: { "content-type": "text/javascript" } });
+        }
+        return new Response("nope", { status: 404 });
+      },
+    },
+  };
+  const call = (path, { method = "GET", version = "abc1234567" } = {}) => mod.onRequest({
+    request: new Request(`https://example.com/builder/v/${version}/${path.join("/")}`, { method }),
+    params: { version, path },
+    env,
+  });
+
+  const good = await call(["engine.js"]);
+  ok("the Function rewrites a versioned path onto the real module", asked === "/builder/engine.js");
+  ok("...answers 200", good.status === 200);
+  ok("...keeps the asset's content type, or the browser will not treat it as a module",
+    (good.headers.get("content-type") || "").includes("javascript"));
+  ok("...and marks it immutable, which a content-addressed URL has earned",
+    /immutable/.test(good.headers.get("cache-control") || ""));
+  ok("...and says which version was asked for", good.headers.get("x-builder-version") === "abc1234567");
+
+  // The whole of the path safety is the name test; nothing is "cleaned up".
+  for (const [label, path] of [
+    ["a parent-directory segment", [".."]],
+    ["a traversal into the site root", ["..", "..", "app.js"]],
+    ["a nested path", ["sub", "engine.js"]],
+    ["an extension that is not ours", ["sprite.png"]],
+    ["an empty path", [""]],
+  ]) {
+    const refused = await call(path);
+    ok(`the Function refuses ${label}`, refused.status === 404);
+  }
+  ok("a module that does not exist is a 404, not a 200 of the 404 page",
+    (await call(["not-a-real-module.js"])).status === 404);
+  ok("a write method is refused", (await call(["engine.js"], { method: "POST" })).status === 405);
+}
+
+/* ------------------------------------------------- 8. the price still reaches cached clients */
+// tests/run-pricing.mjs owns the price itself. What belongs here is the pairing the path
+// version replaced the hand-turned `?v=p9-89[.N]` lever with on 3 Dec 2026: the price text
+// lives INSIDE the hashed set (builder/builder-page.js `PRO_TERMS`, builder/solver-page.js), so
+// a price change necessarily moves the graph version and therefore the URL. If a future change
+// ever moved that text out of builder/ -- into the page HTML, say -- a price change would stop
+// moving the version, and the old lever's job would silently belong to nobody.
+for (const mod of ["builder-page.js", "solver-page.js"]) {
+  ok(`${mod} is in the hashed set, so a price change moves the graph version`,
+    readdirSync(dir).includes(mod));
+  ok(`${mod} is where the price is quoted`,
+    /Free for 7 days, then €\d+ a month or €\d+ a year/.test(readFileSync(join(dir, mod), "utf8")),
+    "if the price moved out of a hashed module, nothing makes a price change bust the cache");
+}
+
+/* ------------------------------------------------- 9. an out-of-date token is really detected */
 // The suite's own failure mode, proven rather than assumed, and proven WITHOUT writing into the
 // tree: another session may be working in this worktree, and the publisher's `git add .` would
 // commit a probe file left behind by a crash. A page carrying last deploy's token must come back

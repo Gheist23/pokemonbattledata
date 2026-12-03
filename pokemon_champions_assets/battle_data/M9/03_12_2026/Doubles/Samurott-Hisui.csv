@@ -1,31 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Samurott-Hisui,132,move,1,Sucker Punch,91.9%,,,,,,,,
-Samurott-Hisui,132,move,2,Sacred Sword,86.5%,,,,,,,,
-Samurott-Hisui,132,move,3,Ceaseless Edge,86.5%,,,,,,,,
-Samurott-Hisui,132,move,4,Razor Shell,67.6%,,,,,,,,
-Samurott-Hisui,132,move,5,Aqua Cutter,18.9%,,,,,,,,
-Samurott-Hisui,132,move,6,Waterfall,13.5%,,,,,,,,
-Samurott-Hisui,132,move,7,Detect,13.5%,,,,,,,,
-Samurott-Hisui,132,move,8,Night Slash,13.5%,,,,,,,,
-Samurott-Hisui,132,move,9,Aqua Jet,5.4%,,,,,,,,
-Samurott-Hisui,132,move,10,X-Scissor,2.7%,,,,,,,,
-Samurott-Hisui,132,held_item,1,Choice Scarf,70.3%,,,,,,,,
-Samurott-Hisui,132,held_item,2,Life Orb,24.3%,,,,,,,,
-Samurott-Hisui,132,held_item,3,Assault Vest,5.4%,,,,,,,,
-Samurott-Hisui,132,teammate,1,Regidrago,,,,,,,,,
-Samurott-Hisui,132,teammate,2,Whimsicott,,,,,,,,,
-Samurott-Hisui,132,teammate,3,Rillaboom,,,,,,,,,
-Samurott-Hisui,132,teammate,4,Gholdengo,,,,,,,,,
-Samurott-Hisui,132,teammate,5,Blaziken,,,,,,,,,
-Samurott-Hisui,132,teammate,6,Raichu,,,,,,,,,
-Samurott-Hisui,132,teammate,7,Aerodactyl,,,,,,,,,
-Samurott-Hisui,132,teammate,8,Floette-Eternal,,,,,,,,,
-Samurott-Hisui,132,teammate,9,Arcanine,,,,,,,,,
-Samurott-Hisui,132,teammate,10,Salamence,,,,,,,,,
-Samurott-Hisui,132,stat_alignment,1,Adamant,86.5%,Attack,Sp. Atk,,,,,,
-Samurott-Hisui,132,stat_alignment,2,Brave,13.5%,Attack,Speed,,,,,,
-Samurott-Hisui,132,stat_points,1,,81.1%,,,2,32,0,0,0,32
-Samurott-Hisui,132,stat_points,2,,13.5%,,,24,32,10,0,0,0
-Samurott-Hisui,132,stat_points,3,,2.7%,,,0,32,2,0,0,32
-Samurott-Hisui,132,stat_points,4,,2.7%,,,15,32,0,0,14,5
-Samurott-Hisui,132,ability,1,Sharpness,100.0%,,,,,,,,
+Samurott-Hisui,131,move,1,Sacred Sword,92.4%,,,,,,,,
+Samurott-Hisui,131,move,2,Sucker Punch,87.9%,,,,,,,,
+Samurott-Hisui,131,move,3,Ceaseless Edge,53.0%,,,,,,,,
+Samurott-Hisui,131,move,4,Razor Shell,47.0%,,,,,,,,
+Samurott-Hisui,131,move,5,Night Slash,40.9%,,,,,,,,
+Samurott-Hisui,131,move,6,Protect,24.2%,,,,,,,,
+Samurott-Hisui,131,move,7,Aqua Cutter,18.2%,,,,,,,,
+Samurott-Hisui,131,move,8,Detect,16.7%,,,,,,,,
+Samurott-Hisui,131,move,9,Waterfall,7.6%,,,,,,,,
+Samurott-Hisui,131,move,10,Flip Turn,7.6%,,,,,,,,
+Samurott-Hisui,131,held_item,1,Life Orb,47.0%,,,,,,,,
+Samurott-Hisui,131,held_item,2,Choice Scarf,45.5%,,,,,,,,
+Samurott-Hisui,131,held_item,3,Choice Band,4.5%,,,,,,,,
+Samurott-Hisui,131,held_item,4,Assault Vest,3.0%,,,,,,,,
+Samurott-Hisui,131,teammate,1,Rillaboom,,,,,,,,,
+Samurott-Hisui,131,teammate,2,Whimsicott,,,,,,,,,
+Samurott-Hisui,131,teammate,3,Regidrago,,,,,,,,,
+Samurott-Hisui,131,teammate,4,Gholdengo,,,,,,,,,
+Samurott-Hisui,131,teammate,5,Blaziken,,,,,,,,,
+Samurott-Hisui,131,teammate,6,Sneasler,,,,,,,,,
+Samurott-Hisui,131,teammate,7,Gengar,,,,,,,,,
+Samurott-Hisui,131,teammate,8,Incineroar,,,,,,,,,
+Samurott-Hisui,131,teammate,9,Grimmsnarl,,,,,,,,,
+Samurott-Hisui,131,teammate,10,Raichu,,,,,,,,,
+Samurott-Hisui,131,stat_alignment,1,Adamant,86.4%,Attack,Sp. Atk,,,,,,
+Samurott-Hisui,131,stat_alignment,2,Brave,7.6%,Attack,Speed,,,,,,
+Samurott-Hisui,131,stat_alignment,3,Jolly,6.1%,Speed,Sp. Atk,,,,,,
+Samurott-Hisui,131,stat_points,1,,72.7%,,,2,32,0,0,0,32
+Samurott-Hisui,131,stat_points,2,,9.1%,,,22,32,0,0,0,12
+Samurott-Hisui,131,stat_points,3,,7.6%,,,24,32,10,0,0,0
+Samurott-Hisui,131,stat_points,4,,6.1%,,,14,22,0,0,1,29
+Samurott-Hisui,131,stat_points,5,,1.5%,,,0,32,2,0,0,32
+Samurott-Hisui,131,stat_points,6,,1.5%,,,15,32,0,0,14,5
+Samurott-Hisui,131,stat_points,7,,1.5%,,,32,32,2,0,0,0
+Samurott-Hisui,131,ability,1,Sharpness,100.0%,,,,,,,,

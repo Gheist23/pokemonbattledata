@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowstic,126,move,1,Psychic,43.2%,,,,,,,,
-Meowstic,126,move,2,Reflect,36.4%,,,,,,,,
-Meowstic,126,move,3,Protect,25.0%,,,,,,,,
-Meowstic,126,move,4,Fake Out,25.0%,,,,,,,,
-Meowstic,126,move,5,Expanding Force,25.0%,,,,,,,,
-Meowstic,126,move,6,Thunderbolt,25.0%,,,,,,,,
-Meowstic,126,move,7,Shadow Ball,22.7%,,,,,,,,
-Meowstic,126,move,8,Quick Guard,22.7%,,,,,,,,
-Meowstic,126,move,9,Thunder Wave,22.7%,,,,,,,,
-Meowstic,126,move,10,Fake Tears,20.5%,,,,,,,,
-Meowstic,126,held_item,1,Meowsticite,22.7%,,,,,,,,
-Meowstic,126,held_item,2,Focus Sash,22.7%,,,,,,,,
-Meowstic,126,held_item,3,Light Clay,18.2%,,,,,,,,
-Meowstic,126,held_item,4,Rocky Helmet,18.2%,,,,,,,,
-Meowstic,126,held_item,5,Colbur Berry,15.9%,,,,,,,,
-Meowstic,126,held_item,6,Eject Button,2.3%,,,,,,,,
-Meowstic,126,teammate,1,Indeedee-F,,,,,,,,,
-Meowstic,126,teammate,2,Whimsicott,,,,,,,,,
-Meowstic,126,teammate,3,Clefable,,,,,,,,,
-Meowstic,126,teammate,4,Delphox,,,,,,,,,
-Meowstic,126,teammate,5,Gengar,,,,,,,,,
-Meowstic,126,teammate,6,Primarina,,,,,,,,,
-Meowstic,126,teammate,7,Dragapult,,,,,,,,,
-Meowstic,126,teammate,8,Regidrago,,,,,,,,,
-Meowstic,126,teammate,9,Dondozo,,,,,,,,,
-Meowstic,126,teammate,10,Farigiraf,,,,,,,,,
-Meowstic,126,stat_alignment,1,Timid,47.7%,Speed,Attack,,,,,,
-Meowstic,126,stat_alignment,2,Calm,47.7%,Sp. Def,Attack,,,,,,
-Meowstic,126,stat_alignment,3,Bold,4.5%,Defense,Attack,,,,,,
-Meowstic,126,stat_points,1,,22.7%,,,2,0,0,32,0,32
-Meowstic,126,stat_points,2,,22.7%,,,5,0,14,25,0,22
-Meowstic,126,stat_points,3,,18.2%,,,32,0,2,0,32,0
-Meowstic,126,stat_points,4,,18.2%,,,32,0,24,0,9,1
-Meowstic,126,stat_points,5,,11.4%,,,32,0,25,0,9,0
-Meowstic,126,stat_points,6,,2.3%,,,32,0,3,0,0,31
-Meowstic,126,stat_points,7,,2.3%,,,32,0,16,8,10,0
-Meowstic,126,stat_points,8,,2.3%,,,32,0,32,0,1,0
-Meowstic,126,ability,1,Prankster,77.3%,,,,,,,,
-Meowstic,126,ability,2,Infiltrator,22.7%,,,,,,,,
+Meowstic,129,move,1,Reflect,47.1%,,,,,,,,
+Meowstic,129,move,2,Psychic,41.2%,,,,,,,,
+Meowstic,129,move,3,Light Screen,35.3%,,,,,,,,
+Meowstic,129,move,4,Psychic Terrain,23.5%,,,,,,,,
+Meowstic,129,move,5,Rain Dance,22.1%,,,,,,,,
+Meowstic,129,move,6,Sucker Punch,22.1%,,,,,,,,
+Meowstic,129,move,7,Fake Out,17.6%,,,,,,,,
+Meowstic,129,move,8,Protect,16.2%,,,,,,,,
+Meowstic,129,move,9,Expanding Force,16.2%,,,,,,,,
+Meowstic,129,move,10,Thunderbolt,16.2%,,,,,,,,
+Meowstic,129,held_item,1,Light Clay,23.5%,,,,,,,,
+Meowstic,129,held_item,2,Rocky Helmet,23.5%,,,,,,,,
+Meowstic,129,held_item,3,Meowsticite,14.7%,,,,,,,,
+Meowstic,129,held_item,4,Focus Sash,14.7%,,,,,,,,
+Meowstic,129,held_item,5,Colbur Berry,11.8%,,,,,,,,
+Meowstic,129,held_item,6,Sitrus Berry,10.3%,,,,,,,,
+Meowstic,129,held_item,7,Eject Button,1.5%,,,,,,,,
+Meowstic,129,teammate,1,Whimsicott,,,,,,,,,
+Meowstic,129,teammate,2,Indeedee-F,,,,,,,,,
+Meowstic,129,teammate,3,Primarina,,,,,,,,,
+Meowstic,129,teammate,4,Dondozo,,,,,,,,,
+Meowstic,129,teammate,5,Terrakion,,,,,,,,,
+Meowstic,129,teammate,6,Armarouge,,,,,,,,,
+Meowstic,129,teammate,7,Clefable,,,,,,,,,
+Meowstic,129,teammate,8,Delphox,,,,,,,,,
+Meowstic,129,teammate,9,Tatsugiri,,,,,,,,,
+Meowstic,129,teammate,10,Gengar,,,,,,,,,
+Meowstic,129,stat_alignment,1,Calm,54.4%,Sp. Def,Attack,,,,,,
+Meowstic,129,stat_alignment,2,Timid,32.4%,Speed,Attack,,,,,,
+Meowstic,129,stat_alignment,3,Bold,13.2%,Defense,Attack,,,,,,
+Meowstic,129,stat_points,1,,23.5%,,,32,0,24,0,9,1
+Meowstic,129,stat_points,2,,19.1%,,,32,0,25,0,9,0
+Meowstic,129,stat_points,3,,14.7%,,,2,0,0,32,0,32
+Meowstic,129,stat_points,4,,14.7%,,,5,0,14,25,0,22
+Meowstic,129,stat_points,5,,11.8%,,,32,0,2,0,32,0
+Meowstic,129,stat_points,6,,10.3%,,,32,0,19,0,6,9
+Meowstic,129,stat_points,7,,2.9%,,,32,0,3,0,0,31
+Meowstic,129,stat_points,8,,1.5%,,,32,0,16,8,10,0
+Meowstic,129,stat_points,9,,1.5%,,,32,0,32,0,1,0
+Meowstic,129,ability,1,Prankster,85.3%,,,,,,,,
+Meowstic,129,ability,2,Infiltrator,14.7%,,,,,,,,

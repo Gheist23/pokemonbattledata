@@ -1,26 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Runerigus,163,move,1,Stealth Rock,100.0%,,,,,,,,
-Runerigus,163,move,2,Earthquake,100.0%,,,,,,,,
-Runerigus,163,move,3,Will-O-Wisp,94.9%,,,,,,,,
-Runerigus,163,move,4,Poltergeist,84.6%,,,,,,,,
-Runerigus,163,move,5,Curse,15.4%,,,,,,,,
-Runerigus,163,move,6,Trick Room,5.1%,,,,,,,,
-Runerigus,163,held_item,1,Leftovers,79.5%,,,,,,,,
-Runerigus,163,held_item,2,Rocky Helmet,15.4%,,,,,,,,
-Runerigus,163,held_item,3,Focus Sash,5.1%,,,,,,,,
-Runerigus,163,teammate,1,Volcarona,,,,,,,,,
-Runerigus,163,teammate,2,Greninja,,,,,,,,,
-Runerigus,163,teammate,3,Furfrou,,,,,,,,,
-Runerigus,163,teammate,4,Orthworm,,,,,,,,,
-Runerigus,163,teammate,5,Altaria,,,,,,,,,
-Runerigus,163,teammate,6,Sceptile,,,,,,,,,
-Runerigus,163,teammate,7,Heatran,,,,,,,,,
-Runerigus,163,teammate,8,Primarina,,,,,,,,,
-Runerigus,163,teammate,9,Golisopod,,,,,,,,,
-Runerigus,163,teammate,10,Rillaboom,,,,,,,,,
-Runerigus,163,stat_alignment,1,Sassy,79.5%,Sp. Def,Speed,,,,,,
-Runerigus,163,stat_alignment,2,Impish,20.5%,Defense,Sp. Atk,,,,,,
-Runerigus,163,stat_points,1,,79.5%,,,26,8,0,0,32,0
-Runerigus,163,stat_points,2,,15.4%,,,32,0,32,0,2,0
-Runerigus,163,stat_points,3,,5.1%,,,32,20,14,0,0,0
-Runerigus,163,ability,1,Wandering Spirit,100.0%,,,,,,,,
+Runerigus,157,move,1,Earthquake,86.6%,,,,,,,,
+Runerigus,157,move,2,Will-O-Wisp,74.2%,,,,,,,,
+Runerigus,157,move,3,Stealth Rock,73.2%,,,,,,,,
+Runerigus,157,move,4,Poltergeist,73.2%,,,,,,,,
+Runerigus,157,move,5,Curse,32.0%,,,,,,,,
+Runerigus,157,move,6,Trick Room,24.7%,,,,,,,,
+Runerigus,157,move,7,Night Shade,13.4%,,,,,,,,
+Runerigus,157,move,8,Amnesia,13.4%,,,,,,,,
+Runerigus,157,move,9,Hex,8.2%,,,,,,,,
+Runerigus,157,move,10,Memento,1.0%,,,,,,,,
+Runerigus,157,held_item,1,Leftovers,58.8%,,,,,,,,
+Runerigus,157,held_item,2,Sitrus Berry,21.6%,,,,,,,,
+Runerigus,157,held_item,3,Rocky Helmet,13.4%,,,,,,,,
+Runerigus,157,held_item,4,Focus Sash,6.2%,,,,,,,,
+Runerigus,157,teammate,1,Orthworm,,,,,,,,,
+Runerigus,157,teammate,2,Volcarona,,,,,,,,,
+Runerigus,157,teammate,3,Greninja,,,,,,,,,
+Runerigus,157,teammate,4,Furfrou,,,,,,,,,
+Runerigus,157,teammate,5,Primarina,,,,,,,,,
+Runerigus,157,teammate,6,Sceptile,,,,,,,,,
+Runerigus,157,teammate,7,Altaria,,,,,,,,,
+Runerigus,157,teammate,8,Golisopod,,,,,,,,,
+Runerigus,157,teammate,9,Tatsugiri,,,,,,,,,
+Runerigus,157,teammate,10,Ninetales-Alola,,,,,,,,,
+Runerigus,157,stat_alignment,1,Sassy,40.2%,Sp. Def,Speed,,,,,,
+Runerigus,157,stat_alignment,2,Impish,27.8%,Defense,Sp. Atk,,,,,,
+Runerigus,157,stat_alignment,3,Careful,14.4%,Sp. Def,Sp. Atk,,,,,,
+Runerigus,157,stat_alignment,4,Adamant,12.4%,Attack,Sp. Atk,,,,,,
+Runerigus,157,stat_alignment,5,Relaxed,5.2%,Defense,Speed,,,,,,
+Runerigus,157,stat_points,1,,40.2%,,,26,8,0,0,32,0
+Runerigus,157,stat_points,2,,13.4%,,,26,0,8,0,32,0
+Runerigus,157,stat_points,3,,13.4%,,,32,2,0,0,32,0
+Runerigus,157,stat_points,4,,12.4%,,,32,0,32,0,2,0
+Runerigus,157,stat_points,5,,12.4%,,,32,32,2,0,0,0
+Runerigus,157,stat_points,6,,5.2%,,,28,32,0,0,6,0
+Runerigus,157,stat_points,7,,2.1%,,,32,20,14,0,0,0
+Runerigus,157,stat_points,8,,1.0%,,,32,0,2,0,32,0
+Runerigus,157,ability,1,Wandering Spirit,100.0%,,,,,,,,

@@ -32,24 +32,29 @@
  * hash of what is served, the only failure is a token that fails to MOVE when
  * the bytes move. `tests/run-asset-versions.mjs` is what keeps it moving.
  *
- * WHY THE MODULE GRAPH IS NOT IN THIS LIST. Every file here is a classic script
- * or a stylesheet -- a leaf with no imports, so versioning one cannot disagree
- * with anything. `/builder/*.js` is an ES module graph and is deliberately left
- * alone: a token on the entry module refreshes ONLY the entry, because relative
- * specifiers resolve against the entry's URL with the query DROPPED, so
- * `./engine.js` is fetched unversioned and a fresh entry meets stale imports.
- * That is the all-or-nothing refusal documented at length in
- * `team-builder/index.html` (and `?v=p9-89` there is that partial lever, kept).
- * `builder/analysis-worker.js` makes it worse rather than better: it imports 16
- * modules of its own, and `new Worker(new URL("./analysis-worker.js",
- * import.meta.url))` also drops the query, so versioning the page's graph while
- * the worker's stayed cached would put a fresh page against a stale worker -- a
- * skew that does not exist today. Covering the graph needs ONE version shared by
- * the page, the worker and everything either of them imports; it is a separate
- * change and a bigger one.
+ * WHY THE MODULE GRAPH IS NOT IN THIS LIST -- AND WHERE IT IS INSTEAD. Every
+ * file in `VERSIONED_ASSETS` is a classic script or a stylesheet: a leaf with no
+ * imports, so a per-file token cannot disagree with anything. `/builder/*.js` is
+ * an ES module graph, and a token on the entry refreshes ONLY the entry, because
+ * a relative specifier resolves against the importer's URL with the query
+ * DROPPED -- so `./engine.js` is fetched unversioned and a fresh entry meets
+ * stale imports, which is the all-or-nothing refusal.
+ *
+ * The graph is therefore versioned by PATH and not by query:
+ * `/builder/v/<graphVersion>/<file>`, served by
+ * `functions/builder/v/[version]/[[path]].js`, because a path segment is
+ * INHERITED by every relative resolution instead of dropped -- static imports,
+ * the dynamic `import("./screenshot-import.js")`, and the Worker URL alike.
+ * `graphVersion()` below is that one version; the Function's header explains why
+ * the worker is the case a page-only scheme gets wrong.
+ *
+ * The six `/builder/*.css` stay here on per-file tokens rather than moving under
+ * the prefix: they are leaves loaded straight from the HTML, nothing imports
+ * them, and a per-file token means a stylesheet change does not make 70 modules
+ * refetch.
  */
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 /**
@@ -61,6 +66,11 @@ import { join } from "node:path";
 export const VERSIONED_ASSETS = [
   "app.js",
   "styles.css",
+  // /meta/ loads its own pair, and they had exactly the same four-hour problem as
+  // app.js -- missed on the first pass because the grep that found the others
+  // started from index.html, which does not load them.
+  "meta.js",
+  "meta.css",
   "builder/builder.css",
   "builder/optimize.css",
   "builder/play.css",
@@ -91,6 +101,64 @@ export function assetTokens(root) {
     tokens.set(asset, assetToken(readFileSync(join(root, asset))));
   }
   return tokens;
+}
+
+/**
+ * ONE version for the whole `/builder/*.js` graph: the hash of every module in
+ * it, name and bytes alike.
+ *
+ * Every module, not just the ones an entry reaches, and the NAME as well as the
+ * content, so that adding, deleting or renaming a module moves the version too --
+ * a graph is only consistent if its shape is part of what is being versioned.
+ * The `.css` in the directory is excluded on purpose: it is not in the graph (see
+ * the header), and including it would make a stylesheet change refetch 70
+ * modules.
+ *
+ * Deterministic: sorted by name, and the same CRLF normalisation as a single
+ * asset, so two checkouts of one commit produce one version.
+ */
+export function graphVersion(root) {
+  const dir = join(root, "builder");
+  const hash = createHash("sha256");
+  for (const name of readdirSync(dir).filter((n) => n.endsWith(".js")).sort()) {
+    const text = readFileSync(join(dir, name)).toString("utf8").replace(/\r\n/g, "\n");
+    hash.update(name, "utf8");
+    hash.update("\0", "utf8");
+    hash.update(text, "utf8");
+    hash.update("\0", "utf8");
+  }
+  return hash.digest("hex").slice(0, 10);
+}
+
+/**
+ * Module entries and preloads in a page, in whichever form they are in now.
+ *
+ * Matches `/builder/<file>.js` with an optional existing `v/<hash>/` segment and
+ * an optional query, so stamping is idempotent and also migrates the OLD
+ * `?v=p9-89.1` form to the prefix. Anchored on `/builder/` and limited to `.js`,
+ * so the six stylesheets (which keep their own per-file tokens) are not touched.
+ *
+ * `.css` is excluded here rather than merely unlisted: a stylesheet under the
+ * versioned prefix would still work, but it would tie every CSS change to the
+ * graph version, which is the coupling the header argues against.
+ */
+const MODULE_REF = /((?:src|href)=")\/builder\/(?:v\/[0-9a-f]+\/)?([A-Za-z0-9_-]+\.js)(?:\?[^"]*)?(")/g;
+
+/**
+ * Point every module entry and preload in a page at the current graph version.
+ *
+ * This is what makes the scheme all-or-nothing: the HTML is the ONLY place a
+ * version is written, and the modules inherit it by resolution. No module's
+ * source mentions a version, which is also why Node, `tools/preflight.mjs` and
+ * the suites that import `builder/` directly are untouched by any of this.
+ */
+export function stampModuleRefs(html, version) {
+  const found = [];
+  const out = html.replace(MODULE_REF, (all, open, file, close) => {
+    found.push(file);
+    return `${open}/builder/v/${version}/${file}${close}`;
+  });
+  return { html: out, found };
 }
 
 /**

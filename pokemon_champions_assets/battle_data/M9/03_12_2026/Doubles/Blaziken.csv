@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blaziken,66,move,1,Close Combat,90.9%,,,,,,,,
-Blaziken,66,move,2,Detect,89.3%,,,,,,,,
-Blaziken,66,move,3,Flare Blitz,89.3%,,,,,,,,
-Blaziken,66,move,4,Rock Slide,69.4%,,,,,,,,
-Blaziken,66,move,5,Coaching,11.2%,,,,,,,,
-Blaziken,66,move,6,Protect,10.7%,,,,,,,,
-Blaziken,66,move,7,Heat Wave,8.3%,,,,,,,,
-Blaziken,66,move,8,Vacuum Wave,7.0%,,,,,,,,
-Blaziken,66,move,9,Aura Sphere,6.2%,,,,,,,,
-Blaziken,66,move,10,Baton Pass,5.0%,,,,,,,,
-Blaziken,66,held_item,1,Blazikenite,81.8%,,,,,,,,
-Blaziken,66,held_item,2,Focus Sash,12.4%,,,,,,,,
-Blaziken,66,held_item,3,Muscle Band,3.7%,,,,,,,,
-Blaziken,66,held_item,4,Life Orb,1.7%,,,,,,,,
-Blaziken,66,held_item,5,Weakness Policy,0.4%,,,,,,,,
-Blaziken,66,teammate,1,Rillaboom,,,,,,,,,
-Blaziken,66,teammate,2,Whimsicott,,,,,,,,,
-Blaziken,66,teammate,3,Regidrago,,,,,,,,,
-Blaziken,66,teammate,4,Primarina,,,,,,,,,
-Blaziken,66,teammate,5,Regieleki,,,,,,,,,
-Blaziken,66,teammate,6,Gholdengo,,,,,,,,,
-Blaziken,66,teammate,7,Farigiraf,,,,,,,,,
-Blaziken,66,teammate,8,Kingambit,,,,,,,,,
-Blaziken,66,teammate,9,Raichu,,,,,,,,,
-Blaziken,66,teammate,10,Basculegion,,,,,,,,,
-Blaziken,66,stat_alignment,1,Adamant,85.1%,Attack,Sp. Atk,,,,,,
-Blaziken,66,stat_alignment,2,Timid,6.2%,Speed,Attack,,,,,,
-Blaziken,66,stat_alignment,3,Modest,6.2%,Sp. Atk,Attack,,,,,,
-Blaziken,66,stat_alignment,4,Jolly,2.5%,Speed,Sp. Atk,,,,,,
-Blaziken,66,stat_points,1,,48.3%,,,2,32,0,0,0,32
-Blaziken,66,stat_points,2,,8.7%,,,0,32,0,0,2,32
-Blaziken,66,stat_points,3,,5.8%,,,2,0,0,32,0,32
-Blaziken,66,stat_points,4,,4.1%,,,3,30,1,0,0,32
-Blaziken,66,stat_points,5,,4.1%,,,14,24,0,0,2,26
-Blaziken,66,stat_points,6,,3.7%,,,1,32,9,0,9,15
-Blaziken,66,stat_points,7,,3.7%,,,9,23,0,0,4,30
-Blaziken,66,stat_points,8,,3.7%,,,12,30,0,0,0,24
-Blaziken,66,stat_points,9,,2.9%,,,0,32,2,0,0,32
-Blaziken,66,stat_points,10,,2.5%,,,4,32,0,0,0,30
-Blaziken,66,ability,1,Speed Boost,96.3%,,,,,,,,
-Blaziken,66,ability,2,Blaze,3.7%,,,,,,,,
+Blaziken,64,move,1,Detect,88.5%,,,,,,,,
+Blaziken,64,move,2,Close Combat,84.1%,,,,,,,,
+Blaziken,64,move,3,Flare Blitz,82.7%,,,,,,,,
+Blaziken,64,move,4,Rock Slide,61.6%,,,,,,,,
+Blaziken,64,move,5,Coaching,15.6%,,,,,,,,
+Blaziken,64,move,6,Heat Wave,14.5%,,,,,,,,
+Blaziken,64,move,7,Aura Sphere,13.4%,,,,,,,,
+Blaziken,64,move,8,Protect,11.2%,,,,,,,,
+Blaziken,64,move,9,Rock Tomb,9.6%,,,,,,,,
+Blaziken,64,move,10,Vacuum Wave,6.0%,,,,,,,,
+Blaziken,64,held_item,1,Blazikenite,76.7%,,,,,,,,
+Blaziken,64,held_item,2,Focus Sash,17.3%,,,,,,,,
+Blaziken,64,held_item,3,Muscle Band,3.3%,,,,,,,,
+Blaziken,64,held_item,4,Life Orb,1.4%,,,,,,,,
+Blaziken,64,held_item,5,Expert Belt,1.1%,,,,,,,,
+Blaziken,64,held_item,6,Weakness Policy,0.3%,,,,,,,,
+Blaziken,64,teammate,1,Rillaboom,,,,,,,,,
+Blaziken,64,teammate,2,Whimsicott,,,,,,,,,
+Blaziken,64,teammate,3,Regidrago,,,,,,,,,
+Blaziken,64,teammate,4,Gholdengo,,,,,,,,,
+Blaziken,64,teammate,5,Primarina,,,,,,,,,
+Blaziken,64,teammate,6,Regieleki,,,,,,,,,
+Blaziken,64,teammate,7,Farigiraf,,,,,,,,,
+Blaziken,64,teammate,8,Raichu,,,,,,,,,
+Blaziken,64,teammate,9,Kingambit,,,,,,,,,
+Blaziken,64,teammate,10,Indeedee-F,,,,,,,,,
+Blaziken,64,stat_alignment,1,Adamant,76.4%,Attack,Sp. Atk,,,,,,
+Blaziken,64,stat_alignment,2,Modest,11.2%,Sp. Atk,Attack,,,,,,
+Blaziken,64,stat_alignment,3,Timid,10.1%,Speed,Attack,,,,,,
+Blaziken,64,stat_alignment,4,Jolly,2.2%,Speed,Sp. Atk,,,,,,
+Blaziken,64,stat_points,1,,47.1%,,,2,32,0,0,0,32
+Blaziken,64,stat_points,2,,12.6%,,,2,0,0,32,0,32
+Blaziken,64,stat_points,3,,6.0%,,,1,32,9,0,9,15
+Blaziken,64,stat_points,4,,5.8%,,,0,32,0,0,2,32
+Blaziken,64,stat_points,5,,5.2%,,,3,30,1,0,0,32
+Blaziken,64,stat_points,6,,2.7%,,,14,24,0,0,2,26
+Blaziken,64,stat_points,7,,2.5%,,,9,23,0,0,4,30
+Blaziken,64,stat_points,8,,2.5%,,,12,30,0,0,0,24
+Blaziken,64,stat_points,9,,1.9%,,,0,32,2,0,0,32
+Blaziken,64,stat_points,10,,1.9%,,,4,32,0,0,0,30
+Blaziken,64,ability,1,Speed Boost,97.5%,,,,,,,,
+Blaziken,64,ability,2,Blaze,2.5%,,,,,,,,

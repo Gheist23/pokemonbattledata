@@ -22,6 +22,7 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { graphVersion } from "../tools/asset-version.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, "..");
@@ -187,25 +188,45 @@ ok("the plans page still spells out that cancelling inside it costs nothing",
 // live on 20 Nov 2026 ("Cache-Control: max-age=14400, must-revalidate") -- while the pages that
 // load it are no-cache. So on the day a price changes, a returning visitor runs the OLD module
 // for up to four hours: the gate quotes the old price while the checkout already charges the
-// new one, which is the exact failure this whole suite exists to prevent. The ?v= token is part
-// of the module's URL, so bumping it fetches the new module at once. It is keyed on the PRICE
-// rather than on a date precisely so that this suite can refuse a price change that forgets it.
-// An optional ".N" after the price is a refresh for a non-price change (2 Dec 2026: .1 shipped
-// the score cards without the word "percentile"). It cannot stand in for a price bump: the
-// price part still has to match, so a forgotten price change fails exactly as before.
-const BUST = `p${MONTHLY}-${YEARLY}`;
+// new one, which is the exact failure this whole suite exists to prevent.
+//
+// THIS USED TO BE A HAND-TURNED TOKEN, `?v=p9-89[.N]`, keyed on the price so that this suite
+// could refuse a price change that forgot to bump it. Since 3 Dec 2026 the whole graph is
+// served under a version in the PATH instead -- `/builder/v/<hash>/…`, where the hash is taken
+// over every module's name and bytes -- and the check below is strictly STRONGER than the one
+// it replaces, which is the only reason it was allowed to replace it:
+//
+//   * the old token moved only when a HUMAN REMEMBERED to move it, and a forgotten bump passed
+//     every check here as long as the price digits still matched;
+//   * the new version is computed from the bytes, so it cannot be forgotten. The price text
+//     lives in builder/builder-page.js (`PRO_TERMS`) and builder/solver-page.js, both inside
+//     the hashed set, so changing the price necessarily changes the version and therefore the
+//     URL of the entry AND of all 70 modules;
+//   * and a query only ever refreshed the ENTRY, because a relative specifier resolves against
+//     the importer's URL with the query dropped. A price quoted by an imported module -- or by
+//     the analysis worker -- was never covered by `?v=` at all. A path segment is inherited, so
+//     now it is.
+//
+// What this asserts is that the page names the CURRENT version: a module edited without
+// re-stamping leaves the old hash in the HTML, returning visitors keep the old graph, and that
+// is the failure this section exists to catch. Re-stamp with `node tools/stamp-assets.mjs`.
+const VERSION = graphVersion(root);
 for (const [page, text, mod] of [
   ["team-builder/index.html", teamBuilderPage, "builder-page.js"],
   ["solver/index.html", solverPage, "solver-page.js"],
 ]) {
-  const tagged = new RegExp(`src="/builder/${mod.replace(/\./g, "\\.")}\\?v=${BUST}(?:\\.\\d+)?"`);
-  ok(`${page} loads its module with the current price's cache-bust token`,
-    tagged.test(text), `expected src="/builder/${mod}?v=${BUST}" (optionally .N)`);
-  ok(`${page} loads that module exactly once`,
-    (text.match(new RegExp(`src="/builder/${mod}`, "g")) || []).length === 1);
-  ok(`${page} records why the token is there`, /max-age=14400/.test(text));
+  const escaped = mod.replace(/\./g, "\\.");
+  const tagged = new RegExp(`src="/builder/v/${VERSION}/${escaped}"`);
+  ok(`${page} loads its module from the current graph version`,
+    tagged.test(text), `expected src="/builder/v/${VERSION}/${mod}" -- run: node tools/stamp-assets.mjs`);
+  // Exactly once, and in no other form: a second copy at the bare path would be a second
+  // module instance with its own state, and an unversioned one would be back on the 4h cache.
+  ok(`${page} loads that module exactly once, only from the versioned prefix`,
+    (text.match(new RegExp(`/builder/(?:v/[0-9a-f]+/)?${escaped}`, "g")) || []).length === 1
+    && !new RegExp(`src="/builder/${escaped}`).test(text));
+  ok(`${page} records why the version is there`, /max-age=14400/.test(text));
 }
-notes.push(`cache-bust token: ?v=${BUST}`);
+notes.push(`module graph version: /builder/v/${VERSION}/`);
 
 if (failures.length) {
   console.error(`run-pricing: ${failures.length} of ${checked} checks FAILED`);

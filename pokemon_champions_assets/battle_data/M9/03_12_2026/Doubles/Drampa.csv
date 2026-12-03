@@ -1,42 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Drampa,97,move,1,Dragon Pulse,94.4%,,,,,,,,
-Drampa,97,move,2,Hyper Voice,83.3%,,,,,,,,
-Drampa,97,move,3,Heat Wave,57.8%,,,,,,,,
-Drampa,97,move,4,Calm Mind,52.2%,,,,,,,,
-Drampa,97,move,5,Earth Power,42.2%,,,,,,,,
-Drampa,97,move,6,Flamethrower,33.3%,,,,,,,,
-Drampa,97,move,7,Protect,17.8%,,,,,,,,
-Drampa,97,move,8,Thunderbolt,8.9%,,,,,,,,
-Drampa,97,move,9,Ice Beam,4.4%,,,,,,,,
-Drampa,97,move,10,Psych Up,3.3%,,,,,,,,
-Drampa,97,held_item,1,Wise Glasses,51.1%,,,,,,,,
-Drampa,97,held_item,2,Assault Vest,21.1%,,,,,,,,
-Drampa,97,held_item,3,Drampanite,12.2%,,,,,,,,
-Drampa,97,held_item,4,Life Orb,11.1%,,,,,,,,
-Drampa,97,held_item,5,Weakness Policy,2.2%,,,,,,,,
-Drampa,97,held_item,6,Leftovers,1.1%,,,,,,,,
-Drampa,97,held_item,7,Expert Belt,1.1%,,,,,,,,
-Drampa,97,teammate,1,Rillaboom,,,,,,,,,
-Drampa,97,teammate,2,Farigiraf,,,,,,,,,
-Drampa,97,teammate,3,Meganium,,,,,,,,,
-Drampa,97,teammate,4,Lucario,,,,,,,,,
-Drampa,97,teammate,5,Mamoswine,,,,,,,,,
-Drampa,97,teammate,6,Sableye,,,,,,,,,
-Drampa,97,teammate,7,Mawile,,,,,,,,,
-Drampa,97,teammate,8,Spiritomb,,,,,,,,,
-Drampa,97,teammate,9,Gallade,,,,,,,,,
-Drampa,97,teammate,10,Indeedee-F,,,,,,,,,
-Drampa,97,stat_alignment,1,Quiet,74.4%,Sp. Atk,Speed,,,,,,
-Drampa,97,stat_alignment,2,Modest,24.4%,Sp. Atk,Attack,,,,,,
-Drampa,97,stat_alignment,3,Calm,1.1%,Sp. Def,Attack,,,,,,
-Drampa,97,stat_points,1,,57.8%,,,32,0,2,32,0,0
-Drampa,97,stat_points,2,,21.1%,,,32,0,20,5,9,0
-Drampa,97,stat_points,3,,5.6%,,,32,0,0,32,2,0
-Drampa,97,stat_points,4,,4.4%,,,30,0,6,30,0,0
-Drampa,97,stat_points,5,,3.3%,,,28,0,0,28,0,10
-Drampa,97,stat_points,6,,3.3%,,,32,0,1,32,1,0
-Drampa,97,stat_points,7,,2.2%,,,0,0,2,32,32,0
-Drampa,97,stat_points,8,,1.1%,,,32,0,2,23,9,0
-Drampa,97,stat_points,9,,1.1%,,,32,0,26,0,3,5
-Drampa,97,ability,1,Cloud Nine,96.7%,,,,,,,,
-Drampa,97,ability,2,Berserk,3.3%,,,,,,,,
+Drampa,99,move,1,Dragon Pulse,82.4%,,,,,,,,
+Drampa,99,move,2,Hyper Voice,67.6%,,,,,,,,
+Drampa,99,move,3,Earth Power,52.2%,,,,,,,,
+Drampa,99,move,4,Heat Wave,39.7%,,,,,,,,
+Drampa,99,move,5,Flamethrower,36.8%,,,,,,,,
+Drampa,99,move,6,Calm Mind,34.6%,,,,,,,,
+Drampa,99,move,7,Protect,29.4%,,,,,,,,
+Drampa,99,move,8,Thunderbolt,21.3%,,,,,,,,
+Drampa,99,move,9,Draco Meteor,12.5%,,,,,,,,
+Drampa,99,move,10,Energy Ball,8.1%,,,,,,,,
+Drampa,99,held_item,1,Wise Glasses,33.8%,,,,,,,,
+Drampa,99,held_item,2,Drampanite,19.1%,,,,,,,,
+Drampa,99,held_item,3,Assault Vest,16.2%,,,,,,,,
+Drampa,99,held_item,4,Expert Belt,14.0%,,,,,,,,
+Drampa,99,held_item,5,Life Orb,13.2%,,,,,,,,
+Drampa,99,held_item,6,Weakness Policy,1.5%,,,,,,,,
+Drampa,99,held_item,7,Haban Berry,0.7%,,,,,,,,
+Drampa,99,held_item,8,Leftovers,0.7%,,,,,,,,
+Drampa,99,held_item,9,Choice Specs,0.7%,,,,,,,,
+Drampa,99,teammate,1,Farigiraf,,,,,,,,,
+Drampa,99,teammate,2,Rillaboom,,,,,,,,,
+Drampa,99,teammate,3,Lucario,,,,,,,,,
+Drampa,99,teammate,4,Meganium,,,,,,,,,
+Drampa,99,teammate,5,Mamoswine,,,,,,,,,
+Drampa,99,teammate,6,Staraptor,,,,,,,,,
+Drampa,99,teammate,7,Sableye,,,,,,,,,
+Drampa,99,teammate,8,Mawile,,,,,,,,,
+Drampa,99,teammate,9,Spiritomb,,,,,,,,,
+Drampa,99,teammate,10,Gallade,,,,,,,,,
+Drampa,99,stat_alignment,1,Quiet,61.0%,Sp. Atk,Speed,,,,,,
+Drampa,99,stat_alignment,2,Modest,30.9%,Sp. Atk,Attack,,,,,,
+Drampa,99,stat_alignment,3,Timid,7.4%,Speed,Attack,,,,,,
+Drampa,99,stat_alignment,4,Calm,0.7%,Sp. Def,Attack,,,,,,
+Drampa,99,stat_points,1,,39.7%,,,32,0,2,32,0,0
+Drampa,99,stat_points,2,,16.2%,,,32,0,20,5,9,0
+Drampa,99,stat_points,3,,10.3%,,,32,0,0,32,2,0
+Drampa,99,stat_points,4,,6.6%,,,2,0,0,32,0,32
+Drampa,99,stat_points,5,,5.9%,,,32,0,9,15,10,0
+Drampa,99,stat_points,6,,3.7%,,,28,0,0,28,0,10
+Drampa,99,stat_points,7,,2.9%,,,30,0,6,30,0,0
+Drampa,99,stat_points,8,,2.9%,,,31,0,2,32,1,0
+Drampa,99,stat_points,9,,2.9%,,,32,0,0,28,6,0
+Drampa,99,stat_points,10,,2.2%,,,32,0,1,32,1,0
+Drampa,99,ability,1,Cloud Nine,91.9%,,,,,,,,
+Drampa,99,ability,2,Berserk,8.1%,,,,,,,,

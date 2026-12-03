@@ -1,35 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Chimecho,178,move,1,Recover,96.7%,,,,,,,,
-Chimecho,178,move,2,Psychic Noise,76.7%,,,,,,,,
-Chimecho,178,move,3,Calm Mind,73.3%,,,,,,,,
-Chimecho,178,move,4,Boomburst,40.0%,,,,,,,,
-Chimecho,178,move,5,Yawn,16.7%,,,,,,,,
-Chimecho,178,move,6,Flash Cannon,16.7%,,,,,,,,
-Chimecho,178,move,7,Draining Kiss,16.7%,,,,,,,,
-Chimecho,178,move,8,Baton Pass,10.0%,,,,,,,,
-Chimecho,178,move,9,Future Sight,10.0%,,,,,,,,
-Chimecho,178,move,10,Metal Sound,10.0%,,,,,,,,
-Chimecho,178,held_item,1,Chimechite,100.0%,,,,,,,,
-Chimecho,178,teammate,1,Heatran,,,,,,,,,
-Chimecho,178,teammate,2,Garchomp,,,,,,,,,
-Chimecho,178,teammate,3,Dragonite,,,,,,,,,
-Chimecho,178,teammate,4,Rillaboom,,,,,,,,,
-Chimecho,178,teammate,5,Samurott-Hisui,,,,,,,,,
-Chimecho,178,teammate,6,Tyranitar,,,,,,,,,
-Chimecho,178,teammate,7,Glimmora,,,,,,,,,
-Chimecho,178,teammate,8,Dondozo,,,,,,,,,
-Chimecho,178,teammate,9,Swampert,,,,,,,,,
-Chimecho,178,teammate,10,Gliscor,,,,,,,,,
-Chimecho,178,stat_alignment,1,Modest,66.7%,Sp. Atk,Attack,,,,,,
-Chimecho,178,stat_alignment,2,Calm,20.0%,Sp. Def,Attack,,,,,,
-Chimecho,178,stat_alignment,3,Bold,13.3%,Defense,Attack,,,,,,
-Chimecho,178,stat_points,1,,20.0%,,,32,0,21,0,1,12
-Chimecho,178,stat_points,2,,16.7%,,,32,0,0,32,2,0
-Chimecho,178,stat_points,3,,16.7%,,,32,0,20,5,0,9
-Chimecho,178,stat_points,4,,13.3%,,,32,0,20,0,0,14
-Chimecho,178,stat_points,5,,10.0%,,,23,0,1,0,32,10
-Chimecho,178,stat_points,6,,10.0%,,,31,0,14,0,10,11
-Chimecho,178,stat_points,7,,6.7%,,,32,0,10,15,3,6
-Chimecho,178,stat_points,8,,3.3%,,,31,0,0,32,3,0
-Chimecho,178,stat_points,9,,3.3%,,,32,0,2,32,0,0
-Chimecho,178,ability,1,Levitate,100.0%,,,,,,,,
+Chimecho,174,move,1,Recover,97.1%,,,,,,,,
+Chimecho,174,move,2,Calm Mind,77.1%,,,,,,,,
+Chimecho,174,move,3,Psychic Noise,77.1%,,,,,,,,
+Chimecho,174,move,4,Boomburst,32.9%,,,,,,,,
+Chimecho,174,move,5,Stored Power,28.6%,,,,,,,,
+Chimecho,174,move,6,Future Sight,11.4%,,,,,,,,
+Chimecho,174,move,7,Metal Sound,11.4%,,,,,,,,
+Chimecho,174,move,8,Dazzling Gleam,11.4%,,,,,,,,
+Chimecho,174,move,9,Draining Kiss,10.0%,,,,,,,,
+Chimecho,174,move,10,Flash Cannon,8.6%,,,,,,,,
+Chimecho,174,held_item,1,Chimechite,95.7%,,,,,,,,
+Chimecho,174,held_item,2,Sitrus Berry,4.3%,,,,,,,,
+Chimecho,174,teammate,1,Garchomp,,,,,,,,,
+Chimecho,174,teammate,2,Heatran,,,,,,,,,
+Chimecho,174,teammate,3,Rillaboom,,,,,,,,,
+Chimecho,174,teammate,4,Latios,,,,,,,,,
+Chimecho,174,teammate,5,Dragonite,,,,,,,,,
+Chimecho,174,teammate,6,Zangoose,,,,,,,,,
+Chimecho,174,teammate,7,Samurott-Hisui,,,,,,,,,
+Chimecho,174,teammate,8,Blaziken,,,,,,,,,
+Chimecho,174,teammate,9,Mawile,,,,,,,,,
+Chimecho,174,teammate,10,Latias,,,,,,,,,
+Chimecho,174,stat_alignment,1,Modest,48.6%,Sp. Atk,Attack,,,,,,
+Chimecho,174,stat_alignment,2,Calm,34.3%,Sp. Def,Attack,,,,,,
+Chimecho,174,stat_alignment,3,Bold,15.7%,Defense,Attack,,,,,,
+Chimecho,174,stat_alignment,4,Quiet,1.4%,Sp. Atk,Speed,,,,,,
+Chimecho,174,stat_points,1,,25.7%,,,32,0,4,0,30,0
+Chimecho,174,stat_points,2,,21.4%,,,32,0,21,0,1,12
+Chimecho,174,stat_points,3,,8.6%,,,32,0,20,0,0,14
+Chimecho,174,stat_points,4,,7.1%,,,25,0,20,8,5,8
+Chimecho,174,stat_points,5,,7.1%,,,32,0,0,32,2,0
+Chimecho,174,stat_points,6,,7.1%,,,32,0,20,5,0,9
+Chimecho,174,stat_points,7,,4.3%,,,23,0,1,0,32,10
+Chimecho,174,stat_points,8,,4.3%,,,31,0,14,0,10,11
+Chimecho,174,stat_points,9,,4.3%,,,32,0,32,0,2,0
+Chimecho,174,stat_points,10,,2.9%,,,32,0,10,15,3,6
+Chimecho,174,ability,1,Levitate,100.0%,,,,,,,,

@@ -1,43 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Corviknight,95,move,1,Brave Bird,94.8%,,,,,,,,
-Corviknight,95,move,2,Tailwind,78.1%,,,,,,,,
-Corviknight,95,move,3,Body Press,55.2%,,,,,,,,
-Corviknight,95,move,4,Roost,53.1%,,,,,,,,
-Corviknight,95,move,5,Bulk Up,51.0%,,,,,,,,
-Corviknight,95,move,6,Protect,26.0%,,,,,,,,
-Corviknight,95,move,7,Iron Head,19.8%,,,,,,,,
-Corviknight,95,move,8,Power Trip,10.4%,,,,,,,,
-Corviknight,95,move,9,Iron Defense,5.2%,,,,,,,,
-Corviknight,95,move,10,U-turn,4.2%,,,,,,,,
-Corviknight,95,held_item,1,Sitrus Berry,44.8%,,,,,,,,
-Corviknight,95,held_item,2,Leftovers,42.7%,,,,,,,,
-Corviknight,95,held_item,3,Rocky Helmet,8.3%,,,,,,,,
-Corviknight,95,held_item,4,Mirror Herb,2.1%,,,,,,,,
-Corviknight,95,held_item,5,Occa Berry,1.0%,,,,,,,,
-Corviknight,95,held_item,6,Grassy Seed,1.0%,,,,,,,,
-Corviknight,95,teammate,1,Garchomp,,,,,,,,,
-Corviknight,95,teammate,2,Tyranitar,,,,,,,,,
-Corviknight,95,teammate,3,Sinistcha,,,,,,,,,
-Corviknight,95,teammate,4,Charizard,,,,,,,,,
-Corviknight,95,teammate,5,Salamence,,,,,,,,,
-Corviknight,95,teammate,6,Heatran,,,,,,,,,
-Corviknight,95,teammate,7,Excadrill,,,,,,,,,
-Corviknight,95,teammate,8,Lycanroc,,,,,,,,,
-Corviknight,95,teammate,9,Meowscarada,,,,,,,,,
-Corviknight,95,teammate,10,Farigiraf,,,,,,,,,
-Corviknight,95,stat_alignment,1,Careful,58.3%,Sp. Def,Sp. Atk,,,,,,
-Corviknight,95,stat_alignment,2,Impish,27.1%,Defense,Sp. Atk,,,,,,
-Corviknight,95,stat_alignment,3,Adamant,8.3%,Attack,Sp. Atk,,,,,,
-Corviknight,95,stat_alignment,4,Bold,5.2%,Defense,Attack,,,,,,
-Corviknight,95,stat_alignment,5,Jolly,1.0%,Speed,Sp. Atk,,,,,,
-Corviknight,95,stat_points,1,,18.8%,,,32,0,9,0,25,0
-Corviknight,95,stat_points,2,,17.7%,,,31,14,5,0,1,15
-Corviknight,95,stat_points,3,,10.4%,,,25,0,10,0,20,11
-Corviknight,95,stat_points,4,,9.4%,,,30,3,0,0,25,8
-Corviknight,95,stat_points,5,,8.3%,,,31,0,0,0,27,8
-Corviknight,95,stat_points,6,,8.3%,,,31,0,10,0,25,0
-Corviknight,95,stat_points,7,,8.3%,,,31,4,15,0,8,8
-Corviknight,95,stat_points,8,,6.3%,,,19,29,2,0,16,0
-Corviknight,95,stat_points,9,,5.2%,,,30,0,32,0,0,3
-Corviknight,95,stat_points,10,,2.1%,,,32,1,1,0,15,17
-Corviknight,95,ability,1,Mirror Armor,100.0%,,,,,,,,
+Corviknight,98,move,1,Brave Bird,92.7%,,,,,,,,
+Corviknight,98,move,2,Tailwind,82.5%,,,,,,,,
+Corviknight,98,move,3,Bulk Up,43.8%,,,,,,,,
+Corviknight,98,move,4,Body Press,43.1%,,,,,,,,
+Corviknight,98,move,5,Roost,41.6%,,,,,,,,
+Corviknight,98,move,6,Iron Head,38.0%,,,,,,,,
+Corviknight,98,move,7,Protect,37.2%,,,,,,,,
+Corviknight,98,move,8,Power Trip,8.8%,,,,,,,,
+Corviknight,98,move,9,Iron Defense,6.6%,,,,,,,,
+Corviknight,98,move,10,U-turn,2.9%,,,,,,,,
+Corviknight,98,held_item,1,Leftovers,52.6%,,,,,,,,
+Corviknight,98,held_item,2,Sitrus Berry,36.5%,,,,,,,,
+Corviknight,98,held_item,3,Rocky Helmet,5.8%,,,,,,,,
+Corviknight,98,held_item,4,Occa Berry,1.5%,,,,,,,,
+Corviknight,98,held_item,5,Mirror Herb,1.5%,,,,,,,,
+Corviknight,98,held_item,6,Weakness Policy,1.5%,,,,,,,,
+Corviknight,98,held_item,7,Grassy Seed,0.7%,,,,,,,,
+Corviknight,98,teammate,1,Tyranitar,,,,,,,,,
+Corviknight,98,teammate,2,Garchomp,,,,,,,,,
+Corviknight,98,teammate,3,Sinistcha,,,,,,,,,
+Corviknight,98,teammate,4,Charizard,,,,,,,,,
+Corviknight,98,teammate,5,Rillaboom,,,,,,,,,
+Corviknight,98,teammate,6,Salamence,,,,,,,,,
+Corviknight,98,teammate,7,Excadrill,,,,,,,,,
+Corviknight,98,teammate,8,Heatran,,,,,,,,,
+Corviknight,98,teammate,9,Farigiraf,,,,,,,,,
+Corviknight,98,teammate,10,Primarina,,,,,,,,,
+Corviknight,98,stat_alignment,1,Careful,51.8%,Sp. Def,Sp. Atk,,,,,,
+Corviknight,98,stat_alignment,2,Impish,34.3%,Defense,Sp. Atk,,,,,,
+Corviknight,98,stat_alignment,3,Bold,6.6%,Defense,Attack,,,,,,
+Corviknight,98,stat_alignment,4,Adamant,5.8%,Attack,Sp. Atk,,,,,,
+Corviknight,98,stat_alignment,5,Jolly,1.5%,Speed,Sp. Atk,,,,,,
+Corviknight,98,stat_points,1,,13.9%,,,32,0,9,0,25,0
+Corviknight,98,stat_points,2,,13.1%,,,32,18,7,0,5,4
+Corviknight,98,stat_points,3,,12.4%,,,25,0,10,0,20,11
+Corviknight,98,stat_points,4,,12.4%,,,31,14,5,0,1,15
+Corviknight,98,stat_points,5,,6.6%,,,30,0,32,0,0,3
+Corviknight,98,stat_points,6,,6.6%,,,30,3,0,0,25,8
+Corviknight,98,stat_points,7,,5.8%,,,31,0,0,0,27,8
+Corviknight,98,stat_points,8,,5.8%,,,31,0,10,0,25,0
+Corviknight,98,stat_points,9,,5.8%,,,31,4,15,0,8,8
+Corviknight,98,stat_points,10,,5.1%,,,17,24,5,0,20,0
+Corviknight,98,ability,1,Mirror Armor,94.9%,,,,,,,,
+Corviknight,98,ability,2,Unnerve,5.1%,,,,,,,,

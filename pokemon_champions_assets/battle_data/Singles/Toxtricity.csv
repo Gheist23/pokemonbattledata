@@ -1,38 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Toxtricity,164,move,1,Boomburst,100.0%,,,,,,,,
-Toxtricity,164,move,2,Overdrive,100.0%,,,,,,,,
-Toxtricity,164,move,3,Nuzzle,65.8%,,,,,,,,
-Toxtricity,164,move,4,Volt Switch,47.4%,,,,,,,,
-Toxtricity,164,move,5,Hex,26.3%,,,,,,,,
-Toxtricity,164,move,6,Sludge Wave,23.7%,,,,,,,,
-Toxtricity,164,move,7,Sludge Bomb,21.1%,,,,,,,,
-Toxtricity,164,move,8,Toxic,13.2%,,,,,,,,
-Toxtricity,164,move,9,Toxic Spikes,2.6%,,,,,,,,
-Toxtricity,164,held_item,1,Assault Vest,52.6%,,,,,,,,
-Toxtricity,164,held_item,2,Leftovers,23.7%,,,,,,,,
-Toxtricity,164,held_item,3,Air Balloon,10.5%,,,,,,,,
-Toxtricity,164,held_item,4,Choice Specs,7.9%,,,,,,,,
-Toxtricity,164,held_item,5,Sitrus Berry,2.6%,,,,,,,,
-Toxtricity,164,held_item,6,Focus Sash,2.6%,,,,,,,,
-Toxtricity,164,teammate,1,Garchomp,,,,,,,,,
-Toxtricity,164,teammate,2,Latias,,,,,,,,,
-Toxtricity,164,teammate,3,Zangoose,,,,,,,,,
-Toxtricity,164,teammate,4,Primarina,,,,,,,,,
-Toxtricity,164,teammate,5,Porygon-Z,,,,,,,,,
-Toxtricity,164,teammate,6,Heatran,,,,,,,,,
-Toxtricity,164,teammate,7,Araquanid,,,,,,,,,
-Toxtricity,164,teammate,8,Corviknight,,,,,,,,,
-Toxtricity,164,teammate,9,Meganium,,,,,,,,,
-Toxtricity,164,teammate,10,Dragapult,,,,,,,,,
-Toxtricity,164,stat_alignment,1,Modest,100.0%,Sp. Atk,Attack,,,,,,
-Toxtricity,164,stat_points,1,,23.7%,,,27,0,0,16,17,6
-Toxtricity,164,stat_points,2,,23.7%,,,31,0,0,30,5,0
-Toxtricity,164,stat_points,3,,13.2%,,,31,0,0,16,19,0
-Toxtricity,164,stat_points,4,,10.5%,,,32,0,0,32,0,0
-Toxtricity,164,stat_points,5,,5.3%,,,1,0,0,32,1,32
-Toxtricity,164,stat_points,6,,5.3%,,,31,0,0,27,0,8
-Toxtricity,164,stat_points,7,,5.3%,,,31,0,0,32,3,0
-Toxtricity,164,stat_points,8,,5.3%,,,32,0,0,32,0,2
-Toxtricity,164,stat_points,9,,2.6%,,,1,0,1,32,0,32
-Toxtricity,164,stat_points,10,,2.6%,,,21,0,0,32,0,13
-Toxtricity,164,ability,1,Punk Rock,100.0%,,,,,,,,
+Toxtricity,142,move,1,Overdrive,100.0%,,,,,,,,
+Toxtricity,142,move,2,Boomburst,98.6%,,,,,,,,
+Toxtricity,142,move,3,Volt Switch,47.1%,,,,,,,,
+Toxtricity,142,move,4,Sludge Wave,42.8%,,,,,,,,
+Toxtricity,142,move,5,Nuzzle,26.1%,,,,,,,,
+Toxtricity,142,move,6,Toxic Spikes,23.2%,,,,,,,,
+Toxtricity,142,move,7,Encore,13.8%,,,,,,,,
+Toxtricity,142,move,8,Sludge Bomb,12.3%,,,,,,,,
+Toxtricity,142,move,9,Taunt,10.1%,,,,,,,,
+Toxtricity,142,move,10,Toxic,10.1%,,,,,,,,
+Toxtricity,142,held_item,1,Air Balloon,31.9%,,,,,,,,
+Toxtricity,142,held_item,2,Assault Vest,28.3%,,,,,,,,
+Toxtricity,142,held_item,3,Choice Specs,18.1%,,,,,,,,
+Toxtricity,142,held_item,4,Leftovers,12.3%,,,,,,,,
+Toxtricity,142,held_item,5,Sitrus Berry,5.1%,,,,,,,,
+Toxtricity,142,held_item,6,Life Orb,2.2%,,,,,,,,
+Toxtricity,142,held_item,7,Choice Scarf,1.4%,,,,,,,,
+Toxtricity,142,held_item,8,Focus Sash,0.7%,,,,,,,,
+Toxtricity,142,teammate,1,Tyranitar,,,,,,,,,
+Toxtricity,142,teammate,2,Garchomp,,,,,,,,,
+Toxtricity,142,teammate,3,Dondozo,,,,,,,,,
+Toxtricity,142,teammate,4,Gliscor,,,,,,,,,
+Toxtricity,142,teammate,5,Dragapult,,,,,,,,,
+Toxtricity,142,teammate,6,Gyarados,,,,,,,,,
+Toxtricity,142,teammate,7,Scovillain,,,,,,,,,
+Toxtricity,142,teammate,8,Heatran,,,,,,,,,
+Toxtricity,142,teammate,9,Zangoose,,,,,,,,,
+Toxtricity,142,teammate,10,Latios,,,,,,,,,
+Toxtricity,142,stat_alignment,1,Modest,93.5%,Sp. Atk,Attack,,,,,,
+Toxtricity,142,stat_alignment,2,Timid,3.6%,Speed,Attack,,,,,,
+Toxtricity,142,stat_alignment,3,Calm,2.9%,Sp. Def,Attack,,,,,,
+Toxtricity,142,stat_points,1,,19.6%,,,31,0,0,32,3,0
+Toxtricity,142,stat_points,2,,12.3%,,,29,0,5,32,0,0
+Toxtricity,142,stat_points,3,,8.7%,,,31,0,0,16,19,0
+Toxtricity,142,stat_points,4,,6.5%,,,27,0,0,16,17,6
+Toxtricity,142,stat_points,5,,6.5%,,,31,0,0,30,5,0
+Toxtricity,142,stat_points,6,,5.8%,,,21,0,0,26,14,5
+Toxtricity,142,stat_points,7,,5.1%,,,1,0,0,32,1,32
+Toxtricity,142,stat_points,8,,4.3%,,,2,0,0,32,32,0
+Toxtricity,142,stat_points,9,,4.3%,,,32,0,0,32,0,2
+Toxtricity,142,stat_points,10,,3.6%,,,2,0,0,32,0,32
+Toxtricity,142,ability,1,Punk Rock,100.0%,,,,,,,,

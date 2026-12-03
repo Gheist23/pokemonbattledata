@@ -68,7 +68,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="/styles.css?v=3ee8a6f263" />
+  <link rel="stylesheet" href="/styles.css?v=b02e489b10" />
   <link rel="stylesheet" href="/builder/builder.css?v=cd997ebec2" />
   <link rel="stylesheet" href="/builder/solver.css?v=af185978ac" />
 </head>
@@ -174,12 +174,21 @@
     <p>This fan-made project is not affiliated with, endorsed by, or sponsored by Pokemon, Nintendo, Game Freak, or Creatures Inc. <a href="/license.html">License</a>.</p>
   </footer>
 
-  <!-- ?v= is the PRICE this module quotes. /builder/*.js is served max-age=14400 by
-       Cloudflare whatever _headers says, so without a new URL a returning visitor can
-       read the old price in the gate for four hours after a price change while the
-       checkout already charges the new one. Keyed on the price, not a date, so that
-       tests/run-pricing.mjs can refuse a price change that forgets to bump it. -->
-  <script type="module" src="/builder/solver-page.js?v=p9-89"></script>
+  <!-- /builder/v/<version>/ is ONE version for the whole module graph, and the hash of
+       every module's name and bytes. /builder/*.js is served max-age=14400 by Cloudflare
+       whatever _headers says, so without a new URL a returning visitor runs the previous
+       deploy for four hours -- reading the old price in the gate while the checkout
+       already charges the new one.
+
+       In the PATH and not a ?v= query because a relative specifier resolves against the
+       importer's URL with the query DROPPED, so a token here refreshed this file alone and
+       left its imports -- and this page's analysis worker -- on the old cached copies.
+       A path segment is inherited by every relative resolution instead.
+       See team-builder/index.html for the full reasoning.
+
+       Written by tools/stamp-assets.mjs; do not hand-edit. tests/run-pricing.mjs pins it to
+       the current hash. Served by functions/builder/v/[version]/[[path]].js. -->
+  <script type="module" src="/builder/v/5ad5bce40d/solver-page.js"></script>
   <script>
   // A stale-module guard. The site asks Cloudflare for `no-cache` on /builder/*; measured on
   // the live site it answers `max-age=14400`, so a returning visitor pairs today's HTML with

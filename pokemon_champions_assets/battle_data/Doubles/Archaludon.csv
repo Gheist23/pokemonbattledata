@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Archaludon,37,move,1,Electro Shot,95.6%,,,,,,,,
-Archaludon,37,move,2,Flash Cannon,75.4%,,,,,,,,
-Archaludon,37,move,3,Dragon Pulse,75.2%,,,,,,,,
-Archaludon,37,move,4,Snarl,60.0%,,,,,,,,
-Archaludon,37,move,5,Protect,40.2%,,,,,,,,
-Archaludon,37,move,6,Aura Sphere,26.8%,,,,,,,,
-Archaludon,37,move,7,Draco Meteor,23.0%,,,,,,,,
-Archaludon,37,move,8,Thunderbolt,1.7%,,,,,,,,
-Archaludon,37,move,9,Steel Beam,1.5%,,,,,,,,
-Archaludon,37,move,10,Light Screen,0.3%,,,,,,,,
-Archaludon,37,held_item,1,Assault Vest,56.7%,,,,,,,,
-Archaludon,37,held_item,2,Leftovers,34.9%,,,,,,,,
-Archaludon,37,held_item,3,Focus Sash,1.8%,,,,,,,,
-Archaludon,37,held_item,4,Choice Scarf,1.3%,,,,,,,,
-Archaludon,37,held_item,5,Magnet,1.1%,,,,,,,,
-Archaludon,37,held_item,6,Sitrus Berry,0.9%,,,,,,,,
-Archaludon,37,held_item,7,White Herb,0.9%,,,,,,,,
-Archaludon,37,held_item,8,Choice Specs,0.9%,,,,,,,,
-Archaludon,37,held_item,9,Scope Lens,0.7%,,,,,,,,
-Archaludon,37,held_item,10,Dragon Fang,0.3%,,,,,,,,
-Archaludon,37,teammate,1,Pelipper,,,,,,,,,
-Archaludon,37,teammate,2,Golisopod,,,,,,,,,
-Archaludon,37,teammate,3,Rillaboom,,,,,,,,,
-Archaludon,37,teammate,4,Swampert,,,,,,,,,
-Archaludon,37,teammate,5,Raichu,,,,,,,,,
-Archaludon,37,teammate,6,Grimmsnarl,,,,,,,,,
-Archaludon,37,teammate,7,Sneasler,,,,,,,,,
-Archaludon,37,teammate,8,Tatsugiri,,,,,,,,,
-Archaludon,37,teammate,9,Incineroar,,,,,,,,,
-Archaludon,37,teammate,10,Dondozo,,,,,,,,,
-Archaludon,37,stat_alignment,1,Modest,40.7%,Sp. Atk,Attack,,,,,,
-Archaludon,37,stat_alignment,2,Calm,34.0%,Sp. Def,Attack,,,,,,
-Archaludon,37,stat_alignment,3,Bold,17.5%,Defense,Attack,,,,,,
-Archaludon,37,stat_alignment,4,Timid,6.5%,Speed,Attack,,,,,,
-Archaludon,37,stat_alignment,5,Sassy,1.1%,Sp. Def,Speed,,,,,,
-Archaludon,37,stat_alignment,6,Quiet,0.1%,Sp. Atk,Speed,,,,,,
-Archaludon,37,stat_points,1,,5.2%,,,2,0,0,32,0,32
-Archaludon,37,stat_points,2,,4.7%,,,32,0,0,1,25,8
-Archaludon,37,stat_points,3,,3.1%,,,32,0,1,1,19,13
-Archaludon,37,stat_points,4,,3.1%,,,32,0,1,1,21,11
-Archaludon,37,stat_points,5,,2.7%,,,0,0,15,18,30,3
-Archaludon,37,stat_points,6,,2.4%,,,30,0,1,1,19,15
-Archaludon,37,stat_points,7,,2.1%,,,32,0,0,0,25,9
-Archaludon,37,stat_points,8,,1.9%,,,27,0,0,0,29,10
-Archaludon,37,stat_points,9,,1.9%,,,31,0,10,0,25,0
-Archaludon,37,stat_points,10,,1.9%,,,32,0,0,10,20,4
-Archaludon,37,ability,1,Stamina,90.0%,,,,,,,,
-Archaludon,37,ability,2,Sturdy,5.6%,,,,,,,,
-Archaludon,37,ability,3,Stalwart,4.4%,,,,,,,,
+Archaludon,35,move,1,Electro Shot,95.7%,,,,,,,,
+Archaludon,35,move,2,Flash Cannon,73.1%,,,,,,,,
+Archaludon,35,move,3,Dragon Pulse,72.3%,,,,,,,,
+Archaludon,35,move,4,Snarl,58.7%,,,,,,,,
+Archaludon,35,move,5,Protect,41.5%,,,,,,,,
+Archaludon,35,move,6,Aura Sphere,27.5%,,,,,,,,
+Archaludon,35,move,7,Draco Meteor,25.4%,,,,,,,,
+Archaludon,35,move,8,Steel Beam,2.0%,,,,,,,,
+Archaludon,35,move,9,Thunderbolt,1.6%,,,,,,,,
+Archaludon,35,move,10,Light Screen,1.1%,,,,,,,,
+Archaludon,35,held_item,1,Assault Vest,54.7%,,,,,,,,
+Archaludon,35,held_item,2,Leftovers,34.0%,,,,,,,,
+Archaludon,35,held_item,3,Choice Scarf,2.0%,,,,,,,,
+Archaludon,35,held_item,4,Magnet,1.8%,,,,,,,,
+Archaludon,35,held_item,5,Sitrus Berry,1.3%,,,,,,,,
+Archaludon,35,held_item,6,White Herb,1.3%,,,,,,,,
+Archaludon,35,held_item,7,Focus Sash,1.1%,,,,,,,,
+Archaludon,35,held_item,8,Dragon Fang,0.9%,,,,,,,,
+Archaludon,35,held_item,9,Weakness Policy,0.7%,,,,,,,,
+Archaludon,35,held_item,10,Scope Lens,0.7%,,,,,,,,
+Archaludon,35,teammate,1,Pelipper,,,,,,,,,
+Archaludon,35,teammate,2,Golisopod,,,,,,,,,
+Archaludon,35,teammate,3,Rillaboom,,,,,,,,,
+Archaludon,35,teammate,4,Swampert,,,,,,,,,
+Archaludon,35,teammate,5,Raichu,,,,,,,,,
+Archaludon,35,teammate,6,Sneasler,,,,,,,,,
+Archaludon,35,teammate,7,Dondozo,,,,,,,,,
+Archaludon,35,teammate,8,Regieleki,,,,,,,,,
+Archaludon,35,teammate,9,Tatsugiri,,,,,,,,,
+Archaludon,35,teammate,10,Grimmsnarl,,,,,,,,,
+Archaludon,35,stat_alignment,1,Modest,41.3%,Sp. Atk,Attack,,,,,,
+Archaludon,35,stat_alignment,2,Calm,35.1%,Sp. Def,Attack,,,,,,
+Archaludon,35,stat_alignment,3,Bold,14.9%,Defense,Attack,,,,,,
+Archaludon,35,stat_alignment,4,Timid,7.8%,Speed,Attack,,,,,,
+Archaludon,35,stat_alignment,5,Sassy,0.7%,Sp. Def,Speed,,,,,,
+Archaludon,35,stat_alignment,6,Quiet,0.1%,Sp. Atk,Speed,,,,,,
+Archaludon,35,stat_alignment,7,Relaxed,0.1%,Defense,Speed,,,,,,
+Archaludon,35,stat_points,1,,6.4%,,,2,0,0,32,0,32
+Archaludon,35,stat_points,2,,3.2%,,,32,0,0,1,25,8
+Archaludon,35,stat_points,3,,2.6%,,,32,0,2,0,32,0
+Archaludon,35,stat_points,4,,2.4%,,,32,0,1,1,19,13
+Archaludon,35,stat_points,5,,2.0%,,,32,0,0,0,32,2
+Archaludon,35,stat_points,6,,2.0%,,,32,0,1,1,21,11
+Archaludon,35,stat_points,7,,1.8%,,,1,0,1,31,1,32
+Archaludon,35,stat_points,8,,1.8%,,,32,0,0,0,25,9
+Archaludon,35,stat_points,9,,1.6%,,,0,0,15,18,30,3
+Archaludon,35,stat_points,10,,1.6%,,,27,0,1,2,17,19
+Archaludon,35,ability,1,Stamina,90.0%,,,,,,,,
+Archaludon,35,ability,2,Sturdy,6.0%,,,,,,,,
+Archaludon,35,ability,3,Stalwart,4.0%,,,,,,,,

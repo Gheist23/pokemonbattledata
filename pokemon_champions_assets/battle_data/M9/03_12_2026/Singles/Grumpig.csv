@@ -1,29 +1,34 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grumpig,209,move,1,Earth Power,83.3%,,,,,,,,
-Grumpig,209,move,2,Icy Wind,58.3%,,,,,,,,
-Grumpig,209,move,3,Mirror Coat,58.3%,,,,,,,,
-Grumpig,209,move,4,Psyshock,50.0%,,,,,,,,
-Grumpig,209,move,5,Whirlwind,33.3%,,,,,,,,
-Grumpig,209,move,6,Protect,33.3%,,,,,,,,
-Grumpig,209,move,7,Future Sight,33.3%,,,,,,,,
-Grumpig,209,move,8,Dazzling Gleam,16.7%,,,,,,,,
-Grumpig,209,move,9,Psychic,16.7%,,,,,,,,
-Grumpig,209,move,10,Power Gem,8.3%,,,,,,,,
-Grumpig,209,held_item,1,Assault Vest,66.7%,,,,,,,,
-Grumpig,209,held_item,2,Leftovers,33.3%,,,,,,,,
-Grumpig,209,teammate,1,Heatran,,,,,,,,,
-Grumpig,209,teammate,2,Chesnaught,,,,,,,,,
-Grumpig,209,teammate,3,Umbreon,,,,,,,,,
-Grumpig,209,teammate,4,Slowking-Galar,,,,,,,,,
-Grumpig,209,teammate,5,Grimmsnarl,,,,,,,,,
-Grumpig,209,teammate,6,Glimmora,,,,,,,,,
-Grumpig,209,teammate,7,Flamigo,,,,,,,,,
-Grumpig,209,teammate,8,Salamence,,,,,,,,,
-Grumpig,209,teammate,9,Latias,,,,,,,,,
-Grumpig,209,teammate,10,Aggron,,,,,,,,,
-Grumpig,209,stat_alignment,1,Modest,100.0%,Sp. Atk,Attack,,,,,,
-Grumpig,209,stat_points,1,,50.0%,,,20,0,1,32,0,13
-Grumpig,209,stat_points,2,,33.3%,,,32,0,2,32,0,0
-Grumpig,209,stat_points,3,,8.3%,,,0,0,0,32,32,2
-Grumpig,209,stat_points,4,,8.3%,,,20,0,0,32,14,0
-Grumpig,209,ability,1,Thick Fat,100.0%,,,,,,,,
+Grumpig,211,move,1,Earth Power,88.5%,,,,,,,,
+Grumpig,211,move,2,Whirlwind,57.7%,,,,,,,,
+Grumpig,211,move,3,Future Sight,57.7%,,,,,,,,
+Grumpig,211,move,4,Protect,53.8%,,,,,,,,
+Grumpig,211,move,5,Icy Wind,38.5%,,,,,,,,
+Grumpig,211,move,6,Mirror Coat,26.9%,,,,,,,,
+Grumpig,211,move,7,Psyshock,26.9%,,,,,,,,
+Grumpig,211,move,8,Psychic,15.4%,,,,,,,,
+Grumpig,211,move,9,Power Gem,11.5%,,,,,,,,
+Grumpig,211,move,10,Energy Ball,7.7%,,,,,,,,
+Grumpig,211,held_item,1,Leftovers,57.7%,,,,,,,,
+Grumpig,211,held_item,2,Assault Vest,42.3%,,,,,,,,
+Grumpig,211,teammate,1,Heatran,,,,,,,,,
+Grumpig,211,teammate,2,Chesnaught,,,,,,,,,
+Grumpig,211,teammate,3,Glimmora,,,,,,,,,
+Grumpig,211,teammate,4,Grimmsnarl,,,,,,,,,
+Grumpig,211,teammate,5,Umbreon,,,,,,,,,
+Grumpig,211,teammate,6,Slowking-Galar,,,,,,,,,
+Grumpig,211,teammate,7,Dragapult,,,,,,,,,
+Grumpig,211,teammate,8,Absol,,,,,,,,,
+Grumpig,211,teammate,9,Flamigo,,,,,,,,,
+Grumpig,211,teammate,10,Blastoise,,,,,,,,,
+Grumpig,211,stat_alignment,1,Modest,92.3%,Sp. Atk,Attack,,,,,,
+Grumpig,211,stat_alignment,2,Timid,3.8%,Speed,Attack,,,,,,
+Grumpig,211,stat_alignment,3,Calm,3.8%,Sp. Def,Attack,,,,,,
+Grumpig,211,stat_points,1,,53.8%,,,32,0,2,32,0,0
+Grumpig,211,stat_points,2,,23.1%,,,20,0,1,32,0,13
+Grumpig,211,stat_points,3,,7.7%,,,32,0,0,32,0,2
+Grumpig,211,stat_points,4,,3.8%,,,0,0,0,32,32,2
+Grumpig,211,stat_points,5,,3.8%,,,20,0,0,32,14,0
+Grumpig,211,stat_points,6,,3.8%,,,31,0,0,32,0,3
+Grumpig,211,stat_points,7,,3.8%,,,32,0,2,0,32,0
+Grumpig,211,ability,1,Thick Fat,100.0%,,,,,,,,

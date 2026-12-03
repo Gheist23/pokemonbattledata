@@ -1,34 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Eelektross,175,move,1,Dragon Pulse,81.3%,,,,,,,,
-Eelektross,175,move,2,Thunderbolt,81.3%,,,,,,,,
-Eelektross,175,move,3,Flamethrower,68.8%,,,,,,,,
-Eelektross,175,move,4,Muddy Water,37.5%,,,,,,,,
-Eelektross,175,move,5,Giga Drain,28.1%,,,,,,,,
-Eelektross,175,move,6,Close Combat,18.8%,,,,,,,,
-Eelektross,175,move,7,Stomping Tantrum,18.8%,,,,,,,,
-Eelektross,175,move,8,Supercell Slam,18.8%,,,,,,,,
-Eelektross,175,move,9,Substitute,12.5%,,,,,,,,
-Eelektross,175,move,10,Poison Fang,12.5%,,,,,,,,
-Eelektross,175,held_item,1,Eelektrossite,100.0%,,,,,,,,
-Eelektross,175,teammate,1,Primarina,,,,,,,,,
-Eelektross,175,teammate,2,Garchomp,,,,,,,,,
-Eelektross,175,teammate,3,Mimikyu,,,,,,,,,
-Eelektross,175,teammate,4,Flamigo,,,,,,,,,
-Eelektross,175,teammate,5,Terrakion,,,,,,,,,
-Eelektross,175,teammate,6,Ceruledge,,,,,,,,,
-Eelektross,175,teammate,7,Ninetales-Alola,,,,,,,,,
-Eelektross,175,teammate,8,Metagross,,,,,,,,,
-Eelektross,175,teammate,9,Corviknight,,,,,,,,,
-Eelektross,175,teammate,10,Arboliva,,,,,,,,,
-Eelektross,175,stat_alignment,1,Modest,81.3%,Sp. Atk,Attack,,,,,,
-Eelektross,175,stat_alignment,2,Adamant,18.8%,Attack,Sp. Atk,,,,,,
-Eelektross,175,stat_points,1,,34.4%,,,26,0,0,32,0,8
-Eelektross,175,stat_points,2,,18.8%,,,26,32,0,0,0,8
-Eelektross,175,stat_points,3,,18.8%,,,32,0,1,32,1,0
-Eelektross,175,stat_points,4,,9.4%,,,32,0,0,2,32,0
-Eelektross,175,stat_points,5,,6.3%,,,32,0,2,32,0,0
-Eelektross,175,stat_points,6,,3.1%,,,21,0,0,32,0,13
-Eelektross,175,stat_points,7,,3.1%,,,25,0,9,31,1,0
-Eelektross,175,stat_points,8,,3.1%,,,31,0,0,32,2,1
-Eelektross,175,stat_points,9,,3.1%,,,32,0,0,32,0,2
+Eelektross,175,move,1,Dragon Pulse,81.2%,,,,,,,,
+Eelektross,175,move,2,Flamethrower,81.2%,,,,,,,,
+Eelektross,175,move,3,Thunderbolt,78.3%,,,,,,,,
+Eelektross,175,move,4,Muddy Water,42.0%,,,,,,,,
+Eelektross,175,move,5,Giga Drain,23.2%,,,,,,,,
+Eelektross,175,move,6,Grass Knot,17.4%,,,,,,,,
+Eelektross,175,move,7,Supercell Slam,13.0%,,,,,,,,
+Eelektross,175,move,8,Close Combat,10.1%,,,,,,,,
+Eelektross,175,move,9,Volt Switch,10.1%,,,,,,,,
+Eelektross,175,move,10,Stomping Tantrum,8.7%,,,,,,,,
+Eelektross,175,held_item,1,Eelektrossite,94.2%,,,,,,,,
+Eelektross,175,held_item,2,Assault Vest,4.3%,,,,,,,,
+Eelektross,175,held_item,3,Choice Specs,1.4%,,,,,,,,
+Eelektross,175,teammate,1,Garchomp,,,,,,,,,
+Eelektross,175,teammate,2,Primarina,,,,,,,,,
+Eelektross,175,teammate,3,Meowscarada,,,,,,,,,
+Eelektross,175,teammate,4,Feraligatr,,,,,,,,,
+Eelektross,175,teammate,5,Delphox,,,,,,,,,
+Eelektross,175,teammate,6,Sylveon,,,,,,,,,
+Eelektross,175,teammate,7,Mimikyu,,,,,,,,,
+Eelektross,175,teammate,8,Flamigo,,,,,,,,,
+Eelektross,175,teammate,9,Salamence,,,,,,,,,
+Eelektross,175,teammate,10,Latias,,,,,,,,,
+Eelektross,175,stat_alignment,1,Modest,82.6%,Sp. Atk,Attack,,,,,,
+Eelektross,175,stat_alignment,2,Adamant,13.0%,Attack,Sp. Atk,,,,,,
+Eelektross,175,stat_alignment,3,Bold,2.9%,Defense,Attack,,,,,,
+Eelektross,175,stat_alignment,4,Timid,1.4%,Speed,Attack,,,,,,
+Eelektross,175,stat_points,1,,27.5%,,,32,0,2,32,0,0
+Eelektross,175,stat_points,2,,15.9%,,,26,0,0,32,0,8
+Eelektross,175,stat_points,3,,8.7%,,,26,32,0,0,0,8
+Eelektross,175,stat_points,4,,8.7%,,,32,0,1,32,1,0
+Eelektross,175,stat_points,5,,5.8%,,,0,0,0,32,30,4
+Eelektross,175,stat_points,6,,5.8%,,,31,0,1,32,1,1
+Eelektross,175,stat_points,7,,4.3%,,,0,32,2,0,0,32
+Eelektross,175,stat_points,8,,4.3%,,,32,0,0,2,32,0
+Eelektross,175,stat_points,9,,2.9%,,,21,0,0,32,0,13
+Eelektross,175,stat_points,10,,2.9%,,,31,0,32,1,1,1
 Eelektross,175,ability,1,Levitate,100.0%,,,,,,,,

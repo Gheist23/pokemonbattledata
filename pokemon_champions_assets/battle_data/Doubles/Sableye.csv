@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sableye,58,move,1,Encore,67.0%,,,,,,,,
-Sableye,58,move,2,Light Screen,47.5%,,,,,,,,
-Sableye,58,move,3,Disable,46.2%,,,,,,,,
-Sableye,58,move,4,Fake Out,39.6%,,,,,,,,
-Sableye,58,move,5,Quash,39.0%,,,,,,,,
-Sableye,58,move,6,Reflect,37.7%,,,,,,,,
-Sableye,58,move,7,Foul Play,26.4%,,,,,,,,
-Sableye,58,move,8,Will-O-Wisp,23.9%,,,,,,,,
-Sableye,58,move,9,Rain Dance,17.9%,,,,,,,,
-Sableye,58,move,10,Knock Off,8.5%,,,,,,,,
-Sableye,58,held_item,1,Light Clay,43.4%,,,,,,,,
-Sableye,58,held_item,2,Roseli Berry,23.9%,,,,,,,,
-Sableye,58,held_item,3,Focus Sash,12.3%,,,,,,,,
-Sableye,58,held_item,4,Eject Button,6.0%,,,,,,,,
-Sableye,58,held_item,5,Sitrus Berry,5.3%,,,,,,,,
-Sableye,58,held_item,6,Leftovers,4.4%,,,,,,,,
-Sableye,58,held_item,7,Sablenite,2.5%,,,,,,,,
-Sableye,58,held_item,8,Wide Lens,1.9%,,,,,,,,
-Sableye,58,held_item,9,Rocky Helmet,0.3%,,,,,,,,
-Sableye,58,teammate,1,Rillaboom,,,,,,,,,
-Sableye,58,teammate,2,Raichu,,,,,,,,,
-Sableye,58,teammate,3,Garchomp,,,,,,,,,
-Sableye,58,teammate,4,Charizard,,,,,,,,,
-Sableye,58,teammate,5,Heatran,,,,,,,,,
-Sableye,58,teammate,6,Archaludon,,,,,,,,,
-Sableye,58,teammate,7,Incineroar,,,,,,,,,
-Sableye,58,teammate,8,Venusaur,,,,,,,,,
-Sableye,58,teammate,9,Golisopod,,,,,,,,,
-Sableye,58,teammate,10,Kingambit,,,,,,,,,
-Sableye,58,stat_alignment,1,Careful,27.7%,Sp. Def,Sp. Atk,,,,,,
-Sableye,58,stat_alignment,2,Calm,22.0%,Sp. Def,Attack,,,,,,
-Sableye,58,stat_alignment,3,Impish,14.2%,Defense,Sp. Atk,,,,,,
-Sableye,58,stat_alignment,4,Timid,11.6%,Speed,Attack,,,,,,
-Sableye,58,stat_alignment,5,Sassy,11.6%,Sp. Def,Speed,,,,,,
-Sableye,58,stat_alignment,6,Relaxed,6.0%,Defense,Speed,,,,,,
-Sableye,58,stat_alignment,7,Bold,5.7%,Defense,Attack,,,,,,
-Sableye,58,stat_alignment,8,Adamant,0.9%,Attack,Sp. Atk,,,,,,
-Sableye,58,stat_alignment,9,Jolly,0.3%,Speed,Sp. Atk,,,,,,
-Sableye,58,stat_points,1,,28.6%,,,32,0,9,0,25,0
-Sableye,58,stat_points,2,,19.2%,,,32,0,2,0,32,0
-Sableye,58,stat_points,3,,13.8%,,,32,0,5,0,29,0
-Sableye,58,stat_points,4,,11.6%,,,32,0,0,0,2,32
-Sableye,58,stat_points,5,,6.3%,,,32,0,15,0,15,4
-Sableye,58,stat_points,6,,3.5%,,,15,0,14,7,30,0
-Sableye,58,stat_points,7,,3.5%,,,32,0,15,0,19,0
-Sableye,58,stat_points,8,,2.5%,,,32,0,32,0,2,0
-Sableye,58,stat_points,9,,1.9%,,,29,0,5,0,32,0
-Sableye,58,stat_points,10,,1.6%,,,32,0,16,0,18,0
-Sableye,58,ability,1,Prankster,100.0%,,,,,,,,
+Sableye,53,move,1,Encore,65.9%,,,,,,,,
+Sableye,53,move,2,Light Screen,49.8%,,,,,,,,
+Sableye,53,move,3,Disable,42.1%,,,,,,,,
+Sableye,53,move,4,Fake Out,41.1%,,,,,,,,
+Sableye,53,move,5,Reflect,40.4%,,,,,,,,
+Sableye,53,move,6,Quash,29.7%,,,,,,,,
+Sableye,53,move,7,Foul Play,26.2%,,,,,,,,
+Sableye,53,move,8,Rain Dance,25.6%,,,,,,,,
+Sableye,53,move,9,Will-O-Wisp,24.4%,,,,,,,,
+Sableye,53,move,10,Protect,8.3%,,,,,,,,
+Sableye,53,held_item,1,Light Clay,43.3%,,,,,,,,
+Sableye,53,held_item,2,Roseli Berry,21.1%,,,,,,,,
+Sableye,53,held_item,3,Focus Sash,11.2%,,,,,,,,
+Sableye,53,held_item,4,Leftovers,6.5%,,,,,,,,
+Sableye,53,held_item,5,Eject Button,6.5%,,,,,,,,
+Sableye,53,held_item,6,Sitrus Berry,3.9%,,,,,,,,
+Sableye,53,held_item,7,Rocky Helmet,2.8%,,,,,,,,
+Sableye,53,held_item,8,Wide Lens,2.6%,,,,,,,,
+Sableye,53,held_item,9,Sablenite,1.6%,,,,,,,,
+Sableye,53,held_item,10,Kasib Berry,0.4%,,,,,,,,
+Sableye,53,teammate,1,Rillaboom,,,,,,,,,
+Sableye,53,teammate,2,Archaludon,,,,,,,,,
+Sableye,53,teammate,3,Raichu,,,,,,,,,
+Sableye,53,teammate,4,Heatran,,,,,,,,,
+Sableye,53,teammate,5,Garchomp,,,,,,,,,
+Sableye,53,teammate,6,Pelipper,,,,,,,,,
+Sableye,53,teammate,7,Golisopod,,,,,,,,,
+Sableye,53,teammate,8,Incineroar,,,,,,,,,
+Sableye,53,teammate,9,Charizard,,,,,,,,,
+Sableye,53,teammate,10,Gengar,,,,,,,,,
+Sableye,53,stat_alignment,1,Careful,26.8%,Sp. Def,Sp. Atk,,,,,,
+Sableye,53,stat_alignment,2,Calm,25.4%,Sp. Def,Attack,,,,,,
+Sableye,53,stat_alignment,3,Impish,14.4%,Defense,Sp. Atk,,,,,,
+Sableye,53,stat_alignment,4,Sassy,10.8%,Sp. Def,Speed,,,,,,
+Sableye,53,stat_alignment,5,Timid,7.5%,Speed,Attack,,,,,,
+Sableye,53,stat_alignment,6,Relaxed,7.3%,Defense,Speed,,,,,,
+Sableye,53,stat_alignment,7,Bold,4.7%,Defense,Attack,,,,,,
+Sableye,53,stat_alignment,8,Jolly,2.6%,Speed,Sp. Atk,,,,,,
+Sableye,53,stat_alignment,9,Adamant,0.6%,Attack,Sp. Atk,,,,,,
+Sableye,53,stat_points,1,,31.1%,,,32,0,9,0,25,0
+Sableye,53,stat_points,2,,16.9%,,,32,0,2,0,32,0
+Sableye,53,stat_points,3,,9.8%,,,32,0,5,0,29,0
+Sableye,53,stat_points,4,,7.5%,,,32,0,0,0,2,32
+Sableye,53,stat_points,5,,5.5%,,,32,0,32,0,2,0
+Sableye,53,stat_points,6,,4.1%,,,32,0,15,0,19,0
+Sableye,53,stat_points,7,,3.9%,,,32,0,15,0,15,4
+Sableye,53,stat_points,8,,3.5%,,,32,0,13,0,21,0
+Sableye,53,stat_points,9,,2.2%,,,15,0,14,7,30,0
+Sableye,53,stat_points,10,,2.0%,,,32,0,22,0,12,0
+Sableye,53,ability,1,Prankster,100.0%,,,,,,,,

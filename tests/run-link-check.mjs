@@ -62,6 +62,14 @@ const redirectFrom = new Set(redirectRows.map((row) => row[0]));
 /** Would a request for `target` be answered -- as a file, a directory index, or a redirect? */
 function resolves(target) {
   if (present.has(target)) return true;
+  // The module graph is served under a version in the path --
+  // functions/builder/v/[version]/[[path]].js rewrites /builder/v/<version>/<file> onto the
+  // real /builder/<file> -- so no file exists at the versioned path. The MODULE still has to,
+  // which is why this resolves the rewritten path instead of waving the prefix through: a
+  // mistyped or deleted module is still a broken link, and it would take out all four app
+  // pages if it ever shipped.
+  const versioned = target.match(/^\/builder\/v\/[0-9a-f]+\/([A-Za-z0-9_-]+\.(?:js|css))$/);
+  if (versioned) return present.has(`/builder/${versioned[1]}`);
   if (present.has(target.endsWith("/") ? `${target}index.html` : `${target}/index.html`)) return true;
   if (present.has(`${target}.html`)) return true;
   if (redirectFrom.has(target) || redirectFrom.has(target.replace(/\/$/, ""))) return true;

@@ -1,35 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Glaceon,115,move,1,Freeze-Dry,100.0%,,,,,,,,
-Glaceon,115,move,2,Blizzard,100.0%,,,,,,,,
-Glaceon,115,move,3,Weather Ball,48.3%,,,,,,,,
-Glaceon,115,move,4,Haze,35.0%,,,,,,,,
-Glaceon,115,move,5,Ice Beam,28.3%,,,,,,,,
-Glaceon,115,move,6,Detect,25.0%,,,,,,,,
-Glaceon,115,move,7,Shadow Ball,20.0%,,,,,,,,
-Glaceon,115,move,8,Ice Shard,20.0%,,,,,,,,
-Glaceon,115,move,9,Icy Wind,16.7%,,,,,,,,
-Glaceon,115,move,10,Protect,3.3%,,,,,,,,
-Glaceon,115,held_item,1,Choice Specs,51.7%,,,,,,,,
-Glaceon,115,held_item,2,Bright Powder,46.7%,,,,,,,,
-Glaceon,115,held_item,3,Never-Melt Ice,1.7%,,,,,,,,
-Glaceon,115,teammate,1,Dondozo,,,,,,,,,
-Glaceon,115,teammate,2,Heatran,,,,,,,,,
-Glaceon,115,teammate,3,Raichu,,,,,,,,,
-Glaceon,115,teammate,4,Ninetales-Alola,,,,,,,,,
-Glaceon,115,teammate,5,Froslass,,,,,,,,,
-Glaceon,115,teammate,6,Rillaboom,,,,,,,,,
-Glaceon,115,teammate,7,Tatsugiri,,,,,,,,,
-Glaceon,115,teammate,8,Glimmora,,,,,,,,,
-Glaceon,115,teammate,9,Sneasler,,,,,,,,,
-Glaceon,115,teammate,10,Blastoise,,,,,,,,,
-Glaceon,115,stat_alignment,1,Modest,80.0%,Sp. Atk,Attack,,,,,,
-Glaceon,115,stat_alignment,2,Relaxed,20.0%,Defense,Speed,,,,,,
-Glaceon,115,stat_points,1,,28.3%,,,32,0,2,32,0,0
-Glaceon,115,stat_points,2,,20.0%,,,25,0,15,8,18,0
-Glaceon,115,stat_points,3,,20.0%,,,32,0,9,10,15,0
-Glaceon,115,stat_points,4,,13.3%,,,24,0,2,30,0,10
-Glaceon,115,stat_points,5,,11.7%,,,30,0,2,32,2,0
-Glaceon,115,stat_points,6,,3.3%,,,32,0,0,32,0,2
-Glaceon,115,stat_points,7,,1.7%,,,2,0,0,32,0,32
-Glaceon,115,stat_points,8,,1.7%,,,6,0,0,32,0,28
-Glaceon,115,ability,1,Snow Cloak,100.0%,,,,,,,,
+Glaceon,108,move,1,Freeze-Dry,100.0%,,,,,,,,
+Glaceon,108,move,2,Blizzard,99.1%,,,,,,,,
+Glaceon,108,move,3,Haze,31.8%,,,,,,,,
+Glaceon,108,move,4,Detect,30.8%,,,,,,,,
+Glaceon,108,move,5,Weather Ball,29.9%,,,,,,,,
+Glaceon,108,move,6,Ice Beam,29.0%,,,,,,,,
+Glaceon,108,move,7,Shadow Ball,22.4%,,,,,,,,
+Glaceon,108,move,8,Ice Shard,21.5%,,,,,,,,
+Glaceon,108,move,9,Icy Wind,15.9%,,,,,,,,
+Glaceon,108,move,10,Mud Shot,15.0%,,,,,,,,
+Glaceon,108,held_item,1,Choice Specs,44.9%,,,,,,,,
+Glaceon,108,held_item,2,Bright Powder,41.1%,,,,,,,,
+Glaceon,108,held_item,3,Assault Vest,10.3%,,,,,,,,
+Glaceon,108,held_item,4,Never-Melt Ice,2.8%,,,,,,,,
+Glaceon,108,held_item,5,Chople Berry,0.9%,,,,,,,,
+Glaceon,108,teammate,1,Dondozo,,,,,,,,,
+Glaceon,108,teammate,2,Froslass,,,,,,,,,
+Glaceon,108,teammate,3,Rillaboom,,,,,,,,,
+Glaceon,108,teammate,4,Ninetales-Alola,,,,,,,,,
+Glaceon,108,teammate,5,Tatsugiri,,,,,,,,,
+Glaceon,108,teammate,6,Heatran,,,,,,,,,
+Glaceon,108,teammate,7,Raichu,,,,,,,,,
+Glaceon,108,teammate,8,Glimmora,,,,,,,,,
+Glaceon,108,teammate,9,Sneasler,,,,,,,,,
+Glaceon,108,teammate,10,Toxapex,,,,,,,,,
+Glaceon,108,stat_alignment,1,Modest,86.0%,Sp. Atk,Attack,,,,,,
+Glaceon,108,stat_alignment,2,Relaxed,11.2%,Defense,Speed,,,,,,
+Glaceon,108,stat_alignment,3,Quiet,1.9%,Sp. Atk,Speed,,,,,,
+Glaceon,108,stat_alignment,4,Timid,0.9%,Speed,Attack,,,,,,
+Glaceon,108,stat_points,1,,19.6%,,,32,0,2,32,0,0
+Glaceon,108,stat_points,2,,17.8%,,,24,0,2,30,0,10
+Glaceon,108,stat_points,3,,11.2%,,,25,0,15,8,18,0
+Glaceon,108,stat_points,4,,11.2%,,,32,0,9,10,15,0
+Glaceon,108,stat_points,5,,10.3%,,,24,0,2,25,3,12
+Glaceon,108,stat_points,6,,10.3%,,,30,0,4,32,0,0
+Glaceon,108,stat_points,7,,9.3%,,,30,0,2,32,2,0
+Glaceon,108,stat_points,8,,4.7%,,,32,0,0,32,0,2
+Glaceon,108,stat_points,9,,1.9%,,,0,0,0,32,2,32
+Glaceon,108,stat_points,10,,0.9%,,,2,0,0,32,0,32
+Glaceon,108,ability,1,Snow Cloak,100.0%,,,,,,,,

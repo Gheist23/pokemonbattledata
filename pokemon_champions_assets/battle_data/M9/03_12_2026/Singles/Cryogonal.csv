@@ -1,43 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cryogonal,142,move,1,Freeze-Dry,100.0%,,,,,,,,
-Cryogonal,142,move,2,Sheer Cold,94.9%,,,,,,,,
-Cryogonal,142,move,3,Recover,68.4%,,,,,,,,
-Cryogonal,142,move,4,Substitute,38.0%,,,,,,,,
-Cryogonal,142,move,5,Flash Cannon,27.8%,,,,,,,,
-Cryogonal,142,move,6,Haze,21.5%,,,,,,,,
-Cryogonal,142,move,7,Acid Armor,19.0%,,,,,,,,
-Cryogonal,142,move,8,Water Pulse,16.5%,,,,,,,,
-Cryogonal,142,move,9,Chilling Water,7.6%,,,,,,,,
-Cryogonal,142,move,10,Ice Shard,3.8%,,,,,,,,
-Cryogonal,142,held_item,1,Leftovers,25.3%,,,,,,,,
-Cryogonal,142,held_item,2,Bright Powder,20.3%,,,,,,,,
-Cryogonal,142,held_item,3,Assault Vest,16.5%,,,,,,,,
-Cryogonal,142,held_item,4,Sitrus Berry,13.9%,,,,,,,,
-Cryogonal,142,held_item,5,Occa Berry,8.9%,,,,,,,,
-Cryogonal,142,held_item,6,Focus Sash,8.9%,,,,,,,,
-Cryogonal,142,held_item,7,Chople Berry,2.5%,,,,,,,,
-Cryogonal,142,teammate,1,Primarina,,,,,,,,,
-Cryogonal,142,teammate,2,Cobalion,,,,,,,,,
-Cryogonal,142,teammate,3,Charizard,,,,,,,,,
-Cryogonal,142,teammate,4,Dragonite,,,,,,,,,
-Cryogonal,142,teammate,5,Zangoose,,,,,,,,,
-Cryogonal,142,teammate,6,Lucario,,,,,,,,,
-Cryogonal,142,teammate,7,Gliscor,,,,,,,,,
-Cryogonal,142,teammate,8,Dragalge,,,,,,,,,
-Cryogonal,142,teammate,9,Dondozo,,,,,,,,,
-Cryogonal,142,teammate,10,Abomasnow,,,,,,,,,
-Cryogonal,142,stat_alignment,1,Timid,55.7%,Speed,Attack,,,,,,
-Cryogonal,142,stat_alignment,2,Calm,35.4%,Sp. Def,Attack,,,,,,
-Cryogonal,142,stat_alignment,3,Modest,5.1%,Sp. Atk,Attack,,,,,,
-Cryogonal,142,stat_alignment,4,Bold,3.8%,Defense,Attack,,,,,,
-Cryogonal,142,stat_points,1,,17.7%,,,32,0,2,0,32,0
-Cryogonal,142,stat_points,2,,16.5%,,,32,0,0,0,32,2
-Cryogonal,142,stat_points,3,,11.4%,,,32,0,2,0,0,32
-Cryogonal,142,stat_points,4,,8.9%,,,2,0,0,32,0,32
-Cryogonal,142,stat_points,5,,7.6%,,,32,0,0,0,2,32
-Cryogonal,142,stat_points,6,,7.6%,,,32,0,0,1,1,32
-Cryogonal,142,stat_points,7,,7.6%,,,32,0,2,0,2,30
-Cryogonal,142,stat_points,8,,6.3%,,,32,0,0,0,4,30
-Cryogonal,142,stat_points,9,,5.1%,,,22,0,0,2,12,30
-Cryogonal,142,stat_points,10,,3.8%,,,0,0,0,32,32,2
-Cryogonal,142,ability,1,Levitate,100.0%,,,,,,,,
+Cryogonal,139,move,1,Freeze-Dry,100.0%,,,,,,,,
+Cryogonal,139,move,2,Sheer Cold,89.4%,,,,,,,,
+Cryogonal,139,move,3,Recover,51.9%,,,,,,,,
+Cryogonal,139,move,4,Flash Cannon,33.1%,,,,,,,,
+Cryogonal,139,move,5,Substitute,26.9%,,,,,,,,
+Cryogonal,139,move,6,Ice Shard,21.9%,,,,,,,,
+Cryogonal,139,move,7,Acid Armor,15.6%,,,,,,,,
+Cryogonal,139,move,8,Ancient Power,15.6%,,,,,,,,
+Cryogonal,139,move,9,Water Pulse,15.0%,,,,,,,,
+Cryogonal,139,move,10,Haze,10.6%,,,,,,,,
+Cryogonal,139,held_item,1,Assault Vest,27.5%,,,,,,,,
+Cryogonal,139,held_item,2,Leftovers,17.5%,,,,,,,,
+Cryogonal,139,held_item,3,Focus Sash,17.5%,,,,,,,,
+Cryogonal,139,held_item,4,Bright Powder,13.1%,,,,,,,,
+Cryogonal,139,held_item,5,Sitrus Berry,10.6%,,,,,,,,
+Cryogonal,139,held_item,6,Occa Berry,4.4%,,,,,,,,
+Cryogonal,139,held_item,7,Light Clay,3.8%,,,,,,,,
+Cryogonal,139,held_item,8,Lum Berry,1.9%,,,,,,,,
+Cryogonal,139,held_item,9,Chople Berry,1.3%,,,,,,,,
+Cryogonal,139,held_item,10,Never-Melt Ice,0.6%,,,,,,,,
+Cryogonal,139,teammate,1,Gliscor,,,,,,,,,
+Cryogonal,139,teammate,2,Primarina,,,,,,,,,
+Cryogonal,139,teammate,3,Heatran,,,,,,,,,
+Cryogonal,139,teammate,4,Golisopod,,,,,,,,,
+Cryogonal,139,teammate,5,Regieleki,,,,,,,,,
+Cryogonal,139,teammate,6,Lucario,,,,,,,,,
+Cryogonal,139,teammate,7,Garchomp,,,,,,,,,
+Cryogonal,139,teammate,8,Avalugg,,,,,,,,,
+Cryogonal,139,teammate,9,Charizard,,,,,,,,,
+Cryogonal,139,teammate,10,Abomasnow,,,,,,,,,
+Cryogonal,139,stat_alignment,1,Timid,47.5%,Speed,Attack,,,,,,
+Cryogonal,139,stat_alignment,2,Calm,33.1%,Sp. Def,Attack,,,,,,
+Cryogonal,139,stat_alignment,3,Hasty,8.8%,Speed,Defense,,,,,,
+Cryogonal,139,stat_alignment,4,Bold,5.6%,Defense,Attack,,,,,,
+Cryogonal,139,stat_alignment,5,Modest,5.0%,Sp. Atk,Attack,,,,,,
+Cryogonal,139,stat_points,1,,18.8%,,,32,0,0,0,32,2
+Cryogonal,139,stat_points,2,,10.6%,,,2,0,0,32,0,32
+Cryogonal,139,stat_points,3,,10.0%,,,32,0,2,0,32,0
+Cryogonal,139,stat_points,4,,8.1%,,,0,2,0,32,0,32
+Cryogonal,139,stat_points,5,,8.1%,,,32,0,0,0,2,32
+Cryogonal,139,stat_points,6,,6.9%,,,0,0,0,32,2,32
+Cryogonal,139,stat_points,7,,5.6%,,,32,0,2,0,0,32
+Cryogonal,139,stat_points,8,,5.0%,,,32,0,2,0,2,30
+Cryogonal,139,stat_points,9,,3.8%,,,2,0,32,0,32,0
+Cryogonal,139,stat_points,10,,3.8%,,,32,0,0,1,1,32
+Cryogonal,139,ability,1,Levitate,100.0%,,,,,,,,

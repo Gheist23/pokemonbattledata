@@ -1,33 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Glalie,179,move,1,Protect,89.3%,,,,,,,,
-Glalie,179,move,2,Sheer Cold,89.3%,,,,,,,,
-Glalie,179,move,3,Substitute,78.6%,,,,,,,,
-Glalie,179,move,4,Freeze-Dry,78.6%,,,,,,,,
-Glalie,179,move,5,Explosion,21.4%,,,,,,,,
-Glalie,179,move,6,Body Slam,10.7%,,,,,,,,
-Glalie,179,move,7,Ice Shard,10.7%,,,,,,,,
-Glalie,179,move,8,Ice Beam,10.7%,,,,,,,,
-Glalie,179,move,9,Earthquake,10.7%,,,,,,,,
-Glalie,179,held_item,1,Leftovers,78.6%,,,,,,,,
-Glalie,179,held_item,2,Glalitite,10.7%,,,,,,,,
-Glalie,179,teammate,1,Gengar,,,,,,,,,
-Glalie,179,teammate,2,Starmie,,,,,,,,,
-Glalie,179,teammate,3,Clefable,,,,,,,,,
-Glalie,179,teammate,4,Umbreon,,,,,,,,,
-Glalie,179,teammate,5,Scolipede,,,,,,,,,
-Glalie,179,teammate,6,Charizard,,,,,,,,,
-Glalie,179,teammate,7,Latios,,,,,,,,,
-Glalie,179,teammate,8,Hatterene,,,,,,,,,
-Glalie,179,teammate,9,Slowking-Galar,,,,,,,,,
-Glalie,179,teammate,10,Garchomp,,,,,,,,,
-Glalie,179,stat_alignment,1,Timid,53.6%,Speed,Attack,,,,,,
-Glalie,179,stat_alignment,2,Bold,25.0%,Defense,Attack,,,,,,
-Glalie,179,stat_alignment,3,Adamant,14.3%,Attack,Sp. Atk,,,,,,
-Glalie,179,stat_alignment,4,Jolly,7.1%,Speed,Sp. Atk,,,,,,
-Glalie,179,stat_points,1,,50.0%,,,24,0,10,0,0,32
-Glalie,179,stat_points,2,,25.0%,,,22,0,26,0,0,18
-Glalie,179,stat_points,3,,14.3%,,,2,32,0,0,0,32
-Glalie,179,stat_points,4,,7.1%,,,20,15,3,0,0,28
-Glalie,179,stat_points,5,,3.6%,,,32,0,0,0,2,32
-Glalie,179,ability,1,Moody,89.3%,,,,,,,,
-Glalie,179,ability,2,Inner Focus,10.7%,,,,,,,,
+Glalie,164,move,1,Protect,75.0%,,,,,,,,
+Glalie,164,move,2,Sheer Cold,75.0%,,,,,,,,
+Glalie,164,move,3,Substitute,69.0%,,,,,,,,
+Glalie,164,move,4,Freeze-Dry,66.7%,,,,,,,,
+Glalie,164,move,5,Explosion,32.1%,,,,,,,,
+Glalie,164,move,6,Ice Shard,26.2%,,,,,,,,
+Glalie,164,move,7,Body Slam,25.0%,,,,,,,,
+Glalie,164,move,8,Earthquake,25.0%,,,,,,,,
+Glalie,164,move,9,Ice Beam,6.0%,,,,,,,,
+Glalie,164,held_item,1,Leftovers,67.9%,,,,,,,,
+Glalie,164,held_item,2,Glalitite,28.6%,,,,,,,,
+Glalie,164,teammate,1,Gengar,,,,,,,,,
+Glalie,164,teammate,2,Starmie,,,,,,,,,
+Glalie,164,teammate,3,Clefable,,,,,,,,,
+Glalie,164,teammate,4,Umbreon,,,,,,,,,
+Glalie,164,teammate,5,Scolipede,,,,,,,,,
+Glalie,164,teammate,6,Pawmot,,,,,,,,,
+Glalie,164,teammate,7,Garchomp,,,,,,,,,
+Glalie,164,teammate,8,Charizard,,,,,,,,,
+Glalie,164,teammate,9,Houndoom,,,,,,,,,
+Glalie,164,teammate,10,Sharpedo,,,,,,,,,
+Glalie,164,stat_alignment,1,Timid,51.2%,Speed,Attack,,,,,,
+Glalie,164,stat_alignment,2,Adamant,23.8%,Attack,Sp. Atk,,,,,,
+Glalie,164,stat_alignment,3,Bold,15.5%,Defense,Attack,,,,,,
+Glalie,164,stat_alignment,4,Jolly,8.3%,Speed,Sp. Atk,,,,,,
+Glalie,164,stat_alignment,5,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
+Glalie,164,stat_points,1,,31.0%,,,24,0,10,0,0,32
+Glalie,164,stat_points,2,,23.8%,,,2,32,0,0,0,32
+Glalie,164,stat_points,3,,8.3%,,,20,15,3,0,0,28
+Glalie,164,stat_points,4,,8.3%,,,22,0,26,0,0,18
+Glalie,164,stat_points,5,,7.1%,,,22,0,6,0,6,32
+Glalie,164,stat_points,6,,7.1%,,,22,0,12,0,0,32
+Glalie,164,stat_points,7,,7.1%,,,22,0,15,0,0,29
+Glalie,164,stat_points,8,,4.8%,,,24,0,5,0,5,32
+Glalie,164,stat_points,9,,1.2%,,,32,0,0,0,2,32
+Glalie,164,stat_points,10,,1.2%,,,32,0,19,0,15,0
+Glalie,164,ability,1,Moody,75.0%,,,,,,,,
+Glalie,164,ability,2,Inner Focus,25.0%,,,,,,,,

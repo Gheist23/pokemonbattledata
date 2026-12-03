@@ -1,40 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sinistcha,128,move,1,Matcha Gotcha,100.0%,,,,,,,,
-Sinistcha,128,move,2,Strength Sap,89.6%,,,,,,,,
-Sinistcha,128,move,3,Calm Mind,87.7%,,,,,,,,
-Sinistcha,128,move,4,Shadow Ball,54.7%,,,,,,,,
-Sinistcha,128,move,5,Hex,32.1%,,,,,,,,
-Sinistcha,128,move,6,Scald,14.2%,,,,,,,,
-Sinistcha,128,move,7,Trick Room,10.4%,,,,,,,,
-Sinistcha,128,move,8,Nasty Plot,9.4%,,,,,,,,
-Sinistcha,128,move,9,Curse,1.9%,,,,,,,,
-Sinistcha,128,held_item,1,Lum Berry,53.8%,,,,,,,,
-Sinistcha,128,held_item,2,Leftovers,27.4%,,,,,,,,
-Sinistcha,128,held_item,3,Weakness Policy,10.4%,,,,,,,,
-Sinistcha,128,held_item,4,Rocky Helmet,5.7%,,,,,,,,
-Sinistcha,128,held_item,5,Sitrus Berry,1.9%,,,,,,,,
-Sinistcha,128,held_item,6,Big Root,0.9%,,,,,,,,
-Sinistcha,128,teammate,1,Primarina,,,,,,,,,
-Sinistcha,128,teammate,2,Garchomp,,,,,,,,,
-Sinistcha,128,teammate,3,Golisopod,,,,,,,,,
-Sinistcha,128,teammate,4,Gliscor,,,,,,,,,
-Sinistcha,128,teammate,5,Dragonite,,,,,,,,,
-Sinistcha,128,teammate,6,Latios,,,,,,,,,
-Sinistcha,128,teammate,7,Heatran,,,,,,,,,
-Sinistcha,128,teammate,8,Toxapex,,,,,,,,,
-Sinistcha,128,teammate,9,Tyranitar,,,,,,,,,
-Sinistcha,128,teammate,10,Corviknight,,,,,,,,,
-Sinistcha,128,stat_alignment,1,Bold,72.6%,Defense,Attack,,,,,,
-Sinistcha,128,stat_alignment,2,Calm,17.0%,Sp. Def,Attack,,,,,,
-Sinistcha,128,stat_alignment,3,Mild,9.4%,Sp. Atk,Defense,,,,,,
-Sinistcha,128,stat_alignment,4,Sassy,0.9%,Sp. Def,Speed,,,,,,
-Sinistcha,128,stat_points,1,,31.1%,,,32,0,32,2,0,0
-Sinistcha,128,stat_points,2,,22.6%,,,32,0,19,0,15,0
-Sinistcha,128,stat_points,3,,9.4%,,,31,0,0,3,32,0
-Sinistcha,128,stat_points,4,,9.4%,,,32,0,0,32,0,2
-Sinistcha,128,stat_points,5,,8.5%,,,31,0,32,0,0,3
-Sinistcha,128,stat_points,6,,7.5%,,,32,0,2,0,32,0
-Sinistcha,128,stat_points,7,,6.6%,,,31,0,24,11,0,0
-Sinistcha,128,stat_points,8,,3.8%,,,32,0,32,0,2,0
-Sinistcha,128,stat_points,9,,0.9%,,,27,0,0,32,7,0
-Sinistcha,128,ability,1,Heatproof,100.0%,,,,,,,,
+Sinistcha,136,move,1,Matcha Gotcha,98.2%,,,,,,,,
+Sinistcha,136,move,2,Strength Sap,92.8%,,,,,,,,
+Sinistcha,136,move,3,Calm Mind,75.4%,,,,,,,,
+Sinistcha,136,move,4,Shadow Ball,67.1%,,,,,,,,
+Sinistcha,136,move,5,Hex,21.6%,,,,,,,,
+Sinistcha,136,move,6,Scald,14.4%,,,,,,,,
+Sinistcha,136,move,7,Trick Room,7.8%,,,,,,,,
+Sinistcha,136,move,8,Curse,6.6%,,,,,,,,
+Sinistcha,136,move,9,Nasty Plot,6.0%,,,,,,,,
+Sinistcha,136,move,10,Foul Play,6.0%,,,,,,,,
+Sinistcha,136,held_item,1,Lum Berry,34.1%,,,,,,,,
+Sinistcha,136,held_item,2,Leftovers,30.5%,,,,,,,,
+Sinistcha,136,held_item,3,Sitrus Berry,8.4%,,,,,,,,
+Sinistcha,136,held_item,4,Kasib Berry,7.8%,,,,,,,,
+Sinistcha,136,held_item,5,Rocky Helmet,6.6%,,,,,,,,
+Sinistcha,136,held_item,6,Weakness Policy,6.6%,,,,,,,,
+Sinistcha,136,held_item,7,Big Root,3.0%,,,,,,,,
+Sinistcha,136,held_item,8,Colbur Berry,1.2%,,,,,,,,
+Sinistcha,136,held_item,9,Life Orb,1.2%,,,,,,,,
+Sinistcha,136,held_item,10,Choice Specs,0.6%,,,,,,,,
+Sinistcha,136,teammate,1,Garchomp,,,,,,,,,
+Sinistcha,136,teammate,2,Golisopod,,,,,,,,,
+Sinistcha,136,teammate,3,Heatran,,,,,,,,,
+Sinistcha,136,teammate,4,Tyranitar,,,,,,,,,
+Sinistcha,136,teammate,5,Primarina,,,,,,,,,
+Sinistcha,136,teammate,6,Latios,,,,,,,,,
+Sinistcha,136,teammate,7,Gliscor,,,,,,,,,
+Sinistcha,136,teammate,8,Dragonite,,,,,,,,,
+Sinistcha,136,teammate,9,Toxapex,,,,,,,,,
+Sinistcha,136,teammate,10,Corviknight,,,,,,,,,
+Sinistcha,136,stat_alignment,1,Bold,74.9%,Defense,Attack,,,,,,
+Sinistcha,136,stat_alignment,2,Calm,16.8%,Sp. Def,Attack,,,,,,
+Sinistcha,136,stat_alignment,3,Mild,6.0%,Sp. Atk,Defense,,,,,,
+Sinistcha,136,stat_alignment,4,Modest,1.8%,Sp. Atk,Attack,,,,,,
+Sinistcha,136,stat_alignment,5,Sassy,0.6%,Sp. Def,Speed,,,,,,
+Sinistcha,136,stat_points,1,,29.3%,,,32,0,32,2,0,0
+Sinistcha,136,stat_points,2,,16.2%,,,32,0,19,0,15,0
+Sinistcha,136,stat_points,3,,10.8%,,,32,0,32,0,2,0
+Sinistcha,136,stat_points,4,,9.0%,,,31,0,32,0,0,3
+Sinistcha,136,stat_points,5,,7.2%,,,31,0,0,3,32,0
+Sinistcha,136,stat_points,6,,6.0%,,,32,0,0,32,0,2
+Sinistcha,136,stat_points,7,,5.4%,,,32,0,2,0,32,0
+Sinistcha,136,stat_points,8,,4.2%,,,31,0,24,11,0,0
+Sinistcha,136,stat_points,9,,3.0%,,,31,0,32,0,3,0
+Sinistcha,136,stat_points,10,,2.4%,,,21,0,24,0,19,2
+Sinistcha,136,ability,1,Heatproof,100.0%,,,,,,,,

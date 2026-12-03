@@ -1,27 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Houndstone,168,move,1,Last Respects,100.0%,,,,,,,,
-Houndstone,168,move,2,Protect,93.8%,,,,,,,,
-Houndstone,168,move,3,Will-O-Wisp,68.8%,,,,,,,,
-Houndstone,168,move,4,Ally Switch,68.8%,,,,,,,,
-Houndstone,168,move,5,Substitute,25.0%,,,,,,,,
-Houndstone,168,move,6,Play Rough,25.0%,,,,,,,,
-Houndstone,168,move,7,Crunch,6.3%,,,,,,,,
-Houndstone,168,move,8,Shadow Sneak,6.3%,,,,,,,,
-Houndstone,168,move,9,Psychic Fangs,6.3%,,,,,,,,
-Houndstone,168,held_item,1,Life Orb,93.8%,,,,,,,,
-Houndstone,168,held_item,2,Choice Band,6.3%,,,,,,,,
-Houndstone,168,teammate,1,Tyranitar,,,,,,,,,
-Houndstone,168,teammate,2,Regirock,,,,,,,,,
-Houndstone,168,teammate,3,Excadrill,,,,,,,,,
-Houndstone,168,teammate,4,Zoroark-Hisui,,,,,,,,,
-Houndstone,168,teammate,5,Sinistcha,,,,,,,,,
-Houndstone,168,teammate,6,Staraptor,,,,,,,,,
-Houndstone,168,teammate,7,Hippowdon,,,,,,,,,
-Houndstone,168,teammate,8,Whimsicott,,,,,,,,,
-Houndstone,168,teammate,9,Armarouge,,,,,,,,,
-Houndstone,168,teammate,10,Glimmora,,,,,,,,,
-Houndstone,168,stat_alignment,1,Adamant,100.0%,Attack,Sp. Atk,,,,,,
-Houndstone,168,stat_points,1,,68.8%,,,18,16,0,0,0,32
-Houndstone,168,stat_points,2,,25.0%,,,9,32,0,0,0,25
-Houndstone,168,stat_points,3,,6.3%,,,0,32,0,0,2,32
-Houndstone,168,ability,1,Sand Rush,100.0%,,,,,,,,
+Houndstone,159,move,1,Last Respects,100.0%,,,,,,,,
+Houndstone,159,move,2,Protect,81.3%,,,,,,,,
+Houndstone,159,move,3,Will-O-Wisp,56.3%,,,,,,,,
+Houndstone,159,move,4,Ally Switch,43.8%,,,,,,,,
+Houndstone,159,move,5,Substitute,25.0%,,,,,,,,
+Houndstone,159,move,6,Shadow Sneak,25.0%,,,,,,,,
+Houndstone,159,move,7,Psychic Fangs,18.8%,,,,,,,,
+Houndstone,159,move,8,Stomping Tantrum,15.6%,,,,,,,,
+Houndstone,159,move,9,Body Press,15.6%,,,,,,,,
+Houndstone,159,move,10,Play Rough,12.5%,,,,,,,,
+Houndstone,159,held_item,1,Life Orb,59.4%,,,,,,,,
+Houndstone,159,held_item,2,Soft Sand,15.6%,,,,,,,,
+Houndstone,159,held_item,3,Focus Sash,15.6%,,,,,,,,
+Houndstone,159,held_item,4,Spell Tag,6.3%,,,,,,,,
+Houndstone,159,held_item,5,Choice Band,3.1%,,,,,,,,
+Houndstone,159,teammate,1,Tyranitar,,,,,,,,,
+Houndstone,159,teammate,2,Sinistcha,,,,,,,,,
+Houndstone,159,teammate,3,Whimsicott,,,,,,,,,
+Houndstone,159,teammate,4,Regirock,,,,,,,,,
+Houndstone,159,teammate,5,Excadrill,,,,,,,,,
+Houndstone,159,teammate,6,Zoroark-Hisui,,,,,,,,,
+Houndstone,159,teammate,7,Staraptor,,,,,,,,,
+Houndstone,159,teammate,8,Hippowdon,,,,,,,,,
+Houndstone,159,teammate,9,Glimmora,,,,,,,,,
+Houndstone,159,teammate,10,Heatran,,,,,,,,,
+Houndstone,159,stat_alignment,1,Adamant,78.1%,Attack,Sp. Atk,,,,,,
+Houndstone,159,stat_alignment,2,Jolly,21.9%,Speed,Sp. Atk,,,,,,
+Houndstone,159,stat_points,1,,34.4%,,,18,16,0,0,0,32
+Houndstone,159,stat_points,2,,15.6%,,,0,32,21,0,0,13
+Houndstone,159,stat_points,3,,15.6%,,,18,32,0,0,2,14
+Houndstone,159,stat_points,4,,12.5%,,,9,32,0,0,0,25
+Houndstone,159,stat_points,5,,9.4%,,,2,32,2,0,0,30
+Houndstone,159,stat_points,6,,6.3%,,,0,32,0,0,2,32
+Houndstone,159,stat_points,7,,6.3%,,,2,32,0,0,0,32
+Houndstone,159,ability,1,Sand Rush,100.0%,,,,,,,,

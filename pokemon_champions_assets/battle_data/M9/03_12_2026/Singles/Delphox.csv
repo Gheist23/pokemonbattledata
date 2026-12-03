@@ -1,39 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Delphox,76,move,1,Flamethrower,66.7%,,,,,,,,
-Delphox,76,move,2,Nasty Plot,59.8%,,,,,,,,
-Delphox,76,move,3,Psyshock,55.5%,,,,,,,,
-Delphox,76,move,4,Substitute,38.5%,,,,,,,,
-Delphox,76,move,5,Dazzling Gleam,27.4%,,,,,,,,
-Delphox,76,move,6,Psychic,24.4%,,,,,,,,
-Delphox,76,move,7,Mystical Fire,23.3%,,,,,,,,
-Delphox,76,move,8,Encore,20.9%,,,,,,,,
-Delphox,76,move,9,Psychic Noise,16.9%,,,,,,,,
-Delphox,76,move,10,Will-O-Wisp,14.2%,,,,,,,,
-Delphox,76,held_item,1,Delphoxite,99.8%,,,,,,,,
-Delphox,76,held_item,2,Sitrus Berry,0.2%,,,,,,,,
-Delphox,76,teammate,1,Primarina,,,,,,,,,
-Delphox,76,teammate,2,Garchomp,,,,,,,,,
-Delphox,76,teammate,3,Golisopod,,,,,,,,,
-Delphox,76,teammate,4,Corviknight,,,,,,,,,
-Delphox,76,teammate,5,Meowscarada,,,,,,,,,
-Delphox,76,teammate,6,Regieleki,,,,,,,,,
-Delphox,76,teammate,7,Gliscor,,,,,,,,,
-Delphox,76,teammate,8,Gholdengo,,,,,,,,,
-Delphox,76,teammate,9,Hippowdon,,,,,,,,,
-Delphox,76,teammate,10,Archaludon,,,,,,,,,
-Delphox,76,stat_alignment,1,Timid,80.8%,Speed,Attack,,,,,,
-Delphox,76,stat_alignment,2,Modest,17.7%,Sp. Atk,Attack,,,,,,
-Delphox,76,stat_alignment,3,Calm,0.9%,Sp. Def,Attack,,,,,,
-Delphox,76,stat_alignment,4,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
-Delphox,76,stat_points,1,,10.6%,,,5,0,0,32,0,29
-Delphox,76,stat_points,2,,7.6%,,,1,0,1,32,0,32
-Delphox,76,stat_points,3,,5.4%,,,2,0,0,32,0,32
-Delphox,76,stat_points,4,,5.4%,,,31,0,5,0,0,30
-Delphox,76,stat_points,5,,5.2%,,,11,0,0,26,0,29
-Delphox,76,stat_points,6,,5.2%,,,15,0,7,14,0,30
-Delphox,76,stat_points,7,,3.9%,,,11,0,8,17,0,30
-Delphox,76,stat_points,8,,3.5%,,,21,0,0,15,0,30
-Delphox,76,stat_points,9,,3.4%,,,7,0,0,29,0,30
-Delphox,76,stat_points,10,,3.4%,,,31,0,17,1,0,17
-Delphox,76,ability,1,Blaze,91.8%,,,,,,,,
-Delphox,76,ability,2,Magician,8.2%,,,,,,,,
+Delphox,78,move,1,Flamethrower,70.4%,,,,,,,,
+Delphox,78,move,2,Nasty Plot,56.8%,,,,,,,,
+Delphox,78,move,3,Psyshock,50.8%,,,,,,,,
+Delphox,78,move,4,Substitute,37.6%,,,,,,,,
+Delphox,78,move,5,Psychic,27.0%,,,,,,,,
+Delphox,78,move,6,Dazzling Gleam,25.6%,,,,,,,,
+Delphox,78,move,7,Encore,22.1%,,,,,,,,
+Delphox,78,move,8,Mystical Fire,21.9%,,,,,,,,
+Delphox,78,move,9,Psychic Noise,16.7%,,,,,,,,
+Delphox,78,move,10,Will-O-Wisp,13.6%,,,,,,,,
+Delphox,78,held_item,1,Delphoxite,99.9%,,,,,,,,
+Delphox,78,held_item,2,Sitrus Berry,0.1%,,,,,,,,
+Delphox,78,teammate,1,Primarina,,,,,,,,,
+Delphox,78,teammate,2,Garchomp,,,,,,,,,
+Delphox,78,teammate,3,Golisopod,,,,,,,,,
+Delphox,78,teammate,4,Meowscarada,,,,,,,,,
+Delphox,78,teammate,5,Archaludon,,,,,,,,,
+Delphox,78,teammate,6,Gliscor,,,,,,,,,
+Delphox,78,teammate,7,Corviknight,,,,,,,,,
+Delphox,78,teammate,8,Hippowdon,,,,,,,,,
+Delphox,78,teammate,9,Rillaboom,,,,,,,,,
+Delphox,78,teammate,10,Regieleki,,,,,,,,,
+Delphox,78,stat_alignment,1,Timid,82.5%,Speed,Attack,,,,,,
+Delphox,78,stat_alignment,2,Modest,15.5%,Sp. Atk,Attack,,,,,,
+Delphox,78,stat_alignment,3,Careful,1.4%,Sp. Def,Sp. Atk,,,,,,
+Delphox,78,stat_alignment,4,Calm,0.5%,Sp. Def,Attack,,,,,,
+Delphox,78,stat_alignment,5,Bold,0.1%,Defense,Attack,,,,,,
+Delphox,78,stat_points,1,,12.6%,,,1,0,1,32,0,32
+Delphox,78,stat_points,2,,9.3%,,,2,0,0,32,0,32
+Delphox,78,stat_points,3,,6.5%,,,5,0,0,32,0,29
+Delphox,78,stat_points,4,,4.4%,,,11,0,0,26,0,29
+Delphox,78,stat_points,5,,3.3%,,,21,0,0,15,0,30
+Delphox,78,stat_points,6,,3.1%,,,31,0,5,0,0,30
+Delphox,78,stat_points,7,,3.1%,,,32,0,2,0,0,32
+Delphox,78,stat_points,8,,3.0%,,,0,0,2,32,0,32
+Delphox,78,stat_points,9,,3.0%,,,15,0,7,14,0,30
+Delphox,78,stat_points,10,,2.8%,,,21,0,32,13,0,0
+Delphox,78,ability,1,Blaze,93.0%,,,,,,,,
+Delphox,78,ability,2,Magician,7.0%,,,,,,,,

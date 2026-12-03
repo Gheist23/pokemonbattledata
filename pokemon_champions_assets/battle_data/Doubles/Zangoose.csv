@@ -1,41 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Zangoose,43,move,1,Facade,97.5%,,,,,,,,
-Zangoose,43,move,2,Fake Out,81.7%,,,,,,,,
-Zangoose,43,move,3,Close Combat,61.3%,,,,,,,,
-Zangoose,43,move,4,Knock Off,58.0%,,,,,,,,
-Zangoose,43,move,5,Protect,33.5%,,,,,,,,
-Zangoose,43,move,6,Quick Attack,17.0%,,,,,,,,
-Zangoose,43,move,7,Detect,12.9%,,,,,,,,
-Zangoose,43,move,8,Throat Chop,10.4%,,,,,,,,
-Zangoose,43,move,9,Feint,8.1%,,,,,,,,
-Zangoose,43,move,10,Fire Punch,5.8%,,,,,,,,
-Zangoose,43,held_item,1,Toxic Orb,95.8%,,,,,,,,
-Zangoose,43,held_item,2,Choice Scarf,3.3%,,,,,,,,
-Zangoose,43,held_item,3,Choice Band,0.6%,,,,,,,,
-Zangoose,43,held_item,4,Persim Berry,0.2%,,,,,,,,
-Zangoose,43,held_item,5,Assault Vest,0.2%,,,,,,,,
-Zangoose,43,teammate,1,Whimsicott,,,,,,,,,
-Zangoose,43,teammate,2,Rillaboom,,,,,,,,,
-Zangoose,43,teammate,3,Heatran,,,,,,,,,
-Zangoose,43,teammate,4,Regieleki,,,,,,,,,
-Zangoose,43,teammate,5,Farigiraf,,,,,,,,,
-Zangoose,43,teammate,6,Indeedee-F,,,,,,,,,
-Zangoose,43,teammate,7,Gholdengo,,,,,,,,,
-Zangoose,43,teammate,8,Dragonite,,,,,,,,,
-Zangoose,43,teammate,9,Kingambit,,,,,,,,,
-Zangoose,43,teammate,10,Sneasler,,,,,,,,,
-Zangoose,43,stat_alignment,1,Adamant,44.9%,Attack,Sp. Atk,,,,,,
-Zangoose,43,stat_alignment,2,Jolly,31.0%,Speed,Sp. Atk,,,,,,
-Zangoose,43,stat_alignment,3,Brave,19.7%,Attack,Speed,,,,,,
-Zangoose,43,stat_alignment,4,Lonely,4.4%,Attack,Defense,,,,,,
-Zangoose,43,stat_points,1,,41.6%,,,2,32,0,0,0,32
-Zangoose,43,stat_points,2,,10.8%,,,0,32,2,0,0,32
-Zangoose,43,stat_points,3,,6.6%,,,32,32,1,0,1,0
-Zangoose,43,stat_points,4,,6.4%,,,6,28,0,0,0,32
-Zangoose,43,stat_points,5,,6.4%,,,27,32,0,0,7,0
-Zangoose,43,stat_points,6,,5.4%,,,32,32,2,0,0,0
-Zangoose,43,stat_points,7,,3.9%,,,0,32,0,0,2,32
-Zangoose,43,stat_points,8,,1.9%,,,29,25,8,0,0,4
-Zangoose,43,stat_points,9,,1.7%,,,1,32,1,0,0,32
-Zangoose,43,stat_points,10,,1.7%,,,31,32,0,0,0,3
-Zangoose,43,ability,1,Toxic Boost,100.0%,,,,,,,,
+Zangoose,46,move,1,Facade,98.1%,,,,,,,,
+Zangoose,46,move,2,Fake Out,84.5%,,,,,,,,
+Zangoose,46,move,3,Close Combat,59.9%,,,,,,,,
+Zangoose,46,move,4,Knock Off,57.1%,,,,,,,,
+Zangoose,46,move,5,Protect,35.0%,,,,,,,,
+Zangoose,46,move,6,Quick Attack,14.6%,,,,,,,,
+Zangoose,46,move,7,Detect,11.5%,,,,,,,,
+Zangoose,46,move,8,Feint,8.2%,,,,,,,,
+Zangoose,46,move,9,Throat Chop,8.1%,,,,,,,,
+Zangoose,46,move,10,Fire Punch,5.5%,,,,,,,,
+Zangoose,46,held_item,1,Toxic Orb,96.1%,,,,,,,,
+Zangoose,46,held_item,2,Choice Scarf,2.7%,,,,,,,,
+Zangoose,46,held_item,3,Choice Band,0.7%,,,,,,,,
+Zangoose,46,held_item,4,Assault Vest,0.3%,,,,,,,,
+Zangoose,46,held_item,5,Persim Berry,0.1%,,,,,,,,
+Zangoose,46,held_item,6,Life Orb,0.1%,,,,,,,,
+Zangoose,46,teammate,1,Whimsicott,,,,,,,,,
+Zangoose,46,teammate,2,Rillaboom,,,,,,,,,
+Zangoose,46,teammate,3,Heatran,,,,,,,,,
+Zangoose,46,teammate,4,Farigiraf,,,,,,,,,
+Zangoose,46,teammate,5,Regieleki,,,,,,,,,
+Zangoose,46,teammate,6,Gholdengo,,,,,,,,,
+Zangoose,46,teammate,7,Regidrago,,,,,,,,,
+Zangoose,46,teammate,8,Kingambit,,,,,,,,,
+Zangoose,46,teammate,9,Indeedee-F,,,,,,,,,
+Zangoose,46,teammate,10,Dragonite,,,,,,,,,
+Zangoose,46,stat_alignment,1,Adamant,46.7%,Attack,Sp. Atk,,,,,,
+Zangoose,46,stat_alignment,2,Jolly,29.3%,Speed,Sp. Atk,,,,,,
+Zangoose,46,stat_alignment,3,Brave,19.7%,Attack,Speed,,,,,,
+Zangoose,46,stat_alignment,4,Lonely,3.1%,Attack,Defense,,,,,,
+Zangoose,46,stat_alignment,5,Naughty,1.2%,Attack,Sp. Def,,,,,,
+Zangoose,46,stat_points,1,,37.2%,,,2,32,0,0,0,32
+Zangoose,46,stat_points,2,,11.7%,,,0,32,2,0,0,32
+Zangoose,46,stat_points,3,,6.6%,,,32,32,1,0,1,0
+Zangoose,46,stat_points,4,,5.8%,,,32,32,2,0,0,0
+Zangoose,46,stat_points,5,,4.7%,,,6,28,0,0,0,32
+Zangoose,46,stat_points,6,,4.5%,,,27,32,0,0,7,0
+Zangoose,46,stat_points,7,,4.3%,,,1,32,1,0,0,32
+Zangoose,46,stat_points,8,,4.0%,,,0,32,0,0,2,32
+Zangoose,46,stat_points,9,,3.0%,,,32,32,0,0,2,0
+Zangoose,46,stat_points,10,,1.8%,,,22,32,6,0,6,0
+Zangoose,46,ability,1,Toxic Boost,99.9%,,,,,,,,
+Zangoose,46,ability,2,Immunity,0.1%,,,,,,,,

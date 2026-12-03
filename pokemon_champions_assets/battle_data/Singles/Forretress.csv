@@ -1,37 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Forretress,187,move,1,Toxic Spikes,58.3%,,,,,,,,
-Forretress,187,move,2,Stealth Rock,58.3%,,,,,,,,
-Forretress,187,move,3,Body Press,41.7%,,,,,,,,
-Forretress,187,move,4,Protect,33.3%,,,,,,,,
-Forretress,187,move,5,Sand Tomb,33.3%,,,,,,,,
-Forretress,187,move,6,Iron Defense,33.3%,,,,,,,,
-Forretress,187,move,7,Counter,29.2%,,,,,,,,
-Forretress,187,move,8,Earthquake,20.8%,,,,,,,,
-Forretress,187,move,9,Spikes,16.7%,,,,,,,,
-Forretress,187,move,10,Rapid Spin,16.7%,,,,,,,,
-Forretress,187,held_item,1,Leftovers,33.3%,,,,,,,,
-Forretress,187,held_item,2,Rocky Helmet,29.2%,,,,,,,,
-Forretress,187,held_item,3,Red Card,16.7%,,,,,,,,
-Forretress,187,held_item,4,Expert Belt,12.5%,,,,,,,,
-Forretress,187,held_item,5,Choice Band,8.3%,,,,,,,,
-Forretress,187,teammate,1,Heatran,,,,,,,,,
-Forretress,187,teammate,2,Mimikyu,,,,,,,,,
-Forretress,187,teammate,3,Primarina,,,,,,,,,
-Forretress,187,teammate,4,Pelipper,,,,,,,,,
-Forretress,187,teammate,5,Grimmsnarl,,,,,,,,,
-Forretress,187,teammate,6,Meowscarada,,,,,,,,,
-Forretress,187,teammate,7,Dragonite,,,,,,,,,
-Forretress,187,teammate,8,Salamence,,,,,,,,,
-Forretress,187,teammate,9,Rillaboom,,,,,,,,,
-Forretress,187,teammate,10,Cinderace,,,,,,,,,
-Forretress,187,stat_alignment,1,Impish,33.3%,Defense,Sp. Atk,,,,,,
-Forretress,187,stat_alignment,2,Careful,29.2%,Sp. Def,Sp. Atk,,,,,,
-Forretress,187,stat_alignment,3,Adamant,20.8%,Attack,Sp. Atk,,,,,,
-Forretress,187,stat_alignment,4,Relaxed,16.7%,Defense,Speed,,,,,,
-Forretress,187,stat_points,1,,33.3%,,,31,0,32,0,0,3
-Forretress,187,stat_points,2,,16.7%,,,32,0,2,0,32,0
-Forretress,187,stat_points,3,,16.7%,,,32,0,32,1,1,0
-Forretress,187,stat_points,4,,12.5%,,,24,0,10,0,32,0
-Forretress,187,stat_points,5,,12.5%,,,32,32,2,0,0,0
-Forretress,187,stat_points,6,,8.3%,,,0,32,32,0,0,0
-Forretress,187,ability,1,Sturdy,100.0%,,,,,,,,
+Forretress,158,move,1,Body Press,57.4%,,,,,,,,
+Forretress,158,move,2,Explosion,41.5%,,,,,,,,
+Forretress,158,move,3,Earthquake,40.4%,,,,,,,,
+Forretress,158,move,4,Stealth Rock,38.3%,,,,,,,,
+Forretress,158,move,5,Ice Spinner,35.1%,,,,,,,,
+Forretress,158,move,6,Volt Switch,27.7%,,,,,,,,
+Forretress,158,move,7,Toxic Spikes,26.6%,,,,,,,,
+Forretress,158,move,8,Protect,20.2%,,,,,,,,
+Forretress,158,move,9,Pain Split,20.2%,,,,,,,,
+Forretress,158,move,10,Sand Tomb,20.2%,,,,,,,,
+Forretress,158,held_item,1,Choice Band,39.4%,,,,,,,,
+Forretress,158,held_item,2,Leftovers,31.9%,,,,,,,,
+Forretress,158,held_item,3,Rocky Helmet,19.1%,,,,,,,,
+Forretress,158,held_item,4,Red Card,4.3%,,,,,,,,
+Forretress,158,held_item,5,Expert Belt,3.2%,,,,,,,,
+Forretress,158,held_item,6,Quick Claw,2.1%,,,,,,,,
+Forretress,158,teammate,1,Bellibolt,,,,,,,,,
+Forretress,158,teammate,2,Vanilluxe,,,,,,,,,
+Forretress,158,teammate,3,Scovillain,,,,,,,,,
+Forretress,158,teammate,4,Samurott,,,,,,,,,
+Forretress,158,teammate,5,Toucannon,,,,,,,,,
+Forretress,158,teammate,6,Primarina,,,,,,,,,
+Forretress,158,teammate,7,Pelipper,,,,,,,,,
+Forretress,158,teammate,8,Heatran,,,,,,,,,
+Forretress,158,teammate,9,Grimmsnarl,,,,,,,,,
+Forretress,158,teammate,10,Meowscarada,,,,,,,,,
+Forretress,158,stat_alignment,1,Adamant,44.7%,Attack,Sp. Atk,,,,,,
+Forretress,158,stat_alignment,2,Impish,25.5%,Defense,Sp. Atk,,,,,,
+Forretress,158,stat_alignment,3,Relaxed,11.7%,Defense,Speed,,,,,,
+Forretress,158,stat_alignment,4,Calm,10.6%,Sp. Def,Attack,,,,,,
+Forretress,158,stat_alignment,5,Careful,7.4%,Sp. Def,Sp. Atk,,,,,,
+Forretress,158,stat_points,1,,37.2%,,,0,32,32,0,0,0
+Forretress,158,stat_points,2,,20.2%,,,31,0,32,0,0,3
+Forretress,158,stat_points,3,,14.9%,,,32,0,2,0,32,0
+Forretress,158,stat_points,4,,6.4%,,,31,0,32,0,3,0
+Forretress,158,stat_points,5,,5.3%,,,32,0,32,0,2,0
+Forretress,158,stat_points,6,,4.3%,,,2,32,0,0,0,32
+Forretress,158,stat_points,7,,4.3%,,,32,0,32,1,1,0
+Forretress,158,stat_points,8,,3.2%,,,24,0,10,0,32,0
+Forretress,158,stat_points,9,,3.2%,,,32,32,2,0,0,0
+Forretress,158,stat_points,10,,1.1%,,,31,0,20,0,15,0
+Forretress,158,ability,1,Sturdy,100.0%,,,,,,,,

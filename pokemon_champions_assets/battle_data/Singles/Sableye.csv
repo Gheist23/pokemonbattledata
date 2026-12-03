@@ -1,45 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sableye,99,move,1,Foul Play,89.1%,,,,,,,,
-Sableye,99,move,2,Encore,87.7%,,,,,,,,
-Sableye,99,move,3,Reflect,38.9%,,,,,,,,
-Sableye,99,move,4,Disable,38.9%,,,,,,,,
-Sableye,99,move,5,Light Screen,37.5%,,,,,,,,
-Sableye,99,move,6,Protect,36.9%,,,,,,,,
-Sableye,99,move,7,Recover,20.8%,,,,,,,,
-Sableye,99,move,8,Will-O-Wisp,19.1%,,,,,,,,
-Sableye,99,move,9,Metal Burst,6.8%,,,,,,,,
-Sableye,99,move,10,Night Shade,5.8%,,,,,,,,
-Sableye,99,held_item,1,Leftovers,39.2%,,,,,,,,
-Sableye,99,held_item,2,Light Clay,37.9%,,,,,,,,
-Sableye,99,held_item,3,Sablenite,14.7%,,,,,,,,
-Sableye,99,held_item,4,Sitrus Berry,4.4%,,,,,,,,
-Sableye,99,held_item,5,Focus Sash,2.4%,,,,,,,,
-Sableye,99,held_item,6,Damp Rock,1.4%,,,,,,,,
-Sableye,99,teammate,1,Blaziken,,,,,,,,,
-Sableye,99,teammate,2,Gyarados,,,,,,,,,
-Sableye,99,teammate,3,Archaludon,,,,,,,,,
-Sableye,99,teammate,4,Lucario,,,,,,,,,
-Sableye,99,teammate,5,Gholdengo,,,,,,,,,
-Sableye,99,teammate,6,Terrakion,,,,,,,,,
-Sableye,99,teammate,7,Primarina,,,,,,,,,
-Sableye,99,teammate,8,Floette-Eternal,,,,,,,,,
-Sableye,99,teammate,9,Latios,,,,,,,,,
-Sableye,99,teammate,10,Latias,,,,,,,,,
-Sableye,99,stat_alignment,1,Bold,65.2%,Defense,Attack,,,,,,
-Sableye,99,stat_alignment,2,Impish,20.5%,Defense,Sp. Atk,,,,,,
-Sableye,99,stat_alignment,3,Sassy,5.8%,Sp. Def,Speed,,,,,,
-Sableye,99,stat_alignment,4,Careful,5.5%,Sp. Def,Sp. Atk,,,,,,
-Sableye,99,stat_alignment,5,Brave,2.4%,Attack,Speed,,,,,,
-Sableye,99,stat_alignment,6,Calm,0.7%,Sp. Def,Attack,,,,,,
-Sableye,99,stat_points,1,,70.0%,,,32,0,32,0,2,0
-Sableye,99,stat_points,2,,8.9%,,,32,0,19,0,15,0
-Sableye,99,stat_points,3,,6.5%,,,32,0,2,0,32,0
-Sableye,99,stat_points,4,,3.1%,,,32,0,18,0,16,0
-Sableye,99,stat_points,5,,2.4%,,,32,32,0,0,0,0
-Sableye,99,stat_points,6,,2.0%,,,32,0,31,0,3,0
-Sableye,99,stat_points,7,,1.7%,,,32,0,9,0,25,0
-Sableye,99,stat_points,8,,1.4%,,,30,0,25,0,11,0
-Sableye,99,stat_points,9,,1.4%,,,32,0,25,0,9,0
-Sableye,99,stat_points,10,,1.0%,,,32,0,32,0,0,2
-Sableye,99,ability,1,Prankster,99.7%,,,,,,,,
-Sableye,99,ability,2,Keen Eye,0.3%,,,,,,,,
+Sableye,95,move,1,Foul Play,74.0%,,,,,,,,
+Sableye,95,move,2,Encore,73.3%,,,,,,,,
+Sableye,95,move,3,Will-O-Wisp,40.9%,,,,,,,,
+Sableye,95,move,4,Recover,39.4%,,,,,,,,
+Sableye,95,move,5,Disable,30.4%,,,,,,,,
+Sableye,95,move,6,Light Screen,29.7%,,,,,,,,
+Sableye,95,move,7,Protect,29.1%,,,,,,,,
+Sableye,95,move,8,Reflect,28.9%,,,,,,,,
+Sableye,95,move,9,Calm Mind,12.8%,,,,,,,,
+Sableye,95,move,10,Hex,11.5%,,,,,,,,
+Sableye,95,held_item,1,Leftovers,31.8%,,,,,,,,
+Sableye,95,held_item,2,Sablenite,31.8%,,,,,,,,
+Sableye,95,held_item,3,Light Clay,29.4%,,,,,,,,
+Sableye,95,held_item,4,Sitrus Berry,2.4%,,,,,,,,
+Sableye,95,held_item,5,Damp Rock,1.7%,,,,,,,,
+Sableye,95,held_item,6,Focus Sash,1.2%,,,,,,,,
+Sableye,95,held_item,7,Rocky Helmet,1.0%,,,,,,,,
+Sableye,95,held_item,8,Black Glasses,0.8%,,,,,,,,
+Sableye,95,teammate,1,Blaziken,,,,,,,,,
+Sableye,95,teammate,2,Gyarados,,,,,,,,,
+Sableye,95,teammate,3,Primarina,,,,,,,,,
+Sableye,95,teammate,4,Lucario,,,,,,,,,
+Sableye,95,teammate,5,Archaludon,,,,,,,,,
+Sableye,95,teammate,6,Latios,,,,,,,,,
+Sableye,95,teammate,7,Dondozo,,,,,,,,,
+Sableye,95,teammate,8,Gholdengo,,,,,,,,,
+Sableye,95,teammate,9,Gliscor,,,,,,,,,
+Sableye,95,teammate,10,Golisopod,,,,,,,,,
+Sableye,95,stat_alignment,1,Bold,55.6%,Defense,Attack,,,,,,
+Sableye,95,stat_alignment,2,Impish,30.1%,Defense,Sp. Atk,,,,,,
+Sableye,95,stat_alignment,3,Careful,6.9%,Sp. Def,Sp. Atk,,,,,,
+Sableye,95,stat_alignment,4,Sassy,4.6%,Sp. Def,Speed,,,,,,
+Sableye,95,stat_alignment,5,Brave,1.2%,Attack,Speed,,,,,,
+Sableye,95,stat_alignment,6,Calm,1.0%,Sp. Def,Attack,,,,,,
+Sableye,95,stat_alignment,7,Modest,0.7%,Sp. Atk,Attack,,,,,,
+Sableye,95,stat_points,1,,57.3%,,,32,0,32,0,2,0
+Sableye,95,stat_points,2,,6.1%,,,32,0,19,0,15,0
+Sableye,95,stat_points,3,,5.7%,,,32,0,18,0,16,0
+Sableye,95,stat_points,4,,4.6%,,,32,0,25,0,9,0
+Sableye,95,stat_points,5,,4.2%,,,32,0,2,0,32,0
+Sableye,95,stat_points,6,,2.9%,,,32,5,10,0,19,0
+Sableye,95,stat_points,7,,2.4%,,,32,0,21,0,13,0
+Sableye,95,stat_points,8,,2.2%,,,32,0,32,0,1,0
+Sableye,95,stat_points,9,,1.9%,,,32,0,7,0,27,0
+Sableye,95,stat_points,10,,1.5%,,,32,0,9,0,25,0
+Sableye,95,ability,1,Prankster,98.3%,,,,,,,,
+Sableye,95,ability,2,Keen Eye,1.7%,,,,,,,,

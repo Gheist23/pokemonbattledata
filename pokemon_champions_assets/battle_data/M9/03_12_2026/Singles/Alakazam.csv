@@ -1,25 +1,28 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Alakazam,185,move,1,Focus Blast,100.0%,,,,,,,,
-Alakazam,185,move,2,Expanding Force,100.0%,,,,,,,,
-Alakazam,185,move,3,Nasty Plot,79.2%,,,,,,,,
-Alakazam,185,move,4,Dazzling Gleam,58.3%,,,,,,,,
-Alakazam,185,move,5,Shadow Ball,41.7%,,,,,,,,
-Alakazam,185,move,6,Thunder Wave,20.8%,,,,,,,,
-Alakazam,185,held_item,1,Alakazite,62.5%,,,,,,,,
-Alakazam,185,held_item,2,Focus Sash,37.5%,,,,,,,,
-Alakazam,185,teammate,1,Indeedee,,,,,,,,,
-Alakazam,185,teammate,2,Ninetales-Alola,,,,,,,,,
-Alakazam,185,teammate,3,Emboar,,,,,,,,,
-Alakazam,185,teammate,4,Samurott-Hisui,,,,,,,,,
-Alakazam,185,teammate,5,Dondozo,,,,,,,,,
-Alakazam,185,teammate,6,Houndoom,,,,,,,,,
-Alakazam,185,teammate,7,Sharpedo,,,,,,,,,
-Alakazam,185,teammate,8,Scolipede,,,,,,,,,
-Alakazam,185,teammate,9,Grimmsnarl,,,,,,,,,
-Alakazam,185,teammate,10,Blastoise,,,,,,,,,
-Alakazam,185,stat_alignment,1,Timid,62.5%,Speed,Attack,,,,,,
-Alakazam,185,stat_alignment,2,Modest,37.5%,Sp. Atk,Attack,,,,,,
-Alakazam,185,stat_points,1,,58.3%,,,1,0,0,32,1,32
-Alakazam,185,stat_points,2,,20.8%,,,0,0,0,32,2,32
-Alakazam,185,stat_points,3,,20.8%,,,0,0,2,32,0,32
-Alakazam,185,ability,1,Magic Guard,100.0%,,,,,,,,
+Alakazam,180,move,1,Focus Blast,100.0%,,,,,,,,
+Alakazam,180,move,2,Expanding Force,100.0%,,,,,,,,
+Alakazam,180,move,3,Nasty Plot,88.1%,,,,,,,,
+Alakazam,180,move,4,Dazzling Gleam,57.6%,,,,,,,,
+Alakazam,180,move,5,Shadow Ball,42.4%,,,,,,,,
+Alakazam,180,move,6,Thunder Wave,8.5%,,,,,,,,
+Alakazam,180,move,7,Energy Ball,3.4%,,,,,,,,
+Alakazam,180,held_item,1,Alakazite,62.7%,,,,,,,,
+Alakazam,180,held_item,2,Focus Sash,37.3%,,,,,,,,
+Alakazam,180,teammate,1,Indeedee,,,,,,,,,
+Alakazam,180,teammate,2,Ninetales-Alola,,,,,,,,,
+Alakazam,180,teammate,3,Emboar,,,,,,,,,
+Alakazam,180,teammate,4,Samurott-Hisui,,,,,,,,,
+Alakazam,180,teammate,5,Dondozo,,,,,,,,,
+Alakazam,180,teammate,6,Salamence,,,,,,,,,
+Alakazam,180,teammate,7,Heatran,,,,,,,,,
+Alakazam,180,teammate,8,Lopunny,,,,,,,,,
+Alakazam,180,teammate,9,Rotom-Wash,,,,,,,,,
+Alakazam,180,teammate,10,Grimmsnarl,,,,,,,,,
+Alakazam,180,stat_alignment,1,Timid,81.4%,Speed,Attack,,,,,,
+Alakazam,180,stat_alignment,2,Modest,18.6%,Sp. Atk,Attack,,,,,,
+Alakazam,180,stat_points,1,,57.6%,,,1,0,0,32,1,32
+Alakazam,180,stat_points,2,,16.9%,,,1,0,1,32,0,32
+Alakazam,180,stat_points,3,,8.5%,,,0,0,0,32,2,32
+Alakazam,180,stat_points,4,,8.5%,,,0,0,2,32,0,32
+Alakazam,180,stat_points,5,,8.5%,,,2,0,0,32,0,32
+Alakazam,180,ability,1,Magic Guard,100.0%,,,,,,,,

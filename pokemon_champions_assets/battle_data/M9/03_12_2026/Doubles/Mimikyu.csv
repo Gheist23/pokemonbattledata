@@ -1,38 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mimikyu,144,move,1,Play Rough,100.0%,,,,,,,,
-Mimikyu,144,move,2,Shadow Sneak,72.4%,,,,,,,,
-Mimikyu,144,move,3,Trick Room,65.5%,,,,,,,,
-Mimikyu,144,move,4,Shadow Claw,55.2%,,,,,,,,
-Mimikyu,144,move,5,Protect,27.6%,,,,,,,,
-Mimikyu,144,move,6,Psych Up,20.7%,,,,,,,,
-Mimikyu,144,move,7,Taunt,20.7%,,,,,,,,
-Mimikyu,144,move,8,Swords Dance,17.2%,,,,,,,,
-Mimikyu,144,move,9,Phantom Force,6.9%,,,,,,,,
-Mimikyu,144,move,10,Sunny Day,3.4%,,,,,,,,
-Mimikyu,144,held_item,1,Life Orb,72.4%,,,,,,,,
-Mimikyu,144,held_item,2,Rocky Helmet,20.7%,,,,,,,,
-Mimikyu,144,held_item,3,Mental Herb,6.9%,,,,,,,,
-Mimikyu,144,teammate,1,Heatran,,,,,,,,,
-Mimikyu,144,teammate,2,Whimsicott,,,,,,,,,
-Mimikyu,144,teammate,3,Regidrago,,,,,,,,,
-Mimikyu,144,teammate,4,Rillaboom,,,,,,,,,
-Mimikyu,144,teammate,5,Raichu,,,,,,,,,
-Mimikyu,144,teammate,6,Meowscarada,,,,,,,,,
-Mimikyu,144,teammate,7,Glimmora,,,,,,,,,
-Mimikyu,144,teammate,8,Dondozo,,,,,,,,,
-Mimikyu,144,teammate,9,Tatsugiri,,,,,,,,,
-Mimikyu,144,teammate,10,Gholdengo,,,,,,,,,
-Mimikyu,144,stat_alignment,1,Adamant,62.1%,Attack,Sp. Atk,,,,,,
-Mimikyu,144,stat_alignment,2,Brave,34.5%,Attack,Speed,,,,,,
-Mimikyu,144,stat_alignment,3,Careful,3.4%,Sp. Def,Sp. Atk,,,,,,
-Mimikyu,144,stat_points,1,,27.6%,,,2,32,0,0,0,32
-Mimikyu,144,stat_points,2,,24.1%,,,29,32,5,0,0,0
-Mimikyu,144,stat_points,3,,17.2%,,,27,32,0,0,0,7
-Mimikyu,144,stat_points,4,,3.4%,,,1,32,0,0,0,32
-Mimikyu,144,stat_points,5,,3.4%,,,9,32,22,0,3,0
-Mimikyu,144,stat_points,6,,3.4%,,,30,31,5,0,0,0
-Mimikyu,144,stat_points,7,,3.4%,,,31,0,10,0,25,0
-Mimikyu,144,stat_points,8,,3.4%,,,32,30,2,0,2,0
-Mimikyu,144,stat_points,9,,3.4%,,,32,30,4,0,0,0
-Mimikyu,144,stat_points,10,,3.4%,,,32,32,0,0,0,0
-Mimikyu,144,ability,1,Disguise,100.0%,,,,,,,,
+Mimikyu,127,move,1,Play Rough,97.3%,,,,,,,,
+Mimikyu,127,move,2,Trick Room,68.5%,,,,,,,,
+Mimikyu,127,move,3,Shadow Sneak,65.8%,,,,,,,,
+Mimikyu,127,move,4,Shadow Claw,31.5%,,,,,,,,
+Mimikyu,127,move,5,Protect,27.4%,,,,,,,,
+Mimikyu,127,move,6,Taunt,21.9%,,,,,,,,
+Mimikyu,127,move,7,Will-O-Wisp,20.5%,,,,,,,,
+Mimikyu,127,move,8,Swords Dance,17.8%,,,,,,,,
+Mimikyu,127,move,9,Phantom Force,13.7%,,,,,,,,
+Mimikyu,127,move,10,Curse,9.6%,,,,,,,,
+Mimikyu,127,held_item,1,Life Orb,47.9%,,,,,,,,
+Mimikyu,127,held_item,2,Rocky Helmet,19.2%,,,,,,,,
+Mimikyu,127,held_item,3,Wide Lens,15.1%,,,,,,,,
+Mimikyu,127,held_item,4,Mental Herb,6.8%,,,,,,,,
+Mimikyu,127,held_item,5,White Herb,4.1%,,,,,,,,
+Mimikyu,127,held_item,6,Bright Powder,2.7%,,,,,,,,
+Mimikyu,127,held_item,7,Weakness Policy,2.7%,,,,,,,,
+Mimikyu,127,held_item,8,Grassy Seed,1.4%,,,,,,,,
+Mimikyu,127,teammate,1,Heatran,,,,,,,,,
+Mimikyu,127,teammate,2,Rillaboom,,,,,,,,,
+Mimikyu,127,teammate,3,Raichu,,,,,,,,,
+Mimikyu,127,teammate,4,Whimsicott,,,,,,,,,
+Mimikyu,127,teammate,5,Regidrago,,,,,,,,,
+Mimikyu,127,teammate,6,Gholdengo,,,,,,,,,
+Mimikyu,127,teammate,7,Ninetales-Alola,,,,,,,,,
+Mimikyu,127,teammate,8,Dondozo,,,,,,,,,
+Mimikyu,127,teammate,9,Tatsugiri,,,,,,,,,
+Mimikyu,127,teammate,10,Incineroar,,,,,,,,,
+Mimikyu,127,stat_alignment,1,Adamant,63.0%,Attack,Sp. Atk,,,,,,
+Mimikyu,127,stat_alignment,2,Brave,28.8%,Attack,Speed,,,,,,
+Mimikyu,127,stat_alignment,3,Jolly,2.7%,Speed,Sp. Atk,,,,,,
+Mimikyu,127,stat_alignment,4,Careful,2.7%,Sp. Def,Sp. Atk,,,,,,
+Mimikyu,127,stat_alignment,5,Relaxed,2.7%,Defense,Speed,,,,,,
+Mimikyu,127,stat_points,1,,17.8%,,,27,32,0,0,0,7
+Mimikyu,127,stat_points,2,,16.4%,,,32,32,2,0,0,0
+Mimikyu,127,stat_points,3,,15.1%,,,2,32,0,0,0,32
+Mimikyu,127,stat_points,4,,13.7%,,,32,32,0,0,0,2
+Mimikyu,127,stat_points,5,,9.6%,,,29,32,5,0,0,0
+Mimikyu,127,stat_points,6,,6.8%,,,32,30,4,0,0,0
+Mimikyu,127,stat_points,7,,2.7%,,,0,32,2,0,0,32
+Mimikyu,127,stat_points,8,,2.7%,,,29,0,30,0,7,0
+Mimikyu,127,stat_points,9,,2.7%,,,31,21,0,0,0,14
+Mimikyu,127,stat_points,10,,1.4%,,,1,32,0,0,0,32
+Mimikyu,127,ability,1,Disguise,100.0%,,,,,,,,

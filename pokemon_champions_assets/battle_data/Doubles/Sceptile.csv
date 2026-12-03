@@ -1,31 +1,34 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sceptile,124,move,1,Dragon Pulse,100.0%,,,,,,,,
-Sceptile,124,move,2,Earth Power,89.4%,,,,,,,,
-Sceptile,124,move,3,Leaf Storm,44.7%,,,,,,,,
-Sceptile,124,move,4,Protect,42.6%,,,,,,,,
-Sceptile,124,move,5,Detect,38.3%,,,,,,,,
-Sceptile,124,move,6,Shed Tail,29.8%,,,,,,,,
-Sceptile,124,move,7,Grass Knot,27.7%,,,,,,,,
-Sceptile,124,move,8,Energy Ball,21.3%,,,,,,,,
-Sceptile,124,move,9,Giga Drain,6.4%,,,,,,,,
-Sceptile,124,held_item,1,Sceptilite,100.0%,,,,,,,,
-Sceptile,124,teammate,1,Regieleki,,,,,,,,,
-Sceptile,124,teammate,2,Dondozo,,,,,,,,,
-Sceptile,124,teammate,3,Farigiraf,,,,,,,,,
-Sceptile,124,teammate,4,Charizard,,,,,,,,,
-Sceptile,124,teammate,5,Gallade,,,,,,,,,
-Sceptile,124,teammate,6,Greninja,,,,,,,,,
-Sceptile,124,teammate,7,Heatran,,,,,,,,,
-Sceptile,124,teammate,8,Sneasler,,,,,,,,,
-Sceptile,124,teammate,9,Tyranitar,,,,,,,,,
-Sceptile,124,teammate,10,Rotom-Heat,,,,,,,,,
-Sceptile,124,stat_alignment,1,Timid,59.6%,Speed,Attack,,,,,,
-Sceptile,124,stat_alignment,2,Modest,40.4%,Sp. Atk,Attack,,,,,,
-Sceptile,124,stat_points,1,,51.1%,,,2,0,0,32,0,32
-Sceptile,124,stat_points,2,,19.1%,,,15,0,21,0,0,30
-Sceptile,124,stat_points,3,,12.8%,,,1,0,1,32,0,32
-Sceptile,124,stat_points,4,,6.4%,,,3,0,0,32,0,31
-Sceptile,124,stat_points,5,,6.4%,,,7,0,0,32,0,27
-Sceptile,124,stat_points,6,,4.3%,,,14,0,4,16,0,32
-Sceptile,124,ability,1,Overgrow,89.4%,,,,,,,,
-Sceptile,124,ability,2,Unburden,10.6%,,,,,,,,
+Sceptile,120,move,1,Dragon Pulse,98.8%,,,,,,,,
+Sceptile,120,move,2,Earth Power,88.8%,,,,,,,,
+Sceptile,120,move,3,Protect,56.3%,,,,,,,,
+Sceptile,120,move,4,Grass Knot,42.5%,,,,,,,,
+Sceptile,120,move,5,Leaf Storm,37.5%,,,,,,,,
+Sceptile,120,move,6,Detect,32.5%,,,,,,,,
+Sceptile,120,move,7,Shed Tail,21.3%,,,,,,,,
+Sceptile,120,move,8,Energy Ball,16.3%,,,,,,,,
+Sceptile,120,move,9,Giga Drain,3.8%,,,,,,,,
+Sceptile,120,move,10,Sunny Day,1.3%,,,,,,,,
+Sceptile,120,held_item,1,Sceptilite,100.0%,,,,,,,,
+Sceptile,120,teammate,1,Regieleki,,,,,,,,,
+Sceptile,120,teammate,2,Farigiraf,,,,,,,,,
+Sceptile,120,teammate,3,Charizard,,,,,,,,,
+Sceptile,120,teammate,4,Gallade,,,,,,,,,
+Sceptile,120,teammate,5,Greninja,,,,,,,,,
+Sceptile,120,teammate,6,Dondozo,,,,,,,,,
+Sceptile,120,teammate,7,Rotom-Heat,,,,,,,,,
+Sceptile,120,teammate,8,Heatran,,,,,,,,,
+Sceptile,120,teammate,9,Tyranitar,,,,,,,,,
+Sceptile,120,teammate,10,Excadrill,,,,,,,,,
+Sceptile,120,stat_alignment,1,Modest,52.5%,Sp. Atk,Attack,,,,,,
+Sceptile,120,stat_alignment,2,Timid,47.5%,Speed,Attack,,,,,,
+Sceptile,120,stat_points,1,,65.0%,,,2,0,0,32,0,32
+Sceptile,120,stat_points,2,,11.3%,,,1,0,1,32,0,32
+Sceptile,120,stat_points,3,,11.3%,,,15,0,21,0,0,30
+Sceptile,120,stat_points,4,,3.8%,,,3,0,0,32,0,31
+Sceptile,120,stat_points,5,,3.8%,,,7,0,0,32,0,27
+Sceptile,120,stat_points,6,,2.5%,,,14,0,4,16,0,32
+Sceptile,120,stat_points,7,,1.3%,,,0,0,0,32,2,32
+Sceptile,120,stat_points,8,,1.3%,,,0,0,2,32,0,32
+Sceptile,120,ability,1,Overgrow,88.8%,,,,,,,,
+Sceptile,120,ability,2,Unburden,11.3%,,,,,,,,

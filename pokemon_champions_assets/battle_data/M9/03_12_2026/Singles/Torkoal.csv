@@ -1,41 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Torkoal,140,move,1,Stealth Rock,76.5%,,,,,,,,
-Torkoal,140,move,2,Overheat,49.4%,,,,,,,,
-Torkoal,140,move,3,Yawn,45.9%,,,,,,,,
-Torkoal,140,move,4,Solar Beam,41.2%,,,,,,,,
-Torkoal,140,move,5,Self-Destruct,35.3%,,,,,,,,
-Torkoal,140,move,6,Flamethrower,17.6%,,,,,,,,
-Torkoal,140,move,7,Rock Tomb,16.5%,,,,,,,,
-Torkoal,140,move,8,Scorching Sands,15.3%,,,,,,,,
-Torkoal,140,move,9,Fissure,15.3%,,,,,,,,
-Torkoal,140,move,10,Weather Ball,12.9%,,,,,,,,
-Torkoal,140,held_item,1,Heat Rock,61.2%,,,,,,,,
-Torkoal,140,held_item,2,Rocky Helmet,15.3%,,,,,,,,
-Torkoal,140,held_item,3,Choice Specs,11.8%,,,,,,,,
-Torkoal,140,held_item,4,Leftovers,10.6%,,,,,,,,
-Torkoal,140,held_item,5,Weakness Policy,1.2%,,,,,,,,
-Torkoal,140,teammate,1,Heatran,,,,,,,,,
-Torkoal,140,teammate,2,Greninja-Bond,,,,,,,,,
-Torkoal,140,teammate,3,Golisopod,,,,,,,,,
-Torkoal,140,teammate,4,Regieleki,,,,,,,,,
-Torkoal,140,teammate,5,Mimikyu,,,,,,,,,
-Torkoal,140,teammate,6,Rillaboom,,,,,,,,,
-Torkoal,140,teammate,7,Latios,,,,,,,,,
-Torkoal,140,teammate,8,Staraptor,,,,,,,,,
-Torkoal,140,teammate,9,Salamence,,,,,,,,,
-Torkoal,140,teammate,10,Venusaur,,,,,,,,,
-Torkoal,140,stat_alignment,1,Sassy,42.4%,Sp. Def,Speed,,,,,,
-Torkoal,140,stat_alignment,2,Bold,42.4%,Defense,Attack,,,,,,
-Torkoal,140,stat_alignment,3,Quiet,12.9%,Sp. Atk,Speed,,,,,,
-Torkoal,140,stat_alignment,4,Calm,2.4%,Sp. Def,Attack,,,,,,
-Torkoal,140,stat_points,1,,48.2%,,,32,0,2,0,32,0
-Torkoal,140,stat_points,2,,27.1%,,,32,0,32,0,2,0
-Torkoal,140,stat_points,3,,7.1%,,,32,0,2,32,0,0
-Torkoal,140,stat_points,4,,7.1%,,,32,0,4,0,30,0
-Torkoal,140,stat_points,5,,4.7%,,,32,0,0,32,2,0
-Torkoal,140,stat_points,6,,2.4%,,,26,0,0,8,32,0
-Torkoal,140,stat_points,7,,1.2%,,,32,0,0,0,32,0
-Torkoal,140,stat_points,8,,1.2%,,,32,0,0,0,32,2
-Torkoal,140,stat_points,9,,1.2%,,,32,0,0,32,1,0
-Torkoal,140,ability,1,Drought,89.4%,,,,,,,,
-Torkoal,140,ability,2,Shell Armor,10.6%,,,,,,,,
+Torkoal,137,move,1,Stealth Rock,72.4%,,,,,,,,
+Torkoal,137,move,2,Overheat,55.8%,,,,,,,,
+Torkoal,137,move,3,Yawn,47.2%,,,,,,,,
+Torkoal,137,move,4,Solar Beam,36.2%,,,,,,,,
+Torkoal,137,move,5,Self-Destruct,25.2%,,,,,,,,
+Torkoal,137,move,6,Rock Tomb,20.2%,,,,,,,,
+Torkoal,137,move,7,Body Press,17.8%,,,,,,,,
+Torkoal,137,move,8,Flamethrower,14.7%,,,,,,,,
+Torkoal,137,move,9,Weather Ball,14.1%,,,,,,,,
+Torkoal,137,move,10,Eruption,13.5%,,,,,,,,
+Torkoal,137,held_item,1,Heat Rock,56.4%,,,,,,,,
+Torkoal,137,held_item,2,Choice Specs,13.5%,,,,,,,,
+Torkoal,137,held_item,3,Leftovers,12.9%,,,,,,,,
+Torkoal,137,held_item,4,Rocky Helmet,8.6%,,,,,,,,
+Torkoal,137,held_item,5,Lum Berry,3.7%,,,,,,,,
+Torkoal,137,held_item,6,Sitrus Berry,1.8%,,,,,,,,
+Torkoal,137,held_item,7,Air Balloon,1.8%,,,,,,,,
+Torkoal,137,held_item,8,Weakness Policy,0.6%,,,,,,,,
+Torkoal,137,held_item,9,Assault Vest,0.6%,,,,,,,,
+Torkoal,137,teammate,1,Regieleki,,,,,,,,,
+Torkoal,137,teammate,2,Greninja-Bond,,,,,,,,,
+Torkoal,137,teammate,3,Archaludon,,,,,,,,,
+Torkoal,137,teammate,4,Golisopod,,,,,,,,,
+Torkoal,137,teammate,5,Heatran,,,,,,,,,
+Torkoal,137,teammate,6,Mimikyu,,,,,,,,,
+Torkoal,137,teammate,7,Lucario,,,,,,,,,
+Torkoal,137,teammate,8,Gliscor,,,,,,,,,
+Torkoal,137,teammate,9,Dragonite,,,,,,,,,
+Torkoal,137,teammate,10,Staraptor,,,,,,,,,
+Torkoal,137,stat_alignment,1,Bold,35.0%,Defense,Attack,,,,,,
+Torkoal,137,stat_alignment,2,Sassy,33.1%,Sp. Def,Speed,,,,,,
+Torkoal,137,stat_alignment,3,Quiet,15.3%,Sp. Atk,Speed,,,,,,
+Torkoal,137,stat_alignment,4,Relaxed,9.2%,Defense,Speed,,,,,,
+Torkoal,137,stat_alignment,5,Calm,7.4%,Sp. Def,Attack,,,,,,
+Torkoal,137,stat_points,1,,34.4%,,,32,0,2,0,32,0
+Torkoal,137,stat_points,2,,33.1%,,,32,0,32,0,2,0
+Torkoal,137,stat_points,3,,11.0%,,,32,0,2,32,0,0
+Torkoal,137,stat_points,4,,7.4%,,,32,0,4,0,30,0
+Torkoal,137,stat_points,5,,3.7%,,,22,0,0,26,13,5
+Torkoal,137,stat_points,6,,3.1%,,,32,0,0,32,2,0
+Torkoal,137,stat_points,7,,1.8%,,,32,0,0,2,32,0
+Torkoal,137,stat_points,8,,1.8%,,,32,0,32,2,0,0
+Torkoal,137,stat_points,9,,1.2%,,,26,0,0,8,32,0
+Torkoal,137,stat_points,10,,0.6%,,,2,0,32,32,0,0
+Torkoal,137,ability,1,Drought,87.1%,,,,,,,,
+Torkoal,137,ability,2,Shell Armor,12.9%,,,,,,,,

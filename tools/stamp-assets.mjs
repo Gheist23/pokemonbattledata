@@ -25,7 +25,7 @@
 import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import { assetTokens, stampAssetRefs, VERSIONED_ASSETS } from "./asset-version.mjs";
+import { assetTokens, graphVersion, stampAssetRefs, stampModuleRefs, VERSIONED_ASSETS } from "./asset-version.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -65,6 +65,11 @@ export function pageFiles(dir = root, depth = 1, out = []) {
  */
 export function stampAssets({ check = false, templateOnly = false } = {}) {
   const tokens = assetTokens(root);
+  // The whole /builder/*.js graph shares one version, carried in the PATH rather
+  // than a query so that every relative import, the dynamic import and the Worker
+  // URL inherit it. Only the four app pages name a module, so this is a no-op on
+  // the other 2,884.
+  const version = graphVersion(root);
   const changed = [];
   const stale = [];
   // `templateOnly` is the same two-phase shape `syncRegulationFooters` uses, and
@@ -76,16 +81,18 @@ export function stampAssets({ check = false, templateOnly = false } = {}) {
   const files = templateOnly ? [join(root, "index.html")] : pageFiles();
   for (const file of files) {
     const before = readFileSync(file, "utf8");
-    const { html, found } = stampAssetRefs(before, tokens);
+    const assets = stampAssetRefs(before, tokens);
+    const modules = stampModuleRefs(assets.html, version);
+    const html = modules.html;
     if (html === before) continue;
     const name = relative(root, file).replace(/\\/g, "/");
-    stale.push({ page: name, refs: [...new Set(found)] });
+    stale.push({ page: name, refs: [...new Set([...assets.found, ...modules.found])] });
     if (!check) {
       writeFileSync(file, html);
       changed.push(name);
     }
   }
-  return { tokens, changed, stale };
+  return { tokens, version, changed, stale };
 }
 
 // Only when run directly, so importing this from the generator or a test does
@@ -93,8 +100,9 @@ export function stampAssets({ check = false, templateOnly = false } = {}) {
 if (process.argv[1] && statSync(process.argv[1]).isFile()
     && relative(root, process.argv[1]).replace(/\\/g, "/") === "tools/stamp-assets.mjs") {
   const check = process.argv.includes("--check");
-  const { tokens, changed, stale } = stampAssets({ check });
+  const { tokens, version, changed, stale } = stampAssets({ check });
   for (const asset of VERSIONED_ASSETS) console.log(`  ${asset}?v=${tokens.get(asset)}`);
+  console.log(`  /builder/v/${version}/  (the whole module graph, 70 modules)`);
   if (check) {
     if (!stale.length) {
       console.log(`stamp-assets: every page carries the current token`);

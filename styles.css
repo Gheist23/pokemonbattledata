@@ -9847,3 +9847,33 @@ a.answer-card:focus-visible {
   --bd-stat-spe: #c98500;
   --bd-stat-ink: #ffffff;
 }
+
+/* v53 profile Forms table: Ability descriptions and a rounded stats box
+
+   Every Ability in a Forms row is now the same .move-info-button the Battle
+   data Abilities use, so pressing one opens its description card instead of
+   switching the profile to that form (the button stops its own click). It
+   keeps the cell's own weight and colour so the row reads as it did; it only
+   lights up on hover, like the form name beside it.
+
+   The stats box gets its dark fill from the v32 theme block, which never gave
+   it a radius or padding, so it was a square slab flush against the numbers.
+   7px is the radius of the section, the table frame and the type chips around
+   it. */
+.forms-table .form-ability-list .move-info-button {
+  display: inline;
+  font: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
+
+.forms-table .form-ability-list .move-info-button:hover,
+.forms-table .form-ability-list .move-info-button:focus-visible,
+.forms-table .form-ability-list .move-info-button.active {
+  color: var(--brand);
+}
+
+.forms-table .form-stat-line {
+  padding: 0.32rem 0.55rem !important;
+  border-radius: 7px !important;
+}

@@ -1,43 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Metagross,29,move,1,Psychic Fangs,95.4%,,,,,,,,
-Metagross,29,move,2,Protect,73.6%,,,,,,,,
-Metagross,29,move,3,Iron Head,65.2%,,,,,,,,
-Metagross,29,move,4,Stomping Tantrum,59.0%,,,,,,,,
-Metagross,29,move,5,Steel Roller,26.5%,,,,,,,,
-Metagross,29,move,6,Bullet Punch,16.5%,,,,,,,,
-Metagross,29,move,7,Ice Punch,13.0%,,,,,,,,
-Metagross,29,move,8,Body Press,12.4%,,,,,,,,
-Metagross,29,move,9,Explosion,10.2%,,,,,,,,
-Metagross,29,move,10,Hammer Arm,7.7%,,,,,,,,
-Metagross,29,held_item,1,Metagrossite,88.0%,,,,,,,,
-Metagross,29,held_item,2,Choice Band,9.3%,,,,,,,,
-Metagross,29,held_item,3,Choice Scarf,1.0%,,,,,,,,
-Metagross,29,held_item,4,Assault Vest,0.8%,,,,,,,,
-Metagross,29,held_item,5,Life Orb,0.6%,,,,,,,,
-Metagross,29,held_item,6,Sitrus Berry,0.3%,,,,,,,,
-Metagross,29,teammate,1,Regidrago,,,,,,,,,
-Metagross,29,teammate,2,Whimsicott,,,,,,,,,
-Metagross,29,teammate,3,Sneasler,,,,,,,,,
-Metagross,29,teammate,4,Rillaboom,,,,,,,,,
-Metagross,29,teammate,5,Indeedee-F,,,,,,,,,
-Metagross,29,teammate,6,Farigiraf,,,,,,,,,
-Metagross,29,teammate,7,Dondozo,,,,,,,,,
-Metagross,29,teammate,8,Tatsugiri,,,,,,,,,
-Metagross,29,teammate,9,Charizard,,,,,,,,,
-Metagross,29,teammate,10,Incineroar,,,,,,,,,
-Metagross,29,stat_alignment,1,Adamant,49.7%,Attack,Sp. Atk,,,,,,
-Metagross,29,stat_alignment,2,Jolly,49.1%,Speed,Sp. Atk,,,,,,
-Metagross,29,stat_alignment,3,Impish,0.6%,Defense,Sp. Atk,,,,,,
-Metagross,29,stat_alignment,4,Naughty,0.3%,Attack,Sp. Def,,,,,,
-Metagross,29,stat_alignment,5,Brave,0.3%,Attack,Speed,,,,,,
-Metagross,29,stat_points,1,,29.7%,,,2,32,0,0,0,32
-Metagross,29,stat_points,2,,7.5%,,,14,20,0,0,0,32
-Metagross,29,stat_points,3,,6.0%,,,32,25,0,0,1,8
-Metagross,29,stat_points,4,,5.8%,,,32,32,0,0,1,1
-Metagross,29,stat_points,5,,4.1%,,,0,32,0,0,2,32
-Metagross,29,stat_points,6,,3.9%,,,20,25,0,0,0,21
-Metagross,29,stat_points,7,,2.5%,,,2,21,11,0,0,32
-Metagross,29,stat_points,8,,2.3%,,,0,32,2,0,0,32
-Metagross,29,stat_points,9,,2.1%,,,31,25,1,0,1,8
-Metagross,29,stat_points,10,,1.9%,,,16,25,0,0,0,25
-Metagross,29,ability,1,Clear Body,100.0%,,,,,,,,
+Metagross,28,move,1,Psychic Fangs,93.5%,,,,,,,,
+Metagross,28,move,2,Protect,74.6%,,,,,,,,
+Metagross,28,move,3,Iron Head,59.2%,,,,,,,,
+Metagross,28,move,4,Stomping Tantrum,57.5%,,,,,,,,
+Metagross,28,move,5,Steel Roller,30.1%,,,,,,,,
+Metagross,28,move,6,Bullet Punch,18.5%,,,,,,,,
+Metagross,28,move,7,Ice Punch,15.2%,,,,,,,,
+Metagross,28,move,8,Body Press,11.9%,,,,,,,,
+Metagross,28,move,9,Explosion,9.7%,,,,,,,,
+Metagross,28,move,10,Hammer Arm,6.1%,,,,,,,,
+Metagross,28,held_item,1,Metagrossite,88.5%,,,,,,,,
+Metagross,28,held_item,2,Choice Band,8.9%,,,,,,,,
+Metagross,28,held_item,3,Assault Vest,1.1%,,,,,,,,
+Metagross,28,held_item,4,Choice Scarf,0.8%,,,,,,,,
+Metagross,28,held_item,5,Life Orb,0.4%,,,,,,,,
+Metagross,28,held_item,6,Sitrus Berry,0.2%,,,,,,,,
+Metagross,28,held_item,7,Focus Sash,0.1%,,,,,,,,
+Metagross,28,teammate,1,Regidrago,,,,,,,,,
+Metagross,28,teammate,2,Whimsicott,,,,,,,,,
+Metagross,28,teammate,3,Sneasler,,,,,,,,,
+Metagross,28,teammate,4,Rillaboom,,,,,,,,,
+Metagross,28,teammate,5,Indeedee-F,,,,,,,,,
+Metagross,28,teammate,6,Charizard,,,,,,,,,
+Metagross,28,teammate,7,Dondozo,,,,,,,,,
+Metagross,28,teammate,8,Tatsugiri,,,,,,,,,
+Metagross,28,teammate,9,Farigiraf,,,,,,,,,
+Metagross,28,teammate,10,Incineroar,,,,,,,,,
+Metagross,28,stat_alignment,1,Adamant,52.2%,Attack,Sp. Atk,,,,,,
+Metagross,28,stat_alignment,2,Jolly,46.7%,Speed,Sp. Atk,,,,,,
+Metagross,28,stat_alignment,3,Impish,0.6%,Defense,Sp. Atk,,,,,,
+Metagross,28,stat_alignment,4,Naughty,0.2%,Attack,Sp. Def,,,,,,
+Metagross,28,stat_alignment,5,Brave,0.2%,Attack,Speed,,,,,,
+Metagross,28,stat_alignment,6,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
+Metagross,28,stat_points,1,,30.3%,,,2,32,0,0,0,32
+Metagross,28,stat_points,2,,7.4%,,,14,20,0,0,0,32
+Metagross,28,stat_points,3,,4.6%,,,32,32,0,0,1,1
+Metagross,28,stat_points,4,,4.3%,,,32,25,0,0,1,8
+Metagross,28,stat_points,5,,3.2%,,,20,25,0,0,0,21
+Metagross,28,stat_points,6,,3.0%,,,0,32,2,0,0,32
+Metagross,28,stat_points,7,,2.9%,,,0,32,0,0,2,32
+Metagross,28,stat_points,8,,2.2%,,,16,25,0,0,0,25
+Metagross,28,stat_points,9,,1.9%,,,8,32,0,0,0,26
+Metagross,28,stat_points,10,,1.9%,,,31,25,1,0,1,8
+Metagross,28,ability,1,Clear Body,100.0%,,,,,,,,

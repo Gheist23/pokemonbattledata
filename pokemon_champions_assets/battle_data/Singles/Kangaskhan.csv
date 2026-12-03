@@ -1,39 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kangaskhan,93,move,1,Earthquake,88.7%,,,,,,,,
-Kangaskhan,93,move,2,Ice Punch,72.1%,,,,,,,,
-Kangaskhan,93,move,3,Sucker Punch,65.0%,,,,,,,,
-Kangaskhan,93,move,4,Body Slam,52.2%,,,,,,,,
-Kangaskhan,93,move,5,Fire Punch,46.6%,,,,,,,,
-Kangaskhan,93,move,6,Fake Out,29.4%,,,,,,,,
-Kangaskhan,93,move,7,Double-Edge,21.4%,,,,,,,,
-Kangaskhan,93,move,8,Thunder Punch,11.6%,,,,,,,,
-Kangaskhan,93,move,9,Circle Throw,5.0%,,,,,,,,
-Kangaskhan,93,move,10,Rock Slide,4.5%,,,,,,,,
-Kangaskhan,93,held_item,1,Kangaskhanite,97.9%,,,,,,,,
-Kangaskhan,93,held_item,2,Assault Vest,2.1%,,,,,,,,
-Kangaskhan,93,teammate,1,Basculegion,,,,,,,,,
-Kangaskhan,93,teammate,2,Charizard,,,,,,,,,
-Kangaskhan,93,teammate,3,Garchomp,,,,,,,,,
-Kangaskhan,93,teammate,4,Latios,,,,,,,,,
-Kangaskhan,93,teammate,5,Gliscor,,,,,,,,,
-Kangaskhan,93,teammate,6,Vanilluxe,,,,,,,,,
-Kangaskhan,93,teammate,7,Heatran,,,,,,,,,
-Kangaskhan,93,teammate,8,Corviknight,,,,,,,,,
-Kangaskhan,93,teammate,9,Hatterene,,,,,,,,,
-Kangaskhan,93,teammate,10,Mimikyu,,,,,,,,,
-Kangaskhan,93,stat_alignment,1,Adamant,71.5%,Attack,Sp. Atk,,,,,,
-Kangaskhan,93,stat_alignment,2,Jolly,25.8%,Speed,Sp. Atk,,,,,,
-Kangaskhan,93,stat_alignment,3,Impish,2.4%,Defense,Sp. Atk,,,,,,
-Kangaskhan,93,stat_alignment,4,Naughty,0.3%,Attack,Sp. Def,,,,,,
-Kangaskhan,93,stat_points,1,,18.4%,,,1,32,1,0,0,32
-Kangaskhan,93,stat_points,2,,8.6%,,,2,32,0,0,0,32
-Kangaskhan,93,stat_points,3,,8.6%,,,18,30,0,0,1,17
-Kangaskhan,93,stat_points,4,,6.2%,,,0,32,32,0,2,0
-Kangaskhan,93,stat_points,5,,5.9%,,,27,32,1,0,6,0
-Kangaskhan,93,stat_points,6,,5.3%,,,27,32,4,0,3,0
-Kangaskhan,93,stat_points,7,,3.9%,,,0,32,2,0,0,32
-Kangaskhan,93,stat_points,8,,3.6%,,,9,32,0,0,3,22
-Kangaskhan,93,stat_points,9,,3.6%,,,31,28,0,0,1,6
-Kangaskhan,93,stat_points,10,,3.3%,,,31,32,0,0,0,3
-Kangaskhan,93,ability,1,Scrappy,84.3%,,,,,,,,
-Kangaskhan,93,ability,2,Inner Focus,15.7%,,,,,,,,
+Kangaskhan,96,move,1,Earthquake,86.5%,,,,,,,,
+Kangaskhan,96,move,2,Ice Punch,73.9%,,,,,,,,
+Kangaskhan,96,move,3,Sucker Punch,63.2%,,,,,,,,
+Kangaskhan,96,move,4,Fire Punch,49.6%,,,,,,,,
+Kangaskhan,96,move,5,Body Slam,49.3%,,,,,,,,
+Kangaskhan,96,move,6,Fake Out,27.9%,,,,,,,,
+Kangaskhan,96,move,7,Double-Edge,21.8%,,,,,,,,
+Kangaskhan,96,move,8,Thunder Punch,10.0%,,,,,,,,
+Kangaskhan,96,move,9,Circle Throw,4.6%,,,,,,,,
+Kangaskhan,96,move,10,Rock Slide,4.0%,,,,,,,,
+Kangaskhan,96,held_item,1,Kangaskhanite,98.8%,,,,,,,,
+Kangaskhan,96,held_item,2,Assault Vest,1.2%,,,,,,,,
+Kangaskhan,96,teammate,1,Basculegion,,,,,,,,,
+Kangaskhan,96,teammate,2,Garchomp,,,,,,,,,
+Kangaskhan,96,teammate,3,Charizard,,,,,,,,,
+Kangaskhan,96,teammate,4,Latios,,,,,,,,,
+Kangaskhan,96,teammate,5,Gliscor,,,,,,,,,
+Kangaskhan,96,teammate,6,Heatran,,,,,,,,,
+Kangaskhan,96,teammate,7,Mimikyu,,,,,,,,,
+Kangaskhan,96,teammate,8,Primarina,,,,,,,,,
+Kangaskhan,96,teammate,9,Vanilluxe,,,,,,,,,
+Kangaskhan,96,teammate,10,Hatterene,,,,,,,,,
+Kangaskhan,96,stat_alignment,1,Adamant,77.0%,Attack,Sp. Atk,,,,,,
+Kangaskhan,96,stat_alignment,2,Jolly,19.5%,Speed,Sp. Atk,,,,,,
+Kangaskhan,96,stat_alignment,3,Impish,1.8%,Defense,Sp. Atk,,,,,,
+Kangaskhan,96,stat_alignment,4,Quiet,0.7%,Sp. Atk,Speed,,,,,,
+Kangaskhan,96,stat_alignment,5,Gentle,0.5%,Sp. Def,Defense,,,,,,
+Kangaskhan,96,stat_alignment,6,Lonely,0.2%,Attack,Defense,,,,,,
+Kangaskhan,96,stat_alignment,7,Modest,0.2%,Sp. Atk,Attack,,,,,,
+Kangaskhan,96,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
+Kangaskhan,96,stat_points,1,,16.8%,,,1,32,1,0,0,32
+Kangaskhan,96,stat_points,2,,6.7%,,,2,32,0,0,0,32
+Kangaskhan,96,stat_points,3,,5.8%,,,27,32,1,0,6,0
+Kangaskhan,96,stat_points,4,,5.4%,,,18,30,0,0,1,17
+Kangaskhan,96,stat_points,5,,5.3%,,,27,32,4,0,3,0
+Kangaskhan,96,stat_points,6,,4.7%,,,0,32,32,0,2,0
+Kangaskhan,96,stat_points,7,,3.9%,,,25,32,0,0,0,9
+Kangaskhan,96,stat_points,8,,3.7%,,,1,32,0,0,1,32
+Kangaskhan,96,stat_points,9,,3.3%,,,9,32,0,0,3,22
+Kangaskhan,96,stat_points,10,,2.6%,,,32,32,0,0,1,1
+Kangaskhan,96,ability,1,Scrappy,83.7%,,,,,,,,
+Kangaskhan,96,ability,2,Inner Focus,16.3%,,,,,,,,

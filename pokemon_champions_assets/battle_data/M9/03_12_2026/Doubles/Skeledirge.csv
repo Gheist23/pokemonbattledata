@@ -1,33 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Skeledirge,167,move,1,Torch Song,100.0%,,,,,,,,
-Skeledirge,167,move,2,Shadow Ball,81.3%,,,,,,,,
-Skeledirge,167,move,3,Earth Power,81.3%,,,,,,,,
-Skeledirge,167,move,4,Alluring Voice,56.3%,,,,,,,,
-Skeledirge,167,move,5,Protect,25.0%,,,,,,,,
-Skeledirge,167,move,6,Will-O-Wisp,18.8%,,,,,,,,
-Skeledirge,167,move,7,Slack Off,18.8%,,,,,,,,
-Skeledirge,167,move,8,Heat Wave,12.5%,,,,,,,,
-Skeledirge,167,move,9,Yawn,6.3%,,,,,,,,
-Skeledirge,167,held_item,1,Assault Vest,56.3%,,,,,,,,
-Skeledirge,167,held_item,2,Sitrus Berry,25.0%,,,,,,,,
-Skeledirge,167,held_item,3,Kasib Berry,12.5%,,,,,,,,
-Skeledirge,167,held_item,4,Colbur Berry,6.3%,,,,,,,,
-Skeledirge,167,teammate,1,Regirock,,,,,,,,,
-Skeledirge,167,teammate,2,Latios,,,,,,,,,
-Skeledirge,167,teammate,3,Lopunny,,,,,,,,,
-Skeledirge,167,teammate,4,Sylveon,,,,,,,,,
-Skeledirge,167,teammate,5,Meowscarada,,,,,,,,,
-Skeledirge,167,teammate,6,Latias,,,,,,,,,
-Skeledirge,167,teammate,7,Garchomp,,,,,,,,,
-Skeledirge,167,teammate,8,Porygon-Z,,,,,,,,,
-Skeledirge,167,teammate,9,Golisopod,,,,,,,,,
-Skeledirge,167,teammate,10,Dondozo,,,,,,,,,
-Skeledirge,167,stat_alignment,1,Modest,68.8%,Sp. Atk,Attack,,,,,,
-Skeledirge,167,stat_alignment,2,Bold,25.0%,Defense,Attack,,,,,,
-Skeledirge,167,stat_alignment,3,Quiet,6.3%,Sp. Atk,Speed,,,,,,
-Skeledirge,167,stat_points,1,,56.3%,,,32,0,2,5,27,0
-Skeledirge,167,stat_points,2,,18.8%,,,32,0,32,0,0,2
-Skeledirge,167,stat_points,3,,12.5%,,,32,0,0,9,25,0
-Skeledirge,167,stat_points,4,,6.3%,,,31,0,20,0,15,0
-Skeledirge,167,stat_points,5,,6.3%,,,32,0,0,20,14,0
-Skeledirge,167,ability,1,Unaware,100.0%,,,,,,,,
+Skeledirge,185,move,1,Torch Song,100.0%,,,,,,,,
+Skeledirge,185,move,2,Shadow Ball,83.3%,,,,,,,,
+Skeledirge,185,move,3,Earth Power,77.8%,,,,,,,,
+Skeledirge,185,move,4,Alluring Voice,50.0%,,,,,,,,
+Skeledirge,185,move,5,Protect,27.8%,,,,,,,,
+Skeledirge,185,move,6,Heat Wave,16.7%,,,,,,,,
+Skeledirge,185,move,7,Will-O-Wisp,16.7%,,,,,,,,
+Skeledirge,185,move,8,Slack Off,16.7%,,,,,,,,
+Skeledirge,185,move,9,Yawn,5.6%,,,,,,,,
+Skeledirge,185,move,10,Scorching Sands,5.6%,,,,,,,,
+Skeledirge,185,held_item,1,Assault Vest,55.6%,,,,,,,,
+Skeledirge,185,held_item,2,Sitrus Berry,22.2%,,,,,,,,
+Skeledirge,185,held_item,3,Kasib Berry,16.7%,,,,,,,,
+Skeledirge,185,held_item,4,Colbur Berry,5.6%,,,,,,,,
+Skeledirge,185,teammate,1,Regirock,,,,,,,,,
+Skeledirge,185,teammate,2,Latios,,,,,,,,,
+Skeledirge,185,teammate,3,Lopunny,,,,,,,,,
+Skeledirge,185,teammate,4,Sylveon,,,,,,,,,
+Skeledirge,185,teammate,5,Meowscarada,,,,,,,,,
+Skeledirge,185,teammate,6,Latias,,,,,,,,,
+Skeledirge,185,teammate,7,Garchomp,,,,,,,,,
+Skeledirge,185,teammate,8,Porygon-Z,,,,,,,,,
+Skeledirge,185,teammate,9,Golisopod,,,,,,,,,
+Skeledirge,185,teammate,10,Dondozo,,,,,,,,,
+Skeledirge,185,stat_alignment,1,Modest,66.7%,Sp. Atk,Attack,,,,,,
+Skeledirge,185,stat_alignment,2,Bold,22.2%,Defense,Attack,,,,,,
+Skeledirge,185,stat_alignment,3,Quiet,11.1%,Sp. Atk,Speed,,,,,,
+Skeledirge,185,stat_points,1,,50.0%,,,32,0,2,5,27,0
+Skeledirge,185,stat_points,2,,16.7%,,,32,0,32,0,0,2
+Skeledirge,185,stat_points,3,,11.1%,,,32,0,0,9,25,0
+Skeledirge,185,stat_points,4,,5.6%,,,12,0,10,20,24,0
+Skeledirge,185,stat_points,5,,5.6%,,,30,0,2,7,27,0
+Skeledirge,185,stat_points,6,,5.6%,,,31,0,20,0,15,0
+Skeledirge,185,stat_points,7,,5.6%,,,32,0,0,20,14,0
+Skeledirge,185,ability,1,Unaware,100.0%,,,,,,,,

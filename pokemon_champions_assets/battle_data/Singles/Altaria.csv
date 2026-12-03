@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Altaria,122,move,1,Roost,94.9%,,,,,,,,
-Altaria,122,move,2,Hyper Voice,72.6%,,,,,,,,
-Altaria,122,move,3,Earthquake,53.0%,,,,,,,,
-Altaria,122,move,4,Cotton Guard,35.9%,,,,,,,,
-Altaria,122,move,5,Flamethrower,35.0%,,,,,,,,
-Altaria,122,move,6,Fire Blast,30.8%,,,,,,,,
-Altaria,122,move,7,Dragon Dance,22.2%,,,,,,,,
-Altaria,122,move,8,Double-Edge,18.8%,,,,,,,,
-Altaria,122,move,9,Defog,15.4%,,,,,,,,
-Altaria,122,move,10,Agility,10.3%,,,,,,,,
-Altaria,122,held_item,1,Altarianite,99.1%,,,,,,,,
-Altaria,122,held_item,2,Sitrus Berry,0.9%,,,,,,,,
-Altaria,122,teammate,1,Heatran,,,,,,,,,
-Altaria,122,teammate,2,Rillaboom,,,,,,,,,
-Altaria,122,teammate,3,Golisopod,,,,,,,,,
-Altaria,122,teammate,4,Regieleki,,,,,,,,,
-Altaria,122,teammate,5,Primarina,,,,,,,,,
-Altaria,122,teammate,6,Greninja,,,,,,,,,
-Altaria,122,teammate,7,Volcarona,,,,,,,,,
-Altaria,122,teammate,8,Furfrou,,,,,,,,,
-Altaria,122,teammate,9,Mimikyu,,,,,,,,,
-Altaria,122,teammate,10,Runerigus,,,,,,,,,
-Altaria,122,stat_alignment,1,Modest,47.0%,Sp. Atk,Attack,,,,,,
-Altaria,122,stat_alignment,2,Bold,23.9%,Defense,Attack,,,,,,
-Altaria,122,stat_alignment,3,Adamant,13.7%,Attack,Sp. Atk,,,,,,
-Altaria,122,stat_alignment,4,Calm,6.8%,Sp. Def,Attack,,,,,,
-Altaria,122,stat_alignment,5,Serious,5.1%,,,,,,,,
-Altaria,122,stat_alignment,6,Careful,3.4%,Sp. Def,Sp. Atk,,,,,,
-Altaria,122,stat_points,1,,15.4%,,,25,0,30,10,0,1
-Altaria,122,stat_points,2,,12.0%,,,32,0,0,32,2,0
-Altaria,122,stat_points,3,,10.3%,,,31,0,0,20,3,12
-Altaria,122,stat_points,4,,10.3%,,,32,32,0,0,0,2
-Altaria,122,stat_points,5,,9.4%,,,31,0,0,30,1,4
-Altaria,122,stat_points,6,,7.7%,,,31,0,32,0,3,0
-Altaria,122,stat_points,7,,6.0%,,,32,0,20,2,12,0
-Altaria,122,stat_points,8,,5.1%,,,1,27,0,26,0,12
-Altaria,122,stat_points,9,,4.3%,,,32,0,13,0,21,0
-Altaria,122,stat_points,10,,3.4%,,,27,0,10,0,22,7
-Altaria,122,ability,1,Cloud Nine,66.7%,,,,,,,,
-Altaria,122,ability,2,Natural Cure,33.3%,,,,,,,,
+Altaria,131,move,1,Roost,87.6%,,,,,,,,
+Altaria,131,move,2,Hyper Voice,64.2%,,,,,,,,
+Altaria,131,move,3,Earthquake,57.0%,,,,,,,,
+Altaria,131,move,4,Flamethrower,43.5%,,,,,,,,
+Altaria,131,move,5,Cotton Guard,32.1%,,,,,,,,
+Altaria,131,move,6,Dragon Dance,30.6%,,,,,,,,
+Altaria,131,move,7,Double-Edge,28.5%,,,,,,,,
+Altaria,131,move,8,Fire Blast,25.9%,,,,,,,,
+Altaria,131,move,9,Defog,9.3%,,,,,,,,
+Altaria,131,move,10,Agility,6.2%,,,,,,,,
+Altaria,131,held_item,1,Altarianite,99.5%,,,,,,,,
+Altaria,131,held_item,2,Sitrus Berry,0.5%,,,,,,,,
+Altaria,131,teammate,1,Heatran,,,,,,,,,
+Altaria,131,teammate,2,Golisopod,,,,,,,,,
+Altaria,131,teammate,3,Rillaboom,,,,,,,,,
+Altaria,131,teammate,4,Regieleki,,,,,,,,,
+Altaria,131,teammate,5,Garchomp,,,,,,,,,
+Altaria,131,teammate,6,Mimikyu,,,,,,,,,
+Altaria,131,teammate,7,Primarina,,,,,,,,,
+Altaria,131,teammate,8,Rotom-Wash,,,,,,,,,
+Altaria,131,teammate,9,Greninja,,,,,,,,,
+Altaria,131,teammate,10,Metagross,,,,,,,,,
+Altaria,131,stat_alignment,1,Modest,39.9%,Sp. Atk,Attack,,,,,,
+Altaria,131,stat_alignment,2,Bold,22.3%,Defense,Attack,,,,,,
+Altaria,131,stat_alignment,3,Adamant,17.6%,Attack,Sp. Atk,,,,,,
+Altaria,131,stat_alignment,4,Serious,6.2%,,,,,,,,
+Altaria,131,stat_alignment,5,Calm,5.2%,Sp. Def,Attack,,,,,,
+Altaria,131,stat_alignment,6,Lax,4.7%,Defense,Sp. Def,,,,,,
+Altaria,131,stat_alignment,7,Careful,2.6%,Sp. Def,Sp. Atk,,,,,,
+Altaria,131,stat_alignment,8,Timid,1.6%,Speed,Attack,,,,,,
+Altaria,131,stat_points,1,,15.5%,,,32,32,0,0,0,2
+Altaria,131,stat_points,2,,11.4%,,,31,0,32,0,3,0
+Altaria,131,stat_points,3,,9.3%,,,25,0,30,10,0,1
+Altaria,131,stat_points,4,,7.3%,,,32,0,0,32,2,0
+Altaria,131,stat_points,5,,6.2%,,,1,27,0,26,0,12
+Altaria,131,stat_points,6,,6.2%,,,31,0,0,20,3,12
+Altaria,131,stat_points,7,,5.7%,,,31,0,0,30,1,4
+Altaria,131,stat_points,8,,4.7%,,,9,28,0,0,0,29
+Altaria,131,stat_points,9,,4.7%,,,32,0,0,27,3,4
+Altaria,131,stat_points,10,,4.7%,,,32,0,2,32,0,0
+Altaria,131,ability,1,Cloud Nine,63.2%,,,,,,,,
+Altaria,131,ability,2,Natural Cure,36.8%,,,,,,,,

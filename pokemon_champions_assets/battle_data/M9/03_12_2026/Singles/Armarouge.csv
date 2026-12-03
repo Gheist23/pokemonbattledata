@@ -1,43 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Armarouge,117,move,1,Armor Cannon,85.4%,,,,,,,,
-Armarouge,117,move,2,Expanding Force,66.2%,,,,,,,,
-Armarouge,117,move,3,Destiny Bond,51.7%,,,,,,,,
-Armarouge,117,move,4,Endure,46.4%,,,,,,,,
-Armarouge,117,move,5,Aura Sphere,30.5%,,,,,,,,
-Armarouge,117,move,6,Dragon Pulse,19.9%,,,,,,,,
-Armarouge,117,move,7,Energy Ball,18.5%,,,,,,,,
-Armarouge,117,move,8,Psychic,15.2%,,,,,,,,
-Armarouge,117,move,9,Psyshock,14.6%,,,,,,,,
-Armarouge,117,move,10,Calm Mind,10.6%,,,,,,,,
-Armarouge,117,held_item,1,Focus Sash,49.0%,,,,,,,,
-Armarouge,117,held_item,2,Weakness Policy,25.2%,,,,,,,,
-Armarouge,117,held_item,3,Assault Vest,11.9%,,,,,,,,
-Armarouge,117,held_item,4,Shuca Berry,11.3%,,,,,,,,
-Armarouge,117,held_item,5,Choice Specs,2.6%,,,,,,,,
-Armarouge,117,teammate,1,Indeedee,,,,,,,,,
-Armarouge,117,teammate,2,Sneasler,,,,,,,,,
-Armarouge,117,teammate,3,Blastoise,,,,,,,,,
-Armarouge,117,teammate,4,Primarina,,,,,,,,,
-Armarouge,117,teammate,5,Archaludon,,,,,,,,,
-Armarouge,117,teammate,6,Dragonite,,,,,,,,,
-Armarouge,117,teammate,7,Latios,,,,,,,,,
-Armarouge,117,teammate,8,Meganium,,,,,,,,,
-Armarouge,117,teammate,9,Salamence,,,,,,,,,
-Armarouge,117,teammate,10,Dragapult,,,,,,,,,
-Armarouge,117,stat_alignment,1,Modest,91.4%,Sp. Atk,Attack,,,,,,
-Armarouge,117,stat_alignment,2,Bold,3.3%,Defense,Attack,,,,,,
-Armarouge,117,stat_alignment,3,Timid,2.6%,Speed,Attack,,,,,,
-Armarouge,117,stat_alignment,4,Quiet,2.0%,Sp. Atk,Speed,,,,,,
-Armarouge,117,stat_alignment,5,Calm,0.7%,Sp. Def,Attack,,,,,,
-Armarouge,117,stat_points,1,,25.2%,,,1,0,0,32,1,32
-Armarouge,117,stat_points,2,,20.5%,,,2,0,0,32,0,32
-Armarouge,117,stat_points,3,,15.9%,,,1,0,1,32,0,32
-Armarouge,117,stat_points,4,,9.3%,,,0,0,0,32,0,32
-Armarouge,117,stat_points,5,,8.6%,,,32,0,2,32,0,0
-Armarouge,117,stat_points,6,,3.3%,,,0,0,1,32,1,32
-Armarouge,117,stat_points,7,,3.3%,,,31,0,10,8,0,17
-Armarouge,117,stat_points,8,,2.6%,,,31,0,0,32,0,3
-Armarouge,117,stat_points,9,,2.6%,,,32,0,0,32,0,2
-Armarouge,117,stat_points,10,,2.0%,,,0,0,0,25,9,32
-Armarouge,117,ability,1,Weak Armor,92.1%,,,,,,,,
-Armarouge,117,ability,2,Flash Fire,7.9%,,,,,,,,
+Armarouge,121,move,1,Armor Cannon,89.2%,,,,,,,,
+Armarouge,121,move,2,Expanding Force,65.8%,,,,,,,,
+Armarouge,121,move,3,Destiny Bond,50.4%,,,,,,,,
+Armarouge,121,move,4,Endure,46.7%,,,,,,,,
+Armarouge,121,move,5,Aura Sphere,30.8%,,,,,,,,
+Armarouge,121,move,6,Psyshock,16.3%,,,,,,,,
+Armarouge,121,move,7,Energy Ball,15.4%,,,,,,,,
+Armarouge,121,move,8,Dragon Pulse,14.6%,,,,,,,,
+Armarouge,121,move,9,Psychic,13.8%,,,,,,,,
+Armarouge,121,move,10,Focus Blast,9.2%,,,,,,,,
+Armarouge,121,held_item,1,Focus Sash,55.4%,,,,,,,,
+Armarouge,121,held_item,2,Weakness Policy,25.0%,,,,,,,,
+Armarouge,121,held_item,3,Assault Vest,7.5%,,,,,,,,
+Armarouge,121,held_item,4,Shuca Berry,7.1%,,,,,,,,
+Armarouge,121,held_item,5,Colbur Berry,2.1%,,,,,,,,
+Armarouge,121,held_item,6,Choice Specs,2.1%,,,,,,,,
+Armarouge,121,held_item,7,Grassy Seed,0.8%,,,,,,,,
+Armarouge,121,teammate,1,Indeedee,,,,,,,,,
+Armarouge,121,teammate,2,Sneasler,,,,,,,,,
+Armarouge,121,teammate,3,Blastoise,,,,,,,,,
+Armarouge,121,teammate,4,Archaludon,,,,,,,,,
+Armarouge,121,teammate,5,Primarina,,,,,,,,,
+Armarouge,121,teammate,6,Meganium,,,,,,,,,
+Armarouge,121,teammate,7,Latios,,,,,,,,,
+Armarouge,121,teammate,8,Rillaboom,,,,,,,,,
+Armarouge,121,teammate,9,Dragonite,,,,,,,,,
+Armarouge,121,teammate,10,Salamence,,,,,,,,,
+Armarouge,121,stat_alignment,1,Modest,82.9%,Sp. Atk,Attack,,,,,,
+Armarouge,121,stat_alignment,2,Timid,7.1%,Speed,Attack,,,,,,
+Armarouge,121,stat_alignment,3,Bold,3.8%,Defense,Attack,,,,,,
+Armarouge,121,stat_alignment,4,Quiet,2.9%,Sp. Atk,Speed,,,,,,
+Armarouge,121,stat_alignment,5,Relaxed,2.1%,Defense,Speed,,,,,,
+Armarouge,121,stat_alignment,6,Calm,1.3%,Sp. Def,Attack,,,,,,
+Armarouge,121,stat_points,1,,30.4%,,,1,0,0,32,1,32
+Armarouge,121,stat_points,2,,22.1%,,,2,0,0,32,0,32
+Armarouge,121,stat_points,3,,13.3%,,,1,0,1,32,0,32
+Armarouge,121,stat_points,4,,5.8%,,,0,0,0,32,0,32
+Armarouge,121,stat_points,5,,5.4%,,,32,0,2,32,0,0
+Armarouge,121,stat_points,6,,3.8%,,,31,0,10,8,0,17
+Armarouge,121,stat_points,7,,2.9%,,,0,0,1,32,1,32
+Armarouge,121,stat_points,8,,2.9%,,,31,0,10,25,0,0
+Armarouge,121,stat_points,9,,2.1%,,,17,0,0,32,0,17
+Armarouge,121,stat_points,10,,2.1%,,,32,0,0,32,0,0
+Armarouge,121,ability,1,Weak Armor,90.0%,,,,,,,,
+Armarouge,121,ability,2,Flash Fire,10.0%,,,,,,,,

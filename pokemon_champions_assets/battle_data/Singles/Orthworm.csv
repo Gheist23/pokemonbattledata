@@ -1,32 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Orthworm,133,move,1,Shed Tail,100.0%,,,,,,,,
-Orthworm,133,move,2,Body Press,79.6%,,,,,,,,
-Orthworm,133,move,3,Stealth Rock,61.2%,,,,,,,,
-Orthworm,133,move,4,Heavy Slam,53.1%,,,,,,,,
-Orthworm,133,move,5,Metal Burst,49.0%,,,,,,,,
-Orthworm,133,move,6,Iron Head,33.7%,,,,,,,,
-Orthworm,133,move,7,Iron Defense,18.4%,,,,,,,,
-Orthworm,133,move,8,Rock Tomb,5.1%,,,,,,,,
-Orthworm,133,held_item,1,Sitrus Berry,100.0%,,,,,,,,
-Orthworm,133,teammate,1,Volcarona,,,,,,,,,
-Orthworm,133,teammate,2,Greninja,,,,,,,,,
-Orthworm,133,teammate,3,Furfrou,,,,,,,,,
-Orthworm,133,teammate,4,Runerigus,,,,,,,,,
-Orthworm,133,teammate,5,Zangoose,,,,,,,,,
-Orthworm,133,teammate,6,Raichu,,,,,,,,,
-Orthworm,133,teammate,7,Charizard,,,,,,,,,
-Orthworm,133,teammate,8,Altaria,,,,,,,,,
-Orthworm,133,teammate,9,Primarina,,,,,,,,,
-Orthworm,133,teammate,10,Gardevoir,,,,,,,,,
-Orthworm,133,stat_alignment,1,Impish,66.3%,Defense,Sp. Atk,,,,,,
-Orthworm,133,stat_alignment,2,Sassy,19.4%,Sp. Def,Speed,,,,,,
-Orthworm,133,stat_alignment,3,Relaxed,14.3%,Defense,Speed,,,,,,
-Orthworm,133,stat_points,1,,31.6%,,,30,4,32,0,0,0
-Orthworm,133,stat_points,2,,29.6%,,,32,0,32,0,2,0
-Orthworm,133,stat_points,3,,19.4%,,,31,0,3,0,32,0
-Orthworm,133,stat_points,4,,8.2%,,,31,0,12,0,23,0
-Orthworm,133,stat_points,5,,5.1%,,,23,0,25,0,18,0
-Orthworm,133,stat_points,6,,4.1%,,,32,0,5,0,29,0
-Orthworm,133,stat_points,7,,1.0%,,,31,0,5,0,30,0
-Orthworm,133,stat_points,8,,1.0%,,,32,2,32,0,0,0
-Orthworm,133,ability,1,Earth Eater,100.0%,,,,,,,,
+Orthworm,129,move,1,Shed Tail,90.5%,,,,,,,,
+Orthworm,129,move,2,Body Press,75.4%,,,,,,,,
+Orthworm,129,move,3,Stealth Rock,68.8%,,,,,,,,
+Orthworm,129,move,4,Metal Burst,50.3%,,,,,,,,
+Orthworm,129,move,5,Heavy Slam,32.7%,,,,,,,,
+Orthworm,129,move,6,Iron Head,30.7%,,,,,,,,
+Orthworm,129,move,7,Iron Defense,28.1%,,,,,,,,
+Orthworm,129,move,8,Rock Tomb,11.6%,,,,,,,,
+Orthworm,129,move,9,Rest,6.5%,,,,,,,,
+Orthworm,129,move,10,Spikes,2.5%,,,,,,,,
+Orthworm,129,held_item,1,Sitrus Berry,90.5%,,,,,,,,
+Orthworm,129,held_item,2,Rocky Helmet,6.5%,,,,,,,,
+Orthworm,129,held_item,3,Leftovers,2.5%,,,,,,,,
+Orthworm,129,held_item,4,Chople Berry,0.5%,,,,,,,,
+Orthworm,129,teammate,1,Raichu,,,,,,,,,
+Orthworm,129,teammate,2,Runerigus,,,,,,,,,
+Orthworm,129,teammate,3,Garchomp,,,,,,,,,
+Orthworm,129,teammate,4,Volcarona,,,,,,,,,
+Orthworm,129,teammate,5,Greninja,,,,,,,,,
+Orthworm,129,teammate,6,Furfrou,,,,,,,,,
+Orthworm,129,teammate,7,Zangoose,,,,,,,,,
+Orthworm,129,teammate,8,Gyarados,,,,,,,,,
+Orthworm,129,teammate,9,Charizard,,,,,,,,,
+Orthworm,129,teammate,10,Gengar,,,,,,,,,
+Orthworm,129,stat_alignment,1,Impish,47.7%,Defense,Sp. Atk,,,,,,
+Orthworm,129,stat_alignment,2,Relaxed,25.1%,Defense,Speed,,,,,,
+Orthworm,129,stat_alignment,3,Sassy,24.6%,Sp. Def,Speed,,,,,,
+Orthworm,129,stat_alignment,4,Careful,2.0%,Sp. Def,Sp. Atk,,,,,,
+Orthworm,129,stat_alignment,5,Adamant,0.5%,Attack,Sp. Atk,,,,,,
+Orthworm,129,stat_points,1,,30.2%,,,32,0,32,0,2,0
+Orthworm,129,stat_points,2,,25.6%,,,31,0,3,0,32,0
+Orthworm,129,stat_points,3,,19.6%,,,30,4,32,0,0,0
+Orthworm,129,stat_points,4,,5.0%,,,32,0,2,0,32,0
+Orthworm,129,stat_points,5,,4.5%,,,31,0,25,0,10,0
+Orthworm,129,stat_points,6,,4.0%,,,31,0,12,0,23,0
+Orthworm,129,stat_points,7,,3.0%,,,23,0,25,0,18,0
+Orthworm,129,stat_points,8,,2.0%,,,31,0,32,0,3,0
+Orthworm,129,stat_points,9,,2.0%,,,32,0,5,0,29,0
+Orthworm,129,stat_points,10,,2.0%,,,32,0,25,0,9,0
+Orthworm,129,ability,1,Earth Eater,100.0%,,,,,,,,

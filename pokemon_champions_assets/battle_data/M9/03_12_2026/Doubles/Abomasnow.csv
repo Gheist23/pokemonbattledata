@@ -1,26 +1,28 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Abomasnow,160,move,1,Earth Power,100.0%,,,,,,,,
-Abomasnow,160,move,2,Blizzard,100.0%,,,,,,,,
-Abomasnow,160,move,3,Protect,89.5%,,,,,,,,
-Abomasnow,160,move,4,Giga Drain,73.7%,,,,,,,,
-Abomasnow,160,move,5,Energy Ball,26.3%,,,,,,,,
-Abomasnow,160,move,6,Ice Shard,5.3%,,,,,,,,
-Abomasnow,160,move,7,Aurora Veil,5.3%,,,,,,,,
-Abomasnow,160,held_item,1,Abomasite,100.0%,,,,,,,,
-Abomasnow,160,teammate,1,Farigiraf,,,,,,,,,
-Abomasnow,160,teammate,2,Chandelure,,,,,,,,,
-Abomasnow,160,teammate,3,Regidrago,,,,,,,,,
-Abomasnow,160,teammate,4,Basculegion,,,,,,,,,
-Abomasnow,160,teammate,5,Sneasler,,,,,,,,,
-Abomasnow,160,teammate,6,Kingambit,,,,,,,,,
-Abomasnow,160,teammate,7,Indeedee-F,,,,,,,,,
-Abomasnow,160,teammate,8,Camerupt,,,,,,,,,
-Abomasnow,160,teammate,9,Torkoal,,,,,,,,,
-Abomasnow,160,teammate,10,Zangoose,,,,,,,,,
-Abomasnow,160,stat_alignment,1,Quiet,94.7%,Sp. Atk,Speed,,,,,,
-Abomasnow,160,stat_alignment,2,Modest,5.3%,Sp. Atk,Attack,,,,,,
-Abomasnow,160,stat_points,1,,47.4%,,,32,0,2,32,0,0
-Abomasnow,160,stat_points,2,,26.3%,,,32,0,0,32,2,0
-Abomasnow,160,stat_points,3,,21.1%,,,32,0,0,32,0,0
-Abomasnow,160,stat_points,4,,5.3%,,,25,0,0,32,9,0
-Abomasnow,160,ability,1,Snow Warning,100.0%,,,,,,,,
+Abomasnow,167,move,1,Earth Power,100.0%,,,,,,,,
+Abomasnow,167,move,2,Blizzard,100.0%,,,,,,,,
+Abomasnow,167,move,3,Protect,88.5%,,,,,,,,
+Abomasnow,167,move,4,Giga Drain,73.1%,,,,,,,,
+Abomasnow,167,move,5,Energy Ball,26.9%,,,,,,,,
+Abomasnow,167,move,6,Ice Shard,7.7%,,,,,,,,
+Abomasnow,167,move,7,Aurora Veil,3.8%,,,,,,,,
+Abomasnow,167,held_item,1,Abomasite,96.2%,,,,,,,,
+Abomasnow,167,held_item,2,Assault Vest,3.8%,,,,,,,,
+Abomasnow,167,teammate,1,Farigiraf,,,,,,,,,
+Abomasnow,167,teammate,2,Indeedee-F,,,,,,,,,
+Abomasnow,167,teammate,3,Regidrago,,,,,,,,,
+Abomasnow,167,teammate,4,Sneasler,,,,,,,,,
+Abomasnow,167,teammate,5,Chandelure,,,,,,,,,
+Abomasnow,167,teammate,6,Basculegion,,,,,,,,,
+Abomasnow,167,teammate,7,Kingambit,,,,,,,,,
+Abomasnow,167,teammate,8,Torkoal,,,,,,,,,
+Abomasnow,167,teammate,9,Camerupt,,,,,,,,,
+Abomasnow,167,teammate,10,Zangoose,,,,,,,,,
+Abomasnow,167,stat_alignment,1,Quiet,84.6%,Sp. Atk,Speed,,,,,,
+Abomasnow,167,stat_alignment,2,Modest,15.4%,Sp. Atk,Attack,,,,,,
+Abomasnow,167,stat_points,1,,46.2%,,,32,0,2,32,0,0
+Abomasnow,167,stat_points,2,,19.2%,,,32,0,0,32,2,0
+Abomasnow,167,stat_points,3,,15.4%,,,25,0,0,32,9,0
+Abomasnow,167,stat_points,4,,15.4%,,,32,0,0,32,0,0
+Abomasnow,167,stat_points,5,,3.8%,,,32,0,1,32,1,0
+Abomasnow,167,ability,1,Snow Warning,100.0%,,,,,,,,

@@ -248,6 +248,24 @@ ok("...after sorting, so each form sits under its own species",
 ok("...and a form whose species was filtered out is still shown, not dropped",
   /if \(!placed\.has\(key\)\) merged\.push\(\.\.\.rows\)/.test(applyBody));
 
+// 6. A FORM'S ABILITY IS THE FORM'S. The quick-facts on a card are usage numbers
+// taken from the species' battle data, which is right for Top move and Top item
+// and WRONG for the Ability: Mega Heatran read "Flash Fire", an Ability it cannot
+// have, because the data is filed under Heatran.
+const abilityFactBody = bodyOf(appSource, "function abilityFact(record, summary)");
+ok("a form row's Ability comes from the form, not from the species' usage",
+  /record\?\.formSearchRow/.test(abilityFactBody)
+  && /splitListValue\(record\.primary\?\.abilities\)/.test(abilityFactBody));
+ok("...and a species card still shows the Ability its games were played with",
+  /return rowLabel\(summary\.top\?\.ability\) \|\| "—";/.test(abilityFactBody));
+ok("...and the card actually calls it", /fact\("Ability", abilityFact\(record, summary\)\)/.test(appSource));
+// The data this rests on: the Mega's Ability really is a different one.
+const megaForm = heatranRecord.forms.find((form) => /mega/i.test(form.form_kind || ""));
+const baseForm = heatranRecord.forms.find((form) => /base/i.test(form.form_kind || ""));
+ok("Mega Heatran's own Ability is not one of Heatran's",
+  Boolean(megaForm.abilities) && !String(baseForm.abilities).split("|").includes(String(megaForm.abilities)),
+  `${baseForm.abilities} vs ${megaForm.abilities}`);
+
 const entriesBody = bodyOf(appSource, "function renderBattleEntries()");
 ok("5. a form row shows no rank of its own", /record\.formSearchRow/.test(entriesBody));
 ok("...and says what its usage is counted under", /Counted under \$\{record\.rankedUnder\}/.test(entriesBody));

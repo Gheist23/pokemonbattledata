@@ -1241,7 +1241,7 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
       facts.append(
         fact("Top move", rowLabel(summary.top?.move) || "—"),
         fact("Top item", rowLabel(summary.top?.held_item) || "—"),
-        fact("Ability", rowLabel(summary.top?.ability) || "—"),
+        fact("Ability", abilityFact(record, summary)),
         fact("Speed", record.primary?.speed ?? "—")
       );
       openButton.addEventListener("click", () => openDetail(record));
@@ -1261,6 +1261,24 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
       fragment.append(loadMore);
     }
     els.pokemonGrid.append(fragment);
+  }
+
+  /**
+   * The Ability a result card should show.
+   *
+   * For a species it is the one its games were played with -- a usage number,
+   * like the Top move and Top item beside it. For a FORM row that number is not
+   * merely uninteresting, it is false: the battle data is filed under the
+   * species, so a Mega inherits the species' most-used Ability and Mega Heatran
+   * came out reading "Flash Fire", which it cannot have. A form's Ability is a
+   * fact about the form, so the form's own is shown instead.
+   */
+  function abilityFact(record, summary) {
+    if (record?.formSearchRow) {
+      const own = splitListValue(record.primary?.abilities).filter(Boolean);
+      if (own.length) return own.join(" / ");
+    }
+    return rowLabel(summary.top?.ability) || "—";
   }
 
   function companionPrompt(record) {

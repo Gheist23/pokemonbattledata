@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Clefable,77,move,1,Moonblast,98.1%,,,,,,,,
-Clefable,77,move,2,Follow Me,96.3%,,,,,,,,
-Clefable,77,move,3,Protect,85.0%,,,,,,,,
-Clefable,77,move,4,Life Dew,27.1%,,,,,,,,
-Clefable,77,move,5,Helping Hand,20.6%,,,,,,,,
-Clefable,77,move,6,Ice Beam,19.6%,,,,,,,,
-Clefable,77,move,7,Moonlight,12.1%,,,,,,,,
-Clefable,77,move,8,Icy Wind,11.2%,,,,,,,,
-Clefable,77,move,9,Psych Up,11.2%,,,,,,,,
-Clefable,77,move,10,Flamethrower,7.5%,,,,,,,,
-Clefable,77,held_item,1,Leftovers,30.8%,,,,,,,,
-Clefable,77,held_item,2,Sitrus Berry,28.0%,,,,,,,,
-Clefable,77,held_item,3,Rocky Helmet,24.3%,,,,,,,,
-Clefable,77,held_item,4,Clefablite,10.3%,,,,,,,,
-Clefable,77,held_item,5,Babiri Berry,3.7%,,,,,,,,
-Clefable,77,held_item,6,Life Orb,0.9%,,,,,,,,
-Clefable,77,held_item,7,Eject Button,0.9%,,,,,,,,
-Clefable,77,teammate,1,Rillaboom,,,,,,,,,
-Clefable,77,teammate,2,Raichu,,,,,,,,,
-Clefable,77,teammate,3,Basculegion,,,,,,,,,
-Clefable,77,teammate,4,Sinistcha,,,,,,,,,
-Clefable,77,teammate,5,Kingambit,,,,,,,,,
-Clefable,77,teammate,6,Heatran,,,,,,,,,
-Clefable,77,teammate,7,Greninja,,,,,,,,,
-Clefable,77,teammate,8,Volcarona,,,,,,,,,
-Clefable,77,teammate,9,Dondozo,,,,,,,,,
-Clefable,77,teammate,10,Tatsugiri,,,,,,,,,
-Clefable,77,stat_alignment,1,Bold,72.9%,Defense,Attack,,,,,,
-Clefable,77,stat_alignment,2,Calm,14.0%,Sp. Def,Attack,,,,,,
-Clefable,77,stat_alignment,3,Modest,11.2%,Sp. Atk,Attack,,,,,,
-Clefable,77,stat_alignment,4,Relaxed,1.9%,Defense,Speed,,,,,,
-Clefable,77,stat_points,1,,43.9%,,,32,0,32,0,2,0
-Clefable,77,stat_points,2,,10.3%,,,32,0,19,0,15,0
-Clefable,77,stat_points,3,,7.5%,,,32,0,15,0,19,0
-Clefable,77,stat_points,4,,7.5%,,,32,0,17,0,17,0
-Clefable,77,stat_points,5,,5.6%,,,29,0,1,19,17,0
-Clefable,77,stat_points,6,,5.6%,,,30,0,17,0,19,0
-Clefable,77,stat_points,7,,3.7%,,,31,0,22,0,0,13
-Clefable,77,stat_points,8,,3.7%,,,32,0,0,32,2,0
-Clefable,77,stat_points,9,,3.7%,,,32,0,19,15,0,0
-Clefable,77,stat_points,10,,1.9%,,,16,0,32,0,18,0
-Clefable,77,ability,1,Unaware,93.5%,,,,,,,,
-Clefable,77,ability,2,Magic Guard,6.5%,,,,,,,,
+Clefable,74,move,1,Follow Me,94.0%,,,,,,,,
+Clefable,74,move,2,Moonblast,85.8%,,,,,,,,
+Clefable,74,move,3,Protect,81.4%,,,,,,,,
+Clefable,74,move,4,Ice Beam,22.4%,,,,,,,,
+Clefable,74,move,5,Life Dew,19.1%,,,,,,,,
+Clefable,74,move,6,Moonlight,18.0%,,,,,,,,
+Clefable,74,move,7,Helping Hand,16.4%,,,,,,,,
+Clefable,74,move,8,Icy Wind,9.8%,,,,,,,,
+Clefable,74,move,9,Psych Up,9.8%,,,,,,,,
+Clefable,74,move,10,Heal Pulse,9.3%,,,,,,,,
+Clefable,74,held_item,1,Sitrus Berry,28.4%,,,,,,,,
+Clefable,74,held_item,2,Rocky Helmet,28.4%,,,,,,,,
+Clefable,74,held_item,3,Leftovers,18.0%,,,,,,,,
+Clefable,74,held_item,4,Clefablite,12.0%,,,,,,,,
+Clefable,74,held_item,5,Mirror Herb,4.4%,,,,,,,,
+Clefable,74,held_item,6,Eject Button,4.4%,,,,,,,,
+Clefable,74,held_item,7,Babiri Berry,2.7%,,,,,,,,
+Clefable,74,held_item,8,Life Orb,1.1%,,,,,,,,
+Clefable,74,teammate,1,Rillaboom,,,,,,,,,
+Clefable,74,teammate,2,Raichu,,,,,,,,,
+Clefable,74,teammate,3,Basculegion,,,,,,,,,
+Clefable,74,teammate,4,Kingambit,,,,,,,,,
+Clefable,74,teammate,5,Heatran,,,,,,,,,
+Clefable,74,teammate,6,Sinistcha,,,,,,,,,
+Clefable,74,teammate,7,Incineroar,,,,,,,,,
+Clefable,74,teammate,8,Volcarona,,,,,,,,,
+Clefable,74,teammate,9,Greninja,,,,,,,,,
+Clefable,74,teammate,10,Tatsugiri,,,,,,,,,
+Clefable,74,stat_alignment,1,Bold,75.4%,Defense,Attack,,,,,,
+Clefable,74,stat_alignment,2,Calm,10.9%,Sp. Def,Attack,,,,,,
+Clefable,74,stat_alignment,3,Modest,8.7%,Sp. Atk,Attack,,,,,,
+Clefable,74,stat_alignment,4,Relaxed,4.4%,Defense,Speed,,,,,,
+Clefable,74,stat_alignment,5,Quiet,0.5%,Sp. Atk,Speed,,,,,,
+Clefable,74,stat_points,1,,45.9%,,,32,0,32,0,2,0
+Clefable,74,stat_points,2,,8.7%,,,32,0,19,0,15,0
+Clefable,74,stat_points,3,,6.0%,,,32,0,27,0,7,0
+Clefable,74,stat_points,4,,4.9%,,,32,0,32,0,1,1
+Clefable,74,stat_points,5,,4.4%,,,32,0,15,0,19,0
+Clefable,74,stat_points,6,,4.4%,,,32,0,17,0,17,0
+Clefable,74,stat_points,7,,3.3%,,,22,0,32,10,0,2
+Clefable,74,stat_points,8,,3.3%,,,29,0,1,19,17,0
+Clefable,74,stat_points,9,,3.3%,,,30,0,17,0,19,0
+Clefable,74,stat_points,10,,2.7%,,,31,0,22,0,0,13
+Clefable,74,ability,1,Unaware,94.0%,,,,,,,,
+Clefable,74,ability,2,Magic Guard,6.0%,,,,,,,,

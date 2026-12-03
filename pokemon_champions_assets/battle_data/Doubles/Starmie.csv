@@ -1,39 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Starmie,85,move,1,Protect,82.5%,,,,,,,,
-Starmie,85,move,2,Liquidation,81.3%,,,,,,,,
-Starmie,85,move,3,Ice Spinner,62.5%,,,,,,,,
-Starmie,85,move,4,Skill Swap,51.2%,,,,,,,,
-Starmie,85,move,5,Psycho Cut,31.3%,,,,,,,,
-Starmie,85,move,6,Expanding Force,26.3%,,,,,,,,
-Starmie,85,move,7,Flip Turn,15.0%,,,,,,,,
-Starmie,85,move,8,Aqua Jet,13.8%,,,,,,,,
-Starmie,85,move,9,Scald,12.5%,,,,,,,,
-Starmie,85,move,10,Power Gem,6.3%,,,,,,,,
-Starmie,85,held_item,1,Starminite,92.5%,,,,,,,,
-Starmie,85,held_item,2,Choice Scarf,7.5%,,,,,,,,
-Starmie,85,teammate,1,Regigigas,,,,,,,,,
-Starmie,85,teammate,2,Whimsicott,,,,,,,,,
-Starmie,85,teammate,3,Rillaboom,,,,,,,,,
-Starmie,85,teammate,4,Gholdengo,,,,,,,,,
-Starmie,85,teammate,5,Gallade,,,,,,,,,
-Starmie,85,teammate,6,Volcarona,,,,,,,,,
-Starmie,85,teammate,7,Indeedee-F,,,,,,,,,
-Starmie,85,teammate,8,Kleavor,,,,,,,,,
-Starmie,85,teammate,9,Sinistcha,,,,,,,,,
-Starmie,85,teammate,10,Froslass,,,,,,,,,
-Starmie,85,stat_alignment,1,Jolly,62.5%,Speed,Sp. Atk,,,,,,
-Starmie,85,stat_alignment,2,Timid,17.5%,Speed,Attack,,,,,,
-Starmie,85,stat_alignment,3,Adamant,10.0%,Attack,Sp. Atk,,,,,,
-Starmie,85,stat_alignment,4,Naive,6.3%,Speed,Sp. Def,,,,,,
-Starmie,85,stat_alignment,5,Hasty,3.8%,Speed,Defense,,,,,,
-Starmie,85,stat_points,1,,48.8%,,,2,32,0,0,0,32
-Starmie,85,stat_points,2,,23.8%,,,32,2,0,0,0,32
-Starmie,85,stat_points,3,,13.8%,,,2,0,0,32,0,32
-Starmie,85,stat_points,4,,5.0%,,,18,0,0,16,0,32
-Starmie,85,stat_points,5,,3.8%,,,16,0,0,27,0,23
-Starmie,85,stat_points,6,,2.5%,,,0,24,0,18,0,24
-Starmie,85,stat_points,7,,1.3%,,,8,6,0,20,0,32
-Starmie,85,stat_points,8,,1.3%,,,10,24,0,0,0,32
-Starmie,85,ability,1,Analytic,50.0%,,,,,,,,
-Starmie,85,ability,2,Natural Cure,33.8%,,,,,,,,
-Starmie,85,ability,3,Illuminate,16.3%,,,,,,,,
+Starmie,84,move,1,Protect,72.9%,,,,,,,,
+Starmie,84,move,2,Liquidation,56.9%,,,,,,,,
+Starmie,84,move,3,Skill Swap,45.8%,,,,,,,,
+Starmie,84,move,4,Expanding Force,44.4%,,,,,,,,
+Starmie,84,move,5,Ice Spinner,42.4%,,,,,,,,
+Starmie,84,move,6,Flip Turn,25.0%,,,,,,,,
+Starmie,84,move,7,Psycho Cut,18.8%,,,,,,,,
+Starmie,84,move,8,Aqua Jet,16.0%,,,,,,,,
+Starmie,84,move,9,Scald,15.3%,,,,,,,,
+Starmie,84,move,10,Ice Beam,13.9%,,,,,,,,
+Starmie,84,held_item,1,Starminite,81.9%,,,,,,,,
+Starmie,84,held_item,2,Choice Scarf,16.7%,,,,,,,,
+Starmie,84,held_item,3,Colbur Berry,1.4%,,,,,,,,
+Starmie,84,teammate,1,Indeedee-F,,,,,,,,,
+Starmie,84,teammate,2,Whimsicott,,,,,,,,,
+Starmie,84,teammate,3,Regigigas,,,,,,,,,
+Starmie,84,teammate,4,Rillaboom,,,,,,,,,
+Starmie,84,teammate,5,Sneasler,,,,,,,,,
+Starmie,84,teammate,6,Gholdengo,,,,,,,,,
+Starmie,84,teammate,7,Armarouge,,,,,,,,,
+Starmie,84,teammate,8,Kingambit,,,,,,,,,
+Starmie,84,teammate,9,Gallade,,,,,,,,,
+Starmie,84,teammate,10,Sinistcha,,,,,,,,,
+Starmie,84,stat_alignment,1,Jolly,48.6%,Speed,Sp. Atk,,,,,,
+Starmie,84,stat_alignment,2,Timid,36.1%,Speed,Attack,,,,,,
+Starmie,84,stat_alignment,3,Adamant,6.9%,Attack,Sp. Atk,,,,,,
+Starmie,84,stat_alignment,4,Hasty,4.2%,Speed,Defense,,,,,,
+Starmie,84,stat_alignment,5,Naive,3.5%,Speed,Sp. Def,,,,,,
+Starmie,84,stat_alignment,6,Modest,0.7%,Sp. Atk,Attack,,,,,,
+Starmie,84,stat_points,1,,40.3%,,,2,32,0,0,0,32
+Starmie,84,stat_points,2,,22.2%,,,2,0,0,32,0,32
+Starmie,84,stat_points,3,,13.2%,,,32,2,0,0,0,32
+Starmie,84,stat_points,4,,11.1%,,,12,0,1,32,1,20
+Starmie,84,stat_points,5,,2.8%,,,8,6,0,20,0,32
+Starmie,84,stat_points,6,,2.8%,,,18,0,0,16,0,32
+Starmie,84,stat_points,7,,2.1%,,,2,22,0,10,0,32
+Starmie,84,stat_points,8,,2.1%,,,16,0,0,27,0,23
+Starmie,84,stat_points,9,,1.4%,,,0,24,0,18,0,24
+Starmie,84,stat_points,10,,1.4%,,,32,0,0,2,0,32
+Starmie,84,ability,1,Natural Cure,49.3%,,,,,,,,
+Starmie,84,ability,2,Analytic,29.9%,,,,,,,,
+Starmie,84,ability,3,Illuminate,20.8%,,,,,,,,

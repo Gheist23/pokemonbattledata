@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Raichu,45,move,1,Zap Cannon,89.5%,,,,,,,,
-Raichu,45,move,2,Focus Blast,89.5%,,,,,,,,
-Raichu,45,move,3,Grass Knot,71.4%,,,,,,,,
-Raichu,45,move,4,Fake Out,40.7%,,,,,,,,
-Raichu,45,move,5,Volt Switch,39.1%,,,,,,,,
-Raichu,45,move,6,Substitute,28.3%,,,,,,,,
-Raichu,45,move,7,Rising Voltage,10.0%,,,,,,,,
-Raichu,45,move,8,Encore,9.1%,,,,,,,,
-Raichu,45,move,9,Nasty Plot,9.1%,,,,,,,,
-Raichu,45,move,10,Alluring Voice,7.4%,,,,,,,,
-Raichu,45,held_item,1,Raichunite Y,89.5%,,,,,,,,
-Raichu,45,held_item,2,Raichunite X,10.5%,,,,,,,,
-Raichu,45,teammate,1,Primarina,,,,,,,,,
-Raichu,45,teammate,2,Latios,,,,,,,,,
-Raichu,45,teammate,3,Heatran,,,,,,,,,
-Raichu,45,teammate,4,Garchomp,,,,,,,,,
-Raichu,45,teammate,5,Golisopod,,,,,,,,,
-Raichu,45,teammate,6,Gliscor,,,,,,,,,
-Raichu,45,teammate,7,Corviknight,,,,,,,,,
-Raichu,45,teammate,8,Rillaboom,,,,,,,,,
-Raichu,45,teammate,9,Hippowdon,,,,,,,,,
-Raichu,45,teammate,10,Meowscarada,,,,,,,,,
-Raichu,45,stat_alignment,1,Timid,76.0%,Speed,Attack,,,,,,
-Raichu,45,stat_alignment,2,Modest,21.2%,Sp. Atk,Attack,,,,,,
-Raichu,45,stat_alignment,3,Bold,1.3%,Defense,Attack,,,,,,
-Raichu,45,stat_alignment,4,Calm,1.1%,Sp. Def,Attack,,,,,,
-Raichu,45,stat_alignment,5,Jolly,0.4%,Speed,Sp. Atk,,,,,,
-Raichu,45,stat_points,1,,67.4%,,,2,0,0,32,0,32
-Raichu,45,stat_points,2,,10.0%,,,6,0,0,32,0,28
-Raichu,45,stat_points,3,,2.5%,,,32,0,29,0,0,5
-Raichu,45,stat_points,4,,2.0%,,,0,0,2,32,0,32
-Raichu,45,stat_points,5,,1.5%,,,0,0,0,32,2,32
-Raichu,45,stat_points,6,,1.4%,,,0,0,1,32,1,32
-Raichu,45,stat_points,7,,1.4%,,,8,0,0,32,0,26
-Raichu,45,stat_points,8,,1.3%,,,32,0,32,0,0,2
-Raichu,45,stat_points,9,,1.1%,,,32,0,2,8,4,20
-Raichu,45,stat_points,10,,1.0%,,,0,0,0,32,0,32
-Raichu,45,ability,1,Lightning Rod,90.5%,,,,,,,,
-Raichu,45,ability,2,Static,9.5%,,,,,,,,
+Raichu,46,move,1,Zap Cannon,94.0%,,,,,,,,
+Raichu,46,move,2,Focus Blast,94.0%,,,,,,,,
+Raichu,46,move,3,Grass Knot,68.2%,,,,,,,,
+Raichu,46,move,4,Volt Switch,39.0%,,,,,,,,
+Raichu,46,move,5,Fake Out,38.4%,,,,,,,,
+Raichu,46,move,6,Substitute,27.5%,,,,,,,,
+Raichu,46,move,7,Encore,9.3%,,,,,,,,
+Raichu,46,move,8,Alluring Voice,8.4%,,,,,,,,
+Raichu,46,move,9,Nasty Plot,7.9%,,,,,,,,
+Raichu,46,move,10,Rising Voltage,5.8%,,,,,,,,
+Raichu,46,held_item,1,Raichunite Y,94.0%,,,,,,,,
+Raichu,46,held_item,2,Raichunite X,6.0%,,,,,,,,
+Raichu,46,teammate,1,Primarina,,,,,,,,,
+Raichu,46,teammate,2,Heatran,,,,,,,,,
+Raichu,46,teammate,3,Garchomp,,,,,,,,,
+Raichu,46,teammate,4,Latios,,,,,,,,,
+Raichu,46,teammate,5,Golisopod,,,,,,,,,
+Raichu,46,teammate,6,Hippowdon,,,,,,,,,
+Raichu,46,teammate,7,Corviknight,,,,,,,,,
+Raichu,46,teammate,8,Gliscor,,,,,,,,,
+Raichu,46,teammate,9,Dragonite,,,,,,,,,
+Raichu,46,teammate,10,Mimikyu,,,,,,,,,
+Raichu,46,stat_alignment,1,Timid,75.1%,Speed,Attack,,,,,,
+Raichu,46,stat_alignment,2,Modest,22.1%,Sp. Atk,Attack,,,,,,
+Raichu,46,stat_alignment,3,Jolly,1.0%,Speed,Sp. Atk,,,,,,
+Raichu,46,stat_alignment,4,Calm,0.8%,Sp. Def,Attack,,,,,,
+Raichu,46,stat_alignment,5,Bold,0.8%,Defense,Attack,,,,,,
+Raichu,46,stat_alignment,6,Hasty,0.2%,Speed,Defense,,,,,,
+Raichu,46,stat_points,1,,65.0%,,,2,0,0,32,0,32
+Raichu,46,stat_points,2,,5.7%,,,6,0,0,32,0,28
+Raichu,46,stat_points,3,,3.2%,,,0,0,0,32,2,32
+Raichu,46,stat_points,4,,2.7%,,,32,0,29,0,0,5
+Raichu,46,stat_points,5,,1.7%,,,8,0,0,32,0,26
+Raichu,46,stat_points,6,,1.5%,,,12,0,2,20,0,32
+Raichu,46,stat_points,7,,1.4%,,,0,0,2,32,0,32
+Raichu,46,stat_points,8,,1.2%,,,1,0,1,32,0,32
+Raichu,46,stat_points,9,,1.2%,,,30,0,3,3,7,23
+Raichu,46,stat_points,10,,1.1%,,,8,0,2,7,26,23
+Raichu,46,ability,1,Lightning Rod,88.1%,,,,,,,,
+Raichu,46,ability,2,Static,11.9%,,,,,,,,

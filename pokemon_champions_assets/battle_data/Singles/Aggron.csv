@@ -1,34 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aggron,154,move,1,Body Press,95.8%,,,,,,,,
-Aggron,154,move,2,Iron Defense,79.2%,,,,,,,,
-Aggron,154,move,3,Taunt,70.8%,,,,,,,,
-Aggron,154,move,4,Heavy Slam,70.8%,,,,,,,,
-Aggron,154,move,5,Metal Burst,20.8%,,,,,,,,
-Aggron,154,move,6,Stealth Rock,20.8%,,,,,,,,
-Aggron,154,move,7,Protect,16.7%,,,,,,,,
-Aggron,154,move,8,Iron Head,8.3%,,,,,,,,
-Aggron,154,move,9,Rest,4.2%,,,,,,,,
-Aggron,154,move,10,Rock Slide,4.2%,,,,,,,,
-Aggron,154,held_item,1,Aggronite,79.2%,,,,,,,,
-Aggron,154,held_item,2,Leftovers,16.7%,,,,,,,,
-Aggron,154,held_item,3,Expert Belt,4.2%,,,,,,,,
-Aggron,154,teammate,1,Gengar,,,,,,,,,
-Aggron,154,teammate,2,Snorlax,,,,,,,,,
-Aggron,154,teammate,3,Dragonite,,,,,,,,,
-Aggron,154,teammate,4,Regice,,,,,,,,,
-Aggron,154,teammate,5,Baxcalibur,,,,,,,,,
-Aggron,154,teammate,6,Bastiodon,,,,,,,,,
-Aggron,154,teammate,7,Froslass,,,,,,,,,
-Aggron,154,teammate,8,Cinderace,,,,,,,,,
-Aggron,154,teammate,9,Basculegion,,,,,,,,,
-Aggron,154,teammate,10,Kingambit,,,,,,,,,
-Aggron,154,stat_alignment,1,Jolly,70.8%,Speed,Sp. Atk,,,,,,
-Aggron,154,stat_alignment,2,Bold,16.7%,Defense,Attack,,,,,,
-Aggron,154,stat_alignment,3,Impish,8.3%,Defense,Sp. Atk,,,,,,
-Aggron,154,stat_alignment,4,Brave,4.2%,Attack,Speed,,,,,,
-Aggron,154,stat_points,1,,70.8%,,,32,0,2,0,0,32
-Aggron,154,stat_points,2,,16.7%,,,0,0,32,0,0,0
-Aggron,154,stat_points,3,,4.2%,,,32,0,0,0,31,3
-Aggron,154,stat_points,4,,4.2%,,,32,0,32,0,2,0
-Aggron,154,stat_points,5,,4.2%,,,32,32,0,0,0,0
-Aggron,154,ability,1,Sturdy,100.0%,,,,,,,,
+Aggron,153,move,1,Body Press,98.3%,,,,,,,,
+Aggron,153,move,2,Iron Defense,69.5%,,,,,,,,
+Aggron,153,move,3,Metal Burst,44.1%,,,,,,,,
+Aggron,153,move,4,Stealth Rock,44.1%,,,,,,,,
+Aggron,153,move,5,Heavy Slam,39.0%,,,,,,,,
+Aggron,153,move,6,Taunt,28.8%,,,,,,,,
+Aggron,153,move,7,Protect,20.3%,,,,,,,,
+Aggron,153,move,8,Roar,15.3%,,,,,,,,
+Aggron,153,move,9,Iron Head,10.2%,,,,,,,,
+Aggron,153,move,10,Endeavor,8.5%,,,,,,,,
+Aggron,153,held_item,1,Aggronite,69.5%,,,,,,,,
+Aggron,153,held_item,2,Leftovers,20.3%,,,,,,,,
+Aggron,153,held_item,3,Red Card,8.5%,,,,,,,,
+Aggron,153,held_item,4,Expert Belt,1.7%,,,,,,,,
+Aggron,153,teammate,1,Gengar,,,,,,,,,
+Aggron,153,teammate,2,Snorlax,,,,,,,,,
+Aggron,153,teammate,3,Dragonite,,,,,,,,,
+Aggron,153,teammate,4,Regice,,,,,,,,,
+Aggron,153,teammate,5,Rillaboom,,,,,,,,,
+Aggron,153,teammate,6,Baxcalibur,,,,,,,,,
+Aggron,153,teammate,7,Basculegion,,,,,,,,,
+Aggron,153,teammate,8,Bastiodon,,,,,,,,,
+Aggron,153,teammate,9,Froslass,,,,,,,,,
+Aggron,153,teammate,10,Cinderace,,,,,,,,,
+Aggron,153,stat_alignment,1,Impish,47.5%,Defense,Sp. Atk,,,,,,
+Aggron,153,stat_alignment,2,Jolly,28.8%,Speed,Sp. Atk,,,,,,
+Aggron,153,stat_alignment,3,Bold,20.3%,Defense,Attack,,,,,,
+Aggron,153,stat_alignment,4,Brave,1.7%,Attack,Speed,,,,,,
+Aggron,153,stat_alignment,5,Careful,1.7%,Sp. Def,Sp. Atk,,,,,,
+Aggron,153,stat_points,1,,30.5%,,,32,0,32,0,2,0
+Aggron,153,stat_points,2,,28.8%,,,32,0,2,0,0,32
+Aggron,153,stat_points,3,,20.3%,,,0,0,32,0,0,0
+Aggron,153,stat_points,4,,10.2%,,,32,2,32,0,0,0
+Aggron,153,stat_points,5,,5.1%,,,32,0,10,0,24,0
+Aggron,153,stat_points,6,,1.7%,,,32,0,0,0,31,3
+Aggron,153,stat_points,7,,1.7%,,,32,2,2,0,16,14
+Aggron,153,stat_points,8,,1.7%,,,32,32,0,0,0,0
+Aggron,153,ability,1,Sturdy,100.0%,,,,,,,,

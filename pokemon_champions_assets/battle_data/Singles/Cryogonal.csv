@@ -1,39 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cryogonal,140,move,1,Freeze-Dry,100.0%,,,,,,,,
-Cryogonal,140,move,2,Sheer Cold,94.2%,,,,,,,,
-Cryogonal,140,move,3,Recover,53.8%,,,,,,,,
-Cryogonal,140,move,4,Flash Cannon,42.3%,,,,,,,,
-Cryogonal,140,move,5,Substitute,36.5%,,,,,,,,
-Cryogonal,140,move,6,Haze,26.9%,,,,,,,,
-Cryogonal,140,move,7,Water Pulse,25.0%,,,,,,,,
-Cryogonal,140,move,8,Chilling Water,11.5%,,,,,,,,
-Cryogonal,140,move,9,Ice Shard,5.8%,,,,,,,,
-Cryogonal,140,move,10,Acid Armor,3.8%,,,,,,,,
-Cryogonal,140,held_item,1,Assault Vest,25.0%,,,,,,,,
-Cryogonal,140,held_item,2,Bright Powder,23.1%,,,,,,,,
-Cryogonal,140,held_item,3,Leftovers,21.2%,,,,,,,,
-Cryogonal,140,held_item,4,Sitrus Berry,13.5%,,,,,,,,
-Cryogonal,140,held_item,5,Focus Sash,11.5%,,,,,,,,
-Cryogonal,140,teammate,1,Primarina,,,,,,,,,
-Cryogonal,140,teammate,2,Charizard,,,,,,,,,
-Cryogonal,140,teammate,3,Lucario,,,,,,,,,
-Cryogonal,140,teammate,4,Abomasnow,,,,,,,,,
-Cryogonal,140,teammate,5,Avalugg,,,,,,,,,
-Cryogonal,140,teammate,6,Kingambit,,,,,,,,,
-Cryogonal,140,teammate,7,Absol,,,,,,,,,
-Cryogonal,140,teammate,8,Cobalion,,,,,,,,,
-Cryogonal,140,teammate,9,Dragonite,,,,,,,,,
-Cryogonal,140,teammate,10,Zangoose,,,,,,,,,
-Cryogonal,140,stat_alignment,1,Timid,48.1%,Speed,Attack,,,,,,
-Cryogonal,140,stat_alignment,2,Calm,46.2%,Sp. Def,Attack,,,,,,
-Cryogonal,140,stat_alignment,3,Modest,5.8%,Sp. Atk,Attack,,,,,,
-Cryogonal,140,stat_points,1,,25.0%,,,32,0,0,0,32,2
-Cryogonal,140,stat_points,2,,21.2%,,,32,0,2,0,32,0
-Cryogonal,140,stat_points,3,,11.5%,,,2,0,0,32,0,32
-Cryogonal,140,stat_points,4,,11.5%,,,32,0,0,0,2,32
-Cryogonal,140,stat_points,5,,9.6%,,,32,0,0,0,4,30
-Cryogonal,140,stat_points,6,,7.7%,,,22,0,0,2,12,30
-Cryogonal,140,stat_points,7,,5.8%,,,0,0,0,32,32,2
-Cryogonal,140,stat_points,8,,3.8%,,,22,0,12,0,0,32
-Cryogonal,140,stat_points,9,,3.8%,,,32,0,0,1,1,32
-Cryogonal,140,ability,1,Levitate,100.0%,,,,,,,,
+Cryogonal,142,move,1,Freeze-Dry,100.0%,,,,,,,,
+Cryogonal,142,move,2,Sheer Cold,94.9%,,,,,,,,
+Cryogonal,142,move,3,Recover,68.4%,,,,,,,,
+Cryogonal,142,move,4,Substitute,38.0%,,,,,,,,
+Cryogonal,142,move,5,Flash Cannon,27.8%,,,,,,,,
+Cryogonal,142,move,6,Haze,21.5%,,,,,,,,
+Cryogonal,142,move,7,Acid Armor,19.0%,,,,,,,,
+Cryogonal,142,move,8,Water Pulse,16.5%,,,,,,,,
+Cryogonal,142,move,9,Chilling Water,7.6%,,,,,,,,
+Cryogonal,142,move,10,Ice Shard,3.8%,,,,,,,,
+Cryogonal,142,held_item,1,Leftovers,25.3%,,,,,,,,
+Cryogonal,142,held_item,2,Bright Powder,20.3%,,,,,,,,
+Cryogonal,142,held_item,3,Assault Vest,16.5%,,,,,,,,
+Cryogonal,142,held_item,4,Sitrus Berry,13.9%,,,,,,,,
+Cryogonal,142,held_item,5,Occa Berry,8.9%,,,,,,,,
+Cryogonal,142,held_item,6,Focus Sash,8.9%,,,,,,,,
+Cryogonal,142,held_item,7,Chople Berry,2.5%,,,,,,,,
+Cryogonal,142,teammate,1,Primarina,,,,,,,,,
+Cryogonal,142,teammate,2,Cobalion,,,,,,,,,
+Cryogonal,142,teammate,3,Charizard,,,,,,,,,
+Cryogonal,142,teammate,4,Dragonite,,,,,,,,,
+Cryogonal,142,teammate,5,Zangoose,,,,,,,,,
+Cryogonal,142,teammate,6,Lucario,,,,,,,,,
+Cryogonal,142,teammate,7,Gliscor,,,,,,,,,
+Cryogonal,142,teammate,8,Dragalge,,,,,,,,,
+Cryogonal,142,teammate,9,Dondozo,,,,,,,,,
+Cryogonal,142,teammate,10,Abomasnow,,,,,,,,,
+Cryogonal,142,stat_alignment,1,Timid,55.7%,Speed,Attack,,,,,,
+Cryogonal,142,stat_alignment,2,Calm,35.4%,Sp. Def,Attack,,,,,,
+Cryogonal,142,stat_alignment,3,Modest,5.1%,Sp. Atk,Attack,,,,,,
+Cryogonal,142,stat_alignment,4,Bold,3.8%,Defense,Attack,,,,,,
+Cryogonal,142,stat_points,1,,17.7%,,,32,0,2,0,32,0
+Cryogonal,142,stat_points,2,,16.5%,,,32,0,0,0,32,2
+Cryogonal,142,stat_points,3,,11.4%,,,32,0,2,0,0,32
+Cryogonal,142,stat_points,4,,8.9%,,,2,0,0,32,0,32
+Cryogonal,142,stat_points,5,,7.6%,,,32,0,0,0,2,32
+Cryogonal,142,stat_points,6,,7.6%,,,32,0,0,1,1,32
+Cryogonal,142,stat_points,7,,7.6%,,,32,0,2,0,2,30
+Cryogonal,142,stat_points,8,,6.3%,,,32,0,0,0,4,30
+Cryogonal,142,stat_points,9,,5.1%,,,22,0,0,2,12,30
+Cryogonal,142,stat_points,10,,3.8%,,,0,0,0,32,32,2
+Cryogonal,142,ability,1,Levitate,100.0%,,,,,,,,

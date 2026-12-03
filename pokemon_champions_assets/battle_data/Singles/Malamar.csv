@@ -1,31 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Malamar,150,move,1,Superpower,87.5%,,,,,,,,
-Malamar,150,move,2,Knock Off,87.5%,,,,,,,,
-Malamar,150,move,3,Psycho Cut,87.5%,,,,,,,,
-Malamar,150,move,4,Trick Room,71.9%,,,,,,,,
-Malamar,150,move,5,Substitute,28.1%,,,,,,,,
-Malamar,150,move,6,Reflect,12.5%,,,,,,,,
-Malamar,150,move,7,Foul Play,12.5%,,,,,,,,
-Malamar,150,move,8,Topsy-Turvy,12.5%,,,,,,,,
-Malamar,150,held_item,1,Malamarite,87.5%,,,,,,,,
-Malamar,150,held_item,2,Rocky Helmet,12.5%,,,,,,,,
-Malamar,150,teammate,1,Porygon-Z,,,,,,,,,
-Malamar,150,teammate,2,Primarina,,,,,,,,,
-Malamar,150,teammate,3,Rillaboom,,,,,,,,,
-Malamar,150,teammate,4,Corviknight,,,,,,,,,
-Malamar,150,teammate,5,Garchomp,,,,,,,,,
-Malamar,150,teammate,6,Charizard,,,,,,,,,
-Malamar,150,teammate,7,Ninetales-Alola,,,,,,,,,
-Malamar,150,teammate,8,Heracross,,,,,,,,,
-Malamar,150,teammate,9,Cinderace,,,,,,,,,
-Malamar,150,teammate,10,Polteageist,,,,,,,,,
-Malamar,150,stat_alignment,1,Impish,59.4%,Defense,Sp. Atk,,,,,,
-Malamar,150,stat_alignment,2,Adamant,28.1%,Attack,Sp. Atk,,,,,,
-Malamar,150,stat_alignment,3,Bold,9.4%,Defense,Attack,,,,,,
-Malamar,150,stat_alignment,4,Calm,3.1%,Sp. Def,Attack,,,,,,
-Malamar,150,stat_points,1,,59.4%,,,32,3,23,0,8,0
-Malamar,150,stat_points,2,,28.1%,,,13,26,2,0,3,22
-Malamar,150,stat_points,3,,9.4%,,,30,0,19,0,17,0
-Malamar,150,stat_points,4,,3.1%,,,32,0,2,0,32,0
-Malamar,150,ability,1,Contrary,59.4%,,,,,,,,
-Malamar,150,ability,2,Suction Cups,40.6%,,,,,,,,
+Malamar,145,move,1,Superpower,64.9%,,,,,,,,
+Malamar,145,move,2,Knock Off,63.6%,,,,,,,,
+Malamar,145,move,3,Psycho Cut,53.2%,,,,,,,,
+Malamar,145,move,4,Trick Room,45.5%,,,,,,,,
+Malamar,145,move,5,Baton Pass,40.3%,,,,,,,,
+Malamar,145,move,6,Substitute,31.2%,,,,,,,,
+Malamar,145,move,7,Calm Mind,29.9%,,,,,,,,
+Malamar,145,move,8,Stored Power,19.5%,,,,,,,,
+Malamar,145,move,9,Topsy-Turvy,18.2%,,,,,,,,
+Malamar,145,move,10,Rest,10.4%,,,,,,,,
+Malamar,145,held_item,1,Malamarite,53.2%,,,,,,,,
+Malamar,145,held_item,2,Leftovers,20.8%,,,,,,,,
+Malamar,145,held_item,3,Rocky Helmet,15.6%,,,,,,,,
+Malamar,145,held_item,4,Chesto Berry,10.4%,,,,,,,,
+Malamar,145,teammate,1,Porygon-Z,,,,,,,,,
+Malamar,145,teammate,2,Primarina,,,,,,,,,
+Malamar,145,teammate,3,Rillaboom,,,,,,,,,
+Malamar,145,teammate,4,Garchomp,,,,,,,,,
+Malamar,145,teammate,5,Corviknight,,,,,,,,,
+Malamar,145,teammate,6,Clefable,,,,,,,,,
+Malamar,145,teammate,7,Latias,,,,,,,,,
+Malamar,145,teammate,8,Scolipede,,,,,,,,,
+Malamar,145,teammate,9,Cobalion,,,,,,,,,
+Malamar,145,teammate,10,Incineroar,,,,,,,,,
+Malamar,145,stat_alignment,1,Impish,41.6%,Defense,Sp. Atk,,,,,,
+Malamar,145,stat_alignment,2,Calm,31.2%,Sp. Def,Attack,,,,,,
+Malamar,145,stat_alignment,3,Adamant,11.7%,Attack,Sp. Atk,,,,,,
+Malamar,145,stat_alignment,4,Careful,10.4%,Sp. Def,Sp. Atk,,,,,,
+Malamar,145,stat_alignment,5,Bold,3.9%,Defense,Attack,,,,,,
+Malamar,145,stat_alignment,6,Jolly,1.3%,Speed,Sp. Atk,,,,,,
+Malamar,145,stat_points,1,,39.0%,,,32,3,23,0,8,0
+Malamar,145,stat_points,2,,22.1%,,,32,0,2,0,32,0
+Malamar,145,stat_points,3,,19.5%,,,32,0,0,0,24,10
+Malamar,145,stat_points,4,,11.7%,,,13,26,2,0,3,22
+Malamar,145,stat_points,5,,3.9%,,,30,0,19,0,17,0
+Malamar,145,stat_points,6,,1.3%,,,10,15,0,0,9,32
+Malamar,145,stat_points,7,,1.3%,,,28,3,27,0,8,0
+Malamar,145,stat_points,8,,1.3%,,,32,0,32,0,0,2
+Malamar,145,ability,1,Contrary,53.2%,,,,,,,,
+Malamar,145,ability,2,Suction Cups,46.8%,,,,,,,,

@@ -1,49 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Latias,11,move,1,Mist Ball,71.2%,,,,,,,,
-Latias,11,move,2,Recover,56.9%,,,,,,,,
-Latias,11,move,3,Calm Mind,56.9%,,,,,,,,
-Latias,11,move,4,Draco Meteor,40.8%,,,,,,,,
-Latias,11,move,5,Mystical Fire,34.4%,,,,,,,,
-Latias,11,move,6,Aura Sphere,33.5%,,,,,,,,
-Latias,11,move,7,Thunderbolt,22.0%,,,,,,,,
-Latias,11,move,8,Healing Wish,12.1%,,,,,,,,
-Latias,11,move,9,Dragon Pulse,9.8%,,,,,,,,
-Latias,11,move,10,Ice Beam,9.3%,,,,,,,,
-Latias,11,held_item,1,Latiasite,49.9%,,,,,,,,
-Latias,11,held_item,2,Choice Specs,19.8%,,,,,,,,
-Latias,11,held_item,3,Leftovers,9.7%,,,,,,,,
-Latias,11,held_item,4,Rocky Helmet,5.9%,,,,,,,,
-Latias,11,held_item,5,Choice Scarf,4.7%,,,,,,,,
-Latias,11,held_item,6,Assault Vest,2.0%,,,,,,,,
-Latias,11,held_item,7,Sitrus Berry,1.8%,,,,,,,,
-Latias,11,held_item,8,Weakness Policy,1.7%,,,,,,,,
-Latias,11,held_item,9,Life Orb,1.1%,,,,,,,,
-Latias,11,held_item,10,Haban Berry,1.1%,,,,,,,,
-Latias,11,teammate,1,Heatran,,,,,,,,,
-Latias,11,teammate,2,Primarina,,,,,,,,,
-Latias,11,teammate,3,Garchomp,,,,,,,,,
-Latias,11,teammate,4,Golisopod,,,,,,,,,
-Latias,11,teammate,5,Mawile,,,,,,,,,
-Latias,11,teammate,6,Gliscor,,,,,,,,,
-Latias,11,teammate,7,Meowscarada,,,,,,,,,
-Latias,11,teammate,8,Rillaboom,,,,,,,,,
-Latias,11,teammate,9,Dondozo,,,,,,,,,
-Latias,11,teammate,10,Mimikyu,,,,,,,,,
-Latias,11,stat_alignment,1,Timid,52.9%,Speed,Attack,,,,,,
-Latias,11,stat_alignment,2,Bold,22.7%,Defense,Attack,,,,,,
-Latias,11,stat_alignment,3,Modest,17.9%,Sp. Atk,Attack,,,,,,
-Latias,11,stat_alignment,4,Calm,6.0%,Sp. Def,Attack,,,,,,
-Latias,11,stat_alignment,5,Serious,0.4%,,,,,,,,
-Latias,11,stat_alignment,6,Bashful,0.1%,,,,,,,,
-Latias,11,stat_alignment,7,Naughty,0.1%,Attack,Sp. Def,,,,,,
-Latias,11,stat_points,1,,17.3%,,,2,0,0,32,0,32
-Latias,11,stat_points,2,,7.4%,,,32,0,32,0,2,0
-Latias,11,stat_points,3,,6.0%,,,32,0,0,2,0,32
-Latias,11,stat_points,4,,4.2%,,,32,0,5,0,6,23
-Latias,11,stat_points,5,,4.1%,,,32,0,2,0,0,32
-Latias,11,stat_points,6,,3.1%,,,4,0,1,29,0,32
-Latias,11,stat_points,7,,3.0%,,,32,0,32,0,0,2
-Latias,11,stat_points,8,,2.9%,,,32,0,0,32,0,2
-Latias,11,stat_points,9,,1.8%,,,32,0,24,0,0,10
-Latias,11,stat_points,10,,1.6%,,,22,0,18,0,0,26
-Latias,11,ability,1,Levitate,100.0%,,,,,,,,
+Latias,10,move,1,Mist Ball,71.5%,,,,,,,,
+Latias,10,move,2,Recover,60.4%,,,,,,,,
+Latias,10,move,3,Calm Mind,59.5%,,,,,,,,
+Latias,10,move,4,Draco Meteor,39.6%,,,,,,,,
+Latias,10,move,5,Mystical Fire,35.6%,,,,,,,,
+Latias,10,move,6,Aura Sphere,33.1%,,,,,,,,
+Latias,10,move,7,Thunderbolt,22.7%,,,,,,,,
+Latias,10,move,8,Dragon Pulse,11.2%,,,,,,,,
+Latias,10,move,9,Ice Beam,8.8%,,,,,,,,
+Latias,10,move,10,Psyshock,8.3%,,,,,,,,
+Latias,10,held_item,1,Latiasite,54.4%,,,,,,,,
+Latias,10,held_item,2,Choice Specs,19.4%,,,,,,,,
+Latias,10,held_item,3,Leftovers,8.1%,,,,,,,,
+Latias,10,held_item,4,Rocky Helmet,5.0%,,,,,,,,
+Latias,10,held_item,5,Choice Scarf,3.1%,,,,,,,,
+Latias,10,held_item,6,Assault Vest,2.3%,,,,,,,,
+Latias,10,held_item,7,Sitrus Berry,1.7%,,,,,,,,
+Latias,10,held_item,8,Haban Berry,1.5%,,,,,,,,
+Latias,10,held_item,9,Weakness Policy,1.5%,,,,,,,,
+Latias,10,held_item,10,Life Orb,0.9%,,,,,,,,
+Latias,10,teammate,1,Heatran,,,,,,,,,
+Latias,10,teammate,2,Primarina,,,,,,,,,
+Latias,10,teammate,3,Garchomp,,,,,,,,,
+Latias,10,teammate,4,Golisopod,,,,,,,,,
+Latias,10,teammate,5,Mawile,,,,,,,,,
+Latias,10,teammate,6,Meowscarada,,,,,,,,,
+Latias,10,teammate,7,Gliscor,,,,,,,,,
+Latias,10,teammate,8,Rillaboom,,,,,,,,,
+Latias,10,teammate,9,Dondozo,,,,,,,,,
+Latias,10,teammate,10,Mimikyu,,,,,,,,,
+Latias,10,stat_alignment,1,Timid,51.8%,Speed,Attack,,,,,,
+Latias,10,stat_alignment,2,Bold,24.8%,Defense,Attack,,,,,,
+Latias,10,stat_alignment,3,Modest,16.2%,Sp. Atk,Attack,,,,,,
+Latias,10,stat_alignment,4,Calm,6.6%,Sp. Def,Attack,,,,,,
+Latias,10,stat_alignment,5,Serious,0.4%,,,,,,,,
+Latias,10,stat_alignment,6,Naughty,0.2%,Attack,Sp. Def,,,,,,
+Latias,10,stat_alignment,7,Adamant,0.1%,Attack,Sp. Atk,,,,,,
+Latias,10,stat_alignment,8,Bashful,0.0%,,,,,,,,
+Latias,10,stat_alignment,9,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
+Latias,10,stat_points,1,,17.1%,,,2,0,0,32,0,32
+Latias,10,stat_points,2,,6.4%,,,32,0,32,0,2,0
+Latias,10,stat_points,3,,6.1%,,,32,0,0,2,0,32
+Latias,10,stat_points,4,,4.6%,,,32,0,5,0,6,23
+Latias,10,stat_points,5,,3.6%,,,32,0,2,0,0,32
+Latias,10,stat_points,6,,3.4%,,,32,0,24,0,0,10
+Latias,10,stat_points,7,,3.1%,,,4,0,1,29,0,32
+Latias,10,stat_points,8,,2.6%,,,32,0,32,0,0,2
+Latias,10,stat_points,9,,2.5%,,,32,0,0,32,0,2
+Latias,10,stat_points,10,,1.5%,,,32,0,2,32,0,0
+Latias,10,ability,1,Levitate,100.0%,,,,,,,,

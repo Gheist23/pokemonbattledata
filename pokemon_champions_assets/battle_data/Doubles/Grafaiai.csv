@@ -1,45 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grafaiai,94,move,1,Super Fang,62.7%,,,,,,,,
-Grafaiai,94,move,2,Encore,62.7%,,,,,,,,
-Grafaiai,94,move,3,Parting Shot,61.0%,,,,,,,,
-Grafaiai,94,move,4,Doodle,59.3%,,,,,,,,
-Grafaiai,94,move,5,Toxic,37.3%,,,,,,,,
-Grafaiai,94,move,6,Poison Jab,25.4%,,,,,,,,
-Grafaiai,94,move,7,Toxic Spikes,22.0%,,,,,,,,
-Grafaiai,94,move,8,Helping Hand,20.3%,,,,,,,,
-Grafaiai,94,move,9,Endeavor,13.6%,,,,,,,,
-Grafaiai,94,move,10,Scary Face,11.9%,,,,,,,,
-Grafaiai,94,held_item,1,Focus Sash,35.6%,,,,,,,,
-Grafaiai,94,held_item,2,Sitrus Berry,33.9%,,,,,,,,
-Grafaiai,94,held_item,3,Air Balloon,20.3%,,,,,,,,
-Grafaiai,94,held_item,4,Bright Powder,3.4%,,,,,,,,
-Grafaiai,94,held_item,5,Mental Herb,3.4%,,,,,,,,
-Grafaiai,94,held_item,6,Mirror Herb,1.7%,,,,,,,,
-Grafaiai,94,held_item,7,Iron Ball,1.7%,,,,,,,,
-Grafaiai,94,teammate,1,Regigigas,,,,,,,,,
-Grafaiai,94,teammate,2,Zangoose,,,,,,,,,
-Grafaiai,94,teammate,3,Dondozo,,,,,,,,,
-Grafaiai,94,teammate,4,Tatsugiri,,,,,,,,,
-Grafaiai,94,teammate,5,Regidrago,,,,,,,,,
-Grafaiai,94,teammate,6,Grimmsnarl,,,,,,,,,
-Grafaiai,94,teammate,7,Gholdengo,,,,,,,,,
-Grafaiai,94,teammate,8,Cofagrigus,,,,,,,,,
-Grafaiai,94,teammate,9,Tyranitar,,,,,,,,,
-Grafaiai,94,teammate,10,Latios,,,,,,,,,
-Grafaiai,94,stat_alignment,1,Jolly,62.7%,Speed,Sp. Atk,,,,,,
-Grafaiai,94,stat_alignment,2,Impish,15.3%,Defense,Sp. Atk,,,,,,
-Grafaiai,94,stat_alignment,3,Adamant,11.9%,Attack,Sp. Atk,,,,,,
-Grafaiai,94,stat_alignment,4,Timid,6.8%,Speed,Attack,,,,,,
-Grafaiai,94,stat_alignment,5,Careful,1.7%,Sp. Def,Sp. Atk,,,,,,
-Grafaiai,94,stat_alignment,6,Bold,1.7%,Defense,Attack,,,,,,
-Grafaiai,94,stat_points,1,,23.7%,,,27,0,18,0,11,10
-Grafaiai,94,stat_points,2,,18.6%,,,32,0,8,0,1,25
-Grafaiai,94,stat_points,3,,13.6%,,,32,0,20,0,14,0
-Grafaiai,94,stat_points,4,,10.2%,,,6,0,32,0,3,25
-Grafaiai,94,stat_points,5,,10.2%,,,32,0,2,0,0,32
-Grafaiai,94,stat_points,6,,8.5%,,,0,32,2,0,0,32
-Grafaiai,94,stat_points,7,,3.4%,,,2,32,0,0,0,32
-Grafaiai,94,stat_points,8,,3.4%,,,32,0,0,0,2,32
-Grafaiai,94,stat_points,9,,3.4%,,,32,0,32,0,2,0
-Grafaiai,94,stat_points,10,,3.4%,,,32,7,0,0,0,27
-Grafaiai,94,ability,1,Prankster,100.0%,,,,,,,,
+Grafaiai,103,move,1,Parting Shot,59.8%,,,,,,,,
+Grafaiai,103,move,2,Doodle,53.7%,,,,,,,,
+Grafaiai,103,move,3,Encore,50.0%,,,,,,,,
+Grafaiai,103,move,4,Super Fang,46.3%,,,,,,,,
+Grafaiai,103,move,5,Toxic,41.5%,,,,,,,,
+Grafaiai,103,move,6,Poison Jab,31.7%,,,,,,,,
+Grafaiai,103,move,7,Protect,24.4%,,,,,,,,
+Grafaiai,103,move,8,Toxic Spikes,24.4%,,,,,,,,
+Grafaiai,103,move,9,Helping Hand,14.6%,,,,,,,,
+Grafaiai,103,move,10,Gunk Shot,14.6%,,,,,,,,
+Grafaiai,103,held_item,1,Focus Sash,43.9%,,,,,,,,
+Grafaiai,103,held_item,2,Sitrus Berry,29.3%,,,,,,,,
+Grafaiai,103,held_item,3,Air Balloon,14.6%,,,,,,,,
+Grafaiai,103,held_item,4,Mental Herb,3.7%,,,,,,,,
+Grafaiai,103,held_item,5,Bright Powder,2.4%,,,,,,,,
+Grafaiai,103,held_item,6,Normal Gem,2.4%,,,,,,,,
+Grafaiai,103,held_item,7,Mirror Herb,1.2%,,,,,,,,
+Grafaiai,103,held_item,8,Iron Ball,1.2%,,,,,,,,
+Grafaiai,103,held_item,9,Psychic Seed,1.2%,,,,,,,,
+Grafaiai,103,teammate,1,Regigigas,,,,,,,,,
+Grafaiai,103,teammate,2,Dondozo,,,,,,,,,
+Grafaiai,103,teammate,3,Zangoose,,,,,,,,,
+Grafaiai,103,teammate,4,Tatsugiri,,,,,,,,,
+Grafaiai,103,teammate,5,Latios,,,,,,,,,
+Grafaiai,103,teammate,6,Regidrago,,,,,,,,,
+Grafaiai,103,teammate,7,Dragonite,,,,,,,,,
+Grafaiai,103,teammate,8,Grimmsnarl,,,,,,,,,
+Grafaiai,103,teammate,9,Gholdengo,,,,,,,,,
+Grafaiai,103,teammate,10,Raichu,,,,,,,,,
+Grafaiai,103,stat_alignment,1,Jolly,65.9%,Speed,Sp. Atk,,,,,,
+Grafaiai,103,stat_alignment,2,Adamant,11.0%,Attack,Sp. Atk,,,,,,
+Grafaiai,103,stat_alignment,3,Impish,11.0%,Defense,Sp. Atk,,,,,,
+Grafaiai,103,stat_alignment,4,Timid,6.1%,Speed,Attack,,,,,,
+Grafaiai,103,stat_alignment,5,Careful,4.9%,Sp. Def,Sp. Atk,,,,,,
+Grafaiai,103,stat_alignment,6,Bold,1.2%,Defense,Attack,,,,,,
+Grafaiai,103,stat_points,1,,17.1%,,,27,0,18,0,11,10
+Grafaiai,103,stat_points,2,,13.4%,,,32,0,8,0,1,25
+Grafaiai,103,stat_points,3,,12.2%,,,2,32,0,0,0,32
+Grafaiai,103,stat_points,4,,12.2%,,,32,0,0,0,2,32
+Grafaiai,103,stat_points,5,,9.8%,,,32,0,20,0,14,0
+Grafaiai,103,stat_points,6,,8.5%,,,32,0,2,0,0,32
+Grafaiai,103,stat_points,7,,7.3%,,,6,0,32,0,3,25
+Grafaiai,103,stat_points,8,,6.1%,,,0,32,2,0,0,32
+Grafaiai,103,stat_points,9,,3.7%,,,0,0,19,0,15,32
+Grafaiai,103,stat_points,10,,2.4%,,,21,0,32,0,0,13
+Grafaiai,103,ability,1,Prankster,98.8%,,,,,,,,
+Grafaiai,103,ability,2,Unburden,1.2%,,,,,,,,

@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arboliva,134,move,1,Giga Drain,98.2%,,,,,,,,
-Arboliva,134,move,2,Earth Power,67.9%,,,,,,,,
-Arboliva,134,move,3,Mirror Coat,48.2%,,,,,,,,
-Arboliva,134,move,4,Alluring Voice,39.3%,,,,,,,,
-Arboliva,134,move,5,Encore,33.9%,,,,,,,,
-Arboliva,134,move,6,Hyper Voice,25.0%,,,,,,,,
-Arboliva,134,move,7,Strength Sap,25.0%,,,,,,,,
-Arboliva,134,move,8,Memento,21.4%,,,,,,,,
-Arboliva,134,move,9,Leaf Storm,17.9%,,,,,,,,
-Arboliva,134,move,10,Leech Seed,17.9%,,,,,,,,
-Arboliva,134,held_item,1,Assault Vest,42.9%,,,,,,,,
-Arboliva,134,held_item,2,Focus Sash,23.2%,,,,,,,,
-Arboliva,134,held_item,3,Miracle Seed,21.4%,,,,,,,,
-Arboliva,134,held_item,4,Sitrus Berry,10.7%,,,,,,,,
-Arboliva,134,held_item,5,Life Orb,1.8%,,,,,,,,
-Arboliva,134,teammate,1,Heatran,,,,,,,,,
-Arboliva,134,teammate,2,Latias,,,,,,,,,
-Arboliva,134,teammate,3,Hippowdon,,,,,,,,,
-Arboliva,134,teammate,4,Lucario,,,,,,,,,
-Arboliva,134,teammate,5,Dondozo,,,,,,,,,
-Arboliva,134,teammate,6,Clefable,,,,,,,,,
-Arboliva,134,teammate,7,Salamence,,,,,,,,,
-Arboliva,134,teammate,8,Espathra,,,,,,,,,
-Arboliva,134,teammate,9,Charizard,,,,,,,,,
-Arboliva,134,teammate,10,Sylveon,,,,,,,,,
-Arboliva,134,stat_alignment,1,Modest,62.5%,Sp. Atk,Attack,,,,,,
-Arboliva,134,stat_alignment,2,Timid,21.4%,Speed,Attack,,,,,,
-Arboliva,134,stat_alignment,3,Bold,16.1%,Defense,Attack,,,,,,
-Arboliva,134,stat_points,1,,21.4%,,,0,0,0,32,2,32
-Arboliva,134,stat_points,2,,14.3%,,,32,0,10,15,9,0
-Arboliva,134,stat_points,3,,12.5%,,,32,0,0,32,2,0
-Arboliva,134,stat_points,4,,12.5%,,,32,0,2,32,0,0
-Arboliva,134,stat_points,5,,10.7%,,,32,0,22,0,12,0
-Arboliva,134,stat_points,6,,7.1%,,,32,0,0,32,0,0
-Arboliva,134,stat_points,7,,5.4%,,,32,0,0,22,1,11
-Arboliva,134,stat_points,8,,5.4%,,,32,0,1,32,1,0
-Arboliva,134,stat_points,9,,5.4%,,,32,0,32,0,0,0
-Arboliva,134,stat_points,10,,3.6%,,,32,0,29,5,0,0
-Arboliva,134,ability,1,Seed Sower,100.0%,,,,,,,,
+Arboliva,138,move,1,Giga Drain,87.8%,,,,,,,,
+Arboliva,138,move,2,Earth Power,74.4%,,,,,,,,
+Arboliva,138,move,3,Mirror Coat,57.8%,,,,,,,,
+Arboliva,138,move,4,Alluring Voice,41.1%,,,,,,,,
+Arboliva,138,move,5,Strength Sap,28.9%,,,,,,,,
+Arboliva,138,move,6,Encore,26.7%,,,,,,,,
+Arboliva,138,move,7,Hyper Voice,23.3%,,,,,,,,
+Arboliva,138,move,8,Memento,21.1%,,,,,,,,
+Arboliva,138,move,9,Leaf Storm,18.9%,,,,,,,,
+Arboliva,138,move,10,Leech Seed,16.7%,,,,,,,,
+Arboliva,138,held_item,1,Assault Vest,43.3%,,,,,,,,
+Arboliva,138,held_item,2,Focus Sash,22.2%,,,,,,,,
+Arboliva,138,held_item,3,Miracle Seed,13.3%,,,,,,,,
+Arboliva,138,held_item,4,Sitrus Berry,10.0%,,,,,,,,
+Arboliva,138,held_item,5,Life Orb,8.9%,,,,,,,,
+Arboliva,138,held_item,6,Leftovers,2.2%,,,,,,,,
+Arboliva,138,teammate,1,Dondozo,,,,,,,,,
+Arboliva,138,teammate,2,Heatran,,,,,,,,,
+Arboliva,138,teammate,3,Lucario,,,,,,,,,
+Arboliva,138,teammate,4,Latias,,,,,,,,,
+Arboliva,138,teammate,5,Garchomp,,,,,,,,,
+Arboliva,138,teammate,6,Clefable,,,,,,,,,
+Arboliva,138,teammate,7,Espathra,,,,,,,,,
+Arboliva,138,teammate,8,Gliscor,,,,,,,,,
+Arboliva,138,teammate,9,Hippowdon,,,,,,,,,
+Arboliva,138,teammate,10,Charizard,,,,,,,,,
+Arboliva,138,stat_alignment,1,Modest,62.2%,Sp. Atk,Attack,,,,,,
+Arboliva,138,stat_alignment,2,Timid,13.3%,Speed,Attack,,,,,,
+Arboliva,138,stat_alignment,3,Calm,12.2%,Sp. Def,Attack,,,,,,
+Arboliva,138,stat_alignment,4,Bold,12.2%,Defense,Attack,,,,,,
+Arboliva,138,stat_points,1,,20.0%,,,32,0,0,32,2,0
+Arboliva,138,stat_points,2,,13.3%,,,0,0,0,32,2,32
+Arboliva,138,stat_points,3,,8.9%,,,32,0,10,15,9,0
+Arboliva,138,stat_points,4,,8.9%,,,32,0,22,0,12,0
+Arboliva,138,stat_points,5,,7.8%,,,2,0,0,32,0,32
+Arboliva,138,stat_points,6,,7.8%,,,32,0,2,32,0,0
+Arboliva,138,stat_points,7,,6.7%,,,32,0,10,17,7,0
+Arboliva,138,stat_points,8,,4.4%,,,32,0,0,32,0,0
+Arboliva,138,stat_points,9,,3.3%,,,32,0,0,22,1,11
+Arboliva,138,stat_points,10,,3.3%,,,32,0,1,32,1,0
+Arboliva,138,ability,1,Seed Sower,100.0%,,,,,,,,

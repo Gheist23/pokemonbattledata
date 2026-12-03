@@ -1,28 +1,35 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Chimecho,198,move,1,Calm Mind,100.0%,,,,,,,,
-Chimecho,198,move,2,Recover,87.5%,,,,,,,,
-Chimecho,198,move,3,Psychic Noise,75.0%,,,,,,,,
-Chimecho,198,move,4,Flash Cannon,62.5%,,,,,,,,
-Chimecho,198,move,5,Draining Kiss,25.0%,,,,,,,,
-Chimecho,198,move,6,Substitute,12.5%,,,,,,,,
-Chimecho,198,move,7,Psyshock,12.5%,,,,,,,,
-Chimecho,198,move,8,Stored Power,12.5%,,,,,,,,
-Chimecho,198,move,9,Boomburst,12.5%,,,,,,,,
-Chimecho,198,held_item,1,Chimechite,100.0%,,,,,,,,
-Chimecho,198,teammate,1,Dragonite,,,,,,,,,
-Chimecho,198,teammate,2,Tyranitar,,,,,,,,,
-Chimecho,198,teammate,3,Swampert,,,,,,,,,
-Chimecho,198,teammate,4,Lucario,,,,,,,,,
-Chimecho,198,teammate,5,Rotom-Heat,,,,,,,,,
-Chimecho,198,teammate,6,Heatran,,,,,,,,,
-Chimecho,198,teammate,7,Rillaboom,,,,,,,,,
-Chimecho,198,teammate,8,Grumpig,,,,,,,,,
-Chimecho,198,teammate,9,Zangoose,,,,,,,,,
-Chimecho,198,teammate,10,Garchomp,,,,,,,,,
-Chimecho,198,stat_alignment,1,Modest,87.5%,Sp. Atk,Attack,,,,,,
-Chimecho,198,stat_alignment,2,Bold,12.5%,Defense,Attack,,,,,,
-Chimecho,198,stat_points,1,,62.5%,,,32,0,0,32,2,0
-Chimecho,198,stat_points,2,,12.5%,,,31,0,0,32,3,0
-Chimecho,198,stat_points,3,,12.5%,,,32,0,2,32,0,0
-Chimecho,198,stat_points,4,,12.5%,,,32,0,20,0,0,14
-Chimecho,198,ability,1,Levitate,100.0%,,,,,,,,
+Chimecho,178,move,1,Recover,96.7%,,,,,,,,
+Chimecho,178,move,2,Psychic Noise,76.7%,,,,,,,,
+Chimecho,178,move,3,Calm Mind,73.3%,,,,,,,,
+Chimecho,178,move,4,Boomburst,40.0%,,,,,,,,
+Chimecho,178,move,5,Yawn,16.7%,,,,,,,,
+Chimecho,178,move,6,Flash Cannon,16.7%,,,,,,,,
+Chimecho,178,move,7,Draining Kiss,16.7%,,,,,,,,
+Chimecho,178,move,8,Baton Pass,10.0%,,,,,,,,
+Chimecho,178,move,9,Future Sight,10.0%,,,,,,,,
+Chimecho,178,move,10,Metal Sound,10.0%,,,,,,,,
+Chimecho,178,held_item,1,Chimechite,100.0%,,,,,,,,
+Chimecho,178,teammate,1,Heatran,,,,,,,,,
+Chimecho,178,teammate,2,Garchomp,,,,,,,,,
+Chimecho,178,teammate,3,Dragonite,,,,,,,,,
+Chimecho,178,teammate,4,Rillaboom,,,,,,,,,
+Chimecho,178,teammate,5,Samurott-Hisui,,,,,,,,,
+Chimecho,178,teammate,6,Tyranitar,,,,,,,,,
+Chimecho,178,teammate,7,Glimmora,,,,,,,,,
+Chimecho,178,teammate,8,Dondozo,,,,,,,,,
+Chimecho,178,teammate,9,Swampert,,,,,,,,,
+Chimecho,178,teammate,10,Gliscor,,,,,,,,,
+Chimecho,178,stat_alignment,1,Modest,66.7%,Sp. Atk,Attack,,,,,,
+Chimecho,178,stat_alignment,2,Calm,20.0%,Sp. Def,Attack,,,,,,
+Chimecho,178,stat_alignment,3,Bold,13.3%,Defense,Attack,,,,,,
+Chimecho,178,stat_points,1,,20.0%,,,32,0,21,0,1,12
+Chimecho,178,stat_points,2,,16.7%,,,32,0,0,32,2,0
+Chimecho,178,stat_points,3,,16.7%,,,32,0,20,5,0,9
+Chimecho,178,stat_points,4,,13.3%,,,32,0,20,0,0,14
+Chimecho,178,stat_points,5,,10.0%,,,23,0,1,0,32,10
+Chimecho,178,stat_points,6,,10.0%,,,31,0,14,0,10,11
+Chimecho,178,stat_points,7,,6.7%,,,32,0,10,15,3,6
+Chimecho,178,stat_points,8,,3.3%,,,31,0,0,32,3,0
+Chimecho,178,stat_points,9,,3.3%,,,32,0,2,32,0,0
+Chimecho,178,ability,1,Levitate,100.0%,,,,,,,,

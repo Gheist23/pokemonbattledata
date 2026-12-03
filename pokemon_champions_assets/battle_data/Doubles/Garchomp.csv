@@ -1,49 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Garchomp,9,move,1,Protect,67.6%,,,,,,,,
-Garchomp,9,move,2,Dragon Claw,63.2%,,,,,,,,
-Garchomp,9,move,3,Rock Slide,57.5%,,,,,,,,
-Garchomp,9,move,4,Stomping Tantrum,50.8%,,,,,,,,
-Garchomp,9,move,5,Earthquake,44.8%,,,,,,,,
-Garchomp,9,move,6,Earth Power,30.5%,,,,,,,,
-Garchomp,9,move,7,Power Gem,26.2%,,,,,,,,
-Garchomp,9,move,8,Draco Meteor,18.3%,,,,,,,,
-Garchomp,9,move,9,Dragon Pulse,15.7%,,,,,,,,
-Garchomp,9,move,10,Poison Jab,9.0%,,,,,,,,
-Garchomp,9,held_item,1,Garchompite Z,33.0%,,,,,,,,
-Garchomp,9,held_item,2,Life Orb,29.4%,,,,,,,,
-Garchomp,9,held_item,3,Choice Scarf,24.2%,,,,,,,,
-Garchomp,9,held_item,4,Choice Band,7.0%,,,,,,,,
-Garchomp,9,held_item,5,Focus Sash,1.0%,,,,,,,,
-Garchomp,9,held_item,6,Roseli Berry,1.0%,,,,,,,,
-Garchomp,9,held_item,7,Garchompite,0.9%,,,,,,,,
-Garchomp,9,held_item,8,Soft Sand,0.8%,,,,,,,,
-Garchomp,9,held_item,9,Rocky Helmet,0.5%,,,,,,,,
-Garchomp,9,held_item,10,Leftovers,0.4%,,,,,,,,
-Garchomp,9,teammate,1,Rillaboom,,,,,,,,,
-Garchomp,9,teammate,2,Heatran,,,,,,,,,
-Garchomp,9,teammate,3,Whimsicott,,,,,,,,,
-Garchomp,9,teammate,4,Sneasler,,,,,,,,,
-Garchomp,9,teammate,5,Charizard,,,,,,,,,
-Garchomp,9,teammate,6,Regieleki,,,,,,,,,
-Garchomp,9,teammate,7,Froslass,,,,,,,,,
-Garchomp,9,teammate,8,Basculegion,,,,,,,,,
-Garchomp,9,teammate,9,Incineroar,,,,,,,,,
-Garchomp,9,teammate,10,Regidrago,,,,,,,,,
-Garchomp,9,stat_alignment,1,Jolly,36.6%,Speed,Sp. Atk,,,,,,
-Garchomp,9,stat_alignment,2,Adamant,30.0%,Attack,Sp. Atk,,,,,,
-Garchomp,9,stat_alignment,3,Modest,27.6%,Sp. Atk,Attack,,,,,,
-Garchomp,9,stat_alignment,4,Timid,5.4%,Speed,Attack,,,,,,
-Garchomp,9,stat_alignment,5,Serious,0.3%,,,,,,,,
-Garchomp,9,stat_alignment,6,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
-Garchomp,9,stat_points,1,,28.5%,,,2,32,0,0,0,32
-Garchomp,9,stat_points,2,,18.4%,,,2,0,0,32,0,32
-Garchomp,9,stat_points,3,,4.5%,,,0,30,4,0,0,32
-Garchomp,9,stat_points,4,,4.3%,,,6,28,0,0,0,32
-Garchomp,9,stat_points,5,,2.9%,,,0,0,2,32,0,32
-Garchomp,9,stat_points,6,,2.5%,,,0,32,0,0,0,32
-Garchomp,9,stat_points,7,,2.4%,,,4,30,0,0,0,32
-Garchomp,9,stat_points,8,,1.8%,,,0,30,3,0,1,32
-Garchomp,9,stat_points,9,,1.7%,,,0,32,2,0,0,32
-Garchomp,9,stat_points,10,,1.7%,,,24,10,0,0,4,28
-Garchomp,9,ability,1,Rough Skin,99.1%,,,,,,,,
-Garchomp,9,ability,2,Sand Veil,0.9%,,,,,,,,
+Garchomp,10,move,1,Protect,67.4%,,,,,,,,
+Garchomp,10,move,2,Dragon Claw,65.1%,,,,,,,,
+Garchomp,10,move,3,Rock Slide,57.6%,,,,,,,,
+Garchomp,10,move,4,Stomping Tantrum,53.9%,,,,,,,,
+Garchomp,10,move,5,Earthquake,44.8%,,,,,,,,
+Garchomp,10,move,6,Earth Power,28.4%,,,,,,,,
+Garchomp,10,move,7,Power Gem,25.5%,,,,,,,,
+Garchomp,10,move,8,Draco Meteor,17.3%,,,,,,,,
+Garchomp,10,move,9,Dragon Pulse,14.0%,,,,,,,,
+Garchomp,10,move,10,Poison Jab,9.9%,,,,,,,,
+Garchomp,10,held_item,1,Life Orb,32.2%,,,,,,,,
+Garchomp,10,held_item,2,Garchompite Z,30.6%,,,,,,,,
+Garchomp,10,held_item,3,Choice Scarf,22.2%,,,,,,,,
+Garchomp,10,held_item,4,Choice Band,7.2%,,,,,,,,
+Garchomp,10,held_item,5,Soft Sand,1.1%,,,,,,,,
+Garchomp,10,held_item,6,Focus Sash,1.0%,,,,,,,,
+Garchomp,10,held_item,7,Roseli Berry,1.0%,,,,,,,,
+Garchomp,10,held_item,8,Garchompite,0.9%,,,,,,,,
+Garchomp,10,held_item,9,Expert Belt,0.9%,,,,,,,,
+Garchomp,10,held_item,10,Rocky Helmet,0.7%,,,,,,,,
+Garchomp,10,teammate,1,Rillaboom,,,,,,,,,
+Garchomp,10,teammate,2,Heatran,,,,,,,,,
+Garchomp,10,teammate,3,Whimsicott,,,,,,,,,
+Garchomp,10,teammate,4,Sneasler,,,,,,,,,
+Garchomp,10,teammate,5,Charizard,,,,,,,,,
+Garchomp,10,teammate,6,Regieleki,,,,,,,,,
+Garchomp,10,teammate,7,Froslass,,,,,,,,,
+Garchomp,10,teammate,8,Basculegion,,,,,,,,,
+Garchomp,10,teammate,9,Incineroar,,,,,,,,,
+Garchomp,10,teammate,10,Primarina,,,,,,,,,
+Garchomp,10,stat_alignment,1,Jolly,40.1%,Speed,Sp. Atk,,,,,,
+Garchomp,10,stat_alignment,2,Adamant,28.6%,Attack,Sp. Atk,,,,,,
+Garchomp,10,stat_alignment,3,Modest,25.5%,Sp. Atk,Attack,,,,,,
+Garchomp,10,stat_alignment,4,Timid,5.1%,Speed,Attack,,,,,,
+Garchomp,10,stat_alignment,5,Impish,0.3%,Defense,Sp. Atk,,,,,,
+Garchomp,10,stat_alignment,6,Serious,0.2%,,,,,,,,
+Garchomp,10,stat_alignment,7,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
+Garchomp,10,stat_alignment,8,Brave,0.1%,Attack,Speed,,,,,,
+Garchomp,10,stat_alignment,9,Naughty,0.1%,Attack,Sp. Def,,,,,,
+Garchomp,10,stat_alignment,10,Naive,0.0%,Speed,Sp. Def,,,,,,
+Garchomp,10,stat_points,1,,30.3%,,,2,32,0,0,0,32
+Garchomp,10,stat_points,2,,15.8%,,,2,0,0,32,0,32
+Garchomp,10,stat_points,3,,4.6%,,,6,28,0,0,0,32
+Garchomp,10,stat_points,4,,4.6%,,,0,30,4,0,0,32
+Garchomp,10,stat_points,5,,2.7%,,,4,30,0,0,0,32
+Garchomp,10,stat_points,6,,2.2%,,,0,0,2,32,0,32
+Garchomp,10,stat_points,7,,2.2%,,,0,32,0,0,0,32
+Garchomp,10,stat_points,8,,1.9%,,,6,32,0,0,0,28
+Garchomp,10,stat_points,9,,1.8%,,,0,32,2,0,0,32
+Garchomp,10,stat_points,10,,1.2%,,,0,32,0,0,2,32
+Garchomp,10,ability,1,Rough Skin,99.3%,,,,,,,,
+Garchomp,10,ability,2,Sand Veil,0.7%,,,,,,,,

@@ -1,35 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Altaria,147,move,1,Hyper Voice,78.6%,,,,,,,,
-Altaria,147,move,2,Roost,71.4%,,,,,,,,
-Altaria,147,move,3,Cotton Guard,71.4%,,,,,,,,
-Altaria,147,move,4,Fire Spin,71.4%,,,,,,,,
-Altaria,147,move,5,Haze,21.4%,,,,,,,,
-Altaria,147,move,6,Protect,14.3%,,,,,,,,
-Altaria,147,move,7,Perish Song,14.3%,,,,,,,,
-Altaria,147,move,8,Helping Hand,7.1%,,,,,,,,
-Altaria,147,move,9,Feather Dance,7.1%,,,,,,,,
-Altaria,147,move,10,Tailwind,7.1%,,,,,,,,
-Altaria,147,held_item,1,Altarianite,85.7%,,,,,,,,
-Altaria,147,held_item,2,Sitrus Berry,7.1%,,,,,,,,
-Altaria,147,held_item,3,Choice Scarf,7.1%,,,,,,,,
-Altaria,147,teammate,1,Farigiraf,,,,,,,,,
-Altaria,147,teammate,2,Kingambit,,,,,,,,,
-Altaria,147,teammate,3,Camerupt,,,,,,,,,
-Altaria,147,teammate,4,Primarina,,,,,,,,,
-Altaria,147,teammate,5,Cinderace,,,,,,,,,
-Altaria,147,teammate,6,Rillaboom,,,,,,,,,
-Altaria,147,teammate,7,Raichu,,,,,,,,,
-Altaria,147,teammate,8,Gengar,,,,,,,,,
-Altaria,147,teammate,9,Typhlosion-Hisui,,,,,,,,,
-Altaria,147,teammate,10,Pelipper,,,,,,,,,
-Altaria,147,stat_alignment,1,Calm,71.4%,Sp. Def,Attack,,,,,,
-Altaria,147,stat_alignment,2,Jolly,7.1%,Speed,Sp. Atk,,,,,,
-Altaria,147,stat_alignment,3,Modest,7.1%,Sp. Atk,Attack,,,,,,
-Altaria,147,stat_alignment,4,Bold,7.1%,Defense,Attack,,,,,,
-Altaria,147,stat_alignment,5,Relaxed,7.1%,Defense,Speed,,,,,,
-Altaria,147,stat_points,1,,71.4%,,,32,0,2,0,32,0
-Altaria,147,stat_points,2,,7.1%,,,0,0,0,30,6,30
-Altaria,147,stat_points,3,,7.1%,,,2,32,0,0,0,32
-Altaria,147,stat_points,4,,7.1%,,,32,0,4,20,0,10
-Altaria,147,stat_points,5,,7.1%,,,32,0,20,0,14,0
-Altaria,147,ability,1,Cloud Nine,100.0%,,,,,,,,
+Altaria,136,move,1,Haze,60.6%,,,,,,,,
+Altaria,136,move,2,Hyper Voice,48.5%,,,,,,,,
+Altaria,136,move,3,Perish Song,39.4%,,,,,,,,
+Altaria,136,move,4,Dragon Pulse,36.4%,,,,,,,,
+Altaria,136,move,5,Moonblast,36.4%,,,,,,,,
+Altaria,136,move,6,Roost,30.3%,,,,,,,,
+Altaria,136,move,7,Cotton Guard,30.3%,,,,,,,,
+Altaria,136,move,8,Fire Spin,30.3%,,,,,,,,
+Altaria,136,move,9,Protect,27.3%,,,,,,,,
+Altaria,136,move,10,Flamethrower,12.1%,,,,,,,,
+Altaria,136,held_item,1,Altarianite,90.9%,,,,,,,,
+Altaria,136,held_item,2,Sitrus Berry,3.0%,,,,,,,,
+Altaria,136,held_item,3,Haban Berry,3.0%,,,,,,,,
+Altaria,136,held_item,4,Choice Scarf,3.0%,,,,,,,,
+Altaria,136,teammate,1,Rillaboom,,,,,,,,,
+Altaria,136,teammate,2,Farigiraf,,,,,,,,,
+Altaria,136,teammate,3,Sneasler,,,,,,,,,
+Altaria,136,teammate,4,Raichu,,,,,,,,,
+Altaria,136,teammate,5,Typhlosion-Hisui,,,,,,,,,
+Altaria,136,teammate,6,Milotic,,,,,,,,,
+Altaria,136,teammate,7,Kingambit,,,,,,,,,
+Altaria,136,teammate,8,Camerupt,,,,,,,,,
+Altaria,136,teammate,9,Primarina,,,,,,,,,
+Altaria,136,teammate,10,Cinderace,,,,,,,,,
+Altaria,136,stat_alignment,1,Modest,42.4%,Sp. Atk,Attack,,,,,,
+Altaria,136,stat_alignment,2,Calm,30.3%,Sp. Def,Attack,,,,,,
+Altaria,136,stat_alignment,3,Bold,12.1%,Defense,Attack,,,,,,
+Altaria,136,stat_alignment,4,Quiet,6.1%,Sp. Atk,Speed,,,,,,
+Altaria,136,stat_alignment,5,Timid,3.0%,Speed,Attack,,,,,,
+Altaria,136,stat_alignment,6,Jolly,3.0%,Speed,Sp. Atk,,,,,,
+Altaria,136,stat_alignment,7,Relaxed,3.0%,Defense,Speed,,,,,,
+Altaria,136,stat_points,1,,36.4%,,,0,0,0,30,6,30
+Altaria,136,stat_points,2,,30.3%,,,32,0,2,0,32,0
+Altaria,136,stat_points,3,,12.1%,,,32,0,4,20,0,10
+Altaria,136,stat_points,4,,6.1%,,,9,0,0,32,0,25
+Altaria,136,stat_points,5,,6.1%,,,31,0,0,32,3,0
+Altaria,136,stat_points,6,,3.0%,,,2,32,0,0,0,32
+Altaria,136,stat_points,7,,3.0%,,,32,0,2,0,0,32
+Altaria,136,stat_points,8,,3.0%,,,32,0,20,0,14,0
+Altaria,136,ability,1,Cloud Nine,100.0%,,,,,,,,

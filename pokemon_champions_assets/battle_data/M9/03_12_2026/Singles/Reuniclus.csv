@@ -1,29 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Reuniclus,207,move,1,Focus Blast,66.7%,,,,,,,,
-Reuniclus,207,move,2,Trick Room,66.7%,,,,,,,,
-Reuniclus,207,move,3,Grass Knot,66.7%,,,,,,,,
-Reuniclus,207,move,4,Psychic Noise,66.7%,,,,,,,,
-Reuniclus,207,move,5,Shadow Ball,50.0%,,,,,,,,
-Reuniclus,207,move,6,Psychic,33.3%,,,,,,,,
-Reuniclus,207,move,7,Recover,16.7%,,,,,,,,
-Reuniclus,207,move,8,Skill Swap,16.7%,,,,,,,,
-Reuniclus,207,move,9,Thunder,16.7%,,,,,,,,
-Reuniclus,207,held_item,1,Life Orb,83.3%,,,,,,,,
-Reuniclus,207,held_item,2,Sitrus Berry,16.7%,,,,,,,,
-Reuniclus,207,teammate,1,Mawile,,,,,,,,,
-Reuniclus,207,teammate,2,Salamence,,,,,,,,,
-Reuniclus,207,teammate,3,Porygon-Z,,,,,,,,,
-Reuniclus,207,teammate,4,Excadrill,,,,,,,,,
-Reuniclus,207,teammate,5,Golisopod,,,,,,,,,
-Reuniclus,207,teammate,6,Basculegion,,,,,,,,,
-Reuniclus,207,teammate,7,Ninetales-Alola,,,,,,,,,
-Reuniclus,207,teammate,8,Tyranitar,,,,,,,,,
-Reuniclus,207,teammate,9,Blaziken,,,,,,,,,
-Reuniclus,207,teammate,10,Milotic,,,,,,,,,
-Reuniclus,207,stat_alignment,1,Modest,100.0%,Sp. Atk,Attack,,,,,,
-Reuniclus,207,stat_points,1,,33.3%,,,32,0,0,32,2,0
-Reuniclus,207,stat_points,2,,33.3%,,,32,0,18,15,1,0
-Reuniclus,207,stat_points,3,,16.7%,,,22,0,10,32,2,0
-Reuniclus,207,stat_points,4,,16.7%,,,32,0,19,15,0,0
-Reuniclus,207,ability,1,Magic Guard,83.3%,,,,,,,,
-Reuniclus,207,ability,2,Regenerator,16.7%,,,,,,,,
+Reuniclus,192,move,1,Focus Blast,81.0%,,,,,,,,
+Reuniclus,192,move,2,Recover,52.4%,,,,,,,,
+Reuniclus,192,move,3,Psychic Noise,47.6%,,,,,,,,
+Reuniclus,192,move,4,Calm Mind,42.9%,,,,,,,,
+Reuniclus,192,move,5,Trick Room,42.9%,,,,,,,,
+Reuniclus,192,move,6,Grass Knot,42.9%,,,,,,,,
+Reuniclus,192,move,7,Psychic,28.6%,,,,,,,,
+Reuniclus,192,move,8,Stored Power,23.8%,,,,,,,,
+Reuniclus,192,move,9,Shadow Ball,14.3%,,,,,,,,
+Reuniclus,192,move,10,Acid Armor,9.5%,,,,,,,,
+Reuniclus,192,held_item,1,Life Orb,81.0%,,,,,,,,
+Reuniclus,192,held_item,2,Sitrus Berry,9.5%,,,,,,,,
+Reuniclus,192,held_item,3,Leftovers,9.5%,,,,,,,,
+Reuniclus,192,teammate,1,Mimikyu,,,,,,,,,
+Reuniclus,192,teammate,2,Mawile,,,,,,,,,
+Reuniclus,192,teammate,3,Salamence,,,,,,,,,
+Reuniclus,192,teammate,4,Clefable,,,,,,,,,
+Reuniclus,192,teammate,5,Garchomp,,,,,,,,,
+Reuniclus,192,teammate,6,Primarina,,,,,,,,,
+Reuniclus,192,teammate,7,Venusaur,,,,,,,,,
+Reuniclus,192,teammate,8,Umbreon,,,,,,,,,
+Reuniclus,192,teammate,9,Blaziken,,,,,,,,,
+Reuniclus,192,teammate,10,Cinderace,,,,,,,,,
+Reuniclus,192,stat_alignment,1,Modest,71.4%,Sp. Atk,Attack,,,,,,
+Reuniclus,192,stat_alignment,2,Bold,19.0%,Defense,Attack,,,,,,
+Reuniclus,192,stat_alignment,3,Relaxed,9.5%,Defense,Speed,,,,,,
+Reuniclus,192,stat_points,1,,28.6%,,,32,0,19,15,0,0
+Reuniclus,192,stat_points,2,,19.0%,,,32,0,32,0,0,2
+Reuniclus,192,stat_points,3,,14.3%,,,0,0,29,32,5,0
+Reuniclus,192,stat_points,4,,9.5%,,,22,0,10,32,2,0
+Reuniclus,192,stat_points,5,,9.5%,,,32,0,0,32,2,0
+Reuniclus,192,stat_points,6,,9.5%,,,32,0,16,0,17,0
+Reuniclus,192,stat_points,7,,9.5%,,,32,0,18,15,1,0
+Reuniclus,192,ability,1,Magic Guard,90.5%,,,,,,,,
+Reuniclus,192,ability,2,Regenerator,9.5%,,,,,,,,

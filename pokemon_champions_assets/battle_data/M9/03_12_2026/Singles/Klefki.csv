@@ -1,14 +1,25 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Klefki,229,move,1,Light Screen,100.0%,,,,,,,,
-Klefki,229,move,2,Reflect,100.0%,,,,,,,,
-Klefki,229,move,3,Steel Beam,100.0%,,,,,,,,
-Klefki,229,move,4,Thunder Wave,100.0%,,,,,,,,
-Klefki,229,held_item,1,Light Clay,100.0%,,,,,,,,
-Klefki,229,teammate,1,Clefable,,,,,,,,,
-Klefki,229,teammate,2,Slowbro,,,,,,,,,
-Klefki,229,teammate,3,Latias,,,,,,,,,
-Klefki,229,teammate,4,Garchomp,,,,,,,,,
-Klefki,229,teammate,5,Gholdengo,,,,,,,,,
-Klefki,229,stat_alignment,1,Calm,100.0%,Sp. Def,Attack,,,,,,
-Klefki,229,stat_points,1,,100.0%,,,29,0,5,0,32,0
-Klefki,229,ability,1,Prankster,100.0%,,,,,,,,
+Klefki,223,move,1,Light Screen,100.0%,,,,,,,,
+Klefki,223,move,2,Reflect,100.0%,,,,,,,,
+Klefki,223,move,3,Steel Beam,85.7%,,,,,,,,
+Klefki,223,move,4,Spikes,71.4%,,,,,,,,
+Klefki,223,move,5,Thunder Wave,28.6%,,,,,,,,
+Klefki,223,move,6,Dazzling Gleam,14.3%,,,,,,,,
+Klefki,223,held_item,1,Light Clay,100.0%,,,,,,,,
+Klefki,223,teammate,1,Sylveon,,,,,,,,,
+Klefki,223,teammate,2,Hatterene,,,,,,,,,
+Klefki,223,teammate,3,Regidrago,,,,,,,,,
+Klefki,223,teammate,4,Latias,,,,,,,,,
+Klefki,223,teammate,5,Krookodile,,,,,,,,,
+Klefki,223,teammate,6,Espathra,,,,,,,,,
+Klefki,223,teammate,7,Blaziken,,,,,,,,,
+Klefki,223,teammate,8,Garchomp,,,,,,,,,
+Klefki,223,teammate,9,Dondozo,,,,,,,,,
+Klefki,223,teammate,10,Clefable,,,,,,,,,
+Klefki,223,stat_alignment,1,Calm,85.7%,Sp. Def,Attack,,,,,,
+Klefki,223,stat_alignment,2,Bold,14.3%,Defense,Attack,,,,,,
+Klefki,223,stat_points,1,,57.1%,,,32,0,20,0,13,1
+Klefki,223,stat_points,2,,14.3%,,,29,0,5,0,32,0
+Klefki,223,stat_points,3,,14.3%,,,32,0,0,2,32,0
+Klefki,223,stat_points,4,,14.3%,,,32,0,32,0,2,0
+Klefki,223,ability,1,Prankster,100.0%,,,,,,,,

@@ -1,15 +1,25 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Garganacl,203,move,1,Recover,100.0%,,,,,,,,
 Garganacl,203,move,2,Iron Defense,100.0%,,,,,,,,
-Garganacl,203,move,3,Body Press,100.0%,,,,,,,,
-Garganacl,203,move,4,Salt Cure,100.0%,,,,,,,,
-Garganacl,203,held_item,1,Leftovers,100.0%,,,,,,,,
+Garganacl,203,move,3,Body Press,92.9%,,,,,,,,
+Garganacl,203,move,4,Salt Cure,92.9%,,,,,,,,
+Garganacl,203,move,5,Smack Down,7.1%,,,,,,,,
+Garganacl,203,move,6,Fissure,7.1%,,,,,,,,
+Garganacl,203,held_item,1,Leftovers,92.9%,,,,,,,,
+Garganacl,203,held_item,2,Sitrus Berry,7.1%,,,,,,,,
 Garganacl,203,teammate,1,Garchomp,,,,,,,,,
 Garganacl,203,teammate,2,Heatran,,,,,,,,,
 Garganacl,203,teammate,3,Primarina,,,,,,,,,
 Garganacl,203,teammate,4,Golisopod,,,,,,,,,
-Garganacl,203,teammate,5,Latios,,,,,,,,,
-Garganacl,203,teammate,6,Metagross,,,,,,,,,
-Garganacl,203,stat_alignment,1,Careful,100.0%,Sp. Def,Sp. Atk,,,,,,
-Garganacl,203,stat_points,1,,100.0%,,,32,0,4,0,30,0
+Garganacl,203,teammate,5,Pinsir,,,,,,,,,
+Garganacl,203,teammate,6,Zangoose,,,,,,,,,
+Garganacl,203,teammate,7,Latios,,,,,,,,,
+Garganacl,203,teammate,8,Hippowdon,,,,,,,,,
+Garganacl,203,teammate,9,Greninja-Bond,,,,,,,,,
+Garganacl,203,teammate,10,Sylveon,,,,,,,,,
+Garganacl,203,stat_alignment,1,Careful,57.1%,Sp. Def,Sp. Atk,,,,,,
+Garganacl,203,stat_alignment,2,Impish,42.9%,Defense,Sp. Atk,,,,,,
+Garganacl,203,stat_points,1,,50.0%,,,32,0,4,0,30,0
+Garganacl,203,stat_points,2,,42.9%,,,32,0,32,0,2,0
+Garganacl,203,stat_points,3,,7.1%,,,32,0,11,0,23,0
 Garganacl,203,ability,1,Purifying Salt,100.0%,,,,,,,,

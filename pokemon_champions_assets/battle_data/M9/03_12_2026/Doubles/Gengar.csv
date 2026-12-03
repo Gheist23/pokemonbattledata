@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gengar,33,move,1,Shadow Ball,98.3%,,,,,,,,
-Gengar,33,move,2,Protect,98.0%,,,,,,,,
-Gengar,33,move,3,Sludge Bomb,86.9%,,,,,,,,
-Gengar,33,move,4,Perish Song,57.5%,,,,,,,,
-Gengar,33,move,5,Disable,22.7%,,,,,,,,
-Gengar,33,move,6,Icy Wind,7.8%,,,,,,,,
-Gengar,33,move,7,Substitute,6.5%,,,,,,,,
-Gengar,33,move,8,Skill Swap,5.6%,,,,,,,,
-Gengar,33,move,9,Haze,3.3%,,,,,,,,
-Gengar,33,move,10,Trick Room,3.3%,,,,,,,,
-Gengar,33,held_item,1,Gengarite,96.0%,,,,,,,,
-Gengar,33,held_item,2,Focus Sash,4.0%,,,,,,,,
-Gengar,33,teammate,1,Rillaboom,,,,,,,,,
-Gengar,33,teammate,2,Incineroar,,,,,,,,,
-Gengar,33,teammate,3,Dondozo,,,,,,,,,
-Gengar,33,teammate,4,Regidrago,,,,,,,,,
-Gengar,33,teammate,5,Tatsugiri,,,,,,,,,
-Gengar,33,teammate,6,Whimsicott,,,,,,,,,
-Gengar,33,teammate,7,Heatran,,,,,,,,,
-Gengar,33,teammate,8,Terrakion,,,,,,,,,
-Gengar,33,teammate,9,Primarina,,,,,,,,,
-Gengar,33,teammate,10,Politoed,,,,,,,,,
-Gengar,33,stat_alignment,1,Modest,56.1%,Sp. Atk,Attack,,,,,,
-Gengar,33,stat_alignment,2,Timid,40.3%,Speed,Attack,,,,,,
-Gengar,33,stat_alignment,3,Bold,2.5%,Defense,Attack,,,,,,
-Gengar,33,stat_alignment,4,Calm,0.7%,Sp. Def,Attack,,,,,,
-Gengar,33,stat_alignment,5,Sassy,0.3%,Sp. Def,Speed,,,,,,
-Gengar,33,stat_alignment,6,Quiet,0.2%,Sp. Atk,Speed,,,,,,
-Gengar,33,stat_points,1,,11.1%,,,2,0,0,32,0,32
-Gengar,33,stat_points,2,,9.8%,,,32,0,5,0,0,29
-Gengar,33,stat_points,3,,6.0%,,,32,0,0,2,21,11
-Gengar,33,stat_points,4,,5.5%,,,10,0,6,17,1,32
-Gengar,33,stat_points,5,,4.8%,,,32,0,4,0,23,7
-Gengar,33,stat_points,6,,4.5%,,,10,0,0,24,0,32
-Gengar,33,stat_points,7,,4.3%,,,32,0,11,0,16,7
-Gengar,33,stat_points,8,,3.6%,,,30,0,0,1,28,7
-Gengar,33,stat_points,9,,3.3%,,,26,0,20,3,10,7
-Gengar,33,stat_points,10,,3.2%,,,17,0,0,32,7,10
-Gengar,33,ability,1,Cursed Body,100.0%,,,,,,,,
+Gengar,34,move,1,Shadow Ball,98.6%,,,,,,,,
+Gengar,34,move,2,Protect,98.0%,,,,,,,,
+Gengar,34,move,3,Sludge Bomb,86.3%,,,,,,,,
+Gengar,34,move,4,Perish Song,54.7%,,,,,,,,
+Gengar,34,move,5,Disable,28.5%,,,,,,,,
+Gengar,34,move,6,Icy Wind,10.7%,,,,,,,,
+Gengar,34,move,7,Substitute,5.8%,,,,,,,,
+Gengar,34,move,8,Skill Swap,3.5%,,,,,,,,
+Gengar,34,move,9,Destiny Bond,2.9%,,,,,,,,
+Gengar,34,move,10,Haze,2.7%,,,,,,,,
+Gengar,34,held_item,1,Gengarite,96.8%,,,,,,,,
+Gengar,34,held_item,2,Focus Sash,3.0%,,,,,,,,
+Gengar,34,held_item,3,Choice Scarf,0.2%,,,,,,,,
+Gengar,34,teammate,1,Rillaboom,,,,,,,,,
+Gengar,34,teammate,2,Incineroar,,,,,,,,,
+Gengar,34,teammate,3,Regidrago,,,,,,,,,
+Gengar,34,teammate,4,Dondozo,,,,,,,,,
+Gengar,34,teammate,5,Whimsicott,,,,,,,,,
+Gengar,34,teammate,6,Tatsugiri,,,,,,,,,
+Gengar,34,teammate,7,Heatran,,,,,,,,,
+Gengar,34,teammate,8,Terrakion,,,,,,,,,
+Gengar,34,teammate,9,Primarina,,,,,,,,,
+Gengar,34,teammate,10,Politoed,,,,,,,,,
+Gengar,34,stat_alignment,1,Modest,53.0%,Sp. Atk,Attack,,,,,,
+Gengar,34,stat_alignment,2,Timid,42.2%,Speed,Attack,,,,,,
+Gengar,34,stat_alignment,3,Calm,3.0%,Sp. Def,Attack,,,,,,
+Gengar,34,stat_alignment,4,Bold,1.5%,Defense,Attack,,,,,,
+Gengar,34,stat_alignment,5,Sassy,0.2%,Sp. Def,Speed,,,,,,
+Gengar,34,stat_alignment,6,Quiet,0.1%,Sp. Atk,Speed,,,,,,
+Gengar,34,stat_points,1,,13.8%,,,32,0,5,0,0,29
+Gengar,34,stat_points,2,,10.5%,,,2,0,0,32,0,32
+Gengar,34,stat_points,3,,5.9%,,,32,0,0,2,21,11
+Gengar,34,stat_points,4,,3.5%,,,10,0,0,24,0,32
+Gengar,34,stat_points,5,,3.5%,,,32,0,11,0,16,7
+Gengar,34,stat_points,6,,3.4%,,,10,0,6,17,1,32
+Gengar,34,stat_points,7,,3.0%,,,32,0,4,0,23,7
+Gengar,34,stat_points,8,,2.9%,,,32,0,0,0,26,8
+Gengar,34,stat_points,9,,2.2%,,,30,0,0,1,28,7
+Gengar,34,stat_points,10,,2.0%,,,26,0,20,3,10,7
+Gengar,34,ability,1,Cursed Body,100.0%,,,,,,,,

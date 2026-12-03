@@ -1,35 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hippowdon,115,move,1,High Horsepower,100.0%,,,,,,,,
-Hippowdon,115,move,2,Protect,97.1%,,,,,,,,
-Hippowdon,115,move,3,Yawn,94.1%,,,,,,,,
-Hippowdon,115,move,4,Stone Edge,55.9%,,,,,,,,
-Hippowdon,115,move,5,Slack Off,41.2%,,,,,,,,
-Hippowdon,115,move,6,Rest,2.9%,,,,,,,,
-Hippowdon,115,move,7,Whirlwind,2.9%,,,,,,,,
-Hippowdon,115,move,8,Stealth Rock,2.9%,,,,,,,,
-Hippowdon,115,move,9,Body Press,2.9%,,,,,,,,
-Hippowdon,115,held_item,1,Leftovers,85.3%,,,,,,,,
-Hippowdon,115,held_item,2,Sitrus Berry,8.8%,,,,,,,,
-Hippowdon,115,held_item,3,Rocky Helmet,2.9%,,,,,,,,
-Hippowdon,115,held_item,4,Grassy Seed,2.9%,,,,,,,,
-Hippowdon,115,teammate,1,Rillaboom,,,,,,,,,
-Hippowdon,115,teammate,2,Sneasler,,,,,,,,,
-Hippowdon,115,teammate,3,Garchomp,,,,,,,,,
-Hippowdon,115,teammate,4,Kingambit,,,,,,,,,
-Hippowdon,115,teammate,5,Delphox,,,,,,,,,
-Hippowdon,115,teammate,6,Gengar,,,,,,,,,
-Hippowdon,115,teammate,7,Incineroar,,,,,,,,,
-Hippowdon,115,teammate,8,Primarina,,,,,,,,,
-Hippowdon,115,teammate,9,Heatran,,,,,,,,,
-Hippowdon,115,teammate,10,Sinistcha,,,,,,,,,
-Hippowdon,115,stat_alignment,1,Impish,52.9%,Defense,Sp. Atk,,,,,,
-Hippowdon,115,stat_alignment,2,Careful,44.1%,Sp. Def,Sp. Atk,,,,,,
-Hippowdon,115,stat_alignment,3,Sassy,2.9%,Sp. Def,Speed,,,,,,
-Hippowdon,115,stat_points,1,,38.2%,,,12,0,22,0,32,0
-Hippowdon,115,stat_points,2,,29.4%,,,30,0,5,0,31,0
-Hippowdon,115,stat_points,3,,11.8%,,,26,6,2,0,32,0
-Hippowdon,115,stat_points,4,,11.8%,,,32,0,2,0,32,0
-Hippowdon,115,stat_points,5,,2.9%,,,2,32,32,0,0,0
-Hippowdon,115,stat_points,6,,2.9%,,,32,0,0,0,32,0
-Hippowdon,115,stat_points,7,,2.9%,,,32,0,6,0,28,0
-Hippowdon,115,ability,1,Sand Stream,100.0%,,,,,,,,
+Hippowdon,123,move,1,High Horsepower,100.0%,,,,,,,,
+Hippowdon,123,move,2,Yawn,93.6%,,,,,,,,
+Hippowdon,123,move,3,Protect,80.9%,,,,,,,,
+Hippowdon,123,move,4,Slack Off,46.8%,,,,,,,,
+Hippowdon,123,move,5,Stone Edge,42.6%,,,,,,,,
+Hippowdon,123,move,6,Rock Slide,17.0%,,,,,,,,
+Hippowdon,123,move,7,Whirlwind,8.5%,,,,,,,,
+Hippowdon,123,move,8,Rest,2.1%,,,,,,,,
+Hippowdon,123,move,9,Superpower,2.1%,,,,,,,,
+Hippowdon,123,move,10,Iron Head,2.1%,,,,,,,,
+Hippowdon,123,held_item,1,Leftovers,74.5%,,,,,,,,
+Hippowdon,123,held_item,2,Grassy Seed,10.6%,,,,,,,,
+Hippowdon,123,held_item,3,Sitrus Berry,8.5%,,,,,,,,
+Hippowdon,123,held_item,4,Rocky Helmet,4.3%,,,,,,,,
+Hippowdon,123,held_item,5,Choice Band,2.1%,,,,,,,,
+Hippowdon,123,teammate,1,Rillaboom,,,,,,,,,
+Hippowdon,123,teammate,2,Sneasler,,,,,,,,,
+Hippowdon,123,teammate,3,Garchomp,,,,,,,,,
+Hippowdon,123,teammate,4,Kingambit,,,,,,,,,
+Hippowdon,123,teammate,5,Delphox,,,,,,,,,
+Hippowdon,123,teammate,6,Gengar,,,,,,,,,
+Hippowdon,123,teammate,7,Incineroar,,,,,,,,,
+Hippowdon,123,teammate,8,Primarina,,,,,,,,,
+Hippowdon,123,teammate,9,Heatran,,,,,,,,,
+Hippowdon,123,teammate,10,Regidrago,,,,,,,,,
+Hippowdon,123,stat_alignment,1,Impish,55.3%,Defense,Sp. Atk,,,,,,
+Hippowdon,123,stat_alignment,2,Careful,40.4%,Sp. Def,Sp. Atk,,,,,,
+Hippowdon,123,stat_alignment,3,Brave,2.1%,Attack,Speed,,,,,,
+Hippowdon,123,stat_alignment,4,Sassy,2.1%,Sp. Def,Speed,,,,,,
+Hippowdon,123,stat_points,1,,36.2%,,,12,0,22,0,32,0
+Hippowdon,123,stat_points,2,,21.3%,,,30,0,5,0,31,0
+Hippowdon,123,stat_points,3,,17.0%,,,32,0,2,0,32,0
+Hippowdon,123,stat_points,4,,8.5%,,,26,6,2,0,32,0
+Hippowdon,123,stat_points,5,,8.5%,,,32,0,18,0,14,0
+Hippowdon,123,stat_points,6,,2.1%,,,2,32,32,0,0,0
+Hippowdon,123,stat_points,7,,2.1%,,,32,0,0,0,32,0
+Hippowdon,123,stat_points,8,,2.1%,,,32,0,6,0,28,0
+Hippowdon,123,stat_points,9,,2.1%,,,32,32,0,0,2,0
+Hippowdon,123,ability,1,Sand Stream,100.0%,,,,,,,,

@@ -1,33 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Chesnaught,107,move,1,Synthesis,100.0%,,,,,,,,
-Chesnaught,107,move,2,Body Press,100.0%,,,,,,,,
-Chesnaught,107,move,3,Leech Seed,80.3%,,,,,,,,
-Chesnaught,107,move,4,Seed Bomb,64.1%,,,,,,,,
-Chesnaught,107,move,5,Iron Defense,24.8%,,,,,,,,
-Chesnaught,107,move,6,Wood Hammer,17.9%,,,,,,,,
-Chesnaught,107,move,7,Spiky Shield,11.1%,,,,,,,,
-Chesnaught,107,move,8,Knock Off,0.9%,,,,,,,,
-Chesnaught,107,move,9,Earthquake,0.9%,,,,,,,,
-Chesnaught,107,held_item,1,Chesnaughtite,82.1%,,,,,,,,
-Chesnaught,107,held_item,2,Sitrus Berry,16.2%,,,,,,,,
-Chesnaught,107,held_item,3,Leftovers,1.7%,,,,,,,,
+Chesnaught,107,move,1,Body Press,97.7%,,,,,,,,
+Chesnaught,107,move,2,Synthesis,97.2%,,,,,,,,
+Chesnaught,107,move,3,Leech Seed,55.6%,,,,,,,,
+Chesnaught,107,move,4,Iron Defense,49.1%,,,,,,,,
+Chesnaught,107,move,5,Seed Bomb,38.0%,,,,,,,,
+Chesnaught,107,move,6,Wood Hammer,22.2%,,,,,,,,
+Chesnaught,107,move,7,Earthquake,19.4%,,,,,,,,
+Chesnaught,107,move,8,Spiky Shield,18.1%,,,,,,,,
+Chesnaught,107,move,9,Knock Off,2.8%,,,,,,,,
+Chesnaught,107,held_item,1,Chesnaughtite,69.9%,,,,,,,,
+Chesnaught,107,held_item,2,Sitrus Berry,21.3%,,,,,,,,
+Chesnaught,107,held_item,3,Rocky Helmet,7.9%,,,,,,,,
+Chesnaught,107,held_item,4,Leftovers,0.9%,,,,,,,,
 Chesnaught,107,teammate,1,Heatran,,,,,,,,,
 Chesnaught,107,teammate,2,Garchomp,,,,,,,,,
-Chesnaught,107,teammate,3,Primarina,,,,,,,,,
-Chesnaught,107,teammate,4,Metagross,,,,,,,,,
-Chesnaught,107,teammate,5,Latios,,,,,,,,,
-Chesnaught,107,teammate,6,Latias,,,,,,,,,
-Chesnaught,107,teammate,7,Greninja-Bond,,,,,,,,,
-Chesnaught,107,teammate,8,Kingambit,,,,,,,,,
-Chesnaught,107,teammate,9,Slowking-Galar,,,,,,,,,
-Chesnaught,107,teammate,10,Clefable,,,,,,,,,
-Chesnaught,107,stat_alignment,1,Jolly,64.1%,Speed,Sp. Atk,,,,,,
-Chesnaught,107,stat_alignment,2,Impish,35.9%,Defense,Sp. Atk,,,,,,
-Chesnaught,107,stat_points,1,,55.6%,,,32,0,6,0,0,28
-Chesnaught,107,stat_points,2,,15.4%,,,32,0,32,0,0,2
-Chesnaught,107,stat_points,3,,12.0%,,,32,0,32,0,2,0
-Chesnaught,107,stat_points,4,,8.5%,,,32,0,9,0,0,25
-Chesnaught,107,stat_points,5,,5.1%,,,32,0,28,0,0,6
-Chesnaught,107,stat_points,6,,2.6%,,,32,0,20,0,0,14
-Chesnaught,107,stat_points,7,,0.9%,,,32,3,31,0,0,0
-Chesnaught,107,ability,1,Bulletproof,100.0%,,,,,,,,
+Chesnaught,107,teammate,3,Latios,,,,,,,,,
+Chesnaught,107,teammate,4,Primarina,,,,,,,,,
+Chesnaught,107,teammate,5,Metagross,,,,,,,,,
+Chesnaught,107,teammate,6,Slowking-Galar,,,,,,,,,
+Chesnaught,107,teammate,7,Latias,,,,,,,,,
+Chesnaught,107,teammate,8,Greninja-Bond,,,,,,,,,
+Chesnaught,107,teammate,9,Dondozo,,,,,,,,,
+Chesnaught,107,teammate,10,Dragonite,,,,,,,,,
+Chesnaught,107,stat_alignment,1,Impish,64.8%,Defense,Sp. Atk,,,,,,
+Chesnaught,107,stat_alignment,2,Jolly,34.7%,Speed,Sp. Atk,,,,,,
+Chesnaught,107,stat_alignment,3,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Chesnaught,107,stat_points,1,,30.1%,,,32,0,6,0,0,28
+Chesnaught,107,stat_points,2,,29.2%,,,32,0,32,0,2,0
+Chesnaught,107,stat_points,3,,8.3%,,,32,0,32,0,0,2
+Chesnaught,107,stat_points,4,,7.4%,,,32,0,28,0,6,0
+Chesnaught,107,stat_points,5,,6.9%,,,20,0,32,0,0,14
+Chesnaught,107,stat_points,6,,4.6%,,,32,0,9,0,0,25
+Chesnaught,107,stat_points,7,,3.7%,,,18,0,32,0,0,16
+Chesnaught,107,stat_points,8,,3.2%,,,32,0,20,0,0,14
+Chesnaught,107,stat_points,9,,2.8%,,,32,0,28,0,0,6
+Chesnaught,107,stat_points,10,,1.9%,,,32,0,0,0,32,2
+Chesnaught,107,ability,1,Bulletproof,92.1%,,,,,,,,
+Chesnaught,107,ability,2,Overgrow,7.9%,,,,,,,,

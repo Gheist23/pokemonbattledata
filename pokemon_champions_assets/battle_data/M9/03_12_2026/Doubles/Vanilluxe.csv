@@ -1,26 +1,35 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Vanilluxe,138,move,1,Freeze-Dry,100.0%,,,,,,,,
-Vanilluxe,138,move,2,Blizzard,100.0%,,,,,,,,
-Vanilluxe,138,move,3,Icy Wind,94.7%,,,,,,,,
-Vanilluxe,138,move,4,Sheer Cold,89.5%,,,,,,,,
-Vanilluxe,138,move,5,Weather Ball,5.3%,,,,,,,,
-Vanilluxe,138,move,6,Flash Cannon,5.3%,,,,,,,,
-Vanilluxe,138,move,7,Aurora Veil,5.3%,,,,,,,,
-Vanilluxe,138,held_item,1,Choice Scarf,100.0%,,,,,,,,
-Vanilluxe,138,teammate,1,Raichu,,,,,,,,,
-Vanilluxe,138,teammate,2,Registeel,,,,,,,,,
-Vanilluxe,138,teammate,3,Rillaboom,,,,,,,,,
-Vanilluxe,138,teammate,4,Regidrago,,,,,,,,,
-Vanilluxe,138,teammate,5,Maushold-Four,,,,,,,,,
-Vanilluxe,138,teammate,6,Greninja,,,,,,,,,
-Vanilluxe,138,teammate,7,Regieleki,,,,,,,,,
-Vanilluxe,138,teammate,8,Dondozo,,,,,,,,,
-Vanilluxe,138,teammate,9,Tatsugiri-Stretchy,,,,,,,,,
-Vanilluxe,138,teammate,10,Arcanine-Hisui,,,,,,,,,
-Vanilluxe,138,stat_alignment,1,Timid,73.7%,Speed,Attack,,,,,,
-Vanilluxe,138,stat_alignment,2,Mild,26.3%,Sp. Atk,Defense,,,,,,
-Vanilluxe,138,stat_points,1,,47.4%,,,0,0,2,32,0,32
-Vanilluxe,138,stat_points,2,,31.6%,,,2,0,0,32,0,32
-Vanilluxe,138,stat_points,3,,15.8%,,,1,0,1,32,0,32
-Vanilluxe,138,stat_points,4,,5.3%,,,1,0,0,32,1,32
-Vanilluxe,138,ability,1,Snow Warning,100.0%,,,,,,,,
+Vanilluxe,150,move,1,Freeze-Dry,100.0%,,,,,,,,
+Vanilluxe,150,move,2,Blizzard,100.0%,,,,,,,,
+Vanilluxe,150,move,3,Icy Wind,72.0%,,,,,,,,
+Vanilluxe,150,move,4,Sheer Cold,68.0%,,,,,,,,
+Vanilluxe,150,move,5,Ice Shard,24.0%,,,,,,,,
+Vanilluxe,150,move,6,Protect,20.0%,,,,,,,,
+Vanilluxe,150,move,7,Weather Ball,4.0%,,,,,,,,
+Vanilluxe,150,move,8,Flash Cannon,4.0%,,,,,,,,
+Vanilluxe,150,move,9,Frost Breath,4.0%,,,,,,,,
+Vanilluxe,150,move,10,Aurora Veil,4.0%,,,,,,,,
+Vanilluxe,150,held_item,1,Choice Scarf,76.0%,,,,,,,,
+Vanilluxe,150,held_item,2,Never-Melt Ice,20.0%,,,,,,,,
+Vanilluxe,150,held_item,3,Assault Vest,4.0%,,,,,,,,
+Vanilluxe,150,teammate,1,Raichu,,,,,,,,,
+Vanilluxe,150,teammate,2,Rillaboom,,,,,,,,,
+Vanilluxe,150,teammate,3,Regieleki,,,,,,,,,
+Vanilluxe,150,teammate,4,Registeel,,,,,,,,,
+Vanilluxe,150,teammate,5,Regidrago,,,,,,,,,
+Vanilluxe,150,teammate,6,Maushold-Four,,,,,,,,,
+Vanilluxe,150,teammate,7,Heatran,,,,,,,,,
+Vanilluxe,150,teammate,8,Greninja,,,,,,,,,
+Vanilluxe,150,teammate,9,Dondozo,,,,,,,,,
+Vanilluxe,150,teammate,10,Tatsugiri-Stretchy,,,,,,,,,
+Vanilluxe,150,stat_alignment,1,Timid,56.0%,Speed,Attack,,,,,,
+Vanilluxe,150,stat_alignment,2,Mild,20.0%,Sp. Atk,Defense,,,,,,
+Vanilluxe,150,stat_alignment,3,Quiet,20.0%,Sp. Atk,Speed,,,,,,
+Vanilluxe,150,stat_alignment,4,Modest,4.0%,Sp. Atk,Attack,,,,,,
+Vanilluxe,150,stat_points,1,,36.0%,,,0,0,2,32,0,32
+Vanilluxe,150,stat_points,2,,24.0%,,,2,0,0,32,0,32
+Vanilluxe,150,stat_points,3,,20.0%,,,32,0,1,32,1,0
+Vanilluxe,150,stat_points,4,,12.0%,,,1,0,1,32,0,32
+Vanilluxe,150,stat_points,5,,4.0%,,,1,0,0,32,1,32
+Vanilluxe,150,stat_points,6,,4.0%,,,29,0,2,31,2,2
+Vanilluxe,150,ability,1,Snow Warning,100.0%,,,,,,,,

@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Absol,90,move,1,Shadow Claw,100.0%,,,,,,,,
-Absol,90,move,2,Sucker Punch,96.1%,,,,,,,,
-Absol,90,move,3,Close Combat,91.6%,,,,,,,,
-Absol,90,move,4,Swords Dance,88.7%,,,,,,,,
-Absol,90,move,5,Substitute,4.4%,,,,,,,,
-Absol,90,move,6,Night Slash,4.4%,,,,,,,,
-Absol,90,move,7,Perish Song,3.0%,,,,,,,,
-Absol,90,move,8,X-Scissor,3.0%,,,,,,,,
-Absol,90,move,9,Focus Energy,2.0%,,,,,,,,
-Absol,90,move,10,Knock Off,2.0%,,,,,,,,
-Absol,90,held_item,1,Absolite Z,100.0%,,,,,,,,
-Absol,90,teammate,1,Heatran,,,,,,,,,
-Absol,90,teammate,2,Gliscor,,,,,,,,,
-Absol,90,teammate,3,Latias,,,,,,,,,
-Absol,90,teammate,4,Garchomp,,,,,,,,,
-Absol,90,teammate,5,Primarina,,,,,,,,,
-Absol,90,teammate,6,Azumarill,,,,,,,,,
-Absol,90,teammate,7,Regidrago,,,,,,,,,
-Absol,90,teammate,8,Gyarados,,,,,,,,,
-Absol,90,teammate,9,Zangoose,,,,,,,,,
-Absol,90,teammate,10,Ninetales-Alola,,,,,,,,,
-Absol,90,stat_alignment,1,Jolly,63.1%,Speed,Sp. Atk,,,,,,
-Absol,90,stat_alignment,2,Adamant,36.0%,Attack,Sp. Atk,,,,,,
-Absol,90,stat_alignment,3,Hasty,1.0%,Speed,Defense,,,,,,
-Absol,90,stat_points,1,,28.6%,,,2,32,0,0,0,32
-Absol,90,stat_points,2,,20.7%,,,1,32,1,0,0,32
-Absol,90,stat_points,3,,15.8%,,,1,32,0,0,1,32
-Absol,90,stat_points,4,,12.8%,,,27,11,1,0,12,15
-Absol,90,stat_points,5,,4.4%,,,11,32,1,0,0,22
-Absol,90,stat_points,6,,4.4%,,,19,16,23,0,0,8
-Absol,90,stat_points,7,,3.9%,,,0,32,0,0,0,32
-Absol,90,stat_points,8,,3.0%,,,4,26,4,0,0,32
-Absol,90,stat_points,9,,1.5%,,,9,31,1,0,0,25
-Absol,90,stat_points,10,,1.0%,,,0,32,0,8,0,26
-Absol,90,ability,1,Justified,79.3%,,,,,,,,
-Absol,90,ability,2,Super Luck,19.2%,,,,,,,,
-Absol,90,ability,3,Pressure,1.5%,,,,,,,,
+Absol,92,move,1,Shadow Claw,99.1%,,,,,,,,
+Absol,92,move,2,Sucker Punch,94.9%,,,,,,,,
+Absol,92,move,3,Close Combat,91.2%,,,,,,,,
+Absol,92,move,4,Swords Dance,88.6%,,,,,,,,
+Absol,92,move,5,Night Slash,5.1%,,,,,,,,
+Absol,92,move,6,Substitute,4.3%,,,,,,,,
+Absol,92,move,7,Perish Song,2.6%,,,,,,,,
+Absol,92,move,8,Play Rough,2.3%,,,,,,,,
+Absol,92,move,9,X-Scissor,2.0%,,,,,,,,
+Absol,92,move,10,Detect,1.7%,,,,,,,,
+Absol,92,held_item,1,Absolite Z,99.4%,,,,,,,,
+Absol,92,held_item,2,Absolite,0.6%,,,,,,,,
+Absol,92,teammate,1,Heatran,,,,,,,,,
+Absol,92,teammate,2,Garchomp,,,,,,,,,
+Absol,92,teammate,3,Ninetales-Alola,,,,,,,,,
+Absol,92,teammate,4,Gliscor,,,,,,,,,
+Absol,92,teammate,5,Latias,,,,,,,,,
+Absol,92,teammate,6,Primarina,,,,,,,,,
+Absol,92,teammate,7,Hippowdon,,,,,,,,,
+Absol,92,teammate,8,Zangoose,,,,,,,,,
+Absol,92,teammate,9,Latios,,,,,,,,,
+Absol,92,teammate,10,Gyarados,,,,,,,,,
+Absol,92,stat_alignment,1,Jolly,57.1%,Speed,Sp. Atk,,,,,,
+Absol,92,stat_alignment,2,Adamant,41.8%,Attack,Sp. Atk,,,,,,
+Absol,92,stat_alignment,3,Timid,0.6%,Speed,Attack,,,,,,
+Absol,92,stat_alignment,4,Hasty,0.6%,Speed,Defense,,,,,,
+Absol,92,stat_points,1,,25.3%,,,2,32,0,0,0,32
+Absol,92,stat_points,2,,22.4%,,,1,32,1,0,0,32
+Absol,92,stat_points,3,,10.8%,,,1,32,0,0,1,32
+Absol,92,stat_points,4,,7.4%,,,12,27,5,0,0,22
+Absol,92,stat_points,5,,7.4%,,,27,11,1,0,12,15
+Absol,92,stat_points,6,,6.5%,,,19,16,23,0,0,8
+Absol,92,stat_points,7,,4.0%,,,11,32,1,0,0,22
+Absol,92,stat_points,8,,2.6%,,,0,32,0,0,0,32
+Absol,92,stat_points,9,,2.0%,,,19,32,6,0,0,9
+Absol,92,stat_points,10,,1.7%,,,4,26,4,0,0,32
+Absol,92,ability,1,Justified,84.7%,,,,,,,,
+Absol,92,ability,2,Super Luck,11.4%,,,,,,,,
+Absol,92,ability,3,Pressure,4.0%,,,,,,,,

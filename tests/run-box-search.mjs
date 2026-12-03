@@ -15,14 +15,15 @@
 //
 // So `item=Choice Scarf` in the Box finds the Pokemon HOLDING a Scarf, not every Pokemon whose
 // usage table happens to list one, and `move=Flamethrower` finds the ones that HAVE it rather
-// than the ones that could learn it. Sections 2 and 3 are the difference, and they are written
-// against cards whose species' battle data DOES list the item or move being asked for -- which
-// is the only way those assertions can fail for the right reason.
+// than the ones that could learn it. Sections 2, 3 and 5 are the difference, and each asks for
+// something the SPECIES is recorded as having while no card in the box has it -- which is the
+// only way those assertions can fail for the right reason. What that is is found in the tables
+// at run time rather than named here, because the tables are re-harvested every morning.
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { BuilderData } from "../builder/common.js";
-import { parseSearchQuery } from "../builder/search-query.js";
+import { normalizeForSearch, parseSearchQuery } from "../builder/search-query.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, "..");
@@ -52,11 +53,50 @@ const only = (query, ...want) => {
   ok(`${JSON.stringify(query)} finds ${want.join(" + ") || "nothing"}`,
     got.length === want.length && want.every((w) => got.includes(w)), got.join(", ") || "(none)");
 };
-/** Does the SPECIES' battle data list this value? Sections 2-3 need it to, or they prove nothing. */
-const usageHas = (species, category, value) => {
-  const record = data.usage("Doubles", species, species);
-  const rows = category === "held_item" ? record?.items : category === "ability" ? record?.abilities : record?.moves;
-  return (rows || []).some(([name]) => String(name).toLowerCase() === value.toLowerCase());
+/**
+ * WHAT SECTIONS 2, 3 AND 5 NEED FROM THE DATA -- found at run time, not named.
+ *
+ * Each of them wants something a card's SPECIES is recorded as having while no card in the box
+ * has it: that pair is the only thing that can tell "the Box answers from the set" apart from
+ * "the Box answers from the battle data", and an assertion written against anything else fails
+ * for the wrong reason or passes without proving anything. Which item, Ability or partner that
+ * is changes with every morning's harvest and outright with a new regulation, so naming one
+ * here would pin this suite to a snapshot -- the trap tests/run-picker-search.mjs documents,
+ * and the one that went red when Regulation M-D moved the teammate columns.
+ */
+const says = (values, wanted) => (values || []).some((value) =>
+  normalizeForSearch(value).includes(normalizeForSearch(wanted)));
+const record = (card) => data.usage("Doubles", card.species, card.form || card.species);
+const columnOf = (card, key) => (record(card)?.[key] || [])
+  .map((cell) => (Array.isArray(cell) ? [String(cell[0]), Number(cell[1]) || 0] : [String(cell), 0]));
+const owned = (key) => BOX.map((card) => card[key]).filter(Boolean);
+/** The value the battle data is surest of among those no card owns, as [name, percentage]. */
+const recordedButUnowned = (key, ownKey, alsoPossible = () => []) => {
+  const best = new Map();
+  for (const card of BOX) {
+    const rows = [...columnOf(card, key), ...alsoPossible(card).map((name) => [String(name), 0])];
+    for (const [name, percentage] of rows) {
+      if (says(owned(ownKey), name)) continue;
+      if (!best.has(name) || best.get(name) < percentage) best.set(name, percentage);
+    }
+  }
+  return [...best.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0] || [];
+};
+/** A partner some of the box's species list and some do not, with the cards that list it --
+ *  the most widely shared such name, so both halves of the check have something to say. */
+const sharedPartner = () => {
+  const names = new Map();
+  for (const card of BOX) {
+    for (const [name] of columnOf(card, "teammates")) {
+      if (names.has(name)) continue;
+      names.set(name, BOX
+        .filter((other) => says(columnOf(other, "teammates").map(([partner]) => partner), name))
+        .map((other) => other.form || other.species));
+    }
+  }
+  return [...names.entries()]
+    .filter(([, cards]) => cards.length > 0 && cards.length < BOX.length)
+    .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))[0] || [];
 };
 
 // --- 1. the same language, and an empty query keeps everything ----------------------------
@@ -77,10 +117,15 @@ const usageHas = (species, category, value) => {
 
 // --- 2. the ITEM is the one it is holding -------------------------------------------------
 {
-  // The point of the test: Salamence's usage table DOES list Choice Scarf, so a Box that
-  // answered from the battle data would find it. The card holds a Life Orb.
-  ok("Salamence's battle data lists Choice Scarf", usageHas("Salamence", "held_item", "Choice Scarf"));
-  only("item=Choice Scarf");
+  // The point of the test: the battle data DOES list this item for one of these species -- it is
+  // whichever unheld item the tables are surest of, so on today's data it is the one a species
+  // carries almost every time -- and a Box that answered from the battle data would find it.
+  // Every card is holding something else.
+  const [item] = recordedButUnowned("items", "item");
+  ok("the battle data lists an item nobody in the box is holding", Boolean(item),
+    "without one, nothing in this section can tell the set apart from the species");
+  // The query carries the item's own name, so a failure here says which item it was.
+  only(`item=${item}`);
   only("item=Life Orb", "Salamence");
   only("item=Leftovers", "Milotic");
   only("item=Light Clay", "Ninetales-Alola");
@@ -90,9 +135,14 @@ const usageHas = (species, category, value) => {
 
 // --- 3. the ABILITY and the MOVES are the ones on the set ---------------------------------
 {
-  ok("Salamence's battle data lists Moxie", usageHas("Salamence", "ability", "Moxie"));
+  // An Ability one of these species can have, or that its battle data recorded, while no card
+  // in the box has it: the picker would find that Pokémon by it, the Box must not.
+  const [ability] = recordedButUnowned("abilities", "ability",
+    (card) => data.abilities(card.species, card.form || card.species) || []);
+  ok("a card's species can have an Ability that card does not have", Boolean(ability),
+    "without one, ability= cannot be shown to read the set rather than the species");
+  only(`ability=${ability}`);
   only("ability=Intimidate", "Salamence", "Incineroar");
-  only("ability=Moxie");
   only("ability=Grassy Surge", "Rillaboom");
 
   // A move it can LEARN but does not have. The picker finds this; the Box must not.
@@ -132,13 +182,31 @@ const usageHas = (species, category, value) => {
 {
   // `teammate` is a fact about the species, not about this one Pokemon, so the species answers
   // it -- the same answer the picker gives. Conflating the two is the obvious way to break this.
-  const anyTeammate = found("teammate=Rillaboom");
-  ok("a teammate clause is answered, not refused", anyTeammate.length > 0, "(none)");
-  ok("and not simply everything", anyTeammate.length <= BOX.length);
+  // A partner some of these species list and some do not, read out of the columns themselves:
+  // naming one would be the snapshot pin again, and `teammate=X` asks who LISTS X, which is not
+  // the question of who X lists -- Garchomp's own list can name a Pokémon whose list has
+  // stopped naming Garchomp. The cards that list it are the whole answer, which is a stronger
+  // thing to say than "more than none and no more than five": the second half of that was true
+  // of any answer at all, since the box only holds five.
+  const [partner, listing] = sharedPartner();
+  ok("the battle data has a partner some of the box list and others do not", Boolean(partner),
+    "without one, a teammate clause cannot be shown to filter rather than to pass everything");
+  only(`teammate=${partner}`, ...(listing || []));
   const salamence = data.boxSearchSource(BOX[0], "Doubles");
   const picker = data.searchSource(data.byName.get("salamence"), "Doubles");
   ok("the teammate rows are the picker's own",
     JSON.stringify(salamence.rows("teammate")) === JSON.stringify(picker.rows("teammate")));
+  // ...and they are the rows the expectation above was read from, for every card -- which is a
+  // check on this file, not on the Box. The derivation reads the record of the FORM: 13 of the
+  // 376 identities have a column of their own, an Alolan Ninetales among them, and the helper
+  // this section replaced looked up the base species, which would quietly have answered for a
+  // plain Ninetales. (A Mega is not a laddered identity, so its record IS the base species' and
+  // a stone-holding card would not diverge here; the form is the case that bites.)
+  const elsewhere = BOX.filter((card) =>
+    JSON.stringify(data.boxSearchSource(card, "Doubles").rows("teammate").map((row) => row.label))
+      !== JSON.stringify(columnOf(card, "teammates").map(([name]) => name)));
+  ok("and every card's are the rows this section read", elsewhere.length === 0,
+    elsewhere.map((card) => card.form || card.species).join(", "));
   // ...while the item rows are NOT.
   ok("the item rows are not", JSON.stringify(salamence.rows("held_item")) !== JSON.stringify(picker.rows("held_item")));
 }

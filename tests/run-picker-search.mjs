@@ -11,8 +11,9 @@
 //      carrying its own copy, so the picker and the search box cannot drift.
 //
 //   2. EVERY EXAMPLE THE HELP GIVES.  The Advanced Search card names its own
-//      examples; each one is run against the real tables and has to find the
-//      Pokémon it claims to find, and to leave out one it does not.
+//      examples; each one is run against the real tables and has to find
+//      exactly the Pokémon those tables say it should -- an expectation read
+//      out of the data at run time, never a Pokémon named in this file.
 //
 //   3. A PICKER IS NOT A PAGE.  "rilla" offers Rillaboom, not the hundred
 //      Pokémon Rillaboom is most often brought with, while "Fake Out" — nobody's
@@ -201,20 +202,142 @@ ok("every operator parses", ["=", ":", ">", "<", ">=", "<="].every((op) =>
 // =============================================================================
 
 const helpText = searchHelpCard().textContent;
+
+// WHERE THE ANSWER COMES FROM DECIDES WHAT AN EXAMPLE CAN BE HELD TO.
+//
+//   the species tables   a type, an Ability it can have, a base stat, a plain
+//                        word matched against a learnset.  Garchomp is a
+//                        Dragon with Rough Skin whatever the ladder did last
+//                        night.
+//
+//   the battle data      an item, a teammate, and any rank window such as
+//                        `move<=5=`.  Re-harvested every morning, and a new
+//                        regulation rewrites a column outright: Regulation M-D
+//                        is what took Garchomp off Rillaboom's teammates.
+//
+// So nothing below expects a Pokémon this file names.  Every expectation is
+// READ OUT OF THE SAME TABLE the clause claims to search, which makes each
+// check "the language resolves this field, reads that column, applies the rank
+// window, and answers with exactly those Pokémon" -- true of any morning's
+// data, and still red if the field stops resolving, reads the wrong column,
+// drops the window, or starts answering with everybody.  Writing today's top
+// teammate in here instead would only buy until the next harvest, and the
+// person after that would write in the next one.
+//
+// WHY THE NAMED VERSION WENT RED, because it is easy to re-introduce:
+// `teammate=X` asks who LISTS X, which is not the question of who X lists.
+// The column is each Pokémon's own most frequent partners, so Garchomp's list
+// can still name Rillaboom while Rillaboom's has stopped naming Garchomp.  The
+// Pokémon that version wanted left out, Wobbuffet, is not in the tables at
+// all, so no query could ever have returned it: half the check proved nothing
+// either way.
+
+// Every row the picker can show, beside the battle-data record a clause about
+// it is supposed to be reading.
+const PICKABLE = [...data.byShowdown.values()].map((identity) => ({
+  label: identity.label,
+  row: identity.row,
+  record: data.usage("Doubles", identity.row.species, identity.row.form),
+}));
+const byLabel = new Map(PICKABLE.map((entry) => [entry.label, entry]));
+// More rows than there are Pokémon, so the picker's own limit can never be
+// what decides one of these answers.
+const everyone = PICKABLE.length + 1;
+// A clause matches a value by containing the text typed, whichever operator it
+// used (matchTextValues), so the tables are read the same way here.
+const says = (values, wanted) => (values || []).some((value) =>
+  language.normalizeForSearch(value).includes(language.normalizeForSearch(wanted)));
+// A battle-data column is [name, percentage] rows, except teammates, which are
+// bare names.
+const column = (record, key) => (record?.[key] || []).map((cell) => (Array.isArray(cell) ? cell[0] : cell));
+// A difference, not two whole lists: one of these answers can be a hundred
+// Pokémon long, and a failure has to stay readable.
+const few = (labels) => (labels.length > 8 ? `${labels.slice(0, 8).join(", ")} and ${labels.length - 8} more` : labels.join(", "));
+const knows = ({ row }, move) => says(data.learnset(row.species, row.form), move);
+// A plain word can be answered by the learnset or by the battle data, so being
+// able to use a move means either -- the learnset says who MUST be found, this
+// says who may be.
+const canUse = (entry, move) => knows(entry, move) || says(column(entry.record, "moves"), move);
+const speedOf = ({ row }) => Number(row.stats?.speed || 0);
+
 const EXAMPLES = [
-  ["Fake Out, spe>=100", "Sneasler", "Torkoal"],
-  ["type=Dragon", "Garchomp", "Rillaboom"],
-  ["item=Choice Scarf", "Garchomp", "Torkoal"],
-  ["move<=5=Earthquake", "Garchomp", "Rillaboom"],
-  ["ability=Rough Skin", "Garchomp", "Rillaboom"],
-  ["teammate=Garchomp", "Rillaboom", "Wobbuffet"],
+  {
+    // A plain word is looked for in a name, a type, an Ability, the battle data
+    // AND the learnset, so the learnset alone can only say who MUST be found,
+    // and `every` says what is true of everyone found -- both clauses, or
+    // dropping the word and answering with the whole of `spe>=100` would pass.
+    // The Speed is read from the game's own table -- Champions gives Rillaboom
+    // 105, not mainline's 85 -- rather than from memory.
+    query: "Fake Out, spe>=100",
+    atLeast: (entry) => knows(entry, "Fake Out") && speedOf(entry) >= 100,
+    every: (entry) => canUse(entry, "Fake Out") && speedOf(entry) >= 100,
+    everySays: "can use Fake Out and is at 100 Speed or more",
+  },
+  { query: "type=Dragon", exactly: ({ row }) => says(row.types, "Dragon") },
+  { query: "item=Choice Scarf", exactly: ({ record }) => says(column(record, "items"), "Choice Scarf") },
+  { query: "move<=5=Earthquake", exactly: ({ record }) => says(column(record, "moves").slice(0, 5), "Earthquake") },
+  // An Ability it CAN have counts as much as one the battle data recorded, so
+  // the expectation reads both columns.
+  {
+    query: "ability=Rough Skin",
+    exactly: ({ row, record }) =>
+      says([...data.abilities(row.species, row.form), ...column(record, "abilities")], "Rough Skin"),
+  },
+  { query: "teammate=Garchomp", exactly: ({ record }) => says(column(record, "teammates"), "Garchomp") },
 ];
-for (const [query, wanted, notWanted] of EXAMPLES) {
-  ok(`the help shows "${query}"`, helpText.includes(query), helpText);
-  const rows = find(query);
-  ok(`"${query}" finds ${wanted}`, rows.includes(wanted), rows.slice(0, 8).join(", "));
-  ok(`"${query}" leaves out ${notWanted}`, !rows.includes(notWanted), rows.slice(0, 8).join(", "));
+
+// The card names its own examples, and these are them: an example added to the
+// card is one nobody has checked until it is in the list above.
+same("the examples checked here are the ones the card shows",
+  searchHelpCard().querySelectorAll("code").map((node) => node.textContent),
+  EXAMPLES.map((example) => example.query));
+
+for (const { query, exactly, atLeast, every, everySays } of EXAMPLES) {
+  const rows = find(query, everyone).slice().sort();
+  const wanted = PICKABLE.filter(exactly || atLeast).map((entry) => entry.label).sort();
+  // An example the tables cannot answer is a broken promise on the card, and
+  // the card is what has to change -- which is not the same failure as the
+  // language going wrong, so it is said separately.
+  ok(`"${query}" is still an example with an answer`, wanted.length > 0,
+    "nobody in the tables would be found by it any more, so the help card needs a different example");
+  const missing = wanted.filter((label) => !rows.includes(label));
+  if (exactly) {
+    const extra = rows.filter((label) => !wanted.includes(label));
+    ok(`"${query}" finds everyone the tables say, and nobody else`, !missing.length && !extra.length,
+      [`${wanted.length} in the tables, ${rows.length} found`,
+        missing.length ? `missing ${few(missing)}` : "",
+        extra.length ? `also found ${few(extra)}` : ""].filter(Boolean).join("; "));
+  } else {
+    ok(`"${query}" finds everyone the tables say`, missing.length === 0, few(missing));
+    const wrong = rows.filter((label) => !every(byLabel.get(label)));
+    ok(`and everything "${query}" finds ${everySays}`, wrong.length === 0, few(wrong));
+  }
 }
+
+// The two things the card says in words, held to the data as well: a type
+// clause is "a Dragon type, rather than merely knowing Dragon Dance", and a
+// rank window is "among its five most used moves".  Each one needs somebody to
+// leave out before it says anything, so the set is checked for being non-empty
+// first.
+{
+  const dancers = PICKABLE.filter((entry) => knows(entry, "Dragon Dance") && !says(entry.row.types, "Dragon"));
+  const dragons = find("type=Dragon", everyone);
+  ok("there are Pokémon that know Dragon Dance without being Dragons", dancers.length > 0);
+  const kept = dancers.filter((entry) => dragons.includes(entry.label)).map((entry) => entry.label);
+  ok("and a type clause leaves every one of them out", kept.length === 0, few(kept));
+}
+{
+  const outside = PICKABLE.filter((entry) => knows(entry, "Earthquake")
+    && !says(column(entry.record, "moves").slice(0, 5), "Earthquake"));
+  const topFive = find("move<=5=Earthquake", everyone);
+  ok("there are Pokémon that learn Earthquake without it being among their five most used moves", outside.length > 0);
+  const kept = outside.filter((entry) => topFive.includes(entry.label)).map((entry) => entry.label);
+  ok("and the rank window leaves every one of them out", kept.length === 0, few(kept));
+}
+// One named absence that is not a snapshot: a team cannot hold two of the same
+// Pokémon, so no Pokémon is ever among its own teammates.
+ok("a teammate clause does not answer with the Pokémon it was asked about",
+  !find("teammate=Garchomp", everyone).includes("Garchomp"));
 ok("the help names the stats it can compare", /hp.*atk.*def.*spa.*spd.*spe.*bst/s.test(helpText), helpText);
 for (const field of ["hp", "atk", "def", "spa", "spd", "spe", "bst"]) {
   ok(`${field} compares as a number`, find(`${field}>=1`).length > 100 && find(`${field}>=100000`).length === 0);
@@ -233,10 +356,33 @@ for (const field of ["hp", "atk", "def", "spa", "spd", "spe", "bst"]) {
 ok("a rank window is narrower than the whole column",
   find("move=Earthquake").length > find("move<=5=Earthquake").length,
   `${find("move=Earthquake").length} against ${find("move<=5=Earthquake").length}`);
-ok("a top-only field is narrower again",
-  find("topmove=Fake Out").length > 0 && find("topmove=Fake Out").length < find("move=Fake Out").length);
-ok("two clauses are both applied",
-  find("type=Dragon, spe>=120").every((name) => find("type=Dragon").includes(name) && find("spe>=120").includes(name)));
+{
+  // Whichever move the tables lead with for the most Pokémon, found rather than
+  // named: "top" is the first row of the column, and the column is wider than
+  // its first row.  Naming a move here would be the same snapshot pin as naming
+  // a teammate -- whose move column leads with what is the harvest's business,
+  // and a move nobody leads with would make this check pass on nothing.
+  const leaders = new Map();
+  for (const { record } of PICKABLE) {
+    for (const name of column(record, "moves").slice(0, 1)) leaders.set(name, (leaders.get(name) || 0) + 1);
+  }
+  const [move] = [...leaders.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0] || [];
+  ok("the tables lead with some move for somebody", Boolean(move), "no Pokémon has a most-used move at all");
+  const top = find(`topmove=${move}`, everyone);
+  const whole = find(`move=${move}`, everyone);
+  ok("and a top-only field is narrower again", top.length > 0 && top.length < whole.length,
+    `${move}: ${top.length} against ${whole.length}`);
+}
+{
+  // Two clauses are an AND, which is the intersection -- not merely a subset of
+  // it, which is what `every` on its own would have accepted from an answer
+  // that had quietly dropped rows.
+  const both = find("type=Dragon, spe>=120", everyone).slice().sort();
+  const dragons = find("type=Dragon", everyone);
+  const fast = find("spe>=120", everyone);
+  same("two clauses are both applied, and nothing is lost between them",
+    both, dragons.filter((label) => fast.includes(label)).sort());
+}
 
 // =============================================================================
 // 3. a picker is not a page

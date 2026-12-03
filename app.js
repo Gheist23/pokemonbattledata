@@ -91,7 +91,8 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
     visibleResults: RESULT_PAGE_SIZE,
     sourceLabel: "Manifest",
     dataVersion: "",
-    activeRouteSlug: ""
+    activeRouteSlug: "",
+    generatedPageSlugs: new Set()
   };
 
   const els = {
@@ -269,6 +270,11 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
   function hydrateDataset(records, sourceLabel, manifest = {}) {
     state.pokemon = records;
     state.sourceLabel = sourceLabel;
+    // Which /pokemon/<slug>/ pages the generator actually wrote. A form may only
+    // be offered as a search result when its own page exists, because opening one
+    // puts /pokemon/<slug>/ in the address bar: a row for a form with no page
+    // would look fine until the visitor reloaded or shared it.
+    state.generatedPageSlugs = new Set((manifest.pokemonPages || []).map((page) => page.slug).filter(Boolean));
     state.availableSeasons = sortSeasons(unique([
       ...(manifest.seasons || []),
       ...(manifest.battleDataFolders || []),
@@ -680,6 +686,23 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
 
     filtered = sortPokemon(filtered, els.sortFilter.value, els.orderFilter?.value || "desc", format, season);
     filtered = prioritizeSearchResults(filtered, queryPlan, format, season);
+    // Each matching form goes directly under its own species, which is what
+    // "show Heatran and Mega Heatran" looks like on screen. A form whose species
+    // was itself filtered out is NOT dropped -- a Mega can carry a type its base
+    // does not, so `type=dragon` can match the Mega of a Pokemon that fails the
+    // same filter -- it just follows the species rows, in dataset order.
+    const formRows = formSearchRows(queryPlan, type, favoritesOnly, format, season);
+    if (formRows.size) {
+      const merged = [];
+      const placed = new Set();
+      for (const record of filtered) {
+        merged.push(record);
+        for (const row of formRows.get(record.key) || []) merged.push(row);
+        placed.add(record.key);
+      }
+      for (const [key, rows] of formRows) if (!placed.has(key)) merged.push(...rows);
+      filtered = merged;
+    }
     state.filtered = filtered;
     state.visibleResults = RESULT_PAGE_SIZE;
     renderBattleEntries();
@@ -699,6 +722,60 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
       const scoreDiff = quickSearchScore(a, plan.text, format, season) - quickSearchScore(b, plan.text, format, season);
       return scoreDiff || 0;
     });
+  }
+
+  /**
+   * The forms that the current search should show as rows of their own.
+   *
+   * A form is not a record in the dataset. `data/pokemon-index.json` carries one
+   * entry per species because the battle data is filed under the SPECIES name:
+   * Mega Heatran's usage is Heatran's usage, under `Heatran.csv`. So the browse
+   * list stays one row per species and the "N Pokemon" count does not move.
+   *
+   * Searching is the other case. Somebody who types "Heatran" means the Mega too,
+   * and the Mega used to be invisible: quickSearchScore() already reads
+   * forms[].form_name, so the query DID match -- and returned one row labelled
+   * "Heatran". The Mega's own types, stats, sprite and profile page existed the
+   * whole time and nothing in the search could reach them.
+   *
+   * Each row is built by the same formProfileRecord() the profile's own Forms
+   * table uses, so a Mega opened from a search result and one opened from the
+   * Forms table are the same view, with the same battle data. Each row is then put
+   * through the SAME filters as any record, so the search language needs no
+   * special case for forms.
+   *
+   * @returns {Map<string, object[]>} rows keyed by the species record they sit under
+   */
+  function formSearchRows(plan, type, favoritesOnly, format, season) {
+    const rows = new Map();
+    // Browsing, not searching: the list stays one row per species.
+    if (plan.mode === "empty") return rows;
+    for (const record of state.pokemon) {
+      for (const form of record.forms || []) {
+        const name = formProfileName(form);
+        if (!name) continue;
+        // The base form IS the species row.
+        if (/^base$/i.test(form.form_kind || "")) continue;
+        if (recordKey(name) === recordKey(battleDataName(record))) continue;
+        // A form that is already a record of its own must not be offered twice:
+        // "Hisuian Arcanine" is the Arcanine-Hisui record, which the search
+        // reaches without any help from here.
+        if (findRecordByBattleName(name)) continue;
+        if (!state.generatedPageSlugs.has(form.slug || slugify(name))) continue;
+        // `formSearchRow` marks a row that exists only because somebody searched:
+        // it is not a record, and it carries no ranking of its own (see
+        // renderBattleEntries). formProfileRecord() itself is left alone -- the
+        // profile's Forms table shares it.
+        const row = { ...formProfileRecord(record, form), formSearchRow: true, rankedUnder: record.name };
+        if (type !== "all" && !row.types.includes(type)) continue;
+        if (favoritesOnly && !state.favorites.has(row.key)) continue;
+        if (!recordHasBattleSelection(row, season, format)) continue;
+        if (!matchesQuery(row, plan, format, season)) continue;
+        if (!rows.has(record.key)) rows.set(record.key, []);
+        rows.get(record.key).push(row);
+      }
+    }
+    return rows;
   }
 
   function quickSearchScore(record, query, format, season) {
@@ -964,7 +1041,15 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
       const order = document.createElement("span");
       order.className = "entry-index";
       const position = battlePosition(record);
-      order.textContent = Number.isFinite(position) ? String(position) : String(index + 1);
+      // A form has no rank of its own: its games are counted under its species,
+      // so Mega Heatran's usage IS Heatran's. Printing the species' rank on both
+      // rows would show the same "#2" twice in one list and read as a bug.
+      if (record.formSearchRow) {
+        order.textContent = "—";
+        order.title = `Counted under ${record.rankedUnder}`;
+      } else {
+        order.textContent = Number.isFinite(position) ? String(position) : String(index + 1);
+      }
 
       const thumb = document.createElement("span");
       thumb.className = "entry-thumb";

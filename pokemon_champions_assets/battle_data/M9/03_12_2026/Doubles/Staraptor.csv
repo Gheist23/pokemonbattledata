@@ -1,18 +1,19 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Staraptor,22,move,1,Close Combat,99.8%,,,,,,,,
-Staraptor,22,move,2,Protect,93.3%,,,,,,,,
-Staraptor,22,move,3,Brave Bird,90.4%,,,,,,,,
-Staraptor,22,move,4,Roost,50.6%,,,,,,,,
-Staraptor,22,move,5,Tailwind,44.3%,,,,,,,,
-Staraptor,22,move,6,Dual Wingbeat,10.1%,,,,,,,,
-Staraptor,22,move,7,Final Gambit,5.0%,,,,,,,,
-Staraptor,22,move,8,Blaze Kick,2.8%,,,,,,,,
-Staraptor,22,move,9,U-turn,1.5%,,,,,,,,
-Staraptor,22,move,10,Whirlwind,0.8%,,,,,,,,
-Staraptor,22,held_item,1,Staraptite,96.3%,,,,,,,,
-Staraptor,22,held_item,2,Choice Scarf,3.1%,,,,,,,,
-Staraptor,22,held_item,3,Choice Band,0.6%,,,,,,,,
-Staraptor,22,held_item,4,Focus Sash,0.0%,,,,,,,,
+Staraptor,22,move,1,Close Combat,99.9%,,,,,,,,
+Staraptor,22,move,2,Protect,93.1%,,,,,,,,
+Staraptor,22,move,3,Brave Bird,91.1%,,,,,,,,
+Staraptor,22,move,4,Roost,51.4%,,,,,,,,
+Staraptor,22,move,5,Tailwind,42.6%,,,,,,,,
+Staraptor,22,move,6,Dual Wingbeat,9.1%,,,,,,,,
+Staraptor,22,move,7,Final Gambit,5.5%,,,,,,,,
+Staraptor,22,move,8,Blaze Kick,3.0%,,,,,,,,
+Staraptor,22,move,9,U-turn,2.2%,,,,,,,,
+Staraptor,22,move,10,Steel Wing,0.6%,,,,,,,,
+Staraptor,22,held_item,1,Staraptite,95.8%,,,,,,,,
+Staraptor,22,held_item,2,Choice Scarf,3.8%,,,,,,,,
+Staraptor,22,held_item,3,Choice Band,0.4%,,,,,,,,
+Staraptor,22,held_item,4,Life Orb,0.0%,,,,,,,,
+Staraptor,22,held_item,5,Focus Sash,0.0%,,,,,,,,
 Staraptor,22,teammate,1,Whimsicott,,,,,,,,,
 Staraptor,22,teammate,2,Rillaboom,,,,,,,,,
 Staraptor,22,teammate,3,Heatran,,,,,,,,,
@@ -21,23 +22,23 @@ Staraptor,22,teammate,5,Gholdengo,,,,,,,,,
 Staraptor,22,teammate,6,Raichu,,,,,,,,,
 Staraptor,22,teammate,7,Primarina,,,,,,,,,
 Staraptor,22,teammate,8,Indeedee-F,,,,,,,,,
-Staraptor,22,teammate,9,Sneasler,,,,,,,,,
-Staraptor,22,teammate,10,Tyranitar,,,,,,,,,
-Staraptor,22,stat_alignment,1,Jolly,87.6%,Speed,Sp. Atk,,,,,,
-Staraptor,22,stat_alignment,2,Adamant,11.3%,Attack,Sp. Atk,,,,,,
-Staraptor,22,stat_alignment,3,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
-Staraptor,22,stat_alignment,4,Impish,0.4%,Defense,Sp. Atk,,,,,,
+Staraptor,22,teammate,9,Farigiraf,,,,,,,,,
+Staraptor,22,teammate,10,Kingambit,,,,,,,,,
+Staraptor,22,stat_alignment,1,Jolly,87.5%,Speed,Sp. Atk,,,,,,
+Staraptor,22,stat_alignment,2,Adamant,11.4%,Attack,Sp. Atk,,,,,,
+Staraptor,22,stat_alignment,3,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
+Staraptor,22,stat_alignment,4,Impish,0.3%,Defense,Sp. Atk,,,,,,
 Staraptor,22,stat_alignment,5,Lonely,0.2%,Attack,Defense,,,,,,
-Staraptor,22,stat_alignment,6,Quirky,0.0%,,,,,,,,
-Staraptor,22,stat_points,1,,13.0%,,,29,1,0,0,4,32
-Staraptor,22,stat_points,2,,10.9%,,,2,32,0,0,0,32
-Staraptor,22,stat_points,3,,8.5%,,,32,2,0,0,0,32
-Staraptor,22,stat_points,4,,3.8%,,,15,16,1,0,2,32
-Staraptor,22,stat_points,5,,2.7%,,,32,0,2,0,0,32
-Staraptor,22,stat_points,6,,2.7%,,,15,19,0,0,0,32
-Staraptor,22,stat_points,7,,2.3%,,,24,10,0,0,0,32
-Staraptor,22,stat_points,8,,2.2%,,,10,16,0,0,12,28
-Staraptor,22,stat_points,9,,2.2%,,,31,3,0,0,0,32
-Staraptor,22,stat_points,10,,2.0%,,,29,5,0,0,0,32
-Staraptor,22,ability,1,Intimidate,98.8%,,,,,,,,
-Staraptor,22,ability,2,Reckless,1.2%,,,,,,,,
+Staraptor,22,stat_alignment,6,Quirky,0.1%,,,,,,,,
+Staraptor,22,stat_points,1,,12.1%,,,2,32,0,0,0,32
+Staraptor,22,stat_points,2,,11.9%,,,29,1,0,0,4,32
+Staraptor,22,stat_points,3,,8.2%,,,32,2,0,0,0,32
+Staraptor,22,stat_points,4,,3.6%,,,15,16,1,0,2,32
+Staraptor,22,stat_points,5,,3.2%,,,15,19,0,0,0,32
+Staraptor,22,stat_points,6,,2.3%,,,32,0,2,0,0,32
+Staraptor,22,stat_points,7,,2.2%,,,31,3,0,0,0,32
+Staraptor,22,stat_points,8,,2.0%,,,29,5,0,0,0,32
+Staraptor,22,stat_points,9,,1.9%,,,21,10,0,0,3,32
+Staraptor,22,stat_points,10,,1.9%,,,32,0,0,0,2,32
+Staraptor,22,ability,1,Intimidate,98.3%,,,,,,,,
+Staraptor,22,ability,2,Reckless,1.7%,,,,,,,,

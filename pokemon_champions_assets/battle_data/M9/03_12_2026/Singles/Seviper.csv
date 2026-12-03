@@ -1,32 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Seviper,247,move,1,Glare,83.3%,,,,,,,,
-Seviper,247,move,2,Flamethrower,66.7%,,,,,,,,
-Seviper,247,move,3,Dark Pulse,50.0%,,,,,,,,
-Seviper,247,move,4,Sludge Wave,50.0%,,,,,,,,
-Seviper,247,move,5,Switcheroo,33.3%,,,,,,,,
-Seviper,247,move,6,Sludge Bomb,16.7%,,,,,,,,
-Seviper,247,move,7,Poison Fang,16.7%,,,,,,,,
-Seviper,247,move,8,Ice Fang,16.7%,,,,,,,,
-Seviper,247,move,9,Gunk Shot,16.7%,,,,,,,,
-Seviper,247,move,10,Final Gambit,16.7%,,,,,,,,
-Seviper,247,held_item,1,Focus Sash,50.0%,,,,,,,,
-Seviper,247,held_item,2,Choice Scarf,33.3%,,,,,,,,
-Seviper,247,held_item,3,Air Balloon,16.7%,,,,,,,,
-Seviper,247,teammate,1,Zangoose,,,,,,,,,
-Seviper,247,teammate,2,Heatran,,,,,,,,,
-Seviper,247,teammate,3,Absol,,,,,,,,,
-Seviper,247,teammate,4,Slurpuff,,,,,,,,,
-Seviper,247,teammate,5,Archaludon,,,,,,,,,
-Seviper,247,teammate,6,Blastoise,,,,,,,,,
-Seviper,247,teammate,7,Dragonite,,,,,,,,,
-Seviper,247,teammate,8,Typhlosion-Hisui,,,,,,,,,
-Seviper,247,teammate,9,Ariados,,,,,,,,,
-Seviper,247,teammate,10,Umbreon,,,,,,,,,
-Seviper,247,stat_alignment,1,Modest,66.7%,Sp. Atk,Attack,,,,,,
-Seviper,247,stat_alignment,2,Adamant,16.7%,Attack,Sp. Atk,,,,,,
-Seviper,247,stat_alignment,3,Docile,16.7%,,,,,,,,
-Seviper,247,stat_points,1,,50.0%,,,1,0,0,32,1,32
-Seviper,247,stat_points,2,,16.7%,,,2,0,0,32,0,32
-Seviper,247,stat_points,3,,16.7%,,,2,32,0,0,0,32
-Seviper,247,stat_points,4,,16.7%,,,32,0,2,0,0,32
-Seviper,247,ability,1,Infiltrator,100.0%,,,,,,,,
+Seviper,227,move,1,Earthquake,64.9%,,,,,,,,
+Seviper,227,move,2,Ice Fang,56.8%,,,,,,,,
+Seviper,227,move,3,Toxic,54.1%,,,,,,,,
+Seviper,227,move,4,Poison Fang,48.6%,,,,,,,,
+Seviper,227,move,5,Glare,37.8%,,,,,,,,
+Seviper,227,move,6,Flamethrower,29.7%,,,,,,,,
+Seviper,227,move,7,Gunk Shot,16.2%,,,,,,,,
+Seviper,227,move,8,Final Gambit,16.2%,,,,,,,,
+Seviper,227,move,9,Knock Off,13.5%,,,,,,,,
+Seviper,227,move,10,Reversal,10.8%,,,,,,,,
+Seviper,227,held_item,1,Air Balloon,48.6%,,,,,,,,
+Seviper,227,held_item,2,Focus Sash,29.7%,,,,,,,,
+Seviper,227,held_item,3,Choice Scarf,18.9%,,,,,,,,
+Seviper,227,teammate,1,Umbreon,,,,,,,,,
+Seviper,227,teammate,2,Latias,,,,,,,,,
+Seviper,227,teammate,3,Gliscor,,,,,,,,,
+Seviper,227,teammate,4,Toxapex,,,,,,,,,
+Seviper,227,teammate,5,Salazzle,,,,,,,,,
+Seviper,227,teammate,6,Zangoose,,,,,,,,,
+Seviper,227,teammate,7,Heatran,,,,,,,,,
+Seviper,227,teammate,8,Archaludon,,,,,,,,,
+Seviper,227,teammate,9,Dragonite,,,,,,,,,
+Seviper,227,teammate,10,Primarina,,,,,,,,,
+Seviper,227,stat_alignment,1,Adamant,62.2%,Attack,Sp. Atk,,,,,,
+Seviper,227,stat_alignment,2,Jolly,13.5%,Speed,Sp. Atk,,,,,,
+Seviper,227,stat_alignment,3,Modest,10.8%,Sp. Atk,Attack,,,,,,
+Seviper,227,stat_alignment,4,Lonely,8.1%,Attack,Defense,,,,,,
+Seviper,227,stat_alignment,5,Brave,2.7%,Attack,Speed,,,,,,
+Seviper,227,stat_alignment,6,Docile,2.7%,,,,,,,,
+Seviper,227,stat_points,1,,48.6%,,,2,32,0,0,0,32
+Seviper,227,stat_points,2,,13.5%,,,32,2,0,0,0,32
+Seviper,227,stat_points,3,,10.8%,,,0,32,0,0,2,32
+Seviper,227,stat_points,4,,8.1%,,,0,32,0,32,0,2
+Seviper,227,stat_points,5,,8.1%,,,1,0,0,32,1,32
+Seviper,227,stat_points,6,,2.7%,,,0,32,0,32,2,0
+Seviper,227,stat_points,7,,2.7%,,,0,32,32,0,2,0
+Seviper,227,stat_points,8,,2.7%,,,2,0,0,32,0,32
+Seviper,227,stat_points,9,,2.7%,,,32,0,2,0,0,32
+Seviper,227,ability,1,Infiltrator,100.0%,,,,,,,,

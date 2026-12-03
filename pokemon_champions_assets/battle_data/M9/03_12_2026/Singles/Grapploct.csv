@@ -1,33 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grapploct,208,move,1,Mach Punch,100.0%,,,,,,,,
-Grapploct,208,move,2,Storm Throw,100.0%,,,,,,,,
-Grapploct,208,move,3,Sucker Punch,87.5%,,,,,,,,
-Grapploct,208,move,4,Ice Punch,34.4%,,,,,,,,
-Grapploct,208,move,5,Octolock,28.1%,,,,,,,,
-Grapploct,208,move,6,Brutal Swing,25.0%,,,,,,,,
-Grapploct,208,move,7,Payback,18.8%,,,,,,,,
-Grapploct,208,move,8,Detect,3.1%,,,,,,,,
-Grapploct,208,move,9,Topsy-Turvy,3.1%,,,,,,,,
-Grapploct,208,held_item,1,Black Belt,50.0%,,,,,,,,
-Grapploct,208,held_item,2,Life Orb,18.8%,,,,,,,,
-Grapploct,208,held_item,3,Expert Belt,15.6%,,,,,,,,
-Grapploct,208,held_item,4,Assault Vest,9.4%,,,,,,,,
-Grapploct,208,held_item,5,Focus Sash,3.1%,,,,,,,,
-Grapploct,208,held_item,6,Choice Scarf,3.1%,,,,,,,,
-Grapploct,208,teammate,1,Latios,,,,,,,,,
-Grapploct,208,teammate,2,Primarina,,,,,,,,,
-Grapploct,208,teammate,3,Golisopod,,,,,,,,,
-Grapploct,208,teammate,4,Houndstone,,,,,,,,,
-Grapploct,208,teammate,5,Banette,,,,,,,,,
-Grapploct,208,teammate,6,Regidrago,,,,,,,,,
-Grapploct,208,teammate,7,Pawmot,,,,,,,,,
-Grapploct,208,teammate,8,Baxcalibur,,,,,,,,,
-Grapploct,208,teammate,9,Basculegion,,,,,,,,,
-Grapploct,208,teammate,10,Garchomp,,,,,,,,,
-Grapploct,208,stat_alignment,1,Adamant,96.9%,Attack,Sp. Atk,,,,,,
-Grapploct,208,stat_alignment,2,Jolly,3.1%,Speed,Sp. Atk,,,,,,
-Grapploct,208,stat_points,1,,65.6%,,,32,32,2,0,0,0
-Grapploct,208,stat_points,2,,28.1%,,,32,32,0,0,2,0
-Grapploct,208,stat_points,3,,3.1%,,,2,32,0,0,0,32
-Grapploct,208,stat_points,4,,3.1%,,,32,32,0,0,0,2
-Grapploct,208,ability,1,Technician,100.0%,,,,,,,,
+Grapploct,183,move,1,Mach Punch,100.0%,,,,,,,,
+Grapploct,183,move,2,Storm Throw,100.0%,,,,,,,,
+Grapploct,183,move,3,Sucker Punch,52.9%,,,,,,,,
+Grapploct,183,move,4,Ice Punch,50.6%,,,,,,,,
+Grapploct,183,move,5,Brutal Swing,29.9%,,,,,,,,
+Grapploct,183,move,6,Octolock,25.3%,,,,,,,,
+Grapploct,183,move,7,Payback,14.9%,,,,,,,,
+Grapploct,183,move,8,Taunt,9.2%,,,,,,,,
+Grapploct,183,move,9,Drain Punch,8.0%,,,,,,,,
+Grapploct,183,move,10,Topsy-Turvy,5.7%,,,,,,,,
+Grapploct,183,held_item,1,Black Belt,28.7%,,,,,,,,
+Grapploct,183,held_item,2,Assault Vest,27.6%,,,,,,,,
+Grapploct,183,held_item,3,Life Orb,16.1%,,,,,,,,
+Grapploct,183,held_item,4,Choice Band,10.3%,,,,,,,,
+Grapploct,183,held_item,5,Expert Belt,8.0%,,,,,,,,
+Grapploct,183,held_item,6,Focus Sash,5.7%,,,,,,,,
+Grapploct,183,held_item,7,Sitrus Berry,2.3%,,,,,,,,
+Grapploct,183,held_item,8,Choice Scarf,1.1%,,,,,,,,
+Grapploct,183,teammate,1,Golisopod,,,,,,,,,
+Grapploct,183,teammate,2,Garchomp,,,,,,,,,
+Grapploct,183,teammate,3,Dragonite,,,,,,,,,
+Grapploct,183,teammate,4,Salamence,,,,,,,,,
+Grapploct,183,teammate,5,Latios,,,,,,,,,
+Grapploct,183,teammate,6,Primarina,,,,,,,,,
+Grapploct,183,teammate,7,Houndstone,,,,,,,,,
+Grapploct,183,teammate,8,Banette,,,,,,,,,
+Grapploct,183,teammate,9,Regidrago,,,,,,,,,
+Grapploct,183,teammate,10,Pawmot,,,,,,,,,
+Grapploct,183,stat_alignment,1,Adamant,98.9%,Attack,Sp. Atk,,,,,,
+Grapploct,183,stat_alignment,2,Jolly,1.1%,Speed,Sp. Atk,,,,,,
+Grapploct,183,stat_points,1,,46.0%,,,32,32,2,0,0,0
+Grapploct,183,stat_points,2,,18.4%,,,2,32,0,0,32,0
+Grapploct,183,stat_points,3,,16.1%,,,32,32,0,0,2,0
+Grapploct,183,stat_points,4,,8.0%,,,20,32,7,0,0,7
+Grapploct,183,stat_points,5,,3.4%,,,32,32,0,0,0,2
+Grapploct,183,stat_points,6,,2.3%,,,10,32,9,0,15,0
+Grapploct,183,stat_points,7,,2.3%,,,32,32,1,0,1,0
+Grapploct,183,stat_points,8,,1.1%,,,2,32,0,0,0,32
+Grapploct,183,stat_points,9,,1.1%,,,24,32,0,0,1,9
+Grapploct,183,stat_points,10,,1.1%,,,24,32,0,0,10,0
+Grapploct,183,ability,1,Technician,100.0%,,,,,,,,

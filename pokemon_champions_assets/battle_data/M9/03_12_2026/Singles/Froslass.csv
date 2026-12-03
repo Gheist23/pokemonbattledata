@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Froslass,99,move,1,Blizzard,94.6%,,,,,,,,
-Froslass,99,move,2,Shadow Ball,77.5%,,,,,,,,
-Froslass,99,move,3,Thunderbolt,69.1%,,,,,,,,
-Froslass,99,move,4,Aurora Veil,46.0%,,,,,,,,
-Froslass,99,move,5,Destiny Bond,29.7%,,,,,,,,
-Froslass,99,move,6,Nasty Plot,18.8%,,,,,,,,
-Froslass,99,move,7,Ice Shard,17.4%,,,,,,,,
-Froslass,99,move,8,Spikes,13.0%,,,,,,,,
-Froslass,99,move,9,Will-O-Wisp,8.4%,,,,,,,,
-Froslass,99,move,10,Taunt,8.1%,,,,,,,,
-Froslass,99,held_item,1,Froslassite,95.1%,,,,,,,,
-Froslass,99,held_item,2,Focus Sash,4.9%,,,,,,,,
-Froslass,99,teammate,1,Garchomp,,,,,,,,,
-Froslass,99,teammate,2,Mimikyu,,,,,,,,,
-Froslass,99,teammate,3,Golisopod,,,,,,,,,
-Froslass,99,teammate,4,Archaludon,,,,,,,,,
-Froslass,99,teammate,5,Primarina,,,,,,,,,
-Froslass,99,teammate,6,Basculegion,,,,,,,,,
-Froslass,99,teammate,7,Heatran,,,,,,,,,
-Froslass,99,teammate,8,Rillaboom,,,,,,,,,
-Froslass,99,teammate,9,Volcarona,,,,,,,,,
-Froslass,99,teammate,10,Aegislash,,,,,,,,,
-Froslass,99,stat_alignment,1,Timid,79.3%,Speed,Attack,,,,,,
-Froslass,99,stat_alignment,2,Modest,16.5%,Sp. Atk,Attack,,,,,,
-Froslass,99,stat_alignment,3,Hasty,4.2%,Speed,Defense,,,,,,
-Froslass,99,stat_points,1,,40.6%,,,2,0,0,32,0,32
-Froslass,99,stat_points,2,,19.9%,,,0,0,2,32,0,32
-Froslass,99,stat_points,3,,8.1%,,,26,0,24,16,0,0
-Froslass,99,stat_points,4,,4.9%,,,14,0,20,0,0,32
-Froslass,99,stat_points,5,,2.8%,,,0,0,0,32,0,32
-Froslass,99,stat_points,6,,2.8%,,,25,0,20,21,0,0
-Froslass,99,stat_points,7,,2.5%,,,0,0,0,32,32,2
-Froslass,99,stat_points,8,,2.5%,,,14,0,0,20,0,32
-Froslass,99,stat_points,9,,2.5%,,,25,0,23,18,0,0
-Froslass,99,stat_points,10,,1.9%,,,12,0,0,10,12,32
-Froslass,99,ability,1,Cursed Body,93.1%,,,,,,,,
-Froslass,99,ability,2,Snow Cloak,6.9%,,,,,,,,
+Froslass,103,move,1,Blizzard,96.0%,,,,,,,,
+Froslass,103,move,2,Shadow Ball,79.5%,,,,,,,,
+Froslass,103,move,3,Thunderbolt,71.0%,,,,,,,,
+Froslass,103,move,4,Aurora Veil,45.3%,,,,,,,,
+Froslass,103,move,5,Destiny Bond,32.0%,,,,,,,,
+Froslass,103,move,6,Nasty Plot,19.4%,,,,,,,,
+Froslass,103,move,7,Ice Shard,15.9%,,,,,,,,
+Froslass,103,move,8,Spikes,10.2%,,,,,,,,
+Froslass,103,move,9,Will-O-Wisp,9.6%,,,,,,,,
+Froslass,103,move,10,Taunt,6.3%,,,,,,,,
+Froslass,103,held_item,1,Froslassite,96.4%,,,,,,,,
+Froslass,103,held_item,2,Focus Sash,3.5%,,,,,,,,
+Froslass,103,held_item,3,Choice Scarf,0.1%,,,,,,,,
+Froslass,103,teammate,1,Garchomp,,,,,,,,,
+Froslass,103,teammate,2,Primarina,,,,,,,,,
+Froslass,103,teammate,3,Mimikyu,,,,,,,,,
+Froslass,103,teammate,4,Heatran,,,,,,,,,
+Froslass,103,teammate,5,Golisopod,,,,,,,,,
+Froslass,103,teammate,6,Basculegion,,,,,,,,,
+Froslass,103,teammate,7,Archaludon,,,,,,,,,
+Froslass,103,teammate,8,Rillaboom,,,,,,,,,
+Froslass,103,teammate,9,Volcarona,,,,,,,,,
+Froslass,103,teammate,10,Aegislash,,,,,,,,,
+Froslass,103,stat_alignment,1,Timid,75.1%,Speed,Attack,,,,,,
+Froslass,103,stat_alignment,2,Modest,20.0%,Sp. Atk,Attack,,,,,,
+Froslass,103,stat_alignment,3,Hasty,4.8%,Speed,Defense,,,,,,
+Froslass,103,stat_alignment,4,Adamant,0.1%,Attack,Sp. Atk,,,,,,
+Froslass,103,stat_points,1,,43.2%,,,2,0,0,32,0,32
+Froslass,103,stat_points,2,,16.0%,,,0,0,2,32,0,32
+Froslass,103,stat_points,3,,6.8%,,,26,0,24,16,0,0
+Froslass,103,stat_points,4,,3.7%,,,25,0,20,21,0,0
+Froslass,103,stat_points,5,,3.5%,,,14,0,20,0,0,32
+Froslass,103,stat_points,6,,3.3%,,,0,0,0,32,32,2
+Froslass,103,stat_points,7,,2.9%,,,14,0,0,20,0,32
+Froslass,103,stat_points,8,,2.1%,,,12,0,0,10,12,32
+Froslass,103,stat_points,9,,2.0%,,,0,0,0,32,0,32
+Froslass,103,stat_points,10,,2.0%,,,26,0,0,8,0,32
+Froslass,103,ability,1,Cursed Body,86.7%,,,,,,,,
+Froslass,103,ability,2,Snow Cloak,13.3%,,,,,,,,

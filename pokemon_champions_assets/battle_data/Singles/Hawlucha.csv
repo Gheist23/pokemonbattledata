@@ -1,32 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hawlucha,150,move,1,Swords Dance,99.1%,,,,,,,,
-Hawlucha,150,move,2,Acrobatics,99.1%,,,,,,,,
-Hawlucha,150,move,3,Encore,69.8%,,,,,,,,
-Hawlucha,150,move,4,Close Combat,66.4%,,,,,,,,
-Hawlucha,150,move,5,High Jump Kick,28.4%,,,,,,,,
-Hawlucha,150,move,6,Throat Chop,28.4%,,,,,,,,
-Hawlucha,150,move,7,Drain Punch,5.2%,,,,,,,,
-Hawlucha,150,move,8,Substitute,0.9%,,,,,,,,
-Hawlucha,150,move,9,Endeavor,0.9%,,,,,,,,
-Hawlucha,150,move,10,Feint,0.9%,,,,,,,,
-Hawlucha,150,held_item,1,Electric Seed,70.7%,,,,,,,,
-Hawlucha,150,held_item,2,Grassy Seed,28.4%,,,,,,,,
-Hawlucha,150,held_item,3,Focus Sash,0.9%,,,,,,,,
-Hawlucha,150,teammate,1,Raichu,,,,,,,,,
-Hawlucha,150,teammate,2,Greninja-Bond,,,,,,,,,
-Hawlucha,150,teammate,3,Talonflame,,,,,,,,,
-Hawlucha,150,teammate,4,Goodra-Hisui,,,,,,,,,
-Hawlucha,150,teammate,5,Noivern,,,,,,,,,
-Hawlucha,150,teammate,6,Blastoise,,,,,,,,,
-Hawlucha,150,teammate,7,Barbaracle,,,,,,,,,
-Hawlucha,150,teammate,8,Indeedee,,,,,,,,,
-Hawlucha,150,teammate,9,Sneasler,,,,,,,,,
-Hawlucha,150,teammate,10,Ceruledge,,,,,,,,,
-Hawlucha,150,stat_alignment,1,Adamant,99.1%,Attack,Sp. Atk,,,,,,
-Hawlucha,150,stat_alignment,2,Brave,0.9%,Attack,Speed,,,,,,
-Hawlucha,150,stat_points,1,,64.7%,,,26,32,1,0,0,7
-Hawlucha,150,stat_points,2,,28.4%,,,27,32,0,0,0,7
-Hawlucha,150,stat_points,3,,5.2%,,,0,32,17,0,0,17
-Hawlucha,150,stat_points,4,,0.9%,,,0,32,0,0,0,0
-Hawlucha,150,stat_points,5,,0.9%,,,30,32,0,0,0,4
-Hawlucha,150,ability,1,Unburden,100.0%,,,,,,,,
+Hawlucha,166,move,1,Swords Dance,97.9%,,,,,,,,
+Hawlucha,166,move,2,Acrobatics,97.9%,,,,,,,,
+Hawlucha,166,move,3,Close Combat,64.1%,,,,,,,,
+Hawlucha,166,move,4,Encore,61.4%,,,,,,,,
+Hawlucha,166,move,5,High Jump Kick,27.6%,,,,,,,,
+Hawlucha,166,move,6,Throat Chop,26.2%,,,,,,,,
+Hawlucha,166,move,7,Drain Punch,8.3%,,,,,,,,
+Hawlucha,166,move,8,Fire Punch,7.6%,,,,,,,,
+Hawlucha,166,move,9,Rock Slide,2.1%,,,,,,,,
+Hawlucha,166,move,10,Taunt,1.4%,,,,,,,,
+Hawlucha,166,held_item,1,Electric Seed,69.7%,,,,,,,,
+Hawlucha,166,held_item,2,Grassy Seed,26.2%,,,,,,,,
+Hawlucha,166,held_item,3,White Herb,2.1%,,,,,,,,
+Hawlucha,166,held_item,4,Hawluchanite,1.4%,,,,,,,,
+Hawlucha,166,held_item,5,Focus Sash,0.7%,,,,,,,,
+Hawlucha,166,teammate,1,Raichu,,,,,,,,,
+Hawlucha,166,teammate,2,Greninja-Bond,,,,,,,,,
+Hawlucha,166,teammate,3,Talonflame,,,,,,,,,
+Hawlucha,166,teammate,4,Noivern,,,,,,,,,
+Hawlucha,166,teammate,5,Goodra-Hisui,,,,,,,,,
+Hawlucha,166,teammate,6,Indeedee,,,,,,,,,
+Hawlucha,166,teammate,7,Blastoise,,,,,,,,,
+Hawlucha,166,teammate,8,Barbaracle,,,,,,,,,
+Hawlucha,166,teammate,9,Sneasler,,,,,,,,,
+Hawlucha,166,teammate,10,Ceruledge,,,,,,,,,
+Hawlucha,166,stat_alignment,1,Adamant,98.6%,Attack,Sp. Atk,,,,,,
+Hawlucha,166,stat_alignment,2,Jolly,0.7%,Speed,Sp. Atk,,,,,,
+Hawlucha,166,stat_alignment,3,Brave,0.7%,Attack,Speed,,,,,,
+Hawlucha,166,stat_points,1,,60.7%,,,26,32,1,0,0,7
+Hawlucha,166,stat_points,2,,26.2%,,,27,32,0,0,0,7
+Hawlucha,166,stat_points,3,,8.3%,,,0,32,17,0,0,17
+Hawlucha,166,stat_points,4,,2.1%,,,2,32,0,0,0,32
+Hawlucha,166,stat_points,5,,0.7%,,,0,32,0,0,0,0
+Hawlucha,166,stat_points,6,,0.7%,,,0,32,0,0,2,32
+Hawlucha,166,stat_points,7,,0.7%,,,9,25,0,0,0,32
+Hawlucha,166,stat_points,8,,0.7%,,,30,32,0,0,0,4
+Hawlucha,166,ability,1,Unburden,97.2%,,,,,,,,
+Hawlucha,166,ability,2,Mold Breaker,2.8%,,,,,,,,

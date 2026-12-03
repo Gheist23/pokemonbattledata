@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Excadrill,93,move,1,Earthquake,100.0%,,,,,,,,
-Excadrill,93,move,2,Iron Head,95.2%,,,,,,,,
-Excadrill,93,move,3,Rock Slide,66.4%,,,,,,,,
-Excadrill,93,move,4,Swords Dance,31.3%,,,,,,,,
-Excadrill,93,move,5,Horn Drill,22.1%,,,,,,,,
-Excadrill,93,move,6,Rock Tomb,20.1%,,,,,,,,
-Excadrill,93,move,7,Rapid Spin,14.6%,,,,,,,,
-Excadrill,93,move,8,Stealth Rock,9.8%,,,,,,,,
-Excadrill,93,move,9,Rock Blast,8.6%,,,,,,,,
-Excadrill,93,move,10,Poison Jab,8.3%,,,,,,,,
-Excadrill,93,held_item,1,Focus Sash,23.3%,,,,,,,,
-Excadrill,93,held_item,2,Choice Scarf,20.4%,,,,,,,,
-Excadrill,93,held_item,3,Life Orb,16.7%,,,,,,,,
-Excadrill,93,held_item,4,Air Balloon,16.3%,,,,,,,,
-Excadrill,93,held_item,5,Choice Band,12.3%,,,,,,,,
-Excadrill,93,held_item,6,Excadrite,7.2%,,,,,,,,
-Excadrill,93,held_item,7,Assault Vest,2.0%,,,,,,,,
-Excadrill,93,held_item,8,Occa Berry,1.1%,,,,,,,,
-Excadrill,93,held_item,9,Muscle Band,0.6%,,,,,,,,
-Excadrill,93,held_item,10,Expert Belt,0.2%,,,,,,,,
-Excadrill,93,teammate,1,Tyranitar,,,,,,,,,
-Excadrill,93,teammate,2,Heatran,,,,,,,,,
-Excadrill,93,teammate,3,Latios,,,,,,,,,
-Excadrill,93,teammate,4,Primarina,,,,,,,,,
-Excadrill,93,teammate,5,Salamence,,,,,,,,,
-Excadrill,93,teammate,6,Meganium,,,,,,,,,
-Excadrill,93,teammate,7,Golisopod,,,,,,,,,
-Excadrill,93,teammate,8,Mimikyu,,,,,,,,,
-Excadrill,93,teammate,9,Dragonite,,,,,,,,,
-Excadrill,93,teammate,10,Greninja-Bond,,,,,,,,,
-Excadrill,93,stat_alignment,1,Adamant,62.6%,Attack,Sp. Atk,,,,,,
-Excadrill,93,stat_alignment,2,Jolly,33.9%,Speed,Sp. Atk,,,,,,
-Excadrill,93,stat_alignment,3,Naive,2.9%,Speed,Sp. Def,,,,,,
-Excadrill,93,stat_alignment,4,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
-Excadrill,93,stat_points,1,,37.3%,,,2,32,0,0,0,32
-Excadrill,93,stat_points,2,,11.5%,,,0,32,9,0,0,25
-Excadrill,93,stat_points,3,,10.9%,,,0,32,2,0,0,32
-Excadrill,93,stat_points,4,,4.8%,,,0,32,0,0,2,32
-Excadrill,93,stat_points,5,,3.8%,,,4,32,0,0,0,30
-Excadrill,93,stat_points,6,,3.1%,,,0,32,21,0,1,12
-Excadrill,93,stat_points,7,,2.5%,,,0,32,8,0,0,26
-Excadrill,93,stat_points,8,,2.3%,,,0,32,8,0,1,25
-Excadrill,93,stat_points,9,,2.1%,,,22,32,6,0,1,5
-Excadrill,93,stat_points,10,,1.8%,,,1,32,0,0,1,32
-Excadrill,93,ability,1,Mold Breaker,49.2%,,,,,,,,
-Excadrill,93,ability,2,Sand Rush,48.5%,,,,,,,,
-Excadrill,93,ability,3,Sand Force,2.3%,,,,,,,,
+Excadrill,92,move,1,Earthquake,100.0%,,,,,,,,
+Excadrill,92,move,2,Iron Head,95.8%,,,,,,,,
+Excadrill,92,move,3,Rock Slide,71.4%,,,,,,,,
+Excadrill,92,move,4,Swords Dance,31.9%,,,,,,,,
+Excadrill,92,move,5,Horn Drill,30.8%,,,,,,,,
+Excadrill,92,move,6,Rock Tomb,15.5%,,,,,,,,
+Excadrill,92,move,7,Rapid Spin,12.9%,,,,,,,,
+Excadrill,92,move,8,Poison Jab,8.4%,,,,,,,,
+Excadrill,92,move,9,Stealth Rock,6.8%,,,,,,,,
+Excadrill,92,move,10,Rock Blast,5.9%,,,,,,,,
+Excadrill,92,held_item,1,Choice Scarf,25.2%,,,,,,,,
+Excadrill,92,held_item,2,Air Balloon,19.7%,,,,,,,,
+Excadrill,92,held_item,3,Focus Sash,19.5%,,,,,,,,
+Excadrill,92,held_item,4,Life Orb,13.4%,,,,,,,,
+Excadrill,92,held_item,5,Choice Band,10.8%,,,,,,,,
+Excadrill,92,held_item,6,Excadrite,6.7%,,,,,,,,
+Excadrill,92,held_item,7,Assault Vest,3.0%,,,,,,,,
+Excadrill,92,held_item,8,Occa Berry,0.7%,,,,,,,,
+Excadrill,92,held_item,9,Lum Berry,0.6%,,,,,,,,
+Excadrill,92,held_item,10,Muscle Band,0.4%,,,,,,,,
+Excadrill,92,teammate,1,Tyranitar,,,,,,,,,
+Excadrill,92,teammate,2,Salamence,,,,,,,,,
+Excadrill,92,teammate,3,Primarina,,,,,,,,,
+Excadrill,92,teammate,4,Heatran,,,,,,,,,
+Excadrill,92,teammate,5,Latios,,,,,,,,,
+Excadrill,92,teammate,6,Golisopod,,,,,,,,,
+Excadrill,92,teammate,7,Dragonite,,,,,,,,,
+Excadrill,92,teammate,8,Meganium,,,,,,,,,
+Excadrill,92,teammate,9,Gyarados,,,,,,,,,
+Excadrill,92,teammate,10,Charizard,,,,,,,,,
+Excadrill,92,stat_alignment,1,Adamant,62.3%,Attack,Sp. Atk,,,,,,
+Excadrill,92,stat_alignment,2,Jolly,32.9%,Speed,Sp. Atk,,,,,,
+Excadrill,92,stat_alignment,3,Naive,3.4%,Speed,Sp. Def,,,,,,
+Excadrill,92,stat_alignment,4,Lonely,0.9%,Attack,Defense,,,,,,
+Excadrill,92,stat_alignment,5,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
+Excadrill,92,stat_alignment,6,Hasty,0.1%,Speed,Defense,,,,,,
+Excadrill,92,stat_points,1,,36.1%,,,2,32,0,0,0,32
+Excadrill,92,stat_points,2,,15.4%,,,0,32,2,0,0,32
+Excadrill,92,stat_points,3,,12.7%,,,0,32,9,0,0,25
+Excadrill,92,stat_points,4,,3.9%,,,0,32,0,0,2,32
+Excadrill,92,stat_points,5,,2.6%,,,0,32,1,0,1,32
+Excadrill,92,stat_points,6,,2.6%,,,6,32,2,0,0,26
+Excadrill,92,stat_points,7,,2.4%,,,4,32,0,0,0,30
+Excadrill,92,stat_points,8,,2.3%,,,0,32,8,0,0,26
+Excadrill,92,stat_points,9,,2.2%,,,0,32,8,0,1,25
+Excadrill,92,stat_points,10,,1.9%,,,0,32,21,0,1,12
+Excadrill,92,ability,1,Mold Breaker,53.3%,,,,,,,,
+Excadrill,92,ability,2,Sand Rush,45.0%,,,,,,,,
+Excadrill,92,ability,3,Sand Force,1.7%,,,,,,,,

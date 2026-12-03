@@ -1,28 +1,32 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rotom-Heat,171,move,1,Overheat,100.0%,,,,,,,,
-Rotom-Heat,171,move,2,Volt Switch,83.3%,,,,,,,,
-Rotom-Heat,171,move,3,Discharge,66.7%,,,,,,,,
-Rotom-Heat,171,move,4,Electroweb,54.2%,,,,,,,,
-Rotom-Heat,171,move,5,Will-O-Wisp,45.8%,,,,,,,,
-Rotom-Heat,171,move,6,Thunderbolt,29.2%,,,,,,,,
-Rotom-Heat,171,move,7,Trick,20.8%,,,,,,,,
-Rotom-Heat,171,held_item,1,Choice Scarf,100.0%,,,,,,,,
-Rotom-Heat,171,teammate,1,Sceptile,,,,,,,,,
-Rotom-Heat,171,teammate,2,Dondozo,,,,,,,,,
-Rotom-Heat,171,teammate,3,Tyranitar,,,,,,,,,
-Rotom-Heat,171,teammate,4,Excadrill,,,,,,,,,
-Rotom-Heat,171,teammate,5,Tatsugiri,,,,,,,,,
-Rotom-Heat,171,teammate,6,Garchomp,,,,,,,,,
-Rotom-Heat,171,teammate,7,Indeedee-F,,,,,,,,,
-Rotom-Heat,171,teammate,8,Sneasler,,,,,,,,,
-Rotom-Heat,171,teammate,9,Froslass,,,,,,,,,
-Rotom-Heat,171,teammate,10,Primarina,,,,,,,,,
-Rotom-Heat,171,stat_alignment,1,Timid,83.3%,Speed,Attack,,,,,,
-Rotom-Heat,171,stat_alignment,2,Modest,16.7%,Sp. Atk,Attack,,,,,,
-Rotom-Heat,171,stat_points,1,,33.3%,,,8,0,0,32,0,26
-Rotom-Heat,171,stat_points,2,,20.8%,,,2,0,0,32,0,32
-Rotom-Heat,171,stat_points,3,,16.7%,,,0,0,0,32,2,32
-Rotom-Heat,171,stat_points,4,,16.7%,,,3,0,0,32,0,31
-Rotom-Heat,171,stat_points,5,,8.3%,,,0,0,2,32,0,32
-Rotom-Heat,171,stat_points,6,,4.2%,,,13,0,0,21,0,32
-Rotom-Heat,171,ability,1,Levitate,100.0%,,,,,,,,
+Rotom-Heat,169,move,1,Overheat,100.0%,,,,,,,,
+Rotom-Heat,169,move,2,Volt Switch,71.1%,,,,,,,,
+Rotom-Heat,169,move,3,Will-O-Wisp,60.5%,,,,,,,,
+Rotom-Heat,169,move,4,Electroweb,50.0%,,,,,,,,
+Rotom-Heat,169,move,5,Discharge,44.7%,,,,,,,,
+Rotom-Heat,169,move,6,Thunderbolt,42.1%,,,,,,,,
+Rotom-Heat,169,move,7,Trick,31.6%,,,,,,,,
+Rotom-Heat,169,held_item,1,Choice Scarf,97.4%,,,,,,,,
+Rotom-Heat,169,held_item,2,Leftovers,2.6%,,,,,,,,
+Rotom-Heat,169,teammate,1,Dondozo,,,,,,,,,
+Rotom-Heat,169,teammate,2,Sceptile,,,,,,,,,
+Rotom-Heat,169,teammate,3,Garchomp,,,,,,,,,
+Rotom-Heat,169,teammate,4,Tyranitar,,,,,,,,,
+Rotom-Heat,169,teammate,5,Excadrill,,,,,,,,,
+Rotom-Heat,169,teammate,6,Glimmora,,,,,,,,,
+Rotom-Heat,169,teammate,7,Tatsugiri-Stretchy,,,,,,,,,
+Rotom-Heat,169,teammate,8,Kingambit,,,,,,,,,
+Rotom-Heat,169,teammate,9,Sneasler,,,,,,,,,
+Rotom-Heat,169,teammate,10,Froslass,,,,,,,,,
+Rotom-Heat,169,stat_alignment,1,Timid,68.4%,Speed,Attack,,,,,,
+Rotom-Heat,169,stat_alignment,2,Modest,28.9%,Sp. Atk,Attack,,,,,,
+Rotom-Heat,169,stat_alignment,3,Calm,2.6%,Sp. Def,Attack,,,,,,
+Rotom-Heat,169,stat_points,1,,28.9%,,,0,0,0,32,2,32
+Rotom-Heat,169,stat_points,2,,21.1%,,,3,0,0,32,0,31
+Rotom-Heat,169,stat_points,3,,21.1%,,,8,0,0,32,0,26
+Rotom-Heat,169,stat_points,4,,15.8%,,,2,0,0,32,0,32
+Rotom-Heat,169,stat_points,5,,5.3%,,,0,0,2,32,0,32
+Rotom-Heat,169,stat_points,6,,2.6%,,,13,0,0,21,0,32
+Rotom-Heat,169,stat_points,7,,2.6%,,,16,0,0,19,0,31
+Rotom-Heat,169,stat_points,8,,2.6%,,,32,0,15,0,19,0
+Rotom-Heat,169,ability,1,Levitate,100.0%,,,,,,,,

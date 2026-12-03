@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Emboar,107,move,1,Slack Off,81.4%,,,,,,,,
-Emboar,107,move,2,Flare Blitz,74.9%,,,,,,,,
-Emboar,107,move,3,Drain Punch,48.8%,,,,,,,,
-Emboar,107,move,4,Bulk Up,41.1%,,,,,,,,
-Emboar,107,move,5,Storm Throw,37.2%,,,,,,,,
-Emboar,107,move,6,Sucker Punch,32.6%,,,,,,,,
-Emboar,107,move,7,Heat Crash,14.0%,,,,,,,,
-Emboar,107,move,8,Will-O-Wisp,13.5%,,,,,,,,
-Emboar,107,move,9,Close Combat,11.1%,,,,,,,,
-Emboar,107,move,10,Earthquake,9.4%,,,,,,,,
-Emboar,107,held_item,1,Emboarite,99.8%,,,,,,,,
-Emboar,107,held_item,2,Leftovers,0.2%,,,,,,,,
-Emboar,107,teammate,1,Rillaboom,,,,,,,,,
-Emboar,107,teammate,2,Latios,,,,,,,,,
-Emboar,107,teammate,3,Primarina,,,,,,,,,
-Emboar,107,teammate,4,Garchomp,,,,,,,,,
-Emboar,107,teammate,5,Corviknight,,,,,,,,,
-Emboar,107,teammate,6,Dondozo,,,,,,,,,
-Emboar,107,teammate,7,Gliscor,,,,,,,,,
-Emboar,107,teammate,8,Toxapex,,,,,,,,,
-Emboar,107,teammate,9,Indeedee,,,,,,,,,
-Emboar,107,teammate,10,Golisopod,,,,,,,,,
-Emboar,107,stat_alignment,1,Adamant,52.4%,Attack,Sp. Atk,,,,,,
-Emboar,107,stat_alignment,2,Impish,27.5%,Defense,Sp. Atk,,,,,,
-Emboar,107,stat_alignment,3,Careful,15.5%,Sp. Def,Sp. Atk,,,,,,
-Emboar,107,stat_alignment,4,Calm,3.9%,Sp. Def,Attack,,,,,,
-Emboar,107,stat_alignment,5,Jolly,0.2%,Speed,Sp. Atk,,,,,,
-Emboar,107,stat_alignment,6,Brave,0.2%,Attack,Speed,,,,,,
-Emboar,107,stat_alignment,7,Sassy,0.2%,Sp. Def,Speed,,,,,,
-Emboar,107,stat_points,1,,11.6%,,,28,0,32,0,0,6
-Emboar,107,stat_points,2,,7.5%,,,32,2,32,0,0,0
-Emboar,107,stat_points,3,,7.0%,,,32,2,0,0,32,0
-Emboar,107,stat_points,4,,6.0%,,,32,0,21,0,0,13
-Emboar,107,stat_points,5,,5.8%,,,32,32,2,0,0,0
-Emboar,107,stat_points,6,,5.1%,,,32,32,0,0,0,2
-Emboar,107,stat_points,7,,4.3%,,,32,32,0,0,2,0
-Emboar,107,stat_points,8,,3.9%,,,32,0,0,0,19,15
-Emboar,107,stat_points,9,,3.6%,,,22,12,32,0,0,0
-Emboar,107,stat_points,10,,3.6%,,,28,32,0,0,6,0
-Emboar,107,ability,1,Reckless,54.3%,,,,,,,,
-Emboar,107,ability,2,Blaze,45.7%,,,,,,,,
+Emboar,104,move,1,Slack Off,78.8%,,,,,,,,
+Emboar,104,move,2,Flare Blitz,71.3%,,,,,,,,
+Emboar,104,move,3,Drain Punch,51.0%,,,,,,,,
+Emboar,104,move,4,Sucker Punch,35.4%,,,,,,,,
+Emboar,104,move,5,Storm Throw,32.9%,,,,,,,,
+Emboar,104,move,6,Bulk Up,31.2%,,,,,,,,
+Emboar,104,move,7,Heat Crash,16.5%,,,,,,,,
+Emboar,104,move,8,Will-O-Wisp,14.3%,,,,,,,,
+Emboar,104,move,9,Close Combat,14.0%,,,,,,,,
+Emboar,104,move,10,Wild Charge,12.4%,,,,,,,,
+Emboar,104,held_item,1,Emboarite,97.8%,,,,,,,,
+Emboar,104,held_item,2,Focus Sash,0.9%,,,,,,,,
+Emboar,104,held_item,3,Leftovers,0.1%,,,,,,,,
+Emboar,104,teammate,1,Rillaboom,,,,,,,,,
+Emboar,104,teammate,2,Primarina,,,,,,,,,
+Emboar,104,teammate,3,Latios,,,,,,,,,
+Emboar,104,teammate,4,Corviknight,,,,,,,,,
+Emboar,104,teammate,5,Garchomp,,,,,,,,,
+Emboar,104,teammate,6,Gliscor,,,,,,,,,
+Emboar,104,teammate,7,Toxapex,,,,,,,,,
+Emboar,104,teammate,8,Greninja-Bond,,,,,,,,,
+Emboar,104,teammate,9,Dondozo,,,,,,,,,
+Emboar,104,teammate,10,Umbreon,,,,,,,,,
+Emboar,104,stat_alignment,1,Adamant,55.1%,Attack,Sp. Atk,,,,,,
+Emboar,104,stat_alignment,2,Careful,22.0%,Sp. Def,Sp. Atk,,,,,,
+Emboar,104,stat_alignment,3,Impish,20.2%,Defense,Sp. Atk,,,,,,
+Emboar,104,stat_alignment,4,Calm,2.2%,Sp. Def,Attack,,,,,,
+Emboar,104,stat_alignment,5,Sassy,0.3%,Sp. Def,Speed,,,,,,
+Emboar,104,stat_alignment,6,Jolly,0.1%,Speed,Sp. Atk,,,,,,
+Emboar,104,stat_alignment,7,Brave,0.1%,Attack,Speed,,,,,,
+Emboar,104,stat_points,1,,9.6%,,,32,2,0,0,32,0
+Emboar,104,stat_points,2,,8.1%,,,28,0,32,0,0,6
+Emboar,104,stat_points,3,,6.3%,,,32,2,32,0,0,0
+Emboar,104,stat_points,4,,5.7%,,,32,0,21,0,0,13
+Emboar,104,stat_points,5,,4.6%,,,32,32,0,0,2,0
+Emboar,104,stat_points,6,,4.5%,,,28,32,0,0,6,0
+Emboar,104,stat_points,7,,4.3%,,,32,32,0,0,0,2
+Emboar,104,stat_points,8,,3.8%,,,32,32,2,0,0,0
+Emboar,104,stat_points,9,,3.6%,,,2,32,0,0,0,32
+Emboar,104,stat_points,10,,3.6%,,,32,0,0,0,26,8
+Emboar,104,ability,1,Blaze,50.3%,,,,,,,,
+Emboar,104,ability,2,Reckless,49.7%,,,,,,,,

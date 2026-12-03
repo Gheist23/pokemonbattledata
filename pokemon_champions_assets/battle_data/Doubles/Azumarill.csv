@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Azumarill,100,move,1,Aqua Jet,82.0%,,,,,,,,
-Azumarill,100,move,2,Play Rough,72.1%,,,,,,,,
-Azumarill,100,move,3,Ice Spinner,70.5%,,,,,,,,
-Azumarill,100,move,4,Liquidation,46.7%,,,,,,,,
-Azumarill,100,move,5,Belly Drum,36.1%,,,,,,,,
-Azumarill,100,move,6,Waterfall,27.9%,,,,,,,,
-Azumarill,100,move,7,Protect,25.4%,,,,,,,,
-Azumarill,100,move,8,Perish Song,17.2%,,,,,,,,
-Azumarill,100,move,9,Muddy Water,17.2%,,,,,,,,
-Azumarill,100,move,10,Knock Off,4.9%,,,,,,,,
-Azumarill,100,held_item,1,Assault Vest,39.3%,,,,,,,,
-Azumarill,100,held_item,2,Sitrus Berry,36.1%,,,,,,,,
-Azumarill,100,held_item,3,Bright Powder,17.2%,,,,,,,,
-Azumarill,100,held_item,4,Choice Band,7.4%,,,,,,,,
-Azumarill,100,teammate,1,Raichu,,,,,,,,,
-Azumarill,100,teammate,2,Incineroar,,,,,,,,,
-Azumarill,100,teammate,3,Politoed,,,,,,,,,
-Azumarill,100,teammate,4,Staraptor,,,,,,,,,
-Azumarill,100,teammate,5,Milotic,,,,,,,,,
-Azumarill,100,teammate,6,Whimsicott,,,,,,,,,
-Azumarill,100,teammate,7,Golisopod,,,,,,,,,
-Azumarill,100,teammate,8,Pawmot,,,,,,,,,
-Azumarill,100,teammate,9,Gengar,,,,,,,,,
-Azumarill,100,teammate,10,Spiritomb,,,,,,,,,
-Azumarill,100,stat_alignment,1,Adamant,49.2%,Attack,Sp. Atk,,,,,,
-Azumarill,100,stat_alignment,2,Careful,27.9%,Sp. Def,Sp. Atk,,,,,,
-Azumarill,100,stat_alignment,3,Sassy,17.2%,Sp. Def,Speed,,,,,,
-Azumarill,100,stat_alignment,4,Brave,5.7%,Attack,Speed,,,,,,
-Azumarill,100,stat_points,1,,35.2%,,,31,32,0,0,0,3
-Azumarill,100,stat_points,2,,27.9%,,,32,0,17,0,17,0
-Azumarill,100,stat_points,3,,17.2%,,,32,0,8,0,26,0
-Azumarill,100,stat_points,4,,6.6%,,,32,32,0,0,2,0
-Azumarill,100,stat_points,5,,4.9%,,,31,32,0,0,3,0
-Azumarill,100,stat_points,6,,4.1%,,,32,32,1,0,0,1
-Azumarill,100,stat_points,7,,2.5%,,,31,32,3,0,0,0
-Azumarill,100,stat_points,8,,0.8%,,,31,32,1,0,2,0
-Azumarill,100,stat_points,9,,0.8%,,,32,32,2,0,0,0
-Azumarill,100,ability,1,Huge Power,54.9%,,,,,,,,
-Azumarill,100,ability,2,Sap Sipper,45.1%,,,,,,,,
+Azumarill,114,move,1,Aqua Jet,79.4%,,,,,,,,
+Azumarill,114,move,2,Play Rough,75.0%,,,,,,,,
+Azumarill,114,move,3,Ice Spinner,63.2%,,,,,,,,
+Azumarill,114,move,4,Liquidation,43.4%,,,,,,,,
+Azumarill,114,move,5,Belly Drum,36.8%,,,,,,,,
+Azumarill,114,move,6,Protect,30.1%,,,,,,,,
+Azumarill,114,move,7,Waterfall,25.0%,,,,,,,,
+Azumarill,114,move,8,Perish Song,19.9%,,,,,,,,
+Azumarill,114,move,9,Muddy Water,19.9%,,,,,,,,
+Azumarill,114,move,10,Knock Off,5.1%,,,,,,,,
+Azumarill,114,held_item,1,Sitrus Berry,36.8%,,,,,,,,
+Azumarill,114,held_item,2,Assault Vest,36.0%,,,,,,,,
+Azumarill,114,held_item,3,Bright Powder,19.9%,,,,,,,,
+Azumarill,114,held_item,4,Choice Band,6.6%,,,,,,,,
+Azumarill,114,held_item,5,Mystic Water,0.7%,,,,,,,,
+Azumarill,114,teammate,1,Raichu,,,,,,,,,
+Azumarill,114,teammate,2,Incineroar,,,,,,,,,
+Azumarill,114,teammate,3,Politoed,,,,,,,,,
+Azumarill,114,teammate,4,Staraptor,,,,,,,,,
+Azumarill,114,teammate,5,Golisopod,,,,,,,,,
+Azumarill,114,teammate,6,Gengar,,,,,,,,,
+Azumarill,114,teammate,7,Milotic,,,,,,,,,
+Azumarill,114,teammate,8,Whimsicott,,,,,,,,,
+Azumarill,114,teammate,9,Pawmot,,,,,,,,,
+Azumarill,114,teammate,10,Spiritomb,,,,,,,,,
+Azumarill,114,stat_alignment,1,Adamant,47.8%,Attack,Sp. Atk,,,,,,
+Azumarill,114,stat_alignment,2,Careful,25.0%,Sp. Def,Sp. Atk,,,,,,
+Azumarill,114,stat_alignment,3,Sassy,19.9%,Sp. Def,Speed,,,,,,
+Azumarill,114,stat_alignment,4,Brave,7.4%,Attack,Speed,,,,,,
+Azumarill,114,stat_points,1,,33.1%,,,31,32,0,0,0,3
+Azumarill,114,stat_points,2,,25.0%,,,32,0,17,0,17,0
+Azumarill,114,stat_points,3,,19.9%,,,32,0,8,0,26,0
+Azumarill,114,stat_points,4,,5.9%,,,32,32,0,0,2,0
+Azumarill,114,stat_points,5,,5.1%,,,31,32,0,0,3,0
+Azumarill,114,stat_points,6,,4.4%,,,32,32,1,0,0,1
+Azumarill,114,stat_points,7,,2.2%,,,31,32,3,0,0,0
+Azumarill,114,stat_points,8,,1.5%,,,31,32,1,0,0,2
+Azumarill,114,stat_points,9,,0.7%,,,25,32,5,0,4,0
+Azumarill,114,stat_points,10,,0.7%,,,31,32,1,0,2,0
+Azumarill,114,ability,1,Huge Power,55.1%,,,,,,,,
+Azumarill,114,ability,2,Sap Sipper,44.9%,,,,,,,,

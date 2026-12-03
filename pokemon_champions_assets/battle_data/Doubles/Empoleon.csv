@@ -1,28 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Empoleon,203,move,1,Flash Cannon,100.0%,,,,,,,,
-Empoleon,203,move,2,Ice Beam,100.0%,,,,,,,,
-Empoleon,203,move,3,Hydro Pump,87.5%,,,,,,,,
-Empoleon,203,move,4,Protect,62.5%,,,,,,,,
-Empoleon,203,move,5,Vacuum Wave,37.5%,,,,,,,,
-Empoleon,203,move,6,Surf,12.5%,,,,,,,,
-Empoleon,203,held_item,1,Rocky Helmet,37.5%,,,,,,,,
-Empoleon,203,held_item,2,Assault Vest,37.5%,,,,,,,,
-Empoleon,203,held_item,3,Sitrus Berry,12.5%,,,,,,,,
-Empoleon,203,held_item,4,Chople Berry,12.5%,,,,,,,,
-Empoleon,203,teammate,1,Rillaboom,,,,,,,,,
-Empoleon,203,teammate,2,Whimsicott,,,,,,,,,
-Empoleon,203,teammate,3,Regidrago,,,,,,,,,
-Empoleon,203,teammate,4,Charizard,,,,,,,,,
-Empoleon,203,teammate,5,Raichu,,,,,,,,,
-Empoleon,203,teammate,6,Terrakion,,,,,,,,,
-Empoleon,203,teammate,7,Talonflame,,,,,,,,,
-Empoleon,203,teammate,8,Incineroar,,,,,,,,,
-Empoleon,203,teammate,9,Dragapult,,,,,,,,,
-Empoleon,203,teammate,10,Baxcalibur,,,,,,,,,
-Empoleon,203,stat_alignment,1,Modest,62.5%,Sp. Atk,Attack,,,,,,
-Empoleon,203,stat_alignment,2,Bold,37.5%,Defense,Attack,,,,,,
-Empoleon,203,stat_points,1,,37.5%,,,29,0,32,0,0,5
-Empoleon,203,stat_points,2,,37.5%,,,32,0,0,19,0,15
-Empoleon,203,stat_points,3,,12.5%,,,27,0,9,27,0,3
-Empoleon,203,stat_points,4,,12.5%,,,32,0,15,5,14,0
-Empoleon,203,ability,1,Competitive,100.0%,,,,,,,,
+Empoleon,204,move,1,Ice Beam,100.0%,,,,,,,,
+Empoleon,204,move,2,Flash Cannon,91.7%,,,,,,,,
+Empoleon,204,move,3,Hydro Pump,87.5%,,,,,,,,
+Empoleon,204,move,4,Protect,62.5%,,,,,,,,
+Empoleon,204,move,5,Vacuum Wave,29.2%,,,,,,,,
+Empoleon,204,move,6,Roar,8.3%,,,,,,,,
+Empoleon,204,move,7,Surf,8.3%,,,,,,,,
+Empoleon,204,move,8,Weather Ball,4.2%,,,,,,,,
+Empoleon,204,move,9,Grass Knot,4.2%,,,,,,,,
+Empoleon,204,move,10,Steel Beam,4.2%,,,,,,,,
+Empoleon,204,held_item,1,Rocky Helmet,50.0%,,,,,,,,
+Empoleon,204,held_item,2,Assault Vest,16.7%,,,,,,,,
+Empoleon,204,held_item,3,Chople Berry,12.5%,,,,,,,,
+Empoleon,204,held_item,4,Focus Sash,8.3%,,,,,,,,
+Empoleon,204,held_item,5,Sitrus Berry,4.2%,,,,,,,,
+Empoleon,204,held_item,6,Adrenaline Orb,4.2%,,,,,,,,
+Empoleon,204,held_item,7,Grassy Seed,4.2%,,,,,,,,
+Empoleon,204,teammate,1,Rillaboom,,,,,,,,,
+Empoleon,204,teammate,2,Raichu,,,,,,,,,
+Empoleon,204,teammate,3,Talonflame,,,,,,,,,
+Empoleon,204,teammate,4,Baxcalibur,,,,,,,,,
+Empoleon,204,teammate,5,Regidrago,,,,,,,,,
+Empoleon,204,teammate,6,Incineroar,,,,,,,,,
+Empoleon,204,teammate,7,Whimsicott,,,,,,,,,
+Empoleon,204,teammate,8,Charizard,,,,,,,,,
+Empoleon,204,teammate,9,Terrakion,,,,,,,,,
+Empoleon,204,teammate,10,Dragapult,,,,,,,,,
+Empoleon,204,stat_alignment,1,Bold,50.0%,Defense,Attack,,,,,,
+Empoleon,204,stat_alignment,2,Modest,41.7%,Sp. Atk,Attack,,,,,,
+Empoleon,204,stat_alignment,3,Quiet,8.3%,Sp. Atk,Speed,,,,,,
+Empoleon,204,stat_points,1,,50.0%,,,29,0,32,0,0,5
+Empoleon,204,stat_points,2,,12.5%,,,32,0,0,19,0,15
+Empoleon,204,stat_points,3,,8.3%,,,21,0,13,32,0,0
+Empoleon,204,stat_points,4,,4.2%,,,2,0,0,32,0,32
+Empoleon,204,stat_points,5,,4.2%,,,27,0,9,27,0,3
+Empoleon,204,stat_points,6,,4.2%,,,28,0,1,31,1,5
+Empoleon,204,stat_points,7,,4.2%,,,28,0,12,24,2,0
+Empoleon,204,stat_points,8,,4.2%,,,29,0,0,32,0,5
+Empoleon,204,stat_points,9,,4.2%,,,32,0,0,29,0,5
+Empoleon,204,stat_points,10,,4.2%,,,32,0,15,5,14,0
+Empoleon,204,ability,1,Competitive,100.0%,,,,,,,,

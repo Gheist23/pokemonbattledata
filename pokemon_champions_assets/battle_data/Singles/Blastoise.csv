@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blastoise,77,move,1,Shell Smash,88.7%,,,,,,,,
-Blastoise,77,move,2,Aura Sphere,87.2%,,,,,,,,
-Blastoise,77,move,3,Dark Pulse,85.0%,,,,,,,,
-Blastoise,77,move,4,Terrain Pulse,65.4%,,,,,,,,
-Blastoise,77,move,5,Water Pulse,21.6%,,,,,,,,
-Blastoise,77,move,6,Ice Beam,20.3%,,,,,,,,
-Blastoise,77,move,7,Water Spout,11.7%,,,,,,,,
-Blastoise,77,move,8,Dragon Pulse,8.3%,,,,,,,,
-Blastoise,77,move,9,Mirror Coat,6.0%,,,,,,,,
-Blastoise,77,move,10,Aqua Jet,4.8%,,,,,,,,
-Blastoise,77,held_item,1,Blastoisinite,99.3%,,,,,,,,
-Blastoise,77,held_item,2,Life Orb,0.4%,,,,,,,,
-Blastoise,77,held_item,3,Assault Vest,0.2%,,,,,,,,
-Blastoise,77,held_item,4,White Herb,0.1%,,,,,,,,
-Blastoise,77,teammate,1,Indeedee,,,,,,,,,
-Blastoise,77,teammate,2,Sneasler,,,,,,,,,
-Blastoise,77,teammate,3,Garchomp,,,,,,,,,
-Blastoise,77,teammate,4,Archaludon,,,,,,,,,
-Blastoise,77,teammate,5,Heatran,,,,,,,,,
-Blastoise,77,teammate,6,Basculegion,,,,,,,,,
-Blastoise,77,teammate,7,Corviknight,,,,,,,,,
-Blastoise,77,teammate,8,Golisopod,,,,,,,,,
-Blastoise,77,teammate,9,Rillaboom,,,,,,,,,
-Blastoise,77,teammate,10,Salamence,,,,,,,,,
-Blastoise,77,stat_alignment,1,Modest,74.8%,Sp. Atk,Attack,,,,,,
-Blastoise,77,stat_alignment,2,Timid,21.7%,Speed,Attack,,,,,,
-Blastoise,77,stat_alignment,3,Quiet,3.5%,Sp. Atk,Speed,,,,,,
-Blastoise,77,stat_points,1,,7.2%,,,2,0,0,32,0,32
-Blastoise,77,stat_points,2,,6.9%,,,11,0,0,26,0,29
-Blastoise,77,stat_points,3,,6.8%,,,1,0,1,32,0,32
-Blastoise,77,stat_points,4,,6.2%,,,17,0,1,16,0,32
-Blastoise,77,stat_points,5,,5.9%,,,11,0,0,30,0,25
-Blastoise,77,stat_points,6,,5.6%,,,11,0,0,25,0,30
-Blastoise,77,stat_points,7,,5.0%,,,4,0,0,30,0,32
-Blastoise,77,stat_points,8,,3.8%,,,16,0,0,32,0,18
-Blastoise,77,stat_points,9,,3.2%,,,10,0,0,32,0,24
-Blastoise,77,stat_points,10,,3.0%,,,7,0,7,32,6,14
-Blastoise,77,ability,1,Torrent,57.4%,,,,,,,,
-Blastoise,77,ability,2,Rain Dish,42.6%,,,,,,,,
+Blastoise,80,move,1,Dark Pulse,85.7%,,,,,,,,
+Blastoise,80,move,2,Aura Sphere,85.7%,,,,,,,,
+Blastoise,80,move,3,Shell Smash,84.9%,,,,,,,,
+Blastoise,80,move,4,Terrain Pulse,59.5%,,,,,,,,
+Blastoise,80,move,5,Water Pulse,24.0%,,,,,,,,
+Blastoise,80,move,6,Ice Beam,23.6%,,,,,,,,
+Blastoise,80,move,7,Water Spout,13.5%,,,,,,,,
+Blastoise,80,move,8,Dragon Pulse,7.4%,,,,,,,,
+Blastoise,80,move,9,Mirror Coat,7.1%,,,,,,,,
+Blastoise,80,move,10,Aqua Jet,5.8%,,,,,,,,
+Blastoise,80,held_item,1,Blastoisinite,98.8%,,,,,,,,
+Blastoise,80,held_item,2,Assault Vest,0.8%,,,,,,,,
+Blastoise,80,held_item,3,Life Orb,0.3%,,,,,,,,
+Blastoise,80,held_item,4,White Herb,0.1%,,,,,,,,
+Blastoise,80,held_item,5,Wise Glasses,0.1%,,,,,,,,
+Blastoise,80,teammate,1,Indeedee,,,,,,,,,
+Blastoise,80,teammate,2,Garchomp,,,,,,,,,
+Blastoise,80,teammate,3,Sneasler,,,,,,,,,
+Blastoise,80,teammate,4,Archaludon,,,,,,,,,
+Blastoise,80,teammate,5,Heatran,,,,,,,,,
+Blastoise,80,teammate,6,Golisopod,,,,,,,,,
+Blastoise,80,teammate,7,Basculegion,,,,,,,,,
+Blastoise,80,teammate,8,Latios,,,,,,,,,
+Blastoise,80,teammate,9,Hippowdon,,,,,,,,,
+Blastoise,80,teammate,10,Mimikyu,,,,,,,,,
+Blastoise,80,stat_alignment,1,Modest,75.4%,Sp. Atk,Attack,,,,,,
+Blastoise,80,stat_alignment,2,Timid,21.2%,Speed,Attack,,,,,,
+Blastoise,80,stat_alignment,3,Quiet,2.9%,Sp. Atk,Speed,,,,,,
+Blastoise,80,stat_alignment,4,Bold,0.4%,Defense,Attack,,,,,,
+Blastoise,80,stat_points,1,,9.8%,,,2,0,0,32,0,32
+Blastoise,80,stat_points,2,,6.8%,,,1,0,1,32,0,32
+Blastoise,80,stat_points,3,,5.3%,,,11,0,0,26,0,29
+Blastoise,80,stat_points,4,,5.0%,,,11,0,0,25,0,30
+Blastoise,80,stat_points,5,,4.8%,,,11,0,0,30,0,25
+Blastoise,80,stat_points,6,,4.4%,,,4,0,0,30,0,32
+Blastoise,80,stat_points,7,,4.0%,,,17,0,1,16,0,32
+Blastoise,80,stat_points,8,,3.1%,,,16,0,0,32,0,18
+Blastoise,80,stat_points,9,,3.1%,,,24,0,0,32,0,10
+Blastoise,80,stat_points,10,,3.0%,,,5,0,0,32,0,29
+Blastoise,80,ability,1,Torrent,59.8%,,,,,,,,
+Blastoise,80,ability,2,Rain Dish,40.2%,,,,,,,,

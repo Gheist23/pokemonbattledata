@@ -1,42 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aegislash,122,move,1,King's Shield,88.8%,,,,,,,,
-Aegislash,122,move,2,Poltergeist,85.0%,,,,,,,,
-Aegislash,122,move,3,Wide Guard,67.5%,,,,,,,,
-Aegislash,122,move,4,Shadow Sneak,57.5%,,,,,,,,
-Aegislash,122,move,5,Iron Head,47.5%,,,,,,,,
-Aegislash,122,move,6,Close Combat,27.5%,,,,,,,,
-Aegislash,122,move,7,Sacred Sword,16.3%,,,,,,,,
-Aegislash,122,move,8,Shadow Ball,5.0%,,,,,,,,
-Aegislash,122,move,9,Flash Cannon,5.0%,,,,,,,,
-Aegislash,122,held_item,1,Spell Tag,42.5%,,,,,,,,
-Aegislash,122,held_item,2,Weakness Policy,28.7%,,,,,,,,
-Aegislash,122,held_item,3,Life Orb,13.8%,,,,,,,,
-Aegislash,122,held_item,4,Focus Sash,12.5%,,,,,,,,
-Aegislash,122,held_item,5,Sitrus Berry,1.3%,,,,,,,,
-Aegislash,122,held_item,6,Kasib Berry,1.3%,,,,,,,,
-Aegislash,122,teammate,1,Dondozo,,,,,,,,,
-Aegislash,122,teammate,2,Rillaboom,,,,,,,,,
-Aegislash,122,teammate,3,Regieleki,,,,,,,,,
-Aegislash,122,teammate,4,Charizard,,,,,,,,,
-Aegislash,122,teammate,5,Whimsicott,,,,,,,,,
-Aegislash,122,teammate,6,Tatsugiri-Droopy,,,,,,,,,
-Aegislash,122,teammate,7,Sneasler,,,,,,,,,
-Aegislash,122,teammate,8,Terrakion,,,,,,,,,
-Aegislash,122,teammate,9,Incineroar,,,,,,,,,
-Aegislash,122,teammate,10,Salamence,,,,,,,,,
-Aegislash,122,stat_alignment,1,Adamant,57.5%,Attack,Sp. Atk,,,,,,
-Aegislash,122,stat_alignment,2,Brave,37.5%,Attack,Speed,,,,,,
-Aegislash,122,stat_alignment,3,Quiet,2.5%,Sp. Atk,Speed,,,,,,
-Aegislash,122,stat_alignment,4,Modest,1.3%,Sp. Atk,Attack,,,,,,
-Aegislash,122,stat_alignment,5,Bold,1.3%,Defense,Attack,,,,,,
-Aegislash,122,stat_points,1,,18.8%,,,32,32,0,0,2,0
-Aegislash,122,stat_points,2,,17.5%,,,32,31,3,0,0,0
-Aegislash,122,stat_points,3,,12.5%,,,24,32,0,0,0,10
-Aegislash,122,stat_points,4,,12.5%,,,32,32,1,0,1,0
-Aegislash,122,stat_points,5,,12.5%,,,32,32,2,0,0,0
-Aegislash,122,stat_points,6,,11.3%,,,2,32,0,0,0,32
-Aegislash,122,stat_points,7,,5.0%,,,32,32,0,0,0,2
-Aegislash,122,stat_points,8,,2.5%,,,32,0,1,32,1,0
-Aegislash,122,stat_points,9,,2.5%,,,32,17,0,0,0,17
-Aegislash,122,stat_points,10,,1.3%,,,25,0,1,32,3,5
-Aegislash,122,ability,1,Stance Change,100.0%,,,,,,,,
+Aegislash,109,move,1,King's Shield,90.3%,,,,,,,,
+Aegislash,109,move,2,Poltergeist,73.6%,,,,,,,,
+Aegislash,109,move,3,Shadow Sneak,67.4%,,,,,,,,
+Aegislash,109,move,4,Wide Guard,53.5%,,,,,,,,
+Aegislash,109,move,5,Iron Head,47.9%,,,,,,,,
+Aegislash,109,move,6,Sacred Sword,20.1%,,,,,,,,
+Aegislash,109,move,7,Close Combat,19.4%,,,,,,,,
+Aegislash,109,move,8,Shadow Ball,13.9%,,,,,,,,
+Aegislash,109,move,9,Flash Cannon,10.4%,,,,,,,,
+Aegislash,109,move,10,Steel Beam,3.5%,,,,,,,,
+Aegislash,109,held_item,1,Weakness Policy,39.6%,,,,,,,,
+Aegislash,109,held_item,2,Spell Tag,29.2%,,,,,,,,
+Aegislash,109,held_item,3,Focus Sash,13.2%,,,,,,,,
+Aegislash,109,held_item,4,Life Orb,12.5%,,,,,,,,
+Aegislash,109,held_item,5,Metal Coat,3.5%,,,,,,,,
+Aegislash,109,held_item,6,Sitrus Berry,0.7%,,,,,,,,
+Aegislash,109,held_item,7,Kasib Berry,0.7%,,,,,,,,
+Aegislash,109,held_item,8,Expert Belt,0.7%,,,,,,,,
+Aegislash,109,teammate,1,Rillaboom,,,,,,,,,
+Aegislash,109,teammate,2,Regieleki,,,,,,,,,
+Aegislash,109,teammate,3,Charizard,,,,,,,,,
+Aegislash,109,teammate,4,Dondozo,,,,,,,,,
+Aegislash,109,teammate,5,Whimsicott,,,,,,,,,
+Aegislash,109,teammate,6,Garchomp,,,,,,,,,
+Aegislash,109,teammate,7,Incineroar,,,,,,,,,
+Aegislash,109,teammate,8,Terrakion,,,,,,,,,
+Aegislash,109,teammate,9,Salamence,,,,,,,,,
+Aegislash,109,teammate,10,Floette-Eternal,,,,,,,,,
+Aegislash,109,stat_alignment,1,Adamant,56.3%,Attack,Sp. Atk,,,,,,
+Aegislash,109,stat_alignment,2,Brave,28.5%,Attack,Speed,,,,,,
+Aegislash,109,stat_alignment,3,Quiet,6.9%,Sp. Atk,Speed,,,,,,
+Aegislash,109,stat_alignment,4,Modest,4.2%,Sp. Atk,Attack,,,,,,
+Aegislash,109,stat_alignment,5,Relaxed,2.1%,Defense,Speed,,,,,,
+Aegislash,109,stat_alignment,6,Impish,1.4%,Defense,Sp. Atk,,,,,,
+Aegislash,109,stat_alignment,7,Bold,0.7%,Defense,Attack,,,,,,
+Aegislash,109,stat_points,1,,13.2%,,,32,32,2,0,0,0
+Aegislash,109,stat_points,2,,12.5%,,,2,32,0,0,0,32
+Aegislash,109,stat_points,3,,11.8%,,,32,32,1,0,1,0
+Aegislash,109,stat_points,4,,11.1%,,,32,32,0,0,2,0
+Aegislash,109,stat_points,5,,10.4%,,,32,31,3,0,0,0
+Aegislash,109,stat_points,6,,9.7%,,,32,32,0,0,0,2
+Aegislash,109,stat_points,7,,9.0%,,,24,32,0,0,0,10
+Aegislash,109,stat_points,8,,4.2%,,,32,0,1,32,1,0
+Aegislash,109,stat_points,9,,3.5%,,,0,0,0,32,9,25
+Aegislash,109,stat_points,10,,2.8%,,,32,26,0,0,8,0
+Aegislash,109,ability,1,Stance Change,100.0%,,,,,,,,

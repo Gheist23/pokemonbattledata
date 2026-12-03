@@ -1,39 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Vanilluxe,148,move,1,Freeze-Dry,100.0%,,,,,,,,
-Vanilluxe,148,move,2,Blizzard,100.0%,,,,,,,,
-Vanilluxe,148,move,3,Icy Wind,59.5%,,,,,,,,
-Vanilluxe,148,move,4,Sheer Cold,45.9%,,,,,,,,
-Vanilluxe,148,move,5,Protect,29.7%,,,,,,,,
-Vanilluxe,148,move,6,Aurora Veil,29.7%,,,,,,,,
-Vanilluxe,148,move,7,Ice Shard,18.9%,,,,,,,,
-Vanilluxe,148,move,8,Frost Breath,5.4%,,,,,,,,
-Vanilluxe,148,move,9,Explosion,2.7%,,,,,,,,
-Vanilluxe,148,move,10,Weather Ball,2.7%,,,,,,,,
-Vanilluxe,148,held_item,1,Choice Scarf,54.1%,,,,,,,,
-Vanilluxe,148,held_item,2,Quick Claw,16.2%,,,,,,,,
-Vanilluxe,148,held_item,3,Never-Melt Ice,13.5%,,,,,,,,
-Vanilluxe,148,held_item,4,Light Clay,10.8%,,,,,,,,
-Vanilluxe,148,held_item,5,Assault Vest,5.4%,,,,,,,,
-Vanilluxe,148,teammate,1,Raichu,,,,,,,,,
-Vanilluxe,148,teammate,2,Rillaboom,,,,,,,,,
-Vanilluxe,148,teammate,3,Regieleki,,,,,,,,,
-Vanilluxe,148,teammate,4,Registeel,,,,,,,,,
-Vanilluxe,148,teammate,5,Regidrago,,,,,,,,,
-Vanilluxe,148,teammate,6,Maushold-Four,,,,,,,,,
-Vanilluxe,148,teammate,7,Garchomp,,,,,,,,,
-Vanilluxe,148,teammate,8,Scizor,,,,,,,,,
-Vanilluxe,148,teammate,9,Gliscor,,,,,,,,,
-Vanilluxe,148,teammate,10,Heatran,,,,,,,,,
-Vanilluxe,148,stat_alignment,1,Timid,54.1%,Speed,Attack,,,,,,
-Vanilluxe,148,stat_alignment,2,Quiet,24.3%,Sp. Atk,Speed,,,,,,
-Vanilluxe,148,stat_alignment,3,Mild,13.5%,Sp. Atk,Defense,,,,,,
-Vanilluxe,148,stat_alignment,4,Modest,8.1%,Sp. Atk,Attack,,,,,,
-Vanilluxe,148,stat_points,1,,32.4%,,,2,0,0,32,0,32
-Vanilluxe,148,stat_points,2,,27.0%,,,0,0,2,32,0,32
-Vanilluxe,148,stat_points,3,,13.5%,,,32,0,1,32,1,0
-Vanilluxe,148,stat_points,4,,10.8%,,,32,0,0,32,2,0
-Vanilluxe,148,stat_points,5,,8.1%,,,1,0,1,32,0,32
-Vanilluxe,148,stat_points,6,,5.4%,,,29,0,2,31,2,2
-Vanilluxe,148,stat_points,7,,2.7%,,,1,0,0,32,1,32
-Vanilluxe,148,ability,1,Snow Warning,97.3%,,,,,,,,
-Vanilluxe,148,ability,2,Weak Armor,2.7%,,,,,,,,
+Vanilluxe,142,move,1,Freeze-Dry,100.0%,,,,,,,,
+Vanilluxe,142,move,2,Blizzard,100.0%,,,,,,,,
+Vanilluxe,142,move,3,Protect,45.6%,,,,,,,,
+Vanilluxe,142,move,4,Icy Wind,38.2%,,,,,,,,
+Vanilluxe,142,move,5,Aurora Veil,30.9%,,,,,,,,
+Vanilluxe,142,move,6,Ice Shard,29.4%,,,,,,,,
+Vanilluxe,142,move,7,Sheer Cold,25.0%,,,,,,,,
+Vanilluxe,142,move,8,Frost Breath,19.1%,,,,,,,,
+Vanilluxe,142,move,9,Ice Beam,7.4%,,,,,,,,
+Vanilluxe,142,move,10,Explosion,1.5%,,,,,,,,
+Vanilluxe,142,held_item,1,Choice Scarf,35.3%,,,,,,,,
+Vanilluxe,142,held_item,2,Quick Claw,23.5%,,,,,,,,
+Vanilluxe,142,held_item,3,Never-Melt Ice,16.2%,,,,,,,,
+Vanilluxe,142,held_item,4,Assault Vest,13.2%,,,,,,,,
+Vanilluxe,142,held_item,5,Occa Berry,5.9%,,,,,,,,
+Vanilluxe,142,held_item,6,Light Clay,5.9%,,,,,,,,
+Vanilluxe,142,teammate,1,Raichu,,,,,,,,,
+Vanilluxe,142,teammate,2,Rillaboom,,,,,,,,,
+Vanilluxe,142,teammate,3,Annihilape,,,,,,,,,
+Vanilluxe,142,teammate,4,Regieleki,,,,,,,,,
+Vanilluxe,142,teammate,5,Scizor,,,,,,,,,
+Vanilluxe,142,teammate,6,Gliscor,,,,,,,,,
+Vanilluxe,142,teammate,7,Scovillain,,,,,,,,,
+Vanilluxe,142,teammate,8,Regice,,,,,,,,,
+Vanilluxe,142,teammate,9,Garchomp,,,,,,,,,
+Vanilluxe,142,teammate,10,Salamence,,,,,,,,,
+Vanilluxe,142,stat_alignment,1,Timid,50.0%,Speed,Attack,,,,,,
+Vanilluxe,142,stat_alignment,2,Modest,29.4%,Sp. Atk,Attack,,,,,,
+Vanilluxe,142,stat_alignment,3,Quiet,13.2%,Sp. Atk,Speed,,,,,,
+Vanilluxe,142,stat_alignment,4,Mild,7.4%,Sp. Atk,Defense,,,,,,
+Vanilluxe,142,stat_points,1,,38.2%,,,2,0,0,32,0,32
+Vanilluxe,142,stat_points,2,,14.7%,,,0,0,2,32,0,32
+Vanilluxe,142,stat_points,3,,8.8%,,,29,0,2,31,2,2
+Vanilluxe,142,stat_points,4,,7.4%,,,29,0,3,20,0,14
+Vanilluxe,142,stat_points,5,,7.4%,,,32,0,1,32,1,0
+Vanilluxe,142,stat_points,6,,5.9%,,,1,0,1,32,0,32
+Vanilluxe,142,stat_points,7,,5.9%,,,23,0,31,12,0,0
+Vanilluxe,142,stat_points,8,,5.9%,,,32,0,0,32,2,0
+Vanilluxe,142,stat_points,9,,4.4%,,,32,0,1,30,1,2
+Vanilluxe,142,stat_points,10,,1.5%,,,1,0,0,32,1,32
+Vanilluxe,142,ability,1,Snow Warning,98.5%,,,,,,,,
+Vanilluxe,142,ability,2,Weak Armor,1.5%,,,,,,,,

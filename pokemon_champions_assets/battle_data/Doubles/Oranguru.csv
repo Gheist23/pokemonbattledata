@@ -1,39 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Oranguru,168,move,1,Trick Room,100.0%,,,,,,,,
-Oranguru,168,move,2,Instruct,69.2%,,,,,,,,
-Oranguru,168,move,3,Psychic,57.7%,,,,,,,,
-Oranguru,168,move,4,Protect,53.8%,,,,,,,,
-Oranguru,168,move,5,Rain Dance,34.6%,,,,,,,,
-Oranguru,168,move,6,Bulldoze,30.8%,,,,,,,,
-Oranguru,168,move,7,Imprison,23.1%,,,,,,,,
-Oranguru,168,move,8,Charge Beam,11.5%,,,,,,,,
-Oranguru,168,move,9,After You,11.5%,,,,,,,,
-Oranguru,168,move,10,Encore,3.8%,,,,,,,,
-Oranguru,168,held_item,1,Colbur Berry,38.5%,,,,,,,,
-Oranguru,168,held_item,2,Leftovers,30.8%,,,,,,,,
-Oranguru,168,held_item,3,Electric Seed,15.4%,,,,,,,,
-Oranguru,168,held_item,4,Focus Sash,11.5%,,,,,,,,
-Oranguru,168,held_item,5,Mental Herb,3.8%,,,,,,,,
-Oranguru,168,teammate,1,Heatran,,,,,,,,,
-Oranguru,168,teammate,2,Pelipper,,,,,,,,,
-Oranguru,168,teammate,3,Gardevoir,,,,,,,,,
-Oranguru,168,teammate,4,Indeedee-F,,,,,,,,,
-Oranguru,168,teammate,5,Sinistcha,,,,,,,,,
-Oranguru,168,teammate,6,Archaludon,,,,,,,,,
-Oranguru,168,teammate,7,Regieleki,,,,,,,,,
-Oranguru,168,teammate,8,Glalie,,,,,,,,,
-Oranguru,168,teammate,9,Metagross,,,,,,,,,
-Oranguru,168,teammate,10,Lucario,,,,,,,,,
-Oranguru,168,stat_alignment,1,Relaxed,53.8%,Defense,Speed,,,,,,
-Oranguru,168,stat_alignment,2,Timid,23.1%,Speed,Attack,,,,,,
-Oranguru,168,stat_alignment,3,Modest,11.5%,Sp. Atk,Attack,,,,,,
-Oranguru,168,stat_alignment,4,Bold,11.5%,Defense,Attack,,,,,,
-Oranguru,168,stat_points,1,,30.8%,,,32,0,20,0,14,0
-Oranguru,168,stat_points,2,,23.1%,,,32,0,2,0,0,32
-Oranguru,168,stat_points,3,,19.2%,,,32,0,32,0,2,0
-Oranguru,168,stat_points,4,,11.5%,,,2,0,17,32,15,0
-Oranguru,168,stat_points,5,,11.5%,,,26,0,30,0,10,0
-Oranguru,168,stat_points,6,,3.8%,,,32,0,30,0,4,0
-Oranguru,168,ability,1,Inner Focus,53.8%,,,,,,,,
-Oranguru,168,ability,2,Symbiosis,30.8%,,,,,,,,
-Oranguru,168,ability,3,Telepathy,15.4%,,,,,,,,
+Oranguru,139,move,1,Instruct,89.6%,,,,,,,,
+Oranguru,139,move,2,Trick Room,83.1%,,,,,,,,
+Oranguru,139,move,3,Psychic,68.8%,,,,,,,,
+Oranguru,139,move,4,Protect,48.1%,,,,,,,,
+Oranguru,139,move,5,Encore,27.3%,,,,,,,,
+Oranguru,139,move,6,Bulldoze,18.2%,,,,,,,,
+Oranguru,139,move,7,Foul Play,13.0%,,,,,,,,
+Oranguru,139,move,8,Rain Dance,11.7%,,,,,,,,
+Oranguru,139,move,9,Imprison,10.4%,,,,,,,,
+Oranguru,139,move,10,Focus Blast,7.8%,,,,,,,,
+Oranguru,139,held_item,1,Sitrus Berry,26.0%,,,,,,,,
+Oranguru,139,held_item,2,Colbur Berry,26.0%,,,,,,,,
+Oranguru,139,held_item,3,Focus Sash,16.9%,,,,,,,,
+Oranguru,139,held_item,4,Leftovers,10.4%,,,,,,,,
+Oranguru,139,held_item,5,Choice Scarf,7.8%,,,,,,,,
+Oranguru,139,held_item,6,Mental Herb,6.5%,,,,,,,,
+Oranguru,139,held_item,7,Electric Seed,6.5%,,,,,,,,
+Oranguru,139,teammate,1,Torkoal,,,,,,,,,
+Oranguru,139,teammate,2,Heatran,,,,,,,,,
+Oranguru,139,teammate,3,Regieleki,,,,,,,,,
+Oranguru,139,teammate,4,Farigiraf,,,,,,,,,
+Oranguru,139,teammate,5,Sinistcha,,,,,,,,,
+Oranguru,139,teammate,6,Raichu,,,,,,,,,
+Oranguru,139,teammate,7,Aerodactyl,,,,,,,,,
+Oranguru,139,teammate,8,Mawile,,,,,,,,,
+Oranguru,139,teammate,9,Meowstic,,,,,,,,,
+Oranguru,139,teammate,10,Sylveon,,,,,,,,,
+Oranguru,139,stat_alignment,1,Relaxed,50.6%,Defense,Speed,,,,,,
+Oranguru,139,stat_alignment,2,Timid,23.4%,Speed,Attack,,,,,,
+Oranguru,139,stat_alignment,3,Bold,11.7%,Defense,Attack,,,,,,
+Oranguru,139,stat_alignment,4,Sassy,10.4%,Sp. Def,Speed,,,,,,
+Oranguru,139,stat_alignment,5,Modest,3.9%,Sp. Atk,Attack,,,,,,
+Oranguru,139,stat_points,1,,26.0%,,,32,0,20,0,14,0
+Oranguru,139,stat_points,2,,18.2%,,,32,0,32,0,2,0
+Oranguru,139,stat_points,3,,15.6%,,,2,0,32,0,32,0
+Oranguru,139,stat_points,4,,15.6%,,,32,0,2,0,0,32
+Oranguru,139,stat_points,5,,6.5%,,,32,0,20,0,12,2
+Oranguru,139,stat_points,6,,5.2%,,,22,0,32,12,0,0
+Oranguru,139,stat_points,7,,3.9%,,,2,0,17,32,15,0
+Oranguru,139,stat_points,8,,3.9%,,,26,0,30,0,10,0
+Oranguru,139,stat_points,9,,1.3%,,,26,0,32,0,0,8
+Oranguru,139,stat_points,10,,1.3%,,,31,0,23,0,10,2
+Oranguru,139,ability,1,Inner Focus,74.0%,,,,,,,,
+Oranguru,139,ability,2,Symbiosis,18.2%,,,,,,,,
+Oranguru,139,ability,3,Telepathy,7.8%,,,,,,,,

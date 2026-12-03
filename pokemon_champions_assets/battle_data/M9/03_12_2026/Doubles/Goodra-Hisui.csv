@@ -1,33 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Goodra-Hisui,172,move,1,Flamethrower,87.5%,,,,,,,,
-Goodra-Hisui,172,move,2,Protect,83.3%,,,,,,,,
-Goodra-Hisui,172,move,3,Thunderbolt,75.0%,,,,,,,,
-Goodra-Hisui,172,move,4,Draco Meteor,70.8%,,,,,,,,
-Goodra-Hisui,172,move,5,Flash Cannon,25.0%,,,,,,,,
-Goodra-Hisui,172,move,6,Body Press,25.0%,,,,,,,,
-Goodra-Hisui,172,move,7,Shelter,25.0%,,,,,,,,
-Goodra-Hisui,172,move,8,Knock Off,4.2%,,,,,,,,
-Goodra-Hisui,172,move,9,Ice Beam,4.2%,,,,,,,,
-Goodra-Hisui,172,held_item,1,Leftovers,87.5%,,,,,,,,
-Goodra-Hisui,172,held_item,2,Mirror Herb,12.5%,,,,,,,,
-Goodra-Hisui,172,teammate,1,Rillaboom,,,,,,,,,
-Goodra-Hisui,172,teammate,2,Basculegion,,,,,,,,,
-Goodra-Hisui,172,teammate,3,Charizard,,,,,,,,,
-Goodra-Hisui,172,teammate,4,Whimsicott,,,,,,,,,
-Goodra-Hisui,172,teammate,5,Garchomp,,,,,,,,,
-Goodra-Hisui,172,teammate,6,Gallade,,,,,,,,,
-Goodra-Hisui,172,teammate,7,Talonflame,,,,,,,,,
-Goodra-Hisui,172,teammate,8,Floette-Eternal,,,,,,,,,
-Goodra-Hisui,172,teammate,9,Indeedee,,,,,,,,,
-Goodra-Hisui,172,teammate,10,Terrakion,,,,,,,,,
-Goodra-Hisui,172,stat_alignment,1,Modest,75.0%,Sp. Atk,Attack,,,,,,
-Goodra-Hisui,172,stat_alignment,2,Calm,12.5%,Sp. Def,Attack,,,,,,
-Goodra-Hisui,172,stat_alignment,3,Bold,8.3%,Defense,Attack,,,,,,
-Goodra-Hisui,172,stat_alignment,4,Impish,4.2%,Defense,Sp. Atk,,,,,,
-Goodra-Hisui,172,stat_points,1,,70.8%,,,18,0,1,32,0,15
-Goodra-Hisui,172,stat_points,2,,12.5%,,,32,0,32,0,2,0
-Goodra-Hisui,172,stat_points,3,,8.3%,,,2,0,32,0,32,0
-Goodra-Hisui,172,stat_points,4,,4.2%,,,31,0,32,0,0,3
-Goodra-Hisui,172,stat_points,5,,4.2%,,,32,0,0,32,2,0
-Goodra-Hisui,172,ability,1,Gooey,70.8%,,,,,,,,
-Goodra-Hisui,172,ability,2,Shell Armor,29.2%,,,,,,,,
+Goodra-Hisui,182,move,1,Flamethrower,79.3%,,,,,,,,
+Goodra-Hisui,182,move,2,Protect,69.0%,,,,,,,,
+Goodra-Hisui,182,move,3,Thunderbolt,69.0%,,,,,,,,
+Goodra-Hisui,182,move,4,Draco Meteor,65.5%,,,,,,,,
+Goodra-Hisui,182,move,5,Flash Cannon,27.6%,,,,,,,,
+Goodra-Hisui,182,move,6,Body Press,24.1%,,,,,,,,
+Goodra-Hisui,182,move,7,Shelter,24.1%,,,,,,,,
+Goodra-Hisui,182,move,8,Heavy Slam,10.3%,,,,,,,,
+Goodra-Hisui,182,move,9,Muddy Water,6.9%,,,,,,,,
+Goodra-Hisui,182,move,10,Dragon Pulse,6.9%,,,,,,,,
+Goodra-Hisui,182,held_item,1,Leftovers,75.9%,,,,,,,,
+Goodra-Hisui,182,held_item,2,Assault Vest,13.8%,,,,,,,,
+Goodra-Hisui,182,held_item,3,Mirror Herb,10.3%,,,,,,,,
+Goodra-Hisui,182,teammate,1,Charizard,,,,,,,,,
+Goodra-Hisui,182,teammate,2,Whimsicott,,,,,,,,,
+Goodra-Hisui,182,teammate,3,Rillaboom,,,,,,,,,
+Goodra-Hisui,182,teammate,4,Basculegion,,,,,,,,,
+Goodra-Hisui,182,teammate,5,Garchomp,,,,,,,,,
+Goodra-Hisui,182,teammate,6,Indeedee,,,,,,,,,
+Goodra-Hisui,182,teammate,7,Talonflame,,,,,,,,,
+Goodra-Hisui,182,teammate,8,Regidrago,,,,,,,,,
+Goodra-Hisui,182,teammate,9,Sneasler,,,,,,,,,
+Goodra-Hisui,182,teammate,10,Gallade,,,,,,,,,
+Goodra-Hisui,182,stat_alignment,1,Modest,69.0%,Sp. Atk,Attack,,,,,,
+Goodra-Hisui,182,stat_alignment,2,Calm,10.3%,Sp. Def,Attack,,,,,,
+Goodra-Hisui,182,stat_alignment,3,Bold,6.9%,Defense,Attack,,,,,,
+Goodra-Hisui,182,stat_alignment,4,Relaxed,6.9%,Defense,Speed,,,,,,
+Goodra-Hisui,182,stat_alignment,5,Impish,6.9%,Defense,Sp. Atk,,,,,,
+Goodra-Hisui,182,stat_points,1,,58.6%,,,18,0,1,32,0,15
+Goodra-Hisui,182,stat_points,2,,10.3%,,,32,0,32,0,2,0
+Goodra-Hisui,182,stat_points,3,,6.9%,,,2,0,32,0,32,0
+Goodra-Hisui,182,stat_points,4,,6.9%,,,32,0,2,32,0,0
+Goodra-Hisui,182,stat_points,5,,6.9%,,,32,0,24,10,0,0
+Goodra-Hisui,182,stat_points,6,,3.4%,,,20,0,32,0,14,0
+Goodra-Hisui,182,stat_points,7,,3.4%,,,31,0,32,0,0,3
+Goodra-Hisui,182,stat_points,8,,3.4%,,,32,0,0,32,2,0
+Goodra-Hisui,182,ability,1,Gooey,65.5%,,,,,,,,
+Goodra-Hisui,182,ability,2,Shell Armor,27.6%,,,,,,,,
+Goodra-Hisui,182,ability,3,Sap Sipper,6.9%,,,,,,,,

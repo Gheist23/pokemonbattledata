@@ -1,50 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Porygon-Z,101,move,1,Hyper Beam,55.5%,,,,,,,,
-Porygon-Z,101,move,2,Tri Attack,53.8%,,,,,,,,
-Porygon-Z,101,move,3,Shadow Ball,52.1%,,,,,,,,
-Porygon-Z,101,move,4,Ice Beam,50.4%,,,,,,,,
-Porygon-Z,101,move,5,Volt Switch,46.2%,,,,,,,,
-Porygon-Z,101,move,6,Round,22.7%,,,,,,,,
-Porygon-Z,101,move,7,Icy Wind,21.0%,,,,,,,,
-Porygon-Z,101,move,8,Thunderbolt,19.3%,,,,,,,,
-Porygon-Z,101,move,9,Dark Pulse,17.6%,,,,,,,,
-Porygon-Z,101,move,10,Discharge,17.6%,,,,,,,,
-Porygon-Z,101,held_item,1,Choice Specs,40.3%,,,,,,,,
-Porygon-Z,101,held_item,2,Choice Scarf,33.6%,,,,,,,,
-Porygon-Z,101,held_item,3,Psychic Seed,6.7%,,,,,,,,
-Porygon-Z,101,held_item,4,Grassy Seed,5.0%,,,,,,,,
-Porygon-Z,101,held_item,5,Sitrus Berry,3.4%,,,,,,,,
-Porygon-Z,101,held_item,6,Focus Sash,3.4%,,,,,,,,
-Porygon-Z,101,held_item,7,Expert Belt,2.5%,,,,,,,,
-Porygon-Z,101,held_item,8,Life Orb,2.5%,,,,,,,,
-Porygon-Z,101,held_item,9,Silk Scarf,0.8%,,,,,,,,
-Porygon-Z,101,held_item,10,Normal Gem,0.8%,,,,,,,,
-Porygon-Z,101,teammate,1,Regidrago,,,,,,,,,
-Porygon-Z,101,teammate,2,Dondozo,,,,,,,,,
-Porygon-Z,101,teammate,3,Rillaboom,,,,,,,,,
-Porygon-Z,101,teammate,4,Whimsicott,,,,,,,,,
-Porygon-Z,101,teammate,5,Kingambit,,,,,,,,,
-Porygon-Z,101,teammate,6,Indeedee-F,,,,,,,,,
-Porygon-Z,101,teammate,7,Dragapult,,,,,,,,,
-Porygon-Z,101,teammate,8,Tatsugiri,,,,,,,,,
-Porygon-Z,101,teammate,9,Incineroar,,,,,,,,,
-Porygon-Z,101,teammate,10,Garchomp,,,,,,,,,
-Porygon-Z,101,stat_alignment,1,Modest,52.1%,Sp. Atk,Attack,,,,,,
-Porygon-Z,101,stat_alignment,2,Timid,24.4%,Speed,Attack,,,,,,
-Porygon-Z,101,stat_alignment,3,Calm,8.4%,Sp. Def,Attack,,,,,,
-Porygon-Z,101,stat_alignment,4,Adamant,7.6%,Attack,Sp. Atk,,,,,,
-Porygon-Z,101,stat_alignment,5,Sassy,6.7%,Sp. Def,Speed,,,,,,
-Porygon-Z,101,stat_alignment,6,Jolly,0.8%,Speed,Sp. Atk,,,,,,
-Porygon-Z,101,stat_points,1,,26.1%,,,2,0,0,32,0,32
-Porygon-Z,101,stat_points,2,,22.7%,,,20,0,21,9,16,0
-Porygon-Z,101,stat_points,3,,8.4%,,,0,0,2,32,0,32
-Porygon-Z,101,stat_points,4,,8.4%,,,1,0,0,32,1,32
-Porygon-Z,101,stat_points,5,,7.6%,,,1,32,1,0,0,32
-Porygon-Z,101,stat_points,6,,6.7%,,,14,0,32,15,5,0
-Porygon-Z,101,stat_points,7,,4.2%,,,32,0,2,32,0,0
-Porygon-Z,101,stat_points,8,,3.4%,,,11,0,30,5,20,0
-Porygon-Z,101,stat_points,9,,3.4%,,,15,0,0,20,31,0
-Porygon-Z,101,stat_points,10,,3.4%,,,17,0,0,32,0,17
-Porygon-Z,101,ability,1,Adaptability,68.1%,,,,,,,,
-Porygon-Z,101,ability,2,Download,16.8%,,,,,,,,
-Porygon-Z,101,ability,3,Analytic,15.1%,,,,,,,,
+Porygon-Z,92,move,1,Tri Attack,72.4%,,,,,,,,
+Porygon-Z,92,move,2,Ice Beam,59.7%,,,,,,,,
+Porygon-Z,92,move,3,Hyper Beam,48.9%,,,,,,,,
+Porygon-Z,92,move,4,Volt Switch,47.5%,,,,,,,,
+Porygon-Z,92,move,5,Shadow Ball,38.5%,,,,,,,,
+Porygon-Z,92,move,6,Thunderbolt,31.7%,,,,,,,,
+Porygon-Z,92,move,7,Recover,18.1%,,,,,,,,
+Porygon-Z,92,move,8,Dark Pulse,13.1%,,,,,,,,
+Porygon-Z,92,move,9,Round,13.1%,,,,,,,,
+Porygon-Z,92,move,10,Icy Wind,12.7%,,,,,,,,
+Porygon-Z,92,held_item,1,Choice Specs,38.0%,,,,,,,,
+Porygon-Z,92,held_item,2,Choice Scarf,33.5%,,,,,,,,
+Porygon-Z,92,held_item,3,Grassy Seed,8.6%,,,,,,,,
+Porygon-Z,92,held_item,4,Psychic Seed,7.7%,,,,,,,,
+Porygon-Z,92,held_item,5,Life Orb,3.2%,,,,,,,,
+Porygon-Z,92,held_item,6,Focus Sash,3.2%,,,,,,,,
+Porygon-Z,92,held_item,7,Sitrus Berry,1.8%,,,,,,,,
+Porygon-Z,92,held_item,8,Expert Belt,1.4%,,,,,,,,
+Porygon-Z,92,held_item,9,Rocky Helmet,0.9%,,,,,,,,
+Porygon-Z,92,held_item,10,Chople Berry,0.5%,,,,,,,,
+Porygon-Z,92,teammate,1,Whimsicott,,,,,,,,,
+Porygon-Z,92,teammate,2,Regidrago,,,,,,,,,
+Porygon-Z,92,teammate,3,Rillaboom,,,,,,,,,
+Porygon-Z,92,teammate,4,Kingambit,,,,,,,,,
+Porygon-Z,92,teammate,5,Sneasler,,,,,,,,,
+Porygon-Z,92,teammate,6,Dondozo,,,,,,,,,
+Porygon-Z,92,teammate,7,Heatran,,,,,,,,,
+Porygon-Z,92,teammate,8,Floette-Eternal,,,,,,,,,
+Porygon-Z,92,teammate,9,Dragapult,,,,,,,,,
+Porygon-Z,92,teammate,10,Indeedee-F,,,,,,,,,
+Porygon-Z,92,stat_alignment,1,Modest,47.5%,Sp. Atk,Attack,,,,,,
+Porygon-Z,92,stat_alignment,2,Timid,28.5%,Speed,Attack,,,,,,
+Porygon-Z,92,stat_alignment,3,Calm,10.9%,Sp. Def,Attack,,,,,,
+Porygon-Z,92,stat_alignment,4,Bold,4.5%,Defense,Attack,,,,,,
+Porygon-Z,92,stat_alignment,5,Adamant,4.1%,Attack,Sp. Atk,,,,,,
+Porygon-Z,92,stat_alignment,6,Sassy,3.6%,Sp. Def,Speed,,,,,,
+Porygon-Z,92,stat_alignment,7,Jolly,0.5%,Speed,Sp. Atk,,,,,,
+Porygon-Z,92,stat_alignment,8,Quiet,0.5%,Sp. Atk,Speed,,,,,,
+Porygon-Z,92,stat_points,1,,37.1%,,,2,0,0,32,0,32
+Porygon-Z,92,stat_points,2,,12.7%,,,20,0,21,9,16,0
+Porygon-Z,92,stat_points,3,,6.8%,,,0,0,2,32,0,32
+Porygon-Z,92,stat_points,4,,5.9%,,,1,0,1,32,0,32
+Porygon-Z,92,stat_points,5,,5.4%,,,15,0,0,19,32,0
+Porygon-Z,92,stat_points,6,,4.5%,,,1,0,0,32,1,32
+Porygon-Z,92,stat_points,7,,4.1%,,,1,32,1,0,0,32
+Porygon-Z,92,stat_points,8,,3.6%,,,1,0,0,32,0,32
+Porygon-Z,92,stat_points,9,,3.6%,,,14,0,32,15,5,0
+Porygon-Z,92,stat_points,10,,3.6%,,,15,0,20,20,0,11
+Porygon-Z,92,ability,1,Adaptability,65.2%,,,,,,,,
+Porygon-Z,92,ability,2,Download,20.4%,,,,,,,,
+Porygon-Z,92,ability,3,Analytic,14.5%,,,,,,,,

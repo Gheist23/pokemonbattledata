@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Regieleki,6,move,1,Electroweb,96.1%,,,,,,,,
-Regieleki,6,move,2,Volt Switch,87.2%,,,,,,,,
-Regieleki,6,move,3,Thunderbolt,81.2%,,,,,,,,
-Regieleki,6,move,4,Protect,69.8%,,,,,,,,
-Regieleki,6,move,5,Rising Voltage,11.1%,,,,,,,,
-Regieleki,6,move,6,Thunder Cage,10.1%,,,,,,,,
-Regieleki,6,move,7,Electro Ball,6.9%,,,,,,,,
-Regieleki,6,move,8,Hyper Beam,5.1%,,,,,,,,
-Regieleki,6,move,9,Extreme Speed,4.7%,,,,,,,,
-Regieleki,6,move,10,Eerie Impulse,4.4%,,,,,,,,
-Regieleki,6,held_item,1,Focus Sash,43.4%,,,,,,,,
-Regieleki,6,held_item,2,Choice Specs,22.5%,,,,,,,,
-Regieleki,6,held_item,3,Magnet,20.9%,,,,,,,,
-Regieleki,6,held_item,4,Life Orb,4.1%,,,,,,,,
-Regieleki,6,held_item,5,Choice Scarf,2.6%,,,,,,,,
-Regieleki,6,held_item,6,Light Clay,2.2%,,,,,,,,
-Regieleki,6,held_item,7,Air Balloon,1.2%,,,,,,,,
-Regieleki,6,held_item,8,Normal Gem,0.6%,,,,,,,,
-Regieleki,6,held_item,9,Mirror Herb,0.5%,,,,,,,,
-Regieleki,6,held_item,10,Assault Vest,0.5%,,,,,,,,
+Regieleki,6,move,2,Volt Switch,86.4%,,,,,,,,
+Regieleki,6,move,3,Thunderbolt,80.0%,,,,,,,,
+Regieleki,6,move,4,Protect,70.9%,,,,,,,,
+Regieleki,6,move,5,Rising Voltage,11.5%,,,,,,,,
+Regieleki,6,move,6,Thunder Cage,9.5%,,,,,,,,
+Regieleki,6,move,7,Electro Ball,7.4%,,,,,,,,
+Regieleki,6,move,8,Hyper Beam,4.8%,,,,,,,,
+Regieleki,6,move,9,Eerie Impulse,4.6%,,,,,,,,
+Regieleki,6,move,10,Screech,4.1%,,,,,,,,
+Regieleki,6,held_item,1,Focus Sash,43.5%,,,,,,,,
+Regieleki,6,held_item,2,Magnet,22.2%,,,,,,,,
+Regieleki,6,held_item,3,Choice Specs,21.2%,,,,,,,,
+Regieleki,6,held_item,4,Life Orb,5.3%,,,,,,,,
+Regieleki,6,held_item,5,Choice Scarf,2.5%,,,,,,,,
+Regieleki,6,held_item,6,Light Clay,1.7%,,,,,,,,
+Regieleki,6,held_item,7,Air Balloon,0.9%,,,,,,,,
+Regieleki,6,held_item,8,Choice Band,0.6%,,,,,,,,
+Regieleki,6,held_item,9,Normal Gem,0.6%,,,,,,,,
+Regieleki,6,held_item,10,Mirror Herb,0.4%,,,,,,,,
 Regieleki,6,teammate,1,Rillaboom,,,,,,,,,
 Regieleki,6,teammate,2,Heatran,,,,,,,,,
 Regieleki,6,teammate,3,Froslass,,,,,,,,,
@@ -27,26 +27,26 @@ Regieleki,6,teammate,5,Garchomp,,,,,,,,,
 Regieleki,6,teammate,6,Whimsicott,,,,,,,,,
 Regieleki,6,teammate,7,Basculegion,,,,,,,,,
 Regieleki,6,teammate,8,Primarina,,,,,,,,,
-Regieleki,6,teammate,9,Salamence,,,,,,,,,
-Regieleki,6,teammate,10,Regidrago,,,,,,,,,
-Regieleki,6,stat_alignment,1,Timid,50.1%,Speed,Attack,,,,,,
-Regieleki,6,stat_alignment,2,Modest,47.5%,Sp. Atk,Attack,,,,,,
-Regieleki,6,stat_alignment,3,Adamant,0.5%,Attack,Sp. Atk,,,,,,
-Regieleki,6,stat_alignment,4,Rash,0.5%,Sp. Atk,Sp. Def,,,,,,
+Regieleki,6,teammate,9,Regidrago,,,,,,,,,
+Regieleki,6,teammate,10,Salamence,,,,,,,,,
+Regieleki,6,stat_alignment,1,Timid,50.0%,Speed,Attack,,,,,,
+Regieleki,6,stat_alignment,2,Modest,47.4%,Sp. Atk,Attack,,,,,,
+Regieleki,6,stat_alignment,3,Naive,0.7%,Speed,Sp. Def,,,,,,
+Regieleki,6,stat_alignment,4,Adamant,0.6%,Attack,Sp. Atk,,,,,,
 Regieleki,6,stat_alignment,5,Jolly,0.4%,Speed,Sp. Atk,,,,,,
-Regieleki,6,stat_alignment,6,Naive,0.4%,Speed,Sp. Def,,,,,,
-Regieleki,6,stat_alignment,7,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Regieleki,6,stat_alignment,8,Hasty,0.2%,Speed,Defense,,,,,,
+Regieleki,6,stat_alignment,6,Rash,0.3%,Sp. Atk,Sp. Def,,,,,,
+Regieleki,6,stat_alignment,7,Hasty,0.2%,Speed,Defense,,,,,,
+Regieleki,6,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
 Regieleki,6,stat_alignment,9,Bold,0.1%,Defense,Attack,,,,,,
-Regieleki,6,stat_alignment,10,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Regieleki,6,stat_points,1,,66.6%,,,2,0,0,32,0,32
-Regieleki,6,stat_points,2,,3.6%,,,0,0,2,32,0,32
-Regieleki,6,stat_points,3,,2.7%,,,0,0,1,32,1,32
-Regieleki,6,stat_points,4,,1.5%,,,32,0,0,32,0,2
+Regieleki,6,stat_alignment,10,Mild,0.0%,Sp. Atk,Defense,,,,,,
+Regieleki,6,stat_points,1,,66.2%,,,2,0,0,32,0,32
+Regieleki,6,stat_points,2,,3.4%,,,0,0,2,32,0,32
+Regieleki,6,stat_points,3,,2.8%,,,0,0,1,32,1,32
+Regieleki,6,stat_points,4,,1.2%,,,32,0,0,32,0,2
 Regieleki,6,stat_points,5,,1.1%,,,2,32,0,0,0,32
-Regieleki,6,stat_points,6,,0.8%,,,1,0,1,32,0,32
-Regieleki,6,stat_points,7,,0.8%,,,28,0,0,17,0,21
-Regieleki,6,stat_points,8,,0.7%,,,13,0,0,32,0,21
-Regieleki,6,stat_points,9,,0.7%,,,1,0,0,32,1,32
-Regieleki,6,stat_points,10,,0.7%,,,30,0,0,32,0,4
+Regieleki,6,stat_points,6,,0.8%,,,4,0,9,32,17,4
+Regieleki,6,stat_points,7,,0.8%,,,30,0,0,32,0,4
+Regieleki,6,stat_points,8,,0.7%,,,1,0,0,32,1,32
+Regieleki,6,stat_points,9,,0.6%,,,0,0,0,32,0,32
+Regieleki,6,stat_points,10,,0.6%,,,0,0,0,32,2,32
 Regieleki,6,ability,1,Transistor,100.0%,,,,,,,,

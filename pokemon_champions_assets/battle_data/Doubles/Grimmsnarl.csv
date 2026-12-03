@@ -1,49 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grimmsnarl,45,move,1,Parting Shot,95.6%,,,,,,,,
-Grimmsnarl,45,move,2,Light Screen,88.5%,,,,,,,,
-Grimmsnarl,45,move,3,Reflect,82.3%,,,,,,,,
-Grimmsnarl,45,move,4,Spirit Break,73.9%,,,,,,,,
-Grimmsnarl,45,move,5,Fake Out,24.2%,,,,,,,,
-Grimmsnarl,45,move,6,Sucker Punch,16.9%,,,,,,,,
-Grimmsnarl,45,move,7,Scary Face,3.2%,,,,,,,,
-Grimmsnarl,45,move,8,Foul Play,3.2%,,,,,,,,
-Grimmsnarl,45,move,9,Fake Tears,2.4%,,,,,,,,
-Grimmsnarl,45,move,10,Trick,2.0%,,,,,,,,
-Grimmsnarl,45,held_item,1,Light Clay,82.1%,,,,,,,,
-Grimmsnarl,45,held_item,2,Life Orb,6.2%,,,,,,,,
-Grimmsnarl,45,held_item,3,Roseli Berry,4.4%,,,,,,,,
-Grimmsnarl,45,held_item,4,Sitrus Berry,2.5%,,,,,,,,
-Grimmsnarl,45,held_item,5,Iron Ball,2.5%,,,,,,,,
-Grimmsnarl,45,held_item,6,Black Glasses,1.6%,,,,,,,,
-Grimmsnarl,45,held_item,7,Kebia Berry,0.3%,,,,,,,,
-Grimmsnarl,45,held_item,8,Leftovers,0.3%,,,,,,,,
-Grimmsnarl,45,held_item,9,Bright Powder,0.1%,,,,,,,,
-Grimmsnarl,45,teammate,1,Rillaboom,,,,,,,,,
-Grimmsnarl,45,teammate,2,Archaludon,,,,,,,,,
-Grimmsnarl,45,teammate,3,Pelipper,,,,,,,,,
-Grimmsnarl,45,teammate,4,Heatran,,,,,,,,,
-Grimmsnarl,45,teammate,5,Incineroar,,,,,,,,,
-Grimmsnarl,45,teammate,6,Charizard,,,,,,,,,
-Grimmsnarl,45,teammate,7,Dondozo,,,,,,,,,
-Grimmsnarl,45,teammate,8,Sinistcha,,,,,,,,,
-Grimmsnarl,45,teammate,9,Golisopod,,,,,,,,,
-Grimmsnarl,45,teammate,10,Raichu,,,,,,,,,
-Grimmsnarl,45,stat_alignment,1,Careful,49.1%,Sp. Def,Sp. Atk,,,,,,
-Grimmsnarl,45,stat_alignment,2,Adamant,18.9%,Attack,Sp. Atk,,,,,,
-Grimmsnarl,45,stat_alignment,3,Impish,18.7%,Defense,Sp. Atk,,,,,,
-Grimmsnarl,45,stat_alignment,4,Sassy,6.5%,Sp. Def,Speed,,,,,,
-Grimmsnarl,45,stat_alignment,5,Calm,4.9%,Sp. Def,Attack,,,,,,
-Grimmsnarl,45,stat_alignment,6,Relaxed,1.2%,Defense,Speed,,,,,,
-Grimmsnarl,45,stat_alignment,7,Brave,0.7%,Attack,Speed,,,,,,
-Grimmsnarl,45,stat_alignment,8,Lonely,0.1%,Attack,Defense,,,,,,
-Grimmsnarl,45,stat_points,1,,20.8%,,,32,0,19,0,15,0
-Grimmsnarl,45,stat_points,2,,5.4%,,,32,0,18,0,15,1
-Grimmsnarl,45,stat_points,3,,5.2%,,,32,0,17,0,17,0
-Grimmsnarl,45,stat_points,4,,4.8%,,,31,0,20,0,15,0
-Grimmsnarl,45,stat_points,5,,4.5%,,,31,0,17,0,15,3
-Grimmsnarl,45,stat_points,6,,4.2%,,,32,0,20,0,14,0
-Grimmsnarl,45,stat_points,7,,4.1%,,,32,32,0,0,2,0
-Grimmsnarl,45,stat_points,8,,3.3%,,,31,0,10,0,25,0
-Grimmsnarl,45,stat_points,9,,2.6%,,,5,32,0,0,13,16
-Grimmsnarl,45,stat_points,10,,2.6%,,,29,0,22,0,15,0
-Grimmsnarl,45,ability,1,Prankster,100.0%,,,,,,,,
+Grimmsnarl,44,move,1,Parting Shot,94.8%,,,,,,,,
+Grimmsnarl,44,move,2,Light Screen,90.1%,,,,,,,,
+Grimmsnarl,44,move,3,Reflect,85.0%,,,,,,,,
+Grimmsnarl,44,move,4,Spirit Break,77.7%,,,,,,,,
+Grimmsnarl,44,move,5,Fake Out,18.7%,,,,,,,,
+Grimmsnarl,44,move,6,Sucker Punch,12.3%,,,,,,,,
+Grimmsnarl,44,move,7,Scary Face,4.7%,,,,,,,,
+Grimmsnarl,44,move,8,Foul Play,4.7%,,,,,,,,
+Grimmsnarl,44,move,9,Fake Tears,2.3%,,,,,,,,
+Grimmsnarl,44,move,10,Protect,1.6%,,,,,,,,
+Grimmsnarl,44,held_item,1,Light Clay,85.3%,,,,,,,,
+Grimmsnarl,44,held_item,2,Life Orb,4.1%,,,,,,,,
+Grimmsnarl,44,held_item,3,Roseli Berry,3.2%,,,,,,,,
+Grimmsnarl,44,held_item,4,Sitrus Berry,2.5%,,,,,,,,
+Grimmsnarl,44,held_item,5,Black Glasses,1.7%,,,,,,,,
+Grimmsnarl,44,held_item,6,Iron Ball,1.6%,,,,,,,,
+Grimmsnarl,44,held_item,7,Leftovers,0.6%,,,,,,,,
+Grimmsnarl,44,held_item,8,Babiri Berry,0.2%,,,,,,,,
+Grimmsnarl,44,held_item,9,Choice Band,0.2%,,,,,,,,
+Grimmsnarl,44,held_item,10,Fairy Feather,0.2%,,,,,,,,
+Grimmsnarl,44,teammate,1,Archaludon,,,,,,,,,
+Grimmsnarl,44,teammate,2,Rillaboom,,,,,,,,,
+Grimmsnarl,44,teammate,3,Pelipper,,,,,,,,,
+Grimmsnarl,44,teammate,4,Heatran,,,,,,,,,
+Grimmsnarl,44,teammate,5,Charizard,,,,,,,,,
+Grimmsnarl,44,teammate,6,Garchomp,,,,,,,,,
+Grimmsnarl,44,teammate,7,Incineroar,,,,,,,,,
+Grimmsnarl,44,teammate,8,Dondozo,,,,,,,,,
+Grimmsnarl,44,teammate,9,Golisopod,,,,,,,,,
+Grimmsnarl,44,teammate,10,Venusaur,,,,,,,,,
+Grimmsnarl,44,stat_alignment,1,Careful,49.6%,Sp. Def,Sp. Atk,,,,,,
+Grimmsnarl,44,stat_alignment,2,Impish,18.8%,Defense,Sp. Atk,,,,,,
+Grimmsnarl,44,stat_alignment,3,Adamant,13.9%,Attack,Sp. Atk,,,,,,
+Grimmsnarl,44,stat_alignment,4,Sassy,9.1%,Sp. Def,Speed,,,,,,
+Grimmsnarl,44,stat_alignment,5,Calm,6.0%,Sp. Def,Attack,,,,,,
+Grimmsnarl,44,stat_alignment,6,Relaxed,1.3%,Defense,Speed,,,,,,
+Grimmsnarl,44,stat_alignment,7,Brave,0.9%,Attack,Speed,,,,,,
+Grimmsnarl,44,stat_alignment,8,Bold,0.2%,Defense,Attack,,,,,,
+Grimmsnarl,44,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
+Grimmsnarl,44,stat_alignment,10,Jolly,0.1%,Speed,Sp. Atk,,,,,,
+Grimmsnarl,44,stat_points,1,,19.2%,,,32,0,19,0,15,0
+Grimmsnarl,44,stat_points,2,,5.1%,,,32,0,20,0,14,0
+Grimmsnarl,44,stat_points,3,,4.8%,,,32,0,18,0,15,1
+Grimmsnarl,44,stat_points,4,,4.8%,,,31,0,20,0,15,0
+Grimmsnarl,44,stat_points,5,,3.8%,,,29,0,22,0,15,0
+Grimmsnarl,44,stat_points,6,,3.8%,,,32,0,17,0,17,0
+Grimmsnarl,44,stat_points,7,,2.8%,,,31,0,17,0,15,3
+Grimmsnarl,44,stat_points,8,,2.6%,,,30,0,25,0,10,1
+Grimmsnarl,44,stat_points,9,,2.6%,,,32,32,0,0,2,0
+Grimmsnarl,44,stat_points,10,,2.3%,,,31,0,25,0,7,3
+Grimmsnarl,44,ability,1,Prankster,99.5%,,,,,,,,
+Grimmsnarl,44,ability,2,Frisk,0.5%,,,,,,,,

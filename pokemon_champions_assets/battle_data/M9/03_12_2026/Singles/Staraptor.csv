@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Staraptor,50,move,1,Close Combat,97.0%,,,,,,,,
-Staraptor,50,move,2,Brave Bird,93.8%,,,,,,,,
-Staraptor,50,move,3,Roost,81.4%,,,,,,,,
-Staraptor,50,move,4,Blaze Kick,67.5%,,,,,,,,
-Staraptor,50,move,5,U-turn,14.8%,,,,,,,,
-Staraptor,50,move,6,Final Gambit,14.0%,,,,,,,,
-Staraptor,50,move,7,Bulk Up,6.5%,,,,,,,,
-Staraptor,50,move,8,Double-Edge,6.4%,,,,,,,,
-Staraptor,50,move,9,Substitute,5.1%,,,,,,,,
-Staraptor,50,move,10,Quick Attack,4.5%,,,,,,,,
-Staraptor,50,held_item,1,Staraptite,89.6%,,,,,,,,
-Staraptor,50,held_item,2,Choice Scarf,8.1%,,,,,,,,
-Staraptor,50,held_item,3,Choice Band,2.3%,,,,,,,,
-Staraptor,50,teammate,1,Garchomp,,,,,,,,,
-Staraptor,50,teammate,2,Primarina,,,,,,,,,
-Staraptor,50,teammate,3,Heatran,,,,,,,,,
-Staraptor,50,teammate,4,Mimikyu,,,,,,,,,
-Staraptor,50,teammate,5,Basculegion,,,,,,,,,
-Staraptor,50,teammate,6,Archaludon,,,,,,,,,
-Staraptor,50,teammate,7,Golisopod,,,,,,,,,
-Staraptor,50,teammate,8,Latios,,,,,,,,,
-Staraptor,50,teammate,9,Greninja-Bond,,,,,,,,,
-Staraptor,50,teammate,10,Rillaboom,,,,,,,,,
-Staraptor,50,stat_alignment,1,Jolly,81.4%,Speed,Sp. Atk,,,,,,
-Staraptor,50,stat_alignment,2,Adamant,15.2%,Attack,Sp. Atk,,,,,,
-Staraptor,50,stat_alignment,3,Impish,2.5%,Defense,Sp. Atk,,,,,,
-Staraptor,50,stat_alignment,4,Naive,0.9%,Speed,Sp. Def,,,,,,
-Staraptor,50,stat_alignment,5,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
-Staraptor,50,stat_points,1,,26.4%,,,2,32,0,0,0,32
-Staraptor,50,stat_points,2,,13.7%,,,31,3,0,0,0,32
-Staraptor,50,stat_points,3,,10.4%,,,1,32,1,0,0,32
-Staraptor,50,stat_points,4,,6.9%,,,27,7,0,0,0,32
-Staraptor,50,stat_points,5,,6.9%,,,32,2,0,0,0,32
-Staraptor,50,stat_points,6,,6.4%,,,0,32,0,0,2,32
-Staraptor,50,stat_points,7,,3.7%,,,1,32,0,0,1,32
-Staraptor,50,stat_points,8,,1.9%,,,15,20,0,0,0,31
-Staraptor,50,stat_points,9,,1.7%,,,32,0,18,0,16,0
-Staraptor,50,stat_points,10,,1.3%,,,31,31,0,0,0,4
-Staraptor,50,ability,1,Intimidate,89.3%,,,,,,,,
-Staraptor,50,ability,2,Reckless,10.7%,,,,,,,,
+Staraptor,48,move,1,Close Combat,95.8%,,,,,,,,
+Staraptor,48,move,2,Brave Bird,93.2%,,,,,,,,
+Staraptor,48,move,3,Roost,80.4%,,,,,,,,
+Staraptor,48,move,4,Blaze Kick,62.9%,,,,,,,,
+Staraptor,48,move,5,U-turn,16.2%,,,,,,,,
+Staraptor,48,move,6,Final Gambit,15.9%,,,,,,,,
+Staraptor,48,move,7,Substitute,8.8%,,,,,,,,
+Staraptor,48,move,8,Bulk Up,6.5%,,,,,,,,
+Staraptor,48,move,9,Double-Edge,6.4%,,,,,,,,
+Staraptor,48,move,10,Quick Attack,3.2%,,,,,,,,
+Staraptor,48,held_item,1,Staraptite,88.5%,,,,,,,,
+Staraptor,48,held_item,2,Choice Scarf,8.4%,,,,,,,,
+Staraptor,48,held_item,3,Choice Band,2.6%,,,,,,,,
+Staraptor,48,held_item,4,Bright Powder,0.5%,,,,,,,,
+Staraptor,48,teammate,1,Garchomp,,,,,,,,,
+Staraptor,48,teammate,2,Primarina,,,,,,,,,
+Staraptor,48,teammate,3,Heatran,,,,,,,,,
+Staraptor,48,teammate,4,Mimikyu,,,,,,,,,
+Staraptor,48,teammate,5,Basculegion,,,,,,,,,
+Staraptor,48,teammate,6,Archaludon,,,,,,,,,
+Staraptor,48,teammate,7,Latios,,,,,,,,,
+Staraptor,48,teammate,8,Golisopod,,,,,,,,,
+Staraptor,48,teammate,9,Rillaboom,,,,,,,,,
+Staraptor,48,teammate,10,Greninja-Bond,,,,,,,,,
+Staraptor,48,stat_alignment,1,Jolly,81.6%,Speed,Sp. Atk,,,,,,
+Staraptor,48,stat_alignment,2,Adamant,14.7%,Attack,Sp. Atk,,,,,,
+Staraptor,48,stat_alignment,3,Impish,1.9%,Defense,Sp. Atk,,,,,,
+Staraptor,48,stat_alignment,4,Naive,0.8%,Speed,Sp. Def,,,,,,
+Staraptor,48,stat_alignment,5,Timid,0.5%,Speed,Attack,,,,,,
+Staraptor,48,stat_alignment,6,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Staraptor,48,stat_points,1,,27.2%,,,2,32,0,0,0,32
+Staraptor,48,stat_points,2,,12.4%,,,31,3,0,0,0,32
+Staraptor,48,stat_points,3,,9.9%,,,32,2,0,0,0,32
+Staraptor,48,stat_points,4,,9.4%,,,1,32,1,0,0,32
+Staraptor,48,stat_points,5,,6.9%,,,27,7,0,0,0,32
+Staraptor,48,stat_points,6,,4.1%,,,0,32,0,0,2,32
+Staraptor,48,stat_points,7,,3.1%,,,1,32,0,0,1,32
+Staraptor,48,stat_points,8,,1.3%,,,0,32,2,0,0,32
+Staraptor,48,stat_points,9,,1.3%,,,31,0,0,0,3,32
+Staraptor,48,stat_points,10,,1.1%,,,15,20,0,0,0,31
+Staraptor,48,ability,1,Intimidate,90.3%,,,,,,,,
+Staraptor,48,ability,2,Reckless,9.7%,,,,,,,,

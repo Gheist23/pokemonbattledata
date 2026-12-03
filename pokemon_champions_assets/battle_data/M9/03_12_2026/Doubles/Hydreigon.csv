@@ -1,43 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hydreigon,95,move,1,Dark Pulse,82.3%,,,,,,,,
-Hydreigon,95,move,2,Protect,65.3%,,,,,,,,
-Hydreigon,95,move,3,Earth Power,53.1%,,,,,,,,
-Hydreigon,95,move,4,Draco Meteor,41.5%,,,,,,,,
-Hydreigon,95,move,5,Tailwind,39.5%,,,,,,,,
-Hydreigon,95,move,6,Flamethrower,37.4%,,,,,,,,
-Hydreigon,95,move,7,Snarl,32.7%,,,,,,,,
-Hydreigon,95,move,8,Taunt,17.0%,,,,,,,,
-Hydreigon,95,move,9,Dragon Pulse,17.0%,,,,,,,,
-Hydreigon,95,move,10,Flash Cannon,6.8%,,,,,,,,
-Hydreigon,95,held_item,1,Life Orb,35.4%,,,,,,,,
-Hydreigon,95,held_item,2,Leftovers,21.1%,,,,,,,,
-Hydreigon,95,held_item,3,Choice Scarf,15.6%,,,,,,,,
-Hydreigon,95,held_item,4,Haban Berry,11.6%,,,,,,,,
-Hydreigon,95,held_item,5,Choice Specs,10.2%,,,,,,,,
-Hydreigon,95,held_item,6,Assault Vest,4.8%,,,,,,,,
-Hydreigon,95,held_item,7,Bright Powder,0.7%,,,,,,,,
-Hydreigon,95,held_item,8,Expert Belt,0.7%,,,,,,,,
-Hydreigon,95,teammate,1,Rillaboom,,,,,,,,,
-Hydreigon,95,teammate,2,Sneasler,,,,,,,,,
-Hydreigon,95,teammate,3,Whimsicott,,,,,,,,,
-Hydreigon,95,teammate,4,Indeedee-F,,,,,,,,,
-Hydreigon,95,teammate,5,Raichu,,,,,,,,,
-Hydreigon,95,teammate,6,Heatran,,,,,,,,,
-Hydreigon,95,teammate,7,Tyranitar,,,,,,,,,
-Hydreigon,95,teammate,8,Milotic,,,,,,,,,
-Hydreigon,95,teammate,9,Staraptor,,,,,,,,,
-Hydreigon,95,teammate,10,Metagross,,,,,,,,,
-Hydreigon,95,stat_alignment,1,Modest,88.4%,Sp. Atk,Attack,,,,,,
-Hydreigon,95,stat_alignment,2,Timid,10.9%,Speed,Attack,,,,,,
-Hydreigon,95,stat_alignment,3,Quiet,0.7%,Sp. Atk,Speed,,,,,,
-Hydreigon,95,stat_points,1,,57.8%,,,2,0,0,32,0,32
-Hydreigon,95,stat_points,2,,15.6%,,,32,0,0,32,0,2
-Hydreigon,95,stat_points,3,,6.1%,,,32,0,2,32,0,0
-Hydreigon,95,stat_points,4,,5.4%,,,32,0,10,14,10,0
-Hydreigon,95,stat_points,5,,4.1%,,,8,0,15,19,1,23
-Hydreigon,95,stat_points,6,,3.4%,,,10,0,0,32,0,24
-Hydreigon,95,stat_points,7,,2.7%,,,8,0,0,32,0,26
-Hydreigon,95,stat_points,8,,2.0%,,,0,0,1,32,1,32
-Hydreigon,95,stat_points,9,,2.0%,,,8,0,0,26,0,32
-Hydreigon,95,stat_points,10,,0.7%,,,11,0,0,32,0,23
-Hydreigon,95,ability,1,Levitate,100.0%,,,,,,,,
+Hydreigon,94,move,1,Dark Pulse,78.9%,,,,,,,,
+Hydreigon,94,move,2,Protect,59.2%,,,,,,,,
+Hydreigon,94,move,3,Earth Power,51.8%,,,,,,,,
+Hydreigon,94,move,4,Draco Meteor,46.8%,,,,,,,,
+Hydreigon,94,move,5,Tailwind,37.6%,,,,,,,,
+Hydreigon,94,move,6,Snarl,36.7%,,,,,,,,
+Hydreigon,94,move,7,Flamethrower,29.4%,,,,,,,,
+Hydreigon,94,move,8,Dragon Pulse,22.9%,,,,,,,,
+Hydreigon,94,move,9,Taunt,15.1%,,,,,,,,
+Hydreigon,94,move,10,U-turn,6.4%,,,,,,,,
+Hydreigon,94,held_item,1,Life Orb,33.0%,,,,,,,,
+Hydreigon,94,held_item,2,Choice Scarf,17.0%,,,,,,,,
+Hydreigon,94,held_item,3,Leftovers,15.6%,,,,,,,,
+Hydreigon,94,held_item,4,Choice Specs,11.9%,,,,,,,,
+Hydreigon,94,held_item,5,Haban Berry,9.2%,,,,,,,,
+Hydreigon,94,held_item,6,Focus Sash,6.4%,,,,,,,,
+Hydreigon,94,held_item,7,Assault Vest,5.0%,,,,,,,,
+Hydreigon,94,held_item,8,Expert Belt,0.9%,,,,,,,,
+Hydreigon,94,held_item,9,Bright Powder,0.5%,,,,,,,,
+Hydreigon,94,held_item,10,Roseli Berry,0.5%,,,,,,,,
+Hydreigon,94,teammate,1,Rillaboom,,,,,,,,,
+Hydreigon,94,teammate,2,Sneasler,,,,,,,,,
+Hydreigon,94,teammate,3,Whimsicott,,,,,,,,,
+Hydreigon,94,teammate,4,Heatran,,,,,,,,,
+Hydreigon,94,teammate,5,Metagross,,,,,,,,,
+Hydreigon,94,teammate,6,Raichu,,,,,,,,,
+Hydreigon,94,teammate,7,Primarina,,,,,,,,,
+Hydreigon,94,teammate,8,Indeedee-F,,,,,,,,,
+Hydreigon,94,teammate,9,Froslass,,,,,,,,,
+Hydreigon,94,teammate,10,Milotic,,,,,,,,,
+Hydreigon,94,stat_alignment,1,Modest,83.9%,Sp. Atk,Attack,,,,,,
+Hydreigon,94,stat_alignment,2,Timid,15.6%,Speed,Attack,,,,,,
+Hydreigon,94,stat_alignment,3,Quiet,0.5%,Sp. Atk,Speed,,,,,,
+Hydreigon,94,stat_points,1,,61.5%,,,2,0,0,32,0,32
+Hydreigon,94,stat_points,2,,10.6%,,,32,0,0,32,0,2
+Hydreigon,94,stat_points,3,,5.5%,,,32,0,2,32,0,0
+Hydreigon,94,stat_points,4,,5.0%,,,32,0,10,14,10,0
+Hydreigon,94,stat_points,5,,3.7%,,,8,0,0,32,0,26
+Hydreigon,94,stat_points,6,,3.7%,,,10,0,0,32,0,24
+Hydreigon,94,stat_points,7,,2.8%,,,8,0,15,19,1,23
+Hydreigon,94,stat_points,8,,2.3%,,,8,0,0,26,0,32
+Hydreigon,94,stat_points,9,,1.8%,,,15,0,0,25,0,26
+Hydreigon,94,stat_points,10,,1.4%,,,0,0,1,32,1,32
+Hydreigon,94,ability,1,Levitate,100.0%,,,,,,,,

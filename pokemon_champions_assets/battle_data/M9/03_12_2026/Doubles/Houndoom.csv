@@ -2,10 +2,11 @@ pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_point
 Houndoom,155,move,1,Protect,100.0%,,,,,,,,
 Houndoom,155,move,2,Heat Wave,100.0%,,,,,,,,
 Houndoom,155,move,3,Dark Pulse,100.0%,,,,,,,,
-Houndoom,155,move,4,Overheat,88.2%,,,,,,,,
-Houndoom,155,move,5,Nasty Plot,5.9%,,,,,,,,
-Houndoom,155,move,6,Solar Beam,2.9%,,,,,,,,
-Houndoom,155,move,7,Scorching Sands,2.9%,,,,,,,,
+Houndoom,155,move,4,Overheat,81.5%,,,,,,,,
+Houndoom,155,move,5,Scorching Sands,11.1%,,,,,,,,
+Houndoom,155,move,6,Nasty Plot,3.7%,,,,,,,,
+Houndoom,155,move,7,Sludge Bomb,1.9%,,,,,,,,
+Houndoom,155,move,8,Solar Beam,1.9%,,,,,,,,
 Houndoom,155,held_item,1,Houndoominite,100.0%,,,,,,,,
 Houndoom,155,teammate,1,Indeedee-F,,,,,,,,,
 Houndoom,155,teammate,2,Venusaur,,,,,,,,,
@@ -13,14 +14,15 @@ Houndoom,155,teammate,3,Alakazam,,,,,,,,,
 Houndoom,155,teammate,4,Torkoal,,,,,,,,,
 Houndoom,155,teammate,5,Annihilape,,,,,,,,,
 Houndoom,155,teammate,6,Whimsicott,,,,,,,,,
-Houndoom,155,teammate,7,Terrakion,,,,,,,,,
-Houndoom,155,teammate,8,Steelix,,,,,,,,,
-Houndoom,155,teammate,9,Regidrago,,,,,,,,,
-Houndoom,155,teammate,10,Charizard,,,,,,,,,
-Houndoom,155,stat_alignment,1,Timid,94.1%,Speed,Attack,,,,,,
-Houndoom,155,stat_alignment,2,Modest,5.9%,Sp. Atk,Attack,,,,,,
-Houndoom,155,stat_points,1,,91.2%,,,1,0,1,32,0,32
-Houndoom,155,stat_points,2,,2.9%,,,0,0,0,32,2,32
-Houndoom,155,stat_points,3,,2.9%,,,19,0,0,25,0,22
-Houndoom,155,stat_points,4,,2.9%,,,19,0,0,32,0,15
+Houndoom,155,teammate,7,Tsareena,,,,,,,,,
+Houndoom,155,teammate,8,Salamence,,,,,,,,,
+Houndoom,155,teammate,9,Primarina,,,,,,,,,
+Houndoom,155,teammate,10,Gholdengo,,,,,,,,,
+Houndoom,155,stat_alignment,1,Timid,96.3%,Speed,Attack,,,,,,
+Houndoom,155,stat_alignment,2,Modest,3.7%,Sp. Atk,Attack,,,,,,
+Houndoom,155,stat_points,1,,83.3%,,,1,0,1,32,0,32
+Houndoom,155,stat_points,2,,11.1%,,,19,0,0,25,0,22
+Houndoom,155,stat_points,3,,1.9%,,,0,0,0,32,2,32
+Houndoom,155,stat_points,4,,1.9%,,,2,0,0,32,0,32
+Houndoom,155,stat_points,5,,1.9%,,,19,0,0,32,0,15
 Houndoom,155,ability,1,Flash Fire,100.0%,,,,,,,,

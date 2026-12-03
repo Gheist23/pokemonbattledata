@@ -1,49 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Raichu,7,move,1,Fake Out,89.8%,,,,,,,,
-Raichu,7,move,2,Protect,81.0%,,,,,,,,
-Raichu,7,move,3,Zap Cannon,79.8%,,,,,,,,
-Raichu,7,move,4,Focus Blast,78.7%,,,,,,,,
-Raichu,7,move,5,Volt Switch,17.2%,,,,,,,,
-Raichu,7,move,6,Volt Tackle,14.7%,,,,,,,,
-Raichu,7,move,7,Encore,10.9%,,,,,,,,
-Raichu,7,move,8,Feint,9.2%,,,,,,,,
-Raichu,7,move,9,Rising Voltage,3.1%,,,,,,,,
-Raichu,7,move,10,Upper Hand,2.3%,,,,,,,,
-Raichu,7,held_item,1,Raichunite Y,79.8%,,,,,,,,
-Raichu,7,held_item,2,Raichunite X,19.0%,,,,,,,,
-Raichu,7,held_item,3,Focus Sash,0.6%,,,,,,,,
-Raichu,7,held_item,4,Assault Vest,0.4%,,,,,,,,
-Raichu,7,held_item,5,Bright Powder,0.1%,,,,,,,,
-Raichu,7,held_item,6,Shuca Berry,0.1%,,,,,,,,
-Raichu,7,teammate,1,Rillaboom,,,,,,,,,
-Raichu,7,teammate,2,Heatran,,,,,,,,,
-Raichu,7,teammate,3,Primarina,,,,,,,,,
-Raichu,7,teammate,4,Regidrago,,,,,,,,,
-Raichu,7,teammate,5,Sneasler,,,,,,,,,
-Raichu,7,teammate,6,Whimsicott,,,,,,,,,
-Raichu,7,teammate,7,Incineroar,,,,,,,,,
-Raichu,7,teammate,8,Basculegion,,,,,,,,,
-Raichu,7,teammate,9,Farigiraf,,,,,,,,,
-Raichu,7,teammate,10,Gholdengo,,,,,,,,,
-Raichu,7,stat_alignment,1,Timid,80.4%,Speed,Attack,,,,,,
-Raichu,7,stat_alignment,2,Jolly,13.0%,Speed,Sp. Atk,,,,,,
-Raichu,7,stat_alignment,3,Modest,3.9%,Sp. Atk,Attack,,,,,,
-Raichu,7,stat_alignment,4,Adamant,1.9%,Attack,Sp. Atk,,,,,,
-Raichu,7,stat_alignment,5,Bold,0.3%,Defense,Attack,,,,,,
-Raichu,7,stat_alignment,6,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Raichu,7,stat_alignment,7,Impish,0.1%,Defense,Sp. Atk,,,,,,
-Raichu,7,stat_alignment,8,Hasty,0.1%,Speed,Defense,,,,,,
-Raichu,7,stat_alignment,9,Brave,0.1%,Attack,Speed,,,,,,
-Raichu,7,stat_alignment,10,Calm,0.0%,Sp. Def,Attack,,,,,,
-Raichu,7,stat_points,1,,9.6%,,,2,0,0,32,0,32
-Raichu,7,stat_points,2,,9.3%,,,32,0,11,0,0,23
-Raichu,7,stat_points,3,,4.1%,,,32,0,2,0,0,32
-Raichu,7,stat_points,4,,3.9%,,,30,0,4,0,0,32
-Raichu,7,stat_points,5,,2.5%,,,25,0,17,0,0,24
-Raichu,7,stat_points,6,,2.4%,,,32,0,0,2,0,32
-Raichu,7,stat_points,7,,2.2%,,,26,0,14,0,0,26
-Raichu,7,stat_points,8,,1.9%,,,32,2,0,0,0,32
-Raichu,7,stat_points,9,,1.6%,,,32,0,10,0,0,24
-Raichu,7,stat_points,10,,1.6%,,,30,0,13,0,0,23
-Raichu,7,ability,1,Lightning Rod,99.6%,,,,,,,,
-Raichu,7,ability,2,Static,0.4%,,,,,,,,
+Raichu,8,move,1,Fake Out,89.8%,,,,,,,,
+Raichu,8,move,2,Protect,81.1%,,,,,,,,
+Raichu,8,move,3,Zap Cannon,78.9%,,,,,,,,
+Raichu,8,move,4,Focus Blast,77.9%,,,,,,,,
+Raichu,8,move,5,Volt Switch,17.7%,,,,,,,,
+Raichu,8,move,6,Volt Tackle,14.9%,,,,,,,,
+Raichu,8,move,7,Encore,10.4%,,,,,,,,
+Raichu,8,move,8,Feint,9.8%,,,,,,,,
+Raichu,8,move,9,Rising Voltage,3.2%,,,,,,,,
+Raichu,8,move,10,Play Rough,2.1%,,,,,,,,
+Raichu,8,held_item,1,Raichunite Y,78.9%,,,,,,,,
+Raichu,8,held_item,2,Raichunite X,19.4%,,,,,,,,
+Raichu,8,held_item,3,Focus Sash,1.0%,,,,,,,,
+Raichu,8,held_item,4,Assault Vest,0.3%,,,,,,,,
+Raichu,8,held_item,5,Magnet,0.1%,,,,,,,,
+Raichu,8,held_item,6,Shuca Berry,0.1%,,,,,,,,
+Raichu,8,held_item,7,Bright Powder,0.1%,,,,,,,,
+Raichu,8,held_item,8,Air Balloon,0.0%,,,,,,,,
+Raichu,8,teammate,1,Rillaboom,,,,,,,,,
+Raichu,8,teammate,2,Heatran,,,,,,,,,
+Raichu,8,teammate,3,Regidrago,,,,,,,,,
+Raichu,8,teammate,4,Primarina,,,,,,,,,
+Raichu,8,teammate,5,Sneasler,,,,,,,,,
+Raichu,8,teammate,6,Whimsicott,,,,,,,,,
+Raichu,8,teammate,7,Basculegion,,,,,,,,,
+Raichu,8,teammate,8,Incineroar,,,,,,,,,
+Raichu,8,teammate,9,Farigiraf,,,,,,,,,
+Raichu,8,teammate,10,Gholdengo,,,,,,,,,
+Raichu,8,stat_alignment,1,Timid,80.0%,Speed,Attack,,,,,,
+Raichu,8,stat_alignment,2,Jolly,13.5%,Speed,Sp. Atk,,,,,,
+Raichu,8,stat_alignment,3,Modest,4.0%,Sp. Atk,Attack,,,,,,
+Raichu,8,stat_alignment,4,Adamant,1.7%,Attack,Sp. Atk,,,,,,
+Raichu,8,stat_alignment,5,Bold,0.2%,Defense,Attack,,,,,,
+Raichu,8,stat_alignment,6,Brave,0.2%,Attack,Speed,,,,,,
+Raichu,8,stat_alignment,7,Serious,0.1%,,,,,,,,
+Raichu,8,stat_alignment,8,Calm,0.1%,Sp. Def,Attack,,,,,,
+Raichu,8,stat_alignment,9,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Raichu,8,stat_alignment,10,Impish,0.1%,Defense,Sp. Atk,,,,,,
+Raichu,8,stat_points,1,,10.0%,,,2,0,0,32,0,32
+Raichu,8,stat_points,2,,9.6%,,,32,0,11,0,0,23
+Raichu,8,stat_points,3,,3.9%,,,32,0,2,0,0,32
+Raichu,8,stat_points,4,,3.8%,,,30,0,4,0,0,32
+Raichu,8,stat_points,5,,2.6%,,,26,0,14,0,0,26
+Raichu,8,stat_points,6,,2.3%,,,25,0,17,0,0,24
+Raichu,8,stat_points,7,,2.3%,,,32,0,0,2,0,32
+Raichu,8,stat_points,8,,1.8%,,,32,2,0,0,0,32
+Raichu,8,stat_points,9,,1.6%,,,32,0,10,0,0,24
+Raichu,8,stat_points,10,,1.4%,,,2,32,0,0,0,32
+Raichu,8,ability,1,Lightning Rod,99.4%,,,,,,,,
+Raichu,8,ability,2,Static,0.6%,,,,,,,,

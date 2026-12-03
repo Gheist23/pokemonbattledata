@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aggron,135,move,1,Body Press,96.4%,,,,,,,,
-Aggron,135,move,2,Iron Defense,85.1%,,,,,,,,
-Aggron,135,move,3,Heavy Slam,44.0%,,,,,,,,
-Aggron,135,move,4,Metal Burst,42.9%,,,,,,,,
-Aggron,135,move,5,Rest,18.5%,,,,,,,,
-Aggron,135,move,6,Crunch,17.9%,,,,,,,,
-Aggron,135,move,7,Stealth Rock,17.3%,,,,,,,,
-Aggron,135,move,8,Earthquake,15.5%,,,,,,,,
-Aggron,135,move,9,Iron Head,10.7%,,,,,,,,
-Aggron,135,move,10,Taunt,10.1%,,,,,,,,
-Aggron,135,held_item,1,Aggronite,85.1%,,,,,,,,
-Aggron,135,held_item,2,Leftovers,8.3%,,,,,,,,
-Aggron,135,held_item,3,Red Card,3.0%,,,,,,,,
-Aggron,135,held_item,4,Rocky Helmet,2.4%,,,,,,,,
-Aggron,135,held_item,5,Sitrus Berry,0.6%,,,,,,,,
-Aggron,135,held_item,6,Expert Belt,0.6%,,,,,,,,
-Aggron,135,teammate,1,Rillaboom,,,,,,,,,
-Aggron,135,teammate,2,Sneasler,,,,,,,,,
-Aggron,135,teammate,3,Heatran,,,,,,,,,
-Aggron,135,teammate,4,Basculegion,,,,,,,,,
-Aggron,135,teammate,5,Latios,,,,,,,,,
-Aggron,135,teammate,6,Dragonite,,,,,,,,,
-Aggron,135,teammate,7,Gengar,,,,,,,,,
-Aggron,135,teammate,8,Cofagrigus,,,,,,,,,
-Aggron,135,teammate,9,Goodra-Hisui,,,,,,,,,
-Aggron,135,teammate,10,Garchomp,,,,,,,,,
-Aggron,135,stat_alignment,1,Impish,75.6%,Defense,Sp. Atk,,,,,,
-Aggron,135,stat_alignment,2,Jolly,10.1%,Speed,Sp. Atk,,,,,,
-Aggron,135,stat_alignment,3,Bold,8.3%,Defense,Attack,,,,,,
-Aggron,135,stat_alignment,4,Careful,3.0%,Sp. Def,Sp. Atk,,,,,,
-Aggron,135,stat_alignment,5,Adamant,1.2%,Attack,Sp. Atk,,,,,,
-Aggron,135,stat_alignment,6,Lax,1.2%,Defense,Sp. Def,,,,,,
-Aggron,135,stat_alignment,7,Brave,0.6%,Attack,Speed,,,,,,
-Aggron,135,stat_points,1,,19.0%,,,32,0,32,0,2,0
-Aggron,135,stat_points,2,,17.9%,,,32,0,10,0,24,0
-Aggron,135,stat_points,3,,14.3%,,,32,0,0,0,32,2
-Aggron,135,stat_points,4,,10.1%,,,32,0,2,0,0,32
-Aggron,135,stat_points,5,,8.3%,,,0,0,32,0,0,0
-Aggron,135,stat_points,6,,8.3%,,,32,0,2,0,32,0
-Aggron,135,stat_points,7,,8.3%,,,32,2,32,0,0,0
-Aggron,135,stat_points,8,,6.0%,,,32,0,32,0,0,2
-Aggron,135,stat_points,9,,1.8%,,,32,2,0,0,32,0
-Aggron,135,stat_points,10,,1.2%,,,0,32,32,0,0,2
-Aggron,135,ability,1,Sturdy,98.8%,,,,,,,,
-Aggron,135,ability,2,Heavy Metal,1.2%,,,,,,,,
+Aggron,143,move,1,Body Press,96.6%,,,,,,,,
+Aggron,143,move,2,Iron Defense,81.9%,,,,,,,,
+Aggron,143,move,3,Heavy Slam,45.1%,,,,,,,,
+Aggron,143,move,4,Metal Burst,38.0%,,,,,,,,
+Aggron,143,move,5,Rest,23.6%,,,,,,,,
+Aggron,143,move,6,Earthquake,20.7%,,,,,,,,
+Aggron,143,move,7,Stealth Rock,18.1%,,,,,,,,
+Aggron,143,move,8,Iron Head,13.5%,,,,,,,,
+Aggron,143,move,9,Crunch,12.7%,,,,,,,,
+Aggron,143,move,10,Protect,11.4%,,,,,,,,
+Aggron,143,held_item,1,Aggronite,82.3%,,,,,,,,
+Aggron,143,held_item,2,Leftovers,11.4%,,,,,,,,
+Aggron,143,held_item,3,Rocky Helmet,2.1%,,,,,,,,
+Aggron,143,held_item,4,Red Card,2.1%,,,,,,,,
+Aggron,143,held_item,5,Assault Vest,1.3%,,,,,,,,
+Aggron,143,held_item,6,Sitrus Berry,0.4%,,,,,,,,
+Aggron,143,held_item,7,Expert Belt,0.4%,,,,,,,,
+Aggron,143,teammate,1,Rillaboom,,,,,,,,,
+Aggron,143,teammate,2,Basculegion,,,,,,,,,
+Aggron,143,teammate,3,Latios,,,,,,,,,
+Aggron,143,teammate,4,Latias,,,,,,,,,
+Aggron,143,teammate,5,Sneasler,,,,,,,,,
+Aggron,143,teammate,6,Heatran,,,,,,,,,
+Aggron,143,teammate,7,Dragonite,,,,,,,,,
+Aggron,143,teammate,8,Regice,,,,,,,,,
+Aggron,143,teammate,9,Cinderace,,,,,,,,,
+Aggron,143,teammate,10,Bastiodon,,,,,,,,,
+Aggron,143,stat_alignment,1,Impish,68.4%,Defense,Sp. Atk,,,,,,
+Aggron,143,stat_alignment,2,Bold,11.4%,Defense,Attack,,,,,,
+Aggron,143,stat_alignment,3,Careful,10.5%,Sp. Def,Sp. Atk,,,,,,
+Aggron,143,stat_alignment,4,Jolly,7.2%,Speed,Sp. Atk,,,,,,
+Aggron,143,stat_alignment,5,Adamant,1.3%,Attack,Sp. Atk,,,,,,
+Aggron,143,stat_alignment,6,Lax,0.8%,Defense,Sp. Def,,,,,,
+Aggron,143,stat_alignment,7,Brave,0.4%,Attack,Speed,,,,,,
+Aggron,143,stat_points,1,,14.8%,,,32,0,32,0,2,0
+Aggron,143,stat_points,2,,12.7%,,,32,0,10,0,24,0
+Aggron,143,stat_points,3,,11.8%,,,32,0,2,0,32,0
+Aggron,143,stat_points,4,,11.4%,,,0,0,32,0,0,0
+Aggron,143,stat_points,5,,10.5%,,,32,2,32,0,0,0
+Aggron,143,stat_points,6,,10.1%,,,32,0,0,0,32,2
+Aggron,143,stat_points,7,,7.2%,,,32,0,2,0,0,32
+Aggron,143,stat_points,8,,5.5%,,,32,0,0,0,31,3
+Aggron,143,stat_points,9,,4.2%,,,32,0,32,0,0,2
+Aggron,143,stat_points,10,,4.2%,,,32,17,16,0,1,0
+Aggron,143,ability,1,Sturdy,97.9%,,,,,,,,
+Aggron,143,ability,2,Heavy Metal,2.1%,,,,,,,,

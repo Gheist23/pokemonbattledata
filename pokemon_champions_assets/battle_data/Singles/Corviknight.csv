@@ -1,52 +1,54 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Corviknight,18,move,1,Roost,99.5%,,,,,,,,
-Corviknight,18,move,2,U-turn,79.3%,,,,,,,,
-Corviknight,18,move,3,Iron Defense,58.3%,,,,,,,,
-Corviknight,18,move,4,Body Press,54.4%,,,,,,,,
-Corviknight,18,move,5,Brave Bird,28.6%,,,,,,,,
-Corviknight,18,move,6,Taunt,22.3%,,,,,,,,
-Corviknight,18,move,7,Iron Head,17.7%,,,,,,,,
-Corviknight,18,move,8,Bulk Up,17.6%,,,,,,,,
-Corviknight,18,move,9,Defog,9.8%,,,,,,,,
-Corviknight,18,move,10,Curse,4.5%,,,,,,,,
-Corviknight,18,held_item,1,Rocky Helmet,80.2%,,,,,,,,
-Corviknight,18,held_item,2,Leftovers,12.8%,,,,,,,,
-Corviknight,18,held_item,3,Sitrus Berry,5.7%,,,,,,,,
-Corviknight,18,held_item,4,Lum Berry,0.3%,,,,,,,,
-Corviknight,18,held_item,5,Leppa Berry,0.2%,,,,,,,,
-Corviknight,18,held_item,6,Expert Belt,0.2%,,,,,,,,
-Corviknight,18,held_item,7,Sharp Beak,0.1%,,,,,,,,
-Corviknight,18,held_item,8,Weakness Policy,0.1%,,,,,,,,
-Corviknight,18,held_item,9,Occa Berry,0.1%,,,,,,,,
-Corviknight,18,held_item,10,Mental Herb,0.1%,,,,,,,,
-Corviknight,18,teammate,1,Garchomp,,,,,,,,,
-Corviknight,18,teammate,2,Primarina,,,,,,,,,
-Corviknight,18,teammate,3,Heatran,,,,,,,,,
-Corviknight,18,teammate,4,Golisopod,,,,,,,,,
-Corviknight,18,teammate,5,Latios,,,,,,,,,
-Corviknight,18,teammate,6,Rillaboom,,,,,,,,,
-Corviknight,18,teammate,7,Gliscor,,,,,,,,,
-Corviknight,18,teammate,8,Regieleki,,,,,,,,,
-Corviknight,18,teammate,9,Starmie,,,,,,,,,
-Corviknight,18,teammate,10,Hippowdon,,,,,,,,,
-Corviknight,18,stat_alignment,1,Impish,61.7%,Defense,Sp. Atk,,,,,,
-Corviknight,18,stat_alignment,2,Relaxed,24.5%,Defense,Speed,,,,,,
-Corviknight,18,stat_alignment,3,Careful,7.8%,Sp. Def,Sp. Atk,,,,,,
-Corviknight,18,stat_alignment,4,Sassy,2.4%,Sp. Def,Speed,,,,,,
-Corviknight,18,stat_alignment,5,Bold,1.7%,Defense,Attack,,,,,,
-Corviknight,18,stat_alignment,6,Adamant,0.8%,Attack,Sp. Atk,,,,,,
-Corviknight,18,stat_alignment,7,Calm,0.7%,Sp. Def,Attack,,,,,,
-Corviknight,18,stat_alignment,8,Jolly,0.4%,Speed,Sp. Atk,,,,,,
-Corviknight,18,stat_points,1,,36.8%,,,32,0,32,0,2,0
-Corviknight,18,stat_points,2,,6.7%,,,32,0,28,0,0,6
-Corviknight,18,stat_points,3,,5.6%,,,32,0,2,0,32,0
-Corviknight,18,stat_points,4,,4.8%,,,32,0,32,0,0,2
-Corviknight,18,stat_points,5,,3.8%,,,32,0,30,0,4,0
-Corviknight,18,stat_points,6,,3.2%,,,32,0,25,0,9,0
-Corviknight,18,stat_points,7,,2.2%,,,32,2,32,0,0,0
-Corviknight,18,stat_points,8,,2.0%,,,32,0,15,0,19,0
-Corviknight,18,stat_points,9,,1.8%,,,32,0,5,0,29,0
-Corviknight,18,stat_points,10,,1.7%,,,28,0,32,0,0,6
-Corviknight,18,ability,1,Pressure,61.7%,,,,,,,,
-Corviknight,18,ability,2,Mirror Armor,38.1%,,,,,,,,
-Corviknight,18,ability,3,Unnerve,0.1%,,,,,,,,
+Corviknight,17,move,1,Roost,99.6%,,,,,,,,
+Corviknight,17,move,2,U-turn,79.6%,,,,,,,,
+Corviknight,17,move,3,Iron Defense,59.5%,,,,,,,,
+Corviknight,17,move,4,Body Press,56.4%,,,,,,,,
+Corviknight,17,move,5,Brave Bird,26.6%,,,,,,,,
+Corviknight,17,move,6,Taunt,22.1%,,,,,,,,
+Corviknight,17,move,7,Iron Head,18.8%,,,,,,,,
+Corviknight,17,move,8,Bulk Up,16.1%,,,,,,,,
+Corviknight,17,move,9,Defog,9.3%,,,,,,,,
+Corviknight,17,move,10,Curse,4.3%,,,,,,,,
+Corviknight,17,held_item,1,Rocky Helmet,80.1%,,,,,,,,
+Corviknight,17,held_item,2,Leftovers,13.0%,,,,,,,,
+Corviknight,17,held_item,3,Sitrus Berry,5.6%,,,,,,,,
+Corviknight,17,held_item,4,Lum Berry,0.3%,,,,,,,,
+Corviknight,17,held_item,5,Leppa Berry,0.2%,,,,,,,,
+Corviknight,17,held_item,6,Sharp Beak,0.1%,,,,,,,,
+Corviknight,17,held_item,7,Expert Belt,0.1%,,,,,,,,
+Corviknight,17,held_item,8,Choice Band,0.1%,,,,,,,,
+Corviknight,17,held_item,9,Black Belt,0.1%,,,,,,,,
+Corviknight,17,held_item,10,Weakness Policy,0.1%,,,,,,,,
+Corviknight,17,teammate,1,Garchomp,,,,,,,,,
+Corviknight,17,teammate,2,Primarina,,,,,,,,,
+Corviknight,17,teammate,3,Heatran,,,,,,,,,
+Corviknight,17,teammate,4,Golisopod,,,,,,,,,
+Corviknight,17,teammate,5,Latios,,,,,,,,,
+Corviknight,17,teammate,6,Rillaboom,,,,,,,,,
+Corviknight,17,teammate,7,Gliscor,,,,,,,,,
+Corviknight,17,teammate,8,Regieleki,,,,,,,,,
+Corviknight,17,teammate,9,Hippowdon,,,,,,,,,
+Corviknight,17,teammate,10,Starmie,,,,,,,,,
+Corviknight,17,stat_alignment,1,Impish,62.3%,Defense,Sp. Atk,,,,,,
+Corviknight,17,stat_alignment,2,Relaxed,23.8%,Defense,Speed,,,,,,
+Corviknight,17,stat_alignment,3,Careful,7.8%,Sp. Def,Sp. Atk,,,,,,
+Corviknight,17,stat_alignment,4,Sassy,2.5%,Sp. Def,Speed,,,,,,
+Corviknight,17,stat_alignment,5,Bold,1.6%,Defense,Attack,,,,,,
+Corviknight,17,stat_alignment,6,Adamant,0.9%,Attack,Sp. Atk,,,,,,
+Corviknight,17,stat_alignment,7,Calm,0.6%,Sp. Def,Attack,,,,,,
+Corviknight,17,stat_alignment,8,Jolly,0.3%,Speed,Sp. Atk,,,,,,
+Corviknight,17,stat_alignment,9,Brave,0.2%,Attack,Speed,,,,,,
+Corviknight,17,stat_alignment,10,Quirky,0.0%,,,,,,,,
+Corviknight,17,stat_points,1,,37.5%,,,32,0,32,0,2,0
+Corviknight,17,stat_points,2,,5.9%,,,32,0,28,0,0,6
+Corviknight,17,stat_points,3,,5.3%,,,32,0,2,0,32,0
+Corviknight,17,stat_points,4,,4.9%,,,32,0,32,0,0,2
+Corviknight,17,stat_points,5,,4.0%,,,32,0,30,0,4,0
+Corviknight,17,stat_points,6,,3.5%,,,32,0,25,0,9,0
+Corviknight,17,stat_points,7,,2.2%,,,32,2,32,0,0,0
+Corviknight,17,stat_points,8,,2.0%,,,32,0,5,0,29,0
+Corviknight,17,stat_points,9,,1.8%,,,32,0,15,0,19,0
+Corviknight,17,stat_points,10,,1.4%,,,28,0,32,0,0,6
+Corviknight,17,ability,1,Pressure,62.0%,,,,,,,,
+Corviknight,17,ability,2,Mirror Armor,37.7%,,,,,,,,
+Corviknight,17,ability,3,Unnerve,0.3%,,,,,,,,

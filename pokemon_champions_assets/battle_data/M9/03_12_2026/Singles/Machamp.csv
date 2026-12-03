@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Machamp,183,move,1,Dynamic Punch,98.2%,,,,,,,,
-Machamp,183,move,2,Ice Punch,80.4%,,,,,,,,
-Machamp,183,move,3,Bullet Punch,78.6%,,,,,,,,
-Machamp,183,move,4,Stone Edge,55.4%,,,,,,,,
-Machamp,183,move,5,Knock Off,28.6%,,,,,,,,
-Machamp,183,move,6,Poison Jab,21.4%,,,,,,,,
-Machamp,183,move,7,Earthquake,16.1%,,,,,,,,
-Machamp,183,move,8,Thunder Punch,12.5%,,,,,,,,
-Machamp,183,move,9,Fire Punch,5.4%,,,,,,,,
-Machamp,183,move,10,Payback,1.8%,,,,,,,,
-Machamp,183,held_item,1,Assault Vest,39.3%,,,,,,,,
-Machamp,183,held_item,2,Quick Claw,21.4%,,,,,,,,
-Machamp,183,held_item,3,Choice Scarf,21.4%,,,,,,,,
-Machamp,183,held_item,4,Focus Sash,14.3%,,,,,,,,
-Machamp,183,held_item,5,Choice Band,1.8%,,,,,,,,
-Machamp,183,held_item,6,Rocky Helmet,1.8%,,,,,,,,
-Machamp,183,teammate,1,Blastoise,,,,,,,,,
-Machamp,183,teammate,2,Vanilluxe,,,,,,,,,
-Machamp,183,teammate,3,Starmie,,,,,,,,,
-Machamp,183,teammate,4,Archaludon,,,,,,,,,
-Machamp,183,teammate,5,Greninja-Bond,,,,,,,,,
-Machamp,183,teammate,6,Meowscarada,,,,,,,,,
-Machamp,183,teammate,7,Tatsugiri,,,,,,,,,
-Machamp,183,teammate,8,Gholdengo,,,,,,,,,
-Machamp,183,teammate,9,Hippowdon,,,,,,,,,
-Machamp,183,teammate,10,Indeedee,,,,,,,,,
-Machamp,183,stat_alignment,1,Adamant,78.6%,Attack,Sp. Atk,,,,,,
-Machamp,183,stat_alignment,2,Jolly,21.4%,Speed,Sp. Atk,,,,,,
-Machamp,183,stat_points,1,,23.2%,,,32,32,0,0,0,2
-Machamp,183,stat_points,2,,21.4%,,,0,32,2,0,0,32
-Machamp,183,stat_points,3,,16.1%,,,32,32,0,0,2,0
-Machamp,183,stat_points,4,,12.5%,,,24,32,0,0,0,10
-Machamp,183,stat_points,5,,10.7%,,,2,32,5,0,0,27
-Machamp,183,stat_points,6,,5.4%,,,32,32,1,0,0,1
-Machamp,183,stat_points,7,,3.6%,,,2,32,5,0,25,2
-Machamp,183,stat_points,8,,3.6%,,,32,32,0,0,1,1
-Machamp,183,stat_points,9,,1.8%,,,5,29,0,0,32,0
-Machamp,183,stat_points,10,,1.8%,,,32,32,1,0,1,0
-Machamp,183,ability,1,No Guard,98.2%,,,,,,,,
-Machamp,183,ability,2,Guts,1.8%,,,,,,,,
+Machamp,189,move,1,Dynamic Punch,78.8%,,,,,,,,
+Machamp,189,move,2,Bullet Punch,78.8%,,,,,,,,
+Machamp,189,move,3,Ice Punch,68.8%,,,,,,,,
+Machamp,189,move,4,Stone Edge,45.0%,,,,,,,,
+Machamp,189,move,5,Knock Off,23.8%,,,,,,,,
+Machamp,189,move,6,Poison Jab,18.8%,,,,,,,,
+Machamp,189,move,7,Earthquake,18.8%,,,,,,,,
+Machamp,189,move,8,Drain Punch,17.5%,,,,,,,,
+Machamp,189,move,9,Fire Punch,17.5%,,,,,,,,
+Machamp,189,move,10,Protect,11.3%,,,,,,,,
+Machamp,189,held_item,1,Assault Vest,30.0%,,,,,,,,
+Machamp,189,held_item,2,Flame Orb,17.5%,,,,,,,,
+Machamp,189,held_item,3,Choice Scarf,17.5%,,,,,,,,
+Machamp,189,held_item,4,Quick Claw,16.3%,,,,,,,,
+Machamp,189,held_item,5,Focus Sash,13.8%,,,,,,,,
+Machamp,189,held_item,6,Sitrus Berry,2.5%,,,,,,,,
+Machamp,189,held_item,7,Choice Band,1.3%,,,,,,,,
+Machamp,189,held_item,8,Rocky Helmet,1.3%,,,,,,,,
+Machamp,189,teammate,1,Blastoise,,,,,,,,,
+Machamp,189,teammate,2,Gholdengo,,,,,,,,,
+Machamp,189,teammate,3,Primarina,,,,,,,,,
+Machamp,189,teammate,4,Starmie,,,,,,,,,
+Machamp,189,teammate,5,Vanilluxe,,,,,,,,,
+Machamp,189,teammate,6,Meowscarada,,,,,,,,,
+Machamp,189,teammate,7,Archaludon,,,,,,,,,
+Machamp,189,teammate,8,Hippowdon,,,,,,,,,
+Machamp,189,teammate,9,Indeedee,,,,,,,,,
+Machamp,189,teammate,10,Greninja-Bond,,,,,,,,,
+Machamp,189,stat_alignment,1,Adamant,81.3%,Attack,Sp. Atk,,,,,,
+Machamp,189,stat_alignment,2,Jolly,18.8%,Speed,Sp. Atk,,,,,,
+Machamp,189,stat_points,1,,18.8%,,,32,32,0,0,2,0
+Machamp,189,stat_points,2,,17.5%,,,0,32,2,0,0,32
+Machamp,189,stat_points,3,,16.3%,,,32,32,0,0,0,2
+Machamp,189,stat_points,4,,13.8%,,,2,32,0,0,0,32
+Machamp,189,stat_points,5,,8.8%,,,24,32,0,0,0,10
+Machamp,189,stat_points,6,,7.5%,,,2,32,5,0,0,27
+Machamp,189,stat_points,7,,3.8%,,,5,29,0,0,32,0
+Machamp,189,stat_points,8,,3.8%,,,26,32,6,0,2,0
+Machamp,189,stat_points,9,,3.8%,,,32,32,1,0,0,1
+Machamp,189,stat_points,10,,2.5%,,,2,32,5,0,25,2
+Machamp,189,ability,1,No Guard,78.8%,,,,,,,,
+Machamp,189,ability,2,Guts,21.3%,,,,,,,,

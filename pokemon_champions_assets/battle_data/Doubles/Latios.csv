@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Latios,36,move,1,Luster Purge,95.4%,,,,,,,,
-Latios,36,move,2,Draco Meteor,78.6%,,,,,,,,
-Latios,36,move,3,Protect,54.6%,,,,,,,,
-Latios,36,move,4,Aura Sphere,37.5%,,,,,,,,
-Latios,36,move,5,Tailwind,33.8%,,,,,,,,
-Latios,36,move,6,Dragon Pulse,18.3%,,,,,,,,
-Latios,36,move,7,Flip Turn,16.8%,,,,,,,,
-Latios,36,move,8,Ice Beam,12.5%,,,,,,,,
-Latios,36,move,9,Icy Wind,8.1%,,,,,,,,
-Latios,36,move,10,Thunderbolt,7.7%,,,,,,,,
-Latios,36,held_item,1,Latiosite,29.8%,,,,,,,,
-Latios,36,held_item,2,Life Orb,22.4%,,,,,,,,
-Latios,36,held_item,3,Choice Scarf,20.5%,,,,,,,,
-Latios,36,held_item,4,Choice Specs,13.6%,,,,,,,,
-Latios,36,held_item,5,Focus Sash,5.8%,,,,,,,,
-Latios,36,held_item,6,Assault Vest,2.3%,,,,,,,,
-Latios,36,held_item,7,Colbur Berry,2.2%,,,,,,,,
-Latios,36,held_item,8,Mirror Herb,0.8%,,,,,,,,
-Latios,36,held_item,9,Haban Berry,0.8%,,,,,,,,
-Latios,36,held_item,10,White Herb,0.8%,,,,,,,,
-Latios,36,teammate,1,Rillaboom,,,,,,,,,
-Latios,36,teammate,2,Heatran,,,,,,,,,
-Latios,36,teammate,3,Sneasler,,,,,,,,,
-Latios,36,teammate,4,Whimsicott,,,,,,,,,
-Latios,36,teammate,5,Kingambit,,,,,,,,,
-Latios,36,teammate,6,Raichu,,,,,,,,,
-Latios,36,teammate,7,Primarina,,,,,,,,,
-Latios,36,teammate,8,Regieleki,,,,,,,,,
-Latios,36,teammate,9,Basculegion,,,,,,,,,
-Latios,36,teammate,10,Incineroar,,,,,,,,,
-Latios,36,stat_alignment,1,Timid,75.5%,Speed,Attack,,,,,,
-Latios,36,stat_alignment,2,Modest,22.2%,Sp. Atk,Attack,,,,,,
-Latios,36,stat_alignment,3,Serious,0.7%,,,,,,,,
-Latios,36,stat_alignment,4,Jolly,0.7%,Speed,Sp. Atk,,,,,,
-Latios,36,stat_alignment,5,Bold,0.4%,Defense,Attack,,,,,,
-Latios,36,stat_alignment,6,Impish,0.4%,Defense,Sp. Atk,,,,,,
-Latios,36,stat_alignment,7,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
-Latios,36,stat_alignment,8,Calm,0.1%,Sp. Def,Attack,,,,,,
-Latios,36,stat_points,1,,63.7%,,,2,0,0,32,0,32
-Latios,36,stat_points,2,,3.7%,,,0,0,2,32,0,32
-Latios,36,stat_points,3,,2.8%,,,4,0,17,20,0,25
-Latios,36,stat_points,4,,1.9%,,,20,0,0,30,0,16
-Latios,36,stat_points,5,,1.6%,,,4,0,0,30,0,32
-Latios,36,stat_points,6,,1.5%,,,20,0,0,18,0,28
-Latios,36,stat_points,7,,1.4%,,,12,0,10,32,1,11
-Latios,36,stat_points,8,,1.3%,,,24,0,0,10,0,32
-Latios,36,stat_points,9,,1.2%,,,32,0,2,0,0,32
-Latios,36,stat_points,10,,1.1%,,,16,0,1,20,1,28
-Latios,36,ability,1,Levitate,100.0%,,,,,,,,
+Latios,37,move,1,Luster Purge,94.7%,,,,,,,,
+Latios,37,move,2,Draco Meteor,81.0%,,,,,,,,
+Latios,37,move,3,Protect,52.7%,,,,,,,,
+Latios,37,move,4,Aura Sphere,37.0%,,,,,,,,
+Latios,37,move,5,Tailwind,35.3%,,,,,,,,
+Latios,37,move,6,Flip Turn,18.3%,,,,,,,,
+Latios,37,move,7,Dragon Pulse,15.6%,,,,,,,,
+Latios,37,move,8,Ice Beam,10.7%,,,,,,,,
+Latios,37,move,9,Icy Wind,9.8%,,,,,,,,
+Latios,37,move,10,Thunderbolt,7.0%,,,,,,,,
+Latios,37,held_item,1,Latiosite,28.6%,,,,,,,,
+Latios,37,held_item,2,Choice Scarf,23.5%,,,,,,,,
+Latios,37,held_item,3,Life Orb,21.2%,,,,,,,,
+Latios,37,held_item,4,Choice Specs,11.3%,,,,,,,,
+Latios,37,held_item,5,Focus Sash,7.1%,,,,,,,,
+Latios,37,held_item,6,Sitrus Berry,1.8%,,,,,,,,
+Latios,37,held_item,7,Haban Berry,1.6%,,,,,,,,
+Latios,37,held_item,8,Assault Vest,1.5%,,,,,,,,
+Latios,37,held_item,9,Colbur Berry,1.5%,,,,,,,,
+Latios,37,held_item,10,White Herb,0.7%,,,,,,,,
+Latios,37,teammate,1,Rillaboom,,,,,,,,,
+Latios,37,teammate,2,Heatran,,,,,,,,,
+Latios,37,teammate,3,Sneasler,,,,,,,,,
+Latios,37,teammate,4,Whimsicott,,,,,,,,,
+Latios,37,teammate,5,Primarina,,,,,,,,,
+Latios,37,teammate,6,Kingambit,,,,,,,,,
+Latios,37,teammate,7,Raichu,,,,,,,,,
+Latios,37,teammate,8,Basculegion,,,,,,,,,
+Latios,37,teammate,9,Regieleki,,,,,,,,,
+Latios,37,teammate,10,Incineroar,,,,,,,,,
+Latios,37,stat_alignment,1,Timid,73.9%,Speed,Attack,,,,,,
+Latios,37,stat_alignment,2,Modest,23.4%,Sp. Atk,Attack,,,,,,
+Latios,37,stat_alignment,3,Jolly,1.1%,Speed,Sp. Atk,,,,,,
+Latios,37,stat_alignment,4,Serious,0.5%,,,,,,,,
+Latios,37,stat_alignment,5,Quiet,0.4%,Sp. Atk,Speed,,,,,,
+Latios,37,stat_alignment,6,Bold,0.2%,Defense,Attack,,,,,,
+Latios,37,stat_alignment,7,Impish,0.2%,Defense,Sp. Atk,,,,,,
+Latios,37,stat_alignment,8,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
+Latios,37,stat_alignment,9,Calm,0.0%,Sp. Def,Attack,,,,,,
+Latios,37,stat_points,1,,66.1%,,,2,0,0,32,0,32
+Latios,37,stat_points,2,,3.0%,,,0,0,2,32,0,32
+Latios,37,stat_points,3,,2.9%,,,4,0,17,20,0,25
+Latios,37,stat_points,4,,1.9%,,,20,0,0,30,0,16
+Latios,37,stat_points,5,,1.4%,,,4,0,0,30,0,32
+Latios,37,stat_points,6,,1.3%,,,24,0,0,10,0,32
+Latios,37,stat_points,7,,1.2%,,,1,0,1,32,0,32
+Latios,37,stat_points,8,,1.0%,,,16,0,1,20,1,28
+Latios,37,stat_points,9,,1.0%,,,20,0,0,18,0,28
+Latios,37,stat_points,10,,1.0%,,,32,0,2,0,0,32
+Latios,37,ability,1,Levitate,100.0%,,,,,,,,

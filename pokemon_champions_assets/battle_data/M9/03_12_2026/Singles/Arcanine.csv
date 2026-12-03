@@ -1,44 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arcanine,170,move,1,Morning Sun,61.0%,,,,,,,,
-Arcanine,170,move,2,Flamethrower,59.7%,,,,,,,,
-Arcanine,170,move,3,Will-O-Wisp,58.4%,,,,,,,,
-Arcanine,170,move,4,Extreme Speed,48.1%,,,,,,,,
-Arcanine,170,move,5,Scorching Sands,33.8%,,,,,,,,
-Arcanine,170,move,6,Flare Blitz,29.9%,,,,,,,,
-Arcanine,170,move,7,Close Combat,23.4%,,,,,,,,
-Arcanine,170,move,8,Wild Charge,23.4%,,,,,,,,
-Arcanine,170,move,9,Roar,20.8%,,,,,,,,
-Arcanine,170,move,10,Snarl,15.6%,,,,,,,,
-Arcanine,170,held_item,1,Rocky Helmet,59.7%,,,,,,,,
-Arcanine,170,held_item,2,Life Orb,22.1%,,,,,,,,
-Arcanine,170,held_item,3,Assault Vest,7.8%,,,,,,,,
-Arcanine,170,held_item,4,Quick Claw,6.5%,,,,,,,,
-Arcanine,170,held_item,5,Sitrus Berry,1.3%,,,,,,,,
-Arcanine,170,held_item,6,Choice Band,1.3%,,,,,,,,
-Arcanine,170,held_item,7,Expert Belt,1.3%,,,,,,,,
-Arcanine,170,teammate,1,Primarina,,,,,,,,,
-Arcanine,170,teammate,2,Latias,,,,,,,,,
-Arcanine,170,teammate,3,Garchomp,,,,,,,,,
-Arcanine,170,teammate,4,Dragonite,,,,,,,,,
-Arcanine,170,teammate,5,Latios,,,,,,,,,
-Arcanine,170,teammate,6,Metagross,,,,,,,,,
-Arcanine,170,teammate,7,Greninja-Bond,,,,,,,,,
-Arcanine,170,teammate,8,Archaludon,,,,,,,,,
-Arcanine,170,teammate,9,Basculegion,,,,,,,,,
-Arcanine,170,teammate,10,Rotom-Wash,,,,,,,,,
-Arcanine,170,stat_alignment,1,Bold,37.7%,Defense,Attack,,,,,,
-Arcanine,170,stat_alignment,2,Modest,32.5%,Sp. Atk,Attack,,,,,,
-Arcanine,170,stat_alignment,3,Jolly,22.1%,Speed,Sp. Atk,,,,,,
-Arcanine,170,stat_alignment,4,Adamant,7.8%,Attack,Sp. Atk,,,,,,
-Arcanine,170,stat_points,1,,29.9%,,,32,0,32,0,0,2
-Arcanine,170,stat_points,2,,22.1%,,,0,32,2,0,0,32
-Arcanine,170,stat_points,3,,15.6%,,,32,0,32,0,2,0
-Arcanine,170,stat_points,4,,9.1%,,,32,0,30,0,4,0
-Arcanine,170,stat_points,5,,7.8%,,,32,0,0,32,2,0
-Arcanine,170,stat_points,6,,6.5%,,,32,32,0,0,0,2
-Arcanine,170,stat_points,7,,2.6%,,,26,0,30,1,0,9
-Arcanine,170,stat_points,8,,1.3%,,,2,32,0,0,0,32
-Arcanine,170,stat_points,9,,1.3%,,,30,0,32,0,4,0
-Arcanine,170,stat_points,10,,1.3%,,,32,0,1,32,1,0
-Arcanine,170,ability,1,Intimidate,98.7%,,,,,,,,
-Arcanine,170,ability,2,Flash Fire,1.3%,,,,,,,,
+Arcanine,167,move,1,Morning Sun,75.2%,,,,,,,,
+Arcanine,167,move,2,Will-O-Wisp,70.9%,,,,,,,,
+Arcanine,167,move,3,Flamethrower,67.4%,,,,,,,,
+Arcanine,167,move,4,Extreme Speed,37.6%,,,,,,,,
+Arcanine,167,move,5,Scorching Sands,35.5%,,,,,,,,
+Arcanine,167,move,6,Flare Blitz,24.8%,,,,,,,,
+Arcanine,167,move,7,Snarl,22.7%,,,,,,,,
+Arcanine,167,move,8,Close Combat,16.3%,,,,,,,,
+Arcanine,167,move,9,Wild Charge,15.6%,,,,,,,,
+Arcanine,167,move,10,Roar,12.1%,,,,,,,,
+Arcanine,167,held_item,1,Rocky Helmet,68.1%,,,,,,,,
+Arcanine,167,held_item,2,Life Orb,14.9%,,,,,,,,
+Arcanine,167,held_item,3,Sitrus Berry,4.3%,,,,,,,,
+Arcanine,167,held_item,4,Assault Vest,4.3%,,,,,,,,
+Arcanine,167,held_item,5,Quick Claw,3.5%,,,,,,,,
+Arcanine,167,held_item,6,Leftovers,3.5%,,,,,,,,
+Arcanine,167,held_item,7,Choice Band,0.7%,,,,,,,,
+Arcanine,167,held_item,8,Expert Belt,0.7%,,,,,,,,
+Arcanine,167,teammate,1,Garchomp,,,,,,,,,
+Arcanine,167,teammate,2,Primarina,,,,,,,,,
+Arcanine,167,teammate,3,Latias,,,,,,,,,
+Arcanine,167,teammate,4,Latios,,,,,,,,,
+Arcanine,167,teammate,5,Greninja-Bond,,,,,,,,,
+Arcanine,167,teammate,6,Dragonite,,,,,,,,,
+Arcanine,167,teammate,7,Metagross,,,,,,,,,
+Arcanine,167,teammate,8,Golisopod,,,,,,,,,
+Arcanine,167,teammate,9,Basculegion,,,,,,,,,
+Arcanine,167,teammate,10,Archaludon,,,,,,,,,
+Arcanine,167,stat_alignment,1,Bold,44.0%,Defense,Attack,,,,,,
+Arcanine,167,stat_alignment,2,Modest,27.0%,Sp. Atk,Attack,,,,,,
+Arcanine,167,stat_alignment,3,Jolly,14.9%,Speed,Sp. Atk,,,,,,
+Arcanine,167,stat_alignment,4,Adamant,7.8%,Attack,Sp. Atk,,,,,,
+Arcanine,167,stat_alignment,5,Impish,4.3%,Defense,Sp. Atk,,,,,,
+Arcanine,167,stat_alignment,6,Calm,2.1%,Sp. Def,Attack,,,,,,
+Arcanine,167,stat_points,1,,25.5%,,,32,0,32,0,0,2
+Arcanine,167,stat_points,2,,14.9%,,,0,32,2,0,0,32
+Arcanine,167,stat_points,3,,12.8%,,,32,0,32,0,2,0
+Arcanine,167,stat_points,4,,6.4%,,,26,0,30,1,0,9
+Arcanine,167,stat_points,5,,5.7%,,,32,0,24,0,10,0
+Arcanine,167,stat_points,6,,5.7%,,,32,0,30,0,4,0
+Arcanine,167,stat_points,7,,4.3%,,,30,0,30,6,0,0
+Arcanine,167,stat_points,8,,4.3%,,,32,0,0,32,2,0
+Arcanine,167,stat_points,9,,4.3%,,,32,1,32,0,0,1
+Arcanine,167,stat_points,10,,3.5%,,,32,32,0,0,0,2
+Arcanine,167,ability,1,Intimidate,99.3%,,,,,,,,
+Arcanine,167,ability,2,Flash Fire,0.7%,,,,,,,,

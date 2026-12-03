@@ -1,48 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Clefable,63,move,1,Moonblast,83.4%,,,,,,,,
-Clefable,63,move,2,Moonlight,80.1%,,,,,,,,
-Clefable,63,move,3,Flamethrower,54.7%,,,,,,,,
-Clefable,63,move,4,Cosmic Power,38.3%,,,,,,,,
-Clefable,63,move,5,Calm Mind,35.3%,,,,,,,,
-Clefable,63,move,6,Stored Power,22.7%,,,,,,,,
-Clefable,63,move,7,Baton Pass,15.8%,,,,,,,,
-Clefable,63,move,8,Stealth Rock,15.1%,,,,,,,,
-Clefable,63,move,9,Encore,9.9%,,,,,,,,
-Clefable,63,move,10,Thunder Wave,9.1%,,,,,,,,
-Clefable,63,held_item,1,Clefablite,85.9%,,,,,,,,
-Clefable,63,held_item,2,Leftovers,7.2%,,,,,,,,
-Clefable,63,held_item,3,Sitrus Berry,2.2%,,,,,,,,
-Clefable,63,held_item,4,Life Orb,2.0%,,,,,,,,
-Clefable,63,held_item,5,Rocky Helmet,1.6%,,,,,,,,
-Clefable,63,held_item,6,Assault Vest,0.5%,,,,,,,,
-Clefable,63,held_item,7,Focus Sash,0.3%,,,,,,,,
-Clefable,63,held_item,8,Choice Specs,0.1%,,,,,,,,
-Clefable,63,held_item,9,Light Clay,0.1%,,,,,,,,
-Clefable,63,teammate,1,Heatran,,,,,,,,,
-Clefable,63,teammate,2,Garchomp,,,,,,,,,
-Clefable,63,teammate,3,Basculegion,,,,,,,,,
-Clefable,63,teammate,4,Golisopod,,,,,,,,,
-Clefable,63,teammate,5,Espathra,,,,,,,,,
-Clefable,63,teammate,6,Latias,,,,,,,,,
-Clefable,63,teammate,7,Primarina,,,,,,,,,
-Clefable,63,teammate,8,Rillaboom,,,,,,,,,
-Clefable,63,teammate,9,Scolipede,,,,,,,,,
-Clefable,63,teammate,10,Latios,,,,,,,,,
-Clefable,63,stat_alignment,1,Bold,47.2%,Defense,Attack,,,,,,
-Clefable,63,stat_alignment,2,Modest,32.9%,Sp. Atk,Attack,,,,,,
-Clefable,63,stat_alignment,3,Calm,16.6%,Sp. Def,Attack,,,,,,
-Clefable,63,stat_alignment,4,Timid,3.2%,Speed,Attack,,,,,,
-Clefable,63,stat_alignment,5,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Clefable,63,stat_alignment,6,Sassy,0.1%,Sp. Def,Speed,,,,,,
-Clefable,63,stat_points,1,,14.0%,,,32,0,32,0,2,0
-Clefable,63,stat_points,2,,3.9%,,,32,0,26,8,0,0
-Clefable,63,stat_points,3,,3.4%,,,32,0,18,0,16,0
-Clefable,63,stat_points,4,,2.9%,,,32,0,12,0,0,22
-Clefable,63,stat_points,5,,2.6%,,,31,0,32,0,0,3
-Clefable,63,stat_points,6,,2.4%,,,21,0,0,32,0,13
-Clefable,63,stat_points,7,,2.4%,,,31,0,32,0,3,0
-Clefable,63,stat_points,8,,2.2%,,,32,0,32,0,0,2
-Clefable,63,stat_points,9,,2.1%,,,21,0,0,16,0,29
-Clefable,63,stat_points,10,,2.1%,,,31,0,32,0,2,1
-Clefable,63,ability,1,Unaware,91.1%,,,,,,,,
-Clefable,63,ability,2,Magic Guard,8.9%,,,,,,,,
+Clefable,62,move,1,Moonblast,83.8%,,,,,,,,
+Clefable,62,move,2,Moonlight,78.1%,,,,,,,,
+Clefable,62,move,3,Flamethrower,52.9%,,,,,,,,
+Clefable,62,move,4,Cosmic Power,39.4%,,,,,,,,
+Clefable,62,move,5,Calm Mind,34.3%,,,,,,,,
+Clefable,62,move,6,Stored Power,23.7%,,,,,,,,
+Clefable,62,move,7,Stealth Rock,16.6%,,,,,,,,
+Clefable,62,move,8,Baton Pass,16.0%,,,,,,,,
+Clefable,62,move,9,Encore,11.3%,,,,,,,,
+Clefable,62,move,10,Thunder Wave,9.5%,,,,,,,,
+Clefable,62,held_item,1,Clefablite,86.5%,,,,,,,,
+Clefable,62,held_item,2,Leftovers,7.0%,,,,,,,,
+Clefable,62,held_item,3,Sitrus Berry,2.6%,,,,,,,,
+Clefable,62,held_item,4,Rocky Helmet,1.5%,,,,,,,,
+Clefable,62,held_item,5,Life Orb,1.5%,,,,,,,,
+Clefable,62,held_item,6,Assault Vest,0.4%,,,,,,,,
+Clefable,62,held_item,7,Focus Sash,0.3%,,,,,,,,
+Clefable,62,held_item,8,Choice Specs,0.1%,,,,,,,,
+Clefable,62,held_item,9,Light Clay,0.0%,,,,,,,,
+Clefable,62,held_item,10,Toxic Orb,0.0%,,,,,,,,
+Clefable,62,teammate,1,Garchomp,,,,,,,,,
+Clefable,62,teammate,2,Heatran,,,,,,,,,
+Clefable,62,teammate,3,Basculegion,,,,,,,,,
+Clefable,62,teammate,4,Golisopod,,,,,,,,,
+Clefable,62,teammate,5,Scolipede,,,,,,,,,
+Clefable,62,teammate,6,Espathra,,,,,,,,,
+Clefable,62,teammate,7,Latios,,,,,,,,,
+Clefable,62,teammate,8,Latias,,,,,,,,,
+Clefable,62,teammate,9,Rillaboom,,,,,,,,,
+Clefable,62,teammate,10,Gyarados,,,,,,,,,
+Clefable,62,stat_alignment,1,Bold,48.5%,Defense,Attack,,,,,,
+Clefable,62,stat_alignment,2,Modest,30.6%,Sp. Atk,Attack,,,,,,
+Clefable,62,stat_alignment,3,Calm,18.4%,Sp. Def,Attack,,,,,,
+Clefable,62,stat_alignment,4,Timid,1.9%,Speed,Attack,,,,,,
+Clefable,62,stat_alignment,5,Impish,0.4%,Defense,Sp. Atk,,,,,,
+Clefable,62,stat_alignment,6,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Clefable,62,stat_alignment,7,Sassy,0.0%,Sp. Def,Speed,,,,,,
+Clefable,62,stat_points,1,,15.0%,,,32,0,32,0,2,0
+Clefable,62,stat_points,2,,2.9%,,,32,0,18,0,16,0
+Clefable,62,stat_points,3,,2.8%,,,31,0,32,0,0,3
+Clefable,62,stat_points,4,,2.6%,,,31,0,32,0,3,0
+Clefable,62,stat_points,5,,2.4%,,,32,0,32,0,0,2
+Clefable,62,stat_points,6,,2.3%,,,32,0,26,8,0,0
+Clefable,62,stat_points,7,,2.2%,,,32,0,0,32,0,2
+Clefable,62,stat_points,8,,2.0%,,,31,0,27,0,8,0
+Clefable,62,stat_points,9,,1.8%,,,32,0,0,32,2,0
+Clefable,62,stat_points,10,,1.8%,,,32,0,23,0,10,1
+Clefable,62,ability,1,Unaware,91.2%,,,,,,,,
+Clefable,62,ability,2,Magic Guard,8.7%,,,,,,,,
+Clefable,62,ability,3,Cute Charm,0.1%,,,,,,,,

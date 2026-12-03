@@ -1,45 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slurpuff,124,move,1,Sticky Web,100.0%,,,,,,,,
-Slurpuff,124,move,2,Yawn,97.3%,,,,,,,,
-Slurpuff,124,move,3,Misty Explosion,58.9%,,,,,,,,
-Slurpuff,124,move,4,Dazzling Gleam,42.5%,,,,,,,,
-Slurpuff,124,move,5,Endeavor,41.6%,,,,,,,,
-Slurpuff,124,move,6,Flamethrower,19.6%,,,,,,,,
-Slurpuff,124,move,7,Copycat,18.3%,,,,,,,,
-Slurpuff,124,move,8,Wish,14.6%,,,,,,,,
-Slurpuff,124,move,9,Safeguard,2.7%,,,,,,,,
-Slurpuff,124,move,10,Substitute,1.8%,,,,,,,,
-Slurpuff,124,held_item,1,Red Card,61.2%,,,,,,,,
-Slurpuff,124,held_item,2,Sitrus Berry,20.5%,,,,,,,,
-Slurpuff,124,held_item,3,Focus Sash,8.7%,,,,,,,,
-Slurpuff,124,held_item,4,Oran Berry,7.8%,,,,,,,,
-Slurpuff,124,held_item,5,Babiri Berry,1.8%,,,,,,,,
-Slurpuff,124,teammate,1,Zangoose,,,,,,,,,
-Slurpuff,124,teammate,2,Gyarados,,,,,,,,,
-Slurpuff,124,teammate,3,Garchomp,,,,,,,,,
-Slurpuff,124,teammate,4,Latias,,,,,,,,,
-Slurpuff,124,teammate,5,Basculegion,,,,,,,,,
-Slurpuff,124,teammate,6,Absol,,,,,,,,,
-Slurpuff,124,teammate,7,Lucario,,,,,,,,,
-Slurpuff,124,teammate,8,Infernape,,,,,,,,,
-Slurpuff,124,teammate,9,Corviknight,,,,,,,,,
-Slurpuff,124,teammate,10,Heatran,,,,,,,,,
-Slurpuff,124,stat_alignment,1,Bold,50.2%,Defense,Attack,,,,,,
-Slurpuff,124,stat_alignment,2,Timid,18.3%,Speed,Attack,,,,,,
-Slurpuff,124,stat_alignment,3,Jolly,14.6%,Speed,Sp. Atk,,,,,,
-Slurpuff,124,stat_alignment,4,Calm,7.8%,Sp. Def,Attack,,,,,,
-Slurpuff,124,stat_alignment,5,Modest,5.5%,Sp. Atk,Attack,,,,,,
-Slurpuff,124,stat_alignment,6,Impish,2.7%,Defense,Sp. Atk,,,,,,
-Slurpuff,124,stat_alignment,7,Hasty,0.5%,Speed,Defense,,,,,,
-Slurpuff,124,stat_alignment,8,Mild,0.5%,Sp. Atk,Defense,,,,,,
-Slurpuff,124,stat_points,1,,32.0%,,,32,0,11,0,1,22
-Slurpuff,124,stat_points,2,,14.6%,,,32,0,0,0,12,22
-Slurpuff,124,stat_points,3,,8.7%,,,32,0,4,0,19,11
-Slurpuff,124,stat_points,4,,7.8%,,,0,0,0,32,0,32
-Slurpuff,124,stat_points,5,,7.3%,,,24,0,2,0,31,9
-Slurpuff,124,stat_points,6,,6.4%,,,32,0,11,0,3,20
-Slurpuff,124,stat_points,7,,5.0%,,,18,0,0,28,0,20
-Slurpuff,124,stat_points,8,,3.2%,,,32,0,16,0,0,18
-Slurpuff,124,stat_points,9,,2.7%,,,18,0,32,0,14,2
-Slurpuff,124,stat_points,10,,2.7%,,,32,0,1,0,14,19
-Slurpuff,124,ability,1,Unburden,100.0%,,,,,,,,
+Slurpuff,125,move,1,Sticky Web,99.4%,,,,,,,,
+Slurpuff,125,move,2,Yawn,93.8%,,,,,,,,
+Slurpuff,125,move,3,Misty Explosion,53.7%,,,,,,,,
+Slurpuff,125,move,4,Endeavor,51.1%,,,,,,,,
+Slurpuff,125,move,5,Dazzling Gleam,39.5%,,,,,,,,
+Slurpuff,125,move,6,Flamethrower,22.9%,,,,,,,,
+Slurpuff,125,move,7,Copycat,14.7%,,,,,,,,
+Slurpuff,125,move,8,Wish,12.4%,,,,,,,,
+Slurpuff,125,move,9,Charm,4.0%,,,,,,,,
+Slurpuff,125,move,10,Draining Kiss,2.0%,,,,,,,,
+Slurpuff,125,held_item,1,Red Card,56.5%,,,,,,,,
+Slurpuff,125,held_item,2,Focus Sash,17.2%,,,,,,,,
+Slurpuff,125,held_item,3,Sitrus Berry,16.4%,,,,,,,,
+Slurpuff,125,held_item,4,Oran Berry,4.8%,,,,,,,,
+Slurpuff,125,held_item,5,Babiri Berry,4.2%,,,,,,,,
+Slurpuff,125,held_item,6,Air Balloon,0.8%,,,,,,,,
+Slurpuff,125,teammate,1,Zangoose,,,,,,,,,
+Slurpuff,125,teammate,2,Gyarados,,,,,,,,,
+Slurpuff,125,teammate,3,Garchomp,,,,,,,,,
+Slurpuff,125,teammate,4,Latias,,,,,,,,,
+Slurpuff,125,teammate,5,Basculegion,,,,,,,,,
+Slurpuff,125,teammate,6,Lucario,,,,,,,,,
+Slurpuff,125,teammate,7,Heatran,,,,,,,,,
+Slurpuff,125,teammate,8,Greninja-Bond,,,,,,,,,
+Slurpuff,125,teammate,9,Orthworm,,,,,,,,,
+Slurpuff,125,teammate,10,Swampert,,,,,,,,,
+Slurpuff,125,stat_alignment,1,Bold,37.9%,Defense,Attack,,,,,,
+Slurpuff,125,stat_alignment,2,Timid,22.3%,Speed,Attack,,,,,,
+Slurpuff,125,stat_alignment,3,Calm,13.6%,Sp. Def,Attack,,,,,,
+Slurpuff,125,stat_alignment,4,Jolly,12.4%,Speed,Sp. Atk,,,,,,
+Slurpuff,125,stat_alignment,5,Impish,4.2%,Defense,Sp. Atk,,,,,,
+Slurpuff,125,stat_alignment,6,Modest,4.0%,Sp. Atk,Attack,,,,,,
+Slurpuff,125,stat_alignment,7,Mild,3.4%,Sp. Atk,Defense,,,,,,
+Slurpuff,125,stat_alignment,8,Naive,2.0%,Speed,Sp. Def,,,,,,
+Slurpuff,125,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
+Slurpuff,125,stat_points,1,,24.3%,,,32,0,11,0,1,22
+Slurpuff,125,stat_points,2,,12.4%,,,32,0,0,0,12,22
+Slurpuff,125,stat_points,3,,10.7%,,,0,0,0,32,0,32
+Slurpuff,125,stat_points,4,,5.4%,,,24,0,2,0,31,9
+Slurpuff,125,stat_points,5,,5.4%,,,32,0,4,0,19,11
+Slurpuff,125,stat_points,6,,4.8%,,,32,0,11,0,3,20
+Slurpuff,125,stat_points,7,,4.0%,,,0,0,21,0,25,20
+Slurpuff,125,stat_points,8,,3.7%,,,32,0,14,0,0,20
+Slurpuff,125,stat_points,9,,3.1%,,,0,0,3,26,5,32
+Slurpuff,125,stat_points,10,,3.1%,,,18,0,0,28,0,20
+Slurpuff,125,ability,1,Unburden,100.0%,,,,,,,,

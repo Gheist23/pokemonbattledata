@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Regice,62,move,1,Blizzard,89.8%,,,,,,,,
-Regice,62,move,2,Thunderbolt,81.2%,,,,,,,,
-Regice,62,move,3,Ice Beam,79.6%,,,,,,,,
-Regice,62,move,4,Focus Blast,69.5%,,,,,,,,
-Regice,62,move,5,Icy Wind,29.0%,,,,,,,,
-Regice,62,move,6,Ancient Power,13.6%,,,,,,,,
-Regice,62,move,7,Mirror Coat,12.8%,,,,,,,,
-Regice,62,move,8,Body Press,8.4%,,,,,,,,
-Regice,62,move,9,Protect,7.6%,,,,,,,,
-Regice,62,move,10,Charge Beam,5.2%,,,,,,,,
-Regice,62,held_item,1,Choice Specs,62.4%,,,,,,,,
-Regice,62,held_item,2,Assault Vest,23.2%,,,,,,,,
-Regice,62,held_item,3,Weakness Policy,5.0%,,,,,,,,
-Regice,62,held_item,4,Leftovers,4.2%,,,,,,,,
-Regice,62,held_item,5,Never-Melt Ice,4.2%,,,,,,,,
-Regice,62,held_item,6,Chople Berry,0.5%,,,,,,,,
-Regice,62,held_item,7,Zoom Lens,0.5%,,,,,,,,
-Regice,62,teammate,1,Froslass,,,,,,,,,
-Regice,62,teammate,2,Heatran,,,,,,,,,
-Regice,62,teammate,3,Rillaboom,,,,,,,,,
-Regice,62,teammate,4,Sneasler,,,,,,,,,
-Regice,62,teammate,5,Primarina,,,,,,,,,
-Regice,62,teammate,6,Regieleki,,,,,,,,,
-Regice,62,teammate,7,Regidrago,,,,,,,,,
-Regice,62,teammate,8,Sinistcha,,,,,,,,,
-Regice,62,teammate,9,Regirock,,,,,,,,,
-Regice,62,teammate,10,Registeel,,,,,,,,,
-Regice,62,stat_alignment,1,Modest,81.5%,Sp. Atk,Attack,,,,,,
-Regice,62,stat_alignment,2,Bold,12.8%,Defense,Attack,,,,,,
-Regice,62,stat_alignment,3,Calm,3.9%,Sp. Def,Attack,,,,,,
-Regice,62,stat_alignment,4,Quiet,1.8%,Sp. Atk,Speed,,,,,,
-Regice,62,stat_points,1,,44.9%,,,32,0,2,32,0,0
-Regice,62,stat_points,2,,5.7%,,,32,0,0,32,0,2
-Regice,62,stat_points,3,,5.2%,,,32,0,4,30,0,0
-Regice,62,stat_points,4,,4.2%,,,32,0,32,0,2,0
-Regice,62,stat_points,5,,3.9%,,,32,0,1,2,10,21
-Regice,62,stat_points,6,,3.7%,,,32,0,2,31,0,1
-Regice,62,stat_points,7,,3.4%,,,32,0,20,10,0,4
-Regice,62,stat_points,8,,3.1%,,,21,0,0,22,0,23
-Regice,62,stat_points,9,,2.9%,,,11,0,32,23,0,0
-Regice,62,stat_points,10,,2.9%,,,32,0,3,31,0,0
-Regice,62,ability,1,Ice Body,74.2%,,,,,,,,
-Regice,62,ability,2,Clear Body,25.8%,,,,,,,,
+Regice,58,move,1,Blizzard,92.3%,,,,,,,,
+Regice,58,move,2,Thunderbolt,80.3%,,,,,,,,
+Regice,58,move,3,Ice Beam,73.6%,,,,,,,,
+Regice,58,move,4,Focus Blast,63.8%,,,,,,,,
+Regice,58,move,5,Icy Wind,28.9%,,,,,,,,
+Regice,58,move,6,Ancient Power,16.8%,,,,,,,,
+Regice,58,move,7,Protect,14.5%,,,,,,,,
+Regice,58,move,8,Body Press,8.9%,,,,,,,,
+Regice,58,move,9,Mirror Coat,8.2%,,,,,,,,
+Regice,58,move,10,Flash Cannon,7.3%,,,,,,,,
+Regice,58,held_item,1,Choice Specs,56.3%,,,,,,,,
+Regice,58,held_item,2,Assault Vest,23.1%,,,,,,,,
+Regice,58,held_item,3,Weakness Policy,7.0%,,,,,,,,
+Regice,58,held_item,4,Leftovers,5.8%,,,,,,,,
+Regice,58,held_item,5,Never-Melt Ice,5.1%,,,,,,,,
+Regice,58,held_item,6,Bright Powder,2.1%,,,,,,,,
+Regice,58,held_item,7,Chople Berry,0.3%,,,,,,,,
+Regice,58,held_item,8,Zoom Lens,0.3%,,,,,,,,
+Regice,58,teammate,1,Froslass,,,,,,,,,
+Regice,58,teammate,2,Heatran,,,,,,,,,
+Regice,58,teammate,3,Rillaboom,,,,,,,,,
+Regice,58,teammate,4,Sneasler,,,,,,,,,
+Regice,58,teammate,5,Primarina,,,,,,,,,
+Regice,58,teammate,6,Regieleki,,,,,,,,,
+Regice,58,teammate,7,Regidrago,,,,,,,,,
+Regice,58,teammate,8,Regirock,,,,,,,,,
+Regice,58,teammate,9,Garchomp,,,,,,,,,
+Regice,58,teammate,10,Dondozo,,,,,,,,,
+Regice,58,stat_alignment,1,Modest,83.2%,Sp. Atk,Attack,,,,,,
+Regice,58,stat_alignment,2,Bold,7.7%,Defense,Attack,,,,,,
+Regice,58,stat_alignment,3,Calm,3.6%,Sp. Def,Attack,,,,,,
+Regice,58,stat_alignment,4,Quiet,3.4%,Sp. Atk,Speed,,,,,,
+Regice,58,stat_alignment,5,Timid,2.1%,Speed,Attack,,,,,,
+Regice,58,stat_points,1,,41.4%,,,32,0,2,32,0,0
+Regice,58,stat_points,2,,8.5%,,,32,0,0,32,0,2
+Regice,58,stat_points,3,,4.9%,,,32,0,10,20,0,4
+Regice,58,stat_points,4,,3.1%,,,32,0,1,2,10,21
+Regice,58,stat_points,5,,3.0%,,,32,0,4,30,0,0
+Regice,58,stat_points,6,,2.7%,,,32,0,5,24,5,0
+Regice,58,stat_points,7,,2.4%,,,32,0,1,32,0,1
+Regice,58,stat_points,8,,2.4%,,,32,0,2,31,0,1
+Regice,58,stat_points,9,,2.4%,,,32,0,32,0,2,0
+Regice,58,stat_points,10,,2.1%,,,2,0,0,32,0,32
+Regice,58,ability,1,Ice Body,79.0%,,,,,,,,
+Regice,58,ability,2,Clear Body,21.0%,,,,,,,,

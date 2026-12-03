@@ -1,41 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Golisopod,30,move,1,Leech Life,92.6%,,,,,,,,
-Golisopod,30,move,2,Iron Head,72.1%,,,,,,,,
-Golisopod,30,move,3,Sucker Punch,60.4%,,,,,,,,
-Golisopod,30,move,4,Protect,58.9%,,,,,,,,
-Golisopod,30,move,5,Drill Run,29.1%,,,,,,,,
-Golisopod,30,move,6,Swords Dance,27.7%,,,,,,,,
-Golisopod,30,move,7,First Impression,23.7%,,,,,,,,
-Golisopod,30,move,8,Liquidation,10.9%,,,,,,,,
-Golisopod,30,move,9,Wide Guard,7.2%,,,,,,,,
-Golisopod,30,move,10,Aqua Jet,6.0%,,,,,,,,
-Golisopod,30,held_item,1,Golisopite,97.4%,,,,,,,,
-Golisopod,30,held_item,2,Sitrus Berry,2.4%,,,,,,,,
-Golisopod,30,held_item,3,Assault Vest,0.1%,,,,,,,,
-Golisopod,30,teammate,1,Archaludon,,,,,,,,,
-Golisopod,30,teammate,2,Pelipper,,,,,,,,,
-Golisopod,30,teammate,3,Rillaboom,,,,,,,,,
-Golisopod,30,teammate,4,Farigiraf,,,,,,,,,
+Golisopod,30,move,1,Leech Life,92.4%,,,,,,,,
+Golisopod,30,move,2,Iron Head,74.6%,,,,,,,,
+Golisopod,30,move,3,Sucker Punch,63.4%,,,,,,,,
+Golisopod,30,move,4,Protect,61.0%,,,,,,,,
+Golisopod,30,move,5,Drill Run,27.4%,,,,,,,,
+Golisopod,30,move,6,Swords Dance,27.1%,,,,,,,,
+Golisopod,30,move,7,First Impression,22.0%,,,,,,,,
+Golisopod,30,move,8,Liquidation,8.9%,,,,,,,,
+Golisopod,30,move,9,U-turn,6.2%,,,,,,,,
+Golisopod,30,move,10,Wide Guard,5.9%,,,,,,,,
+Golisopod,30,held_item,1,Golisopite,97.5%,,,,,,,,
+Golisopod,30,held_item,2,Sitrus Berry,1.9%,,,,,,,,
+Golisopod,30,held_item,3,Choice Band,0.1%,,,,,,,,
+Golisopod,30,held_item,4,Life Orb,0.1%,,,,,,,,
+Golisopod,30,held_item,5,Assault Vest,0.1%,,,,,,,,
+Golisopod,30,teammate,1,Pelipper,,,,,,,,,
+Golisopod,30,teammate,2,Archaludon,,,,,,,,,
+Golisopod,30,teammate,3,Farigiraf,,,,,,,,,
+Golisopod,30,teammate,4,Rillaboom,,,,,,,,,
 Golisopod,30,teammate,5,Regieleki,,,,,,,,,
 Golisopod,30,teammate,6,Raichu,,,,,,,,,
 Golisopod,30,teammate,7,Heatran,,,,,,,,,
 Golisopod,30,teammate,8,Regidrago,,,,,,,,,
-Golisopod,30,teammate,9,Dondozo,,,,,,,,,
-Golisopod,30,teammate,10,Sneasler,,,,,,,,,
-Golisopod,30,stat_alignment,1,Adamant,65.1%,Attack,Sp. Atk,,,,,,
-Golisopod,30,stat_alignment,2,Brave,28.5%,Attack,Speed,,,,,,
-Golisopod,30,stat_alignment,3,Careful,5.8%,Sp. Def,Sp. Atk,,,,,,
-Golisopod,30,stat_alignment,4,Bold,0.4%,Defense,Attack,,,,,,
-Golisopod,30,stat_alignment,5,Sassy,0.1%,Sp. Def,Speed,,,,,,
-Golisopod,30,stat_alignment,6,Impish,0.1%,Defense,Sp. Atk,,,,,,
-Golisopod,30,stat_points,1,,40.7%,,,32,32,0,0,2,0
-Golisopod,30,stat_points,2,,5.4%,,,32,32,0,0,1,1
-Golisopod,30,stat_points,3,,5.3%,,,32,32,0,0,0,2
-Golisopod,30,stat_points,4,,5.3%,,,32,32,2,0,0,0
-Golisopod,30,stat_points,5,,3.5%,,,31,32,3,0,0,0
-Golisopod,30,stat_points,6,,2.5%,,,27,32,0,0,7,0
-Golisopod,30,stat_points,7,,2.2%,,,2,32,0,0,32,0
-Golisopod,30,stat_points,8,,2.1%,,,32,0,17,0,17,0
-Golisopod,30,stat_points,9,,2.0%,,,26,15,0,0,0,25
-Golisopod,30,stat_points,10,,1.9%,,,31,32,0,0,0,3
+Golisopod,30,teammate,9,Sneasler,,,,,,,,,
+Golisopod,30,teammate,10,Dondozo,,,,,,,,,
+Golisopod,30,stat_alignment,1,Adamant,67.6%,Attack,Sp. Atk,,,,,,
+Golisopod,30,stat_alignment,2,Brave,26.4%,Attack,Speed,,,,,,
+Golisopod,30,stat_alignment,3,Careful,5.2%,Sp. Def,Sp. Atk,,,,,,
+Golisopod,30,stat_alignment,4,Bold,0.3%,Defense,Attack,,,,,,
+Golisopod,30,stat_alignment,5,Sassy,0.3%,Sp. Def,Speed,,,,,,
+Golisopod,30,stat_alignment,6,Jolly,0.1%,Speed,Sp. Atk,,,,,,
+Golisopod,30,stat_alignment,7,Impish,0.0%,Defense,Sp. Atk,,,,,,
+Golisopod,30,stat_alignment,8,Lax,0.0%,Defense,Sp. Def,,,,,,
+Golisopod,30,stat_points,1,,42.7%,,,32,32,0,0,2,0
+Golisopod,30,stat_points,2,,5.2%,,,32,32,2,0,0,0
+Golisopod,30,stat_points,3,,5.0%,,,32,32,0,0,1,1
+Golisopod,30,stat_points,4,,4.6%,,,32,32,0,0,0,2
+Golisopod,30,stat_points,5,,2.9%,,,32,32,1,0,1,0
+Golisopod,30,stat_points,6,,2.5%,,,31,32,3,0,0,0
+Golisopod,30,stat_points,7,,1.9%,,,2,32,0,0,32,0
+Golisopod,30,stat_points,8,,1.8%,,,27,32,0,0,7,0
+Golisopod,30,stat_points,9,,1.7%,,,31,32,0,0,0,3
+Golisopod,30,stat_points,10,,1.6%,,,8,28,0,0,30,0
 Golisopod,30,ability,1,Emergency Exit,100.0%,,,,,,,,

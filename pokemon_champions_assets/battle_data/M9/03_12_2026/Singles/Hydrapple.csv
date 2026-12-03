@@ -1,36 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hydrapple,203,move,1,Earth Power,73.5%,,,,,,,,
-Hydrapple,203,move,2,Draco Meteor,73.5%,,,,,,,,
-Hydrapple,203,move,3,Sucker Punch,67.6%,,,,,,,,
-Hydrapple,203,move,4,Giga Drain,55.9%,,,,,,,,
-Hydrapple,203,move,5,Fickle Beam,47.1%,,,,,,,,
-Hydrapple,203,move,6,Leaf Storm,23.5%,,,,,,,,
-Hydrapple,203,move,7,Yawn,20.6%,,,,,,,,
-Hydrapple,203,move,8,Hydro Pump,20.6%,,,,,,,,
-Hydrapple,203,move,9,Recover,11.8%,,,,,,,,
-Hydrapple,203,move,10,Nasty Plot,5.9%,,,,,,,,
-Hydrapple,203,held_item,1,Assault Vest,73.5%,,,,,,,,
-Hydrapple,203,held_item,2,Focus Sash,14.7%,,,,,,,,
-Hydrapple,203,held_item,3,Sitrus Berry,5.9%,,,,,,,,
-Hydrapple,203,held_item,4,Weakness Policy,5.9%,,,,,,,,
-Hydrapple,203,teammate,1,Golisopod,,,,,,,,,
-Hydrapple,203,teammate,2,Ninetales-Alola,,,,,,,,,
-Hydrapple,203,teammate,3,Tyranitar,,,,,,,,,
-Hydrapple,203,teammate,4,Heatran,,,,,,,,,
-Hydrapple,203,teammate,5,Volcarona,,,,,,,,,
-Hydrapple,203,teammate,6,Basculegion,,,,,,,,,
-Hydrapple,203,teammate,7,Heracross,,,,,,,,,
-Hydrapple,203,teammate,8,Metagross,,,,,,,,,
-Hydrapple,203,teammate,9,Latios,,,,,,,,,
-Hydrapple,203,teammate,10,Porygon-Z,,,,,,,,,
-Hydrapple,203,stat_alignment,1,Modest,55.9%,Sp. Atk,Attack,,,,,,
-Hydrapple,203,stat_alignment,2,Quiet,38.2%,Sp. Atk,Speed,,,,,,
-Hydrapple,203,stat_alignment,3,Bold,5.9%,Defense,Attack,,,,,,
-Hydrapple,203,stat_points,1,,35.3%,,,31,0,0,15,20,0
-Hydrapple,203,stat_points,2,,20.6%,,,0,0,32,32,2,0
-Hydrapple,203,stat_points,3,,14.7%,,,1,0,0,32,1,32
-Hydrapple,203,stat_points,4,,14.7%,,,32,0,0,30,4,0
-Hydrapple,203,stat_points,5,,8.8%,,,32,0,0,32,2,0
-Hydrapple,203,stat_points,6,,5.9%,,,32,0,32,0,2,0
-Hydrapple,203,ability,1,Regenerator,97.1%,,,,,,,,
-Hydrapple,203,ability,2,Supersweet Syrup,2.9%,,,,,,,,
+Hydrapple,193,move,1,Fickle Beam,73.2%,,,,,,,,
+Hydrapple,193,move,2,Earth Power,71.8%,,,,,,,,
+Hydrapple,193,move,3,Sucker Punch,63.4%,,,,,,,,
+Hydrapple,193,move,4,Leaf Storm,46.5%,,,,,,,,
+Hydrapple,193,move,5,Giga Drain,40.8%,,,,,,,,
+Hydrapple,193,move,6,Draco Meteor,39.4%,,,,,,,,
+Hydrapple,193,move,7,Recover,18.3%,,,,,,,,
+Hydrapple,193,move,8,Yawn,18.3%,,,,,,,,
+Hydrapple,193,move,9,Hydro Pump,12.7%,,,,,,,,
+Hydrapple,193,move,10,Nasty Plot,9.9%,,,,,,,,
+Hydrapple,193,held_item,1,Assault Vest,66.2%,,,,,,,,
+Hydrapple,193,held_item,2,Weakness Policy,15.5%,,,,,,,,
+Hydrapple,193,held_item,3,Sitrus Berry,8.5%,,,,,,,,
+Hydrapple,193,held_item,4,Focus Sash,7.0%,,,,,,,,
+Hydrapple,193,held_item,5,Red Card,2.8%,,,,,,,,
+Hydrapple,193,teammate,1,Golisopod,,,,,,,,,
+Hydrapple,193,teammate,2,Heatran,,,,,,,,,
+Hydrapple,193,teammate,3,Primarina,,,,,,,,,
+Hydrapple,193,teammate,4,Ceruledge,,,,,,,,,
+Hydrapple,193,teammate,5,Tyranitar,,,,,,,,,
+Hydrapple,193,teammate,6,Mawile,,,,,,,,,
+Hydrapple,193,teammate,7,Rillaboom,,,,,,,,,
+Hydrapple,193,teammate,8,Regieleki,,,,,,,,,
+Hydrapple,193,teammate,9,Tatsugiri-Stretchy,,,,,,,,,
+Hydrapple,193,teammate,10,Ninetales-Alola,,,,,,,,,
+Hydrapple,193,stat_alignment,1,Modest,54.9%,Sp. Atk,Attack,,,,,,
+Hydrapple,193,stat_alignment,2,Quiet,28.2%,Sp. Atk,Speed,,,,,,
+Hydrapple,193,stat_alignment,3,Bold,16.9%,Defense,Attack,,,,,,
+Hydrapple,193,stat_points,1,,39.4%,,,0,0,32,32,2,0
+Hydrapple,193,stat_points,2,,16.9%,,,31,0,0,15,20,0
+Hydrapple,193,stat_points,3,,11.3%,,,32,0,0,32,2,0
+Hydrapple,193,stat_points,4,,11.3%,,,32,0,32,0,2,0
+Hydrapple,193,stat_points,5,,7.0%,,,1,0,0,32,1,32
+Hydrapple,193,stat_points,6,,7.0%,,,2,0,0,32,32,0
+Hydrapple,193,stat_points,7,,7.0%,,,32,0,0,30,4,0
+Hydrapple,193,ability,1,Regenerator,98.6%,,,,,,,,
+Hydrapple,193,ability,2,Supersweet Syrup,1.4%,,,,,,,,

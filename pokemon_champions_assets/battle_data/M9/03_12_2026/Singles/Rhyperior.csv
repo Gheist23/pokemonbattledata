@@ -1,35 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rhyperior,204,move,1,Earthquake,100.0%,,,,,,,,
-Rhyperior,204,move,2,Stone Edge,66.7%,,,,,,,,
-Rhyperior,204,move,3,Fire Punch,54.5%,,,,,,,,
-Rhyperior,204,move,4,Superpower,48.5%,,,,,,,,
-Rhyperior,204,move,5,Avalanche,18.2%,,,,,,,,
-Rhyperior,204,move,6,Ice Punch,18.2%,,,,,,,,
-Rhyperior,204,move,7,Temper Flare,18.2%,,,,,,,,
-Rhyperior,204,move,8,Supercell Slam,18.2%,,,,,,,,
-Rhyperior,204,move,9,Horn Drill,12.1%,,,,,,,,
-Rhyperior,204,move,10,Heat Crash,12.1%,,,,,,,,
-Rhyperior,204,held_item,1,Expert Belt,48.5%,,,,,,,,
-Rhyperior,204,held_item,2,Assault Vest,21.2%,,,,,,,,
-Rhyperior,204,held_item,3,Choice Band,12.1%,,,,,,,,
-Rhyperior,204,held_item,4,Shuca Berry,9.1%,,,,,,,,
-Rhyperior,204,held_item,5,Weakness Policy,6.1%,,,,,,,,
-Rhyperior,204,held_item,6,Hard Stone,3.0%,,,,,,,,
-Rhyperior,204,teammate,1,Tyranitar,,,,,,,,,
-Rhyperior,204,teammate,2,Gyarados,,,,,,,,,
-Rhyperior,204,teammate,3,Meganium,,,,,,,,,
-Rhyperior,204,teammate,4,Gholdengo,,,,,,,,,
-Rhyperior,204,teammate,5,Heatran,,,,,,,,,
-Rhyperior,204,teammate,6,Metagross,,,,,,,,,
-Rhyperior,204,teammate,7,Latios,,,,,,,,,
-Rhyperior,204,teammate,8,Emboar,,,,,,,,,
-Rhyperior,204,teammate,9,Corviknight,,,,,,,,,
-Rhyperior,204,teammate,10,Golisopod,,,,,,,,,
-Rhyperior,204,stat_alignment,1,Adamant,100.0%,Attack,Sp. Atk,,,,,,
-Rhyperior,204,stat_points,1,,48.5%,,,31,32,0,0,3,0
-Rhyperior,204,stat_points,2,,15.2%,,,0,32,0,0,32,2
-Rhyperior,204,stat_points,3,,15.2%,,,29,32,4,0,0,1
-Rhyperior,204,stat_points,4,,12.1%,,,32,32,2,0,0,0
-Rhyperior,204,stat_points,5,,6.1%,,,31,12,0,0,0,23
-Rhyperior,204,stat_points,6,,3.0%,,,32,32,0,0,2,0
-Rhyperior,204,ability,1,Solid Rock,100.0%,,,,,,,,
+Rhyperior,186,move,1,Earthquake,92.9%,,,,,,,,
+Rhyperior,186,move,2,Temper Flare,58.3%,,,,,,,,
+Rhyperior,186,move,3,Supercell Slam,44.0%,,,,,,,,
+Rhyperior,186,move,4,Stone Edge,41.7%,,,,,,,,
+Rhyperior,186,move,5,Ice Punch,33.3%,,,,,,,,
+Rhyperior,186,move,6,Avalanche,32.1%,,,,,,,,
+Rhyperior,186,move,7,Superpower,26.2%,,,,,,,,
+Rhyperior,186,move,8,Fire Punch,21.4%,,,,,,,,
+Rhyperior,186,move,9,Metal Burst,10.7%,,,,,,,,
+Rhyperior,186,move,10,Endeavor,7.1%,,,,,,,,
+Rhyperior,186,held_item,1,Assault Vest,54.8%,,,,,,,,
+Rhyperior,186,held_item,2,Expert Belt,23.8%,,,,,,,,
+Rhyperior,186,held_item,3,Choice Band,7.1%,,,,,,,,
+Rhyperior,186,held_item,4,Focus Sash,7.1%,,,,,,,,
+Rhyperior,186,held_item,5,Shuca Berry,3.6%,,,,,,,,
+Rhyperior,186,held_item,6,Weakness Policy,2.4%,,,,,,,,
+Rhyperior,186,held_item,7,Hard Stone,1.2%,,,,,,,,
+Rhyperior,186,teammate,1,Ditto,,,,,,,,,
+Rhyperior,186,teammate,2,Grimmsnarl,,,,,,,,,
+Rhyperior,186,teammate,3,Tyranitar,,,,,,,,,
+Rhyperior,186,teammate,4,Delphox,,,,,,,,,
+Rhyperior,186,teammate,5,Dragalge,,,,,,,,,
+Rhyperior,186,teammate,6,Latios,,,,,,,,,
+Rhyperior,186,teammate,7,Gyarados,,,,,,,,,
+Rhyperior,186,teammate,8,Heatran,,,,,,,,,
+Rhyperior,186,teammate,9,Meganium,,,,,,,,,
+Rhyperior,186,teammate,10,Gholdengo,,,,,,,,,
+Rhyperior,186,stat_alignment,1,Adamant,97.6%,Attack,Sp. Atk,,,,,,
+Rhyperior,186,stat_alignment,2,Brave,2.4%,Attack,Speed,,,,,,
+Rhyperior,186,stat_points,1,,41.7%,,,0,32,0,0,32,2
+Rhyperior,186,stat_points,2,,19.0%,,,31,32,0,0,3,0
+Rhyperior,186,stat_points,3,,11.9%,,,32,32,2,0,0,0
+Rhyperior,186,stat_points,4,,8.3%,,,0,32,28,0,2,4
+Rhyperior,186,stat_points,5,,6.0%,,,29,32,4,0,0,1
+Rhyperior,186,stat_points,6,,4.8%,,,31,32,3,0,0,0
+Rhyperior,186,stat_points,7,,2.4%,,,31,12,0,0,0,23
+Rhyperior,186,stat_points,8,,2.4%,,,32,32,0,0,0,2
+Rhyperior,186,stat_points,9,,2.4%,,,32,32,0,0,2,0
+Rhyperior,186,stat_points,10,,1.2%,,,18,16,0,0,32,0
+Rhyperior,186,ability,1,Solid Rock,97.6%,,,,,,,,
+Rhyperior,186,ability,2,Lightning Rod,2.4%,,,,,,,,

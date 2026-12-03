@@ -1,40 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kommo-o,177,move,1,Aura Sphere,77.3%,,,,,,,,
-Kommo-o,177,move,2,Clanging Scales,77.3%,,,,,,,,
-Kommo-o,177,move,3,Flamethrower,74.2%,,,,,,,,
-Kommo-o,177,move,4,Vacuum Wave,57.6%,,,,,,,,
-Kommo-o,177,move,5,Substitute,22.7%,,,,,,,,
-Kommo-o,177,move,6,Belly Drum,22.7%,,,,,,,,
-Kommo-o,177,move,7,Drain Punch,22.7%,,,,,,,,
-Kommo-o,177,move,8,Thunder Punch,22.7%,,,,,,,,
-Kommo-o,177,move,9,Flash Cannon,12.1%,,,,,,,,
-Kommo-o,177,move,10,Clangorous Soul,7.6%,,,,,,,,
-Kommo-o,177,held_item,1,Focus Sash,43.9%,,,,,,,,
-Kommo-o,177,held_item,2,Sitrus Berry,30.3%,,,,,,,,
-Kommo-o,177,held_item,3,Assault Vest,12.1%,,,,,,,,
-Kommo-o,177,held_item,4,Choice Scarf,9.1%,,,,,,,,
-Kommo-o,177,held_item,5,Choice Specs,3.0%,,,,,,,,
-Kommo-o,177,held_item,6,Weakness Policy,1.5%,,,,,,,,
-Kommo-o,177,teammate,1,Heatran,,,,,,,,,
-Kommo-o,177,teammate,2,Golisopod,,,,,,,,,
-Kommo-o,177,teammate,3,Gliscor,,,,,,,,,
-Kommo-o,177,teammate,4,Regieleki,,,,,,,,,
-Kommo-o,177,teammate,5,Mimikyu,,,,,,,,,
-Kommo-o,177,teammate,6,Rillaboom,,,,,,,,,
-Kommo-o,177,teammate,7,Raichu,,,,,,,,,
-Kommo-o,177,teammate,8,Clefable,,,,,,,,,
-Kommo-o,177,teammate,9,Scolipede,,,,,,,,,
-Kommo-o,177,teammate,10,Gholdengo,,,,,,,,,
-Kommo-o,177,stat_alignment,1,Modest,39.4%,Sp. Atk,Attack,,,,,,
-Kommo-o,177,stat_alignment,2,Timid,25.8%,Speed,Attack,,,,,,
-Kommo-o,177,stat_alignment,3,Adamant,22.7%,Attack,Sp. Atk,,,,,,
-Kommo-o,177,stat_alignment,4,Calm,12.1%,Sp. Def,Attack,,,,,,
-Kommo-o,177,stat_points,1,,57.6%,,,2,0,0,32,0,32
-Kommo-o,177,stat_points,2,,13.6%,,,2,32,0,0,2,30
-Kommo-o,177,stat_points,3,,12.1%,,,2,0,0,32,32,0
-Kommo-o,177,stat_points,4,,9.1%,,,8,30,0,0,2,26
-Kommo-o,177,stat_points,5,,6.1%,,,0,0,0,32,0,32
-Kommo-o,177,stat_points,6,,1.5%,,,1,0,1,32,0,32
-Kommo-o,177,ability,1,Bulletproof,95.5%,,,,,,,,
-Kommo-o,177,ability,2,Overcoat,3.0%,,,,,,,,
-Kommo-o,177,ability,3,Soundproof,1.5%,,,,,,,,
+Kommo-o,168,move,1,Flamethrower,68.3%,,,,,,,,
+Kommo-o,168,move,2,Clanging Scales,67.5%,,,,,,,,
+Kommo-o,168,move,3,Aura Sphere,56.3%,,,,,,,,
+Kommo-o,168,move,4,Vacuum Wave,53.2%,,,,,,,,
+Kommo-o,168,move,5,Drain Punch,26.2%,,,,,,,,
+Kommo-o,168,move,6,Clangorous Soul,25.4%,,,,,,,,
+Kommo-o,168,move,7,Substitute,19.0%,,,,,,,,
+Kommo-o,168,move,8,Belly Drum,19.0%,,,,,,,,
+Kommo-o,168,move,9,Thunder Punch,19.0%,,,,,,,,
+Kommo-o,168,move,10,Flash Cannon,16.7%,,,,,,,,
+Kommo-o,168,held_item,1,Sitrus Berry,44.4%,,,,,,,,
+Kommo-o,168,held_item,2,Focus Sash,34.1%,,,,,,,,
+Kommo-o,168,held_item,3,Assault Vest,6.3%,,,,,,,,
+Kommo-o,168,held_item,4,Rocky Helmet,5.6%,,,,,,,,
+Kommo-o,168,held_item,5,Choice Scarf,4.8%,,,,,,,,
+Kommo-o,168,held_item,6,Haban Berry,1.6%,,,,,,,,
+Kommo-o,168,held_item,7,Choice Specs,1.6%,,,,,,,,
+Kommo-o,168,held_item,8,Leftovers,0.8%,,,,,,,,
+Kommo-o,168,held_item,9,Weakness Policy,0.8%,,,,,,,,
+Kommo-o,168,teammate,1,Golisopod,,,,,,,,,
+Kommo-o,168,teammate,2,Heatran,,,,,,,,,
+Kommo-o,168,teammate,3,Clefable,,,,,,,,,
+Kommo-o,168,teammate,4,Rillaboom,,,,,,,,,
+Kommo-o,168,teammate,5,Venusaur,,,,,,,,,
+Kommo-o,168,teammate,6,Raichu,,,,,,,,,
+Kommo-o,168,teammate,7,Scolipede,,,,,,,,,
+Kommo-o,168,teammate,8,Gholdengo,,,,,,,,,
+Kommo-o,168,teammate,9,Garchomp,,,,,,,,,
+Kommo-o,168,teammate,10,Gliscor,,,,,,,,,
+Kommo-o,168,stat_alignment,1,Modest,41.3%,Sp. Atk,Attack,,,,,,
+Kommo-o,168,stat_alignment,2,Timid,25.4%,Speed,Attack,,,,,,
+Kommo-o,168,stat_alignment,3,Adamant,19.0%,Attack,Sp. Atk,,,,,,
+Kommo-o,168,stat_alignment,4,Jolly,7.1%,Speed,Sp. Atk,,,,,,
+Kommo-o,168,stat_alignment,5,Calm,6.3%,Sp. Def,Attack,,,,,,
+Kommo-o,168,stat_alignment,6,Impish,0.8%,Defense,Sp. Atk,,,,,,
+Kommo-o,168,stat_points,1,,48.4%,,,2,0,0,32,0,32
+Kommo-o,168,stat_points,2,,14.3%,,,2,32,0,0,2,30
+Kommo-o,168,stat_points,3,,7.1%,,,16,24,0,0,0,26
+Kommo-o,168,stat_points,4,,6.3%,,,2,0,0,32,32,0
+Kommo-o,168,stat_points,5,,5.6%,,,0,0,0,32,0,32
+Kommo-o,168,stat_points,6,,5.6%,,,1,0,1,32,0,32
+Kommo-o,168,stat_points,7,,5.6%,,,15,0,29,0,0,22
+Kommo-o,168,stat_points,8,,4.8%,,,8,30,0,0,2,26
+Kommo-o,168,stat_points,9,,0.8%,,,25,0,0,20,21,0
+Kommo-o,168,stat_points,10,,0.8%,,,32,0,0,32,0,2
+Kommo-o,168,ability,1,Bulletproof,97.6%,,,,,,,,
+Kommo-o,168,ability,2,Overcoat,1.6%,,,,,,,,
+Kommo-o,168,ability,3,Soundproof,0.8%,,,,,,,,

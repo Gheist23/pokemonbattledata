@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Glimmora,33,move,1,Spiky Shield,96.0%,,,,,,,,
-Glimmora,33,move,2,Power Gem,95.7%,,,,,,,,
-Glimmora,33,move,3,Sludge Bomb,89.8%,,,,,,,,
-Glimmora,33,move,4,Earth Power,84.7%,,,,,,,,
-Glimmora,33,move,5,Mortal Spin,25.7%,,,,,,,,
-Glimmora,33,move,6,Toxic Spikes,4.4%,,,,,,,,
-Glimmora,33,move,7,Sludge Wave,1.8%,,,,,,,,
-Glimmora,33,move,8,Energy Ball,0.6%,,,,,,,,
-Glimmora,33,move,9,Toxic,0.4%,,,,,,,,
-Glimmora,33,move,10,Protect,0.4%,,,,,,,,
-Glimmora,33,held_item,1,Focus Sash,50.9%,,,,,,,,
-Glimmora,33,held_item,2,Glimmoranite,24.6%,,,,,,,,
-Glimmora,33,held_item,3,Life Orb,13.6%,,,,,,,,
-Glimmora,33,held_item,4,Air Balloon,3.3%,,,,,,,,
-Glimmora,33,held_item,5,Assault Vest,2.9%,,,,,,,,
-Glimmora,33,held_item,6,Shuca Berry,2.2%,,,,,,,,
-Glimmora,33,held_item,7,Sitrus Berry,1.7%,,,,,,,,
-Glimmora,33,held_item,8,Choice Specs,0.3%,,,,,,,,
-Glimmora,33,held_item,9,Red Card,0.3%,,,,,,,,
-Glimmora,33,held_item,10,Choice Scarf,0.2%,,,,,,,,
-Glimmora,33,teammate,1,Dondozo,,,,,,,,,
-Glimmora,33,teammate,2,Whimsicott,,,,,,,,,
-Glimmora,33,teammate,3,Tatsugiri,,,,,,,,,
-Glimmora,33,teammate,4,Regidrago,,,,,,,,,
-Glimmora,33,teammate,5,Rillaboom,,,,,,,,,
-Glimmora,33,teammate,6,Heatran,,,,,,,,,
-Glimmora,33,teammate,7,Raichu,,,,,,,,,
-Glimmora,33,teammate,8,Garchomp,,,,,,,,,
-Glimmora,33,teammate,9,Tatsugiri-Droopy,,,,,,,,,
-Glimmora,33,teammate,10,Staraptor,,,,,,,,,
-Glimmora,33,stat_alignment,1,Modest,49.4%,Sp. Atk,Attack,,,,,,
-Glimmora,33,stat_alignment,2,Timid,47.1%,Speed,Attack,,,,,,
-Glimmora,33,stat_alignment,3,Bold,2.1%,Defense,Attack,,,,,,
-Glimmora,33,stat_alignment,4,Calm,1.4%,Sp. Def,Attack,,,,,,
-Glimmora,33,stat_alignment,5,Naughty,0.1%,Attack,Sp. Def,,,,,,
-Glimmora,33,stat_points,1,,45.2%,,,2,0,0,32,0,32
-Glimmora,33,stat_points,2,,15.3%,,,1,0,0,32,1,32
-Glimmora,33,stat_points,3,,15.2%,,,1,0,1,32,0,32
-Glimmora,33,stat_points,4,,4.4%,,,0,0,2,32,0,32
-Glimmora,33,stat_points,5,,2.4%,,,0,0,0,32,2,32
-Glimmora,33,stat_points,6,,1.8%,,,0,0,0,32,0,32
-Glimmora,33,stat_points,7,,1.0%,,,18,0,0,16,0,32
-Glimmora,33,stat_points,8,,1.0%,,,19,0,0,20,0,27
-Glimmora,33,stat_points,9,,1.0%,,,31,0,16,1,6,12
-Glimmora,33,stat_points,10,,0.9%,,,2,0,2,28,2,32
-Glimmora,33,ability,1,Toxic Debris,99.2%,,,,,,,,
-Glimmora,33,ability,2,Corrosion,0.8%,,,,,,,,
+Glimmora,35,move,1,Power Gem,94.8%,,,,,,,,
+Glimmora,35,move,2,Spiky Shield,94.1%,,,,,,,,
+Glimmora,35,move,3,Sludge Bomb,89.6%,,,,,,,,
+Glimmora,35,move,4,Earth Power,84.2%,,,,,,,,
+Glimmora,35,move,5,Mortal Spin,25.8%,,,,,,,,
+Glimmora,35,move,6,Toxic Spikes,4.8%,,,,,,,,
+Glimmora,35,move,7,Sludge Wave,1.7%,,,,,,,,
+Glimmora,35,move,8,Toxic,1.6%,,,,,,,,
+Glimmora,35,move,9,Stealth Rock,0.7%,,,,,,,,
+Glimmora,35,move,10,Energy Ball,0.6%,,,,,,,,
+Glimmora,35,held_item,1,Focus Sash,48.3%,,,,,,,,
+Glimmora,35,held_item,2,Glimmoranite,28.3%,,,,,,,,
+Glimmora,35,held_item,3,Life Orb,12.4%,,,,,,,,
+Glimmora,35,held_item,4,Air Balloon,3.2%,,,,,,,,
+Glimmora,35,held_item,5,Assault Vest,3.0%,,,,,,,,
+Glimmora,35,held_item,6,Shuca Berry,1.9%,,,,,,,,
+Glimmora,35,held_item,7,Sitrus Berry,1.9%,,,,,,,,
+Glimmora,35,held_item,8,Red Card,0.6%,,,,,,,,
+Glimmora,35,held_item,9,Choice Specs,0.2%,,,,,,,,
+Glimmora,35,held_item,10,Choice Scarf,0.1%,,,,,,,,
+Glimmora,35,teammate,1,Dondozo,,,,,,,,,
+Glimmora,35,teammate,2,Whimsicott,,,,,,,,,
+Glimmora,35,teammate,3,Tatsugiri,,,,,,,,,
+Glimmora,35,teammate,4,Rillaboom,,,,,,,,,
+Glimmora,35,teammate,5,Regidrago,,,,,,,,,
+Glimmora,35,teammate,6,Heatran,,,,,,,,,
+Glimmora,35,teammate,7,Garchomp,,,,,,,,,
+Glimmora,35,teammate,8,Raichu,,,,,,,,,
+Glimmora,35,teammate,9,Staraptor,,,,,,,,,
+Glimmora,35,teammate,10,Tatsugiri-Droopy,,,,,,,,,
+Glimmora,35,stat_alignment,1,Modest,49.1%,Sp. Atk,Attack,,,,,,
+Glimmora,35,stat_alignment,2,Timid,46.4%,Speed,Attack,,,,,,
+Glimmora,35,stat_alignment,3,Calm,2.1%,Sp. Def,Attack,,,,,,
+Glimmora,35,stat_alignment,4,Bold,1.7%,Defense,Attack,,,,,,
+Glimmora,35,stat_alignment,5,Adamant,0.7%,Attack,Sp. Atk,,,,,,
+Glimmora,35,stat_alignment,6,Hasty,0.0%,Speed,Defense,,,,,,
+Glimmora,35,stat_alignment,7,Naughty,0.0%,Attack,Sp. Def,,,,,,
+Glimmora,35,stat_points,1,,44.2%,,,2,0,0,32,0,32
+Glimmora,35,stat_points,2,,14.1%,,,1,0,1,32,0,32
+Glimmora,35,stat_points,3,,13.6%,,,1,0,0,32,1,32
+Glimmora,35,stat_points,4,,3.8%,,,0,0,0,32,2,32
+Glimmora,35,stat_points,5,,3.8%,,,0,0,2,32,0,32
+Glimmora,35,stat_points,6,,1.6%,,,0,0,0,32,0,32
+Glimmora,35,stat_points,7,,1.2%,,,5,0,0,32,0,29
+Glimmora,35,stat_points,8,,1.2%,,,19,0,0,20,0,27
+Glimmora,35,stat_points,9,,0.8%,,,4,0,0,32,0,30
+Glimmora,35,stat_points,10,,0.8%,,,18,0,0,16,0,32
+Glimmora,35,ability,1,Toxic Debris,99.2%,,,,,,,,
+Glimmora,35,ability,2,Corrosion,0.8%,,,,,,,,

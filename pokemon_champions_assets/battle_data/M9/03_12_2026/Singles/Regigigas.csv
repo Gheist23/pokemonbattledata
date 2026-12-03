@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Regigigas,149,move,1,Icy Wind,52.9%,,,,,,,,
-Regigigas,149,move,2,Substitute,37.8%,,,,,,,,
-Regigigas,149,move,3,Facade,35.3%,,,,,,,,
-Regigigas,149,move,4,Crush Grip,35.3%,,,,,,,,
-Regigigas,149,move,5,Fling,34.5%,,,,,,,,
-Regigigas,149,move,6,Thunder Wave,33.6%,,,,,,,,
-Regigigas,149,move,7,Earth Power,32.8%,,,,,,,,
-Regigigas,149,move,8,Earthquake,20.2%,,,,,,,,
-Regigigas,149,move,9,Rest,19.3%,,,,,,,,
-Regigigas,149,move,10,Knock Off,16.0%,,,,,,,,
-Regigigas,149,held_item,1,Flame Orb,34.5%,,,,,,,,
-Regigigas,149,held_item,2,Chesto Berry,17.6%,,,,,,,,
-Regigigas,149,held_item,3,Expert Belt,13.4%,,,,,,,,
-Regigigas,149,held_item,4,Sitrus Berry,12.6%,,,,,,,,
-Regigigas,149,held_item,5,Leftovers,9.2%,,,,,,,,
-Regigigas,149,held_item,6,Metronome,2.5%,,,,,,,,
-Regigigas,149,held_item,7,Choice Band,1.7%,,,,,,,,
-Regigigas,149,held_item,8,Muscle Band,1.7%,,,,,,,,
-Regigigas,149,held_item,9,Chople Berry,0.8%,,,,,,,,
-Regigigas,149,held_item,10,Silk Scarf,0.8%,,,,,,,,
-Regigigas,149,teammate,1,Regieleki,,,,,,,,,
-Regigigas,149,teammate,2,Regidrago,,,,,,,,,
-Regigigas,149,teammate,3,Regirock,,,,,,,,,
-Regigigas,149,teammate,4,Regice,,,,,,,,,
-Regigigas,149,teammate,5,Registeel,,,,,,,,,
-Regigigas,149,teammate,6,Dondozo,,,,,,,,,
-Regigigas,149,teammate,7,Heatran,,,,,,,,,
-Regigigas,149,teammate,8,Golisopod,,,,,,,,,
-Regigigas,149,teammate,9,Primarina,,,,,,,,,
-Regigigas,149,teammate,10,Charizard,,,,,,,,,
-Regigigas,149,stat_alignment,1,Adamant,31.1%,Attack,Sp. Atk,,,,,,
-Regigigas,149,stat_alignment,2,Relaxed,21.0%,Defense,Speed,,,,,,
-Regigigas,149,stat_alignment,3,Modest,19.3%,Sp. Atk,Attack,,,,,,
-Regigigas,149,stat_alignment,4,Brave,13.4%,Attack,Speed,,,,,,
-Regigigas,149,stat_alignment,5,Jolly,7.6%,Speed,Sp. Atk,,,,,,
-Regigigas,149,stat_alignment,6,Careful,7.6%,Sp. Def,Sp. Atk,,,,,,
-Regigigas,149,stat_points,1,,34.5%,,,22,0,32,0,12,0
-Regigigas,149,stat_points,2,,13.4%,,,10,0,0,32,0,24
-Regigigas,149,stat_points,3,,12.6%,,,32,32,1,0,1,0
-Regigigas,149,stat_points,4,,10.1%,,,32,32,0,0,0,2
-Regigigas,149,stat_points,5,,7.6%,,,32,0,14,0,20,0
-Regigigas,149,stat_points,6,,5.9%,,,2,32,0,0,0,32
-Regigigas,149,stat_points,7,,5.9%,,,32,32,2,0,0,0
-Regigigas,149,stat_points,8,,5.0%,,,32,0,1,32,1,0
-Regigigas,149,stat_points,9,,3.4%,,,30,0,15,0,0,21
-Regigigas,149,stat_points,10,,0.8%,,,32,0,2,32,0,0
-Regigigas,149,ability,1,Slow Start,100.0%,,,,,,,,
+Regigigas,141,move,1,Icy Wind,48.3%,,,,,,,,
+Regigigas,141,move,2,Crush Grip,35.4%,,,,,,,,
+Regigigas,141,move,3,Fling,34.6%,,,,,,,,
+Regigigas,141,move,4,Thunder Wave,34.2%,,,,,,,,
+Regigigas,141,move,5,Facade,32.9%,,,,,,,,
+Regigigas,141,move,6,Substitute,32.5%,,,,,,,,
+Regigigas,141,move,7,Earth Power,25.8%,,,,,,,,
+Regigigas,141,move,8,Rest,20.8%,,,,,,,,
+Regigigas,141,move,9,Knock Off,20.0%,,,,,,,,
+Regigigas,141,move,10,Darkest Lariat,18.3%,,,,,,,,
+Regigigas,141,held_item,1,Flame Orb,33.3%,,,,,,,,
+Regigigas,141,held_item,2,Chesto Berry,19.6%,,,,,,,,
+Regigigas,141,held_item,3,Leftovers,15.0%,,,,,,,,
+Regigigas,141,held_item,4,Sitrus Berry,10.4%,,,,,,,,
+Regigigas,141,held_item,5,Expert Belt,6.7%,,,,,,,,
+Regigigas,141,held_item,6,Rocky Helmet,2.5%,,,,,,,,
+Regigigas,141,held_item,7,Assault Vest,2.5%,,,,,,,,
+Regigigas,141,held_item,8,Falinksite,1.7%,,,,,,,,
+Regigigas,141,held_item,9,Metronome,1.3%,,,,,,,,
+Regigigas,141,held_item,10,Choice Band,0.8%,,,,,,,,
+Regigigas,141,teammate,1,Regieleki,,,,,,,,,
+Regigigas,141,teammate,2,Regice,,,,,,,,,
+Regigigas,141,teammate,3,Regidrago,,,,,,,,,
+Regigigas,141,teammate,4,Regirock,,,,,,,,,
+Regigigas,141,teammate,5,Registeel,,,,,,,,,
+Regigigas,141,teammate,6,Primarina,,,,,,,,,
+Regigigas,141,teammate,7,Golisopod,,,,,,,,,
+Regigigas,141,teammate,8,Blaziken,,,,,,,,,
+Regigigas,141,teammate,9,Glimmora,,,,,,,,,
+Regigigas,141,teammate,10,Hatterene,,,,,,,,,
+Regigigas,141,stat_alignment,1,Adamant,32.1%,Attack,Sp. Atk,,,,,,
+Regigigas,141,stat_alignment,2,Relaxed,20.4%,Defense,Speed,,,,,,
+Regigigas,141,stat_alignment,3,Modest,16.3%,Sp. Atk,Attack,,,,,,
+Regigigas,141,stat_alignment,4,Brave,12.5%,Attack,Speed,,,,,,
+Regigigas,141,stat_alignment,5,Careful,12.5%,Sp. Def,Sp. Atk,,,,,,
+Regigigas,141,stat_alignment,6,Jolly,3.8%,Speed,Sp. Atk,,,,,,
+Regigigas,141,stat_alignment,7,Impish,2.5%,Defense,Sp. Atk,,,,,,
+Regigigas,141,stat_points,1,,32.5%,,,22,0,32,0,12,0
+Regigigas,141,stat_points,2,,12.5%,,,32,0,14,0,20,0
+Regigigas,141,stat_points,3,,11.7%,,,32,32,0,0,0,2
+Regigigas,141,stat_points,4,,6.7%,,,10,0,0,32,0,24
+Regigigas,141,stat_points,5,,6.7%,,,32,32,1,0,1,0
+Regigigas,141,stat_points,6,,5.4%,,,32,0,2,32,0,0
+Regigigas,141,stat_points,7,,3.8%,,,32,32,0,0,2,0
+Regigigas,141,stat_points,8,,2.9%,,,2,32,0,0,0,32
+Regigigas,141,stat_points,9,,2.9%,,,32,0,1,32,1,0
+Regigigas,141,stat_points,10,,2.9%,,,32,32,0,0,1,1
+Regigigas,141,ability,1,Slow Start,100.0%,,,,,,,,

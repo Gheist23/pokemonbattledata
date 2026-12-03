@@ -1,46 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowscarada,60,move,1,Flower Trick,100.0%,,,,,,,,
-Meowscarada,60,move,2,Triple Axel,67.1%,,,,,,,,
-Meowscarada,60,move,3,Knock Off,55.1%,,,,,,,,
-Meowscarada,60,move,4,U-turn,34.8%,,,,,,,,
-Meowscarada,60,move,5,Low Kick,34.8%,,,,,,,,
-Meowscarada,60,move,6,Sucker Punch,23.0%,,,,,,,,
-Meowscarada,60,move,7,Protect,21.9%,,,,,,,,
-Meowscarada,60,move,8,Throat Chop,17.3%,,,,,,,,
-Meowscarada,60,move,9,Play Rough,12.0%,,,,,,,,
-Meowscarada,60,move,10,Thunder Punch,10.8%,,,,,,,,
-Meowscarada,60,held_item,1,Choice Band,39.6%,,,,,,,,
-Meowscarada,60,held_item,2,Life Orb,28.6%,,,,,,,,
-Meowscarada,60,held_item,3,Choice Scarf,15.7%,,,,,,,,
-Meowscarada,60,held_item,4,Focus Sash,14.1%,,,,,,,,
-Meowscarada,60,held_item,5,Iron Ball,0.9%,,,,,,,,
-Meowscarada,60,held_item,6,Occa Berry,0.7%,,,,,,,,
-Meowscarada,60,held_item,7,Miracle Seed,0.5%,,,,,,,,
-Meowscarada,60,teammate,1,Indeedee-F,,,,,,,,,
-Meowscarada,60,teammate,2,Heatran,,,,,,,,,
-Meowscarada,60,teammate,3,Tatsugiri,,,,,,,,,
-Meowscarada,60,teammate,4,Sneasler,,,,,,,,,
-Meowscarada,60,teammate,5,Dondozo,,,,,,,,,
-Meowscarada,60,teammate,6,Raichu,,,,,,,,,
-Meowscarada,60,teammate,7,Whimsicott,,,,,,,,,
-Meowscarada,60,teammate,8,Regidrago,,,,,,,,,
-Meowscarada,60,teammate,9,Garchomp,,,,,,,,,
-Meowscarada,60,teammate,10,Farigiraf,,,,,,,,,
-Meowscarada,60,stat_alignment,1,Jolly,63.8%,Speed,Sp. Atk,,,,,,
-Meowscarada,60,stat_alignment,2,Adamant,33.4%,Attack,Sp. Atk,,,,,,
-Meowscarada,60,stat_alignment,3,Mild,0.9%,Sp. Atk,Defense,,,,,,
-Meowscarada,60,stat_alignment,4,Brave,0.9%,Attack,Speed,,,,,,
-Meowscarada,60,stat_alignment,5,Careful,0.7%,Sp. Def,Sp. Atk,,,,,,
-Meowscarada,60,stat_alignment,6,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Meowscarada,60,stat_points,1,,61.8%,,,2,32,0,0,0,32
-Meowscarada,60,stat_points,2,,9.0%,,,0,32,2,0,0,32
-Meowscarada,60,stat_points,3,,6.0%,,,4,32,1,0,0,29
-Meowscarada,60,stat_points,4,,5.1%,,,4,32,0,0,0,30
-Meowscarada,60,stat_points,5,,3.9%,,,0,31,4,0,0,31
-Meowscarada,60,stat_points,6,,3.0%,,,0,32,1,0,0,32
-Meowscarada,60,stat_points,7,,2.1%,,,0,32,0,0,2,32
-Meowscarada,60,stat_points,8,,1.8%,,,7,32,0,0,0,27
-Meowscarada,60,stat_points,9,,1.2%,,,4,31,0,0,0,31
-Meowscarada,60,stat_points,10,,0.9%,,,0,32,0,2,0,32
-Meowscarada,60,ability,1,Protean,83.2%,,,,,,,,
-Meowscarada,60,ability,2,Overgrow,16.8%,,,,,,,,
+Meowscarada,63,move,1,Flower Trick,99.5%,,,,,,,,
+Meowscarada,63,move,2,Triple Axel,70.5%,,,,,,,,
+Meowscarada,63,move,3,Knock Off,54.1%,,,,,,,,
+Meowscarada,63,move,4,Low Kick,38.9%,,,,,,,,
+Meowscarada,63,move,5,U-turn,31.9%,,,,,,,,
+Meowscarada,63,move,6,Sucker Punch,23.8%,,,,,,,,
+Meowscarada,63,move,7,Protect,21.6%,,,,,,,,
+Meowscarada,63,move,8,Throat Chop,14.3%,,,,,,,,
+Meowscarada,63,move,9,Play Rough,13.5%,,,,,,,,
+Meowscarada,63,move,10,Thunder Punch,8.3%,,,,,,,,
+Meowscarada,63,held_item,1,Choice Band,41.1%,,,,,,,,
+Meowscarada,63,held_item,2,Life Orb,29.2%,,,,,,,,
+Meowscarada,63,held_item,3,Choice Scarf,15.1%,,,,,,,,
+Meowscarada,63,held_item,4,Focus Sash,12.4%,,,,,,,,
+Meowscarada,63,held_item,5,Iron Ball,0.6%,,,,,,,,
+Meowscarada,63,held_item,6,Occa Berry,0.5%,,,,,,,,
+Meowscarada,63,held_item,7,Miracle Seed,0.5%,,,,,,,,
+Meowscarada,63,held_item,8,Choice Specs,0.5%,,,,,,,,
+Meowscarada,63,held_item,9,Expert Belt,0.2%,,,,,,,,
+Meowscarada,63,teammate,1,Sneasler,,,,,,,,,
+Meowscarada,63,teammate,2,Heatran,,,,,,,,,
+Meowscarada,63,teammate,3,Indeedee-F,,,,,,,,,
+Meowscarada,63,teammate,4,Whimsicott,,,,,,,,,
+Meowscarada,63,teammate,5,Regidrago,,,,,,,,,
+Meowscarada,63,teammate,6,Raichu,,,,,,,,,
+Meowscarada,63,teammate,7,Tatsugiri,,,,,,,,,
+Meowscarada,63,teammate,8,Dondozo,,,,,,,,,
+Meowscarada,63,teammate,9,Garchomp,,,,,,,,,
+Meowscarada,63,teammate,10,Regieleki,,,,,,,,,
+Meowscarada,63,stat_alignment,1,Jolly,65.4%,Speed,Sp. Atk,,,,,,
+Meowscarada,63,stat_alignment,2,Adamant,31.0%,Attack,Sp. Atk,,,,,,
+Meowscarada,63,stat_alignment,3,Brave,1.6%,Attack,Speed,,,,,,
+Meowscarada,63,stat_alignment,4,Mild,0.6%,Sp. Atk,Defense,,,,,,
+Meowscarada,63,stat_alignment,5,Timid,0.5%,Speed,Attack,,,,,,
+Meowscarada,63,stat_alignment,6,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Meowscarada,63,stat_alignment,7,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Meowscarada,63,stat_points,1,,63.8%,,,2,32,0,0,0,32
+Meowscarada,63,stat_points,2,,7.8%,,,0,32,2,0,0,32
+Meowscarada,63,stat_points,3,,4.1%,,,4,32,1,0,0,29
+Meowscarada,63,stat_points,4,,3.7%,,,4,32,0,0,0,30
+Meowscarada,63,stat_points,5,,3.2%,,,0,32,0,0,2,32
+Meowscarada,63,stat_points,6,,2.7%,,,0,31,4,0,0,31
+Meowscarada,63,stat_points,7,,2.5%,,,0,32,1,0,0,32
+Meowscarada,63,stat_points,8,,1.6%,,,1,32,0,0,0,32
+Meowscarada,63,stat_points,9,,1.6%,,,32,32,1,0,1,0
+Meowscarada,63,stat_points,10,,1.3%,,,0,32,1,0,1,32
+Meowscarada,63,ability,1,Protean,84.3%,,,,,,,,
+Meowscarada,63,ability,2,Overgrow,15.7%,,,,,,,,

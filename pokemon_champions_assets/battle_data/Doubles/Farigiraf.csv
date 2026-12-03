@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Farigiraf,15,move,1,Trick Room,97.0%,,,,,,,,
-Farigiraf,15,move,2,Helping Hand,67.7%,,,,,,,,
-Farigiraf,15,move,3,Psychic,64.1%,,,,,,,,
-Farigiraf,15,move,4,Protect,55.4%,,,,,,,,
-Farigiraf,15,move,5,Thunderbolt,26.2%,,,,,,,,
-Farigiraf,15,move,6,Hyper Voice,16.6%,,,,,,,,
-Farigiraf,15,move,7,Expanding Force,15.1%,,,,,,,,
-Farigiraf,15,move,8,Imprison,11.7%,,,,,,,,
-Farigiraf,15,move,9,Twin Beam,11.3%,,,,,,,,
-Farigiraf,15,move,10,Ally Switch,6.0%,,,,,,,,
-Farigiraf,15,held_item,1,Sitrus Berry,78.9%,,,,,,,,
-Farigiraf,15,held_item,2,Colbur Berry,6.9%,,,,,,,,
-Farigiraf,15,held_item,3,Focus Sash,4.7%,,,,,,,,
-Farigiraf,15,held_item,4,Grassy Seed,3.1%,,,,,,,,
-Farigiraf,15,held_item,5,Mental Herb,2.3%,,,,,,,,
-Farigiraf,15,held_item,6,Life Orb,1.8%,,,,,,,,
-Farigiraf,15,held_item,7,Leftovers,0.9%,,,,,,,,
+Farigiraf,15,move,2,Helping Hand,68.3%,,,,,,,,
+Farigiraf,15,move,3,Psychic,65.8%,,,,,,,,
+Farigiraf,15,move,4,Protect,56.1%,,,,,,,,
+Farigiraf,15,move,5,Thunderbolt,24.1%,,,,,,,,
+Farigiraf,15,move,6,Hyper Voice,17.4%,,,,,,,,
+Farigiraf,15,move,7,Expanding Force,14.6%,,,,,,,,
+Farigiraf,15,move,8,Imprison,13.3%,,,,,,,,
+Farigiraf,15,move,9,Twin Beam,10.4%,,,,,,,,
+Farigiraf,15,move,10,Ally Switch,6.1%,,,,,,,,
+Farigiraf,15,held_item,1,Sitrus Berry,78.7%,,,,,,,,
+Farigiraf,15,held_item,2,Colbur Berry,7.9%,,,,,,,,
+Farigiraf,15,held_item,3,Focus Sash,4.1%,,,,,,,,
+Farigiraf,15,held_item,4,Grassy Seed,2.6%,,,,,,,,
+Farigiraf,15,held_item,5,Mental Herb,2.1%,,,,,,,,
+Farigiraf,15,held_item,6,Life Orb,1.6%,,,,,,,,
+Farigiraf,15,held_item,7,Leftovers,0.8%,,,,,,,,
 Farigiraf,15,held_item,8,Psychic Seed,0.7%,,,,,,,,
-Farigiraf,15,held_item,9,Rocky Helmet,0.1%,,,,,,,,
-Farigiraf,15,held_item,10,Silk Scarf,0.1%,,,,,,,,
+Farigiraf,15,held_item,9,Rocky Helmet,0.3%,,,,,,,,
+Farigiraf,15,held_item,10,Electric Seed,0.2%,,,,,,,,
 Farigiraf,15,teammate,1,Rillaboom,,,,,,,,,
 Farigiraf,15,teammate,2,Heatran,,,,,,,,,
 Farigiraf,15,teammate,3,Regidrago,,,,,,,,,
@@ -28,26 +28,27 @@ Farigiraf,15,teammate,6,Raichu,,,,,,,,,
 Farigiraf,15,teammate,7,Incineroar,,,,,,,,,
 Farigiraf,15,teammate,8,Sneasler,,,,,,,,,
 Farigiraf,15,teammate,9,Sylveon,,,,,,,,,
-Farigiraf,15,teammate,10,Charizard,,,,,,,,,
-Farigiraf,15,stat_alignment,1,Bold,36.0%,Defense,Attack,,,,,,
-Farigiraf,15,stat_alignment,2,Calm,17.7%,Sp. Def,Attack,,,,,,
-Farigiraf,15,stat_alignment,3,Relaxed,15.8%,Defense,Speed,,,,,,
-Farigiraf,15,stat_alignment,4,Sassy,12.0%,Sp. Def,Speed,,,,,,
-Farigiraf,15,stat_alignment,5,Quiet,10.6%,Sp. Atk,Speed,,,,,,
-Farigiraf,15,stat_alignment,6,Modest,7.7%,Sp. Atk,Attack,,,,,,
-Farigiraf,15,stat_alignment,7,Timid,0.2%,Speed,Attack,,,,,,
-Farigiraf,15,stat_alignment,8,Mild,0.0%,Sp. Atk,Defense,,,,,,
-Farigiraf,15,stat_alignment,9,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
+Farigiraf,15,teammate,10,Kingambit,,,,,,,,,
+Farigiraf,15,stat_alignment,1,Bold,34.3%,Defense,Attack,,,,,,
+Farigiraf,15,stat_alignment,2,Calm,18.0%,Sp. Def,Attack,,,,,,
+Farigiraf,15,stat_alignment,3,Relaxed,16.2%,Defense,Speed,,,,,,
+Farigiraf,15,stat_alignment,4,Sassy,11.7%,Sp. Def,Speed,,,,,,
+Farigiraf,15,stat_alignment,5,Quiet,10.1%,Sp. Atk,Speed,,,,,,
+Farigiraf,15,stat_alignment,6,Modest,9.1%,Sp. Atk,Attack,,,,,,
+Farigiraf,15,stat_alignment,7,Timid,0.3%,Speed,Attack,,,,,,
+Farigiraf,15,stat_alignment,8,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
+Farigiraf,15,stat_alignment,9,Impish,0.1%,Defense,Sp. Atk,,,,,,
+Farigiraf,15,stat_alignment,10,Mild,0.0%,Sp. Atk,Defense,,,,,,
 Farigiraf,15,stat_points,1,,5.5%,,,31,0,15,0,20,0
-Farigiraf,15,stat_points,2,,5.3%,,,27,0,20,0,19,0
-Farigiraf,15,stat_points,3,,5.2%,,,32,0,20,0,14,0
-Farigiraf,15,stat_points,4,,3.7%,,,29,0,20,0,17,0
-Farigiraf,15,stat_points,5,,3.6%,,,32,0,14,0,20,0
-Farigiraf,15,stat_points,6,,3.4%,,,29,0,21,0,16,0
-Farigiraf,15,stat_points,7,,2.7%,,,29,0,14,0,23,0
-Farigiraf,15,stat_points,8,,2.3%,,,29,0,16,0,21,0
-Farigiraf,15,stat_points,9,,2.1%,,,29,0,17,0,20,0
-Farigiraf,15,stat_points,10,,1.9%,,,0,0,15,32,19,0
-Farigiraf,15,ability,1,Armor Tail,99.6%,,,,,,,,
-Farigiraf,15,ability,2,Cud Chew,0.3%,,,,,,,,
-Farigiraf,15,ability,3,Sap Sipper,0.1%,,,,,,,,
+Farigiraf,15,stat_points,2,,5.4%,,,27,0,20,0,19,0
+Farigiraf,15,stat_points,3,,4.9%,,,32,0,20,0,14,0
+Farigiraf,15,stat_points,4,,4.1%,,,29,0,14,0,23,0
+Farigiraf,15,stat_points,5,,3.8%,,,32,0,14,0,20,0
+Farigiraf,15,stat_points,6,,3.4%,,,29,0,20,0,17,0
+Farigiraf,15,stat_points,7,,2.5%,,,29,0,21,0,16,0
+Farigiraf,15,stat_points,8,,2.2%,,,32,0,32,0,2,0
+Farigiraf,15,stat_points,9,,2.2%,,,29,0,16,0,21,0
+Farigiraf,15,stat_points,10,,1.9%,,,31,0,20,0,15,0
+Farigiraf,15,ability,1,Armor Tail,99.3%,,,,,,,,
+Farigiraf,15,ability,2,Sap Sipper,0.4%,,,,,,,,
+Farigiraf,15,ability,3,Cud Chew,0.3%,,,,,,,,

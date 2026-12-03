@@ -1,37 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Umbreon,160,move,1,Snarl,100.0%,,,,,,,,
-Umbreon,160,move,2,Foul Play,96.8%,,,,,,,,
-Umbreon,160,move,3,Moonlight,48.4%,,,,,,,,
-Umbreon,160,move,4,Yawn,48.4%,,,,,,,,
-Umbreon,160,move,5,Toxic,35.5%,,,,,,,,
-Umbreon,160,move,6,Detect,29.0%,,,,,,,,
-Umbreon,160,move,7,Taunt,16.1%,,,,,,,,
-Umbreon,160,move,8,Baby-Doll Eyes,16.1%,,,,,,,,
-Umbreon,160,move,9,Scary Face,3.2%,,,,,,,,
-Umbreon,160,move,10,Helping Hand,3.2%,,,,,,,,
-Umbreon,160,held_item,1,Leftovers,51.6%,,,,,,,,
-Umbreon,160,held_item,2,Sitrus Berry,41.9%,,,,,,,,
-Umbreon,160,held_item,3,Mirror Herb,3.2%,,,,,,,,
-Umbreon,160,held_item,4,Roseli Berry,3.2%,,,,,,,,
+Umbreon,160,move,1,Foul Play,97.8%,,,,,,,,
+Umbreon,160,move,2,Snarl,93.3%,,,,,,,,
+Umbreon,160,move,3,Moonlight,55.6%,,,,,,,,
+Umbreon,160,move,4,Yawn,46.7%,,,,,,,,
+Umbreon,160,move,5,Toxic,33.3%,,,,,,,,
+Umbreon,160,move,6,Detect,26.7%,,,,,,,,
+Umbreon,160,move,7,Taunt,13.3%,,,,,,,,
+Umbreon,160,move,8,Skill Swap,13.3%,,,,,,,,
+Umbreon,160,move,9,Baby-Doll Eyes,11.1%,,,,,,,,
+Umbreon,160,move,10,Scary Face,2.2%,,,,,,,,
+Umbreon,160,held_item,1,Leftovers,37.8%,,,,,,,,
+Umbreon,160,held_item,2,Sitrus Berry,31.1%,,,,,,,,
+Umbreon,160,held_item,3,Mirror Herb,24.4%,,,,,,,,
+Umbreon,160,held_item,4,Chople Berry,4.4%,,,,,,,,
+Umbreon,160,held_item,5,Roseli Berry,2.2%,,,,,,,,
 Umbreon,160,teammate,1,Whimsicott,,,,,,,,,
-Umbreon,160,teammate,2,Sylveon,,,,,,,,,
-Umbreon,160,teammate,3,Incineroar,,,,,,,,,
+Umbreon,160,teammate,2,Incineroar,,,,,,,,,
+Umbreon,160,teammate,3,Sylveon,,,,,,,,,
 Umbreon,160,teammate,4,Garchomp,,,,,,,,,
-Umbreon,160,teammate,5,Azumarill,,,,,,,,,
-Umbreon,160,teammate,6,Dragonite,,,,,,,,,
-Umbreon,160,teammate,7,Delphox,,,,,,,,,
-Umbreon,160,teammate,8,Charizard,,,,,,,,,
-Umbreon,160,teammate,9,Gholdengo,,,,,,,,,
-Umbreon,160,teammate,10,Venusaur,,,,,,,,,
-Umbreon,160,stat_alignment,1,Bold,64.5%,Defense,Attack,,,,,,
-Umbreon,160,stat_alignment,2,Calm,16.1%,Sp. Def,Attack,,,,,,
-Umbreon,160,stat_alignment,3,Sassy,16.1%,Sp. Def,Speed,,,,,,
-Umbreon,160,stat_alignment,4,Relaxed,3.2%,Defense,Speed,,,,,,
-Umbreon,160,stat_points,1,,32.3%,,,31,0,21,0,14,0
-Umbreon,160,stat_points,2,,25.8%,,,32,0,32,0,2,0
-Umbreon,160,stat_points,3,,16.1%,,,32,0,18,4,12,0
-Umbreon,160,stat_points,4,,9.7%,,,32,0,9,1,24,0
-Umbreon,160,stat_points,5,,6.5%,,,22,0,14,0,30,0
-Umbreon,160,stat_points,6,,6.5%,,,32,0,20,0,14,0
-Umbreon,160,stat_points,7,,3.2%,,,31,0,30,0,2,3
-Umbreon,160,ability,1,Inner Focus,100.0%,,,,,,,,
+Umbreon,160,teammate,5,Rillaboom,,,,,,,,,
+Umbreon,160,teammate,6,Charizard,,,,,,,,,
+Umbreon,160,teammate,7,Sneasler,,,,,,,,,
+Umbreon,160,teammate,8,Dragonite,,,,,,,,,
+Umbreon,160,teammate,9,Azumarill,,,,,,,,,
+Umbreon,160,teammate,10,Delphox,,,,,,,,,
+Umbreon,160,stat_alignment,1,Bold,62.2%,Defense,Attack,,,,,,
+Umbreon,160,stat_alignment,2,Calm,22.2%,Sp. Def,Attack,,,,,,
+Umbreon,160,stat_alignment,3,Sassy,11.1%,Sp. Def,Speed,,,,,,
+Umbreon,160,stat_alignment,4,Relaxed,2.2%,Defense,Speed,,,,,,
+Umbreon,160,stat_alignment,5,Impish,2.2%,Defense,Sp. Atk,,,,,,
+Umbreon,160,stat_points,1,,28.9%,,,32,0,32,0,2,0
+Umbreon,160,stat_points,2,,22.2%,,,31,0,21,0,14,0
+Umbreon,160,stat_points,3,,11.1%,,,32,0,18,4,12,0
+Umbreon,160,stat_points,4,,6.7%,,,32,0,9,1,24,0
+Umbreon,160,stat_points,5,,6.7%,,,32,0,24,0,10,0
+Umbreon,160,stat_points,6,,6.7%,,,32,0,32,2,0,0
+Umbreon,160,stat_points,7,,4.4%,,,22,0,14,0,30,0
+Umbreon,160,stat_points,8,,4.4%,,,31,0,20,0,15,0
+Umbreon,160,stat_points,9,,4.4%,,,32,0,20,0,14,0
+Umbreon,160,stat_points,10,,2.2%,,,30,0,16,0,20,0
+Umbreon,160,ability,1,Inner Focus,88.9%,,,,,,,,
+Umbreon,160,ability,2,Synchronize,11.1%,,,,,,,,

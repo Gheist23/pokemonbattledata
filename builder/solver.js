@@ -43,6 +43,7 @@ import {
   statusField, STATUS_SLOTS, stageField, SCREEN_KINDS, screenTurns, setScreenTurns, hpPercent,
 } from "./tournament-test.js";
 import { compact } from "./engine.js";
+import { POISON_HEAL_SHARE, poisonFeeds } from "./status-profit.js";
 
 const { FAKE_OUT, TAILWIND, TRICK_ROOM, REDIRECT, ATTACK, PROTECT, HELPING_HAND,
   WIDE_GUARD, QUICK_GUARD, SLEEP, TAUNT, ENCORE, LOWER, BURN, EFFECT } = ACTION_KINDS;
@@ -336,9 +337,31 @@ export const STATUS_EFFECTS = Object.freeze({
   freeze: { turn: "freeze", mon: "Frozen", slot: "frz" },
 });
 
-/** The immunity that refuses each condition, by slot. Asked before a board pins one. */
+/**
+ * "This engine will not put this condition on this Pokemon", by slot -- which is NOT the same
+ * as the game's immunity, and under V578 is no longer what a described board is asked. Kept
+ * because `statusProfitRule: 0` replays the world before that release.
+ */
 const STATUS_PROOF = Object.freeze({
   brn: "burnProof", psn: "poisonProof", tox: "poisonProof",
+  par: "paraProof", slp: "sleepProof", frz: "freezeProof",
+});
+
+/**
+ * THE GAME'S OWN IMMUNITY, by slot (V578), which is what a BOARD is asked.
+ *
+ * The two differ for exactly two Abilities: `burnProof` also holds Guts and `poisonProof` also
+ * holds Poison Heal, because a burn and a poison are gifts to those and every caller that
+ * CHOOSES a move should decline them. A described board chooses nothing -- and `unitFor` has
+ * already told the calculator (`mon.status`), so refusing the slot here could only drop the
+ * condition's COST. A Guts Conkeldurr a board called burned took +45.2% damage and paid
+ * nothing. `builder/status-profit.js` carries the measurement.
+ *
+ * The other four slots point at the same flags, because no Ability profits from paralysis,
+ * sleep or a freeze: for them the two questions have the same answer and always did.
+ */
+const STATUS_IMMUNE = Object.freeze({
+  brn: "burnImmune", psn: "poisonImmune", tox: "poisonImmune",
   par: "paraProof", slp: "sleepProof", frz: "freezeProof",
 });
 
@@ -549,7 +572,8 @@ export class Solver {
         // alone (`TournamentTest.deal`, `.speed`), and it is also the honest record of what a
         // cure cannot give back.
         const entry = STATUS_EFFECTS[String(row.status || "")] || STATUS_EFFECTS[""];
-        const proof = STATUS_PROOF[entry.slot];
+        // THE GAME'S IMMUNITY AND NOT THE ENGINE'S RELUCTANCE (V578). See `STATUS_IMMUNE`.
+        const proof = (this.t.statusProfitOn ? STATUS_IMMUNE : STATUS_PROOF)[entry.slot];
         // A Fire type a board says is burned is not burned, and the same for the other five. The
         // immunity was already asked for the burn and nowhere else.
         const slot = entry.slot && !(proof && m.k[proof]) ? entry.slot : "";
@@ -1675,6 +1699,27 @@ export class Solver {
         if (m.orbFresh) {
           m.orbFresh = false;
           continue;
+        }
+        // POISON HEAL IS FED BY IT (V578): an eighth GAINED instead of the chip, flat whatever
+        // the counter says. This is the payer for a board's poison and for V577's orb -- both
+        // set the boolean -- so it is the one that decides whether a Toxic Orb Breloom is a set
+        // or a slow suicide. `TournamentTest.endOfTurn` does the same for a poison landed
+        // mid-run, which is the half of the residual it owns.
+        if (m.psn || m.tox) {
+          if (poisonFeeds(m.u?.mon?.ability, this.t.statusProfitOn)) {
+            if (m.tox) m.toxTurns = Math.min(15, (m.toxTurns || 1) + 1);
+            m.hp = Math.min(1, m.hp + POISON_HEAL_SHARE);
+            // THE REASON GOES STRAIGHT ONTO `paid`, not through `chargeWhy`.
+            // `TournamentTest.endOfTurn` runs BEFORE this and ends by handing the turn's record
+            // over (`m.paid = m.why; m.why = null`), so a `chargeWhy` here would be read against
+            // the NEXT turn -- measured: the mend showed up a turn late, and the turn it really
+            // happened on fell through to the bare "was worn down" over a health bar going UP.
+            // Negative is this channel's sign for a gain.
+            if (this.t.explainResiduals) {
+              (m.paid || (m.paid = [])).push({ cause: "poisonheal", amount: -POISON_HEAL_SHARE });
+            }
+            continue;
+          }
         }
         let cost = 0;
         if (m.psn) cost = 1 / 8;

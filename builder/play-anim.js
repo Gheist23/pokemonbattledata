@@ -79,6 +79,9 @@ const RESIDUAL_SAID = {
   Snow: "was pelted by the hail",
   grassy: "was healed by the Grassy Terrain",
   leftovers: "restored a little health",
+  // V578. Without this a Poison Heal holder's MEND fell through to the bare "was worn
+  // down" -- the very line this table exists to stop, and over a health bar going UP.
+  poisonheal: "restored health with Poison Heal",
   // CARRIED, NOT ON THE FIELD. These four are the ones no board shows, and the reason the log
   // used to go quiet: the item or the Ability is on a Pokemon, and the field it fires over can
   // be completely empty.

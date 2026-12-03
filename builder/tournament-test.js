@@ -94,6 +94,10 @@ import { mostSimilarTeam } from "./known-teams.js";
 import { resultRecoilShare } from "./self-cost.js";
 import { classifyArchetype, tailwindBeneficiaries } from "./team-checks.js";
 import { ORB_IMMUNITY, ROLLOUT_ITEM_STATUS, rolloutItemKey } from "./rollout-status-items.js";
+import {
+  BURN_FED, BURN_IMMUNE, POISON_FED, POISON_HEAL_SHARE, POISON_IMMUNE, STATUS_PROFIT,
+  poisonFeeds, proofSet, statusProfitOption,
+} from "./status-profit.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
  *
@@ -1537,10 +1541,21 @@ const CURE_BERRIES = {
 const SLEEP_MOVES = { spore: 2, sleeppowder: 1, hypnosis: 1, sing: 1, lovelykiss: 1, grasswhistle: 1 };
 const POWDER_MOVES = new Set(["spore", "sleeppowder"]);
 const SLEEP_PROOF = new Set(["insomnia", "vitalspirit", "sweetveil", "comatose", "purifyingsalt"]);
-const BURN_PROOF = new Set(["waterveil", "waterbubble", "thermalexchange", "comatose", "purifyingsalt", "guts"]);
-/** Beyond the registry's own `status_immunity`: Poison Heal is fed by poison rather than hurt by
- *  it, and Comatose is permanently asleep so nothing else can land. */
-const POISON_PROOF = new Set(["poisonheal", "comatose"]);
+/**
+ * "THIS ENGINE WILL NOT BURN THIS POKEMON" -- which is not the same as "it cannot be burned",
+ * and V578 is the release that stopped spelling them the same way. The union of the game's
+ * immunity (`BURN_IMMUNE`) and the Abilities a burn is a GIFT to (`BURN_FED`: Guts), so this
+ * set holds exactly what it always held and every caller that CHOOSES a move is unchanged.
+ * `status-profit.js` carries the measurement and the reasoning; `k.burnImmune` beside this is
+ * the narrower question, asked only where a condition comes from outside a run.
+ */
+const BURN_PROOF = proofSet(BURN_IMMUNE, BURN_FED);
+/**
+ * The same, for poison. `POISON_IMMUNE` is Comatose -- permanently asleep, so nothing else can
+ * land -- and `POISON_FED` is Poison Heal, which is fed by poison rather than hurt by it. The
+ * Steel and Poison types and the registry's own `status_immunity` are added at the kit.
+ */
+const POISON_PROOF = proofSet(POISON_IMMUNE, POISON_FED);
 const PARA_PROOF = new Set(["comatose"]);
 /** Magma Armor says so outright; Comatose is already asleep so nothing else lands. */
 const FREEZE_PROOF = new Set(["magmaarmor", "comatose"]);
@@ -1867,7 +1882,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1897,6 +1912,12 @@ export class TournamentTest {
     this.selfStatRule = tournamentSelfStatOption(selfStatRule);
     this.lastResortRule = tournamentLastResortOption(lastResortRule);
     this.statusItemsRule = tournamentStatusItemsOption(statusItemsRule);
+    // V578, and NOT a `TOURNAMENT_*` rule: it defaults ON because it cannot reach a published
+    // number. `Solver.buildState` is the Solver page and /play/ only, and Poison Heal's healing
+    // is only reachable by a poisoned Poison Heal holder -- which needs `poisonProof` false
+    // (unchanged here) or V577's orb (0 in the Tournament Test). The option exists so a suite
+    // can make the rule inert and show the world before it.
+    this.statusProfitRule = statusProfitOption(statusProfitRule);
     this.commanderRule = tournamentCommanderOption(commanderRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
@@ -1935,6 +1956,7 @@ export class TournamentTest {
     // Last Resort needs no registry: the rule is the move's own text, and the key is enough.
     this.lastResortOn = this.lastResortRule >= 1;
     this.statusItemsOn = this.statusItemsRule >= 1;
+    this.statusProfitOn = this.statusProfitRule >= 1;
     // Nor does Commander (TOURNAMENT_COMMANDER): the Ability's name and Dondozo's are the rule.
     this.commanderOn = this.commanderRule >= 1;
     /**
@@ -2751,6 +2773,13 @@ export class TournamentTest {
       sleepProof: SLEEP_PROOF.has(ability),
       powderProof: types.includes("Grass") || ability === "overcoat" || item === "safetygoggles",
       burnProof: types.includes("Fire") || BURN_PROOF.has(ability),
+      // THE GAME'S IMMUNITY, which `burnProof` above is not (V578): it also holds the Abilities
+      // a burn is a gift to, because every caller that CHOOSES a move should decline those.
+      // This one is asked by `Solver.buildState` alone -- the one place a condition arrives
+      // from outside a run, where `unitFor` has ALREADY told the calculator and refusing the
+      // slot can only drop the condition's cost. A Guts Conkeldurr a board called burned took
+      // +45.2% damage and paid nothing until this existed.
+      burnImmune: types.includes("Fire") || BURN_IMMUNE.has(ability),
       // Its own max HP in whole points. `hp` on the board is a SHARE of it, and the engine prices
       // a retaliation move from whole points, so the two have to be converted somewhere.
       maxHp: Math.max(1, Number(stats.hp) || 1),
@@ -2762,6 +2791,10 @@ export class TournamentTest {
       // the two codebases cannot drift.
       poisonProof: types.includes("Steel") || types.includes("Poison")
         || this.abilityImmunity(ability, "poison") || POISON_PROOF.has(ability),
+      // The same split for poison (V578). Poison Heal is in `poisonProof` and not here, which
+      // is what lets a board -- and V577's Toxic Orb -- poison a Breloom at last.
+      poisonImmune: types.includes("Steel") || types.includes("Poison")
+        || this.abilityImmunity(ability, "poison") || POISON_IMMUNE.has(ability),
       paraProof: types.includes("Electric") || this.abilityImmunity(ability, "paralysis") || PARA_PROOF.has(ability),
       // Its OWN immunity, not sleep's: an Ice type cannot be frozen, and Insomnia -- which keeps a
       // Pokemon awake -- does nothing about ice.
@@ -6861,11 +6894,22 @@ export class TournamentTest {
           // turn off a burned Pokemon and a quarter off a poisoned one.
           const own = (slot) => (this.baked(m, slot) ? 0 : Number(st[slot]) || 0);
           m.toxTurns = own("tox") > 0 ? (m.toxTurns || 0) + 1 : m.toxTurns;
-          const chip = (1 / 8) * own("psn")
-            + (1 / 16) * own("tox") * Math.min(15, m.toxTurns)
-            + (1 / 16) * own("brn");
-          this.chargeWhy(m, "psn", (1 / 8) * own("psn"));
-          this.chargeWhy(m, "tox", (1 / 16) * own("tox") * Math.min(15, m.toxTurns));
+          // POISON HEAL IS FED BY IT (V578), so the two poison terms become a GAIN of an eighth
+          // -- flat, whatever the bad-poison counter says, which is the game's rule and the same
+          // number the Companion's `_end_turn` pays (`+12.5`). Scaled by the share because a
+          // condition here is a probability, exactly as `applyStatus` spends a cure berry in
+          // proportion. Without this the Ability was modelled NOWHERE on the site, so V577's
+          // Toxic Orb took 43.75% of a Breloom's bar by turn four and handed it nothing.
+          const fedByPoison = poisonFeeds(m.u?.mon?.ability, this.statusProfitOn);
+          const psnChip = fedByPoison ? 0 : (1 / 8) * own("psn");
+          const toxChip = fedByPoison ? 0 : (1 / 16) * own("tox") * Math.min(15, m.toxTurns);
+          const healed = fedByPoison ? POISON_HEAL_SHARE * (own("psn") + own("tox")) : 0;
+          const chip = psnChip + toxChip + (1 / 16) * own("brn") - healed;
+          this.chargeWhy(m, "psn", psnChip);
+          this.chargeWhy(m, "tox", toxChip);
+          // Negative, which is this channel's own sign for a gain ("positive took health,
+          // negative gave it back" -- `play-game.js`'s `whyOf`).
+          this.chargeWhy(m, "poisonheal", -healed);
           this.chargeWhy(m, "burn", (1 / 16) * own("brn"));
           const owed = (m.resid || 0) + chip;
           m.resid = 0;

@@ -1,24 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ditto,154,move,1,Transform,100.0%,,,,,,,,
-Ditto,154,held_item,1,Sitrus Berry,46.2%,,,,,,,,
-Ditto,154,held_item,2,Choice Scarf,40.4%,,,,,,,,
-Ditto,154,held_item,3,Quick Claw,13.5%,,,,,,,,
-Ditto,154,teammate,1,Dondozo,,,,,,,,,
-Ditto,154,teammate,2,Tatsugiri,,,,,,,,,
-Ditto,154,teammate,3,Rillaboom,,,,,,,,,
-Ditto,154,teammate,4,Camerupt,,,,,,,,,
-Ditto,154,teammate,5,Farigiraf,,,,,,,,,
-Ditto,154,teammate,6,Salamence,,,,,,,,,
-Ditto,154,teammate,7,Whimsicott,,,,,,,,,
-Ditto,154,teammate,8,Regidrago,,,,,,,,,
-Ditto,154,teammate,9,Incineroar,,,,,,,,,
-Ditto,154,teammate,10,Sinistcha,,,,,,,,,
-Ditto,154,stat_alignment,1,Jolly,51.9%,Speed,Sp. Atk,,,,,,
-Ditto,154,stat_alignment,2,Serious,32.7%,,,,,,,,
-Ditto,154,stat_alignment,3,Lonely,13.5%,Attack,Defense,,,,,,
-Ditto,154,stat_alignment,4,Mild,1.9%,Sp. Atk,Defense,,,,,,
-Ditto,154,stat_points,1,,59.6%,,,32,0,0,0,2,32
-Ditto,154,stat_points,2,,30.8%,,,32,1,0,1,0,32
-Ditto,154,stat_points,3,,7.7%,,,32,2,0,0,0,32
-Ditto,154,stat_points,4,,1.9%,,,32,7,0,7,0,20
-Ditto,154,ability,1,Imposter,100.0%,,,,,,,,
+Ditto,156,move,1,Transform,100.0%,,,,,,,,
+Ditto,156,held_item,1,Choice Scarf,39.8%,,,,,,,,
+Ditto,156,held_item,2,Sitrus Berry,28.9%,,,,,,,,
+Ditto,156,held_item,3,Wide Lens,10.8%,,,,,,,,
+Ditto,156,held_item,4,Life Orb,9.6%,,,,,,,,
+Ditto,156,held_item,5,Quick Claw,8.4%,,,,,,,,
+Ditto,156,held_item,6,Bright Powder,1.2%,,,,,,,,
+Ditto,156,held_item,7,Leftovers,1.2%,,,,,,,,
+Ditto,156,teammate,1,Rillaboom,,,,,,,,,
+Ditto,156,teammate,2,Whimsicott,,,,,,,,,
+Ditto,156,teammate,3,Dondozo,,,,,,,,,
+Ditto,156,teammate,4,Tatsugiri,,,,,,,,,
+Ditto,156,teammate,5,Regidrago,,,,,,,,,
+Ditto,156,teammate,6,Farigiraf,,,,,,,,,
+Ditto,156,teammate,7,Camerupt,,,,,,,,,
+Ditto,156,teammate,8,Salamence,,,,,,,,,
+Ditto,156,teammate,9,Incineroar,,,,,,,,,
+Ditto,156,teammate,10,Raichu,,,,,,,,,
+Ditto,156,stat_alignment,1,Jolly,49.4%,Speed,Sp. Atk,,,,,,
+Ditto,156,stat_alignment,2,Serious,20.5%,,,,,,,,
+Ditto,156,stat_alignment,3,Lonely,10.8%,Attack,Defense,,,,,,
+Ditto,156,stat_alignment,4,Naive,9.6%,Speed,Sp. Def,,,,,,
+Ditto,156,stat_alignment,5,Modest,4.8%,Sp. Atk,Attack,,,,,,
+Ditto,156,stat_alignment,6,Timid,1.2%,Speed,Attack,,,,,,
+Ditto,156,stat_alignment,7,Mild,1.2%,Sp. Atk,Defense,,,,,,
+Ditto,156,stat_alignment,8,Calm,1.2%,Sp. Def,Attack,,,,,,
+Ditto,156,stat_alignment,9,Gentle,1.2%,Sp. Def,Defense,,,,,,
+Ditto,156,stat_points,1,,51.8%,,,32,0,0,0,2,32
+Ditto,156,stat_points,2,,19.3%,,,32,1,0,1,0,32
+Ditto,156,stat_points,3,,9.6%,,,32,0,2,0,0,32
+Ditto,156,stat_points,4,,9.6%,,,32,2,0,0,0,32
+Ditto,156,stat_points,5,,4.8%,,,2,32,0,32,0,0
+Ditto,156,stat_points,6,,1.2%,,,32,0,0,0,0,0
+Ditto,156,stat_points,7,,1.2%,,,32,0,0,0,32,2
+Ditto,156,stat_points,8,,1.2%,,,32,0,32,0,2,0
+Ditto,156,stat_points,9,,1.2%,,,32,7,0,7,0,20
+Ditto,156,ability,1,Imposter,100.0%,,,,,,,,

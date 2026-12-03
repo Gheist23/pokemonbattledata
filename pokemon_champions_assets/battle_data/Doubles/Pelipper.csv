@@ -1,49 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pelipper,36,move,1,Hurricane,99.3%,,,,,,,,
-Pelipper,36,move,2,Weather Ball,80.6%,,,,,,,,
-Pelipper,36,move,3,Tailwind,68.9%,,,,,,,,
-Pelipper,36,move,4,Wide Guard,64.6%,,,,,,,,
-Pelipper,36,move,5,Protect,20.1%,,,,,,,,
-Pelipper,36,move,6,Muddy Water,18.7%,,,,,,,,
-Pelipper,36,move,7,Helping Hand,14.3%,,,,,,,,
-Pelipper,36,move,8,Icy Wind,8.3%,,,,,,,,
-Pelipper,36,move,9,Ice Beam,8.0%,,,,,,,,
-Pelipper,36,move,10,Rain Dance,6.9%,,,,,,,,
-Pelipper,36,held_item,1,Focus Sash,27.3%,,,,,,,,
-Pelipper,36,held_item,2,Sitrus Berry,25.9%,,,,,,,,
-Pelipper,36,held_item,3,Damp Rock,20.1%,,,,,,,,
-Pelipper,36,held_item,4,Choice Scarf,14.6%,,,,,,,,
-Pelipper,36,held_item,5,Life Orb,7.5%,,,,,,,,
-Pelipper,36,held_item,6,Rocky Helmet,1.5%,,,,,,,,
-Pelipper,36,held_item,7,Wacan Berry,1.2%,,,,,,,,
-Pelipper,36,held_item,8,Mystic Water,0.8%,,,,,,,,
-Pelipper,36,held_item,9,Expert Belt,0.4%,,,,,,,,
-Pelipper,36,held_item,10,Choice Specs,0.2%,,,,,,,,
-Pelipper,36,teammate,1,Archaludon,,,,,,,,,
-Pelipper,36,teammate,2,Golisopod,,,,,,,,,
-Pelipper,36,teammate,3,Raichu,,,,,,,,,
-Pelipper,36,teammate,4,Rillaboom,,,,,,,,,
-Pelipper,36,teammate,5,Swampert,,,,,,,,,
-Pelipper,36,teammate,6,Regieleki,,,,,,,,,
-Pelipper,36,teammate,7,Grimmsnarl,,,,,,,,,
-Pelipper,36,teammate,8,Sneasler,,,,,,,,,
-Pelipper,36,teammate,9,Basculegion-F,,,,,,,,,
-Pelipper,36,teammate,10,Tatsugiri,,,,,,,,,
-Pelipper,36,stat_alignment,1,Modest,39.7%,Sp. Atk,Attack,,,,,,
-Pelipper,36,stat_alignment,2,Timid,31.2%,Speed,Attack,,,,,,
-Pelipper,36,stat_alignment,3,Bold,19.5%,Defense,Attack,,,,,,
-Pelipper,36,stat_alignment,4,Calm,6.3%,Sp. Def,Attack,,,,,,
-Pelipper,36,stat_alignment,5,Quiet,2.5%,Sp. Atk,Speed,,,,,,
-Pelipper,36,stat_alignment,6,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Pelipper,36,stat_alignment,7,Jolly,0.2%,Speed,Sp. Atk,,,,,,
-Pelipper,36,stat_points,1,,26.6%,,,2,0,0,32,0,32
-Pelipper,36,stat_points,2,,3.7%,,,32,0,10,17,7,0
-Pelipper,36,stat_points,3,,3.2%,,,32,0,1,5,17,11
-Pelipper,36,stat_points,4,,2.6%,,,32,0,0,32,0,2
-Pelipper,36,stat_points,5,,2.5%,,,1,0,0,32,0,32
-Pelipper,36,stat_points,6,,2.5%,,,32,0,0,10,14,10
-Pelipper,36,stat_points,7,,2.1%,,,0,0,0,32,2,32
-Pelipper,36,stat_points,8,,1.9%,,,0,0,0,31,3,32
-Pelipper,36,stat_points,9,,1.9%,,,0,0,2,32,0,32
-Pelipper,36,stat_points,10,,1.9%,,,32,0,0,5,19,10
-Pelipper,36,ability,1,Drizzle,100.0%,,,,,,,,
+Pelipper,32,move,1,Hurricane,98.9%,,,,,,,,
+Pelipper,32,move,2,Weather Ball,83.2%,,,,,,,,
+Pelipper,32,move,3,Tailwind,69.4%,,,,,,,,
+Pelipper,32,move,4,Wide Guard,64.7%,,,,,,,,
+Pelipper,32,move,5,Protect,22.7%,,,,,,,,
+Pelipper,32,move,6,Muddy Water,17.2%,,,,,,,,
+Pelipper,32,move,7,Helping Hand,14.3%,,,,,,,,
+Pelipper,32,move,8,Ice Beam,8.0%,,,,,,,,
+Pelipper,32,move,9,Icy Wind,7.0%,,,,,,,,
+Pelipper,32,move,10,U-turn,5.7%,,,,,,,,
+Pelipper,32,held_item,1,Focus Sash,31.3%,,,,,,,,
+Pelipper,32,held_item,2,Sitrus Berry,24.6%,,,,,,,,
+Pelipper,32,held_item,3,Damp Rock,20.8%,,,,,,,,
+Pelipper,32,held_item,4,Choice Scarf,12.4%,,,,,,,,
+Pelipper,32,held_item,5,Life Orb,6.9%,,,,,,,,
+Pelipper,32,held_item,6,Rocky Helmet,1.1%,,,,,,,,
+Pelipper,32,held_item,7,Wacan Berry,0.8%,,,,,,,,
+Pelipper,32,held_item,8,Mystic Water,0.7%,,,,,,,,
+Pelipper,32,held_item,9,Assault Vest,0.4%,,,,,,,,
+Pelipper,32,held_item,10,Charti Berry,0.2%,,,,,,,,
+Pelipper,32,teammate,1,Archaludon,,,,,,,,,
+Pelipper,32,teammate,2,Golisopod,,,,,,,,,
+Pelipper,32,teammate,3,Rillaboom,,,,,,,,,
+Pelipper,32,teammate,4,Raichu,,,,,,,,,
+Pelipper,32,teammate,5,Swampert,,,,,,,,,
+Pelipper,32,teammate,6,Regieleki,,,,,,,,,
+Pelipper,32,teammate,7,Sneasler,,,,,,,,,
+Pelipper,32,teammate,8,Dondozo,,,,,,,,,
+Pelipper,32,teammate,9,Tatsugiri,,,,,,,,,
+Pelipper,32,teammate,10,Basculegion-F,,,,,,,,,
+Pelipper,32,stat_alignment,1,Modest,40.5%,Sp. Atk,Attack,,,,,,
+Pelipper,32,stat_alignment,2,Timid,30.2%,Speed,Attack,,,,,,
+Pelipper,32,stat_alignment,3,Bold,19.9%,Defense,Attack,,,,,,
+Pelipper,32,stat_alignment,4,Calm,5.6%,Sp. Def,Attack,,,,,,
+Pelipper,32,stat_alignment,5,Quiet,3.3%,Sp. Atk,Speed,,,,,,
+Pelipper,32,stat_alignment,6,Sassy,0.3%,Sp. Def,Speed,,,,,,
+Pelipper,32,stat_alignment,7,Jolly,0.2%,Speed,Sp. Atk,,,,,,
+Pelipper,32,stat_alignment,8,Relaxed,0.0%,Defense,Speed,,,,,,
+Pelipper,32,stat_points,1,,26.4%,,,2,0,0,32,0,32
+Pelipper,32,stat_points,2,,3.6%,,,0,0,0,32,2,32
+Pelipper,32,stat_points,3,,3.4%,,,32,0,10,17,7,0
+Pelipper,32,stat_points,4,,2.7%,,,0,0,2,32,0,32
+Pelipper,32,stat_points,5,,2.4%,,,32,0,0,10,14,10
+Pelipper,32,stat_points,6,,2.3%,,,32,0,1,5,17,11
+Pelipper,32,stat_points,7,,2.2%,,,32,0,0,32,0,2
+Pelipper,32,stat_points,8,,2.0%,,,32,0,10,0,24,0
+Pelipper,32,stat_points,9,,1.8%,,,32,0,0,32,2,0
+Pelipper,32,stat_points,10,,1.8%,,,1,0,0,32,0,32
+Pelipper,32,ability,1,Drizzle,100.0%,,,,,,,,

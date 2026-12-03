@@ -1,43 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Toxapex,88,move,1,Baneful Bunker,95.8%,,,,,,,,
-Toxapex,88,move,2,Toxic,95.1%,,,,,,,,
-Toxapex,88,move,3,Infestation,82.5%,,,,,,,,
-Toxapex,88,move,4,Wide Guard,81.4%,,,,,,,,
-Toxapex,88,move,5,Haze,28.1%,,,,,,,,
-Toxapex,88,move,6,Recover,7.6%,,,,,,,,
-Toxapex,88,move,7,Toxic Spikes,6.1%,,,,,,,,
-Toxapex,88,move,8,Icy Wind,1.5%,,,,,,,,
-Toxapex,88,move,9,Stockpile,1.1%,,,,,,,,
-Toxapex,88,move,10,Protect,0.8%,,,,,,,,
-Toxapex,88,held_item,1,Leftovers,78.7%,,,,,,,,
-Toxapex,88,held_item,2,Sitrus Berry,16.3%,,,,,,,,
-Toxapex,88,held_item,3,Binding Band,3.8%,,,,,,,,
-Toxapex,88,held_item,4,Assault Vest,0.8%,,,,,,,,
-Toxapex,88,held_item,5,Grassy Seed,0.4%,,,,,,,,
-Toxapex,88,teammate,1,Rillaboom,,,,,,,,,
-Toxapex,88,teammate,2,Incineroar,,,,,,,,,
-Toxapex,88,teammate,3,Garchomp,,,,,,,,,
-Toxapex,88,teammate,4,Heatran,,,,,,,,,
-Toxapex,88,teammate,5,Froslass,,,,,,,,,
-Toxapex,88,teammate,6,Charizard,,,,,,,,,
-Toxapex,88,teammate,7,Dondozo,,,,,,,,,
-Toxapex,88,teammate,8,Sylveon,,,,,,,,,
-Toxapex,88,teammate,9,Regieleki,,,,,,,,,
-Toxapex,88,teammate,10,Tatsugiri-Droopy,,,,,,,,,
-Toxapex,88,stat_alignment,1,Bold,33.5%,Defense,Attack,,,,,,
-Toxapex,88,stat_alignment,2,Calm,27.4%,Sp. Def,Attack,,,,,,
-Toxapex,88,stat_alignment,3,Sassy,17.5%,Sp. Def,Speed,,,,,,
-Toxapex,88,stat_alignment,4,Impish,11.8%,Defense,Sp. Atk,,,,,,
-Toxapex,88,stat_alignment,5,Relaxed,9.9%,Defense,Speed,,,,,,
-Toxapex,88,stat_points,1,,22.1%,,,32,0,18,0,16,0
-Toxapex,88,stat_points,2,,18.3%,,,32,0,2,0,32,0
-Toxapex,88,stat_points,3,,10.3%,,,32,0,6,0,28,0
-Toxapex,88,stat_points,4,,10.3%,,,32,0,8,0,26,0
-Toxapex,88,stat_points,5,,10.3%,,,32,0,14,0,20,0
-Toxapex,88,stat_points,6,,7.6%,,,32,0,21,0,13,0
-Toxapex,88,stat_points,7,,6.8%,,,32,0,15,0,19,0
-Toxapex,88,stat_points,8,,5.3%,,,32,0,20,0,14,0
-Toxapex,88,stat_points,9,,3.0%,,,32,0,28,0,6,0
-Toxapex,88,stat_points,10,,1.9%,,,32,0,24,0,10,0
-Toxapex,88,ability,1,Regenerator,98.5%,,,,,,,,
-Toxapex,88,ability,2,Limber,1.5%,,,,,,,,
+Toxapex,90,move,1,Baneful Bunker,95.4%,,,,,,,,
+Toxapex,90,move,2,Toxic,93.4%,,,,,,,,
+Toxapex,90,move,3,Infestation,85.6%,,,,,,,,
+Toxapex,90,move,4,Wide Guard,75.0%,,,,,,,,
+Toxapex,90,move,5,Haze,30.2%,,,,,,,,
+Toxapex,90,move,6,Recover,11.2%,,,,,,,,
+Toxapex,90,move,7,Toxic Spikes,4.9%,,,,,,,,
+Toxapex,90,move,8,Stockpile,2.0%,,,,,,,,
+Toxapex,90,move,9,Icy Wind,1.1%,,,,,,,,
+Toxapex,90,move,10,Protect,0.6%,,,,,,,,
+Toxapex,90,held_item,1,Leftovers,79.0%,,,,,,,,
+Toxapex,90,held_item,2,Sitrus Berry,15.8%,,,,,,,,
+Toxapex,90,held_item,3,Binding Band,3.7%,,,,,,,,
+Toxapex,90,held_item,4,Assault Vest,0.6%,,,,,,,,
+Toxapex,90,held_item,5,Grassy Seed,0.6%,,,,,,,,
+Toxapex,90,held_item,6,Rocky Helmet,0.3%,,,,,,,,
+Toxapex,90,teammate,1,Rillaboom,,,,,,,,,
+Toxapex,90,teammate,2,Incineroar,,,,,,,,,
+Toxapex,90,teammate,3,Garchomp,,,,,,,,,
+Toxapex,90,teammate,4,Heatran,,,,,,,,,
+Toxapex,90,teammate,5,Froslass,,,,,,,,,
+Toxapex,90,teammate,6,Charizard,,,,,,,,,
+Toxapex,90,teammate,7,Dondozo,,,,,,,,,
+Toxapex,90,teammate,8,Sylveon,,,,,,,,,
+Toxapex,90,teammate,9,Regieleki,,,,,,,,,
+Toxapex,90,teammate,10,Sneasler,,,,,,,,,
+Toxapex,90,stat_alignment,1,Bold,34.8%,Defense,Attack,,,,,,
+Toxapex,90,stat_alignment,2,Calm,25.3%,Sp. Def,Attack,,,,,,
+Toxapex,90,stat_alignment,3,Sassy,15.2%,Sp. Def,Speed,,,,,,
+Toxapex,90,stat_alignment,4,Relaxed,11.8%,Defense,Speed,,,,,,
+Toxapex,90,stat_alignment,5,Impish,11.2%,Defense,Sp. Atk,,,,,,
+Toxapex,90,stat_alignment,6,Careful,1.4%,Sp. Def,Sp. Atk,,,,,,
+Toxapex,90,stat_alignment,7,Modest,0.3%,Sp. Atk,Attack,,,,,,
+Toxapex,90,stat_points,1,,24.1%,,,32,0,18,0,16,0
+Toxapex,90,stat_points,2,,17.0%,,,32,0,2,0,32,0
+Toxapex,90,stat_points,3,,9.2%,,,32,0,8,0,26,0
+Toxapex,90,stat_points,4,,8.6%,,,32,0,6,0,28,0
+Toxapex,90,stat_points,5,,8.3%,,,32,0,14,0,20,0
+Toxapex,90,stat_points,6,,7.5%,,,32,0,21,0,13,0
+Toxapex,90,stat_points,7,,7.2%,,,32,0,20,0,14,0
+Toxapex,90,stat_points,8,,5.2%,,,32,0,15,0,19,0
+Toxapex,90,stat_points,9,,2.6%,,,32,0,28,0,6,0
+Toxapex,90,stat_points,10,,2.3%,,,32,0,12,0,22,0
+Toxapex,90,ability,1,Regenerator,97.4%,,,,,,,,
+Toxapex,90,ability,2,Limber,2.0%,,,,,,,,
+Toxapex,90,ability,3,Merciless,0.6%,,,,,,,,

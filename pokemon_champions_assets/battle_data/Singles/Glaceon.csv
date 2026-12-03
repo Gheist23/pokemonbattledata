@@ -1,45 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Glaceon,136,move,1,Freeze-Dry,100.0%,,,,,,,,
-Glaceon,136,move,2,Frost Breath,78.2%,,,,,,,,
-Glaceon,136,move,3,Mud Shot,74.4%,,,,,,,,
-Glaceon,136,move,4,Mirror Coat,67.2%,,,,,,,,
-Glaceon,136,move,5,Ice Shard,32.1%,,,,,,,,
-Glaceon,136,move,6,Yawn,19.5%,,,,,,,,
-Glaceon,136,move,7,Icy Wind,12.2%,,,,,,,,
-Glaceon,136,move,8,Ice Beam,10.3%,,,,,,,,
-Glaceon,136,move,9,Shadow Ball,2.3%,,,,,,,,
-Glaceon,136,move,10,Blizzard,1.1%,,,,,,,,
-Glaceon,136,held_item,1,Assault Vest,70.2%,,,,,,,,
-Glaceon,136,held_item,2,Focus Sash,15.6%,,,,,,,,
-Glaceon,136,held_item,3,Never-Melt Ice,9.9%,,,,,,,,
-Glaceon,136,held_item,4,Choice Specs,2.7%,,,,,,,,
-Glaceon,136,held_item,5,Life Orb,0.8%,,,,,,,,
-Glaceon,136,held_item,6,Bright Powder,0.4%,,,,,,,,
-Glaceon,136,held_item,7,Leftovers,0.4%,,,,,,,,
-Glaceon,136,teammate,1,Garchomp,,,,,,,,,
-Glaceon,136,teammate,2,Greninja-Bond,,,,,,,,,
-Glaceon,136,teammate,3,Latias,,,,,,,,,
-Glaceon,136,teammate,4,Heatran,,,,,,,,,
-Glaceon,136,teammate,5,Slowking-Galar,,,,,,,,,
-Glaceon,136,teammate,6,Dragonite,,,,,,,,,
-Glaceon,136,teammate,7,Lucario,,,,,,,,,
-Glaceon,136,teammate,8,Umbreon,,,,,,,,,
-Glaceon,136,teammate,9,Mimikyu,,,,,,,,,
-Glaceon,136,teammate,10,Archaludon,,,,,,,,,
-Glaceon,136,stat_alignment,1,Modest,90.5%,Sp. Atk,Attack,,,,,,
-Glaceon,136,stat_alignment,2,Rash,7.3%,Sp. Atk,Sp. Def,,,,,,
-Glaceon,136,stat_alignment,3,Timid,1.5%,Speed,Attack,,,,,,
-Glaceon,136,stat_alignment,4,Serious,0.4%,,,,,,,,
-Glaceon,136,stat_alignment,5,Calm,0.4%,Sp. Def,Attack,,,,,,
-Glaceon,136,stat_points,1,,36.6%,,,31,0,0,22,0,13
-Glaceon,136,stat_points,2,,13.7%,,,31,0,0,27,0,8
-Glaceon,136,stat_points,3,,12.2%,,,31,0,0,24,5,6
-Glaceon,136,stat_points,4,,11.8%,,,1,0,1,32,0,32
-Glaceon,136,stat_points,5,,10.7%,,,29,0,0,32,0,5
-Glaceon,136,stat_points,6,,4.6%,,,8,0,0,32,3,23
-Glaceon,136,stat_points,7,,4.2%,,,31,0,0,32,0,3
-Glaceon,136,stat_points,8,,3.1%,,,2,0,0,32,0,32
-Glaceon,136,stat_points,9,,0.4%,,,0,0,1,32,1,32
-Glaceon,136,stat_points,10,,0.4%,,,1,1,0,32,0,32
-Glaceon,136,ability,1,Snow Cloak,98.5%,,,,,,,,
-Glaceon,136,ability,2,Ice Body,1.5%,,,,,,,,
+Glaceon,143,move,1,Freeze-Dry,100.0%,,,,,,,,
+Glaceon,143,move,2,Mud Shot,72.2%,,,,,,,,
+Glaceon,143,move,3,Frost Breath,70.7%,,,,,,,,
+Glaceon,143,move,4,Mirror Coat,67.1%,,,,,,,,
+Glaceon,143,move,5,Ice Shard,28.7%,,,,,,,,
+Glaceon,143,move,6,Yawn,21.6%,,,,,,,,
+Glaceon,143,move,7,Ice Beam,13.8%,,,,,,,,
+Glaceon,143,move,8,Icy Wind,10.2%,,,,,,,,
+Glaceon,143,move,9,Shadow Ball,6.3%,,,,,,,,
+Glaceon,143,move,10,Blizzard,5.7%,,,,,,,,
+Glaceon,143,held_item,1,Assault Vest,67.7%,,,,,,,,
+Glaceon,143,held_item,2,Focus Sash,19.2%,,,,,,,,
+Glaceon,143,held_item,3,Never-Melt Ice,8.4%,,,,,,,,
+Glaceon,143,held_item,4,Choice Specs,3.6%,,,,,,,,
+Glaceon,143,held_item,5,Life Orb,0.6%,,,,,,,,
+Glaceon,143,held_item,6,Bright Powder,0.3%,,,,,,,,
+Glaceon,143,held_item,7,Leftovers,0.3%,,,,,,,,
+Glaceon,143,teammate,1,Garchomp,,,,,,,,,
+Glaceon,143,teammate,2,Greninja-Bond,,,,,,,,,
+Glaceon,143,teammate,3,Latias,,,,,,,,,
+Glaceon,143,teammate,4,Slowking-Galar,,,,,,,,,
+Glaceon,143,teammate,5,Heatran,,,,,,,,,
+Glaceon,143,teammate,6,Dragonite,,,,,,,,,
+Glaceon,143,teammate,7,Umbreon,,,,,,,,,
+Glaceon,143,teammate,8,Hippowdon,,,,,,,,,
+Glaceon,143,teammate,9,Mimikyu,,,,,,,,,
+Glaceon,143,teammate,10,Lucario,,,,,,,,,
+Glaceon,143,stat_alignment,1,Modest,91.0%,Sp. Atk,Attack,,,,,,
+Glaceon,143,stat_alignment,2,Rash,5.7%,Sp. Atk,Sp. Def,,,,,,
+Glaceon,143,stat_alignment,3,Timid,2.4%,Speed,Attack,,,,,,
+Glaceon,143,stat_alignment,4,Serious,0.3%,,,,,,,,
+Glaceon,143,stat_alignment,5,Calm,0.3%,Sp. Def,Attack,,,,,,
+Glaceon,143,stat_alignment,6,Bold,0.3%,Defense,Attack,,,,,,
+Glaceon,143,stat_points,1,,28.7%,,,31,0,0,22,0,13
+Glaceon,143,stat_points,2,,15.6%,,,31,0,0,27,0,8
+Glaceon,143,stat_points,3,,13.8%,,,1,0,1,32,0,32
+Glaceon,143,stat_points,4,,11.4%,,,31,0,0,24,5,6
+Glaceon,143,stat_points,5,,9.9%,,,29,0,0,32,0,5
+Glaceon,143,stat_points,6,,4.5%,,,31,0,0,32,0,3
+Glaceon,143,stat_points,7,,3.6%,,,2,0,0,32,0,32
+Glaceon,143,stat_points,8,,3.6%,,,8,0,0,32,3,23
+Glaceon,143,stat_points,9,,3.6%,,,27,0,0,30,0,9
+Glaceon,143,stat_points,10,,1.5%,,,20,0,0,32,3,11
+Glaceon,143,ability,1,Snow Cloak,94.0%,,,,,,,,
+Glaceon,143,ability,2,Ice Body,6.0%,,,,,,,,

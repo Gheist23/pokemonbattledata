@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blaziken,67,move,1,Detect,88.8%,,,,,,,,
-Blaziken,67,move,2,Close Combat,81.6%,,,,,,,,
-Blaziken,67,move,3,Flare Blitz,78.2%,,,,,,,,
-Blaziken,67,move,4,Rock Slide,54.2%,,,,,,,,
-Blaziken,67,move,5,Coaching,17.5%,,,,,,,,
-Blaziken,67,move,6,Aura Sphere,16.4%,,,,,,,,
-Blaziken,67,move,7,Heat Wave,14.3%,,,,,,,,
-Blaziken,67,move,8,Rock Tomb,14.2%,,,,,,,,
-Blaziken,67,move,9,Protect,11.0%,,,,,,,,
-Blaziken,67,move,10,Vacuum Wave,4.5%,,,,,,,,
-Blaziken,67,held_item,1,Blazikenite,70.2%,,,,,,,,
-Blaziken,67,held_item,2,Focus Sash,21.4%,,,,,,,,
-Blaziken,67,held_item,3,Muscle Band,5.4%,,,,,,,,
-Blaziken,67,held_item,4,Life Orb,1.9%,,,,,,,,
-Blaziken,67,held_item,5,Expert Belt,0.7%,,,,,,,,
-Blaziken,67,held_item,6,Sitrus Berry,0.2%,,,,,,,,
-Blaziken,67,held_item,7,Weakness Policy,0.2%,,,,,,,,
-Blaziken,67,teammate,1,Rillaboom,,,,,,,,,
-Blaziken,67,teammate,2,Whimsicott,,,,,,,,,
-Blaziken,67,teammate,3,Regidrago,,,,,,,,,
-Blaziken,67,teammate,4,Gholdengo,,,,,,,,,
-Blaziken,67,teammate,5,Indeedee-F,,,,,,,,,
-Blaziken,67,teammate,6,Regieleki,,,,,,,,,
-Blaziken,67,teammate,7,Farigiraf,,,,,,,,,
-Blaziken,67,teammate,8,Kingambit,,,,,,,,,
-Blaziken,67,teammate,9,Primarina,,,,,,,,,
-Blaziken,67,teammate,10,Floette-Eternal,,,,,,,,,
-Blaziken,67,stat_alignment,1,Adamant,75.8%,Attack,Sp. Atk,,,,,,
-Blaziken,67,stat_alignment,2,Modest,14.9%,Sp. Atk,Attack,,,,,,
-Blaziken,67,stat_alignment,3,Timid,6.9%,Speed,Attack,,,,,,
-Blaziken,67,stat_alignment,4,Jolly,2.4%,Speed,Sp. Atk,,,,,,
-Blaziken,67,stat_points,1,,52.1%,,,2,32,0,0,0,32
-Blaziken,67,stat_points,2,,11.5%,,,2,0,0,32,0,32
-Blaziken,67,stat_points,3,,4.1%,,,1,32,9,0,9,15
-Blaziken,67,stat_points,4,,3.9%,,,0,32,0,0,2,32
-Blaziken,67,stat_points,5,,3.5%,,,3,30,1,0,0,32
-Blaziken,67,stat_points,6,,3.4%,,,0,0,0,32,2,32
-Blaziken,67,stat_points,7,,1.9%,,,14,24,0,0,2,26
-Blaziken,67,stat_points,8,,1.7%,,,9,23,0,0,4,30
-Blaziken,67,stat_points,9,,1.7%,,,12,30,0,0,0,24
-Blaziken,67,stat_points,10,,1.5%,,,0,32,2,0,0,32
-Blaziken,67,ability,1,Speed Boost,98.3%,,,,,,,,
-Blaziken,67,ability,2,Blaze,1.7%,,,,,,,,
+Blaziken,70,move,1,Detect,90.0%,,,,,,,,
+Blaziken,70,move,2,Close Combat,81.8%,,,,,,,,
+Blaziken,70,move,3,Flare Blitz,77.7%,,,,,,,,
+Blaziken,70,move,4,Rock Slide,56.4%,,,,,,,,
+Blaziken,70,move,5,Coaching,17.0%,,,,,,,,
+Blaziken,70,move,6,Aura Sphere,16.7%,,,,,,,,
+Blaziken,70,move,7,Heat Wave,14.9%,,,,,,,,
+Blaziken,70,move,8,Rock Tomb,12.3%,,,,,,,,
+Blaziken,70,move,9,Protect,9.9%,,,,,,,,
+Blaziken,70,move,10,Vacuum Wave,4.2%,,,,,,,,
+Blaziken,70,held_item,1,Blazikenite,68.7%,,,,,,,,
+Blaziken,70,held_item,2,Focus Sash,21.4%,,,,,,,,
+Blaziken,70,held_item,3,Muscle Band,4.8%,,,,,,,,
+Blaziken,70,held_item,4,Life Orb,2.5%,,,,,,,,
+Blaziken,70,held_item,5,Sitrus Berry,1.4%,,,,,,,,
+Blaziken,70,held_item,6,Expert Belt,0.7%,,,,,,,,
+Blaziken,70,held_item,7,White Herb,0.1%,,,,,,,,
+Blaziken,70,held_item,8,Leftovers,0.1%,,,,,,,,
+Blaziken,70,held_item,9,Weakness Policy,0.1%,,,,,,,,
+Blaziken,70,teammate,1,Rillaboom,,,,,,,,,
+Blaziken,70,teammate,2,Whimsicott,,,,,,,,,
+Blaziken,70,teammate,3,Regidrago,,,,,,,,,
+Blaziken,70,teammate,4,Farigiraf,,,,,,,,,
+Blaziken,70,teammate,5,Gholdengo,,,,,,,,,
+Blaziken,70,teammate,6,Indeedee-F,,,,,,,,,
+Blaziken,70,teammate,7,Regieleki,,,,,,,,,
+Blaziken,70,teammate,8,Kingambit,,,,,,,,,
+Blaziken,70,teammate,9,Primarina,,,,,,,,,
+Blaziken,70,teammate,10,Raichu,,,,,,,,,
+Blaziken,70,stat_alignment,1,Adamant,76.0%,Attack,Sp. Atk,,,,,,
+Blaziken,70,stat_alignment,2,Modest,14.6%,Sp. Atk,Attack,,,,,,
+Blaziken,70,stat_alignment,3,Timid,6.2%,Speed,Attack,,,,,,
+Blaziken,70,stat_alignment,4,Jolly,3.3%,Speed,Sp. Atk,,,,,,
+Blaziken,70,stat_points,1,,49.5%,,,2,32,0,0,0,32
+Blaziken,70,stat_points,2,,12.2%,,,2,0,0,32,0,32
+Blaziken,70,stat_points,3,,3.5%,,,3,30,1,0,0,32
+Blaziken,70,stat_points,4,,3.4%,,,0,32,2,0,0,32
+Blaziken,70,stat_points,5,,3.3%,,,1,32,9,0,9,15
+Blaziken,70,stat_points,6,,3.0%,,,0,32,0,0,2,32
+Blaziken,70,stat_points,7,,2.7%,,,0,0,0,32,2,32
+Blaziken,70,stat_points,8,,2.4%,,,17,20,0,0,0,29
+Blaziken,70,stat_points,9,,1.4%,,,0,0,0,32,0,32
+Blaziken,70,stat_points,10,,1.4%,,,4,32,0,0,0,30
+Blaziken,70,ability,1,Speed Boost,97.7%,,,,,,,,
+Blaziken,70,ability,2,Blaze,2.3%,,,,,,,,

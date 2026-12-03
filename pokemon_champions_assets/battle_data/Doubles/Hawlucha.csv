@@ -1,37 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hawlucha,143,move,1,Brave Bird,56.1%,,,,,,,,
-Hawlucha,143,move,2,Entrainment,50.0%,,,,,,,,
-Hawlucha,143,move,3,Encore,47.0%,,,,,,,,
-Hawlucha,143,move,4,Close Combat,47.0%,,,,,,,,
-Hawlucha,143,move,5,Detect,43.9%,,,,,,,,
-Hawlucha,143,move,6,Protect,40.9%,,,,,,,,
-Hawlucha,143,move,7,Acrobatics,34.8%,,,,,,,,
-Hawlucha,143,move,8,High Jump Kick,28.8%,,,,,,,,
-Hawlucha,143,move,9,Stone Edge,12.1%,,,,,,,,
-Hawlucha,143,move,10,Coaching,10.6%,,,,,,,,
-Hawlucha,143,held_item,1,Hawluchanite,62.1%,,,,,,,,
-Hawlucha,143,held_item,2,Electric Seed,34.8%,,,,,,,,
-Hawlucha,143,held_item,3,Choice Band,3.0%,,,,,,,,
+Hawlucha,143,move,1,Entrainment,46.0%,,,,,,,,
+Hawlucha,143,move,2,Brave Bird,45.0%,,,,,,,,
+Hawlucha,143,move,3,Detect,44.0%,,,,,,,,
+Hawlucha,143,move,4,Close Combat,44.0%,,,,,,,,
+Hawlucha,143,move,5,Protect,43.0%,,,,,,,,
+Hawlucha,143,move,6,Encore,43.0%,,,,,,,,
+Hawlucha,143,move,7,Acrobatics,42.0%,,,,,,,,
+Hawlucha,143,move,8,High Jump Kick,29.0%,,,,,,,,
+Hawlucha,143,move,9,Stone Edge,13.0%,,,,,,,,
+Hawlucha,143,move,10,Coaching,11.0%,,,,,,,,
+Hawlucha,143,held_item,1,Hawluchanite,54.0%,,,,,,,,
+Hawlucha,143,held_item,2,Electric Seed,37.0%,,,,,,,,
+Hawlucha,143,held_item,3,Mirror Herb,3.0%,,,,,,,,
+Hawlucha,143,held_item,4,Choice Band,2.0%,,,,,,,,
+Hawlucha,143,held_item,5,Focus Sash,2.0%,,,,,,,,
+Hawlucha,143,held_item,6,Psychic Seed,1.0%,,,,,,,,
+Hawlucha,143,held_item,7,Grassy Seed,1.0%,,,,,,,,
 Hawlucha,143,teammate,1,Regieleki,,,,,,,,,
 Hawlucha,143,teammate,2,Raichu,,,,,,,,,
 Hawlucha,143,teammate,3,Ninetales-Alola,,,,,,,,,
 Hawlucha,143,teammate,4,Incineroar,,,,,,,,,
-Hawlucha,143,teammate,5,Sinistcha,,,,,,,,,
-Hawlucha,143,teammate,6,Flygon,,,,,,,,,
-Hawlucha,143,teammate,7,Snorlax,,,,,,,,,
-Hawlucha,143,teammate,8,Regice,,,,,,,,,
-Hawlucha,143,teammate,9,Grimmsnarl,,,,,,,,,
-Hawlucha,143,teammate,10,Charizard,,,,,,,,,
-Hawlucha,143,stat_alignment,1,Jolly,63.6%,Speed,Sp. Atk,,,,,,
-Hawlucha,143,stat_alignment,2,Adamant,36.4%,Attack,Sp. Atk,,,,,,
-Hawlucha,143,stat_points,1,,54.5%,,,2,32,0,0,0,32
-Hawlucha,143,stat_points,2,,25.8%,,,32,2,0,0,0,32
-Hawlucha,143,stat_points,3,,7.6%,,,32,0,0,0,2,32
-Hawlucha,143,stat_points,4,,3.0%,,,0,32,0,0,2,32
-Hawlucha,143,stat_points,5,,3.0%,,,1,32,1,0,0,32
-Hawlucha,143,stat_points,6,,3.0%,,,32,8,0,0,0,26
-Hawlucha,143,stat_points,7,,1.5%,,,13,32,3,0,1,17
-Hawlucha,143,stat_points,8,,1.5%,,,15,17,0,0,2,32
-Hawlucha,143,ability,1,Unburden,50.0%,,,,,,,,
-Hawlucha,143,ability,2,Limber,33.3%,,,,,,,,
-Hawlucha,143,ability,3,Mold Breaker,16.7%,,,,,,,,
+Hawlucha,143,teammate,5,Talonflame,,,,,,,,,
+Hawlucha,143,teammate,6,Regice,,,,,,,,,
+Hawlucha,143,teammate,7,Sinistcha,,,,,,,,,
+Hawlucha,143,teammate,8,Flygon,,,,,,,,,
+Hawlucha,143,teammate,9,Charizard,,,,,,,,,
+Hawlucha,143,teammate,10,Snorlax,,,,,,,,,
+Hawlucha,143,stat_alignment,1,Jolly,56.0%,Speed,Sp. Atk,,,,,,
+Hawlucha,143,stat_alignment,2,Adamant,42.0%,Attack,Sp. Atk,,,,,,
+Hawlucha,143,stat_alignment,3,Lax,2.0%,Defense,Sp. Def,,,,,,
+Hawlucha,143,stat_points,1,,52.0%,,,2,32,0,0,0,32
+Hawlucha,143,stat_points,2,,17.0%,,,32,2,0,0,0,32
+Hawlucha,143,stat_points,3,,8.0%,,,0,32,0,0,2,32
+Hawlucha,143,stat_points,4,,6.0%,,,32,0,0,0,2,32
+Hawlucha,143,stat_points,5,,4.0%,,,32,0,1,0,1,32
+Hawlucha,143,stat_points,6,,3.0%,,,10,20,0,0,4,32
+Hawlucha,143,stat_points,7,,2.0%,,,0,32,0,0,0,32
+Hawlucha,143,stat_points,8,,2.0%,,,1,32,1,0,0,32
+Hawlucha,143,stat_points,9,,2.0%,,,32,8,0,0,0,26
+Hawlucha,143,stat_points,10,,1.0%,,,0,32,0,0,32,0
+Hawlucha,143,ability,1,Unburden,56.0%,,,,,,,,
+Hawlucha,143,ability,2,Limber,33.0%,,,,,,,,
+Hawlucha,143,ability,3,Mold Breaker,11.0%,,,,,,,,

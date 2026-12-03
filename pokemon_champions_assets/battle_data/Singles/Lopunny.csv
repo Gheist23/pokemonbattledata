@@ -1,20 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Lopunny,61,move,1,Fake Out,76.1%,,,,,,,,
-Lopunny,61,move,2,Close Combat,67.6%,,,,,,,,
-Lopunny,61,move,3,Triple Axel,64.2%,,,,,,,,
-Lopunny,61,move,4,Mach Punch,30.5%,,,,,,,,
-Lopunny,61,move,5,High Jump Kick,23.8%,,,,,,,,
-Lopunny,61,move,6,Thunder Punch,22.2%,,,,,,,,
-Lopunny,61,move,7,Ice Punch,19.9%,,,,,,,,
-Lopunny,61,move,8,U-turn,19.1%,,,,,,,,
+Lopunny,61,move,1,Fake Out,76.5%,,,,,,,,
+Lopunny,61,move,2,Close Combat,66.4%,,,,,,,,
+Lopunny,61,move,3,Triple Axel,64.4%,,,,,,,,
+Lopunny,61,move,4,Mach Punch,31.8%,,,,,,,,
+Lopunny,61,move,5,High Jump Kick,26.1%,,,,,,,,
+Lopunny,61,move,6,Thunder Punch,24.4%,,,,,,,,
+Lopunny,61,move,7,Ice Punch,19.1%,,,,,,,,
+Lopunny,61,move,8,U-turn,18.8%,,,,,,,,
 Lopunny,61,move,9,Swords Dance,12.0%,,,,,,,,
 Lopunny,61,move,10,Giga Impact,11.9%,,,,,,,,
-Lopunny,61,held_item,1,Lopunnite,92.3%,,,,,,,,
-Lopunny,61,held_item,2,Sitrus Berry,7.5%,,,,,,,,
+Lopunny,61,held_item,1,Lopunnite,93.1%,,,,,,,,
+Lopunny,61,held_item,2,Sitrus Berry,6.5%,,,,,,,,
 Lopunny,61,held_item,3,Assault Vest,0.1%,,,,,,,,
 Lopunny,61,held_item,4,Mirror Herb,0.0%,,,,,,,,
-Lopunny,61,held_item,5,Focus Sash,0.0%,,,,,,,,
-Lopunny,61,held_item,6,Weakness Policy,0.0%,,,,,,,,
+Lopunny,61,held_item,5,Mental Herb,0.0%,,,,,,,,
+Lopunny,61,held_item,6,Focus Sash,0.0%,,,,,,,,
+Lopunny,61,held_item,7,Choice Scarf,0.0%,,,,,,,,
+Lopunny,61,held_item,8,Weakness Policy,0.0%,,,,,,,,
 Lopunny,61,teammate,1,Primarina,,,,,,,,,
 Lopunny,61,teammate,2,Garchomp,,,,,,,,,
 Lopunny,61,teammate,3,Heatran,,,,,,,,,
@@ -24,25 +26,26 @@ Lopunny,61,teammate,6,Rillaboom,,,,,,,,,
 Lopunny,61,teammate,7,Golisopod,,,,,,,,,
 Lopunny,61,teammate,8,Latias,,,,,,,,,
 Lopunny,61,teammate,9,Gholdengo,,,,,,,,,
-Lopunny,61,teammate,10,Basculegion,,,,,,,,,
-Lopunny,61,stat_alignment,1,Jolly,61.4%,Speed,Sp. Atk,,,,,,
-Lopunny,61,stat_alignment,2,Adamant,34.8%,Attack,Sp. Atk,,,,,,
-Lopunny,61,stat_alignment,3,Bold,2.3%,Defense,Attack,,,,,,
-Lopunny,61,stat_alignment,4,Impish,0.8%,Defense,Sp. Atk,,,,,,
-Lopunny,61,stat_alignment,5,Hasty,0.5%,Speed,Defense,,,,,,
+Lopunny,61,teammate,10,Gliscor,,,,,,,,,
+Lopunny,61,stat_alignment,1,Jolly,61.6%,Speed,Sp. Atk,,,,,,
+Lopunny,61,stat_alignment,2,Adamant,34.7%,Attack,Sp. Atk,,,,,,
+Lopunny,61,stat_alignment,3,Bold,2.5%,Defense,Attack,,,,,,
+Lopunny,61,stat_alignment,4,Impish,0.6%,Defense,Sp. Atk,,,,,,
+Lopunny,61,stat_alignment,5,Hasty,0.4%,Speed,Defense,,,,,,
 Lopunny,61,stat_alignment,6,Timid,0.1%,Speed,Attack,,,,,,
 Lopunny,61,stat_alignment,7,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Lopunny,61,stat_alignment,8,Rash,0.0%,Sp. Atk,Sp. Def,,,,,,
-Lopunny,61,stat_points,1,,28.7%,,,1,32,1,0,0,32
-Lopunny,61,stat_points,2,,22.9%,,,2,32,0,0,0,32
-Lopunny,61,stat_points,3,,4.8%,,,0,32,2,0,0,32
-Lopunny,61,stat_points,4,,4.7%,,,1,32,0,0,1,32
-Lopunny,61,stat_points,5,,4.3%,,,32,0,2,0,0,32
-Lopunny,61,stat_points,6,,2.5%,,,15,32,1,0,0,18
-Lopunny,61,stat_points,7,,2.5%,,,7,29,5,0,0,25
-Lopunny,61,stat_points,8,,2.3%,,,9,32,0,0,1,24
-Lopunny,61,stat_points,9,,1.8%,,,10,32,0,0,0,24
-Lopunny,61,stat_points,10,,1.7%,,,1,32,0,0,0,32
-Lopunny,61,ability,1,Limber,73.9%,,,,,,,,
-Lopunny,61,ability,2,Cute Charm,23.9%,,,,,,,,
-Lopunny,61,ability,3,Klutz,2.2%,,,,,,,,
+Lopunny,61,stat_alignment,8,Lonely,0.0%,Attack,Defense,,,,,,
+Lopunny,61,stat_alignment,9,Rash,0.0%,Sp. Atk,Sp. Def,,,,,,
+Lopunny,61,stat_points,1,,31.0%,,,1,32,1,0,0,32
+Lopunny,61,stat_points,2,,24.8%,,,2,32,0,0,0,32
+Lopunny,61,stat_points,3,,4.1%,,,1,32,0,0,1,32
+Lopunny,61,stat_points,4,,3.9%,,,0,32,2,0,0,32
+Lopunny,61,stat_points,5,,3.3%,,,32,0,2,0,0,32
+Lopunny,61,stat_points,6,,2.0%,,,7,29,5,0,0,25
+Lopunny,61,stat_points,7,,2.0%,,,15,32,1,0,0,18
+Lopunny,61,stat_points,8,,1.9%,,,9,32,0,0,1,24
+Lopunny,61,stat_points,9,,1.7%,,,15,30,0,0,0,21
+Lopunny,61,stat_points,10,,1.7%,,,5,29,0,0,0,32
+Lopunny,61,ability,1,Limber,75.0%,,,,,,,,
+Lopunny,61,ability,2,Cute Charm,22.7%,,,,,,,,
+Lopunny,61,ability,3,Klutz,2.4%,,,,,,,,

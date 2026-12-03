@@ -1,39 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grumpig,162,move,1,Icy Wind,86.4%,,,,,,,,
-Grumpig,162,move,2,Expanding Force,75.0%,,,,,,,,
-Grumpig,162,move,3,Snarl,72.7%,,,,,,,,
-Grumpig,162,move,4,Mirror Coat,70.5%,,,,,,,,
-Grumpig,162,move,5,Earth Power,22.7%,,,,,,,,
-Grumpig,162,move,6,Psychic,18.2%,,,,,,,,
-Grumpig,162,move,7,Power Gem,15.9%,,,,,,,,
-Grumpig,162,move,8,Protect,11.4%,,,,,,,,
-Grumpig,162,move,9,Psych Up,6.8%,,,,,,,,
-Grumpig,162,move,10,Stored Power,6.8%,,,,,,,,
-Grumpig,162,held_item,1,Assault Vest,88.6%,,,,,,,,
-Grumpig,162,held_item,2,Air Balloon,6.8%,,,,,,,,
-Grumpig,162,held_item,3,Leftovers,2.3%,,,,,,,,
-Grumpig,162,held_item,4,Adrenaline Orb,2.3%,,,,,,,,
-Grumpig,162,teammate,1,Glimmora,,,,,,,,,
-Grumpig,162,teammate,2,Staraptor,,,,,,,,,
-Grumpig,162,teammate,3,Regidrago,,,,,,,,,
-Grumpig,162,teammate,4,Whimsicott,,,,,,,,,
-Grumpig,162,teammate,5,Kingambit,,,,,,,,,
-Grumpig,162,teammate,6,Incineroar,,,,,,,,,
-Grumpig,162,teammate,7,Rillaboom,,,,,,,,,
-Grumpig,162,teammate,8,Dragalge,,,,,,,,,
-Grumpig,162,teammate,9,Primarina,,,,,,,,,
-Grumpig,162,teammate,10,Mamoswine,,,,,,,,,
-Grumpig,162,stat_alignment,1,Calm,63.6%,Sp. Def,Attack,,,,,,
-Grumpig,162,stat_alignment,2,Bold,25.0%,Defense,Attack,,,,,,
-Grumpig,162,stat_alignment,3,Timid,6.8%,Speed,Attack,,,,,,
-Grumpig,162,stat_alignment,4,Modest,2.3%,Sp. Atk,Attack,,,,,,
-Grumpig,162,stat_alignment,5,Quiet,2.3%,Sp. Atk,Speed,,,,,,
-Grumpig,162,stat_points,1,,61.4%,,,32,0,15,0,19,0
-Grumpig,162,stat_points,2,,15.9%,,,32,0,32,2,0,0
-Grumpig,162,stat_points,3,,9.1%,,,32,0,20,0,14,0
-Grumpig,162,stat_points,4,,6.8%,,,21,0,13,0,0,32
-Grumpig,162,stat_points,5,,2.3%,,,1,0,1,32,0,32
-Grumpig,162,stat_points,6,,2.3%,,,32,0,2,0,32,0
-Grumpig,162,stat_points,7,,2.3%,,,32,0,2,32,0,0
-Grumpig,162,ability,1,Thick Fat,97.7%,,,,,,,,
-Grumpig,162,ability,2,Own Tempo,2.3%,,,,,,,,
+Grumpig,170,move,1,Expanding Force,78.9%,,,,,,,,
+Grumpig,170,move,2,Icy Wind,66.7%,,,,,,,,
+Grumpig,170,move,3,Snarl,56.1%,,,,,,,,
+Grumpig,170,move,4,Mirror Coat,54.4%,,,,,,,,
+Grumpig,170,move,5,Earth Power,35.1%,,,,,,,,
+Grumpig,170,move,6,Protect,26.3%,,,,,,,,
+Grumpig,170,move,7,Trick Room,19.3%,,,,,,,,
+Grumpig,170,move,8,Power Gem,14.0%,,,,,,,,
+Grumpig,170,move,9,Psychic,14.0%,,,,,,,,
+Grumpig,170,move,10,Psych Up,7.0%,,,,,,,,
+Grumpig,170,held_item,1,Assault Vest,68.4%,,,,,,,,
+Grumpig,170,held_item,2,Leftovers,19.3%,,,,,,,,
+Grumpig,170,held_item,3,Air Balloon,5.3%,,,,,,,,
+Grumpig,170,held_item,4,Choice Scarf,3.5%,,,,,,,,
+Grumpig,170,held_item,5,Colbur Berry,1.8%,,,,,,,,
+Grumpig,170,held_item,6,Adrenaline Orb,1.8%,,,,,,,,
+Grumpig,170,teammate,1,Regidrago,,,,,,,,,
+Grumpig,170,teammate,2,Glimmora,,,,,,,,,
+Grumpig,170,teammate,3,Whimsicott,,,,,,,,,
+Grumpig,170,teammate,4,Staraptor,,,,,,,,,
+Grumpig,170,teammate,5,Kingambit,,,,,,,,,
+Grumpig,170,teammate,6,Incineroar,,,,,,,,,
+Grumpig,170,teammate,7,Victreebel,,,,,,,,,
+Grumpig,170,teammate,8,Regieleki,,,,,,,,,
+Grumpig,170,teammate,9,Tinkaton,,,,,,,,,
+Grumpig,170,teammate,10,Rillaboom,,,,,,,,,
+Grumpig,170,stat_alignment,1,Calm,66.7%,Sp. Def,Attack,,,,,,
+Grumpig,170,stat_alignment,2,Bold,19.3%,Defense,Attack,,,,,,
+Grumpig,170,stat_alignment,3,Timid,10.5%,Speed,Attack,,,,,,
+Grumpig,170,stat_alignment,4,Modest,1.8%,Sp. Atk,Attack,,,,,,
+Grumpig,170,stat_alignment,5,Quiet,1.8%,Sp. Atk,Speed,,,,,,
+Grumpig,170,stat_points,1,,47.4%,,,32,0,15,0,19,0
+Grumpig,170,stat_points,2,,19.3%,,,32,0,2,0,32,0
+Grumpig,170,stat_points,3,,12.3%,,,32,0,32,2,0,0
+Grumpig,170,stat_points,4,,7.0%,,,32,0,20,0,14,0
+Grumpig,170,stat_points,5,,5.3%,,,21,0,13,0,0,32
+Grumpig,170,stat_points,6,,3.5%,,,0,0,0,32,2,32
+Grumpig,170,stat_points,7,,1.8%,,,1,0,1,32,0,32
+Grumpig,170,stat_points,8,,1.8%,,,2,0,32,0,0,32
+Grumpig,170,stat_points,9,,1.8%,,,32,0,2,32,0,0
+Grumpig,170,ability,1,Thick Fat,98.2%,,,,,,,,
+Grumpig,170,ability,2,Own Tempo,1.8%,,,,,,,,

@@ -1,40 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Seviper,227,move,1,Earthquake,64.9%,,,,,,,,
-Seviper,227,move,2,Ice Fang,56.8%,,,,,,,,
-Seviper,227,move,3,Toxic,54.1%,,,,,,,,
-Seviper,227,move,4,Poison Fang,48.6%,,,,,,,,
-Seviper,227,move,5,Glare,37.8%,,,,,,,,
-Seviper,227,move,6,Flamethrower,29.7%,,,,,,,,
-Seviper,227,move,7,Gunk Shot,16.2%,,,,,,,,
-Seviper,227,move,8,Final Gambit,16.2%,,,,,,,,
-Seviper,227,move,9,Knock Off,13.5%,,,,,,,,
-Seviper,227,move,10,Reversal,10.8%,,,,,,,,
-Seviper,227,held_item,1,Air Balloon,48.6%,,,,,,,,
-Seviper,227,held_item,2,Focus Sash,29.7%,,,,,,,,
-Seviper,227,held_item,3,Choice Scarf,18.9%,,,,,,,,
-Seviper,227,teammate,1,Umbreon,,,,,,,,,
-Seviper,227,teammate,2,Latias,,,,,,,,,
-Seviper,227,teammate,3,Gliscor,,,,,,,,,
-Seviper,227,teammate,4,Toxapex,,,,,,,,,
-Seviper,227,teammate,5,Salazzle,,,,,,,,,
-Seviper,227,teammate,6,Zangoose,,,,,,,,,
-Seviper,227,teammate,7,Heatran,,,,,,,,,
-Seviper,227,teammate,8,Archaludon,,,,,,,,,
-Seviper,227,teammate,9,Dragonite,,,,,,,,,
-Seviper,227,teammate,10,Primarina,,,,,,,,,
-Seviper,227,stat_alignment,1,Adamant,62.2%,Attack,Sp. Atk,,,,,,
-Seviper,227,stat_alignment,2,Jolly,13.5%,Speed,Sp. Atk,,,,,,
-Seviper,227,stat_alignment,3,Modest,10.8%,Sp. Atk,Attack,,,,,,
-Seviper,227,stat_alignment,4,Lonely,8.1%,Attack,Defense,,,,,,
-Seviper,227,stat_alignment,5,Brave,2.7%,Attack,Speed,,,,,,
-Seviper,227,stat_alignment,6,Docile,2.7%,,,,,,,,
-Seviper,227,stat_points,1,,48.6%,,,2,32,0,0,0,32
-Seviper,227,stat_points,2,,13.5%,,,32,2,0,0,0,32
-Seviper,227,stat_points,3,,10.8%,,,0,32,0,0,2,32
-Seviper,227,stat_points,4,,8.1%,,,0,32,0,32,0,2
-Seviper,227,stat_points,5,,8.1%,,,1,0,0,32,1,32
-Seviper,227,stat_points,6,,2.7%,,,0,32,0,32,2,0
-Seviper,227,stat_points,7,,2.7%,,,0,32,32,0,2,0
-Seviper,227,stat_points,8,,2.7%,,,2,0,0,32,0,32
-Seviper,227,stat_points,9,,2.7%,,,32,0,2,0,0,32
-Seviper,227,ability,1,Infiltrator,100.0%,,,,,,,,
+Seviper,188,move,1,Earthquake,52.2%,,,,,,,,
+Seviper,188,move,2,Gunk Shot,49.6%,,,,,,,,
+Seviper,188,move,3,Flamethrower,40.9%,,,,,,,,
+Seviper,188,move,4,Final Gambit,34.8%,,,,,,,,
+Seviper,188,move,5,Toxic,34.8%,,,,,,,,
+Seviper,188,move,6,Ice Fang,28.7%,,,,,,,,
+Seviper,188,move,7,Glare,27.8%,,,,,,,,
+Seviper,188,move,8,Poison Fang,26.1%,,,,,,,,
+Seviper,188,move,9,Power Whip,24.3%,,,,,,,,
+Seviper,188,move,10,Iron Head,18.3%,,,,,,,,
+Seviper,188,held_item,1,Choice Scarf,35.7%,,,,,,,,
+Seviper,188,held_item,2,Life Orb,23.5%,,,,,,,,
+Seviper,188,held_item,3,Air Balloon,23.5%,,,,,,,,
+Seviper,188,held_item,4,Focus Sash,16.5%,,,,,,,,
+Seviper,188,teammate,1,Latias,,,,,,,,,
+Seviper,188,teammate,2,Dragonite,,,,,,,,,
+Seviper,188,teammate,3,Cobalion,,,,,,,,,
+Seviper,188,teammate,4,Umbreon,,,,,,,,,
+Seviper,188,teammate,5,Gliscor,,,,,,,,,
+Seviper,188,teammate,6,Gallade,,,,,,,,,
+Seviper,188,teammate,7,Volcarona,,,,,,,,,
+Seviper,188,teammate,8,Toxapex,,,,,,,,,
+Seviper,188,teammate,9,Salazzle,,,,,,,,,
+Seviper,188,teammate,10,Tinkaton,,,,,,,,,
+Seviper,188,stat_alignment,1,Adamant,31.3%,Attack,Sp. Atk,,,,,,
+Seviper,188,stat_alignment,2,Jolly,29.6%,Speed,Sp. Atk,,,,,,
+Seviper,188,stat_alignment,3,Mild,17.4%,Sp. Atk,Defense,,,,,,
+Seviper,188,stat_alignment,4,Rash,9.6%,Sp. Atk,Sp. Def,,,,,,
+Seviper,188,stat_alignment,5,Timid,4.3%,Speed,Attack,,,,,,
+Seviper,188,stat_alignment,6,Modest,3.5%,Sp. Atk,Attack,,,,,,
+Seviper,188,stat_alignment,7,Lonely,2.6%,Attack,Defense,,,,,,
+Seviper,188,stat_alignment,8,Brave,0.9%,Attack,Speed,,,,,,
+Seviper,188,stat_alignment,9,Docile,0.9%,,,,,,,,
+Seviper,188,stat_points,1,,23.5%,,,0,24,0,10,0,32
+Seviper,188,stat_points,2,,23.5%,,,2,32,0,0,0,32
+Seviper,188,stat_points,3,,19.1%,,,32,0,2,0,0,32
+Seviper,188,stat_points,4,,11.3%,,,32,2,0,0,0,32
+Seviper,188,stat_points,5,,7.0%,,,0,32,0,0,2,32
+Seviper,188,stat_points,6,,4.3%,,,32,0,0,2,0,32
+Seviper,188,stat_points,7,,3.5%,,,0,0,0,32,0,32
+Seviper,188,stat_points,8,,2.6%,,,0,32,0,32,0,2
+Seviper,188,stat_points,9,,2.6%,,,1,0,0,32,1,32
+Seviper,188,stat_points,10,,0.9%,,,0,32,0,32,2,0
+Seviper,188,ability,1,Infiltrator,100.0%,,,,,,,,

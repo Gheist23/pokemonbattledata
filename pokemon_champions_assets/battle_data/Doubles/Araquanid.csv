@@ -1,41 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Araquanid,144,move,1,Wide Guard,97.0%,,,,,,,,
-Araquanid,144,move,2,Liquidation,78.8%,,,,,,,,
-Araquanid,144,move,3,Protect,68.2%,,,,,,,,
-Araquanid,144,move,4,Leech Life,65.2%,,,,,,,,
-Araquanid,144,move,5,Surf,21.2%,,,,,,,,
-Araquanid,144,move,6,Lunge,18.2%,,,,,,,,
-Araquanid,144,move,7,Sticky Web,10.6%,,,,,,,,
-Araquanid,144,move,8,Mirror Coat,9.1%,,,,,,,,
-Araquanid,144,move,9,Poison Jab,9.1%,,,,,,,,
-Araquanid,144,move,10,Skitter Smack,7.6%,,,,,,,,
-Araquanid,144,held_item,1,Sitrus Berry,51.5%,,,,,,,,
-Araquanid,144,held_item,2,Mystic Water,28.8%,,,,,,,,
-Araquanid,144,held_item,3,Leftovers,7.6%,,,,,,,,
-Araquanid,144,held_item,4,Weakness Policy,7.6%,,,,,,,,
-Araquanid,144,held_item,5,Life Orb,3.0%,,,,,,,,
-Araquanid,144,held_item,6,Mirror Herb,1.5%,,,,,,,,
-Araquanid,144,teammate,1,Regieleki,,,,,,,,,
-Araquanid,144,teammate,2,Dragonite,,,,,,,,,
-Araquanid,144,teammate,3,Metagross,,,,,,,,,
-Araquanid,144,teammate,4,Staraptor,,,,,,,,,
-Araquanid,144,teammate,5,Blaziken,,,,,,,,,
-Araquanid,144,teammate,6,Greninja-Bond,,,,,,,,,
-Araquanid,144,teammate,7,Raichu,,,,,,,,,
-Araquanid,144,teammate,8,Grimmsnarl,,,,,,,,,
-Araquanid,144,teammate,9,Toxicroak,,,,,,,,,
-Araquanid,144,teammate,10,Gholdengo,,,,,,,,,
-Araquanid,144,stat_alignment,1,Brave,36.4%,Attack,Speed,,,,,,
-Araquanid,144,stat_alignment,2,Careful,27.3%,Sp. Def,Sp. Atk,,,,,,
-Araquanid,144,stat_alignment,3,Quiet,15.2%,Sp. Atk,Speed,,,,,,
-Araquanid,144,stat_alignment,4,Adamant,15.2%,Attack,Sp. Atk,,,,,,
-Araquanid,144,stat_alignment,5,Modest,6.1%,Sp. Atk,Attack,,,,,,
-Araquanid,144,stat_points,1,,36.4%,,,32,32,2,0,0,0
-Araquanid,144,stat_points,2,,27.3%,,,18,20,0,0,28,0
-Araquanid,144,stat_points,3,,18.2%,,,27,0,0,32,7,0
-Araquanid,144,stat_points,4,,7.6%,,,32,32,0,0,2,0
-Araquanid,144,stat_points,5,,6.1%,,,32,32,1,0,0,0
-Araquanid,144,stat_points,6,,1.5%,,,32,0,0,32,2,0
-Araquanid,144,stat_points,7,,1.5%,,,32,0,2,32,0,0
-Araquanid,144,stat_points,8,,1.5%,,,32,0,13,21,0,0
-Araquanid,144,ability,1,Water Bubble,100.0%,,,,,,,,
+Araquanid,134,move,1,Liquidation,86.7%,,,,,,,,
+Araquanid,134,move,2,Wide Guard,79.7%,,,,,,,,
+Araquanid,134,move,3,Leech Life,76.6%,,,,,,,,
+Araquanid,134,move,4,Protect,51.6%,,,,,,,,
+Araquanid,134,move,5,Entrainment,20.3%,,,,,,,,
+Araquanid,134,move,6,Rain Dance,19.5%,,,,,,,,
+Araquanid,134,move,7,Sticky Web,13.3%,,,,,,,,
+Araquanid,134,move,8,Surf,13.3%,,,,,,,,
+Araquanid,134,move,9,Lunge,11.7%,,,,,,,,
+Araquanid,134,move,10,Infestation,7.8%,,,,,,,,
+Araquanid,134,held_item,1,Sitrus Berry,46.9%,,,,,,,,
+Araquanid,134,held_item,2,Mystic Water,18.8%,,,,,,,,
+Araquanid,134,held_item,3,Choice Band,11.7%,,,,,,,,
+Araquanid,134,held_item,4,Life Orb,7.8%,,,,,,,,
+Araquanid,134,held_item,5,White Herb,5.5%,,,,,,,,
+Araquanid,134,held_item,6,Leftovers,3.9%,,,,,,,,
+Araquanid,134,held_item,7,Weakness Policy,3.9%,,,,,,,,
+Araquanid,134,held_item,8,Mirror Herb,0.8%,,,,,,,,
+Araquanid,134,held_item,9,Eject Button,0.8%,,,,,,,,
+Araquanid,134,teammate,1,Regieleki,,,,,,,,,
+Araquanid,134,teammate,2,Dondozo,,,,,,,,,
+Araquanid,134,teammate,3,Dragonite,,,,,,,,,
+Araquanid,134,teammate,4,Staraptor,,,,,,,,,
+Araquanid,134,teammate,5,Raichu,,,,,,,,,
+Araquanid,134,teammate,6,Golisopod,,,,,,,,,
+Araquanid,134,teammate,7,Slowbro,,,,,,,,,
+Araquanid,134,teammate,8,Azumarill,,,,,,,,,
+Araquanid,134,teammate,9,Pelipper,,,,,,,,,
+Araquanid,134,teammate,10,Heatran,,,,,,,,,
+Araquanid,134,stat_alignment,1,Brave,39.1%,Attack,Speed,,,,,,
+Araquanid,134,stat_alignment,2,Careful,31.3%,Sp. Def,Sp. Atk,,,,,,
+Araquanid,134,stat_alignment,3,Adamant,16.4%,Attack,Sp. Atk,,,,,,
+Araquanid,134,stat_alignment,4,Quiet,10.2%,Sp. Atk,Speed,,,,,,
+Araquanid,134,stat_alignment,5,Modest,3.1%,Sp. Atk,Attack,,,,,,
+Araquanid,134,stat_points,1,,39.1%,,,32,32,2,0,0,0
+Araquanid,134,stat_points,2,,25.8%,,,18,20,0,0,28,0
+Araquanid,134,stat_points,3,,11.7%,,,27,0,0,32,7,0
+Araquanid,134,stat_points,4,,6.3%,,,32,32,0,0,2,0
+Araquanid,134,stat_points,5,,5.5%,,,12,32,0,0,0,22
+Araquanid,134,stat_points,6,,5.5%,,,32,0,32,0,2,0
+Araquanid,134,stat_points,7,,3.1%,,,32,32,1,0,0,0
+Araquanid,134,stat_points,8,,0.8%,,,32,0,0,32,2,0
+Araquanid,134,stat_points,9,,0.8%,,,32,0,2,32,0,0
+Araquanid,134,stat_points,10,,0.8%,,,32,0,13,21,0,0
+Araquanid,134,ability,1,Water Bubble,100.0%,,,,,,,,

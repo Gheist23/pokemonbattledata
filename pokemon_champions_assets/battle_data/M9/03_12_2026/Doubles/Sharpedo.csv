@@ -1,27 +1,31 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sharpedo,203,move,1,Protect,100.0%,,,,,,,,
-Sharpedo,203,move,2,Crunch,100.0%,,,,,,,,
-Sharpedo,203,move,3,Psychic Fangs,72.7%,,,,,,,,
-Sharpedo,203,move,4,Liquidation,72.7%,,,,,,,,
-Sharpedo,203,move,5,Waterfall,27.3%,,,,,,,,
-Sharpedo,203,move,6,Destiny Bond,27.3%,,,,,,,,
-Sharpedo,203,held_item,1,Sharpedonite,72.7%,,,,,,,,
-Sharpedo,203,held_item,2,Quick Claw,27.3%,,,,,,,,
-Sharpedo,203,teammate,1,Garchomp,,,,,,,,,
-Sharpedo,203,teammate,2,Rillaboom,,,,,,,,,
-Sharpedo,203,teammate,3,Gholdengo,,,,,,,,,
-Sharpedo,203,teammate,4,Politoed,,,,,,,,,
-Sharpedo,203,teammate,5,Pelipper,,,,,,,,,
-Sharpedo,203,teammate,6,Cobalion,,,,,,,,,
-Sharpedo,203,teammate,7,Charizard,,,,,,,,,
-Sharpedo,203,teammate,8,Annihilape,,,,,,,,,
-Sharpedo,203,teammate,9,Regidrago,,,,,,,,,
-Sharpedo,203,teammate,10,Basculegion,,,,,,,,,
-Sharpedo,203,stat_alignment,1,Careful,40.9%,Sp. Def,Sp. Atk,,,,,,
-Sharpedo,203,stat_alignment,2,Jolly,31.8%,Speed,Sp. Atk,,,,,,
-Sharpedo,203,stat_alignment,3,Lonely,27.3%,Attack,Defense,,,,,,
-Sharpedo,203,stat_points,1,,50.0%,,,32,0,0,0,32,2
-Sharpedo,203,stat_points,2,,27.3%,,,0,32,0,0,0,32
-Sharpedo,203,stat_points,3,,18.2%,,,32,32,0,0,0,2
-Sharpedo,203,stat_points,4,,4.5%,,,32,0,0,0,2,32
-Sharpedo,203,ability,1,Speed Boost,100.0%,,,,,,,,
+Sharpedo,172,move,1,Protect,100.0%,,,,,,,,
+Sharpedo,172,move,2,Crunch,100.0%,,,,,,,,
+Sharpedo,172,move,3,Psychic Fangs,75.9%,,,,,,,,
+Sharpedo,172,move,4,Liquidation,66.7%,,,,,,,,
+Sharpedo,172,move,5,Waterfall,24.1%,,,,,,,,
+Sharpedo,172,move,6,Destiny Bond,24.1%,,,,,,,,
+Sharpedo,172,move,7,Ice Fang,7.4%,,,,,,,,
+Sharpedo,172,move,8,Poison Fang,1.9%,,,,,,,,
+Sharpedo,172,held_item,1,Sharpedonite,75.9%,,,,,,,,
+Sharpedo,172,held_item,2,Quick Claw,24.1%,,,,,,,,
+Sharpedo,172,teammate,1,Rillaboom,,,,,,,,,
+Sharpedo,172,teammate,2,Garchomp,,,,,,,,,
+Sharpedo,172,teammate,3,Gholdengo,,,,,,,,,
+Sharpedo,172,teammate,4,Politoed,,,,,,,,,
+Sharpedo,172,teammate,5,Cobalion,,,,,,,,,
+Sharpedo,172,teammate,6,Pelipper,,,,,,,,,
+Sharpedo,172,teammate,7,Charizard,,,,,,,,,
+Sharpedo,172,teammate,8,Basculegion,,,,,,,,,
+Sharpedo,172,teammate,9,Annihilape,,,,,,,,,
+Sharpedo,172,teammate,10,Whimsicott,,,,,,,,,
+Sharpedo,172,stat_alignment,1,Careful,53.7%,Sp. Def,Sp. Atk,,,,,,
+Sharpedo,172,stat_alignment,2,Lonely,24.1%,Attack,Defense,,,,,,
+Sharpedo,172,stat_alignment,3,Jolly,13.0%,Speed,Sp. Atk,,,,,,
+Sharpedo,172,stat_alignment,4,Adamant,9.3%,Attack,Sp. Atk,,,,,,
+Sharpedo,172,stat_points,1,,57.4%,,,32,0,0,0,32,2
+Sharpedo,172,stat_points,2,,24.1%,,,0,32,0,0,0,32
+Sharpedo,172,stat_points,3,,9.3%,,,2,32,0,0,0,32
+Sharpedo,172,stat_points,4,,7.4%,,,32,32,0,0,0,2
+Sharpedo,172,stat_points,5,,1.9%,,,32,0,0,0,2,32
+Sharpedo,172,ability,1,Speed Boost,100.0%,,,,,,,,

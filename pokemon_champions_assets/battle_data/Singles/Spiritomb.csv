@@ -1,36 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Spiritomb,252,move,1,Curse,94.1%,,,,,,,,
-Spiritomb,252,move,2,Will-O-Wisp,70.6%,,,,,,,,
-Spiritomb,252,move,3,Foul Play,70.6%,,,,,,,,
-Spiritomb,252,move,4,Pain Split,58.8%,,,,,,,,
-Spiritomb,252,move,5,Trick Room,47.1%,,,,,,,,
-Spiritomb,252,move,6,Destiny Bond,35.3%,,,,,,,,
-Spiritomb,252,move,7,Taunt,5.9%,,,,,,,,
-Spiritomb,252,move,8,Sucker Punch,5.9%,,,,,,,,
-Spiritomb,252,move,9,Hex,5.9%,,,,,,,,
-Spiritomb,252,move,10,Poltergeist,5.9%,,,,,,,,
-Spiritomb,252,held_item,1,Sitrus Berry,76.5%,,,,,,,,
-Spiritomb,252,held_item,2,Leftovers,23.5%,,,,,,,,
-Spiritomb,252,teammate,1,Garchomp,,,,,,,,,
-Spiritomb,252,teammate,2,Lucario,,,,,,,,,
-Spiritomb,252,teammate,3,Milotic,,,,,,,,,
-Spiritomb,252,teammate,4,Porygon-Z,,,,,,,,,
-Spiritomb,252,teammate,5,Roserade,,,,,,,,,
-Spiritomb,252,teammate,6,Swampert,,,,,,,,,
-Spiritomb,252,teammate,7,Kecleon,,,,,,,,,
-Spiritomb,252,teammate,8,Latias,,,,,,,,,
-Spiritomb,252,teammate,9,Abomasnow,,,,,,,,,
-Spiritomb,252,teammate,10,Gliscor,,,,,,,,,
-Spiritomb,252,stat_alignment,1,Impish,41.2%,Defense,Sp. Atk,,,,,,
-Spiritomb,252,stat_alignment,2,Calm,17.6%,Sp. Def,Attack,,,,,,
-Spiritomb,252,stat_alignment,3,Careful,17.6%,Sp. Def,Sp. Atk,,,,,,
-Spiritomb,252,stat_alignment,4,Sassy,11.8%,Sp. Def,Speed,,,,,,
-Spiritomb,252,stat_alignment,5,Relaxed,11.8%,Defense,Speed,,,,,,
-Spiritomb,252,stat_points,1,,41.2%,,,32,0,32,0,2,0
-Spiritomb,252,stat_points,2,,23.5%,,,32,0,2,0,32,0
-Spiritomb,252,stat_points,3,,17.6%,,,30,0,18,0,18,0
-Spiritomb,252,stat_points,4,,5.9%,,,31,0,3,0,32,0
-Spiritomb,252,stat_points,5,,5.9%,,,32,0,32,1,1,0
-Spiritomb,252,stat_points,6,,5.9%,,,32,2,32,0,0,0
-Spiritomb,252,ability,1,Pressure,82.4%,,,,,,,,
-Spiritomb,252,ability,2,Infiltrator,17.6%,,,,,,,,
+Spiritomb,243,move,1,Will-O-Wisp,83.9%,,,,,,,,
+Spiritomb,243,move,2,Foul Play,61.3%,,,,,,,,
+Spiritomb,243,move,3,Curse,51.6%,,,,,,,,
+Spiritomb,243,move,4,Trick Room,35.5%,,,,,,,,
+Spiritomb,243,move,5,Pain Split,32.3%,,,,,,,,
+Spiritomb,243,move,6,Destiny Bond,29.0%,,,,,,,,
+Spiritomb,243,move,7,Sucker Punch,16.1%,,,,,,,,
+Spiritomb,243,move,8,Hex,16.1%,,,,,,,,
+Spiritomb,243,move,9,Poltergeist,16.1%,,,,,,,,
+Spiritomb,243,move,10,Memento,12.9%,,,,,,,,
+Spiritomb,243,held_item,1,Sitrus Berry,71.0%,,,,,,,,
+Spiritomb,243,held_item,2,Leftovers,12.9%,,,,,,,,
+Spiritomb,243,held_item,3,Choice Specs,9.7%,,,,,,,,
+Spiritomb,243,held_item,4,Focus Sash,6.5%,,,,,,,,
+Spiritomb,243,teammate,1,Garchomp,,,,,,,,,
+Spiritomb,243,teammate,2,Lucario,,,,,,,,,
+Spiritomb,243,teammate,3,Milotic,,,,,,,,,
+Spiritomb,243,teammate,4,Porygon-Z,,,,,,,,,
+Spiritomb,243,teammate,5,Roserade,,,,,,,,,
+Spiritomb,243,teammate,6,Glaceon,,,,,,,,,
+Spiritomb,243,teammate,7,Venusaur,,,,,,,,,
+Spiritomb,243,teammate,8,Ninetales-Alola,,,,,,,,,
+Spiritomb,243,teammate,9,Gyarados,,,,,,,,,
+Spiritomb,243,teammate,10,Swampert,,,,,,,,,
+Spiritomb,243,stat_alignment,1,Bold,22.6%,Defense,Attack,,,,,,
+Spiritomb,243,stat_alignment,2,Impish,22.6%,Defense,Sp. Atk,,,,,,
+Spiritomb,243,stat_alignment,3,Adamant,12.9%,Attack,Sp. Atk,,,,,,
+Spiritomb,243,stat_alignment,4,Modest,9.7%,Sp. Atk,Attack,,,,,,
+Spiritomb,243,stat_alignment,5,Calm,9.7%,Sp. Def,Attack,,,,,,
+Spiritomb,243,stat_alignment,6,Careful,9.7%,Sp. Def,Sp. Atk,,,,,,
+Spiritomb,243,stat_alignment,7,Sassy,6.5%,Sp. Def,Speed,,,,,,
+Spiritomb,243,stat_alignment,8,Relaxed,6.5%,Defense,Speed,,,,,,
+Spiritomb,243,stat_points,1,,32.3%,,,32,0,32,0,2,0
+Spiritomb,243,stat_points,2,,12.9%,,,32,0,2,0,32,0
+Spiritomb,243,stat_points,3,,12.9%,,,32,0,18,0,16,0
+Spiritomb,243,stat_points,4,,12.9%,,,32,32,0,0,2,0
+Spiritomb,243,stat_points,5,,9.7%,,,30,0,18,0,18,0
+Spiritomb,243,stat_points,6,,9.7%,,,32,0,0,25,0,9
+Spiritomb,243,stat_points,7,,3.2%,,,31,0,3,0,32,0
+Spiritomb,243,stat_points,8,,3.2%,,,32,0,32,1,1,0
+Spiritomb,243,stat_points,9,,3.2%,,,32,2,32,0,0,0
+Spiritomb,243,ability,1,Pressure,54.8%,,,,,,,,
+Spiritomb,243,ability,2,Infiltrator,45.2%,,,,,,,,

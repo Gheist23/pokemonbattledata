@@ -17,6 +17,7 @@ import { compact, pyFixed } from "./engine.js";
 import { fieldDependencyOn, fieldMember, teamAdjustment } from "./field-dependency.js";
 import { megaExclusivityOn, megaMember, teamAdjustment as megaTeamAdjustment } from "./mega-exclusivity.js";
 import { chargeOnce, sharedWeaknessOnceOn } from "./shared-weakness-once.js";
+import { judgeTurns, protectedTurnOn } from "./protected-turn.js";
 
 const TYPES = ["Normal", "Fire", "Water", "Electric", "Grass", "Ice", "Fighting", "Poison", "Ground", "Flying", "Psychic", "Bug", "Rock", "Ghost", "Dragon", "Dark", "Steel", "Fairy"];
 
@@ -509,6 +510,16 @@ export class TeamSynergy {
     // once from each side, under two titles. Kept once, here on V252's sorted list -- where the
     // app's rule sits, before V402 and V465 -- and V465 counts and scores the list it is handed.
     if (sharedWeaknessOnceOn(this.ev)) [bad] = chargeOnce(bad, a.name, b.name);
+    // V578 (builder/protected-turn.js): the board-control block above credited Fake Out and
+    // redirection for any field in `fields`, which also holds the one the partner's Ability puts
+    // up on entry. Judged here on V252's sorted list, where the app's rule sits, and re-sorted
+    // because a kept row is renamed after the move it covers.
+    if (protectedTurnOn(this.ev)) {
+      const tables = { setup: this.setup, speed: Object.keys(this.speedModes), setterMove: this.setterMove, spread: spreadKeys };
+      const entryFields = (p) => [this.setterAbility[p.ability_key] || "", ...(this.checks.abilityFields[p.ability] || ["", ""])].filter(Boolean);
+      const [judged, dropped, renamed] = judgeTurns(rows, { [a.name]: a, [b.name]: b }, tables, { [a.name]: entryFields(a), [b.name]: entryFields(b) });
+      if (dropped || renamed) rows = stableSorted(judged, byImpactThenTitle);
+    }
 
     // V402: a setter paired with the Ability that needs its field is worth 18.
     for (const [setter, beneficiary] of [[a, b], [b, a]]) {

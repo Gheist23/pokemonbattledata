@@ -1,41 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Polteageist,110,move,1,Shell Smash,100.0%,,,,,,,,
-Polteageist,110,move,2,Shadow Ball,88.2%,,,,,,,,
-Polteageist,110,move,3,Stored Power,70.7%,,,,,,,,
-Polteageist,110,move,4,Giga Drain,47.8%,,,,,,,,
-Polteageist,110,move,5,Baton Pass,45.8%,,,,,,,,
-Polteageist,110,move,6,Strength Sap,34.7%,,,,,,,,
-Polteageist,110,move,7,Substitute,5.9%,,,,,,,,
-Polteageist,110,move,8,Endure,3.8%,,,,,,,,
-Polteageist,110,move,9,Sucker Punch,2.0%,,,,,,,,
-Polteageist,110,move,10,Dark Pulse,0.9%,,,,,,,,
-Polteageist,110,held_item,1,Focus Sash,51.7%,,,,,,,,
-Polteageist,110,held_item,2,White Herb,43.3%,,,,,,,,
-Polteageist,110,held_item,3,Twisted Spoon,5.0%,,,,,,,,
+Polteageist,110,move,2,Shadow Ball,86.4%,,,,,,,,
+Polteageist,110,move,3,Stored Power,68.3%,,,,,,,,
+Polteageist,110,move,4,Baton Pass,51.8%,,,,,,,,
+Polteageist,110,move,5,Giga Drain,42.0%,,,,,,,,
+Polteageist,110,move,6,Strength Sap,33.1%,,,,,,,,
+Polteageist,110,move,7,Substitute,6.8%,,,,,,,,
+Polteageist,110,move,8,Sucker Punch,5.2%,,,,,,,,
+Polteageist,110,move,9,Endure,3.3%,,,,,,,,
+Polteageist,110,move,10,Curse,2.1%,,,,,,,,
+Polteageist,110,held_item,1,White Herb,47.7%,,,,,,,,
+Polteageist,110,held_item,2,Focus Sash,47.0%,,,,,,,,
+Polteageist,110,held_item,3,Twisted Spoon,3.5%,,,,,,,,
+Polteageist,110,held_item,4,Red Card,1.6%,,,,,,,,
+Polteageist,110,held_item,5,Sitrus Berry,0.1%,,,,,,,,
 Polteageist,110,teammate,1,Indeedee,,,,,,,,,
-Polteageist,110,teammate,2,Charizard,,,,,,,,,
-Polteageist,110,teammate,3,Garchomp,,,,,,,,,
+Polteageist,110,teammate,2,Garchomp,,,,,,,,,
+Polteageist,110,teammate,3,Charizard,,,,,,,,,
 Polteageist,110,teammate,4,Primarina,,,,,,,,,
 Polteageist,110,teammate,5,Clefable,,,,,,,,,
 Polteageist,110,teammate,6,Heracross,,,,,,,,,
-Polteageist,110,teammate,7,Cinderace,,,,,,,,,
-Polteageist,110,teammate,8,Ninetales-Alola,,,,,,,,,
-Polteageist,110,teammate,9,Salamence,,,,,,,,,
-Polteageist,110,teammate,10,Grimmsnarl,,,,,,,,,
-Polteageist,110,stat_alignment,1,Modest,55.6%,Sp. Atk,Attack,,,,,,
-Polteageist,110,stat_alignment,2,Timid,23.4%,Speed,Attack,,,,,,
-Polteageist,110,stat_alignment,3,Bold,19.0%,Defense,Attack,,,,,,
-Polteageist,110,stat_alignment,4,Impish,1.6%,Defense,Sp. Atk,,,,,,
-Polteageist,110,stat_alignment,5,Jolly,0.4%,Speed,Sp. Atk,,,,,,
-Polteageist,110,stat_points,1,,34.9%,,,2,0,0,32,0,32
-Polteageist,110,stat_points,2,,13.8%,,,32,0,0,32,0,0
-Polteageist,110,stat_points,3,,5.5%,,,32,0,12,0,0,22
-Polteageist,110,stat_points,4,,5.0%,,,7,0,15,29,0,15
-Polteageist,110,stat_points,5,,4.1%,,,32,0,2,0,0,32
-Polteageist,110,stat_points,6,,3.9%,,,14,0,0,26,0,26
-Polteageist,110,stat_points,7,,3.8%,,,0,0,2,32,0,32
-Polteageist,110,stat_points,8,,3.8%,,,14,0,25,0,0,27
-Polteageist,110,stat_points,9,,2.7%,,,19,0,25,0,0,22
-Polteageist,110,stat_points,10,,2.3%,,,24,0,29,0,0,13
-Polteageist,110,ability,1,Weak Armor,51.9%,,,,,,,,
-Polteageist,110,ability,2,Cursed Body,48.1%,,,,,,,,
+Polteageist,110,teammate,7,Gyarados,,,,,,,,,
+Polteageist,110,teammate,8,Salamence,,,,,,,,,
+Polteageist,110,teammate,9,Cinderace,,,,,,,,,
+Polteageist,110,teammate,10,Heatran,,,,,,,,,
+Polteageist,110,stat_alignment,1,Modest,46.9%,Sp. Atk,Attack,,,,,,
+Polteageist,110,stat_alignment,2,Timid,23.5%,Speed,Attack,,,,,,
+Polteageist,110,stat_alignment,3,Bold,22.4%,Defense,Attack,,,,,,
+Polteageist,110,stat_alignment,4,Jolly,2.1%,Speed,Sp. Atk,,,,,,
+Polteageist,110,stat_alignment,5,Calm,2.0%,Sp. Def,Attack,,,,,,
+Polteageist,110,stat_alignment,6,Hasty,1.9%,Speed,Defense,,,,,,
+Polteageist,110,stat_alignment,7,Impish,1.1%,Defense,Sp. Atk,,,,,,
+Polteageist,110,stat_points,1,,29.1%,,,2,0,0,32,0,32
+Polteageist,110,stat_points,2,,9.7%,,,32,0,0,32,0,0
+Polteageist,110,stat_points,3,,4.7%,,,32,0,12,0,0,22
+Polteageist,110,stat_points,4,,4.5%,,,19,0,25,0,0,22
+Polteageist,110,stat_points,5,,3.5%,,,0,0,2,32,0,32
+Polteageist,110,stat_points,6,,3.5%,,,7,0,15,29,0,15
+Polteageist,110,stat_points,7,,3.4%,,,32,0,2,0,0,32
+Polteageist,110,stat_points,8,,3.0%,,,4,0,32,0,0,30
+Polteageist,110,stat_points,9,,3.0%,,,2,0,32,0,0,32
+Polteageist,110,stat_points,10,,2.8%,,,14,0,25,0,0,27
+Polteageist,110,ability,1,Cursed Body,52.5%,,,,,,,,
+Polteageist,110,ability,2,Weak Armor,47.5%,,,,,,,,

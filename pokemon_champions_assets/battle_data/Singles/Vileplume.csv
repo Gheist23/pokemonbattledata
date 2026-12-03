@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Vileplume,201,move,1,Strength Sap,96.7%,,,,,,,,
-Vileplume,201,move,2,Leech Seed,96.7%,,,,,,,,
-Vileplume,201,move,3,Giga Drain,62.3%,,,,,,,,
-Vileplume,201,move,4,Sludge Bomb,41.0%,,,,,,,,
-Vileplume,201,move,5,Toxic,34.4%,,,,,,,,
-Vileplume,201,move,6,Sleep Powder,29.5%,,,,,,,,
-Vileplume,201,move,7,Sludge Wave,23.0%,,,,,,,,
-Vileplume,201,move,8,Protect,11.5%,,,,,,,,
-Vileplume,201,move,9,Pollen Puff,3.3%,,,,,,,,
-Vileplume,201,move,10,Moonblast,1.6%,,,,,,,,
-Vileplume,201,held_item,1,Rocky Helmet,41.0%,,,,,,,,
-Vileplume,201,held_item,2,Wide Lens,19.7%,,,,,,,,
-Vileplume,201,held_item,3,Sitrus Berry,18.0%,,,,,,,,
-Vileplume,201,held_item,4,Zoom Lens,8.2%,,,,,,,,
-Vileplume,201,held_item,5,Big Root,8.2%,,,,,,,,
-Vileplume,201,held_item,6,Leftovers,4.9%,,,,,,,,
-Vileplume,201,teammate,1,Latias,,,,,,,,,
-Vileplume,201,teammate,2,Heatran,,,,,,,,,
-Vileplume,201,teammate,3,Overqwil,,,,,,,,,
-Vileplume,201,teammate,4,Rotom-Heat,,,,,,,,,
-Vileplume,201,teammate,5,Golisopod,,,,,,,,,
-Vileplume,201,teammate,6,Basculegion,,,,,,,,,
-Vileplume,201,teammate,7,Starmie,,,,,,,,,
-Vileplume,201,teammate,8,Skarmory,,,,,,,,,
-Vileplume,201,teammate,9,Tyranitar,,,,,,,,,
-Vileplume,201,teammate,10,Ninetales-Alola,,,,,,,,,
-Vileplume,201,stat_alignment,1,Bold,95.1%,Defense,Attack,,,,,,
-Vileplume,201,stat_alignment,2,Calm,4.9%,Sp. Def,Attack,,,,,,
-Vileplume,201,stat_points,1,,27.9%,,,32,0,32,0,2,0
-Vileplume,201,stat_points,2,,19.7%,,,32,0,7,0,13,14
-Vileplume,201,stat_points,3,,18.0%,,,32,0,25,9,0,0
-Vileplume,201,stat_points,4,,16.4%,,,31,0,32,0,3,0
-Vileplume,201,stat_points,5,,6.6%,,,2,0,32,0,32,0
-Vileplume,201,stat_points,6,,4.9%,,,32,0,2,0,32,0
-Vileplume,201,stat_points,7,,3.3%,,,32,0,15,0,2,17
-Vileplume,201,stat_points,8,,1.6%,,,31,0,31,0,4,0
-Vileplume,201,stat_points,9,,1.6%,,,32,0,32,0,1,1
-Vileplume,201,ability,1,Effect Spore,77.0%,,,,,,,,
-Vileplume,201,ability,2,Chlorophyll,23.0%,,,,,,,,
+Vileplume,183,move,1,Strength Sap,98.4%,,,,,,,,
+Vileplume,183,move,2,Leech Seed,98.4%,,,,,,,,
+Vileplume,183,move,3,Sleep Powder,50.0%,,,,,,,,
+Vileplume,183,move,4,Giga Drain,46.0%,,,,,,,,
+Vileplume,183,move,5,Sludge Bomb,37.1%,,,,,,,,
+Vileplume,183,move,6,Sludge Wave,29.0%,,,,,,,,
+Vileplume,183,move,7,Toxic,17.7%,,,,,,,,
+Vileplume,183,move,8,Acid Spray,12.1%,,,,,,,,
+Vileplume,183,move,9,Protect,5.6%,,,,,,,,
+Vileplume,183,move,10,Moonblast,4.0%,,,,,,,,
+Vileplume,183,held_item,1,Wide Lens,25.8%,,,,,,,,
+Vileplume,183,held_item,2,Zoom Lens,22.6%,,,,,,,,
+Vileplume,183,held_item,3,Rocky Helmet,21.0%,,,,,,,,
+Vileplume,183,held_item,4,Leftovers,12.9%,,,,,,,,
+Vileplume,183,held_item,5,Sitrus Berry,8.9%,,,,,,,,
+Vileplume,183,held_item,6,Big Root,8.9%,,,,,,,,
+Vileplume,183,teammate,1,Tyranitar,,,,,,,,,
+Vileplume,183,teammate,2,Rotom-Heat,,,,,,,,,
+Vileplume,183,teammate,3,Latias,,,,,,,,,
+Vileplume,183,teammate,4,Golisopod,,,,,,,,,
+Vileplume,183,teammate,5,Gliscor,,,,,,,,,
+Vileplume,183,teammate,6,Lucario,,,,,,,,,
+Vileplume,183,teammate,7,Kingambit,,,,,,,,,
+Vileplume,183,teammate,8,Heatran,,,,,,,,,
+Vileplume,183,teammate,9,Salamence,,,,,,,,,
+Vileplume,183,teammate,10,Dondozo,,,,,,,,,
+Vileplume,183,stat_alignment,1,Bold,78.2%,Defense,Attack,,,,,,
+Vileplume,183,stat_alignment,2,Calm,18.5%,Sp. Def,Attack,,,,,,
+Vileplume,183,stat_alignment,3,Relaxed,3.2%,Defense,Speed,,,,,,
+Vileplume,183,stat_points,1,,27.4%,,,32,0,32,0,2,0
+Vileplume,183,stat_points,2,,25.8%,,,32,0,7,0,13,14
+Vileplume,183,stat_points,3,,18.5%,,,32,0,2,0,32,0
+Vileplume,183,stat_points,4,,12.9%,,,31,0,32,0,3,0
+Vileplume,183,stat_points,5,,8.9%,,,32,0,25,9,0,0
+Vileplume,183,stat_points,6,,3.2%,,,2,0,32,0,32,0
+Vileplume,183,stat_points,7,,1.6%,,,32,0,15,0,2,17
+Vileplume,183,stat_points,8,,0.8%,,,31,0,31,0,4,0
+Vileplume,183,stat_points,9,,0.8%,,,32,0,32,0,1,1
+Vileplume,183,ability,1,Effect Spore,72.6%,,,,,,,,
+Vileplume,183,ability,2,Chlorophyll,27.4%,,,,,,,,

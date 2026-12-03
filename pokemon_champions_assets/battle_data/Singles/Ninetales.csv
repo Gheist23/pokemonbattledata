@@ -1,39 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ninetales,187,move,1,Solar Beam,59.8%,,,,,,,,
-Ninetales,187,move,2,Overheat,58.5%,,,,,,,,
-Ninetales,187,move,3,Encore,41.5%,,,,,,,,
-Ninetales,187,move,4,Will-O-Wisp,41.5%,,,,,,,,
-Ninetales,187,move,5,Memento,39.0%,,,,,,,,
-Ninetales,187,move,6,Scorching Sands,36.6%,,,,,,,,
-Ninetales,187,move,7,Flamethrower,30.5%,,,,,,,,
-Ninetales,187,move,8,Weather Ball,23.2%,,,,,,,,
-Ninetales,187,move,9,Dark Pulse,17.1%,,,,,,,,
-Ninetales,187,move,10,Power Swap,15.9%,,,,,,,,
-Ninetales,187,held_item,1,Heat Rock,51.2%,,,,,,,,
-Ninetales,187,held_item,2,Choice Specs,20.7%,,,,,,,,
-Ninetales,187,held_item,3,Eject Button,15.9%,,,,,,,,
-Ninetales,187,held_item,4,Focus Sash,7.3%,,,,,,,,
-Ninetales,187,held_item,5,White Herb,4.9%,,,,,,,,
-Ninetales,187,teammate,1,Venusaur,,,,,,,,,
-Ninetales,187,teammate,2,Garchomp,,,,,,,,,
-Ninetales,187,teammate,3,Corviknight,,,,,,,,,
-Ninetales,187,teammate,4,Terrakion,,,,,,,,,
-Ninetales,187,teammate,5,Kecleon,,,,,,,,,
-Ninetales,187,teammate,6,Baxcalibur,,,,,,,,,
-Ninetales,187,teammate,7,Clefable,,,,,,,,,
-Ninetales,187,teammate,8,Greninja-Bond,,,,,,,,,
-Ninetales,187,teammate,9,Azumarill,,,,,,,,,
-Ninetales,187,teammate,10,Zangoose,,,,,,,,,
-Ninetales,187,stat_alignment,1,Timid,68.3%,Speed,Attack,,,,,,
-Ninetales,187,stat_alignment,2,Modest,26.8%,Sp. Atk,Attack,,,,,,
-Ninetales,187,stat_alignment,3,Mild,3.7%,Sp. Atk,Defense,,,,,,
-Ninetales,187,stat_alignment,4,Bold,1.2%,Defense,Attack,,,,,,
-Ninetales,187,stat_points,1,,39.0%,,,1,0,1,32,0,32
-Ninetales,187,stat_points,2,,18.3%,,,0,0,0,32,2,32
-Ninetales,187,stat_points,3,,17.1%,,,32,0,2,32,0,0
-Ninetales,187,stat_points,4,,14.6%,,,32,0,2,0,0,32
-Ninetales,187,stat_points,5,,4.9%,,,2,0,0,32,0,32
-Ninetales,187,stat_points,6,,3.7%,,,31,0,0,0,14,21
-Ninetales,187,stat_points,7,,1.2%,,,23,0,5,18,20,0
-Ninetales,187,stat_points,8,,1.2%,,,32,0,32,0,0,1
-Ninetales,187,ability,1,Drought,100.0%,,,,,,,,
+Ninetales,190,move,1,Solar Beam,68.8%,,,,,,,,
+Ninetales,190,move,2,Overheat,50.5%,,,,,,,,
+Ninetales,190,move,3,Flamethrower,41.3%,,,,,,,,
+Ninetales,190,move,4,Memento,33.9%,,,,,,,,
+Ninetales,190,move,5,Scorching Sands,33.9%,,,,,,,,
+Ninetales,190,move,6,Will-O-Wisp,33.0%,,,,,,,,
+Ninetales,190,move,7,Encore,32.1%,,,,,,,,
+Ninetales,190,move,8,Weather Ball,22.9%,,,,,,,,
+Ninetales,190,move,9,Dark Pulse,18.3%,,,,,,,,
+Ninetales,190,move,10,Nasty Plot,15.6%,,,,,,,,
+Ninetales,190,held_item,1,Heat Rock,56.0%,,,,,,,,
+Ninetales,190,held_item,2,Choice Specs,21.1%,,,,,,,,
+Ninetales,190,held_item,3,Eject Button,11.9%,,,,,,,,
+Ninetales,190,held_item,4,Focus Sash,5.5%,,,,,,,,
+Ninetales,190,held_item,5,White Herb,3.7%,,,,,,,,
+Ninetales,190,held_item,6,Life Orb,1.8%,,,,,,,,
+Ninetales,190,teammate,1,Venusaur,,,,,,,,,
+Ninetales,190,teammate,2,Garchomp,,,,,,,,,
+Ninetales,190,teammate,3,Corviknight,,,,,,,,,
+Ninetales,190,teammate,4,Zangoose,,,,,,,,,
+Ninetales,190,teammate,5,Baxcalibur,,,,,,,,,
+Ninetales,190,teammate,6,Terrakion,,,,,,,,,
+Ninetales,190,teammate,7,Kecleon,,,,,,,,,
+Ninetales,190,teammate,8,Azumarill,,,,,,,,,
+Ninetales,190,teammate,9,Clefable,,,,,,,,,
+Ninetales,190,teammate,10,Greninja-Bond,,,,,,,,,
+Ninetales,190,stat_alignment,1,Timid,57.8%,Speed,Attack,,,,,,
+Ninetales,190,stat_alignment,2,Modest,38.5%,Sp. Atk,Attack,,,,,,
+Ninetales,190,stat_alignment,3,Mild,2.8%,Sp. Atk,Defense,,,,,,
+Ninetales,190,stat_alignment,4,Bold,0.9%,Defense,Attack,,,,,,
+Ninetales,190,stat_points,1,,29.4%,,,1,0,1,32,0,32
+Ninetales,190,stat_points,2,,22.0%,,,2,0,0,32,0,32
+Ninetales,190,stat_points,3,,18.3%,,,32,0,2,32,0,0
+Ninetales,190,stat_points,4,,13.8%,,,0,0,0,32,2,32
+Ninetales,190,stat_points,5,,11.9%,,,32,0,2,0,0,32
+Ninetales,190,stat_points,6,,2.8%,,,31,0,0,0,14,21
+Ninetales,190,stat_points,7,,0.9%,,,23,0,5,18,20,0
+Ninetales,190,stat_points,8,,0.9%,,,32,0,32,0,0,1
+Ninetales,190,ability,1,Drought,100.0%,,,,,,,,

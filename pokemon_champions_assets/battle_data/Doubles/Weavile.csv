@@ -1,39 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Weavile,111,move,1,Fake Out,86.3%,,,,,,,,
-Weavile,111,move,2,Triple Axel,66.2%,,,,,,,,
-Weavile,111,move,3,Knock Off,63.3%,,,,,,,,
-Weavile,111,move,4,Throat Chop,35.3%,,,,,,,,
-Weavile,111,move,5,Ice Spinner,33.1%,,,,,,,,
-Weavile,111,move,6,Ice Shard,29.5%,,,,,,,,
-Weavile,111,move,7,Surf,28.1%,,,,,,,,
-Weavile,111,move,8,Protect,20.1%,,,,,,,,
-Weavile,111,move,9,Feint,18.7%,,,,,,,,
-Weavile,111,move,10,Low Kick,13.7%,,,,,,,,
-Weavile,111,held_item,1,Focus Sash,63.3%,,,,,,,,
-Weavile,111,held_item,2,Wide Lens,15.8%,,,,,,,,
-Weavile,111,held_item,3,Never-Melt Ice,12.2%,,,,,,,,
-Weavile,111,held_item,4,Life Orb,4.3%,,,,,,,,
-Weavile,111,held_item,5,White Herb,2.2%,,,,,,,,
-Weavile,111,held_item,6,King's Rock,2.2%,,,,,,,,
-Weavile,111,teammate,1,Heatran,,,,,,,,,
-Weavile,111,teammate,2,Primarina,,,,,,,,,
-Weavile,111,teammate,3,Rillaboom,,,,,,,,,
-Weavile,111,teammate,4,Sneasler,,,,,,,,,
-Weavile,111,teammate,5,Raichu,,,,,,,,,
-Weavile,111,teammate,6,Farigiraf,,,,,,,,,
-Weavile,111,teammate,7,Metagross,,,,,,,,,
-Weavile,111,teammate,8,Grapploct,,,,,,,,,
-Weavile,111,teammate,9,Salamence,,,,,,,,,
-Weavile,111,teammate,10,Whimsicott,,,,,,,,,
-Weavile,111,stat_alignment,1,Jolly,89.2%,Speed,Sp. Atk,,,,,,
-Weavile,111,stat_alignment,2,Adamant,10.8%,Attack,Sp. Atk,,,,,,
-Weavile,111,stat_points,1,,76.3%,,,2,32,0,0,0,32
-Weavile,111,stat_points,2,,7.9%,,,1,32,1,0,0,32
-Weavile,111,stat_points,3,,5.0%,,,3,32,0,0,0,31
-Weavile,111,stat_points,4,,3.6%,,,0,32,0,0,1,32
-Weavile,111,stat_points,5,,2.9%,,,5,32,1,0,0,28
-Weavile,111,stat_points,6,,2.2%,,,0,32,2,0,0,32
-Weavile,111,stat_points,7,,1.4%,,,1,32,0,0,1,32
-Weavile,111,stat_points,8,,0.7%,,,0,32,1,0,0,32
-Weavile,111,ability,1,Pickpocket,66.2%,,,,,,,,
-Weavile,111,ability,2,Pressure,33.8%,,,,,,,,
+Weavile,102,move,1,Fake Out,88.7%,,,,,,,,
+Weavile,102,move,2,Triple Axel,74.3%,,,,,,,,
+Weavile,102,move,3,Knock Off,70.8%,,,,,,,,
+Weavile,102,move,4,Throat Chop,28.4%,,,,,,,,
+Weavile,102,move,5,Ice Spinner,25.3%,,,,,,,,
+Weavile,102,move,6,Surf,24.9%,,,,,,,,
+Weavile,102,move,7,Protect,21.8%,,,,,,,,
+Weavile,102,move,8,Ice Shard,20.2%,,,,,,,,
+Weavile,102,move,9,Low Kick,15.2%,,,,,,,,
+Weavile,102,move,10,Feint,11.7%,,,,,,,,
+Weavile,102,held_item,1,Focus Sash,54.5%,,,,,,,,
+Weavile,102,held_item,2,Wide Lens,19.5%,,,,,,,,
+Weavile,102,held_item,3,Never-Melt Ice,11.3%,,,,,,,,
+Weavile,102,held_item,4,Life Orb,7.4%,,,,,,,,
+Weavile,102,held_item,5,Assault Vest,5.1%,,,,,,,,
+Weavile,102,held_item,6,White Herb,1.2%,,,,,,,,
+Weavile,102,held_item,7,King's Rock,1.2%,,,,,,,,
+Weavile,102,teammate,1,Heatran,,,,,,,,,
+Weavile,102,teammate,2,Rillaboom,,,,,,,,,
+Weavile,102,teammate,3,Primarina,,,,,,,,,
+Weavile,102,teammate,4,Sneasler,,,,,,,,,
+Weavile,102,teammate,5,Salamence,,,,,,,,,
+Weavile,102,teammate,6,Whimsicott,,,,,,,,,
+Weavile,102,teammate,7,Regieleki,,,,,,,,,
+Weavile,102,teammate,8,Raichu,,,,,,,,,
+Weavile,102,teammate,9,Latias,,,,,,,,,
+Weavile,102,teammate,10,Basculegion,,,,,,,,,
+Weavile,102,stat_alignment,1,Jolly,90.3%,Speed,Sp. Atk,,,,,,
+Weavile,102,stat_alignment,2,Adamant,9.7%,Attack,Sp. Atk,,,,,,
+Weavile,102,stat_points,1,,64.6%,,,2,32,0,0,0,32
+Weavile,102,stat_points,2,,8.6%,,,1,32,1,0,0,32
+Weavile,102,stat_points,3,,6.6%,,,3,32,0,0,0,31
+Weavile,102,stat_points,4,,5.1%,,,0,32,2,0,0,32
+Weavile,102,stat_points,5,,5.1%,,,1,32,0,0,1,32
+Weavile,102,stat_points,6,,4.7%,,,16,10,0,0,8,32
+Weavile,102,stat_points,7,,1.9%,,,0,32,0,0,1,32
+Weavile,102,stat_points,8,,1.6%,,,5,32,1,0,0,28
+Weavile,102,stat_points,9,,1.2%,,,1,32,0,0,0,32
+Weavile,102,stat_points,10,,0.4%,,,0,32,1,0,0,32
+Weavile,102,ability,1,Pickpocket,58.0%,,,,,,,,
+Weavile,102,ability,2,Pressure,42.0%,,,,,,,,

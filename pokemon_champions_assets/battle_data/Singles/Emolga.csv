@@ -1,45 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Emolga,188,move,1,Nuzzle,84.1%,,,,,,,,
-Emolga,188,move,2,Roost,58.5%,,,,,,,,
-Emolga,188,move,3,Charm,50.0%,,,,,,,,
-Emolga,188,move,4,Air Slash,46.3%,,,,,,,,
-Emolga,188,move,5,Taunt,43.9%,,,,,,,,
-Emolga,188,move,6,Volt Switch,35.4%,,,,,,,,
-Emolga,188,move,7,Encore,26.8%,,,,,,,,
-Emolga,188,move,8,Tailwind,26.8%,,,,,,,,
-Emolga,188,move,9,Thunderbolt,13.4%,,,,,,,,
-Emolga,188,move,10,Energy Ball,9.8%,,,,,,,,
-Emolga,188,held_item,1,Rocky Helmet,53.7%,,,,,,,,
-Emolga,188,held_item,2,Focus Sash,23.2%,,,,,,,,
-Emolga,188,held_item,3,Choice Specs,9.8%,,,,,,,,
-Emolga,188,held_item,4,Leftovers,7.3%,,,,,,,,
-Emolga,188,held_item,5,Sitrus Berry,3.7%,,,,,,,,
-Emolga,188,held_item,6,Yache Berry,1.2%,,,,,,,,
-Emolga,188,held_item,7,Flame Orb,1.2%,,,,,,,,
-Emolga,188,teammate,1,Heatran,,,,,,,,,
-Emolga,188,teammate,2,Rillaboom,,,,,,,,,
-Emolga,188,teammate,3,Pawmot,,,,,,,,,
-Emolga,188,teammate,4,Dondozo,,,,,,,,,
-Emolga,188,teammate,5,Salamence,,,,,,,,,
-Emolga,188,teammate,6,Primarina,,,,,,,,,
-Emolga,188,teammate,7,Latias,,,,,,,,,
-Emolga,188,teammate,8,Chandelure,,,,,,,,,
-Emolga,188,teammate,9,Terrakion,,,,,,,,,
-Emolga,188,teammate,10,Excadrill,,,,,,,,,
-Emolga,188,stat_alignment,1,Bold,48.8%,Defense,Attack,,,,,,
-Emolga,188,stat_alignment,2,Timid,36.6%,Speed,Attack,,,,,,
-Emolga,188,stat_alignment,3,Calm,11.0%,Sp. Def,Attack,,,,,,
-Emolga,188,stat_alignment,4,Jolly,2.4%,Speed,Sp. Atk,,,,,,
-Emolga,188,stat_alignment,5,Impish,1.2%,Defense,Sp. Atk,,,,,,
-Emolga,188,stat_points,1,,40.2%,,,32,0,32,0,2,0
-Emolga,188,stat_points,2,,11.0%,,,1,0,0,32,1,32
-Emolga,188,stat_points,3,,11.0%,,,29,0,0,0,5,32
-Emolga,188,stat_points,4,,7.3%,,,13,0,0,21,0,32
-Emolga,188,stat_points,5,,7.3%,,,32,0,17,0,16,1
-Emolga,188,stat_points,6,,6.1%,,,31,0,32,0,3,0
-Emolga,188,stat_points,7,,3.7%,,,1,0,1,32,0,32
-Emolga,188,stat_points,8,,3.7%,,,32,0,17,0,17,0
-Emolga,188,stat_points,9,,2.4%,,,31,0,32,0,0,3
-Emolga,188,stat_points,10,,2.4%,,,32,0,0,2,0,32
-Emolga,188,ability,1,Static,74.4%,,,,,,,,
-Emolga,188,ability,2,Motor Drive,25.6%,,,,,,,,
+Emolga,200,move,1,Nuzzle,85.3%,,,,,,,,
+Emolga,200,move,2,Roost,60.0%,,,,,,,,
+Emolga,200,move,3,Charm,50.5%,,,,,,,,
+Emolga,200,move,4,Taunt,46.3%,,,,,,,,
+Emolga,200,move,5,Air Slash,44.2%,,,,,,,,
+Emolga,200,move,6,Volt Switch,32.6%,,,,,,,,
+Emolga,200,move,7,Tailwind,28.4%,,,,,,,,
+Emolga,200,move,8,Encore,25.3%,,,,,,,,
+Emolga,200,move,9,Thunderbolt,13.7%,,,,,,,,
+Emolga,200,move,10,Energy Ball,9.5%,,,,,,,,
+Emolga,200,held_item,1,Rocky Helmet,56.8%,,,,,,,,
+Emolga,200,held_item,2,Focus Sash,21.1%,,,,,,,,
+Emolga,200,held_item,3,Choice Specs,9.5%,,,,,,,,
+Emolga,200,held_item,4,Leftovers,6.3%,,,,,,,,
+Emolga,200,held_item,5,Sitrus Berry,3.2%,,,,,,,,
+Emolga,200,held_item,6,Yache Berry,1.1%,,,,,,,,
+Emolga,200,held_item,7,Flame Orb,1.1%,,,,,,,,
+Emolga,200,held_item,8,Eject Button,1.1%,,,,,,,,
+Emolga,200,teammate,1,Heatran,,,,,,,,,
+Emolga,200,teammate,2,Pawmot,,,,,,,,,
+Emolga,200,teammate,3,Rillaboom,,,,,,,,,
+Emolga,200,teammate,4,Dondozo,,,,,,,,,
+Emolga,200,teammate,5,Salamence,,,,,,,,,
+Emolga,200,teammate,6,Primarina,,,,,,,,,
+Emolga,200,teammate,7,Latias,,,,,,,,,
+Emolga,200,teammate,8,Terrakion,,,,,,,,,
+Emolga,200,teammate,9,Chandelure,,,,,,,,,
+Emolga,200,teammate,10,Sneasler,,,,,,,,,
+Emolga,200,stat_alignment,1,Bold,48.4%,Defense,Attack,,,,,,
+Emolga,200,stat_alignment,2,Timid,35.8%,Speed,Attack,,,,,,
+Emolga,200,stat_alignment,3,Calm,11.6%,Sp. Def,Attack,,,,,,
+Emolga,200,stat_alignment,4,Jolly,2.1%,Speed,Sp. Atk,,,,,,
+Emolga,200,stat_alignment,5,Impish,2.1%,Defense,Sp. Atk,,,,,,
+Emolga,200,stat_points,1,,41.1%,,,32,0,32,0,2,0
+Emolga,200,stat_points,2,,10.5%,,,1,0,0,32,1,32
+Emolga,200,stat_points,3,,9.5%,,,29,0,0,0,5,32
+Emolga,200,stat_points,4,,8.4%,,,32,0,17,0,16,1
+Emolga,200,stat_points,5,,6.3%,,,13,0,0,21,0,32
+Emolga,200,stat_points,6,,6.3%,,,31,0,32,0,3,0
+Emolga,200,stat_points,7,,4.2%,,,1,0,1,32,0,32
+Emolga,200,stat_points,8,,3.2%,,,32,0,17,0,17,0
+Emolga,200,stat_points,9,,2.1%,,,31,0,32,0,0,3
+Emolga,200,stat_points,10,,2.1%,,,32,0,0,2,0,32
+Emolga,200,ability,1,Static,66.3%,,,,,,,,
+Emolga,200,ability,2,Motor Drive,33.7%,,,,,,,,

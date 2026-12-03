@@ -1,45 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Forretress,171,move,1,Body Press,55.4%,,,,,,,,
-Forretress,171,move,2,Stealth Rock,43.0%,,,,,,,,
-Forretress,171,move,3,Explosion,38.8%,,,,,,,,
-Forretress,171,move,4,Earthquake,35.5%,,,,,,,,
-Forretress,171,move,5,Volt Switch,28.9%,,,,,,,,
-Forretress,171,move,6,Ice Spinner,28.1%,,,,,,,,
-Forretress,171,move,7,Toxic Spikes,24.8%,,,,,,,,
-Forretress,171,move,8,Protect,22.3%,,,,,,,,
-Forretress,171,move,9,Sand Tomb,22.3%,,,,,,,,
-Forretress,171,move,10,Iron Defense,22.3%,,,,,,,,
-Forretress,171,held_item,1,Leftovers,37.2%,,,,,,,,
-Forretress,171,held_item,2,Choice Band,31.4%,,,,,,,,
-Forretress,171,held_item,3,Rocky Helmet,19.0%,,,,,,,,
-Forretress,171,held_item,4,Normal Gem,4.1%,,,,,,,,
-Forretress,171,held_item,5,Red Card,3.3%,,,,,,,,
-Forretress,171,held_item,6,Quick Claw,2.5%,,,,,,,,
-Forretress,171,held_item,7,Expert Belt,2.5%,,,,,,,,
-Forretress,171,teammate,1,Bellibolt,,,,,,,,,
-Forretress,171,teammate,2,Vanilluxe,,,,,,,,,
-Forretress,171,teammate,3,Scovillain,,,,,,,,,
-Forretress,171,teammate,4,Samurott,,,,,,,,,
-Forretress,171,teammate,5,Toucannon,,,,,,,,,
-Forretress,171,teammate,6,Heatran,,,,,,,,,
-Forretress,171,teammate,7,Pelipper,,,,,,,,,
-Forretress,171,teammate,8,Primarina,,,,,,,,,
-Forretress,171,teammate,9,Grimmsnarl,,,,,,,,,
-Forretress,171,teammate,10,Meowscarada,,,,,,,,,
-Forretress,171,stat_alignment,1,Adamant,39.7%,Attack,Sp. Atk,,,,,,
-Forretress,171,stat_alignment,2,Impish,27.3%,Defense,Sp. Atk,,,,,,
-Forretress,171,stat_alignment,3,Calm,13.2%,Sp. Def,Attack,,,,,,
-Forretress,171,stat_alignment,4,Relaxed,12.4%,Defense,Speed,,,,,,
-Forretress,171,stat_alignment,5,Careful,5.8%,Sp. Def,Sp. Atk,,,,,,
-Forretress,171,stat_alignment,6,Brave,1.7%,Attack,Speed,,,,,,
-Forretress,171,stat_points,1,,33.1%,,,0,32,32,0,0,0
-Forretress,171,stat_points,2,,22.3%,,,31,0,32,0,0,3
-Forretress,171,stat_points,3,,16.5%,,,32,0,2,0,32,0
-Forretress,171,stat_points,4,,8.3%,,,31,0,32,0,3,0
-Forretress,171,stat_points,5,,4.1%,,,2,32,0,0,0,32
-Forretress,171,stat_points,6,,4.1%,,,32,0,32,0,2,0
-Forretress,171,stat_points,7,,3.3%,,,32,0,32,1,1,0
-Forretress,171,stat_points,8,,2.5%,,,24,0,10,0,32,0
-Forretress,171,stat_points,9,,2.5%,,,32,32,2,0,0,0
-Forretress,171,stat_points,10,,0.8%,,,31,0,20,0,15,0
-Forretress,171,ability,1,Sturdy,100.0%,,,,,,,,
+Forretress,178,move,1,Body Press,52.4%,,,,,,,,
+Forretress,178,move,2,Stealth Rock,47.6%,,,,,,,,
+Forretress,178,move,3,Volt Switch,38.8%,,,,,,,,
+Forretress,178,move,4,Explosion,32.7%,,,,,,,,
+Forretress,178,move,5,Earthquake,29.3%,,,,,,,,
+Forretress,178,move,6,Pain Split,26.5%,,,,,,,,
+Forretress,178,move,7,Toxic Spikes,24.5%,,,,,,,,
+Forretress,178,move,8,Ice Spinner,23.1%,,,,,,,,
+Forretress,178,move,9,Protect,18.4%,,,,,,,,
+Forretress,178,move,10,Sand Tomb,18.4%,,,,,,,,
+Forretress,178,held_item,1,Leftovers,36.7%,,,,,,,,
+Forretress,178,held_item,2,Choice Band,25.9%,,,,,,,,
+Forretress,178,held_item,3,Rocky Helmet,18.4%,,,,,,,,
+Forretress,178,held_item,4,Sitrus Berry,6.8%,,,,,,,,
+Forretress,178,held_item,5,Normal Gem,3.4%,,,,,,,,
+Forretress,178,held_item,6,Red Card,2.7%,,,,,,,,
+Forretress,178,held_item,7,Chesto Berry,2.0%,,,,,,,,
+Forretress,178,held_item,8,Quick Claw,2.0%,,,,,,,,
+Forretress,178,held_item,9,Expert Belt,2.0%,,,,,,,,
+Forretress,178,teammate,1,Scovillain,,,,,,,,,
+Forretress,178,teammate,2,Bellibolt,,,,,,,,,
+Forretress,178,teammate,3,Vanilluxe,,,,,,,,,
+Forretress,178,teammate,4,Samurott,,,,,,,,,
+Forretress,178,teammate,5,Toucannon,,,,,,,,,
+Forretress,178,teammate,6,Primarina,,,,,,,,,
+Forretress,178,teammate,7,Meowscarada,,,,,,,,,
+Forretress,178,teammate,8,Heatran,,,,,,,,,
+Forretress,178,teammate,9,Pelipper,,,,,,,,,
+Forretress,178,teammate,10,Grimmsnarl,,,,,,,,,
+Forretress,178,stat_alignment,1,Adamant,32.7%,Attack,Sp. Atk,,,,,,
+Forretress,178,stat_alignment,2,Impish,24.5%,Defense,Sp. Atk,,,,,,
+Forretress,178,stat_alignment,3,Relaxed,21.8%,Defense,Speed,,,,,,
+Forretress,178,stat_alignment,4,Calm,10.9%,Sp. Def,Attack,,,,,,
+Forretress,178,stat_alignment,5,Brave,5.4%,Attack,Speed,,,,,,
+Forretress,178,stat_alignment,6,Careful,4.8%,Sp. Def,Sp. Atk,,,,,,
+Forretress,178,stat_points,1,,27.2%,,,0,32,32,0,0,0
+Forretress,178,stat_points,2,,18.4%,,,31,0,32,0,0,3
+Forretress,178,stat_points,3,,13.6%,,,32,0,2,0,32,0
+Forretress,178,stat_points,4,,11.6%,,,32,0,32,0,2,0
+Forretress,178,stat_points,5,,6.8%,,,31,0,32,0,3,0
+Forretress,178,stat_points,6,,6.1%,,,31,0,20,0,15,0
+Forretress,178,stat_points,7,,4.1%,,,32,32,0,0,2,0
+Forretress,178,stat_points,8,,3.4%,,,2,32,0,0,0,32
+Forretress,178,stat_points,9,,2.7%,,,32,0,32,1,1,0
+Forretress,178,stat_points,10,,2.0%,,,24,0,10,0,32,0
+Forretress,178,ability,1,Sturdy,100.0%,,,,,,,,

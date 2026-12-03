@@ -1,33 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Runerigus,194,move,1,Trick Room,100.0%,,,,,,,,
-Runerigus,194,move,2,Earthquake,69.6%,,,,,,,,
-Runerigus,194,move,3,Poltergeist,60.9%,,,,,,,,
-Runerigus,194,move,4,Skill Swap,47.8%,,,,,,,,
-Runerigus,194,move,5,Will-O-Wisp,26.1%,,,,,,,,
-Runerigus,194,move,6,Body Press,26.1%,,,,,,,,
-Runerigus,194,move,7,Fake Tears,17.4%,,,,,,,,
-Runerigus,194,move,8,Ally Switch,17.4%,,,,,,,,
-Runerigus,194,move,9,Protect,13.0%,,,,,,,,
-Runerigus,194,move,10,Sand Tomb,13.0%,,,,,,,,
-Runerigus,194,held_item,1,Sitrus Berry,82.6%,,,,,,,,
-Runerigus,194,held_item,2,Mental Herb,17.4%,,,,,,,,
-Runerigus,194,teammate,1,Charizard,,,,,,,,,
-Runerigus,194,teammate,2,Politoed,,,,,,,,,
-Runerigus,194,teammate,3,Grimmsnarl,,,,,,,,,
-Runerigus,194,teammate,4,Archaludon,,,,,,,,,
-Runerigus,194,teammate,5,Garchomp,,,,,,,,,
-Runerigus,194,teammate,6,Rillaboom,,,,,,,,,
-Runerigus,194,teammate,7,Primarina,,,,,,,,,
-Runerigus,194,teammate,8,Armarouge,,,,,,,,,
-Runerigus,194,teammate,9,Drampa,,,,,,,,,
-Runerigus,194,teammate,10,Farigiraf,,,,,,,,,
-Runerigus,194,stat_alignment,1,Brave,56.5%,Attack,Speed,,,,,,
-Runerigus,194,stat_alignment,2,Relaxed,17.4%,Defense,Speed,,,,,,
-Runerigus,194,stat_alignment,3,Sassy,13.0%,Sp. Def,Speed,,,,,,
-Runerigus,194,stat_alignment,4,Impish,13.0%,Defense,Sp. Atk,,,,,,
-Runerigus,194,stat_points,1,,47.8%,,,32,2,0,0,32,0
-Runerigus,194,stat_points,2,,17.4%,,,29,0,32,0,5,0
-Runerigus,194,stat_points,3,,13.0%,,,0,32,28,0,6,0
-Runerigus,194,stat_points,4,,13.0%,,,32,0,18,0,16,0
-Runerigus,194,stat_points,5,,8.7%,,,32,0,32,0,0,0
-Runerigus,194,ability,1,Wandering Spirit,100.0%,,,,,,,,
+Runerigus,195,move,1,Trick Room,97.3%,,,,,,,,
+Runerigus,195,move,2,Will-O-Wisp,51.4%,,,,,,,,
+Runerigus,195,move,3,Poltergeist,51.4%,,,,,,,,
+Runerigus,195,move,4,Earthquake,45.9%,,,,,,,,
+Runerigus,195,move,5,Skill Swap,29.7%,,,,,,,,
+Runerigus,195,move,6,Sand Tomb,27.0%,,,,,,,,
+Runerigus,195,move,7,Body Press,24.3%,,,,,,,,
+Runerigus,195,move,8,Power Split,16.2%,,,,,,,,
+Runerigus,195,move,9,Protect,10.8%,,,,,,,,
+Runerigus,195,move,10,Fake Tears,10.8%,,,,,,,,
+Runerigus,195,held_item,1,Sitrus Berry,62.2%,,,,,,,,
+Runerigus,195,held_item,2,Leftovers,21.6%,,,,,,,,
+Runerigus,195,held_item,3,Mental Herb,10.8%,,,,,,,,
+Runerigus,195,held_item,4,Focus Sash,2.7%,,,,,,,,
+Runerigus,195,held_item,5,Grassy Seed,2.7%,,,,,,,,
+Runerigus,195,teammate,1,Charizard,,,,,,,,,
+Runerigus,195,teammate,2,Politoed,,,,,,,,,
+Runerigus,195,teammate,3,Grimmsnarl,,,,,,,,,
+Runerigus,195,teammate,4,Archaludon,,,,,,,,,
+Runerigus,195,teammate,5,Rillaboom,,,,,,,,,
+Runerigus,195,teammate,6,Garchomp,,,,,,,,,
+Runerigus,195,teammate,7,Basculegion,,,,,,,,,
+Runerigus,195,teammate,8,Heatran,,,,,,,,,
+Runerigus,195,teammate,9,Sneasler,,,,,,,,,
+Runerigus,195,teammate,10,Tyranitar,,,,,,,,,
+Runerigus,195,stat_alignment,1,Brave,35.1%,Attack,Speed,,,,,,
+Runerigus,195,stat_alignment,2,Impish,29.7%,Defense,Sp. Atk,,,,,,
+Runerigus,195,stat_alignment,3,Relaxed,27.0%,Defense,Speed,,,,,,
+Runerigus,195,stat_alignment,4,Sassy,8.1%,Sp. Def,Speed,,,,,,
+Runerigus,195,stat_points,1,,29.7%,,,32,2,0,0,32,0
+Runerigus,195,stat_points,2,,10.8%,,,25,0,17,0,24,0
+Runerigus,195,stat_points,3,,10.8%,,,29,0,32,0,5,0
+Runerigus,195,stat_points,4,,10.8%,,,31,0,25,0,10,0
+Runerigus,195,stat_points,5,,8.1%,,,0,32,28,0,6,0
+Runerigus,195,stat_points,6,,8.1%,,,19,0,15,0,32,0
+Runerigus,195,stat_points,7,,8.1%,,,32,0,18,0,16,0
+Runerigus,195,stat_points,8,,5.4%,,,32,0,32,0,0,0
+Runerigus,195,stat_points,9,,2.7%,,,2,32,32,0,0,0
+Runerigus,195,stat_points,10,,2.7%,,,32,0,5,0,29,0
+Runerigus,195,ability,1,Wandering Spirit,100.0%,,,,,,,,

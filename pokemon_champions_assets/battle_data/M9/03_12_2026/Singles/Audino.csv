@@ -1,35 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Audino,196,move,1,Encore,97.1%,,,,,,,,
-Audino,196,move,2,Healing Wish,95.7%,,,,,,,,
-Audino,196,move,3,Trick Room,95.7%,,,,,,,,
-Audino,196,move,4,Flamethrower,95.7%,,,,,,,,
-Audino,196,move,5,Calm Mind,4.3%,,,,,,,,
-Audino,196,move,6,Draining Kiss,4.3%,,,,,,,,
-Audino,196,move,7,Ice Beam,2.9%,,,,,,,,
-Audino,196,move,8,Protect,1.4%,,,,,,,,
-Audino,196,move,9,Wish,1.4%,,,,,,,,
-Audino,196,move,10,Yawn,1.4%,,,,,,,,
-Audino,196,held_item,1,Chople Berry,72.5%,,,,,,,,
-Audino,196,held_item,2,Audinite,23.2%,,,,,,,,
-Audino,196,held_item,3,Sitrus Berry,4.3%,,,,,,,,
-Audino,196,teammate,1,Basculegion,,,,,,,,,
-Audino,196,teammate,2,Latios,,,,,,,,,
-Audino,196,teammate,3,Tatsugiri-Droopy,,,,,,,,,
-Audino,196,teammate,4,Porygon-Z,,,,,,,,,
-Audino,196,teammate,5,Scizor,,,,,,,,,
-Audino,196,teammate,6,Mawile,,,,,,,,,
-Audino,196,teammate,7,Zangoose,,,,,,,,,
-Audino,196,teammate,8,Golisopod,,,,,,,,,
-Audino,196,teammate,9,Latias,,,,,,,,,
-Audino,196,teammate,10,Gliscor,,,,,,,,,
-Audino,196,stat_alignment,1,Sassy,59.4%,Sp. Def,Speed,,,,,,
-Audino,196,stat_alignment,2,Bold,39.1%,Defense,Attack,,,,,,
-Audino,196,stat_alignment,3,Calm,1.4%,Sp. Def,Attack,,,,,,
-Audino,196,stat_points,1,,59.4%,,,31,0,25,0,10,0
-Audino,196,stat_points,2,,33.3%,,,31,0,29,0,6,0
-Audino,196,stat_points,3,,2.9%,,,31,0,17,0,0,18
-Audino,196,stat_points,4,,1.4%,,,29,0,32,0,5,0
-Audino,196,stat_points,5,,1.4%,,,31,0,16,0,19,0
-Audino,196,stat_points,6,,1.4%,,,32,0,28,0,6,0
-Audino,196,ability,1,Regenerator,95.7%,,,,,,,,
-Audino,196,ability,2,Healer,4.3%,,,,,,,,
+Audino,202,move,1,Healing Wish,90.3%,,,,,,,,
+Audino,202,move,2,Trick Room,90.3%,,,,,,,,
+Audino,202,move,3,Encore,88.2%,,,,,,,,
+Audino,202,move,4,Flamethrower,84.9%,,,,,,,,
+Audino,202,move,5,Calm Mind,8.6%,,,,,,,,
+Audino,202,move,6,Draining Kiss,8.6%,,,,,,,,
+Audino,202,move,7,Wish,6.5%,,,,,,,,
+Audino,202,move,8,Ice Beam,5.4%,,,,,,,,
+Audino,202,move,9,Yawn,4.3%,,,,,,,,
+Audino,202,move,10,Throat Chop,4.3%,,,,,,,,
+Audino,202,held_item,1,Chople Berry,61.3%,,,,,,,,
+Audino,202,held_item,2,Audinite,31.2%,,,,,,,,
+Audino,202,held_item,3,Sitrus Berry,6.5%,,,,,,,,
+Audino,202,held_item,4,Mental Herb,1.1%,,,,,,,,
+Audino,202,teammate,1,Basculegion,,,,,,,,,
+Audino,202,teammate,2,Latios,,,,,,,,,
+Audino,202,teammate,3,Tatsugiri-Droopy,,,,,,,,,
+Audino,202,teammate,4,Porygon-Z,,,,,,,,,
+Audino,202,teammate,5,Scizor,,,,,,,,,
+Audino,202,teammate,6,Mawile,,,,,,,,,
+Audino,202,teammate,7,Golisopod,,,,,,,,,
+Audino,202,teammate,8,Archaludon,,,,,,,,,
+Audino,202,teammate,9,Pawmot,,,,,,,,,
+Audino,202,teammate,10,Zangoose,,,,,,,,,
+Audino,202,stat_alignment,1,Sassy,45.2%,Sp. Def,Speed,,,,,,
+Audino,202,stat_alignment,2,Bold,33.3%,Defense,Attack,,,,,,
+Audino,202,stat_alignment,3,Relaxed,14.0%,Defense,Speed,,,,,,
+Audino,202,stat_alignment,4,Calm,6.5%,Sp. Def,Attack,,,,,,
+Audino,202,stat_alignment,5,Modest,1.1%,Sp. Atk,Attack,,,,,,
+Audino,202,stat_points,1,,44.1%,,,31,0,25,0,10,0
+Audino,202,stat_points,2,,32.3%,,,31,0,29,0,6,0
+Audino,202,stat_points,3,,7.5%,,,29,0,32,0,5,0
+Audino,202,stat_points,4,,6.5%,,,31,0,16,0,19,0
+Audino,202,stat_points,5,,2.2%,,,31,0,17,0,0,18
+Audino,202,stat_points,6,,2.2%,,,32,0,32,0,2,0
+Audino,202,stat_points,7,,1.1%,,,29,0,13,0,24,0
+Audino,202,stat_points,8,,1.1%,,,31,0,14,0,21,0
+Audino,202,stat_points,9,,1.1%,,,32,0,2,32,0,0
+Audino,202,stat_points,10,,1.1%,,,32,0,24,0,10,0
+Audino,202,ability,1,Regenerator,90.3%,,,,,,,,
+Audino,202,ability,2,Healer,9.7%,,,,,,,,

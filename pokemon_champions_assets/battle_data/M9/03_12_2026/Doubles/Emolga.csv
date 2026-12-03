@@ -1,25 +1,32 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Emolga,226,move,1,Tailwind,100.0%,,,,,,,,
-Emolga,226,move,2,Taunt,62.5%,,,,,,,,
-Emolga,226,move,3,Protect,50.0%,,,,,,,,
-Emolga,226,move,4,Encore,50.0%,,,,,,,,
-Emolga,226,move,5,Nuzzle,50.0%,,,,,,,,
-Emolga,226,move,6,Thunderbolt,50.0%,,,,,,,,
-Emolga,226,move,7,Helping Hand,37.5%,,,,,,,,
-Emolga,226,held_item,1,Focus Sash,100.0%,,,,,,,,
-Emolga,226,teammate,1,Dondozo,,,,,,,,,
-Emolga,226,teammate,2,Rillaboom,,,,,,,,,
-Emolga,226,teammate,3,Tatsugiri-Droopy,,,,,,,,,
-Emolga,226,teammate,4,Heatran,,,,,,,,,
-Emolga,226,teammate,5,Farigiraf,,,,,,,,,
-Emolga,226,teammate,6,Raichu,,,,,,,,,
-Emolga,226,teammate,7,Politoed,,,,,,,,,
-Emolga,226,teammate,8,Regieleki,,,,,,,,,
-Emolga,226,teammate,9,Basculegion,,,,,,,,,
-Emolga,226,teammate,10,Archaludon,,,,,,,,,
-Emolga,226,stat_alignment,1,Timid,75.0%,Speed,Attack,,,,,,
-Emolga,226,stat_alignment,2,Jolly,25.0%,Speed,Sp. Atk,,,,,,
-Emolga,226,stat_points,1,,50.0%,,,30,0,0,4,0,32
-Emolga,226,stat_points,2,,37.5%,,,32,0,0,2,0,32
-Emolga,226,stat_points,3,,12.5%,,,31,0,1,0,2,32
-Emolga,226,ability,1,Motor Drive,100.0%,,,,,,,,
+Emolga,228,move,1,Tailwind,100.0%,,,,,,,,
+Emolga,228,move,2,Taunt,53.8%,,,,,,,,
+Emolga,228,move,3,Nuzzle,46.2%,,,,,,,,
+Emolga,228,move,4,Encore,38.5%,,,,,,,,
+Emolga,228,move,5,Helping Hand,38.5%,,,,,,,,
+Emolga,228,move,6,Protect,30.8%,,,,,,,,
+Emolga,228,move,7,Thunderbolt,30.8%,,,,,,,,
+Emolga,228,move,8,Air Slash,23.1%,,,,,,,,
+Emolga,228,move,9,Fling,15.4%,,,,,,,,
+Emolga,228,move,10,Rising Voltage,15.4%,,,,,,,,
+Emolga,228,held_item,1,Focus Sash,84.6%,,,,,,,,
+Emolga,228,held_item,2,King's Rock,15.4%,,,,,,,,
+Emolga,228,teammate,1,Rillaboom,,,,,,,,,
+Emolga,228,teammate,2,Dondozo,,,,,,,,,
+Emolga,228,teammate,3,Tatsugiri-Droopy,,,,,,,,,
+Emolga,228,teammate,4,Heatran,,,,,,,,,
+Emolga,228,teammate,5,Farigiraf,,,,,,,,,
+Emolga,228,teammate,6,Raichu,,,,,,,,,
+Emolga,228,teammate,7,Indeedee-F,,,,,,,,,
+Emolga,228,teammate,8,Raichu-Alola,,,,,,,,,
+Emolga,228,teammate,9,Meganium,,,,,,,,,
+Emolga,228,teammate,10,Politoed,,,,,,,,,
+Emolga,228,stat_alignment,1,Timid,69.2%,Speed,Attack,,,,,,
+Emolga,228,stat_alignment,2,Jolly,30.8%,Speed,Sp. Atk,,,,,,
+Emolga,228,stat_points,1,,30.8%,,,30,0,0,4,0,32
+Emolga,228,stat_points,2,,23.1%,,,32,0,0,2,0,32
+Emolga,228,stat_points,3,,15.4%,,,0,0,0,32,0,32
+Emolga,228,stat_points,4,,15.4%,,,26,0,2,0,6,32
+Emolga,228,stat_points,5,,7.7%,,,2,0,0,32,0,32
+Emolga,228,stat_points,6,,7.7%,,,31,0,1,0,2,32
+Emolga,228,ability,1,Motor Drive,100.0%,,,,,,,,

@@ -1,28 +1,35 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hydrapple,223,move,1,Earth Power,100.0%,,,,,,,,
-Hydrapple,223,move,2,Fickle Beam,100.0%,,,,,,,,
-Hydrapple,223,move,3,Energy Ball,81.8%,,,,,,,,
-Hydrapple,223,move,4,Pollen Puff,54.5%,,,,,,,,
-Hydrapple,223,move,5,Protect,36.4%,,,,,,,,
-Hydrapple,223,move,6,Giga Drain,18.2%,,,,,,,,
-Hydrapple,223,move,7,Draco Meteor,9.1%,,,,,,,,
-Hydrapple,223,held_item,1,Life Orb,36.4%,,,,,,,,
-Hydrapple,223,held_item,2,Choice Specs,36.4%,,,,,,,,
-Hydrapple,223,held_item,3,Assault Vest,27.3%,,,,,,,,
-Hydrapple,223,teammate,1,Torkoal,,,,,,,,,
-Hydrapple,223,teammate,2,Heatran,,,,,,,,,
-Hydrapple,223,teammate,3,Farigiraf,,,,,,,,,
-Hydrapple,223,teammate,4,Cofagrigus,,,,,,,,,
-Hydrapple,223,teammate,5,Incineroar,,,,,,,,,
-Hydrapple,223,teammate,6,Dondozo,,,,,,,,,
-Hydrapple,223,teammate,7,Tatsugiri,,,,,,,,,
-Hydrapple,223,teammate,8,Rampardos,,,,,,,,,
-Hydrapple,223,teammate,9,Scrafty,,,,,,,,,
-Hydrapple,223,teammate,10,Primarina,,,,,,,,,
-Hydrapple,223,stat_alignment,1,Quiet,100.0%,Sp. Atk,Speed,,,,,,
-Hydrapple,223,stat_points,1,,63.6%,,,32,0,0,32,2,0
-Hydrapple,223,stat_points,2,,18.2%,,,19,0,0,30,17,0
-Hydrapple,223,stat_points,3,,9.1%,,,30,0,0,32,4,0
-Hydrapple,223,stat_points,4,,9.1%,,,32,0,0,20,14,0
-Hydrapple,223,ability,1,Regenerator,90.9%,,,,,,,,
-Hydrapple,223,ability,2,Supersweet Syrup,9.1%,,,,,,,,
+Hydrapple,201,move,1,Fickle Beam,100.0%,,,,,,,,
+Hydrapple,201,move,2,Earth Power,94.1%,,,,,,,,
+Hydrapple,201,move,3,Leaf Storm,52.9%,,,,,,,,
+Hydrapple,201,move,4,Pollen Puff,41.2%,,,,,,,,
+Hydrapple,201,move,5,Sucker Punch,32.4%,,,,,,,,
+Hydrapple,201,move,6,Energy Ball,32.4%,,,,,,,,
+Hydrapple,201,move,7,Protect,17.6%,,,,,,,,
+Hydrapple,201,move,8,Giga Drain,8.8%,,,,,,,,
+Hydrapple,201,move,9,Recover,5.9%,,,,,,,,
+Hydrapple,201,move,10,Yawn,5.9%,,,,,,,,
+Hydrapple,201,held_item,1,Assault Vest,64.7%,,,,,,,,
+Hydrapple,201,held_item,2,Life Orb,17.6%,,,,,,,,
+Hydrapple,201,held_item,3,Choice Specs,11.8%,,,,,,,,
+Hydrapple,201,held_item,4,Sitrus Berry,5.9%,,,,,,,,
+Hydrapple,201,teammate,1,Incineroar,,,,,,,,,
+Hydrapple,201,teammate,2,Dragonite,,,,,,,,,
+Hydrapple,201,teammate,3,Torkoal,,,,,,,,,
+Hydrapple,201,teammate,4,Heatran,,,,,,,,,
+Hydrapple,201,teammate,5,Politoed,,,,,,,,,
+Hydrapple,201,teammate,6,Porygon-Z,,,,,,,,,
+Hydrapple,201,teammate,7,Grimmsnarl,,,,,,,,,
+Hydrapple,201,teammate,8,Hatterene,,,,,,,,,
+Hydrapple,201,teammate,9,Sirfetch’d,,,,,,,,,
+Hydrapple,201,teammate,10,Indeedee-F,,,,,,,,,
+Hydrapple,201,stat_alignment,1,Quiet,94.1%,Sp. Atk,Speed,,,,,,
+Hydrapple,201,stat_alignment,2,Modest,5.9%,Sp. Atk,Attack,,,,,,
+Hydrapple,201,stat_points,1,,32.4%,,,32,0,2,32,0,0
+Hydrapple,201,stat_points,2,,26.5%,,,32,0,0,20,14,0
+Hydrapple,201,stat_points,3,,26.5%,,,32,0,0,32,2,0
+Hydrapple,201,stat_points,4,,5.9%,,,19,0,0,30,17,0
+Hydrapple,201,stat_points,5,,5.9%,,,32,0,1,32,0,0
+Hydrapple,201,stat_points,6,,2.9%,,,30,0,0,32,4,0
+Hydrapple,201,ability,1,Regenerator,91.2%,,,,,,,,
+Hydrapple,201,ability,2,Supersweet Syrup,8.8%,,,,,,,,

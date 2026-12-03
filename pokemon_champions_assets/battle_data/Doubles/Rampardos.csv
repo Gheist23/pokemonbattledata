@@ -1,27 +1,32 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rampardos,158,move,1,Rock Slide,100.0%,,,,,,,,
-Rampardos,158,move,2,Protect,100.0%,,,,,,,,
-Rampardos,158,move,3,Iron Head,91.7%,,,,,,,,
-Rampardos,158,move,4,Thunder Punch,83.3%,,,,,,,,
-Rampardos,158,move,5,Hammer Arm,8.3%,,,,,,,,
-Rampardos,158,move,6,Zen Headbutt,8.3%,,,,,,,,
-Rampardos,158,move,7,Fire Punch,8.3%,,,,,,,,
-Rampardos,158,held_item,1,Life Orb,91.7%,,,,,,,,
-Rampardos,158,held_item,2,Focus Sash,8.3%,,,,,,,,
-Rampardos,158,teammate,1,Aerodactyl,,,,,,,,,
-Rampardos,158,teammate,2,Meganium,,,,,,,,,
-Rampardos,158,teammate,3,Sirfetch’d,,,,,,,,,
-Rampardos,158,teammate,4,Spiritomb,,,,,,,,,
-Rampardos,158,teammate,5,Heatran,,,,,,,,,
-Rampardos,158,teammate,6,Baxcalibur,,,,,,,,,
-Rampardos,158,teammate,7,Greninja-Bond,,,,,,,,,
-Rampardos,158,teammate,8,Oranguru,,,,,,,,,
-Rampardos,158,teammate,9,Chandelure,,,,,,,,,
-Rampardos,158,teammate,10,Clawitzer,,,,,,,,,
-Rampardos,158,stat_alignment,1,Adamant,83.3%,Attack,Sp. Atk,,,,,,
-Rampardos,158,stat_alignment,2,Brave,16.7%,Attack,Speed,,,,,,
-Rampardos,158,stat_points,1,,83.3%,,,8,32,0,0,0,26
-Rampardos,158,stat_points,2,,8.3%,,,1,32,6,0,27,0
-Rampardos,158,stat_points,3,,6.3%,,,32,32,2,0,0,0
-Rampardos,158,stat_points,4,,2.1%,,,2,32,0,0,32,0
-Rampardos,158,ability,1,Sheer Force,100.0%,,,,,,,,
+Rampardos,150,move,1,Rock Slide,100.0%,,,,,,,,
+Rampardos,150,move,2,Protect,100.0%,,,,,,,,
+Rampardos,150,move,3,Iron Head,88.8%,,,,,,,,
+Rampardos,150,move,4,Thunder Punch,77.5%,,,,,,,,
+Rampardos,150,move,5,Hammer Arm,14.6%,,,,,,,,
+Rampardos,150,move,6,Zen Headbutt,4.5%,,,,,,,,
+Rampardos,150,move,7,Fire Punch,4.5%,,,,,,,,
+Rampardos,150,move,8,Crunch,3.4%,,,,,,,,
+Rampardos,150,move,9,Earth Power,3.4%,,,,,,,,
+Rampardos,150,move,10,Breaking Swipe,3.4%,,,,,,,,
+Rampardos,150,held_item,1,Life Orb,85.4%,,,,,,,,
+Rampardos,150,held_item,2,Focus Sash,14.6%,,,,,,,,
+Rampardos,150,teammate,1,Aerodactyl,,,,,,,,,
+Rampardos,150,teammate,2,Meganium,,,,,,,,,
+Rampardos,150,teammate,3,Sirfetch’d,,,,,,,,,
+Rampardos,150,teammate,4,Spiritomb,,,,,,,,,
+Rampardos,150,teammate,5,Baxcalibur,,,,,,,,,
+Rampardos,150,teammate,6,Heatran,,,,,,,,,
+Rampardos,150,teammate,7,Greninja-Bond,,,,,,,,,
+Rampardos,150,teammate,8,Oranguru,,,,,,,,,
+Rampardos,150,teammate,9,Chandelure,,,,,,,,,
+Rampardos,150,teammate,10,Crabominable,,,,,,,,,
+Rampardos,150,stat_alignment,1,Adamant,77.5%,Attack,Sp. Atk,,,,,,
+Rampardos,150,stat_alignment,2,Brave,19.1%,Attack,Speed,,,,,,
+Rampardos,150,stat_alignment,3,Naive,3.4%,Speed,Sp. Def,,,,,,
+Rampardos,150,stat_points,1,,77.5%,,,8,32,0,0,0,26
+Rampardos,150,stat_points,2,,14.6%,,,1,32,6,0,27,0
+Rampardos,150,stat_points,3,,3.4%,,,0,32,0,2,0,32
+Rampardos,150,stat_points,4,,3.4%,,,32,32,2,0,0,0
+Rampardos,150,stat_points,5,,1.1%,,,2,32,0,0,32,0
+Rampardos,150,ability,1,Sheer Force,100.0%,,,,,,,,

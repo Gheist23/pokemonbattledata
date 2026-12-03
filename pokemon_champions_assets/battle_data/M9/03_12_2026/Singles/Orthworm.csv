@@ -1,42 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Orthworm,133,move,1,Shed Tail,84.1%,,,,,,,,
-Orthworm,133,move,2,Body Press,73.6%,,,,,,,,
-Orthworm,133,move,3,Stealth Rock,57.0%,,,,,,,,
-Orthworm,133,move,4,Metal Burst,52.2%,,,,,,,,
-Orthworm,133,move,5,Heavy Slam,40.1%,,,,,,,,
-Orthworm,133,move,6,Iron Defense,36.0%,,,,,,,,
-Orthworm,133,move,7,Iron Head,23.6%,,,,,,,,
-Orthworm,133,move,8,Rock Tomb,8.6%,,,,,,,,
-Orthworm,133,move,9,Spikes,7.6%,,,,,,,,
-Orthworm,133,move,10,Rest,4.8%,,,,,,,,
-Orthworm,133,held_item,1,Sitrus Berry,83.8%,,,,,,,,
-Orthworm,133,held_item,2,Leftovers,11.1%,,,,,,,,
-Orthworm,133,held_item,3,Rocky Helmet,4.5%,,,,,,,,
-Orthworm,133,held_item,4,Chople Berry,0.6%,,,,,,,,
-Orthworm,133,teammate,1,Raichu,,,,,,,,,
-Orthworm,133,teammate,2,Garchomp,,,,,,,,,
-Orthworm,133,teammate,3,Zangoose,,,,,,,,,
-Orthworm,133,teammate,4,Heatran,,,,,,,,,
-Orthworm,133,teammate,5,Volcarona,,,,,,,,,
-Orthworm,133,teammate,6,Slurpuff,,,,,,,,,
-Orthworm,133,teammate,7,Runerigus,,,,,,,,,
-Orthworm,133,teammate,8,Charizard,,,,,,,,,
-Orthworm,133,teammate,9,Gyarados,,,,,,,,,
-Orthworm,133,teammate,10,Greninja,,,,,,,,,
-Orthworm,133,stat_alignment,1,Impish,46.5%,Defense,Sp. Atk,,,,,,
-Orthworm,133,stat_alignment,2,Sassy,25.2%,Sp. Def,Speed,,,,,,
-Orthworm,133,stat_alignment,3,Relaxed,22.3%,Defense,Speed,,,,,,
-Orthworm,133,stat_alignment,4,Lax,4.5%,Defense,Sp. Def,,,,,,
-Orthworm,133,stat_alignment,5,Careful,1.3%,Sp. Def,Sp. Atk,,,,,,
-Orthworm,133,stat_alignment,6,Adamant,0.3%,Attack,Sp. Atk,,,,,,
-Orthworm,133,stat_points,1,,29.0%,,,32,0,32,0,2,0
-Orthworm,133,stat_points,2,,20.7%,,,31,0,3,0,32,0
-Orthworm,133,stat_points,3,,12.4%,,,30,4,32,0,0,0
-Orthworm,133,stat_points,4,,9.2%,,,32,0,2,0,32,0
-Orthworm,133,stat_points,5,,4.5%,,,2,32,32,0,0,0
-Orthworm,133,stat_points,6,,4.5%,,,31,0,25,0,10,0
-Orthworm,133,stat_points,7,,3.5%,,,31,0,12,0,23,0
-Orthworm,133,stat_points,8,,3.2%,,,31,0,32,0,3,0
-Orthworm,133,stat_points,9,,2.5%,,,23,0,25,0,18,0
-Orthworm,133,stat_points,10,,2.5%,,,32,0,25,0,0,9
-Orthworm,133,ability,1,Earth Eater,100.0%,,,,,,,,
+Orthworm,128,move,1,Shed Tail,88.9%,,,,,,,,
+Orthworm,128,move,2,Body Press,71.6%,,,,,,,,
+Orthworm,128,move,3,Stealth Rock,51.4%,,,,,,,,
+Orthworm,128,move,4,Metal Burst,50.3%,,,,,,,,
+Orthworm,128,move,5,Heavy Slam,45.8%,,,,,,,,
+Orthworm,128,move,6,Iron Defense,39.7%,,,,,,,,
+Orthworm,128,move,7,Iron Head,20.0%,,,,,,,,
+Orthworm,128,move,8,Rock Tomb,9.3%,,,,,,,,
+Orthworm,128,move,9,Spikes,5.2%,,,,,,,,
+Orthworm,128,move,10,Rest,3.3%,,,,,,,,
+Orthworm,128,held_item,1,Sitrus Berry,87.6%,,,,,,,,
+Orthworm,128,held_item,2,Leftovers,7.8%,,,,,,,,
+Orthworm,128,held_item,3,Rocky Helmet,3.0%,,,,,,,,
+Orthworm,128,held_item,4,Mental Herb,1.1%,,,,,,,,
+Orthworm,128,held_item,5,Chople Berry,0.4%,,,,,,,,
+Orthworm,128,teammate,1,Raichu,,,,,,,,,
+Orthworm,128,teammate,2,Garchomp,,,,,,,,,
+Orthworm,128,teammate,3,Zangoose,,,,,,,,,
+Orthworm,128,teammate,4,Slurpuff,,,,,,,,,
+Orthworm,128,teammate,5,Primarina,,,,,,,,,
+Orthworm,128,teammate,6,Heatran,,,,,,,,,
+Orthworm,128,teammate,7,Golisopod,,,,,,,,,
+Orthworm,128,teammate,8,Lucario,,,,,,,,,
+Orthworm,128,teammate,9,Gyarados,,,,,,,,,
+Orthworm,128,teammate,10,Charizard,,,,,,,,,
+Orthworm,128,stat_alignment,1,Impish,47.9%,Defense,Sp. Atk,,,,,,
+Orthworm,128,stat_alignment,2,Sassy,23.9%,Sp. Def,Speed,,,,,,
+Orthworm,128,stat_alignment,3,Relaxed,22.1%,Defense,Speed,,,,,,
+Orthworm,128,stat_alignment,4,Lax,3.0%,Defense,Sp. Def,,,,,,
+Orthworm,128,stat_alignment,5,Calm,1.1%,Sp. Def,Attack,,,,,,
+Orthworm,128,stat_alignment,6,Careful,0.9%,Sp. Def,Sp. Atk,,,,,,
+Orthworm,128,stat_alignment,7,Brave,0.4%,Attack,Speed,,,,,,
+Orthworm,128,stat_alignment,8,Bold,0.4%,Defense,Attack,,,,,,
+Orthworm,128,stat_alignment,9,Adamant,0.2%,Attack,Sp. Atk,,,,,,
+Orthworm,128,stat_points,1,,28.4%,,,32,0,32,0,2,0
+Orthworm,128,stat_points,2,,18.2%,,,31,0,3,0,32,0
+Orthworm,128,stat_points,3,,10.0%,,,32,0,2,0,32,0
+Orthworm,128,stat_points,4,,8.5%,,,30,4,32,0,0,0
+Orthworm,128,stat_points,5,,4.8%,,,32,2,32,0,0,0
+Orthworm,128,stat_points,6,,3.5%,,,23,0,25,0,18,0
+Orthworm,128,stat_points,7,,3.3%,,,31,0,12,0,23,0
+Orthworm,128,stat_points,8,,3.3%,,,31,0,25,0,10,0
+Orthworm,128,stat_points,9,,3.3%,,,31,0,32,0,2,1
+Orthworm,128,stat_points,10,,3.0%,,,2,32,32,0,0,0
+Orthworm,128,ability,1,Earth Eater,100.0%,,,,,,,,

@@ -1,33 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Klefki,223,move,1,Light Screen,69.0%,,,,,,,,
-Klefki,223,move,2,Reflect,69.0%,,,,,,,,
-Klefki,223,move,3,Steel Beam,54.8%,,,,,,,,
-Klefki,223,move,4,Spikes,38.1%,,,,,,,,
-Klefki,223,move,5,Calm Mind,31.0%,,,,,,,,
-Klefki,223,move,6,Magnet Rise,31.0%,,,,,,,,
-Klefki,223,move,7,Draining Kiss,31.0%,,,,,,,,
-Klefki,223,move,8,Thunder Wave,26.2%,,,,,,,,
-Klefki,223,move,9,Foul Play,19.0%,,,,,,,,
-Klefki,223,move,10,Dazzling Gleam,14.3%,,,,,,,,
-Klefki,223,held_item,1,Light Clay,69.0%,,,,,,,,
-Klefki,223,held_item,2,Leftovers,26.2%,,,,,,,,
-Klefki,223,held_item,3,Big Root,4.8%,,,,,,,,
-Klefki,223,teammate,1,Latias,,,,,,,,,
-Klefki,223,teammate,2,Blaziken,,,,,,,,,
-Klefki,223,teammate,3,Dondozo,,,,,,,,,
-Klefki,223,teammate,4,Garchomp,,,,,,,,,
-Klefki,223,teammate,5,Regieleki,,,,,,,,,
-Klefki,223,teammate,6,Sylveon,,,,,,,,,
-Klefki,223,teammate,7,Hatterene,,,,,,,,,
-Klefki,223,teammate,8,Regidrago,,,,,,,,,
-Klefki,223,teammate,9,Tyranitar,,,,,,,,,
-Klefki,223,teammate,10,Golisopod,,,,,,,,,
-Klefki,223,stat_alignment,1,Calm,52.4%,Sp. Def,Attack,,,,,,
-Klefki,223,stat_alignment,2,Bold,47.6%,Defense,Attack,,,,,,
-Klefki,223,stat_points,1,,28.6%,,,32,0,0,2,32,0
-Klefki,223,stat_points,2,,23.8%,,,32,0,32,0,2,0
-Klefki,223,stat_points,3,,21.4%,,,32,0,20,0,13,1
-Klefki,223,stat_points,4,,11.9%,,,31,0,32,0,3,0
-Klefki,223,stat_points,5,,11.9%,,,32,0,21,0,13,0
-Klefki,223,stat_points,6,,2.4%,,,29,0,5,0,32,0
-Klefki,223,ability,1,Prankster,100.0%,,,,,,,,
+Klefki,205,move,1,Light Screen,78.4%,,,,,,,,
+Klefki,205,move,2,Reflect,78.4%,,,,,,,,
+Klefki,205,move,3,Steel Beam,60.2%,,,,,,,,
+Klefki,205,move,4,Trick Room,27.3%,,,,,,,,
+Klefki,205,move,5,Spikes,23.9%,,,,,,,,
+Klefki,205,move,6,Foul Play,23.9%,,,,,,,,
+Klefki,205,move,7,Calm Mind,21.6%,,,,,,,,
+Klefki,205,move,8,Magnet Rise,21.6%,,,,,,,,
+Klefki,205,move,9,Draining Kiss,21.6%,,,,,,,,
+Klefki,205,move,10,Thunder Wave,20.5%,,,,,,,,
+Klefki,205,held_item,1,Light Clay,78.4%,,,,,,,,
+Klefki,205,held_item,2,Leftovers,19.3%,,,,,,,,
+Klefki,205,held_item,3,Big Root,2.3%,,,,,,,,
+Klefki,205,teammate,1,Dondozo,,,,,,,,,
+Klefki,205,teammate,2,Regidrago,,,,,,,,,
+Klefki,205,teammate,3,Salamence,,,,,,,,,
+Klefki,205,teammate,4,Garchomp,,,,,,,,,
+Klefki,205,teammate,5,Latias,,,,,,,,,
+Klefki,205,teammate,6,Zangoose,,,,,,,,,
+Klefki,205,teammate,7,Mimikyu,,,,,,,,,
+Klefki,205,teammate,8,Blaziken,,,,,,,,,
+Klefki,205,teammate,9,Tyranitar,,,,,,,,,
+Klefki,205,teammate,10,Golisopod,,,,,,,,,
+Klefki,205,stat_alignment,1,Bold,36.4%,Defense,Attack,,,,,,
+Klefki,205,stat_alignment,2,Calm,34.1%,Sp. Def,Attack,,,,,,
+Klefki,205,stat_alignment,3,Relaxed,27.3%,Defense,Speed,,,,,,
+Klefki,205,stat_alignment,4,Modest,2.3%,Sp. Atk,Attack,,,,,,
+Klefki,205,stat_points,1,,44.3%,,,32,0,32,0,2,0
+Klefki,205,stat_points,2,,15.9%,,,32,0,0,2,32,0
+Klefki,205,stat_points,3,,12.5%,,,31,0,32,0,3,0
+Klefki,205,stat_points,4,,10.2%,,,32,0,20,0,13,1
+Klefki,205,stat_points,5,,5.7%,,,32,0,21,0,13,0
+Klefki,205,stat_points,6,,4.5%,,,32,0,1,0,32,0
+Klefki,205,stat_points,7,,3.4%,,,29,0,5,0,32,0
+Klefki,205,stat_points,8,,2.3%,,,30,0,0,32,4,0
+Klefki,205,stat_points,9,,1.1%,,,32,0,23,0,5,6
+Klefki,205,ability,1,Prankster,100.0%,,,,,,,,

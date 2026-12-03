@@ -1,31 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Eelektross,179,move,1,Protect,96.8%,,,,,,,,
-Eelektross,179,move,2,Drain Punch,90.3%,,,,,,,,
-Eelektross,179,move,3,Psychic Fangs,90.3%,,,,,,,,
-Eelektross,179,move,4,Thunder Punch,90.3%,,,,,,,,
-Eelektross,179,move,5,Giga Drain,9.7%,,,,,,,,
-Eelektross,179,move,6,Flash Cannon,6.5%,,,,,,,,
-Eelektross,179,move,7,Thunderbolt,6.5%,,,,,,,,
-Eelektross,179,move,8,Muddy Water,3.2%,,,,,,,,
-Eelektross,179,move,9,Discharge,3.2%,,,,,,,,
-Eelektross,179,move,10,Flamethrower,3.2%,,,,,,,,
-Eelektross,179,held_item,1,Eelektrossite,96.8%,,,,,,,,
-Eelektross,179,held_item,2,Assault Vest,3.2%,,,,,,,,
-Eelektross,179,teammate,1,Heatran,,,,,,,,,
-Eelektross,179,teammate,2,Dondozo,,,,,,,,,
-Eelektross,179,teammate,3,Tatsugiri,,,,,,,,,
-Eelektross,179,teammate,4,Kleavor,,,,,,,,,
-Eelektross,179,teammate,5,Indeedee,,,,,,,,,
-Eelektross,179,teammate,6,Farigiraf,,,,,,,,,
-Eelektross,179,teammate,7,Garchomp,,,,,,,,,
-Eelektross,179,teammate,8,Whimsicott,,,,,,,,,
-Eelektross,179,teammate,9,Cobalion,,,,,,,,,
-Eelektross,179,teammate,10,Floette-Eternal,,,,,,,,,
-Eelektross,179,stat_alignment,1,Brave,90.3%,Attack,Speed,,,,,,
-Eelektross,179,stat_alignment,2,Modest,3.2%,Sp. Atk,Attack,,,,,,
-Eelektross,179,stat_alignment,3,Quiet,3.2%,Sp. Atk,Speed,,,,,,
-Eelektross,179,stat_alignment,4,Bold,3.2%,Defense,Attack,,,,,,
-Eelektross,179,stat_points,1,,90.3%,,,32,32,1,0,1,0
-Eelektross,179,stat_points,2,,6.5%,,,32,0,2,32,0,0
-Eelektross,179,stat_points,3,,3.2%,,,2,0,24,15,25,0
-Eelektross,179,ability,1,Levitate,100.0%,,,,,,,,
+Eelektross,157,move,1,Protect,81.1%,,,,,,,,
+Eelektross,157,move,2,Drain Punch,43.2%,,,,,,,,
+Eelektross,157,move,3,Psychic Fangs,43.2%,,,,,,,,
+Eelektross,157,move,4,Thunder Punch,43.2%,,,,,,,,
+Eelektross,157,move,5,Thunderbolt,37.8%,,,,,,,,
+Eelektross,157,move,6,Muddy Water,31.1%,,,,,,,,
+Eelektross,157,move,7,Flamethrower,31.1%,,,,,,,,
+Eelektross,157,move,8,Giga Drain,23.0%,,,,,,,,
+Eelektross,157,move,9,Flash Cannon,16.2%,,,,,,,,
+Eelektross,157,move,10,Dragon Pulse,14.9%,,,,,,,,
+Eelektross,157,held_item,1,Eelektrossite,82.4%,,,,,,,,
+Eelektross,157,held_item,2,Assault Vest,17.6%,,,,,,,,
+Eelektross,157,teammate,1,Heatran,,,,,,,,,
+Eelektross,157,teammate,2,Dondozo,,,,,,,,,
+Eelektross,157,teammate,3,Tatsugiri,,,,,,,,,
+Eelektross,157,teammate,4,Kleavor,,,,,,,,,
+Eelektross,157,teammate,5,Garchomp,,,,,,,,,
+Eelektross,157,teammate,6,Indeedee,,,,,,,,,
+Eelektross,157,teammate,7,Gholdengo,,,,,,,,,
+Eelektross,157,teammate,8,Whimsicott,,,,,,,,,
+Eelektross,157,teammate,9,Farigiraf,,,,,,,,,
+Eelektross,157,teammate,10,Indeedee-F,,,,,,,,,
+Eelektross,157,stat_alignment,1,Brave,43.2%,Attack,Speed,,,,,,
+Eelektross,157,stat_alignment,2,Modest,32.4%,Sp. Atk,Attack,,,,,,
+Eelektross,157,stat_alignment,3,Bold,14.9%,Defense,Attack,,,,,,
+Eelektross,157,stat_alignment,4,Careful,6.8%,Sp. Def,Sp. Atk,,,,,,
+Eelektross,157,stat_alignment,5,Quiet,2.7%,Sp. Atk,Speed,,,,,,
+Eelektross,157,stat_points,1,,43.2%,,,32,32,1,0,1,0
+Eelektross,157,stat_points,2,,14.9%,,,32,0,0,32,0,2
+Eelektross,157,stat_points,3,,10.8%,,,2,0,23,16,25,0
+Eelektross,157,stat_points,4,,10.8%,,,31,0,2,25,0,8
+Eelektross,157,stat_points,5,,6.8%,,,32,1,1,0,32,0
+Eelektross,157,stat_points,6,,4.1%,,,2,0,24,15,25,0
+Eelektross,157,stat_points,7,,4.1%,,,32,0,2,32,0,0
+Eelektross,157,stat_points,8,,2.7%,,,32,0,0,32,2,0
+Eelektross,157,stat_points,9,,1.4%,,,2,0,0,32,0,32
+Eelektross,157,stat_points,10,,1.4%,,,32,0,4,25,5,0
+Eelektross,157,ability,1,Levitate,100.0%,,,,,,,,

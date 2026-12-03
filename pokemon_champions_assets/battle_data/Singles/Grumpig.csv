@@ -1,36 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Grumpig,197,move,1,Earth Power,95.6%,,,,,,,,
-Grumpig,197,move,2,Psychic,64.7%,,,,,,,,
-Grumpig,197,move,3,Power Gem,55.9%,,,,,,,,
-Grumpig,197,move,4,Mirror Coat,41.2%,,,,,,,,
-Grumpig,197,move,5,Whirlwind,22.1%,,,,,,,,
-Grumpig,197,move,6,Future Sight,22.1%,,,,,,,,
-Grumpig,197,move,7,Protect,20.6%,,,,,,,,
-Grumpig,197,move,8,Icy Wind,20.6%,,,,,,,,
-Grumpig,197,move,9,Energy Ball,20.6%,,,,,,,,
-Grumpig,197,move,10,Psyshock,10.3%,,,,,,,,
-Grumpig,197,held_item,1,Assault Vest,67.6%,,,,,,,,
-Grumpig,197,held_item,2,Leftovers,32.4%,,,,,,,,
-Grumpig,197,teammate,1,Heatran,,,,,,,,,
-Grumpig,197,teammate,2,Zangoose,,,,,,,,,
-Grumpig,197,teammate,3,Emboar,,,,,,,,,
-Grumpig,197,teammate,4,Ariados,,,,,,,,,
-Grumpig,197,teammate,5,Whimsicott,,,,,,,,,
-Grumpig,197,teammate,6,Chesnaught,,,,,,,,,
-Grumpig,197,teammate,7,Greninja-Bond,,,,,,,,,
-Grumpig,197,teammate,8,Glimmora,,,,,,,,,
-Grumpig,197,teammate,9,Aggron,,,,,,,,,
-Grumpig,197,teammate,10,Zoroark-Hisui,,,,,,,,,
-Grumpig,197,stat_alignment,1,Modest,97.1%,Sp. Atk,Attack,,,,,,
-Grumpig,197,stat_alignment,2,Timid,1.5%,Speed,Attack,,,,,,
-Grumpig,197,stat_alignment,3,Calm,1.5%,Sp. Def,Attack,,,,,,
-Grumpig,197,stat_points,1,,32.4%,,,20,0,0,32,14,0
-Grumpig,197,stat_points,2,,20.6%,,,32,0,2,32,0,0
-Grumpig,197,stat_points,3,,19.1%,,,0,0,0,32,32,2
-Grumpig,197,stat_points,4,,8.8%,,,20,0,1,32,0,13
-Grumpig,197,stat_points,5,,7.4%,,,32,0,0,32,2,0
-Grumpig,197,stat_points,6,,5.9%,,,32,0,0,32,0,2
-Grumpig,197,stat_points,7,,2.9%,,,32,0,0,32,0,0
-Grumpig,197,stat_points,8,,1.5%,,,31,0,0,32,0,3
-Grumpig,197,stat_points,9,,1.5%,,,32,0,2,0,32,0
-Grumpig,197,ability,1,Thick Fat,100.0%,,,,,,,,
+Grumpig,191,move,1,Earth Power,94.4%,,,,,,,,
+Grumpig,191,move,2,Psychic,54.6%,,,,,,,,
+Grumpig,191,move,3,Power Gem,47.2%,,,,,,,,
+Grumpig,191,move,4,Mirror Coat,35.2%,,,,,,,,
+Grumpig,191,move,5,Future Sight,27.8%,,,,,,,,
+Grumpig,191,move,6,Energy Ball,21.3%,,,,,,,,
+Grumpig,191,move,7,Trick Room,17.6%,,,,,,,,
+Grumpig,191,move,8,Focus Blast,15.7%,,,,,,,,
+Grumpig,191,move,9,Whirlwind,13.9%,,,,,,,,
+Grumpig,191,move,10,Protect,13.0%,,,,,,,,
+Grumpig,191,held_item,1,Assault Vest,62.0%,,,,,,,,
+Grumpig,191,held_item,2,Leftovers,20.4%,,,,,,,,
+Grumpig,191,held_item,3,Life Orb,16.7%,,,,,,,,
+Grumpig,191,held_item,4,Focus Sash,0.9%,,,,,,,,
+Grumpig,191,teammate,1,Zangoose,,,,,,,,,
+Grumpig,191,teammate,2,Chesnaught,,,,,,,,,
+Grumpig,191,teammate,3,Emboar,,,,,,,,,
+Grumpig,191,teammate,4,Ariados,,,,,,,,,
+Grumpig,191,teammate,5,Whimsicott,,,,,,,,,
+Grumpig,191,teammate,6,Greninja-Bond,,,,,,,,,
+Grumpig,191,teammate,7,Crabominable,,,,,,,,,
+Grumpig,191,teammate,8,Heatran,,,,,,,,,
+Grumpig,191,teammate,9,Avalugg-Hisui,,,,,,,,,
+Grumpig,191,teammate,10,Aggron,,,,,,,,,
+Grumpig,191,stat_alignment,1,Modest,91.7%,Sp. Atk,Attack,,,,,,
+Grumpig,191,stat_alignment,2,Calm,6.5%,Sp. Def,Attack,,,,,,
+Grumpig,191,stat_alignment,3,Timid,0.9%,Speed,Attack,,,,,,
+Grumpig,191,stat_alignment,4,Quiet,0.9%,Sp. Atk,Speed,,,,,,
+Grumpig,191,stat_points,1,,25.9%,,,32,0,2,32,0,0
+Grumpig,191,stat_points,2,,24.1%,,,20,0,0,32,14,0
+Grumpig,191,stat_points,3,,20.4%,,,0,0,0,32,32,2
+Grumpig,191,stat_points,4,,6.5%,,,32,0,0,0,32,0
+Grumpig,191,stat_points,5,,6.5%,,,32,0,0,32,2,0
+Grumpig,191,stat_points,6,,5.6%,,,20,0,1,32,0,13
+Grumpig,191,stat_points,7,,3.7%,,,32,0,0,30,0,4
+Grumpig,191,stat_points,8,,3.7%,,,32,0,0,32,0,2
+Grumpig,191,stat_points,9,,1.9%,,,32,0,0,32,0,0
+Grumpig,191,stat_points,10,,0.9%,,,31,0,0,32,0,3
+Grumpig,191,ability,1,Thick Fat,100.0%,,,,,,,,

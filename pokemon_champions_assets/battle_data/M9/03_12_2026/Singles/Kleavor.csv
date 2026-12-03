@@ -1,45 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kleavor,102,move,1,Stone Axe,100.0%,,,,,,,,
-Kleavor,102,move,2,Close Combat,78.1%,,,,,,,,
-Kleavor,102,move,3,X-Scissor,69.4%,,,,,,,,
-Kleavor,102,move,4,Night Slash,36.7%,,,,,,,,
-Kleavor,102,move,5,Feint,29.4%,,,,,,,,
-Kleavor,102,move,6,U-turn,14.8%,,,,,,,,
-Kleavor,102,move,7,Quick Attack,13.5%,,,,,,,,
-Kleavor,102,move,8,Counter,8.3%,,,,,,,,
-Kleavor,102,move,9,Tailwind,7.2%,,,,,,,,
-Kleavor,102,move,10,Aerial Ace,6.9%,,,,,,,,
-Kleavor,102,held_item,1,Focus Sash,77.7%,,,,,,,,
-Kleavor,102,held_item,2,Choice Scarf,11.4%,,,,,,,,
-Kleavor,102,held_item,3,Choice Band,5.3%,,,,,,,,
-Kleavor,102,held_item,4,Assault Vest,1.9%,,,,,,,,
-Kleavor,102,held_item,5,Life Orb,1.7%,,,,,,,,
-Kleavor,102,held_item,6,Red Card,1.7%,,,,,,,,
-Kleavor,102,held_item,7,Wide Lens,0.2%,,,,,,,,
-Kleavor,102,held_item,8,Mirror Herb,0.1%,,,,,,,,
-Kleavor,102,teammate,1,Golisopod,,,,,,,,,
-Kleavor,102,teammate,2,Basculegion,,,,,,,,,
-Kleavor,102,teammate,3,Latios,,,,,,,,,
-Kleavor,102,teammate,4,Primarina,,,,,,,,,
-Kleavor,102,teammate,5,Lucario,,,,,,,,,
-Kleavor,102,teammate,6,Archaludon,,,,,,,,,
-Kleavor,102,teammate,7,Garchomp,,,,,,,,,
-Kleavor,102,teammate,8,Heatran,,,,,,,,,
-Kleavor,102,teammate,9,Zangoose,,,,,,,,,
-Kleavor,102,teammate,10,Dragonite,,,,,,,,,
-Kleavor,102,stat_alignment,1,Adamant,75.6%,Attack,Sp. Atk,,,,,,
-Kleavor,102,stat_alignment,2,Jolly,22.0%,Speed,Sp. Atk,,,,,,
-Kleavor,102,stat_alignment,3,Careful,1.8%,Sp. Def,Sp. Atk,,,,,,
-Kleavor,102,stat_alignment,4,Hasty,0.6%,Speed,Defense,,,,,,
-Kleavor,102,stat_points,1,,68.8%,,,2,32,0,0,0,32
-Kleavor,102,stat_points,2,,8.8%,,,0,32,2,0,0,32
-Kleavor,102,stat_points,3,,5.5%,,,0,32,0,0,2,32
-Kleavor,102,stat_points,4,,4.6%,,,2,26,6,0,0,32
-Kleavor,102,stat_points,5,,2.5%,,,1,32,1,0,0,32
-Kleavor,102,stat_points,6,,2.1%,,,32,32,2,0,0,0
-Kleavor,102,stat_points,7,,1.3%,,,32,0,2,0,32,0
-Kleavor,102,stat_points,8,,1.1%,,,30,25,0,0,10,1
-Kleavor,102,stat_points,9,,1.1%,,,32,32,0,0,0,2
-Kleavor,102,stat_points,10,,0.9%,,,1,32,0,0,0,32
-Kleavor,102,ability,1,Sharpness,99.9%,,,,,,,,
-Kleavor,102,ability,2,Swarm,0.1%,,,,,,,,
+Kleavor,98,move,1,Stone Axe,100.0%,,,,,,,,
+Kleavor,98,move,2,Close Combat,72.2%,,,,,,,,
+Kleavor,98,move,3,X-Scissor,69.2%,,,,,,,,
+Kleavor,98,move,4,Night Slash,36.1%,,,,,,,,
+Kleavor,98,move,5,Feint,30.3%,,,,,,,,
+Kleavor,98,move,6,Quick Attack,16.9%,,,,,,,,
+Kleavor,98,move,7,U-turn,14.4%,,,,,,,,
+Kleavor,98,move,8,Counter,7.0%,,,,,,,,
+Kleavor,98,move,9,Aerial Ace,6.0%,,,,,,,,
+Kleavor,98,move,10,Tailwind,5.6%,,,,,,,,
+Kleavor,98,held_item,1,Focus Sash,75.1%,,,,,,,,
+Kleavor,98,held_item,2,Choice Scarf,10.5%,,,,,,,,
+Kleavor,98,held_item,3,Assault Vest,5.6%,,,,,,,,
+Kleavor,98,held_item,4,Choice Band,4.9%,,,,,,,,
+Kleavor,98,held_item,5,Red Card,2.5%,,,,,,,,
+Kleavor,98,held_item,6,Life Orb,1.2%,,,,,,,,
+Kleavor,98,held_item,7,Wide Lens,0.2%,,,,,,,,
+Kleavor,98,held_item,8,Mirror Herb,0.1%,,,,,,,,
+Kleavor,98,teammate,1,Golisopod,,,,,,,,,
+Kleavor,98,teammate,2,Basculegion,,,,,,,,,
+Kleavor,98,teammate,3,Lucario,,,,,,,,,
+Kleavor,98,teammate,4,Primarina,,,,,,,,,
+Kleavor,98,teammate,5,Latios,,,,,,,,,
+Kleavor,98,teammate,6,Archaludon,,,,,,,,,
+Kleavor,98,teammate,7,Heatran,,,,,,,,,
+Kleavor,98,teammate,8,Garchomp,,,,,,,,,
+Kleavor,98,teammate,9,Dragonite,,,,,,,,,
+Kleavor,98,teammate,10,Greninja-Bond,,,,,,,,,
+Kleavor,98,stat_alignment,1,Adamant,76.6%,Attack,Sp. Atk,,,,,,
+Kleavor,98,stat_alignment,2,Jolly,20.5%,Speed,Sp. Atk,,,,,,
+Kleavor,98,stat_alignment,3,Careful,2.0%,Sp. Def,Sp. Atk,,,,,,
+Kleavor,98,stat_alignment,4,Impish,0.5%,Defense,Sp. Atk,,,,,,
+Kleavor,98,stat_alignment,5,Hasty,0.4%,Speed,Defense,,,,,,
+Kleavor,98,stat_points,1,,69.5%,,,2,32,0,0,0,32
+Kleavor,98,stat_points,2,,6.5%,,,0,32,2,0,0,32
+Kleavor,98,stat_points,3,,6.1%,,,0,32,0,0,2,32
+Kleavor,98,stat_points,4,,3.3%,,,2,26,6,0,0,32
+Kleavor,98,stat_points,5,,3.3%,,,30,25,0,0,10,1
+Kleavor,98,stat_points,6,,1.8%,,,1,32,1,0,0,32
+Kleavor,98,stat_points,7,,1.7%,,,32,32,2,0,0,0
+Kleavor,98,stat_points,8,,1.4%,,,32,0,2,0,32,0
+Kleavor,98,stat_points,9,,0.8%,,,32,32,0,0,0,2
+Kleavor,98,stat_points,10,,0.8%,,,31,32,0,0,0,3
+Kleavor,98,ability,1,Sharpness,99.5%,,,,,,,,
+Kleavor,98,ability,2,Swarm,0.5%,,,,,,,,

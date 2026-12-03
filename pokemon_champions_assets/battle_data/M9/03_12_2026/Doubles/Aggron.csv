@@ -1,23 +1,26 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aggron,202,move,1,Protect,100.0%,,,,,,,,
-Aggron,202,move,2,Iron Defense,100.0%,,,,,,,,
-Aggron,202,move,3,Heavy Slam,100.0%,,,,,,,,
-Aggron,202,move,4,Body Press,100.0%,,,,,,,,
-Aggron,202,held_item,1,Aggronite,100.0%,,,,,,,,
-Aggron,202,teammate,1,Incineroar,,,,,,,,,
-Aggron,202,teammate,2,Primarina,,,,,,,,,
-Aggron,202,teammate,3,Sableye,,,,,,,,,
-Aggron,202,teammate,4,Hydreigon,,,,,,,,,
-Aggron,202,teammate,5,Regieleki,,,,,,,,,
-Aggron,202,teammate,6,Glimmora,,,,,,,,,
-Aggron,202,teammate,7,Dondozo,,,,,,,,,
-Aggron,202,teammate,8,Tatsugiri-Droopy,,,,,,,,,
-Aggron,202,teammate,9,Annihilape,,,,,,,,,
-Aggron,202,teammate,10,Sinistcha,,,,,,,,,
-Aggron,202,stat_alignment,1,Impish,57.9%,Defense,Sp. Atk,,,,,,
-Aggron,202,stat_alignment,2,Careful,42.1%,Sp. Def,Sp. Atk,,,,,,
-Aggron,202,stat_points,1,,84.2%,,,32,0,2,0,32,0
-Aggron,202,stat_points,2,,10.5%,,,32,0,17,0,17,0
-Aggron,202,stat_points,3,,5.3%,,,32,0,0,0,32,0
-Aggron,202,ability,1,Sturdy,57.9%,,,,,,,,
-Aggron,202,ability,2,Heavy Metal,42.1%,,,,,,,,
+Aggron,220,move,1,Iron Defense,100.0%,,,,,,,,
+Aggron,220,move,2,Heavy Slam,100.0%,,,,,,,,
+Aggron,220,move,3,Body Press,100.0%,,,,,,,,
+Aggron,220,move,4,Protect,95.0%,,,,,,,,
+Aggron,220,move,5,Rest,5.0%,,,,,,,,
+Aggron,220,held_item,1,Aggronite,100.0%,,,,,,,,
+Aggron,220,teammate,1,Incineroar,,,,,,,,,
+Aggron,220,teammate,2,Primarina,,,,,,,,,
+Aggron,220,teammate,3,Sableye,,,,,,,,,
+Aggron,220,teammate,4,Hydreigon,,,,,,,,,
+Aggron,220,teammate,5,Regieleki,,,,,,,,,
+Aggron,220,teammate,6,Glimmora,,,,,,,,,
+Aggron,220,teammate,7,Dondozo,,,,,,,,,
+Aggron,220,teammate,8,Tatsugiri-Droopy,,,,,,,,,
+Aggron,220,teammate,9,Annihilape,,,,,,,,,
+Aggron,220,teammate,10,Sinistcha,,,,,,,,,
+Aggron,220,stat_alignment,1,Impish,55.0%,Defense,Sp. Atk,,,,,,
+Aggron,220,stat_alignment,2,Careful,40.0%,Sp. Def,Sp. Atk,,,,,,
+Aggron,220,stat_alignment,3,Sassy,5.0%,Sp. Def,Speed,,,,,,
+Aggron,220,stat_points,1,,80.0%,,,32,0,2,0,32,0
+Aggron,220,stat_points,2,,10.0%,,,32,0,17,0,17,0
+Aggron,220,stat_points,3,,5.0%,,,32,0,0,0,32,0
+Aggron,220,stat_points,4,,5.0%,,,32,0,32,0,2,0
+Aggron,220,ability,1,Sturdy,60.0%,,,,,,,,
+Aggron,220,ability,2,Heavy Metal,40.0%,,,,,,,,

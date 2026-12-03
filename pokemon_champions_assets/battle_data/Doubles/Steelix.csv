@@ -1,26 +1,32 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Steelix,193,move,1,Protect,100.0%,,,,,,,,
-Steelix,193,move,2,High Horsepower,100.0%,,,,,,,,
-Steelix,193,move,3,Wide Guard,78.3%,,,,,,,,
-Steelix,193,move,4,Heavy Slam,78.3%,,,,,,,,
-Steelix,193,move,5,Body Press,21.7%,,,,,,,,
-Steelix,193,move,6,Steel Roller,21.7%,,,,,,,,
-Steelix,193,held_item,1,Steelixite,100.0%,,,,,,,,
-Steelix,193,teammate,1,Regidrago,,,,,,,,,
-Steelix,193,teammate,2,Whimsicott,,,,,,,,,
-Steelix,193,teammate,3,Terrakion,,,,,,,,,
-Steelix,193,teammate,4,Indeedee-F,,,,,,,,,
-Steelix,193,teammate,5,Incineroar,,,,,,,,,
-Steelix,193,teammate,6,Primarina,,,,,,,,,
-Steelix,193,teammate,7,Sinistcha,,,,,,,,,
-Steelix,193,teammate,8,Ditto,,,,,,,,,
-Steelix,193,teammate,9,Delphox,,,,,,,,,
-Steelix,193,teammate,10,Rillaboom,,,,,,,,,
-Steelix,193,stat_alignment,1,Sassy,52.2%,Sp. Def,Speed,,,,,,
-Steelix,193,stat_alignment,2,Brave,47.8%,Attack,Speed,,,,,,
-Steelix,193,stat_points,1,,52.2%,,,20,32,0,0,14,0
-Steelix,193,stat_points,2,,21.7%,,,0,32,32,0,2,0
-Steelix,193,stat_points,3,,17.4%,,,32,32,0,0,2,0
-Steelix,193,stat_points,4,,8.7%,,,32,25,9,0,0,0
-Steelix,193,ability,1,Sheer Force,73.9%,,,,,,,,
-Steelix,193,ability,2,Sturdy,26.1%,,,,,,,,
+Steelix,187,move,1,Protect,100.0%,,,,,,,,
+Steelix,187,move,2,Heavy Slam,88.1%,,,,,,,,
+Steelix,187,move,3,Wide Guard,83.3%,,,,,,,,
+Steelix,187,move,4,High Horsepower,76.2%,,,,,,,,
+Steelix,187,move,5,Stomping Tantrum,21.4%,,,,,,,,
+Steelix,187,move,6,Body Press,14.3%,,,,,,,,
+Steelix,187,move,7,Steel Roller,11.9%,,,,,,,,
+Steelix,187,move,8,Earthquake,4.8%,,,,,,,,
+Steelix,187,held_item,1,Steelixite,100.0%,,,,,,,,
+Steelix,187,teammate,1,Tyranitar,,,,,,,,,
+Steelix,187,teammate,2,Incineroar,,,,,,,,,
+Steelix,187,teammate,3,Regidrago,,,,,,,,,
+Steelix,187,teammate,4,Sinistcha,,,,,,,,,
+Steelix,187,teammate,5,Primarina,,,,,,,,,
+Steelix,187,teammate,6,Rillaboom,,,,,,,,,
+Steelix,187,teammate,7,Milotic,,,,,,,,,
+Steelix,187,teammate,8,Indeedee-F,,,,,,,,,
+Steelix,187,teammate,9,Whimsicott,,,,,,,,,
+Steelix,187,teammate,10,Terrakion,,,,,,,,,
+Steelix,187,stat_alignment,1,Brave,66.7%,Attack,Speed,,,,,,
+Steelix,187,stat_alignment,2,Sassy,28.6%,Sp. Def,Speed,,,,,,
+Steelix,187,stat_alignment,3,Adamant,2.4%,Attack,Sp. Atk,,,,,,
+Steelix,187,stat_alignment,4,Relaxed,2.4%,Defense,Speed,,,,,,
+Steelix,187,stat_points,1,,28.6%,,,20,32,0,0,14,0
+Steelix,187,stat_points,2,,26.2%,,,32,32,0,0,2,0
+Steelix,187,stat_points,3,,21.4%,,,32,6,5,0,23,0
+Steelix,187,stat_points,4,,11.9%,,,0,32,32,0,2,0
+Steelix,187,stat_points,5,,9.5%,,,32,25,9,0,0,0
+Steelix,187,stat_points,6,,2.4%,,,2,32,32,0,0,0
+Steelix,187,ability,1,Sturdy,59.5%,,,,,,,,
+Steelix,187,ability,2,Sheer Force,40.5%,,,,,,,,

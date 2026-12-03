@@ -1,43 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aerodactyl,72,move,1,Rock Slide,98.2%,,,,,,,,
-Aerodactyl,72,move,2,Tailwind,87.6%,,,,,,,,
-Aerodactyl,72,move,3,Dual Wingbeat,79.5%,,,,,,,,
-Aerodactyl,72,move,4,Protect,52.8%,,,,,,,,
-Aerodactyl,72,move,5,Wide Guard,38.4%,,,,,,,,
-Aerodactyl,72,move,6,Earth Power,10.4%,,,,,,,,
-Aerodactyl,72,move,7,Stone Edge,10.4%,,,,,,,,
-Aerodactyl,72,move,8,Hyper Beam,10.4%,,,,,,,,
-Aerodactyl,72,move,9,Sunny Day,3.2%,,,,,,,,
-Aerodactyl,72,move,10,Ice Fang,2.9%,,,,,,,,
-Aerodactyl,72,held_item,1,Focus Sash,61.6%,,,,,,,,
-Aerodactyl,72,held_item,2,Aerodactylite,31.6%,,,,,,,,
-Aerodactyl,72,held_item,3,King's Rock,3.2%,,,,,,,,
-Aerodactyl,72,held_item,4,Wide Lens,2.3%,,,,,,,,
-Aerodactyl,72,held_item,5,Focus Band,0.9%,,,,,,,,
-Aerodactyl,72,held_item,6,Expert Belt,0.2%,,,,,,,,
-Aerodactyl,72,held_item,7,Assault Vest,0.2%,,,,,,,,
-Aerodactyl,72,teammate,1,Rillaboom,,,,,,,,,
-Aerodactyl,72,teammate,2,Garchomp,,,,,,,,,
-Aerodactyl,72,teammate,3,Heatran,,,,,,,,,
-Aerodactyl,72,teammate,4,Floette-Eternal,,,,,,,,,
-Aerodactyl,72,teammate,5,Charizard,,,,,,,,,
-Aerodactyl,72,teammate,6,Farigiraf,,,,,,,,,
-Aerodactyl,72,teammate,7,Kingambit,,,,,,,,,
-Aerodactyl,72,teammate,8,Regidrago,,,,,,,,,
-Aerodactyl,72,teammate,9,Sneasler,,,,,,,,,
-Aerodactyl,72,teammate,10,Meganium,,,,,,,,,
-Aerodactyl,72,stat_alignment,1,Jolly,91.9%,Speed,Sp. Atk,,,,,,
-Aerodactyl,72,stat_alignment,2,Adamant,8.1%,Attack,Sp. Atk,,,,,,
-Aerodactyl,72,stat_points,1,,59.1%,,,2,32,0,0,0,32
-Aerodactyl,72,stat_points,2,,13.3%,,,0,32,0,0,2,32
-Aerodactyl,72,stat_points,3,,11.7%,,,0,32,2,0,0,32
-Aerodactyl,72,stat_points,4,,2.7%,,,20,14,0,0,0,32
-Aerodactyl,72,stat_points,5,,2.0%,,,9,14,11,0,0,32
-Aerodactyl,72,stat_points,6,,2.0%,,,20,7,7,0,3,29
-Aerodactyl,72,stat_points,7,,1.8%,,,19,15,0,0,0,32
-Aerodactyl,72,stat_points,8,,1.1%,,,18,12,4,0,0,32
-Aerodactyl,72,stat_points,9,,0.9%,,,25,8,1,0,0,32
-Aerodactyl,72,stat_points,10,,0.9%,,,32,25,0,0,0,9
-Aerodactyl,72,ability,1,Unnerve,96.4%,,,,,,,,
-Aerodactyl,72,ability,2,Rock Head,3.4%,,,,,,,,
-Aerodactyl,72,ability,3,Pressure,0.2%,,,,,,,,
+Aerodactyl,67,move,1,Rock Slide,96.9%,,,,,,,,
+Aerodactyl,67,move,2,Tailwind,88.8%,,,,,,,,
+Aerodactyl,67,move,3,Dual Wingbeat,83.2%,,,,,,,,
+Aerodactyl,67,move,4,Wide Guard,50.0%,,,,,,,,
+Aerodactyl,67,move,5,Protect,45.7%,,,,,,,,
+Aerodactyl,67,move,6,Earth Power,7.7%,,,,,,,,
+Aerodactyl,67,move,7,Stone Edge,7.7%,,,,,,,,
+Aerodactyl,67,move,8,Hyper Beam,7.7%,,,,,,,,
+Aerodactyl,67,move,9,Ice Fang,3.4%,,,,,,,,
+Aerodactyl,67,move,10,Taunt,3.0%,,,,,,,,
+Aerodactyl,67,held_item,1,Focus Sash,64.6%,,,,,,,,
+Aerodactyl,67,held_item,2,Aerodactylite,31.2%,,,,,,,,
+Aerodactyl,67,held_item,3,King's Rock,1.9%,,,,,,,,
+Aerodactyl,67,held_item,4,Wide Lens,1.4%,,,,,,,,
+Aerodactyl,67,held_item,5,Focus Band,0.5%,,,,,,,,
+Aerodactyl,67,held_item,6,Expert Belt,0.1%,,,,,,,,
+Aerodactyl,67,held_item,7,Metronome,0.1%,,,,,,,,
+Aerodactyl,67,held_item,8,Assault Vest,0.1%,,,,,,,,
+Aerodactyl,67,teammate,1,Rillaboom,,,,,,,,,
+Aerodactyl,67,teammate,2,Heatran,,,,,,,,,
+Aerodactyl,67,teammate,3,Garchomp,,,,,,,,,
+Aerodactyl,67,teammate,4,Floette-Eternal,,,,,,,,,
+Aerodactyl,67,teammate,5,Farigiraf,,,,,,,,,
+Aerodactyl,67,teammate,6,Charizard,,,,,,,,,
+Aerodactyl,67,teammate,7,Kingambit,,,,,,,,,
+Aerodactyl,67,teammate,8,Regidrago,,,,,,,,,
+Aerodactyl,67,teammate,9,Sneasler,,,,,,,,,
+Aerodactyl,67,teammate,10,Basculegion,,,,,,,,,
+Aerodactyl,67,stat_alignment,1,Jolly,94.2%,Speed,Sp. Atk,,,,,,
+Aerodactyl,67,stat_alignment,2,Adamant,5.6%,Attack,Sp. Atk,,,,,,
+Aerodactyl,67,stat_alignment,3,Lonely,0.1%,Attack,Defense,,,,,,
+Aerodactyl,67,stat_alignment,4,Hasty,0.1%,Speed,Defense,,,,,,
+Aerodactyl,67,stat_points,1,,53.0%,,,2,32,0,0,0,32
+Aerodactyl,67,stat_points,2,,16.9%,,,0,32,2,0,0,32
+Aerodactyl,67,stat_points,3,,12.7%,,,0,32,0,0,2,32
+Aerodactyl,67,stat_points,4,,2.8%,,,20,14,0,0,0,32
+Aerodactyl,67,stat_points,5,,2.7%,,,9,25,0,0,0,32
+Aerodactyl,67,stat_points,6,,1.5%,,,26,7,1,0,0,32
+Aerodactyl,67,stat_points,7,,1.2%,,,9,14,11,0,0,32
+Aerodactyl,67,stat_points,8,,1.2%,,,20,7,7,0,3,29
+Aerodactyl,67,stat_points,9,,1.1%,,,19,15,0,0,0,32
+Aerodactyl,67,stat_points,10,,0.9%,,,4,32,0,0,0,30
+Aerodactyl,67,ability,1,Unnerve,97.3%,,,,,,,,
+Aerodactyl,67,ability,2,Rock Head,2.2%,,,,,,,,
+Aerodactyl,67,ability,3,Pressure,0.5%,,,,,,,,

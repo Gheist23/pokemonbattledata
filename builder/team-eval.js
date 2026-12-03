@@ -418,7 +418,7 @@ export class TeamEvaluator {
   constructor(data, engine, format, settings, { pairedSpreads = PAIRED_SPREADS, scoreRules = SCORE_RULES, checkRules = TEAM_CHECK_RULES, selfCost = SELF_COST, koLabel = KO_LABEL_ON, chargeKo = CHARGE_KO_ON, speedAbilityRule = undefined, duplicateMegaRule = undefined, statProfileRule = undefined, fieldDependencyRule = undefined, speedPlanRule = undefined,
     speedAnswersRule = undefined, lastResortRule = undefined, fieldSetterRule = undefined, megaExclusivityRule = undefined, itemClauseRankingRule = undefined,
     threatItemFloorRule = undefined, koOddsItemsRule = undefined, sharedWeaknessOnceRule = undefined, suggestionCapOrderRule = undefined,
-    statusItemRule = undefined } = {}) {
+    statusItemRule = undefined, protectedTurnRule = undefined } = {}) {
     this.pairedSpreads = pairedOption(pairedSpreads);
     this.scoreRules = scoreRulesOption(scoreRules);
     // V514 Team Building Checks. TeamChecks reads it off the evaluator, so nothing
@@ -483,6 +483,10 @@ export class TeamEvaluator {
     // off the evaluator by TeamSynergy. A recording made before it carries no
     // `shared_weakness_once` stamp, so the replay suites pass 0; absent means production (on).
     this.sharedWeaknessOnceRule = sharedWeaknessOnceRule;
+    // V578: Fake Out and redirection cover a turn the partner really spends
+    // (builder/protected-turn.js). Read off the evaluator by TeamSynergy. A recording made before it
+    // carries no `protected_turn` stamp, so the replay suites pass 0; absent means production (on).
+    this.protectedTurnRule = protectedTurnRule;
     // V549: whether a Mega already on the team is kept out of its own candidate list. See
     // `TeamSuggestions.candidates`. Absent means production (on); a recorded replay sends 0.
     this.duplicateMegaRule = duplicateMegaRule;

@@ -1668,6 +1668,14 @@ export class Solver {
     for (const row of state.active) {
       for (const m of row) {
         if (!m || m.out) continue;
+        // AN ORB'S POISON LANDED THIS VERY TURN (V577), at the foot of `TournamentTest.endOfTurn`
+        // which runs before this. The game charges a bad poison from the turn AFTER the orb
+        // fires, so the landing turn is let go here and the flag is spent doing it. Nothing else
+        // ever sets it, so no other Pokemon's residual moves.
+        if (m.orbFresh) {
+          m.orbFresh = false;
+          continue;
+        }
         let cost = 0;
         if (m.psn) cost = 1 / 8;
         else if (m.tox) {

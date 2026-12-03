@@ -93,6 +93,7 @@ import { compact, intimidateOffsets, makeMon, RESIST_BERRIES, TERRAIN_SEEDS } fr
 import { mostSimilarTeam } from "./known-teams.js";
 import { resultRecoilShare } from "./self-cost.js";
 import { classifyArchetype, tailwindBeneficiaries } from "./team-checks.js";
+import { ORB_IMMUNITY, ROLLOUT_ITEM_STATUS, rolloutItemKey } from "./rollout-status-items.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
  *
@@ -1083,6 +1084,26 @@ export const TOURNAMENT_LAST_RESORT = 0;
 export const TOURNAMENT_COMMANDER = 0;
 
 /**
+ * V577: A TOXIC ORB BADLY POISONS ITS HOLDER, and a Flame Orb burns it, at the end of the turn
+ * it is first held. See `builder/rollout-status-items.js` for the whole reasoning and the
+ * measurement; what matters here is why this rule needed two changes rather than one.
+ *
+ * `endOfTurn` self-inflicts the orb, AND the holder is swapped onto a status twin unit
+ * (`statusUnit`) so the damage engine is told. Without the twin the status could only subtract:
+ * `moveHit`'s cache key carries the DEFENDER's live condition and the attacker's only through
+ * `att.id`, so a status landed mid-run changed no damage number at all while `deal`'s halving
+ * and this method's own chip charged it in full. Measured: a mid-run poison left Zangoose's
+ * Facade at 1.000x where the same poison on the BOARD made it 3.968x, while costing it up to
+ * 31% of a bar a turn. Inflicting it without the twin would have been a penalty, not the rule.
+ *
+ * 0 by default, for the reason every newer rule is: the Tournament Test's numbers are published
+ * and compared against the Companion, and this moves them for any team bringing an orb holder.
+ * The Solver and the played game ask for version 1. On the live Doubles ladder that is Zangoose
+ * (#42, a Toxic Orb in 95.8% of its games) and Conkeldurr (#85, a Flame Orb in 87%).
+ */
+export const TOURNAMENT_STATUS_ITEMS = 0;
+
+/**
  * The four hazards, packed into ONE integer a side.
  *
  * Packed rather than an object because the board is COPIED in four places and every copy
@@ -1336,6 +1357,11 @@ export function tournamentSelfStatOption(value) {
 
 export function tournamentLastResortOption(value) {
   return ruleVersion(value, TOURNAMENT_LAST_RESORT);
+}
+
+/** V577's rule as a version: absent means `TOURNAMENT_STATUS_ITEMS`, 0 means off. */
+export function tournamentStatusItemsOption(value) {
+  return ruleVersion(value, TOURNAMENT_STATUS_ITEMS);
 }
 
 export function tournamentCommanderOption(value) {
@@ -1841,7 +1867,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1870,6 +1896,7 @@ export class TournamentTest {
     this.actionRollRule = tournamentActionRollOption(actionRollRule);
     this.selfStatRule = tournamentSelfStatOption(selfStatRule);
     this.lastResortRule = tournamentLastResortOption(lastResortRule);
+    this.statusItemsRule = tournamentStatusItemsOption(statusItemsRule);
     this.commanderRule = tournamentCommanderOption(commanderRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
@@ -1907,6 +1934,7 @@ export class TournamentTest {
     this.selfStatOn = this.selfStatRule >= 1 && this.effectsOn;
     // Last Resort needs no registry: the rule is the move's own text, and the key is enough.
     this.lastResortOn = this.lastResortRule >= 1;
+    this.statusItemsOn = this.statusItemsRule >= 1;
     // Nor does Commander (TOURNAMENT_COMMANDER): the Ability's name and Dondozo's are the rule.
     this.commanderOn = this.commanderRule >= 1;
     /**
@@ -2400,6 +2428,113 @@ export class TournamentTest {
       };
     }
     return unit[cacheKey] ? this.prepare(unit[cacheKey]) : null;
+  }
+
+  /**
+   * THE SAME POKEMON AS A STATUSED ONE (V577), for the damage engine's benefit.
+   *
+   * `calc` builds its attacker out of `att.mon` and never writes a condition onto it; only the
+   * DEFENDER's condition is live (`defCond` in the cache key, `defender.status` in `calc`). So a
+   * status landed mid-run could not reach Guts, Facade, Toxic Boost, Flare Boost or the burn's
+   * own halving of a physical attack -- measured, a mid-run poison left Zangoose's Facade at
+   * exactly 1.000x while the same poison on the board made it 3.968x.
+   *
+   * A TWIN AND NOT A CACHE FACTOR. `moveHit`'s key is "already past the integer range a double
+   * holds exactly", as its own comment says, so another factor of six is not available. A twin
+   * goes through `prepare`, which gives it an `id` of its own -- and the id is already in the
+   * key, so the statused Pokemon simply gets its own cache slot and no existing key moves at
+   * all. Exactly what `itemUnit` does for an item and `typedUnit` for a type, cached on the base
+   * unit the same way so one twin is built per Pokemon per status for a whole run.
+   *
+   * The kit does not depend on a condition, so the twin's rebuilt kit is the same kit; it is
+   * still read off `next.kit` by the caller, as `setItem` and `setAbility` do, so the row and
+   * its unit can never fall out of step.
+   */
+  statusUnit(unit, status) {
+    const wanted = String(status || "").trim();
+    if (!wanted || !unit) return null;
+    if (String(unit.mon?.status || "").trim() === wanted) return null;
+    const cacheKey = `_status_${wanted.toLowerCase().replace(/[^a-z0-9]+/g, "")}`;
+    if (unit[cacheKey] === undefined) {
+      const mon = { ...unit.mon, bonuses: [...(unit.mon.bonuses || [])], status: wanted };
+      unit[cacheKey] = {
+        key: `${unit.key}|st:${wanted}`, mon, species: unit.species,
+        form: unit.form, item: unit.item || "", display: unit.display,
+        baseForm: unit.baseForm, baseAbility: unit.baseAbility, side: unit.side,
+        faintedAllies: unit.faintedAllies, timesHit: unit.timesHit,
+      };
+    }
+    return unit[cacheKey] ? this.prepare(unit[cacheKey]) : null;
+  }
+
+  /**
+   * Does the status an ORB inflicts land on this holder? (V577)
+   *
+   * Asked of `ORB_IMMUNITY` and the registry, and NOT of the `burnProof` / `poisonProof` kit
+   * flags, because those are built from `BURN_PROOF` and `POISON_PROOF` -- and those two lists
+   * contain `guts` and `poisonheal`, which are not immunities but the two Abilities orbs exist
+   * to feed. A Flame Orb Conkeldurr and a Toxic Orb Breloom are the two most-played orb sets
+   * there are and both flags refuse them. (That those flags refuse a MOVE's burn on a Guts
+   * holder is a defect of its own, named in `rollout-status-items.js` and left alone here: it
+   * moves published numbers and changes what Will-O-Wisp does across the site.)
+   */
+  orbStatusLands(m, slot) {
+    const spec = ORB_IMMUNITY[slot];
+    if (!spec) return false;
+    const types = m?.k?.types || m?.u?.kit?.types || [];
+    if (spec.types.some((type) => types.includes(type))) return false;
+    const ability = compact(m?.u?.mon?.ability || "");
+    if (spec.ability.has(ability)) return false;
+    return !this.abilityImmunity(ability, spec.kind);
+  }
+
+  /**
+   * THE ORB STATUSES ITS OWN HOLDER (V577), called at the end of a turn beside Leftovers.
+   *
+   * The game's timing: the end of the turn the orb is first held, so turn one is clean and turn
+   * two onwards is not. Nothing is written over a condition that is already there -- the same
+   * precedence `status-items.js`'s `statusFor` uses and the Companion's rollout has always had.
+   *
+   * ALL FOUR WRITES OR NONE, which is the lesson `Solver.buildState` paid for:
+   *
+   *   * `st[slot] = 1` -- the probability slot, which `statusFree`, `Solver.drag`, `actionScale`
+   *     and `cure_status` are the only readers of;
+   *   * the legacy boolean -- what the board's OWN per-turn path pays (`Solver.residual` chips
+   *     `m.psn` and `m.tox`, this method pays `m.burn`);
+   *   * `bakedStatus = slot` -- which stands the per-turn readers of the slot down, so the
+   *     condition is paid ONCE. Writing the slot without it is how a burn came to take an eighth
+   *     a turn instead of a sixteenth and `statusFree` went negative;
+   *   * and the STATUS TWIN, so the damage engine is told. Without it the condition could only
+   *     subtract.
+   *
+   * Returns the slot it pinned, or "".
+   */
+  inflictItemStatus(m) {
+    if (!this.statusItemsOn || !m || m.out || !alive(m)) return "";
+    const seat = ROLLOUT_ITEM_STATUS[rolloutItemKey(m.u?.mon?.item)];
+    if (!seat || !seat.slot) return "";
+    // Already carrying something: an orb inflicts nothing on a Pokemon that is already
+    // statused, and `statusFree` is the engine's own answer to "is the slot open".
+    if (this.statusFree(m) <= 0 || m.bakedStatus) return "";
+    if (!this.orbStatusLands(m, seat.slot)) return "";
+    const next = this.statusUnit(m.u, seat.status);
+    if (!next) return "";
+    m.u = next;
+    m.k = next.kit;
+    m.st[seat.slot] = 1;
+    if (seat.flag) m[seat.flag] = true;
+    m.bakedStatus = seat.slot;
+    // A bad poison that has just landed has been on for no turns. `Solver.residual` counts it
+    // from here exactly as it counts a board's -- which starts at 1 and takes two sixteenths on
+    // its first charged turn. That one-sixteenth head start is the engine's own convention for
+    // every bad poison it has ever carried, not this rule's choice, and the Companion's rollout
+    // has a half-turn of its own in the other direction (`max(1, counter)` gives two turns at a
+    // sixteenth). Both are pre-existing and neither is V577's to move.
+    if (seat.slot === "tox") m.toxTurns = 0;
+    // THE LANDING TURN IS FREE. Only for the two slots the Solver pays, because the burn is
+    // settled above this call and placement already spares it.
+    if (seat.slot === "tox" || seat.slot === "psn") m.orbFresh = true;
+    return seat.slot;
   }
 
   /** Put a different Ability on a Pokemon that is standing. Returns what it had. */
@@ -6779,6 +6914,17 @@ export class TournamentTest {
             events?.push({ s: m.s, kind: "burnout", actor: m.u });
           } else this.berryOwed(m, active[1 - m.s]);
         }
+        // THE ORB STATUSES ITS OWN HOLDER (V577), and LAST: in the game a Toxic Orb badly
+        // poisons its holder at the END of the turn it is first held, so the turn it lands on is
+        // free and the first chip is paid at the end of the next one. Every charger above has
+        // already run, so a burn this pins cannot be taken on its own landing turn -- placement
+        // alone does it, and no flag is needed for the burn.
+        //
+        // The POISON needs telling, because the Solver took half of the residual: `endOfTurn`
+        // pays the burn (just above) while `Solver.residual` pays `m.psn` and `m.tox`, and that
+        // runs LATER in the same turn, from `tickBoard`. `orbFresh` is how it knows to let the
+        // landing turn go -- one flag, set here and consumed there.
+        this.inflictItemStatus(m);
         // AND HANDED OVER, last, as `paid`. Everything charged since the previous end of turn
         // (`chargeWhy`), which is the same window the two numbers spent above cover. Replaced
         // rather than appended, so a Pokemon that paid nothing this turn is not still carrying

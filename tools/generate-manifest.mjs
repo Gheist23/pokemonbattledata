@@ -7,6 +7,7 @@ import { isArchivedSeason } from "./archived-seasons.mjs";
 import { writePokemonSets } from "./pokemon-sets.mjs";
 import { writeBuilderMeta, parseCSV } from "./builder-meta.mjs";
 import { ANNOUNCED_FORM_NOTES, ANNOUNCED_POKEMON, REGULATION_DETAILS, announcementFor, currentSeasonKeywords, newInCurrentRegulation, regulationSlug } from "./new-pokemon.mjs";
+import { stampAssets } from "./stamp-assets.mjs";
 
 const assetRoot = "pokemon_champions_assets";
 const cwd = process.cwd();
@@ -2664,6 +2665,14 @@ const builderMetaCount = writeBuilderMeta({ cwd, parseCSV, generatedAt });
 // template, so the footer has to be current in the template first. The rest of the
 // hand-written pages are swept after generation, once the template has propagated.
 syncRegulationFooters({ templateOnly: true });
+// Same reasoning, same place, for the ?v= content tokens on /app.js, /styles.css
+// and /builder/*.css: Cloudflare serves those with max-age=14400 whatever
+// _headers asks for, so the URL has to change when the bytes do or a returning
+// visitor runs the previous deploy for four hours. The template has to be
+// stamped BEFORE writePokemonPages() reads it, or all 2,874 pages inherit the
+// token from the deploy before this one. tools/asset-version.mjs has the
+// measurements and the reason the module graph is deliberately not in the list.
+stampAssets({ templateOnly: true });
 writePokemonPages(pokemonPages);
 writeTopicPages(topicPages);
 
@@ -2717,9 +2726,16 @@ const sitemapCount = writeSitemap(pokemonPages, topicPages, generatedAt, seo.url
 console.log(`Generated data/pokemon-index.json with ${pokemon.length} Pokemon, ${pokemonPages.length} profile page(s), and ${topicPages.length} topic page(s).`);
 console.log(`Generated ${seo.counts.total} SEO page(s): ${seo.counts.moves} move, ${seo.counts.items} item, ${seo.counts.abilities} ability, plus per-Pokemon, comparison, team, meta and ranking pages.`);
 const regulationFooterUpdates = syncRegulationFooters();
+// After generation, so the hand-written pages the generator never writes
+// (404, license, api_guide, the four app pages, pro-tool, share, api-rules) get
+// the token too, and so any page written above from a template read earlier in
+// the run is corrected rather than left a deploy behind.
+const assetStamp = stampAssets();
 console.log(`Sitemap lists ${sitemapCount} URL(s).`);
 console.log(`Footer: ${regulationFooter()}`);
 console.log(`  ${regulationFooterUpdates.length} hand-written page(s) brought forward${regulationFooterUpdates.length ? `: ${regulationFooterUpdates.join(", ")}` : ""}`);
+console.log(`Asset tokens: ${[...assetStamp.tokens].map(([asset, token]) => `${asset}?v=${token}`).join(", ")}`);
+console.log(`  ${assetStamp.changed.length} page(s) re-stamped`);
 console.log(`data/api/rankings.json published, and every season now carries its own battleSummary.`);
 console.log(`_redirects: ${seo.counts.legacyRedirects} old-name and ${seo.counts.redirects} reverse-comparison rule(s); ${seo.counts.staticRedirects} static (limit 2000), ${seo.counts.dynamicRedirects} dynamic (limit 100).`);
 console.log(`Builder meta covers ${builderMetaCount} ranked Pokemon across both formats.`);

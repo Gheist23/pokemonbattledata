@@ -863,7 +863,14 @@ let liveBucket = null;
   ok(template.includes('content="https://championsbattledata.com/assets/tool/team-builder.webp"'), "and a real absolute fallback og:image");
   ok(template.includes('class="page-share"'), "every style rule is scoped under .page-share");
   ok(!/<link[^>]*builder\.css/.test(template), "the page does not pull 67 KB of builder CSS for six colours");
-  ok(template.includes('src="/share/share-page.js"') && template.includes('href="/styles.css"'), "its script and stylesheet are root-absolute, so the same HTML works at /share/ and at /api/share/<code>");
+  // Root-absolute is the whole point here: this same HTML is served BOTH at /share/ and at
+  // /api/share/<code>, and a relative href would resolve against the wrong directory on one of
+  // them. The stylesheet also carries a `?v=<hash>` content token (tools/asset-version.mjs --
+  // Cloudflare serves /styles.css max-age=14400 whatever _headers asks, so the URL has to move
+  // when the bytes do), which is why the token is matched rather than the bare path: pinning the
+  // literal would make every CSS change fail this check for no reason.
+  ok(template.includes('src="/share/share-page.js"') && /href="\/styles\.css(\?v=[0-9a-f]+)?"/.test(template),
+    "its script and stylesheet are root-absolute, so the same HTML works at /share/ and at /api/share/<code>");
 
   // with no template the page still stands up
   const brokenAssets = { async fetch() { return new Response("nope", { status: 404 }); } };

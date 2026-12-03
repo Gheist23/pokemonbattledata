@@ -9,40 +9,305 @@
     "title": "The 5 Best Teams in Pokemon Champions",
     "url": ""
   },
-  "format": "Doubles",
+  "format": "Singles",
   "regulation": "M-D",
   "season": "M-8",
-  "generatedAt": "2026-11-24T09:57:54.184Z",
+  "generatedAt": "2026-12-03T08:17:50.950Z",
   "teams": [
     {
       "title": "Team 1",
-      "note": "",
-      "showdown": "",
-      "members": []
+      "note": "Heatran-Mega, Floette-Mega, Basculegion, Kingambit, Whimsicott, Regidrago",
+      "showdown": "Heatran-Mega @ Heatranite\nAbility: Water Compaction\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Earth Power\n- Flash Cannon\n- Heat Wave\n- Protect\n\nFloette-Mega @ Floettite\nAbility: Fairy Aura\nLevel: 50\nEVs: 27 HP / 22 Def / 15 SpA / 2 Spe\nModest Nature\n- Moonblast\n- Dazzling Gleam\n- Light of Ruin\n- Protect\n\nBasculegion @ Colbur Berry\nAbility: Adaptability\nLevel: 50\nEVs: 23 Atk / 14 Def / 2 SpD / 27 Spe\nAdamant Nature\n- Wave Crash\n- Last Respects\n- Aqua Jet\n- Protect\n\nKingambit @ Assault Vest\nAbility: Defiant\nLevel: 50\nEVs: 32 HP / 25 Atk / 2 Def / 6 SpD / 1 Spe\nAdamant Nature\n- Kowtow Cleave\n- Sucker Punch\n- Iron Head\n- Low Kick\n\nWhimsicott @ Focus Sash\nAbility: Prankster\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Moonblast\n- Encore\n- Tailwind\n- Protect\n\nRegidrago @ Choice Specs\nAbility: Dragon's Maw\nLevel: 50\nEVs: 13 HP / 32 SpA / 21 Spe\nModest Nature\n- Dragon Energy\n- Draco Meteor\n- Earth Power\n- Ancient Power",
+      "members": [
+        {
+          "name": "Heatran-Mega",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Mega%20Heatran.png",
+          "item": "Heatranite",
+          "types": [
+            "Fire",
+            "Steel"
+          ]
+        },
+        {
+          "name": "Floette-Mega",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Mega%20Floette.png",
+          "item": "Floettite",
+          "types": [
+            "Fairy"
+          ]
+        },
+        {
+          "name": "Basculegion",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Basculegion%20Male.png",
+          "item": "Colbur Berry",
+          "types": [
+            "Water",
+            "Ghost"
+          ]
+        },
+        {
+          "name": "Kingambit",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Kingambit.png",
+          "item": "Assault Vest",
+          "types": [
+            "Dark",
+            "Steel"
+          ]
+        },
+        {
+          "name": "Whimsicott",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Whimsicott.png",
+          "item": "Focus Sash",
+          "types": [
+            "Grass",
+            "Fairy"
+          ]
+        },
+        {
+          "name": "Regidrago",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Regidrago.png",
+          "item": "Choice Specs",
+          "types": [
+            "Dragon"
+          ]
+        }
+      ]
     },
     {
       "title": "Team 2",
-      "note": "",
-      "showdown": "",
-      "members": []
+      "note": "Mega Tatsugiri, Glimmora, Dondozo, Incineroar, Dragonite, Rillaboom",
+      "showdown": "Mega Tatsugiri @ Tatsugirinite\nAbility: Special Order\nLevel: 50\nEVs: 2 Def / 32 SpA / 32 Spe\nTimid Nature\n- Muddy Water\n- Icy Wind\n- Draco Meteor\n- Protect\n\nGlimmora @ Focus Sash\nAbility: Toxic Debris\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Power Gem\n- Earth Power\n- Mortal Spin\n- Spiky Shield\n\nDondozo @ Leftovers\nAbility: Oblivious\nLevel: 50\nEVs: 20 HP / 15 SpD / 31 Spe\nAdamant Nature\n- Order Up\n- Wave Crash\n- Body Press\n- Protect\n\nIncineroar @ Mirror Herb\nAbility: Intimidate\nLevel: 50\nEVs: 31 HP / 5 Atk / 20 Def / 10 SpD\nBrave Nature\n- Fake Out\n- Flare Blitz\n- Roar\n- Parting Shot\n\nDragonite @ Choice Band\nAbility: Inner Focus\nLevel: 50\nEVs: 26 HP / 28 Atk / 12 Spe\nAdamant Nature\n- Extreme Speed\n- Dragon Claw\n- Low Kick\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 32 HP / 25 Atk / 4 Def / 5 Spe\nAdamant Nature\n- Grassy Glide\n- Knock Off\n- High Horsepower\n- Fake Out",
+      "members": [
+        {
+          "name": "Mega Tatsugiri",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Mega%20Tatsugiri.png",
+          "item": "Tatsugirinite",
+          "types": [
+            "Dragon",
+            "Water"
+          ]
+        },
+        {
+          "name": "Glimmora",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Glimmora.png",
+          "item": "Focus Sash",
+          "types": [
+            "Rock",
+            "Poison"
+          ]
+        },
+        {
+          "name": "Dondozo",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Dondozo.png",
+          "item": "Leftovers",
+          "types": [
+            "Water"
+          ]
+        },
+        {
+          "name": "Incineroar",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Incineroar.png",
+          "item": "Mirror Herb",
+          "types": [
+            "Fire",
+            "Dark"
+          ]
+        },
+        {
+          "name": "Dragonite",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Dragonite.png",
+          "item": "Choice Band",
+          "types": [
+            "Dragon",
+            "Flying"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Rillaboom.png",
+          "item": "Assault Vest",
+          "types": [
+            "Grass"
+          ]
+        }
+      ]
     },
     {
       "title": "Team 3",
-      "note": "",
-      "showdown": "",
-      "members": []
+      "note": "Froslass-Mega, Regieleki, Arcanine-Hisui, Rillaboom, Kingambit, Sneasler",
+      "showdown": "Froslass-Mega @ Froslassite\nAbility: Snow Warning\nLevel: 50\nEVs: 11 HP / 9 Def / 11 SpA / 3 SpD / 32 Spe\nTimid Nature\n- Blizzard\n- Aurora Veil\n- Shadow Ball\n- Protect\n\nRegieleki @ Choice Scarf\nAbility: Transistor\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Volt Switch\n- Electroweb\n- Electro Ball\n- Thunderbolt\n\nArcanine-Hisui @ Life Orb\nAbility: Rock Head\nLevel: 50\nEVs: 11 HP / 31 Atk / 1 SpA / 14 SpD / 9 Spe\nAdamant Nature\n- Flare Blitz\n- Rock Slide\n- Wild Charge\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 32 HP / 15 Atk / 2 Def / 11 SpD / 6 Spe\nAdamant Nature\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n- Fake Out\n\nKingambit @ Black Glasses\nAbility: Defiant\nLevel: 50\nEVs: 32 HP / 16 Atk / 2 Def / 12 SpD / 4 Spe\nAdamant Nature\n- Sucker Punch\n- Iron Head\n- Kowtow Cleave\n- Protect\n\nSneasler @ Mental Herb\nAbility: Unburden\nLevel: 50\nEVs: 17 HP / 12 Atk / 1 Def / 4 SpD / 32 Spe\nJolly Nature\n- Dire Claw\n- Acrobatics\n- Close Combat\n- Fake Out",
+      "members": [
+        {
+          "name": "Froslass-Mega",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Mega%20Froslass.png",
+          "item": "Froslassite",
+          "types": [
+            "Ice",
+            "Ghost"
+          ]
+        },
+        {
+          "name": "Regieleki",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Regieleki.png",
+          "item": "Choice Scarf",
+          "types": [
+            "Electric"
+          ]
+        },
+        {
+          "name": "Arcanine-Hisui",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Hisuian%20Arcanine.png",
+          "item": "Life Orb",
+          "types": [
+            "Fire",
+            "Rock"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Rillaboom.png",
+          "item": "Assault Vest",
+          "types": [
+            "Grass"
+          ]
+        },
+        {
+          "name": "Kingambit",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Kingambit.png",
+          "item": "Black Glasses",
+          "types": [
+            "Dark",
+            "Steel"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Sneasler.png",
+          "item": "Mental Herb",
+          "types": [
+            "Fighting",
+            "Poison"
+          ]
+        }
+      ]
     },
     {
       "title": "Team 4",
-      "note": "",
-      "showdown": "",
-      "members": []
+      "note": "Latias, Heatran-Mega, Greninja-Bond, Rillaboom, Garchomp, Zangoose",
+      "showdown": "Latias @ Rocky Helmet\nAbility: Levitate\nLevel: 50\nEVs: 32 HP / 17 Def / 10 SpD / 7 Spe\nCalm Nature\n- Draco Meteor\n- Mist Ball\n- Tailwind\n- Recover\n\nHeatran-Mega @ Heatranite\nAbility: Water Compaction\nLevel: 50\nEVs: 32 HP / 11 Def / 15 SpA / 8 Spe\nModest Nature\n- Heat Wave\n- Flash Cannon\n- Earth Power\n- Protect\n\nGreninja-Bond @ Focus Sash\nAbility: Battle Bond\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Ice Beam\n- Protect\n- Dark Pulse\n- Water Shuriken\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 32 HP / 15 Atk / 10 SpD / 9 Spe\nAdamant Nature\n- Grassy Glide\n- U-turn\n- Wood Hammer\n- Protect\n\nGarchomp @ Life Orb\nAbility: Rough Skin\nLevel: 50\nEVs: 30 Atk / 4 Def / 32 Spe\nJolly Nature\n- Stomping Tantrum\n- Rock Slide\n- Dragon Claw\n- Protect\n\nZangoose @ Toxic Orb\nAbility: Toxic Boost\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Fake Out\n- Facade\n- Close Combat\n- Detect",
+      "members": [
+        {
+          "name": "Latias",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Latias.png",
+          "item": "Rocky Helmet",
+          "types": [
+            "Dragon",
+            "Psychic"
+          ]
+        },
+        {
+          "name": "Heatran-Mega",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Mega%20Heatran.png",
+          "item": "Heatranite",
+          "types": [
+            "Fire",
+            "Steel"
+          ]
+        },
+        {
+          "name": "Greninja-Bond",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Greninja%20Battle%20Bond.png",
+          "item": "Focus Sash",
+          "types": [
+            "Water",
+            "Dark"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Rillaboom.png",
+          "item": "Assault Vest",
+          "types": [
+            "Grass"
+          ]
+        },
+        {
+          "name": "Garchomp",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Garchomp.png",
+          "item": "Life Orb",
+          "types": [
+            "Dragon",
+            "Ground"
+          ]
+        },
+        {
+          "name": "Zangoose",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Zangoose.png",
+          "item": "Toxic Orb",
+          "types": [
+            "Normal"
+          ]
+        }
+      ]
     },
     {
       "title": "Team 5",
-      "note": "",
-      "showdown": "",
-      "members": []
+      "note": "Salamence-Mega, Raichu-Mega-Y, Rillaboom, Sneasler, Primarina, Heatran",
+      "showdown": "Salamence-Mega @ Salamencite\nAbility: Aerilate\nLevel: 50\nEVs: 32 HP / 2 Def / 32 Spe\nTimid Nature\n- Hyper Voice\n- Draco Meteor\n- Tailwind\n- Protect\n\nRaichu-Mega-Y @ Raichunite Y\nAbility: No Guard\nLevel: 50\nEVs: 32 HP / 11 Def / 23 Spe\nTimid Nature\n- Zap Cannon\n- Focus Blast\n- Protect\n- Fake Out\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 32 HP / 15 Atk / 2 Def / 11 SpD / 6 Spe\nAdamant Nature\n- Grassy Glide\n- Fake Out\n- High Horsepower\n- Wood Hammer\n\nSneasler @ Mental Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Dire Claw\n- Close Combat\n- Rock Slide\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 18 Def / 1 SpA / 15 Spe\nModest Nature\n- Moonblast\n- Hyper Voice\n- Haze\n- Protect\n\nHeatran @ Life Orb\nAbility: Flash Fire\nLevel: 50\nEVs: 32 HP / 11 Def / 15 SpA / 8 Spe\nModest Nature\n- Earth Power\n- Flash Cannon\n- Heat Wave\n- Protect",
+      "members": [
+        {
+          "name": "Salamence-Mega",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Mega%20Salamence.png",
+          "item": "Salamencite",
+          "types": [
+            "Dragon",
+            "Flying"
+          ]
+        },
+        {
+          "name": "Raichu-Mega-Y",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Mega%20Raichu%20Y.png",
+          "item": "Raichunite Y",
+          "types": [
+            "Electric"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Rillaboom.png",
+          "item": "Assault Vest",
+          "types": [
+            "Grass"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Sneasler.png",
+          "item": "Mental Herb",
+          "types": [
+            "Fighting",
+            "Poison"
+          ]
+        },
+        {
+          "name": "Primarina",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Primarina.png",
+          "item": "Leftovers",
+          "types": [
+            "Water",
+            "Fairy"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "sprite": "/pokemon_champions_assets/pokemon_mini/Heatran.png",
+          "item": "Life Orb",
+          "types": [
+            "Fire",
+            "Steel"
+          ]
+        }
+      ]
     }
   ]
 }

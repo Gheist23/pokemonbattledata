@@ -81,7 +81,7 @@ function page(title, body, status = 200) {
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex, nofollow" />
 <title>${title} - Champions Battle Data</title>
-<link rel="stylesheet" href="/styles.css" /></head>
+<link rel="stylesheet" href="/styles.css?v=b02e489b10" /></head>
 <body class="page-tool"><main><section class="section-shell tool-section">
 <div class="panel-heading"><div><p class="eyebrow eyebrow-pro">Pro</p><h1>${title}</h1></div></div>
 <div class="licence-card"><p>${body}</p>

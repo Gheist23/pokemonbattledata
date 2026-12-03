@@ -1,7 +1,7 @@
 // A DEPLOY HAS TO REACH THE PEOPLE WHO WERE HERE YESTERDAY.
 //
-// Cloudflare serves /app.js, /styles.css and /builder/*.css with
-// `Cache-Control: max-age=14400, must-revalidate` however loudly `_headers` asks for
+// Cloudflare served /app.js, /styles.css and /builder/*.css with
+// `Cache-Control: max-age=14400, must-revalidate` however loudly `_headers` asked for
 // `no-cache, max-age=0, must-revalidate`. Measured on 3 Dec 2026 straight after deploying
 // f1067b024dd: from inside the page, `fetch('/app.js')` came back 121,243 bytes WITHOUT the
 // change, `fetch('/app.js', {cache:'reload'})` 122,012 bytes WITH it, both
@@ -17,13 +17,18 @@
 // worthless the moment it stops moving with the bytes, and nothing about a stale token LOOKS
 // wrong -- the page is valid, the asset is there, it is simply the old one.
 //
+// Since 3 Dec 2026 those URLs are also asked for `immutable` (the zone's four-hour TTL is a
+// floor, not a ceiling, so a year is kept), which makes this suite load-bearing rather than
+// merely useful: see section 10 for the one shape of mistake that a year-long cache cannot
+// recover from on its own.
+//
 //   node tests/run-asset-versions.mjs
 //
 // Source text, no browser and no network. Not deployed: tests/ is in deploy.mjs's devOnlyPaths.
 
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { assetToken, graphVersion, stampAssetRefs, VERSIONED_ASSETS } from "../tools/asset-version.mjs";
 import { pageFiles, stampAssets } from "../tools/stamp-assets.mjs";
@@ -45,7 +50,7 @@ function ok(what, pass, detail = "") {
 // token is not the current hash of the file they point at, which is exactly the state
 // "somebody edited app.js and did not re-stamp" -- the state in which the deploy quietly does
 // not reach anybody who visited today.
-const { tokens, stale } = stampAssets({ check: true });
+const { tokens, stale, missing } = stampAssets({ check: true });
 ok("every page carries the current content token for the assets it loads",
   stale.length === 0,
   stale.length
@@ -321,6 +326,85 @@ ok("a page already carrying the current token is left exactly as it is",
 const otherQuery = `<link rel="stylesheet" href="/styles.css?theme=dark" />\n`;
 ok("a reference carrying some other query is left alone",
   stampAssetRefs(otherQuery, tokens).html === otherQuery);
+
+/* ------------------------------------------------- 10. nothing names an immutable asset BARE */
+// THE ONE MISTAKE `_headers` CANNOT SURVIVE, so it is checked and not remembered.
+//
+// `_headers` matches on PATH ONLY -- it cannot see `?v=`. A rule marking `/styles.css`
+// `immutable` therefore marks the BARE url immutable too, and the two cases fail very
+// differently:
+//
+//   tokened   a stale token is BOUNDED. The HTML is `no-cache` and really does update
+//             (`cf-cache-status: DYNAMIC`), and the generator re-stamps on every publish,
+//             so a new URL arrives and replaces the cached one.
+//   bare      addressed by NOTHING. No new URL ever arrives, so a year is a year: no
+//             deploy, no re-stamp and no amount of reloading reaches it.
+//
+// The list is derived from `_headers` itself rather than repeated here, so a rule added
+// there is covered without anybody having to remember this file. Two Functions named
+// `/styles.css` bare until 3 Dec 2026 -- the licence portal's status pages and the share
+// page's no-template fallback, both of which build a whole document as a string, which is
+// how they escaped every scheme written into the HTML. They are stamped now, via
+// EMBEDDED_PAGES; this check is what stops the third one.
+const immutablePaths = (() => {
+  const out = [];
+  let path = null;
+  for (const line of read("_headers").split("\n")) {
+    if (line.trimStart().startsWith("#")) continue;
+    if (line.startsWith("/")) { path = line.trim(); continue; }
+    if (path && /cache-control:/i.test(line) && /immutable/i.test(line)) { out.push(path); path = null; }
+    if (!line.trim()) path = null;
+  }
+  return out;
+})();
+ok("_headers marks the four content-addressed leaves immutable",
+  ["/app.js", "/styles.css", "/meta.js", "/meta.css"].every((p) => immutablePaths.includes(p)),
+  `immutable in _headers: ${immutablePaths.join(", ") || "none"}`);
+
+/** Every Pages Function, because a Function can build a page as a string. */
+function functionFiles(dir = join(root, "functions"), out = []) {
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    if (entry.isDirectory()) functionFiles(join(dir, entry.name), out);
+    else if (entry.name.endsWith(".js")) out.push(join(dir, entry.name));
+  }
+  return out;
+}
+
+/**
+ * The four spellings of a bare reference, as plain strings.
+ *
+ * Deliberately not a regex: the whole attribute value has to be the asset's own path with
+ * the closing quote straight after, which is exactly what `includes` of the full
+ * `src="..."` gives for free -- and `href="x/app.js"` is not any of these four. An asset
+ * name is matched literally, so nothing here has to be escaped and there is no pattern to
+ * get subtly wrong.
+ */
+const bareSpellings = (asset) => [
+  `src="${asset}"`, `src="/${asset}"`, `href="${asset}"`, `href="/${asset}"`,
+];
+
+const bareOffenders = [];
+for (const file of [...pageFiles(), ...functionFiles()]) {
+  const text = readFileSync(file, "utf8");
+  for (const path of immutablePaths) {
+    const asset = path.slice(1);
+    if (!VERSIONED_ASSETS.includes(asset)) continue;
+    if (bareSpellings(asset).some((spelling) => text.includes(spelling))) {
+      bareOffenders.push(`${relative(root, file).split(sep).join("/")} -> ${path}`);
+    }
+  }
+}
+ok("no page and no Function names an immutable asset without its token",
+  bareOffenders.length === 0,
+  bareOffenders.length
+    ? `${bareOffenders.length}: ${bareOffenders.slice(0, 5).join("; ")} -- a bare url under an immutable rule freezes for a YEAR with nothing able to reach it; give it a token, or add the file to EMBEDDED_PAGES in tools/stamp-assets.mjs`
+    : "");
+
+// And the list that does that stamping must not rot into a no-op: a file on it that names
+// nothing is a file whose markup has moved on without it.
+ok("every file on EMBEDDED_PAGES still names an asset to stamp",
+  !missing.length,
+  missing.length ? `names nothing: ${missing.join(", ")}` : "");
 
 if (failures.length) {
   console.error(`run-asset-versions: ${failures.length} of ${checked} checks FAILED`);

@@ -5,9 +5,18 @@
  *   node tools/stamp-assets.mjs --check    report only, non-zero if stale
  *
  * `tools/asset-version.mjs` explains why the tokens exist at all: Cloudflare
- * serves /app.js, /styles.css and /builder/*.css with `max-age=14400` whatever
- * `_headers` asks for, so a returning visitor runs the previous deploy's code
- * for up to four hours unless the URL itself changes.
+ * served /app.js, /styles.css and /builder/*.css with `max-age=14400` whatever
+ * `_headers` asked for, so a returning visitor ran the previous deploy's code
+ * for up to four hours unless the URL itself changed.
+ *
+ * SINCE 3 DEC 2026 THE STAKES ARE HIGHER, so this tool matters more than it did:
+ * those URLs are now asked for `immutable`, which the zone keeps. A token that
+ * is current costs a visitor nothing at all; a token this tool failed to move is
+ * no longer a four-hour problem but one that lasts until the next publish
+ * re-stamps the HTML -- and on a BARE path, which `_headers` cannot tell apart
+ * from a tokened one, it would last a year. Hence EMBEDDED_PAGES below, and the
+ * check in `tests/run-asset-versions.mjs` that no page or Function names one of
+ * those four assets without its token.
  *
  * WHY THIS IS A TOOL OF ITS OWN and not only a step inside the generator: a
  * change to `styles.css` or `app.js` alone needs nothing regenerated, and
@@ -42,6 +51,34 @@ const SKIP = new Set([
   "node_modules", ".git", ".wrangler", ".claude", "tests", "data", "builder",
   "pokemon_champions_assets",
 ]);
+
+/**
+ * Files that are not pages but BUILD one as a string.
+ *
+ * Both of these Functions emit a whole HTML document with the site stylesheet
+ * linked in it, and both named it with no token -- so the licence portal's
+ * status pages and the share page's no-template fallback were the only two
+ * browser-reachable requests for the BARE path left on the site. Their own
+ * source comments acknowledged the consequence: a visitor could get those pages
+ * styled by a four-hour-old stylesheet.
+ *
+ * That now matters more than it did, because `_headers` marks the tokened
+ * stylesheet `immutable` and _headers MATCHES ON PATH ONLY -- it cannot see the
+ * query, so the rule lands on the bare URL too. A bare request would be frozen
+ * for a YEAR with nothing able to reach it, which is why these two are stamped
+ * and why run-asset-versions.mjs fails if a third bare reference appears.
+ *
+ * An explicit list of two, and not a walk over `functions/`: a walk would put
+ * every Function this repository has -- including the ones that serve assets --
+ * inside the blast radius of a regex, in order to find files that can be named
+ * instead. They are rewritten by the SAME `stampAssetRefs` the pages use, which
+ * only ever replaces a query inside an attribute it has matched in full, so it
+ * can no more remove content from a Function than from a page.
+ */
+export const EMBEDDED_PAGES = [
+  "functions/api/license/portal.js",
+  "functions/api/share/[code].js",
+];
 
 export function pageFiles(dir = root, depth = 1, out = []) {
   if (depth > 5) return out;
@@ -83,21 +120,32 @@ export function stampAssets({ check = false, templateOnly = false } = {}) {
   // generation starts or every page it writes inherits yesterday's. The full
   // walk afterwards then catches the hand-written pages, which no generator
   // touches.
-  const files = templateOnly ? [join(root, "index.html")] : pageFiles();
+  // The embedded pages join the full walk but NOT the `templateOnly` phase:
+  // that phase exists only so index.html carries the token before the generator
+  // reads it as the template, and no generator reads a Function.
+  const embedded = new Set(templateOnly ? [] : EMBEDDED_PAGES);
+  const files = templateOnly
+    ? [join(root, "index.html")]
+    : [...pageFiles(), ...EMBEDDED_PAGES.map((p) => join(root, p))];
+  // A listed file that names no asset at all has had its markup restructured and
+  // the stamp has silently stopped applying to it. That is how this list rots
+  // into a no-op, so it is a failure and not a shrug.
+  const missing = [];
   for (const file of files) {
     const before = readFileSync(file, "utf8");
     const assets = stampAssetRefs(before, tokens);
     const modules = stampModuleRefs(assets.html, version);
     const html = modules.html;
-    if (html === before) continue;
     const name = relative(root, file).replace(/\\/g, "/");
+    if (embedded.has(name) && !assets.found.length) missing.push(name);
+    if (html === before) continue;
     stale.push({ page: name, refs: [...new Set([...assets.found, ...modules.found])] });
     if (!check) {
       writeFileSync(file, html);
       changed.push(name);
     }
   }
-  return { tokens, version, changed, stale };
+  return { tokens, version, changed, stale, missing };
 }
 
 // Only when run directly, so importing this from the generator or a test does
@@ -105,9 +153,15 @@ export function stampAssets({ check = false, templateOnly = false } = {}) {
 if (process.argv[1] && statSync(process.argv[1]).isFile()
     && relative(root, process.argv[1]).replace(/\\/g, "/") === "tools/stamp-assets.mjs") {
   const check = process.argv.includes("--check");
-  const { tokens, version, changed, stale } = stampAssets({ check });
+  const { tokens, version, changed, stale, missing } = stampAssets({ check });
   for (const asset of VERSIONED_ASSETS) console.log(`  ${asset}?v=${tokens.get(asset)}`);
   console.log(`  /builder/v/${version}/  (the whole module graph, ${moduleCount()} modules)`);
+  if (missing.length) {
+    console.error(`stamp-assets: ${missing.length} embedded page(s) name no asset at all`);
+    for (const name of missing) console.error(`  - ${name} (was its stylesheet link restructured?)`);
+    console.error(`a listed file that cannot be stamped must be fixed, or taken off EMBEDDED_PAGES`);
+    process.exit(1);
+  }
   if (check) {
     if (!stale.length) {
       console.log(`stamp-assets: every page carries the current token`);

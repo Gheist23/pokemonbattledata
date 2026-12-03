@@ -1,8 +1,8 @@
 /**
  * CONTENT TOKENS FOR THE ASSETS CLOUDFLARE REFUSES TO SERVE no-cache.
  *
- *   /app.js, /styles.css and /builder/*.css are asked for as
- *   `no-cache, max-age=0, must-revalidate` in `_headers`, and the zone answers
+ *   /app.js, /styles.css and /builder/*.css USED to be asked for as
+ *   `no-cache, max-age=0, must-revalidate` in `_headers`, and the zone answered
  *   `max-age=14400, must-revalidate` anyway. Measured again on 3 Dec 2026 right
  *   after deploying f1067b024dd: from inside the page, `fetch('/app.js')`
  *   returned 121,243 bytes WITHOUT the change just deployed, while
@@ -23,6 +23,19 @@
  * names the URL is served `no-cache` and does update immediately (it is
  * `cf-cache-status: DYNAMIC`), so the fresh HTML points at the fresh asset and
  * the four-hour window closes.
+ *
+ * AND ONCE THE URL IS THE CONTENT, REVALIDATING IT IS WASTE. Since 3 Dec 2026
+ * `_headers` asks for `public, max-age=31536000, immutable` on the four leaves
+ * at the site root rather than the `no-cache` it used to ask for: the zone's
+ * four-hour TTL turned out to be a FLOOR and not a ceiling, so a year is simply
+ * kept. There is nothing a conditional request on `app.js?v=<hash>` can
+ * discover, and every visitor was making four of them per four hours to be told
+ * so. The six `/builder/*.css` get the same from
+ * `functions/builder/[[path]].js`, which -- unlike `_headers`, whose rules match
+ * on PATH ONLY -- can see whether a token is present and so refuses to freeze
+ * the bare path. That difference is why nothing on this site may name these four
+ * without their token, and why `tests/run-asset-versions.mjs` fails if anything
+ * does.
  *
  * WHY A HASH AND NOT A DATE OR A COUNTER. The token only has to CHANGE when the
  * bytes change -- and, just as importantly, NOT change when they do not. A date

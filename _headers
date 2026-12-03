@@ -1,11 +1,56 @@
 /
   Cache-Control: no-cache, max-age=0, must-revalidate
 
+# THE FOUR CONTENT-ADDRESSED LEAVES. Every page names these with a `?v=<hash>`
+# of their own bytes (tools/asset-version.mjs, kept current by
+# tools/stamp-assets.mjs), so the URL itself changes when the file changes and
+# there is nothing for a revalidation to discover. They asked `no-cache` here
+# from before they were addressed, and the zone answered `max-age=14400,
+# must-revalidate` anyway -- so every visitor paid a conditional request per file
+# per four hours to be told, every time, that a hash-named URL still holds the
+# same bytes.
+#
+# The zone's four-hour Browser Cache TTL is a FLOOR and not a ceiling: ask for
+# LESS and you are raised to four hours, ask for MORE and you keep it (measured
+# 3 Dec 2026 -- see functions/builder/[[path]].js, where the versioned module
+# prefix has kept a year this whole time). So asking for a year is the way to
+# stop paying for it.
+#
+# _HEADERS MATCHES ON PATH ONLY. It cannot see `?v=`, so each rule below lands on
+# the BARE url as well, and the two failure modes are not equally bad:
+#
+#   /app.js?v=<stale>  a returning visitor who cached it runs old code until the
+#                      HTML names a new token -- and the HTML is `no-cache`
+#                      (`cf-cache-status: DYNAMIC`, it really does update), and
+#                      the generator re-stamps on every publish, so that is
+#                      bounded by the next publish. Today it is bounded by four
+#                      hours instead; this trades a few hours of exposure for the
+#                      revalidations, which is the same trade /builder/v/ already
+#                      makes.
+#
+#   /app.js            addressed by NOTHING, so no new URL ever arrives to
+#                      replace it and a year really means a year.
+#
+# The second is why nothing on this site may name these four bare. The two
+# Functions that did (the licence portal's status pages and the share page's
+# no-template fallback, both linking `/styles.css`) are stamped as well -- see
+# EMBEDDED_PAGES in tools/stamp-assets.mjs -- and
+# tests/run-asset-versions.mjs FAILS if a bare reference appears anywhere in a
+# page or a Function, because that is the one mistake this file cannot survive.
 /app.js
-  Cache-Control: no-cache, max-age=0, must-revalidate
+  Cache-Control: public, max-age=31536000, immutable
 
 /styles.css
-  Cache-Control: no-cache, max-age=0, must-revalidate
+  Cache-Control: public, max-age=31536000, immutable
+
+# /meta/ loads its own pair and they had no rule here at all, so they were taking
+# the zone default (`public, max-age=14400`) rather than anything this site asked
+# for. They are addressed exactly like the two above.
+/meta.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/meta.css
+  Cache-Control: public, max-age=31536000, immutable
 
 /license.html
   Cache-Control: no-cache, max-age=0, must-revalidate

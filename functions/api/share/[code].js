@@ -124,7 +124,7 @@ function standalonePage(meta, noscript, dataScript) {
     '  <meta charset="utf-8" />',
     '  <meta name="viewport" content="width=device-width, initial-scale=1" />',
     meta,
-    '  <link rel="stylesheet" href="/styles.css" />',
+    '  <link rel="stylesheet" href="/styles.css?v=b02e489b10" />',
     "</head>",
     '<body class="page-share">',
     "  <main>",

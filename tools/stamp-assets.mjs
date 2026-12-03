@@ -31,7 +31,7 @@
  * exactly the state "somebody edited app.js and did not re-stamp" -- the state
  * in which the deploy silently does not reach anybody who visited today.
  */
-import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { assetTokens, graphVersion, stampAssetRefs, stampModuleRefs, VERSIONED_ASSETS } from "./asset-version.mjs";
@@ -132,11 +132,17 @@ export function stampAssets({ check = false, templateOnly = false } = {}) {
   // into a no-op, so it is a failure and not a shrug.
   const missing = [];
   for (const file of files) {
+    const name = relative(root, file).replace(/\\/g, "/");
+    // A page comes from a walk of the tree and therefore exists. An EMBEDDED_PAGE
+    // is NAMED, so it can be renamed or deleted out from under this list -- and
+    // reading it blind would abort the generator (which calls this as its last
+    // write) with an ENOENT stack instead of saying which list is out of date.
+    // Same bucket as a listed file that names nothing: the list has rotted.
+    if (embedded.has(name) && !existsSync(file)) { missing.push(name); continue; }
     const before = readFileSync(file, "utf8");
     const assets = stampAssetRefs(before, tokens);
     const modules = stampModuleRefs(assets.html, version);
     const html = modules.html;
-    const name = relative(root, file).replace(/\\/g, "/");
     if (embedded.has(name) && !assets.found.length) missing.push(name);
     if (html === before) continue;
     stale.push({ page: name, refs: [...new Set([...assets.found, ...modules.found])] });
@@ -157,8 +163,10 @@ if (process.argv[1] && statSync(process.argv[1]).isFile()
   for (const asset of VERSIONED_ASSETS) console.log(`  ${asset}?v=${tokens.get(asset)}`);
   console.log(`  /builder/v/${version}/  (the whole module graph, ${moduleCount()} modules)`);
   if (missing.length) {
-    console.error(`stamp-assets: ${missing.length} embedded page(s) name no asset at all`);
-    for (const name of missing) console.error(`  - ${name} (was its stylesheet link restructured?)`);
+    console.error(`stamp-assets: ${missing.length} file(s) on EMBEDDED_PAGES cannot be stamped`);
+    for (const name of missing) {
+      console.error(`  - ${name} ${existsSync(join(root, name)) ? "names no asset -- was its stylesheet link restructured?" : "does not exist -- renamed or deleted?"}`);
+    }
     console.error(`a listed file that cannot be stamped must be fixed, or taken off EMBEDDED_PAGES`);
     process.exit(1);
   }

@@ -1,28 +1,32 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Houndoom,167,move,1,Protect,100.0%,,,,,,,,
-Houndoom,167,move,2,Heat Wave,100.0%,,,,,,,,
-Houndoom,167,move,3,Dark Pulse,100.0%,,,,,,,,
-Houndoom,167,move,4,Overheat,83.3%,,,,,,,,
-Houndoom,167,move,5,Scorching Sands,10.0%,,,,,,,,
-Houndoom,167,move,6,Nasty Plot,3.3%,,,,,,,,
-Houndoom,167,move,7,Sludge Bomb,1.7%,,,,,,,,
-Houndoom,167,move,8,Solar Beam,1.7%,,,,,,,,
-Houndoom,167,held_item,1,Houndoominite,100.0%,,,,,,,,
-Houndoom,167,teammate,1,Indeedee-F,,,,,,,,,
-Houndoom,167,teammate,2,Venusaur,,,,,,,,,
-Houndoom,167,teammate,3,Alakazam,,,,,,,,,
-Houndoom,167,teammate,4,Torkoal,,,,,,,,,
-Houndoom,167,teammate,5,Annihilape,,,,,,,,,
-Houndoom,167,teammate,6,Whimsicott,,,,,,,,,
-Houndoom,167,teammate,7,Tsareena,,,,,,,,,
-Houndoom,167,teammate,8,Salamence,,,,,,,,,
-Houndoom,167,teammate,9,Primarina,,,,,,,,,
-Houndoom,167,teammate,10,Gholdengo,,,,,,,,,
-Houndoom,167,stat_alignment,1,Timid,96.7%,Speed,Attack,,,,,,
-Houndoom,167,stat_alignment,2,Modest,3.3%,Sp. Atk,Attack,,,,,,
-Houndoom,167,stat_points,1,,85.0%,,,1,0,1,32,0,32
-Houndoom,167,stat_points,2,,10.0%,,,19,0,0,25,0,22
-Houndoom,167,stat_points,3,,1.7%,,,0,0,0,32,2,32
-Houndoom,167,stat_points,4,,1.7%,,,2,0,0,32,0,32
-Houndoom,167,stat_points,5,,1.7%,,,19,0,0,32,0,15
-Houndoom,167,ability,1,Flash Fire,100.0%,,,,,,,,
+Houndoom,180,move,1,Protect,100.0%,,,,,,,,
+Houndoom,180,move,2,Heat Wave,100.0%,,,,,,,,
+Houndoom,180,move,3,Dark Pulse,97.1%,,,,,,,,
+Houndoom,180,move,4,Overheat,82.4%,,,,,,,,
+Houndoom,180,move,5,Scorching Sands,8.8%,,,,,,,,
+Houndoom,180,move,6,Nasty Plot,2.9%,,,,,,,,
+Houndoom,180,move,7,Snarl,2.9%,,,,,,,,
+Houndoom,180,move,8,Toxic,2.9%,,,,,,,,
+Houndoom,180,move,9,Sludge Bomb,1.5%,,,,,,,,
+Houndoom,180,move,10,Solar Beam,1.5%,,,,,,,,
+Houndoom,180,held_item,1,Houndoominite,100.0%,,,,,,,,
+Houndoom,180,teammate,1,Venusaur,,,,,,,,,
+Houndoom,180,teammate,2,Indeedee-F,,,,,,,,,
+Houndoom,180,teammate,3,Alakazam,,,,,,,,,
+Houndoom,180,teammate,4,Torkoal,,,,,,,,,
+Houndoom,180,teammate,5,Annihilape,,,,,,,,,
+Houndoom,180,teammate,6,Whimsicott,,,,,,,,,
+Houndoom,180,teammate,7,Tsareena,,,,,,,,,
+Houndoom,180,teammate,8,Salamence,,,,,,,,,
+Houndoom,180,teammate,9,Primarina,,,,,,,,,
+Houndoom,180,teammate,10,Gholdengo,,,,,,,,,
+Houndoom,180,stat_alignment,1,Timid,94.1%,Speed,Attack,,,,,,
+Houndoom,180,stat_alignment,2,Modest,2.9%,Sp. Atk,Attack,,,,,,
+Houndoom,180,stat_alignment,3,Calm,2.9%,Sp. Def,Attack,,,,,,
+Houndoom,180,stat_points,1,,83.8%,,,1,0,1,32,0,32
+Houndoom,180,stat_points,2,,8.8%,,,19,0,0,25,0,22
+Houndoom,180,stat_points,3,,2.9%,,,2,0,0,30,0,32
+Houndoom,180,stat_points,4,,1.5%,,,0,0,0,32,2,32
+Houndoom,180,stat_points,5,,1.5%,,,2,0,0,32,0,32
+Houndoom,180,stat_points,6,,1.5%,,,19,0,0,32,0,15
+Houndoom,180,ability,1,Flash Fire,100.0%,,,,,,,,

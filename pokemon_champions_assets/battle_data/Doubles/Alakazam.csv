@@ -1,38 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Alakazam,128,move,1,Expanding Force,98.6%,,,,,,,,
-Alakazam,128,move,2,Protect,87.6%,,,,,,,,
-Alakazam,128,move,3,Focus Blast,71.7%,,,,,,,,
-Alakazam,128,move,4,Speed Swap,68.3%,,,,,,,,
-Alakazam,128,move,5,Dazzling Gleam,18.6%,,,,,,,,
-Alakazam,128,move,6,Trick Room,12.4%,,,,,,,,
-Alakazam,128,move,7,Shadow Ball,11.0%,,,,,,,,
-Alakazam,128,move,8,Imprison,11.0%,,,,,,,,
-Alakazam,128,move,9,Skill Swap,6.2%,,,,,,,,
-Alakazam,128,move,10,Energy Ball,4.8%,,,,,,,,
-Alakazam,128,held_item,1,Alakazite,80.0%,,,,,,,,
-Alakazam,128,held_item,2,Focus Sash,13.1%,,,,,,,,
-Alakazam,128,held_item,3,Colbur Berry,4.8%,,,,,,,,
-Alakazam,128,held_item,4,Kasib Berry,1.4%,,,,,,,,
-Alakazam,128,held_item,5,Life Orb,0.7%,,,,,,,,
-Alakazam,128,teammate,1,Torkoal,,,,,,,,,
-Alakazam,128,teammate,2,Indeedee-F,,,,,,,,,
-Alakazam,128,teammate,3,Annihilape,,,,,,,,,
-Alakazam,128,teammate,4,Venusaur,,,,,,,,,
-Alakazam,128,teammate,5,Houndoom,,,,,,,,,
-Alakazam,128,teammate,6,Indeedee,,,,,,,,,
-Alakazam,128,teammate,7,Rillaboom,,,,,,,,,
-Alakazam,128,teammate,8,Regirock,,,,,,,,,
-Alakazam,128,teammate,9,Basculegion,,,,,,,,,
-Alakazam,128,teammate,10,Sneasler,,,,,,,,,
-Alakazam,128,stat_alignment,1,Timid,53.8%,Speed,Attack,,,,,,
-Alakazam,128,stat_alignment,2,Modest,46.2%,Sp. Atk,Attack,,,,,,
-Alakazam,128,stat_points,1,,71.7%,,,2,0,0,32,0,32
-Alakazam,128,stat_points,2,,11.7%,,,1,0,1,32,0,32
-Alakazam,128,stat_points,3,,5.5%,,,32,0,32,2,0,0
-Alakazam,128,stat_points,4,,4.8%,,,9,0,0,25,0,32
-Alakazam,128,stat_points,5,,2.8%,,,17,0,0,32,0,17
-Alakazam,128,stat_points,6,,1.4%,,,0,0,2,32,0,32
-Alakazam,128,stat_points,7,,1.4%,,,32,0,2,0,0,32
-Alakazam,128,stat_points,8,,0.7%,,,32,0,20,14,0,0
-Alakazam,128,ability,1,Inner Focus,91.7%,,,,,,,,
-Alakazam,128,ability,2,Magic Guard,8.3%,,,,,,,,
+Alakazam,126,move,1,Expanding Force,99.0%,,,,,,,,
+Alakazam,126,move,2,Protect,85.6%,,,,,,,,
+Alakazam,126,move,3,Focus Blast,62.4%,,,,,,,,
+Alakazam,126,move,4,Speed Swap,56.7%,,,,,,,,
+Alakazam,126,move,5,Dazzling Gleam,19.1%,,,,,,,,
+Alakazam,126,move,6,Shadow Ball,16.5%,,,,,,,,
+Alakazam,126,move,7,Skill Swap,14.9%,,,,,,,,
+Alakazam,126,move,8,Trick Room,10.3%,,,,,,,,
+Alakazam,126,move,9,Sunny Day,8.2%,,,,,,,,
+Alakazam,126,move,10,Imprison,8.2%,,,,,,,,
+Alakazam,126,held_item,1,Alakazite,77.8%,,,,,,,,
+Alakazam,126,held_item,2,Focus Sash,14.9%,,,,,,,,
+Alakazam,126,held_item,3,Colbur Berry,3.6%,,,,,,,,
+Alakazam,126,held_item,4,Choice Specs,2.1%,,,,,,,,
+Alakazam,126,held_item,5,Kasib Berry,1.0%,,,,,,,,
+Alakazam,126,held_item,6,Life Orb,0.5%,,,,,,,,
+Alakazam,126,teammate,1,Indeedee-F,,,,,,,,,
+Alakazam,126,teammate,2,Torkoal,,,,,,,,,
+Alakazam,126,teammate,3,Annihilape,,,,,,,,,
+Alakazam,126,teammate,4,Venusaur,,,,,,,,,
+Alakazam,126,teammate,5,Houndoom,,,,,,,,,
+Alakazam,126,teammate,6,Indeedee,,,,,,,,,
+Alakazam,126,teammate,7,Rillaboom,,,,,,,,,
+Alakazam,126,teammate,8,Regirock,,,,,,,,,
+Alakazam,126,teammate,9,Basculegion,,,,,,,,,
+Alakazam,126,teammate,10,Regigigas,,,,,,,,,
+Alakazam,126,stat_alignment,1,Timid,60.3%,Speed,Attack,,,,,,
+Alakazam,126,stat_alignment,2,Modest,39.7%,Sp. Atk,Attack,,,,,,
+Alakazam,126,stat_points,1,,68.6%,,,2,0,0,32,0,32
+Alakazam,126,stat_points,2,,8.8%,,,1,0,1,32,0,32
+Alakazam,126,stat_points,3,,8.2%,,,3,0,0,32,0,31
+Alakazam,126,stat_points,4,,4.1%,,,32,0,32,2,0,0
+Alakazam,126,stat_points,5,,3.6%,,,9,0,0,25,0,32
+Alakazam,126,stat_points,6,,2.1%,,,17,0,0,32,0,17
+Alakazam,126,stat_points,7,,1.0%,,,0,0,2,32,0,32
+Alakazam,126,stat_points,8,,1.0%,,,8,0,0,32,0,26
+Alakazam,126,stat_points,9,,1.0%,,,28,0,25,0,0,13
+Alakazam,126,stat_points,10,,1.0%,,,32,0,2,0,0,32
+Alakazam,126,ability,1,Inner Focus,91.8%,,,,,,,,
+Alakazam,126,ability,2,Magic Guard,8.2%,,,,,,,,

@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Swampert,54,move,1,Protect,95.3%,,,,,,,,
-Swampert,54,move,2,Wave Crash,88.6%,,,,,,,,
-Swampert,54,move,3,Ice Punch,83.7%,,,,,,,,
-Swampert,54,move,4,High Horsepower,59.7%,,,,,,,,
-Swampert,54,move,5,Earthquake,38.0%,,,,,,,,
-Swampert,54,move,6,Wide Guard,7.9%,,,,,,,,
-Swampert,54,move,7,Liquidation,7.0%,,,,,,,,
-Swampert,54,move,8,Yawn,3.8%,,,,,,,,
-Swampert,54,move,9,Flip Turn,3.5%,,,,,,,,
-Swampert,54,move,10,Knock Off,3.3%,,,,,,,,
-Swampert,54,held_item,1,Swampertite,87.1%,,,,,,,,
-Swampert,54,held_item,2,Leftovers,5.1%,,,,,,,,
-Swampert,54,held_item,3,Rindo Berry,2.0%,,,,,,,,
-Swampert,54,held_item,4,Assault Vest,2.0%,,,,,,,,
-Swampert,54,held_item,5,Sitrus Berry,1.9%,,,,,,,,
-Swampert,54,held_item,6,Life Orb,1.4%,,,,,,,,
-Swampert,54,held_item,7,Choice Scarf,0.4%,,,,,,,,
-Swampert,54,held_item,8,Mystic Water,0.1%,,,,,,,,
+Swampert,54,move,2,Wave Crash,89.5%,,,,,,,,
+Swampert,54,move,3,Ice Punch,82.0%,,,,,,,,
+Swampert,54,move,4,High Horsepower,59.0%,,,,,,,,
+Swampert,54,move,5,Earthquake,39.0%,,,,,,,,
+Swampert,54,move,6,Wide Guard,8.9%,,,,,,,,
+Swampert,54,move,7,Liquidation,6.3%,,,,,,,,
+Swampert,54,move,8,Flip Turn,4.0%,,,,,,,,
+Swampert,54,move,9,Yawn,3.8%,,,,,,,,
+Swampert,54,move,10,Knock Off,2.4%,,,,,,,,
+Swampert,54,held_item,1,Swampertite,88.0%,,,,,,,,
+Swampert,54,held_item,2,Leftovers,5.0%,,,,,,,,
+Swampert,54,held_item,3,Sitrus Berry,2.4%,,,,,,,,
+Swampert,54,held_item,4,Rindo Berry,1.6%,,,,,,,,
+Swampert,54,held_item,5,Assault Vest,1.4%,,,,,,,,
+Swampert,54,held_item,6,Life Orb,1.0%,,,,,,,,
+Swampert,54,held_item,7,Choice Scarf,0.3%,,,,,,,,
+Swampert,54,held_item,8,Choice Band,0.1%,,,,,,,,
+Swampert,54,held_item,9,Mystic Water,0.1%,,,,,,,,
 Swampert,54,teammate,1,Archaludon,,,,,,,,,
 Swampert,54,teammate,2,Pelipper,,,,,,,,,
 Swampert,54,teammate,3,Rillaboom,,,,,,,,,
-Swampert,54,teammate,4,Golisopod,,,,,,,,,
-Swampert,54,teammate,5,Incineroar,,,,,,,,,
-Swampert,54,teammate,6,Regieleki,,,,,,,,,
-Swampert,54,teammate,7,Grimmsnarl,,,,,,,,,
-Swampert,54,teammate,8,Politoed,,,,,,,,,
+Swampert,54,teammate,4,Incineroar,,,,,,,,,
+Swampert,54,teammate,5,Regieleki,,,,,,,,,
+Swampert,54,teammate,6,Politoed,,,,,,,,,
+Swampert,54,teammate,7,Golisopod,,,,,,,,,
+Swampert,54,teammate,8,Grimmsnarl,,,,,,,,,
 Swampert,54,teammate,9,Sinistcha,,,,,,,,,
 Swampert,54,teammate,10,Gengar,,,,,,,,,
-Swampert,54,stat_alignment,1,Adamant,86.3%,Attack,Sp. Atk,,,,,,
-Swampert,54,stat_alignment,2,Jolly,8.4%,Speed,Sp. Atk,,,,,,
-Swampert,54,stat_alignment,3,Brave,1.6%,Attack,Speed,,,,,,
-Swampert,54,stat_alignment,4,Impish,1.4%,Defense,Sp. Atk,,,,,,
+Swampert,54,stat_alignment,1,Adamant,88.0%,Attack,Sp. Atk,,,,,,
+Swampert,54,stat_alignment,2,Jolly,7.2%,Speed,Sp. Atk,,,,,,
+Swampert,54,stat_alignment,3,Brave,1.5%,Attack,Speed,,,,,,
+Swampert,54,stat_alignment,4,Impish,1.0%,Defense,Sp. Atk,,,,,,
 Swampert,54,stat_alignment,5,Modest,0.9%,Sp. Atk,Attack,,,,,,
-Swampert,54,stat_alignment,6,Sassy,0.5%,Sp. Def,Speed,,,,,,
+Swampert,54,stat_alignment,6,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
 Swampert,54,stat_alignment,7,Naive,0.3%,Speed,Sp. Def,,,,,,
-Swampert,54,stat_alignment,8,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
-Swampert,54,stat_alignment,9,Calm,0.2%,Sp. Def,Attack,,,,,,
+Swampert,54,stat_alignment,8,Sassy,0.3%,Sp. Def,Speed,,,,,,
+Swampert,54,stat_alignment,9,Calm,0.1%,Sp. Def,Attack,,,,,,
 Swampert,54,stat_alignment,10,Naughty,0.1%,Attack,Sp. Def,,,,,,
-Swampert,54,stat_points,1,,21.5%,,,2,32,0,0,0,32
-Swampert,54,stat_points,2,,6.8%,,,12,32,0,0,0,22
-Swampert,54,stat_points,3,,6.7%,,,1,30,6,0,0,29
-Swampert,54,stat_points,4,,5.2%,,,8,32,0,0,0,26
-Swampert,54,stat_points,5,,4.5%,,,18,30,0,0,0,18
-Swampert,54,stat_points,6,,3.7%,,,20,32,0,0,0,14
-Swampert,54,stat_points,7,,2.1%,,,32,32,0,0,0,2
-Swampert,54,stat_points,8,,1.9%,,,2,30,1,0,1,32
-Swampert,54,stat_points,9,,1.9%,,,3,32,0,0,0,31
-Swampert,54,stat_points,10,,1.9%,,,7,32,0,0,0,27
-Swampert,54,ability,1,Torrent,54.2%,,,,,,,,
-Swampert,54,ability,2,Damp,45.8%,,,,,,,,
+Swampert,54,stat_points,1,,22.6%,,,2,32,0,0,0,32
+Swampert,54,stat_points,2,,7.1%,,,12,32,0,0,0,22
+Swampert,54,stat_points,3,,6.9%,,,1,30,6,0,0,29
+Swampert,54,stat_points,4,,4.3%,,,8,32,0,0,0,26
+Swampert,54,stat_points,5,,4.0%,,,18,30,0,0,0,18
+Swampert,54,stat_points,6,,2.8%,,,20,32,0,0,0,14
+Swampert,54,stat_points,7,,1.9%,,,32,32,0,0,1,1
+Swampert,54,stat_points,8,,1.8%,,,7,32,0,0,0,27
+Swampert,54,stat_points,9,,1.7%,,,0,32,2,0,0,32
+Swampert,54,stat_points,10,,1.7%,,,6,32,0,0,0,28
+Swampert,54,ability,1,Torrent,59.7%,,,,,,,,
+Swampert,54,ability,2,Damp,40.3%,,,,,,,,

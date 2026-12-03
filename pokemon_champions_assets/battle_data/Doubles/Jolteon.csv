@@ -1,38 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Jolteon,180,move,1,Electroweb,89.4%,,,,,,,,
-Jolteon,180,move,2,Weather Ball,61.7%,,,,,,,,
-Jolteon,180,move,3,Volt Switch,61.7%,,,,,,,,
-Jolteon,180,move,4,Rising Voltage,44.7%,,,,,,,,
-Jolteon,180,move,5,Thunderbolt,34.0%,,,,,,,,
-Jolteon,180,move,6,Detect,23.4%,,,,,,,,
-Jolteon,180,move,7,Discharge,21.3%,,,,,,,,
-Jolteon,180,move,8,Alluring Voice,21.3%,,,,,,,,
-Jolteon,180,move,9,Protect,17.0%,,,,,,,,
-Jolteon,180,move,10,Thunder,10.6%,,,,,,,,
-Jolteon,180,held_item,1,Choice Specs,57.4%,,,,,,,,
-Jolteon,180,held_item,2,Focus Sash,23.4%,,,,,,,,
-Jolteon,180,held_item,3,Flame Orb,10.6%,,,,,,,,
-Jolteon,180,held_item,4,Expert Belt,2.1%,,,,,,,,
-Jolteon,180,held_item,5,Life Orb,2.1%,,,,,,,,
-Jolteon,180,held_item,6,Choice Scarf,2.1%,,,,,,,,
-Jolteon,180,held_item,7,Air Balloon,2.1%,,,,,,,,
-Jolteon,180,teammate,1,Raichu,,,,,,,,,
-Jolteon,180,teammate,2,Ninetales-Alola,,,,,,,,,
-Jolteon,180,teammate,3,Arcanine-Hisui,,,,,,,,,
-Jolteon,180,teammate,4,Mimikyu,,,,,,,,,
-Jolteon,180,teammate,5,Dragonite,,,,,,,,,
-Jolteon,180,teammate,6,Rillaboom,,,,,,,,,
-Jolteon,180,teammate,7,Pelipper,,,,,,,,,
-Jolteon,180,teammate,8,Charizard,,,,,,,,,
-Jolteon,180,teammate,9,Sceptile,,,,,,,,,
-Jolteon,180,teammate,10,Sneasler,,,,,,,,,
-Jolteon,180,stat_alignment,1,Timid,100.0%,Speed,Attack,,,,,,
-Jolteon,180,stat_points,1,,44.7%,,,0,0,3,31,0,32
-Jolteon,180,stat_points,2,,31.9%,,,2,0,0,32,0,32
-Jolteon,180,stat_points,3,,10.6%,,,0,0,0,32,0,32
-Jolteon,180,stat_points,4,,6.4%,,,15,0,15,1,5,30
-Jolteon,180,stat_points,5,,2.1%,,,0,0,2,32,0,32
-Jolteon,180,stat_points,6,,2.1%,,,1,0,1,32,0,32
-Jolteon,180,stat_points,7,,2.1%,,,13,0,1,32,0,20
-Jolteon,180,ability,1,Volt Absorb,89.4%,,,,,,,,
-Jolteon,180,ability,2,Quick Feet,10.6%,,,,,,,,
+Jolteon,151,move,1,Electroweb,78.0%,,,,,,,,
+Jolteon,151,move,2,Volt Switch,57.8%,,,,,,,,
+Jolteon,151,move,3,Weather Ball,46.8%,,,,,,,,
+Jolteon,151,move,4,Rising Voltage,36.7%,,,,,,,,
+Jolteon,151,move,5,Thunderbolt,32.1%,,,,,,,,
+Jolteon,151,move,6,Detect,30.3%,,,,,,,,
+Jolteon,151,move,7,Discharge,24.8%,,,,,,,,
+Jolteon,151,move,8,Alluring Voice,22.9%,,,,,,,,
+Jolteon,151,move,9,Helping Hand,16.5%,,,,,,,,
+Jolteon,151,move,10,Protect,15.6%,,,,,,,,
+Jolteon,151,held_item,1,Choice Specs,52.3%,,,,,,,,
+Jolteon,151,held_item,2,Flame Orb,28.4%,,,,,,,,
+Jolteon,151,held_item,3,Focus Sash,10.1%,,,,,,,,
+Jolteon,151,held_item,4,Life Orb,6.4%,,,,,,,,
+Jolteon,151,held_item,5,Expert Belt,0.9%,,,,,,,,
+Jolteon,151,held_item,6,Choice Scarf,0.9%,,,,,,,,
+Jolteon,151,held_item,7,Air Balloon,0.9%,,,,,,,,
+Jolteon,151,teammate,1,Raichu,,,,,,,,,
+Jolteon,151,teammate,2,Ninetales-Alola,,,,,,,,,
+Jolteon,151,teammate,3,Arcanine-Hisui,,,,,,,,,
+Jolteon,151,teammate,4,Mimikyu,,,,,,,,,
+Jolteon,151,teammate,5,Dragonite,,,,,,,,,
+Jolteon,151,teammate,6,Sceptile,,,,,,,,,
+Jolteon,151,teammate,7,Pelipper,,,,,,,,,
+Jolteon,151,teammate,8,Sneasler,,,,,,,,,
+Jolteon,151,teammate,9,Heatran,,,,,,,,,
+Jolteon,151,teammate,10,Talonflame,,,,,,,,,
+Jolteon,151,stat_alignment,1,Timid,81.7%,Speed,Attack,,,,,,
+Jolteon,151,stat_alignment,2,Modest,18.3%,Sp. Atk,Attack,,,,,,
+Jolteon,151,stat_points,1,,35.8%,,,2,0,0,32,0,32
+Jolteon,151,stat_points,2,,33.9%,,,0,0,3,31,0,32
+Jolteon,151,stat_points,3,,11.9%,,,0,0,2,32,0,32
+Jolteon,151,stat_points,4,,8.3%,,,32,0,2,0,0,32
+Jolteon,151,stat_points,5,,4.6%,,,0,0,0,32,0,32
+Jolteon,151,stat_points,6,,2.8%,,,15,0,15,1,5,30
+Jolteon,151,stat_points,7,,0.9%,,,1,0,1,32,0,32
+Jolteon,151,stat_points,8,,0.9%,,,13,0,1,32,0,20
+Jolteon,151,stat_points,9,,0.9%,,,32,0,31,0,0,3
+Jolteon,151,ability,1,Volt Absorb,71.6%,,,,,,,,
+Jolteon,151,ability,2,Quick Feet,28.4%,,,,,,,,

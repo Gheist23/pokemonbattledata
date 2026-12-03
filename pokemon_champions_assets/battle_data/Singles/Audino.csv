@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Audino,202,move,1,Healing Wish,90.3%,,,,,,,,
-Audino,202,move,2,Trick Room,90.3%,,,,,,,,
-Audino,202,move,3,Encore,88.2%,,,,,,,,
-Audino,202,move,4,Flamethrower,84.9%,,,,,,,,
-Audino,202,move,5,Calm Mind,8.6%,,,,,,,,
-Audino,202,move,6,Draining Kiss,8.6%,,,,,,,,
-Audino,202,move,7,Wish,6.5%,,,,,,,,
-Audino,202,move,8,Ice Beam,5.4%,,,,,,,,
-Audino,202,move,9,Yawn,4.3%,,,,,,,,
-Audino,202,move,10,Throat Chop,4.3%,,,,,,,,
-Audino,202,held_item,1,Chople Berry,61.3%,,,,,,,,
-Audino,202,held_item,2,Audinite,31.2%,,,,,,,,
-Audino,202,held_item,3,Sitrus Berry,6.5%,,,,,,,,
-Audino,202,held_item,4,Mental Herb,1.1%,,,,,,,,
-Audino,202,teammate,1,Basculegion,,,,,,,,,
-Audino,202,teammate,2,Latios,,,,,,,,,
-Audino,202,teammate,3,Tatsugiri-Droopy,,,,,,,,,
-Audino,202,teammate,4,Porygon-Z,,,,,,,,,
-Audino,202,teammate,5,Scizor,,,,,,,,,
-Audino,202,teammate,6,Mawile,,,,,,,,,
-Audino,202,teammate,7,Golisopod,,,,,,,,,
-Audino,202,teammate,8,Archaludon,,,,,,,,,
-Audino,202,teammate,9,Pawmot,,,,,,,,,
-Audino,202,teammate,10,Zangoose,,,,,,,,,
-Audino,202,stat_alignment,1,Sassy,45.2%,Sp. Def,Speed,,,,,,
-Audino,202,stat_alignment,2,Bold,33.3%,Defense,Attack,,,,,,
-Audino,202,stat_alignment,3,Relaxed,14.0%,Defense,Speed,,,,,,
-Audino,202,stat_alignment,4,Calm,6.5%,Sp. Def,Attack,,,,,,
-Audino,202,stat_alignment,5,Modest,1.1%,Sp. Atk,Attack,,,,,,
-Audino,202,stat_points,1,,44.1%,,,31,0,25,0,10,0
-Audino,202,stat_points,2,,32.3%,,,31,0,29,0,6,0
-Audino,202,stat_points,3,,7.5%,,,29,0,32,0,5,0
-Audino,202,stat_points,4,,6.5%,,,31,0,16,0,19,0
-Audino,202,stat_points,5,,2.2%,,,31,0,17,0,0,18
-Audino,202,stat_points,6,,2.2%,,,32,0,32,0,2,0
-Audino,202,stat_points,7,,1.1%,,,29,0,13,0,24,0
-Audino,202,stat_points,8,,1.1%,,,31,0,14,0,21,0
-Audino,202,stat_points,9,,1.1%,,,32,0,2,32,0,0
-Audino,202,stat_points,10,,1.1%,,,32,0,24,0,10,0
-Audino,202,ability,1,Regenerator,90.3%,,,,,,,,
-Audino,202,ability,2,Healer,9.7%,,,,,,,,
+Audino,191,move,1,Healing Wish,70.6%,,,,,,,,
+Audino,191,move,2,Encore,69.0%,,,,,,,,
+Audino,191,move,3,Trick Room,69.0%,,,,,,,,
+Audino,191,move,4,Flamethrower,65.1%,,,,,,,,
+Audino,191,move,5,Draining Kiss,28.6%,,,,,,,,
+Audino,191,move,6,Yawn,25.4%,,,,,,,,
+Audino,191,move,7,Baby-Doll Eyes,23.0%,,,,,,,,
+Audino,191,move,8,Thunder,23.0%,,,,,,,,
+Audino,191,move,9,Calm Mind,6.3%,,,,,,,,
+Audino,191,move,10,Wish,4.8%,,,,,,,,
+Audino,191,held_item,1,Chople Berry,49.2%,,,,,,,,
+Audino,191,held_item,2,Audinite,45.2%,,,,,,,,
+Audino,191,held_item,3,Sitrus Berry,4.8%,,,,,,,,
+Audino,191,held_item,4,Mental Herb,0.8%,,,,,,,,
+Audino,191,teammate,1,Basculegion,,,,,,,,,
+Audino,191,teammate,2,Latios,,,,,,,,,
+Audino,191,teammate,3,Tatsugiri-Droopy,,,,,,,,,
+Audino,191,teammate,4,Corviknight,,,,,,,,,
+Audino,191,teammate,5,Rillaboom,,,,,,,,,
+Audino,191,teammate,6,Primarina,,,,,,,,,
+Audino,191,teammate,7,Mawile,,,,,,,,,
+Audino,191,teammate,8,Porygon-Z,,,,,,,,,
+Audino,191,teammate,9,Terrakion,,,,,,,,,
+Audino,191,teammate,10,Talonflame,,,,,,,,,
+Audino,191,stat_alignment,1,Sassy,35.7%,Sp. Def,Speed,,,,,,
+Audino,191,stat_alignment,2,Bold,24.6%,Defense,Attack,,,,,,
+Audino,191,stat_alignment,3,Modest,23.0%,Sp. Atk,Attack,,,,,,
+Audino,191,stat_alignment,4,Relaxed,10.3%,Defense,Speed,,,,,,
+Audino,191,stat_alignment,5,Calm,4.8%,Sp. Def,Attack,,,,,,
+Audino,191,stat_alignment,6,Timid,1.6%,Speed,Attack,,,,,,
+Audino,191,stat_points,1,,34.9%,,,31,0,25,0,10,0
+Audino,191,stat_points,2,,23.8%,,,31,0,29,0,6,0
+Audino,191,stat_points,3,,23.0%,,,32,0,2,32,0,0
+Audino,191,stat_points,4,,5.6%,,,29,0,32,0,5,0
+Audino,191,stat_points,5,,4.8%,,,31,0,16,0,19,0
+Audino,191,stat_points,6,,1.6%,,,31,0,1,0,0,32
+Audino,191,stat_points,7,,1.6%,,,31,0,17,0,0,18
+Audino,191,stat_points,8,,1.6%,,,32,0,32,0,2,0
+Audino,191,stat_points,9,,0.8%,,,29,0,13,0,24,0
+Audino,191,stat_points,10,,0.8%,,,31,0,14,0,21,0
+Audino,191,ability,1,Regenerator,70.6%,,,,,,,,
+Audino,191,ability,2,Healer,29.4%,,,,,,,,

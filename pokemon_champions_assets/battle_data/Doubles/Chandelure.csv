@@ -1,47 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Chandelure,101,move,1,Shadow Ball,99.2%,,,,,,,,
-Chandelure,101,move,2,Heat Wave,83.8%,,,,,,,,
-Chandelure,101,move,3,Protect,61.8%,,,,,,,,
-Chandelure,101,move,4,Trick Room,45.9%,,,,,,,,
-Chandelure,101,move,5,Energy Ball,34.0%,,,,,,,,
-Chandelure,101,move,6,Flamethrower,20.8%,,,,,,,,
-Chandelure,101,move,7,Psychic,15.4%,,,,,,,,
-Chandelure,101,move,8,Overheat,15.1%,,,,,,,,
-Chandelure,101,move,9,Haze,6.9%,,,,,,,,
-Chandelure,101,move,10,Dark Pulse,6.6%,,,,,,,,
-Chandelure,101,held_item,1,Chandelurite,41.3%,,,,,,,,
-Chandelure,101,held_item,2,Focus Sash,23.6%,,,,,,,,
-Chandelure,101,held_item,3,Choice Specs,13.5%,,,,,,,,
-Chandelure,101,held_item,4,Choice Scarf,10.8%,,,,,,,,
-Chandelure,101,held_item,5,Wise Glasses,5.8%,,,,,,,,
-Chandelure,101,held_item,6,Air Balloon,1.9%,,,,,,,,
-Chandelure,101,held_item,7,Shuca Berry,1.2%,,,,,,,,
-Chandelure,101,held_item,8,Sitrus Berry,0.8%,,,,,,,,
-Chandelure,101,held_item,9,Life Orb,0.8%,,,,,,,,
-Chandelure,101,held_item,10,Kasib Berry,0.4%,,,,,,,,
-Chandelure,101,teammate,1,Rillaboom,,,,,,,,,
-Chandelure,101,teammate,2,Basculegion,,,,,,,,,
-Chandelure,101,teammate,3,Whimsicott,,,,,,,,,
-Chandelure,101,teammate,4,Regidrago,,,,,,,,,
-Chandelure,101,teammate,5,Primarina,,,,,,,,,
-Chandelure,101,teammate,6,Garchomp,,,,,,,,,
-Chandelure,101,teammate,7,Raichu,,,,,,,,,
-Chandelure,101,teammate,8,Latios,,,,,,,,,
-Chandelure,101,teammate,9,Sneasler,,,,,,,,,
-Chandelure,101,teammate,10,Golisopod,,,,,,,,,
-Chandelure,101,stat_alignment,1,Modest,42.9%,Sp. Atk,Attack,,,,,,
-Chandelure,101,stat_alignment,2,Quiet,32.0%,Sp. Atk,Speed,,,,,,
-Chandelure,101,stat_alignment,3,Timid,24.3%,Speed,Attack,,,,,,
-Chandelure,101,stat_alignment,4,Bold,0.8%,Defense,Attack,,,,,,
-Chandelure,101,stat_points,1,,18.5%,,,32,0,1,32,1,0
-Chandelure,101,stat_points,2,,13.1%,,,0,0,2,32,0,32
-Chandelure,101,stat_points,3,,12.4%,,,32,0,0,24,2,8
-Chandelure,101,stat_points,4,,9.7%,,,0,0,4,32,0,30
-Chandelure,101,stat_points,5,,8.9%,,,32,0,2,32,0,0
-Chandelure,101,stat_points,6,,8.5%,,,2,0,0,32,0,32
-Chandelure,101,stat_points,7,,6.6%,,,32,0,0,25,2,7
-Chandelure,101,stat_points,8,,6.2%,,,32,0,0,32,2,0
-Chandelure,101,stat_points,9,,5.0%,,,16,0,0,32,18,0
-Chandelure,101,stat_points,10,,4.2%,,,32,0,0,2,0,32
-Chandelure,101,ability,1,Flash Fire,97.7%,,,,,,,,
-Chandelure,101,ability,2,Infiltrator,2.3%,,,,,,,,
+Chandelure,98,move,1,Shadow Ball,99.5%,,,,,,,,
+Chandelure,98,move,2,Heat Wave,87.2%,,,,,,,,
+Chandelure,98,move,3,Protect,60.7%,,,,,,,,
+Chandelure,98,move,4,Trick Room,44.8%,,,,,,,,
+Chandelure,98,move,5,Energy Ball,35.5%,,,,,,,,
+Chandelure,98,move,6,Flamethrower,18.9%,,,,,,,,
+Chandelure,98,move,7,Overheat,17.2%,,,,,,,,
+Chandelure,98,move,8,Psychic,16.4%,,,,,,,,
+Chandelure,98,move,9,Haze,5.5%,,,,,,,,
+Chandelure,98,move,10,Dark Pulse,4.9%,,,,,,,,
+Chandelure,98,held_item,1,Chandelurite,44.0%,,,,,,,,
+Chandelure,98,held_item,2,Focus Sash,23.0%,,,,,,,,
+Chandelure,98,held_item,3,Choice Specs,13.7%,,,,,,,,
+Chandelure,98,held_item,4,Choice Scarf,11.7%,,,,,,,,
+Chandelure,98,held_item,5,Wise Glasses,4.1%,,,,,,,,
+Chandelure,98,held_item,6,Air Balloon,1.4%,,,,,,,,
+Chandelure,98,held_item,7,Shuca Berry,0.8%,,,,,,,,
+Chandelure,98,held_item,8,Sitrus Berry,0.5%,,,,,,,,
+Chandelure,98,held_item,9,Life Orb,0.5%,,,,,,,,
+Chandelure,98,held_item,10,Kasib Berry,0.3%,,,,,,,,
+Chandelure,98,teammate,1,Rillaboom,,,,,,,,,
+Chandelure,98,teammate,2,Whimsicott,,,,,,,,,
+Chandelure,98,teammate,3,Basculegion,,,,,,,,,
+Chandelure,98,teammate,4,Regidrago,,,,,,,,,
+Chandelure,98,teammate,5,Primarina,,,,,,,,,
+Chandelure,98,teammate,6,Garchomp,,,,,,,,,
+Chandelure,98,teammate,7,Farigiraf,,,,,,,,,
+Chandelure,98,teammate,8,Golisopod,,,,,,,,,
+Chandelure,98,teammate,9,Raichu,,,,,,,,,
+Chandelure,98,teammate,10,Sneasler,,,,,,,,,
+Chandelure,98,stat_alignment,1,Modest,45.4%,Sp. Atk,Attack,,,,,,
+Chandelure,98,stat_alignment,2,Quiet,29.8%,Sp. Atk,Speed,,,,,,
+Chandelure,98,stat_alignment,3,Timid,24.3%,Speed,Attack,,,,,,
+Chandelure,98,stat_alignment,4,Bold,0.5%,Defense,Attack,,,,,,
+Chandelure,98,stat_points,1,,17.5%,,,32,0,1,32,1,0
+Chandelure,98,stat_points,2,,16.7%,,,0,0,2,32,0,32
+Chandelure,98,stat_points,3,,9.6%,,,32,0,0,24,2,8
+Chandelure,98,stat_points,4,,9.0%,,,32,0,2,32,0,0
+Chandelure,98,stat_points,5,,7.9%,,,2,0,0,32,0,32
+Chandelure,98,stat_points,6,,6.8%,,,0,0,4,32,0,30
+Chandelure,98,stat_points,7,,4.9%,,,32,0,0,25,2,7
+Chandelure,98,stat_points,8,,4.4%,,,32,0,0,15,19,0
+Chandelure,98,stat_points,9,,4.4%,,,32,0,0,32,2,0
+Chandelure,98,stat_points,10,,3.6%,,,16,0,0,32,18,0
+Chandelure,98,ability,1,Flash Fire,94.8%,,,,,,,,
+Chandelure,98,ability,2,Infiltrator,4.6%,,,,,,,,
+Chandelure,98,ability,3,Flame Body,0.5%,,,,,,,,

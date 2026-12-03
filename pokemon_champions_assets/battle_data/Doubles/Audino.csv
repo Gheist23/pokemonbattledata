@@ -1,44 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Audino,129,move,1,Trick Room,84.8%,,,,,,,,
-Audino,129,move,2,Simple Beam,84.8%,,,,,,,,
-Audino,129,move,3,Protect,82.8%,,,,,,,,
-Audino,129,move,4,Heal Pulse,64.8%,,,,,,,,
-Audino,129,move,5,Yawn,15.9%,,,,,,,,
-Audino,129,move,6,Draining Kiss,13.1%,,,,,,,,
-Audino,129,move,7,Encore,7.6%,,,,,,,,
-Audino,129,move,8,Calm Mind,7.6%,,,,,,,,
-Audino,129,move,9,Thunderbolt,7.6%,,,,,,,,
-Audino,129,move,10,Psych Up,6.9%,,,,,,,,
-Audino,129,held_item,1,Mental Herb,49.0%,,,,,,,,
-Audino,129,held_item,2,Audinite,26.2%,,,,,,,,
-Audino,129,held_item,3,Chople Berry,7.6%,,,,,,,,
-Audino,129,held_item,4,Sitrus Berry,6.9%,,,,,,,,
-Audino,129,held_item,5,Focus Sash,6.9%,,,,,,,,
-Audino,129,held_item,6,White Herb,2.1%,,,,,,,,
-Audino,129,held_item,7,Bright Powder,1.4%,,,,,,,,
-Audino,129,teammate,1,Incineroar,,,,,,,,,
-Audino,129,teammate,2,Overqwil,,,,,,,,,
-Audino,129,teammate,3,Snorlax,,,,,,,,,
-Audino,129,teammate,4,Torkoal,,,,,,,,,
-Audino,129,teammate,5,Dondozo,,,,,,,,,
-Audino,129,teammate,6,Sableye,,,,,,,,,
-Audino,129,teammate,7,Zoroark-Hisui,,,,,,,,,
-Audino,129,teammate,8,Slowbro,,,,,,,,,
-Audino,129,teammate,9,Latias,,,,,,,,,
-Audino,129,teammate,10,Maushold-Four,,,,,,,,,
-Audino,129,stat_alignment,1,Sassy,52.4%,Sp. Def,Speed,,,,,,
-Audino,129,stat_alignment,2,Relaxed,29.7%,Defense,Speed,,,,,,
-Audino,129,stat_alignment,3,Bold,11.0%,Defense,Attack,,,,,,
-Audino,129,stat_alignment,4,Calm,6.9%,Sp. Def,Attack,,,,,,
-Audino,129,stat_points,1,,23.4%,,,32,0,9,0,25,0
-Audino,129,stat_points,2,,19.3%,,,32,0,10,0,24,0
-Audino,129,stat_points,3,,15.2%,,,32,0,24,0,10,0
-Audino,129,stat_points,4,,8.3%,,,32,0,2,0,32,0
-Audino,129,stat_points,5,,7.6%,,,31,0,23,0,12,0
-Audino,129,stat_points,6,,7.6%,,,32,0,14,20,0,0
-Audino,129,stat_points,7,,5.5%,,,31,0,24,7,1,3
-Audino,129,stat_points,8,,5.5%,,,31,0,30,0,5,0
-Audino,129,stat_points,9,,5.5%,,,32,0,32,0,2,0
-Audino,129,stat_points,10,,0.7%,,,32,0,14,0,20,0
-Audino,129,ability,1,Healer,69.0%,,,,,,,,
-Audino,129,ability,2,Regenerator,31.0%,,,,,,,,
+Audino,128,move,1,Simple Beam,83.7%,,,,,,,,
+Audino,128,move,2,Trick Room,82.6%,,,,,,,,
+Audino,128,move,3,Protect,78.4%,,,,,,,,
+Audino,128,move,4,Heal Pulse,55.8%,,,,,,,,
+Audino,128,move,5,Yawn,27.4%,,,,,,,,
+Audino,128,move,6,Life Dew,12.6%,,,,,,,,
+Audino,128,move,7,Draining Kiss,10.0%,,,,,,,,
+Audino,128,move,8,Psych Up,9.5%,,,,,,,,
+Audino,128,move,9,Encore,6.8%,,,,,,,,
+Audino,128,move,10,Calm Mind,5.8%,,,,,,,,
+Audino,128,held_item,1,Mental Herb,48.4%,,,,,,,,
+Audino,128,held_item,2,Audinite,27.9%,,,,,,,,
+Audino,128,held_item,3,Focus Sash,6.3%,,,,,,,,
+Audino,128,held_item,4,Sitrus Berry,5.8%,,,,,,,,
+Audino,128,held_item,5,Chople Berry,5.8%,,,,,,,,
+Audino,128,held_item,6,Leftovers,3.2%,,,,,,,,
+Audino,128,held_item,7,White Herb,1.6%,,,,,,,,
+Audino,128,held_item,8,Bright Powder,1.1%,,,,,,,,
+Audino,128,teammate,1,Overqwil,,,,,,,,,
+Audino,128,teammate,2,Incineroar,,,,,,,,,
+Audino,128,teammate,3,Indeedee-F,,,,,,,,,
+Audino,128,teammate,4,Sableye,,,,,,,,,
+Audino,128,teammate,5,Dondozo,,,,,,,,,
+Audino,128,teammate,6,Snorlax,,,,,,,,,
+Audino,128,teammate,7,Clefable,,,,,,,,,
+Audino,128,teammate,8,Tatsugiri,,,,,,,,,
+Audino,128,teammate,9,Torkoal,,,,,,,,,
+Audino,128,teammate,10,Zoroark-Hisui,,,,,,,,,
+Audino,128,stat_alignment,1,Sassy,50.5%,Sp. Def,Speed,,,,,,
+Audino,128,stat_alignment,2,Relaxed,28.4%,Defense,Speed,,,,,,
+Audino,128,stat_alignment,3,Bold,10.0%,Defense,Attack,,,,,,
+Audino,128,stat_alignment,4,Calm,5.8%,Sp. Def,Attack,,,,,,
+Audino,128,stat_alignment,5,Impish,4.2%,Defense,Sp. Atk,,,,,,
+Audino,128,stat_alignment,6,Timid,1.1%,Speed,Attack,,,,,,
+Audino,128,stat_points,1,,17.9%,,,32,0,9,0,25,0
+Audino,128,stat_points,2,,16.3%,,,32,0,2,0,32,0
+Audino,128,stat_points,3,,14.7%,,,32,0,10,0,24,0
+Audino,128,stat_points,4,,11.6%,,,32,0,24,0,10,0
+Audino,128,stat_points,5,,8.9%,,,32,0,32,0,2,0
+Audino,128,stat_points,6,,5.8%,,,31,0,23,0,12,0
+Audino,128,stat_points,7,,5.8%,,,32,0,14,20,0,0
+Audino,128,stat_points,8,,4.2%,,,22,0,24,0,20,0
+Audino,128,stat_points,9,,4.2%,,,31,0,24,7,1,3
+Audino,128,stat_points,10,,4.2%,,,31,0,30,0,5,0
+Audino,128,ability,1,Healer,74.2%,,,,,,,,
+Audino,128,ability,2,Regenerator,25.8%,,,,,,,,

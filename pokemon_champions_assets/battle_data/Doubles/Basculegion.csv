@@ -1,51 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Basculegion,8,move,1,Last Respects,100.0%,,,,,,,,
-Basculegion,8,move,2,Aqua Jet,97.7%,,,,,,,,
-Basculegion,8,move,3,Wave Crash,83.9%,,,,,,,,
-Basculegion,8,move,4,Protect,54.9%,,,,,,,,
-Basculegion,8,move,5,Flip Turn,43.0%,,,,,,,,
-Basculegion,8,move,6,Liquidation,16.0%,,,,,,,,
-Basculegion,8,move,7,Phantom Force,0.7%,,,,,,,,
-Basculegion,8,move,8,Ice Fang,0.6%,,,,,,,,
-Basculegion,8,move,9,Soak,0.6%,,,,,,,,
-Basculegion,8,move,10,Psychic Fangs,0.5%,,,,,,,,
-Basculegion,8,held_item,1,Choice Scarf,27.9%,,,,,,,,
-Basculegion,8,held_item,2,Life Orb,21.4%,,,,,,,,
-Basculegion,8,held_item,3,Focus Sash,18.1%,,,,,,,,
-Basculegion,8,held_item,4,Choice Band,15.9%,,,,,,,,
-Basculegion,8,held_item,5,Mystic Water,11.2%,,,,,,,,
-Basculegion,8,held_item,6,Colbur Berry,1.7%,,,,,,,,
-Basculegion,8,held_item,7,Spell Tag,1.1%,,,,,,,,
-Basculegion,8,held_item,8,Sitrus Berry,0.7%,,,,,,,,
-Basculegion,8,held_item,9,Assault Vest,0.7%,,,,,,,,
-Basculegion,8,held_item,10,Rindo Berry,0.6%,,,,,,,,
-Basculegion,8,teammate,1,Rillaboom,,,,,,,,,
-Basculegion,8,teammate,2,Heatran,,,,,,,,,
-Basculegion,8,teammate,3,Sneasler,,,,,,,,,
-Basculegion,8,teammate,4,Whimsicott,,,,,,,,,
-Basculegion,8,teammate,5,Regidrago,,,,,,,,,
-Basculegion,8,teammate,6,Floette-Eternal,,,,,,,,,
-Basculegion,8,teammate,7,Froslass,,,,,,,,,
-Basculegion,8,teammate,8,Salamence,,,,,,,,,
-Basculegion,8,teammate,9,Garchomp,,,,,,,,,
-Basculegion,8,teammate,10,Kingambit,,,,,,,,,
-Basculegion,8,stat_alignment,1,Adamant,58.8%,Attack,Sp. Atk,,,,,,
-Basculegion,8,stat_alignment,2,Jolly,39.8%,Speed,Sp. Atk,,,,,,
-Basculegion,8,stat_alignment,3,Brave,1.1%,Attack,Speed,,,,,,
-Basculegion,8,stat_alignment,4,Timid,0.2%,Speed,Attack,,,,,,
-Basculegion,8,stat_alignment,5,Naughty,0.1%,Attack,Sp. Def,,,,,,
-Basculegion,8,stat_alignment,6,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
-Basculegion,8,stat_alignment,7,Quirky,0.0%,,,,,,,,
-Basculegion,8,stat_points,1,,29.0%,,,2,32,0,0,0,32
-Basculegion,8,stat_points,2,,16.2%,,,0,32,2,0,0,32
-Basculegion,8,stat_points,3,,3.1%,,,0,20,14,0,0,32
-Basculegion,8,stat_points,4,,2.7%,,,16,18,7,0,7,18
-Basculegion,8,stat_points,5,,2.6%,,,14,18,7,0,9,18
-Basculegion,8,stat_points,6,,2.5%,,,0,21,13,0,0,32
-Basculegion,8,stat_points,7,,2.3%,,,0,32,1,0,1,32
-Basculegion,8,stat_points,8,,2.1%,,,4,28,8,0,5,21
-Basculegion,8,stat_points,9,,1.8%,,,0,32,0,0,2,32
-Basculegion,8,stat_points,10,,1.1%,,,8,27,14,0,1,16
-Basculegion,8,ability,1,Adaptability,97.5%,,,,,,,,
-Basculegion,8,ability,2,Swift Swim,2.5%,,,,,,,,
-Basculegion,8,ability,3,Mold Breaker,0.0%,,,,,,,,
+Basculegion,9,move,1,Last Respects,100.0%,,,,,,,,
+Basculegion,9,move,2,Aqua Jet,97.5%,,,,,,,,
+Basculegion,9,move,3,Wave Crash,84.8%,,,,,,,,
+Basculegion,9,move,4,Protect,53.2%,,,,,,,,
+Basculegion,9,move,5,Flip Turn,44.9%,,,,,,,,
+Basculegion,9,move,6,Liquidation,15.2%,,,,,,,,
+Basculegion,9,move,7,Soak,0.8%,,,,,,,,
+Basculegion,9,move,8,Ice Fang,0.7%,,,,,,,,
+Basculegion,9,move,9,Phantom Force,0.6%,,,,,,,,
+Basculegion,9,move,10,Psychic Fangs,0.5%,,,,,,,,
+Basculegion,9,held_item,1,Choice Scarf,28.9%,,,,,,,,
+Basculegion,9,held_item,2,Life Orb,21.0%,,,,,,,,
+Basculegion,9,held_item,3,Focus Sash,17.3%,,,,,,,,
+Basculegion,9,held_item,4,Choice Band,16.8%,,,,,,,,
+Basculegion,9,held_item,5,Mystic Water,11.0%,,,,,,,,
+Basculegion,9,held_item,6,Colbur Berry,1.6%,,,,,,,,
+Basculegion,9,held_item,7,Spell Tag,0.9%,,,,,,,,
+Basculegion,9,held_item,8,Sitrus Berry,0.9%,,,,,,,,
+Basculegion,9,held_item,9,Assault Vest,0.6%,,,,,,,,
+Basculegion,9,held_item,10,Rindo Berry,0.5%,,,,,,,,
+Basculegion,9,teammate,1,Rillaboom,,,,,,,,,
+Basculegion,9,teammate,2,Heatran,,,,,,,,,
+Basculegion,9,teammate,3,Sneasler,,,,,,,,,
+Basculegion,9,teammate,4,Whimsicott,,,,,,,,,
+Basculegion,9,teammate,5,Regidrago,,,,,,,,,
+Basculegion,9,teammate,6,Floette-Eternal,,,,,,,,,
+Basculegion,9,teammate,7,Froslass,,,,,,,,,
+Basculegion,9,teammate,8,Salamence,,,,,,,,,
+Basculegion,9,teammate,9,Kingambit,,,,,,,,,
+Basculegion,9,teammate,10,Regieleki,,,,,,,,,
+Basculegion,9,stat_alignment,1,Adamant,58.3%,Attack,Sp. Atk,,,,,,
+Basculegion,9,stat_alignment,2,Jolly,40.3%,Speed,Sp. Atk,,,,,,
+Basculegion,9,stat_alignment,3,Brave,1.1%,Attack,Speed,,,,,,
+Basculegion,9,stat_alignment,4,Timid,0.1%,Speed,Attack,,,,,,
+Basculegion,9,stat_alignment,5,Naughty,0.0%,Attack,Sp. Def,,,,,,
+Basculegion,9,stat_alignment,6,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
+Basculegion,9,stat_alignment,7,Quirky,0.0%,,,,,,,,
+Basculegion,9,stat_alignment,8,Impish,0.0%,Defense,Sp. Atk,,,,,,
+Basculegion,9,stat_alignment,9,Lonely,0.0%,Attack,Defense,,,,,,
+Basculegion,9,stat_points,1,,29.3%,,,2,32,0,0,0,32
+Basculegion,9,stat_points,2,,15.8%,,,0,32,2,0,0,32
+Basculegion,9,stat_points,3,,3.5%,,,0,20,14,0,0,32
+Basculegion,9,stat_points,4,,2.7%,,,14,18,7,0,9,18
+Basculegion,9,stat_points,5,,2.5%,,,16,18,7,0,7,18
+Basculegion,9,stat_points,6,,2.3%,,,0,21,13,0,0,32
+Basculegion,9,stat_points,7,,2.2%,,,0,32,0,0,2,32
+Basculegion,9,stat_points,8,,2.1%,,,0,32,1,0,1,32
+Basculegion,9,stat_points,9,,1.9%,,,4,28,8,0,5,21
+Basculegion,9,stat_points,10,,1.2%,,,0,18,28,0,0,20
+Basculegion,9,ability,1,Adaptability,97.2%,,,,,,,,
+Basculegion,9,ability,2,Swift Swim,2.7%,,,,,,,,
+Basculegion,9,ability,3,Mold Breaker,0.0%,,,,,,,,

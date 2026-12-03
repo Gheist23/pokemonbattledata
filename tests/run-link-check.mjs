@@ -63,7 +63,7 @@ const redirectFrom = new Set(redirectRows.map((row) => row[0]));
 function resolves(target) {
   if (present.has(target)) return true;
   // The module graph is served under a version in the path --
-  // functions/builder/v/[version]/[[path]].js rewrites /builder/v/<version>/<file> onto the
+  // functions/builder/[[path]].js rewrites /builder/v/<version>/<file> onto the
   // real /builder/<file> -- so no file exists at the versioned path. The MODULE still has to,
   // which is why this resolves the rewritten path instead of waving the prefix through: a
   // mistyped or deleted module is still a broken link, and it would take out all four app

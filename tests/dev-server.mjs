@@ -233,7 +233,7 @@ createServer(async (req, res) => {
     }
     // --- the module graph's version lives in the PATH ---
     // In production `/builder/v/<version>/<file>` is served by
-    // functions/builder/v/[version]/[[path]].js, which exists so that relative
+    // functions/builder/[[path]].js, which exists so that relative
     // imports, the dynamic import and the Worker URL all INHERIT the version
     // instead of dropping it the way a `?v=` query does. Here the version is
     // simply stripped and the real file served, which is the same thing that

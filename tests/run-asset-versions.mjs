@@ -164,31 +164,48 @@ ok("adding a module moves the version", hashOf([...real, ["zz-new.js", "export c
 ok("a builder stylesheet is not part of the graph version",
   !names.some((n) => n.endsWith(".css")) && VERSIONED_ASSETS.includes("builder/builder.css"));
 
-/* ------------------------------------------------- 7. the Function that serves the prefix */
+/* ------------------------------------------------- 7. the Function that serves /builder/ */
 // preflight.mjs proves this file IMPORTS; nothing proved it SERVES. It is the single point of
 // failure for all four app pages -- if it answers wrongly, every module 404s and no page runs --
-// so it is exercised here against a stub asset binding.
+// so it is exercised here against a stub asset binding and a stub next().
 {
-  const mod = await import(pathToFileURL(join(root, "functions/builder/v/[version]/[[path]].js")).href);
+  const mod = await import(pathToFileURL(join(root, "functions/builder/[[path]].js")).href);
   let asked = null;
+  let fellThrough = false;
   const env = {
     ASSETS: {
       async fetch(request) {
         asked = new URL(request.url).pathname;
-        if (asked === "/builder/engine.js") {
+        // What a real asset server does when the browser revalidates. 304 is NOT
+        // `ok`, which is the trap this stub exists to keep sprung.
+        if (request.headers.get("if-none-match")) {
+          return new Response(null, { status: 304, headers: { etag: request.headers.get("if-none-match") } });
+        }
+        if (asked === "/builder/engine.js" || asked === "/builder/share-client.js") {
           return new Response("export const x = 1;", { status: 200, headers: { "content-type": "text/javascript" } });
+        }
+        if (asked === "/builder/builder.css") {
+          return new Response(".x{}", { status: 200, headers: { "content-type": "text/css" } });
         }
         return new Response("nope", { status: 404 });
       },
     },
   };
-  const call = (path, { method = "GET", version = "abc1234567" } = {}) => mod.onRequest({
-    request: new Request(`https://example.com/builder/v/${version}/${path.join("/")}`, { method }),
-    params: { version, path },
-    env,
-  });
+  const V = ["v", "abc1234567"];
+  const call = (path, { method = "GET", prefix = [], query = "", headers = {} } = {}) => {
+    asked = null;
+    fellThrough = false;
+    const full = [...prefix, ...path];
+    return mod.onRequest({
+      request: new Request(`https://example.com/builder/${full.join("/")}${query}`, { method, headers }),
+      params: { path: full },
+      env,
+      next: async () => { fellThrough = true; return new Response("static", { status: 200 }); },
+    });
+  };
 
-  const good = await call(["engine.js"]);
+  // -- shape 1: the versioned prefix, which is what the four app pages load.
+  const good = await call(["engine.js"], { prefix: V });
   ok("the Function rewrites a versioned path onto the real module", asked === "/builder/engine.js");
   ok("...answers 200", good.status === 200);
   ok("...keeps the asset's content type, or the browser will not treat it as a module",
@@ -197,20 +214,78 @@ ok("a builder stylesheet is not part of the graph version",
     /immutable/.test(good.headers.get("cache-control") || ""));
   ok("...and says which version was asked for", good.headers.get("x-builder-version") === "abc1234567");
 
-  // The whole of the path safety is the name test; nothing is "cleaned up".
+  // -- shape 2: the BARE module path. This is the half that closes app.js's
+  // search-query import, meta.js's share-client chain and share-page.js's static
+  // import, none of which can be reached from the HTML. If it ever came back
+  // immutable, /meta/ could render a share card off a four-hour-old engine.
+  const bare = await call(["share-client.js"]);
+  ok("a bare module path is served", bare.status === 200 && asked === "/builder/share-client.js");
+  ok("...as no-cache, so the imports outside the graph cannot go stale",
+    /no-cache/.test(bare.headers.get("cache-control") || ""));
+  ok("...and NEVER immutable", !/immutable/.test(bare.headers.get("cache-control") || ""));
+  ok("...with no version header, because a bare path has no version",
+    !bare.headers.get("x-builder-version"));
+
+  // -- the six stylesheets are served HERE rather than delegated to next(),
+  // because they are render-blocking on all four app pages and a fall-through
+  // that behaved unexpectedly would unstyle every one of them at once.
+  const css = await call(["builder.css"], { query: "?v=cd997ebec2" });
+  ok("a tokened stylesheet is served here, not delegated",
+    css.status === 200 && asked === "/builder/builder.css" && !fellThrough);
+  ok("...keeps its content type", (css.headers.get("content-type") || "").includes("css"));
+  ok("...and is immutable, because its own token already addresses it",
+    /immutable/.test(css.headers.get("cache-control") || ""));
+  const untokened = await call(["builder.css"]);
+  ok("...but WITHOUT a token it is addressed by nothing, so it is not frozen for a year",
+    untokened.status === 200
+      && !/immutable/.test(untokened.headers.get("cache-control") || "")
+      && /no-cache/.test(untokened.headers.get("cache-control") || ""));
+
+  // -- the versioned shape is strict, because there the name BUILDS a path. The
+  // whole of the path safety is the name test; nothing is "cleaned up".
   for (const [label, path] of [
-    ["a parent-directory segment", [".."]],
-    ["a traversal into the site root", ["..", "..", "app.js"]],
-    ["a nested path", ["sub", "engine.js"]],
     ["an extension that is not ours", ["sprite.png"]],
-    ["an empty path", [""]],
+    ["a parent-directory segment", [".."]],
+    ["an empty name", [""]],
   ]) {
-    const refused = await call(path);
-    ok(`the Function refuses ${label}`, refused.status === 404);
+    ok(`under a version the Function refuses ${label}`,
+      (await call(path, { prefix: V })).status === 404);
   }
-  ok("a module that does not exist is a 404, not a 200 of the 404 page",
-    (await call(["not-a-real-module.js"])).status === 404);
-  ok("a write method is refused", (await call(["engine.js"], { method: "POST" })).status === 405);
+  ok("a versioned module that does not exist is a 404, not a 200 of the 404 page",
+    (await call(["not-a-real-module.js"], { prefix: V })).status === 404);
+
+  // -- a bare path it does not recognise is DELEGATED, never built into a path.
+  // Delegating is what keeps a file added to builder/ later from 404ing, and it
+  // is safe because next() serves the request's own URL.
+  for (const [label, path] of [
+    ["a nested path", ["sub", "engine.js"]],
+    ["a traversal", ["..", "..", "app.js"]],
+    ["a bare non-module", ["sprite.png"]],
+  ]) {
+    await call(path);
+    ok(`${label} is delegated to the static assets rather than built into a path`,
+      fellThrough && asked === null);
+  }
+
+  // -- a revalidating browser must get its 304 and not a 404. This is the bug
+  // that `wrangler pages dev` caught and this stub had not: the asset server
+  // answers a forwarded `If-None-Match` with 304, 304 is not in 200..299, and the
+  // first draft turned it into "Not found". It was invisible under `immutable`
+  // (a browser given a year does not ask again) and would have broken the share
+  // chain and the search language on their SECOND load, where `must-revalidate`
+  // makes the browser ask every time.
+  for (const [label, opts] of [
+    ["the versioned prefix", { prefix: V }],
+    ["a bare module", {}],
+  ]) {
+    const fresh = await call(["engine.js"], { ...opts, headers: { "if-none-match": '"abc123"' } });
+    ok(`a conditional request on ${label} is answered 304, never 404`, fresh.status === 304);
+    ok("...and the 304 still carries our caching, or the next load has no rule to follow",
+      /max-age|no-cache/.test(fresh.headers.get("cache-control") || ""));
+  }
+
+  ok("a write method is refused",
+    (await call(["engine.js"], { prefix: V, method: "POST" })).status === 405);
 }
 
 /* ------------------------------------------------- 8. the price still reaches cached clients */

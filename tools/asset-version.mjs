@@ -42,7 +42,7 @@
  *
  * The graph is therefore versioned by PATH and not by query:
  * `/builder/v/<graphVersion>/<file>`, served by
- * `functions/builder/v/[version]/[[path]].js`, because a path segment is
+ * `functions/builder/[[path]].js`, because a path segment is
  * INHERITED by every relative resolution instead of dropped -- static imports,
  * the dynamic `import("./screenshot-import.js")`, and the Worker URL alike.
  * `graphVersion()` below is that one version; the Function's header explains why

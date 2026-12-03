@@ -395,7 +395,7 @@ const TEAM = JSON.parse(readFileSync(join(here, "scroll-anchor-team.json"), "utf
  *
  * The graph is served under a version in the path -- `/builder/v/<version>/…` --
  * so that relative imports and the Worker URL inherit it (see
- * functions/builder/v/[version]/[[path]].js). A bare `import("/builder/store.js")`
+ * functions/builder/[[path]].js). A bare `import("/builder/store.js")`
  * would still load and still work, which is exactly what makes it dangerous
  * here: the browser keys its module map on the REQUEST url, so that would be a
  * SECOND instance of store.js with its own module state, and "reaches the store

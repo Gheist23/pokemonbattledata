@@ -19,12 +19,21 @@
  *     /builder/v/<v>/engine.js    FUNCTION, asks a year     -> kept, immutable
  *     /builder/builder.css?v=..   FUNCTION, asks a year     -> kept, immutable
  *     /api_guide                  FUNCTION, asks max-age=120 -> kept (DYNAMIC)
+ *     /builder/engine.js          FUNCTION, asks no-store    -> kept (BYPASS)
  *
  *   `/api_guide` keeps its two minutes only because it has no extension, so it
  *   never enters the cache (`cf-cache-status: DYNAMIC`). That is the lever: a
- *   response the edge will not cache is not subject to the floor. `no-store`
- *   gets there; `no-cache, max-age=0, must-revalidate` does not, because that is
- *   cacheable-but-revalidate and so goes through the pipeline.
+ *   response the edge will not STORE is not subject to the floor.
+ *
+ *   `no-store` reaches it and `no-cache, max-age=0, must-revalidate` does not,
+ *   because the latter is cacheable-but-revalidate and so goes through the
+ *   pipeline. Measured live on this route, not predicted: a bare module answers
+ *   `Cache-Control: no-store` with `cf-cache-status: BYPASS`, a third state
+ *   distinct from DYNAMIC, and the header arrives at the browser verbatim. The
+ *   two-fetch test on /builder/share-client.js transfers its 6679 bytes on BOTH
+ *   passes, so the browser stores nothing and a deploy lands at once; the same
+ *   test on the versioned prefix transfers then reads from cache, so the two
+ *   halves of this file hold simultaneously.
  *
  * So there are exactly two ways to reach a returning visitor here: a URL that
  * CHANGES (the version prefix and the `?v=` tokens, both longer than four hours

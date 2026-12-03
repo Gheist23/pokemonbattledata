@@ -63,6 +63,11 @@ export function pageFiles(dir = root, depth = 1, out = []) {
  * stale -- plenty of generated pages are, correctly, not in the business of
  * loading app.js.
  */
+/** The module count for the log line, counted and not remembered. */
+function moduleCount() {
+  return readdirSync(join(root, "builder")).filter((n) => n.endsWith(".js")).length;
+}
+
 export function stampAssets({ check = false, templateOnly = false } = {}) {
   const tokens = assetTokens(root);
   // The whole /builder/*.js graph shares one version, carried in the PATH rather
@@ -102,7 +107,7 @@ if (process.argv[1] && statSync(process.argv[1]).isFile()
   const check = process.argv.includes("--check");
   const { tokens, version, changed, stale } = stampAssets({ check });
   for (const asset of VERSIONED_ASSETS) console.log(`  ${asset}?v=${tokens.get(asset)}`);
-  console.log(`  /builder/v/${version}/  (the whole module graph, 70 modules)`);
+  console.log(`  /builder/v/${version}/  (the whole module graph, ${moduleCount()} modules)`);
   if (check) {
     if (!stale.length) {
       console.log(`stamp-assets: every page carries the current token`);

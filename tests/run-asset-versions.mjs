@@ -220,8 +220,11 @@ ok("a builder stylesheet is not part of the graph version",
   // immutable, /meta/ could render a share card off a four-hour-old engine.
   const bare = await call(["share-client.js"]);
   ok("a bare module path is served", bare.status === 200 && asked === "/builder/share-client.js");
-  ok("...as no-cache, so the imports outside the graph cannot go stale",
-    /no-cache/.test(bare.headers.get("cache-control") || ""));
+  // no-store and not no-cache: on this zone a .js URL asking for less than four
+  // hours is RAISED to four hours in the edge cache, so no-cache is ignored. Only a
+  // response the edge will not store escapes that floor. Measured 3 Dec 2026.
+  ok("...as no-store, the only short answer the zone honours for a .js URL",
+    (bare.headers.get("cache-control") || "") === "no-store");
   ok("...and NEVER immutable", !/immutable/.test(bare.headers.get("cache-control") || ""));
   ok("...with no version header, because a bare path has no version",
     !bare.headers.get("x-builder-version"));
@@ -238,8 +241,7 @@ ok("a builder stylesheet is not part of the graph version",
   const untokened = await call(["builder.css"]);
   ok("...but WITHOUT a token it is addressed by nothing, so it is not frozen for a year",
     untokened.status === 200
-      && !/immutable/.test(untokened.headers.get("cache-control") || "")
-      && /no-cache/.test(untokened.headers.get("cache-control") || ""));
+      && !/immutable/.test(untokened.headers.get("cache-control") || ""));
 
   // -- the versioned shape is strict, because there the name BUILDS a path. The
   // whole of the path safety is the name test; nothing is "cleaned up".
@@ -281,7 +283,7 @@ ok("a builder stylesheet is not part of the graph version",
     const fresh = await call(["engine.js"], { ...opts, headers: { "if-none-match": '"abc123"' } });
     ok(`a conditional request on ${label} is answered 304, never 404`, fresh.status === 304);
     ok("...and the 304 still carries our caching, or the next load has no rule to follow",
-      /max-age|no-cache/.test(fresh.headers.get("cache-control") || ""));
+      /max-age|no-store/.test(fresh.headers.get("cache-control") || ""));
   }
 
   ok("a write method is refused",

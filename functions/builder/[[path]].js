@@ -2,18 +2,33 @@
  * EVERYTHING UNDER /builder/ THAT NEEDS A CACHE HEADER THE ZONE WILL NOT GIVE IT.
  *
  *   /builder/v/<version>/<file>   ->   /builder/<file>, immutable
- *   /builder/<file>.js            ->   same file, no-cache
+ *   /builder/<file>.js            ->   same file, no-store (see the rule)
  *   /builder/<file>.css?v=<hash>  ->   same file, immutable (it is addressed)
  *   anything else                 ->   next(), i.e. the static asset
  *
- * The one fact both halves rest on: `_headers` asks for `/builder/*` to be
- * `no-cache, max-age=0, must-revalidate`, and the zone answers
- * `max-age=14400, must-revalidate` regardless, so a deploy does not reach a
- * returning visitor for four hours. A Cloudflare Pages **Function** response is
- * not a static asset, so it escapes that override and the header we set here is
- * the header the browser gets. Measured live on 3 Dec 2026: this Function's
- * `public, max-age=31536000, immutable` arrives intact while `/app.js`, served
- * statically, still arrives as `max-age=14400`.
+ * THE RULE THIS ZONE ACTUALLY FOLLOWS, measured on 3 Dec 2026, because the
+ * obvious reading of it is wrong and cost a deploy to find out:
+ *
+ *   A URL ending .js or .css enters Cloudflare's edge cache (`cf-cache-status:
+ *   MISS/HIT/REVALIDATED`), and the zone's four-hour Browser Cache TTL is a
+ *   FLOOR applied there. Ask for less and you get `max-age=14400`; ask for more
+ *   and you keep it. Being served from a Function does not exempt you:
+ *
+ *     /app.js                     static,   asks no-cache   -> max-age=14400
+ *     /builder/engine.js          FUNCTION, asked no-cache  -> max-age=14400
+ *     /builder/v/<v>/engine.js    FUNCTION, asks a year     -> kept, immutable
+ *     /builder/builder.css?v=..   FUNCTION, asks a year     -> kept, immutable
+ *     /api_guide                  FUNCTION, asks max-age=120 -> kept (DYNAMIC)
+ *
+ *   `/api_guide` keeps its two minutes only because it has no extension, so it
+ *   never enters the cache (`cf-cache-status: DYNAMIC`). That is the lever: a
+ *   response the edge will not cache is not subject to the floor. `no-store`
+ *   gets there; `no-cache, max-age=0, must-revalidate` does not, because that is
+ *   cacheable-but-revalidate and so goes through the pipeline.
+ *
+ * So there are exactly two ways to reach a returning visitor here: a URL that
+ * CHANGES (the version prefix and the `?v=` tokens, both longer than four hours
+ * and therefore untouched), or a response the edge will not store at all.
  *
  * ## Shape 1: the graph, versioned by PATH
  *
@@ -69,13 +84,23 @@
  * render a share card from a four-hour-old ENGINE while the page around it was
  * current.
  *
- * Giving the bare path `no-cache, must-revalidate` closes all three at once,
- * because every module in those chains is fetched at a bare path too, so they
- * revalidate together and the graph stays consistent. It needs no HTML and no
- * module source to change, and it is what `_headers` has asked for all along.
- * The cost is a revalidation (usually a 304) per load of an on-demand chain --
- * the search box's query language, the share button -- which is not on anybody's
- * first paint.
+ * Of the three, only `meta.js`'s reaches anything: `share-client.js` pulls in
+ * share-card, ui, common, pokemon-sets, known-teams, search-query and ENGINE,
+ * eight modules, so a returning /meta/ visitor could build a share card with a
+ * four-hour-old engine. The other two are true leaves of one module each.
+ *
+ * Giving the bare path `no-store` closes all three at once, because every module
+ * in those chains is fetched at a bare path too, so none of them is stored and
+ * the graph cannot be mixed. It needs no HTML and no module source to change,
+ * and it reaches share-page.js's STATIC import, which nothing written in a page
+ * can reach.
+ *
+ * The cost is that those chains are re-fetched per use rather than revalidated,
+ * and `no-store` is the only short answer this zone honours (see the rule
+ * above). They are on-demand paths -- the share button, the search box's query
+ * language -- so this is not on anybody's first paint, and on this site's real
+ * traffic it is noise. The modules the four app pages load are NOT affected:
+ * they come from the version prefix and stay immutable.
  *
  * ## Why ONE Function and not two
  *
@@ -137,11 +162,16 @@ export async function onRequest({ request, params, env, next }) {
     // Without a token it is NOT content-addressed, so it must not be frozen.
     const token = new URL(request.url).searchParams.get("v");
     const immutable = segments[0].endsWith(".css") && /^[0-9a-f]{6,40}$/.test(token || "");
+    // `no-store` and not `no-cache`: see the header. On this zone a .js or .css
+    // URL that asks for LESS than four hours is raised to four hours, so
+    // `no-cache, must-revalidate` is simply ignored. `no-store` makes the
+    // response uncacheable rather than briefly cacheable, which takes it out of
+    // the cache pipeline the override acts on.
     return serve(
       request,
       env,
       segments[0],
-      immutable ? "public, max-age=31536000, immutable" : "no-cache, max-age=0, must-revalidate",
+      immutable ? "public, max-age=31536000, immutable" : "no-store",
       "",
     );
   }

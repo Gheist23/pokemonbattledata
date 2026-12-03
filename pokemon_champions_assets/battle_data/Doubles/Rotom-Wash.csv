@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rotom-Wash,92,move,1,Hydro Pump,89.7%,,,,,,,,
-Rotom-Wash,92,move,2,Thunderbolt,75.9%,,,,,,,,
-Rotom-Wash,92,move,3,Will-O-Wisp,62.1%,,,,,,,,
-Rotom-Wash,92,move,4,Volt Switch,48.3%,,,,,,,,
-Rotom-Wash,92,move,5,Trick,27.6%,,,,,,,,
-Rotom-Wash,92,move,6,Light Screen,20.7%,,,,,,,,
-Rotom-Wash,92,move,7,Discharge,20.7%,,,,,,,,
-Rotom-Wash,92,move,8,Electroweb,17.2%,,,,,,,,
-Rotom-Wash,92,move,9,Protect,13.8%,,,,,,,,
-Rotom-Wash,92,move,10,Thunder,13.8%,,,,,,,,
-Rotom-Wash,92,held_item,1,Choice Scarf,37.9%,,,,,,,,
-Rotom-Wash,92,held_item,2,Choice Specs,27.6%,,,,,,,,
-Rotom-Wash,92,held_item,3,Leftovers,20.7%,,,,,,,,
-Rotom-Wash,92,held_item,4,Rindo Berry,10.3%,,,,,,,,
-Rotom-Wash,92,held_item,5,Sitrus Berry,3.4%,,,,,,,,
-Rotom-Wash,92,teammate,1,Rillaboom,,,,,,,,,
-Rotom-Wash,92,teammate,2,Heatran,,,,,,,,,
-Rotom-Wash,92,teammate,3,Garchomp,,,,,,,,,
-Rotom-Wash,92,teammate,4,Floette-Eternal,,,,,,,,,
-Rotom-Wash,92,teammate,5,Latias,,,,,,,,,
-Rotom-Wash,92,teammate,6,Sinistcha,,,,,,,,,
-Rotom-Wash,92,teammate,7,Sceptile,,,,,,,,,
-Rotom-Wash,92,teammate,8,Weavile,,,,,,,,,
-Rotom-Wash,92,teammate,9,Politoed,,,,,,,,,
-Rotom-Wash,92,teammate,10,Tyranitar,,,,,,,,,
-Rotom-Wash,92,stat_alignment,1,Timid,37.9%,Speed,Attack,,,,,,
-Rotom-Wash,92,stat_alignment,2,Bold,34.5%,Defense,Attack,,,,,,
-Rotom-Wash,92,stat_alignment,3,Modest,27.6%,Sp. Atk,Attack,,,,,,
-Rotom-Wash,92,stat_points,1,,20.7%,,,2,0,0,32,0,32
-Rotom-Wash,92,stat_points,2,,20.7%,,,32,0,12,15,1,6
-Rotom-Wash,92,stat_points,3,,13.8%,,,3,0,0,32,0,31
-Rotom-Wash,92,stat_points,4,,13.8%,,,10,0,32,0,0,24
-Rotom-Wash,92,stat_points,5,,13.8%,,,14,0,4,19,0,29
-Rotom-Wash,92,stat_points,6,,10.3%,,,32,0,23,1,6,4
-Rotom-Wash,92,stat_points,7,,3.4%,,,13,0,0,32,0,21
-Rotom-Wash,92,stat_points,8,,3.4%,,,31,0,13,10,12,0
-Rotom-Wash,92,ability,1,Levitate,100.0%,,,,,,,,
+Rotom-Wash,104,move,1,Hydro Pump,93.3%,,,,,,,,
+Rotom-Wash,104,move,2,Thunderbolt,82.2%,,,,,,,,
+Rotom-Wash,104,move,3,Will-O-Wisp,71.1%,,,,,,,,
+Rotom-Wash,104,move,4,Volt Switch,33.3%,,,,,,,,
+Rotom-Wash,104,move,5,Protect,31.1%,,,,,,,,
+Rotom-Wash,104,move,6,Electroweb,28.9%,,,,,,,,
+Rotom-Wash,104,move,7,Trick,17.8%,,,,,,,,
+Rotom-Wash,104,move,8,Light Screen,13.3%,,,,,,,,
+Rotom-Wash,104,move,9,Discharge,13.3%,,,,,,,,
+Rotom-Wash,104,move,10,Thunder,8.9%,,,,,,,,
+Rotom-Wash,104,held_item,1,Choice Scarf,35.6%,,,,,,,,
+Rotom-Wash,104,held_item,2,Sitrus Berry,17.8%,,,,,,,,
+Rotom-Wash,104,held_item,3,Leftovers,17.8%,,,,,,,,
+Rotom-Wash,104,held_item,4,Choice Specs,17.8%,,,,,,,,
+Rotom-Wash,104,held_item,5,Rindo Berry,11.1%,,,,,,,,
+Rotom-Wash,104,teammate,1,Rillaboom,,,,,,,,,
+Rotom-Wash,104,teammate,2,Garchomp,,,,,,,,,
+Rotom-Wash,104,teammate,3,Floette-Eternal,,,,,,,,,
+Rotom-Wash,104,teammate,4,Heatran,,,,,,,,,
+Rotom-Wash,104,teammate,5,Sinistcha,,,,,,,,,
+Rotom-Wash,104,teammate,6,Tyranitar,,,,,,,,,
+Rotom-Wash,104,teammate,7,Excadrill,,,,,,,,,
+Rotom-Wash,104,teammate,8,Incineroar,,,,,,,,,
+Rotom-Wash,104,teammate,9,Latias,,,,,,,,,
+Rotom-Wash,104,teammate,10,Salamence,,,,,,,,,
+Rotom-Wash,104,stat_alignment,1,Bold,42.2%,Defense,Attack,,,,,,
+Rotom-Wash,104,stat_alignment,2,Timid,35.6%,Speed,Attack,,,,,,
+Rotom-Wash,104,stat_alignment,3,Modest,22.2%,Sp. Atk,Attack,,,,,,
+Rotom-Wash,104,stat_points,1,,17.8%,,,3,0,0,32,0,31
+Rotom-Wash,104,stat_points,2,,15.6%,,,31,0,13,10,12,0
+Rotom-Wash,104,stat_points,3,,13.3%,,,2,0,0,32,0,32
+Rotom-Wash,104,stat_points,4,,13.3%,,,32,0,12,15,1,6
+Rotom-Wash,104,stat_points,5,,8.9%,,,10,0,32,0,0,24
+Rotom-Wash,104,stat_points,6,,8.9%,,,14,0,4,19,0,29
+Rotom-Wash,104,stat_points,7,,6.7%,,,32,0,23,1,6,4
+Rotom-Wash,104,stat_points,8,,4.4%,,,13,0,0,32,0,21
+Rotom-Wash,104,stat_points,9,,4.4%,,,29,0,13,1,11,12
+Rotom-Wash,104,stat_points,10,,4.4%,,,32,0,0,32,0,2
+Rotom-Wash,104,ability,1,Levitate,100.0%,,,,,,,,

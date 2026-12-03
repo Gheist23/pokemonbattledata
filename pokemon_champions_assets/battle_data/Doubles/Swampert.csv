@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Swampert,59,move,1,Protect,98.9%,,,,,,,,
-Swampert,59,move,2,Wave Crash,94.7%,,,,,,,,
-Swampert,59,move,3,Ice Punch,93.6%,,,,,,,,
-Swampert,59,move,4,High Horsepower,75.5%,,,,,,,,
-Swampert,59,move,5,Earthquake,26.6%,,,,,,,,
-Swampert,59,move,6,Liquidation,3.2%,,,,,,,,
-Swampert,59,move,7,Yawn,1.1%,,,,,,,,
-Swampert,59,move,8,Knock Off,1.1%,,,,,,,,
-Swampert,59,move,9,Muddy Water,1.1%,,,,,,,,
-Swampert,59,move,10,Earth Power,1.1%,,,,,,,,
-Swampert,59,held_item,1,Swampertite,98.9%,,,,,,,,
-Swampert,59,held_item,2,Sitrus Berry,1.1%,,,,,,,,
+Swampert,59,move,2,Ice Punch,93.0%,,,,,,,,
+Swampert,59,move,3,Wave Crash,93.0%,,,,,,,,
+Swampert,59,move,4,High Horsepower,65.2%,,,,,,,,
+Swampert,59,move,5,Earthquake,33.7%,,,,,,,,
+Swampert,59,move,6,Liquidation,5.9%,,,,,,,,
+Swampert,59,move,7,Poison Jab,2.7%,,,,,,,,
+Swampert,59,move,8,Stomping Tantrum,2.7%,,,,,,,,
+Swampert,59,move,9,Knock Off,1.1%,,,,,,,,
+Swampert,59,move,10,Flip Turn,1.1%,,,,,,,,
+Swampert,59,held_item,1,Swampertite,96.3%,,,,,,,,
+Swampert,59,held_item,2,Rindo Berry,2.7%,,,,,,,,
+Swampert,59,held_item,3,Sitrus Berry,0.5%,,,,,,,,
+Swampert,59,held_item,4,Assault Vest,0.5%,,,,,,,,
 Swampert,59,teammate,1,Archaludon,,,,,,,,,
 Swampert,59,teammate,2,Pelipper,,,,,,,,,
 Swampert,59,teammate,3,Incineroar,,,,,,,,,
-Swampert,59,teammate,4,Golisopod,,,,,,,,,
-Swampert,59,teammate,5,Rillaboom,,,,,,,,,
-Swampert,59,teammate,6,Grimmsnarl,,,,,,,,,
+Swampert,59,teammate,4,Rillaboom,,,,,,,,,
+Swampert,59,teammate,5,Grimmsnarl,,,,,,,,,
+Swampert,59,teammate,6,Golisopod,,,,,,,,,
 Swampert,59,teammate,7,Politoed,,,,,,,,,
 Swampert,59,teammate,8,Gengar,,,,,,,,,
-Swampert,59,teammate,9,Regidrago,,,,,,,,,
-Swampert,59,teammate,10,Basculegion,,,,,,,,,
-Swampert,59,stat_alignment,1,Adamant,95.7%,Attack,Sp. Atk,,,,,,
-Swampert,59,stat_alignment,2,Jolly,3.2%,Speed,Sp. Atk,,,,,,
-Swampert,59,stat_alignment,3,Modest,1.1%,Sp. Atk,Attack,,,,,,
-Swampert,59,stat_points,1,,23.4%,,,20,32,0,0,0,14
-Swampert,59,stat_points,2,,16.0%,,,2,32,0,0,0,32
-Swampert,59,stat_points,3,,9.6%,,,1,30,6,0,0,29
-Swampert,59,stat_points,4,,8.5%,,,4,30,0,0,0,32
-Swampert,59,stat_points,5,,5.3%,,,5,31,2,0,2,26
-Swampert,59,stat_points,6,,5.3%,,,14,32,2,0,0,18
-Swampert,59,stat_points,7,,5.3%,,,16,32,0,0,0,18
-Swampert,59,stat_points,8,,4.3%,,,22,20,1,0,1,22
-Swampert,59,stat_points,9,,3.2%,,,22,30,0,0,0,14
-Swampert,59,stat_points,10,,2.1%,,,15,32,9,0,10,0
-Swampert,59,ability,1,Torrent,62.8%,,,,,,,,
-Swampert,59,ability,2,Damp,37.2%,,,,,,,,
+Swampert,59,teammate,9,Regieleki,,,,,,,,,
+Swampert,59,teammate,10,Sinistcha,,,,,,,,,
+Swampert,59,stat_alignment,1,Adamant,90.9%,Attack,Sp. Atk,,,,,,
+Swampert,59,stat_alignment,2,Jolly,8.6%,Speed,Sp. Atk,,,,,,
+Swampert,59,stat_alignment,3,Modest,0.5%,Sp. Atk,Attack,,,,,,
+Swampert,59,stat_points,1,,16.0%,,,2,32,0,0,0,32
+Swampert,59,stat_points,2,,13.4%,,,20,32,0,0,0,14
+Swampert,59,stat_points,3,,8.6%,,,1,30,6,0,0,29
+Swampert,59,stat_points,4,,7.0%,,,4,30,0,0,0,32
+Swampert,59,stat_points,5,,6.4%,,,12,32,0,0,0,22
+Swampert,59,stat_points,6,,5.3%,,,8,32,0,0,0,26
+Swampert,59,stat_points,7,,4.3%,,,2,30,1,0,1,32
+Swampert,59,stat_points,8,,4.3%,,,29,10,14,0,0,13
+Swampert,59,stat_points,9,,2.7%,,,5,31,2,0,2,26
+Swampert,59,stat_points,10,,2.7%,,,14,32,2,0,0,18
+Swampert,59,ability,1,Torrent,56.7%,,,,,,,,
+Swampert,59,ability,2,Damp,43.3%,,,,,,,,

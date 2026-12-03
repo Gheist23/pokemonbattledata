@@ -1,43 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kingambit,18,move,1,Sucker Punch,99.9%,,,,,,,,
-Kingambit,18,move,2,Kowtow Cleave,99.7%,,,,,,,,
-Kingambit,18,move,3,Iron Head,74.2%,,,,,,,,
-Kingambit,18,move,4,Low Kick,51.1%,,,,,,,,
-Kingambit,18,move,5,Protect,46.9%,,,,,,,,
-Kingambit,18,move,6,Swords Dance,27.9%,,,,,,,,
-Kingambit,18,move,7,Assurance,0.2%,,,,,,,,
-Kingambit,18,move,8,Metal Burst,0.1%,,,,,,,,
-Kingambit,18,held_item,1,Life Orb,24.7%,,,,,,,,
-Kingambit,18,held_item,2,Chople Berry,24.1%,,,,,,,,
-Kingambit,18,held_item,3,Assault Vest,22.0%,,,,,,,,
-Kingambit,18,held_item,4,Black Glasses,14.0%,,,,,,,,
-Kingambit,18,held_item,5,Focus Sash,8.5%,,,,,,,,
-Kingambit,18,held_item,6,Occa Berry,3.9%,,,,,,,,
-Kingambit,18,held_item,7,Leftovers,1.2%,,,,,,,,
-Kingambit,18,held_item,8,Choice Band,1.0%,,,,,,,,
-Kingambit,18,held_item,9,Expert Belt,0.6%,,,,,,,,
-Kingambit,18,teammate,1,Rillaboom,,,,,,,,,
-Kingambit,18,teammate,2,Sneasler,,,,,,,,,
-Kingambit,18,teammate,3,Heatran,,,,,,,,,
-Kingambit,18,teammate,4,Whimsicott,,,,,,,,,
-Kingambit,18,teammate,5,Basculegion,,,,,,,,,
-Kingambit,18,teammate,6,Regidrago,,,,,,,,,
-Kingambit,18,teammate,7,Charizard,,,,,,,,,
-Kingambit,18,teammate,8,Froslass,,,,,,,,,
-Kingambit,18,teammate,9,Garchomp,,,,,,,,,
-Kingambit,18,teammate,10,Regieleki,,,,,,,,,
-Kingambit,18,stat_alignment,1,Adamant,87.9%,Attack,Sp. Atk,,,,,,
-Kingambit,18,stat_alignment,2,Brave,11.9%,Attack,Speed,,,,,,
-Kingambit,18,stat_alignment,3,Jolly,0.1%,Speed,Sp. Atk,,,,,,
-Kingambit,18,stat_points,1,,15.1%,,,32,32,0,0,2,0
-Kingambit,18,stat_points,2,,8.7%,,,2,32,0,0,0,32
-Kingambit,18,stat_points,3,,5.3%,,,32,32,0,0,0,2
-Kingambit,18,stat_points,4,,3.7%,,,32,32,0,0,1,1
-Kingambit,18,stat_points,5,,3.6%,,,24,32,0,0,0,10
-Kingambit,18,stat_points,6,,3.0%,,,31,27,1,0,6,1
-Kingambit,18,stat_points,7,,2.8%,,,31,32,0,0,0,3
-Kingambit,18,stat_points,8,,2.8%,,,32,25,8,0,1,0
-Kingambit,18,stat_points,9,,2.5%,,,32,25,9,0,0,0
-Kingambit,18,stat_points,10,,2.1%,,,30,32,0,0,0,4
-Kingambit,18,ability,1,Defiant,98.5%,,,,,,,,
-Kingambit,18,ability,2,Supreme Overlord,1.5%,,,,,,,,
+Kingambit,19,move,1,Sucker Punch,99.9%,,,,,,,,
+Kingambit,19,move,2,Kowtow Cleave,99.8%,,,,,,,,
+Kingambit,19,move,3,Iron Head,75.2%,,,,,,,,
+Kingambit,19,move,4,Low Kick,50.7%,,,,,,,,
+Kingambit,19,move,5,Protect,48.4%,,,,,,,,
+Kingambit,19,move,6,Swords Dance,25.0%,,,,,,,,
+Kingambit,19,move,7,Brick Break,0.4%,,,,,,,,
+Kingambit,19,move,8,Metal Burst,0.2%,,,,,,,,
+Kingambit,19,move,9,Assurance,0.2%,,,,,,,,
+Kingambit,19,move,10,Guillotine,0.1%,,,,,,,,
+Kingambit,19,held_item,1,Assault Vest,24.8%,,,,,,,,
+Kingambit,19,held_item,2,Life Orb,23.5%,,,,,,,,
+Kingambit,19,held_item,3,Chople Berry,20.3%,,,,,,,,
+Kingambit,19,held_item,4,Black Glasses,15.5%,,,,,,,,
+Kingambit,19,held_item,5,Focus Sash,10.3%,,,,,,,,
+Kingambit,19,held_item,6,Occa Berry,3.8%,,,,,,,,
+Kingambit,19,held_item,7,Leftovers,0.6%,,,,,,,,
+Kingambit,19,held_item,8,Choice Band,0.5%,,,,,,,,
+Kingambit,19,held_item,9,Adrenaline Orb,0.4%,,,,,,,,
+Kingambit,19,held_item,10,Expert Belt,0.3%,,,,,,,,
+Kingambit,19,teammate,1,Rillaboom,,,,,,,,,
+Kingambit,19,teammate,2,Sneasler,,,,,,,,,
+Kingambit,19,teammate,3,Whimsicott,,,,,,,,,
+Kingambit,19,teammate,4,Heatran,,,,,,,,,
+Kingambit,19,teammate,5,Basculegion,,,,,,,,,
+Kingambit,19,teammate,6,Garchomp,,,,,,,,,
+Kingambit,19,teammate,7,Regidrago,,,,,,,,,
+Kingambit,19,teammate,8,Charizard,,,,,,,,,
+Kingambit,19,teammate,9,Froslass,,,,,,,,,
+Kingambit,19,teammate,10,Raichu,,,,,,,,,
+Kingambit,19,stat_alignment,1,Adamant,87.0%,Attack,Sp. Atk,,,,,,
+Kingambit,19,stat_alignment,2,Brave,12.9%,Attack,Speed,,,,,,
+Kingambit,19,stat_alignment,3,Jolly,0.1%,Speed,Sp. Atk,,,,,,
+Kingambit,19,stat_points,1,,17.0%,,,32,32,0,0,2,0
+Kingambit,19,stat_points,2,,7.8%,,,2,32,0,0,0,32
+Kingambit,19,stat_points,3,,4.7%,,,32,32,0,0,1,1
+Kingambit,19,stat_points,4,,3.9%,,,32,32,2,0,0,0
+Kingambit,19,stat_points,5,,3.3%,,,32,32,0,0,0,2
+Kingambit,19,stat_points,6,,3.0%,,,24,16,0,0,6,20
+Kingambit,19,stat_points,7,,3.0%,,,30,32,0,0,0,4
+Kingambit,19,stat_points,8,,2.6%,,,31,27,1,0,6,1
+Kingambit,19,stat_points,9,,2.4%,,,32,25,9,0,0,0
+Kingambit,19,stat_points,10,,2.1%,,,24,32,0,0,0,10
+Kingambit,19,ability,1,Defiant,99.1%,,,,,,,,
+Kingambit,19,ability,2,Supreme Overlord,0.9%,,,,,,,,

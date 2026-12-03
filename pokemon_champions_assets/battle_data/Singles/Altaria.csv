@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Altaria,119,move,1,Roost,98.2%,,,,,,,,
-Altaria,119,move,2,Hyper Voice,66.7%,,,,,,,,
-Altaria,119,move,3,Cotton Guard,50.9%,,,,,,,,
-Altaria,119,move,4,Earthquake,47.4%,,,,,,,,
-Altaria,119,move,5,Defog,31.6%,,,,,,,,
-Altaria,119,move,6,Dragon Dance,28.1%,,,,,,,,
-Altaria,119,move,7,Double-Edge,28.1%,,,,,,,,
-Altaria,119,move,8,Flamethrower,26.3%,,,,,,,,
-Altaria,119,move,9,Fire Blast,14.0%,,,,,,,,
-Altaria,119,move,10,Draco Meteor,3.5%,,,,,,,,
-Altaria,119,held_item,1,Altarianite,98.2%,,,,,,,,
-Altaria,119,held_item,2,Sitrus Berry,1.8%,,,,,,,,
-Altaria,119,teammate,1,Heatran,,,,,,,,,
-Altaria,119,teammate,2,Golisopod,,,,,,,,,
-Altaria,119,teammate,3,Volcarona,,,,,,,,,
-Altaria,119,teammate,4,Greninja,,,,,,,,,
-Altaria,119,teammate,5,Furfrou,,,,,,,,,
-Altaria,119,teammate,6,Runerigus,,,,,,,,,
-Altaria,119,teammate,7,Orthworm,,,,,,,,,
-Altaria,119,teammate,8,Rillaboom,,,,,,,,,
-Altaria,119,teammate,9,Garchomp,,,,,,,,,
-Altaria,119,teammate,10,Mimikyu,,,,,,,,,
-Altaria,119,stat_alignment,1,Bold,49.1%,Defense,Attack,,,,,,
-Altaria,119,stat_alignment,2,Adamant,26.3%,Attack,Sp. Atk,,,,,,
-Altaria,119,stat_alignment,3,Modest,15.8%,Sp. Atk,Attack,,,,,,
-Altaria,119,stat_alignment,4,Calm,7.0%,Sp. Def,Attack,,,,,,
-Altaria,119,stat_alignment,5,Serious,1.8%,,,,,,,,
-Altaria,119,stat_points,1,,31.6%,,,25,0,30,10,0,1
-Altaria,119,stat_points,2,,21.1%,,,32,32,0,0,0,2
-Altaria,119,stat_points,3,,15.8%,,,31,0,32,0,3,0
-Altaria,119,stat_points,4,,12.3%,,,32,0,20,2,12,0
-Altaria,119,stat_points,5,,5.3%,,,31,7,0,0,0,28
-Altaria,119,stat_points,6,,3.5%,,,32,0,9,0,25,0
-Altaria,119,stat_points,7,,3.5%,,,32,0,13,0,21,0
-Altaria,119,stat_points,8,,1.8%,,,1,27,0,26,0,12
-Altaria,119,stat_points,9,,1.8%,,,2,0,0,32,0,32
-Altaria,119,stat_points,10,,1.8%,,,32,0,2,32,0,0
-Altaria,119,ability,1,Cloud Nine,54.4%,,,,,,,,
-Altaria,119,ability,2,Natural Cure,45.6%,,,,,,,,
+Altaria,114,move,1,Roost,93.1%,,,,,,,,
+Altaria,114,move,2,Hyper Voice,70.1%,,,,,,,,
+Altaria,114,move,3,Earthquake,47.1%,,,,,,,,
+Altaria,114,move,4,Cotton Guard,37.9%,,,,,,,,
+Altaria,114,move,5,Flamethrower,33.3%,,,,,,,,
+Altaria,114,move,6,Dragon Dance,26.4%,,,,,,,,
+Altaria,114,move,7,Fire Blast,25.3%,,,,,,,,
+Altaria,114,move,8,Double-Edge,25.3%,,,,,,,,
+Altaria,114,move,9,Defog,20.7%,,,,,,,,
+Altaria,114,move,10,Agility,13.8%,,,,,,,,
+Altaria,114,held_item,1,Altarianite,98.9%,,,,,,,,
+Altaria,114,held_item,2,Sitrus Berry,1.1%,,,,,,,,
+Altaria,114,teammate,1,Heatran,,,,,,,,,
+Altaria,114,teammate,2,Golisopod,,,,,,,,,
+Altaria,114,teammate,3,Rillaboom,,,,,,,,,
+Altaria,114,teammate,4,Greninja,,,,,,,,,
+Altaria,114,teammate,5,Regieleki,,,,,,,,,
+Altaria,114,teammate,6,Primarina,,,,,,,,,
+Altaria,114,teammate,7,Volcarona,,,,,,,,,
+Altaria,114,teammate,8,Furfrou,,,,,,,,,
+Altaria,114,teammate,9,Mimikyu,,,,,,,,,
+Altaria,114,teammate,10,Runerigus,,,,,,,,,
+Altaria,114,stat_alignment,1,Modest,35.6%,Sp. Atk,Attack,,,,,,
+Altaria,114,stat_alignment,2,Bold,32.2%,Defense,Attack,,,,,,
+Altaria,114,stat_alignment,3,Adamant,18.4%,Attack,Sp. Atk,,,,,,
+Altaria,114,stat_alignment,4,Serious,6.9%,,,,,,,,
+Altaria,114,stat_alignment,5,Calm,5.7%,Sp. Def,Attack,,,,,,
+Altaria,114,stat_alignment,6,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
+Altaria,114,stat_points,1,,20.7%,,,25,0,30,10,0,1
+Altaria,114,stat_points,2,,13.8%,,,31,0,0,20,3,12
+Altaria,114,stat_points,3,,13.8%,,,32,32,0,0,0,2
+Altaria,114,stat_points,4,,10.3%,,,31,0,32,0,3,0
+Altaria,114,stat_points,5,,8.0%,,,32,0,0,32,2,0
+Altaria,114,stat_points,6,,8.0%,,,32,0,20,2,12,0
+Altaria,114,stat_points,7,,6.9%,,,1,27,0,26,0,12
+Altaria,114,stat_points,8,,4.6%,,,31,7,0,0,0,28
+Altaria,114,stat_points,9,,3.4%,,,31,0,0,13,16,6
+Altaria,114,stat_points,10,,3.4%,,,32,0,13,0,21,0
+Altaria,114,ability,1,Cloud Nine,63.2%,,,,,,,,
+Altaria,114,ability,2,Natural Cure,36.8%,,,,,,,,

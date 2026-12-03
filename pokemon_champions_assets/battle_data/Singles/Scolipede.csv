@@ -1,45 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Scolipede,102,move,1,Baton Pass,59.8%,,,,,,,,
-Scolipede,102,move,2,Protect,57.7%,,,,,,,,
-Scolipede,102,move,3,Iron Defense,55.7%,,,,,,,,
-Scolipede,102,move,4,Swords Dance,48.5%,,,,,,,,
-Scolipede,102,move,5,Earthquake,44.3%,,,,,,,,
-Scolipede,102,move,6,Leech Life,43.3%,,,,,,,,
-Scolipede,102,move,7,Gunk Shot,37.1%,,,,,,,,
-Scolipede,102,move,8,Substitute,36.1%,,,,,,,,
-Scolipede,102,move,9,Cross Poison,10.3%,,,,,,,,
-Scolipede,102,move,10,Poison Jab,4.1%,,,,,,,,
-Scolipede,102,held_item,1,Scolipite,21.6%,,,,,,,,
-Scolipede,102,held_item,2,Sitrus Berry,20.6%,,,,,,,,
-Scolipede,102,held_item,3,Lum Berry,17.5%,,,,,,,,
-Scolipede,102,held_item,4,Focus Sash,17.5%,,,,,,,,
-Scolipede,102,held_item,5,Mental Herb,15.5%,,,,,,,,
-Scolipede,102,held_item,6,Shuca Berry,5.2%,,,,,,,,
-Scolipede,102,held_item,7,Leftovers,1.0%,,,,,,,,
-Scolipede,102,held_item,8,Life Orb,1.0%,,,,,,,,
+Scolipede,102,move,1,Swords Dance,59.5%,,,,,,,,
+Scolipede,102,move,2,Earthquake,57.4%,,,,,,,,
+Scolipede,102,move,3,Leech Life,56.1%,,,,,,,,
+Scolipede,102,move,4,Protect,55.4%,,,,,,,,
+Scolipede,102,move,5,Baton Pass,45.3%,,,,,,,,
+Scolipede,102,move,6,Iron Defense,42.6%,,,,,,,,
+Scolipede,102,move,7,Gunk Shot,33.1%,,,,,,,,
+Scolipede,102,move,8,Substitute,25.7%,,,,,,,,
+Scolipede,102,move,9,Poison Jab,14.9%,,,,,,,,
+Scolipede,102,move,10,Cross Poison,6.8%,,,,,,,,
+Scolipede,102,held_item,1,Scolipite,37.2%,,,,,,,,
+Scolipede,102,held_item,2,Lum Berry,16.2%,,,,,,,,
+Scolipede,102,held_item,3,Focus Sash,16.2%,,,,,,,,
+Scolipede,102,held_item,4,Sitrus Berry,13.5%,,,,,,,,
+Scolipede,102,held_item,5,Mental Herb,10.1%,,,,,,,,
+Scolipede,102,held_item,6,Shuca Berry,3.4%,,,,,,,,
+Scolipede,102,held_item,7,Life Orb,1.4%,,,,,,,,
+Scolipede,102,held_item,8,Weakness Policy,1.4%,,,,,,,,
+Scolipede,102,held_item,9,Leftovers,0.7%,,,,,,,,
 Scolipede,102,teammate,1,Clefable,,,,,,,,,
-Scolipede,102,teammate,2,Heatran,,,,,,,,,
-Scolipede,102,teammate,3,Gyarados,,,,,,,,,
-Scolipede,102,teammate,4,Umbreon,,,,,,,,,
-Scolipede,102,teammate,5,Blastoise,,,,,,,,,
-Scolipede,102,teammate,6,Barbaracle,,,,,,,,,
-Scolipede,102,teammate,7,Dragapult,,,,,,,,,
-Scolipede,102,teammate,8,Ceruledge,,,,,,,,,
-Scolipede,102,teammate,9,Raichu,,,,,,,,,
-Scolipede,102,teammate,10,Kommo-o,,,,,,,,,
-Scolipede,102,stat_alignment,1,Adamant,42.3%,Attack,Sp. Atk,,,,,,
-Scolipede,102,stat_alignment,2,Impish,20.6%,Defense,Sp. Atk,,,,,,
-Scolipede,102,stat_alignment,3,Timid,17.5%,Speed,Attack,,,,,,
-Scolipede,102,stat_alignment,4,Jolly,15.5%,Speed,Sp. Atk,,,,,,
-Scolipede,102,stat_alignment,5,Bold,4.1%,Defense,Attack,,,,,,
-Scolipede,102,stat_points,1,,17.5%,,,17,31,0,0,0,18
-Scolipede,102,stat_points,2,,17.5%,,,32,0,31,0,1,2
-Scolipede,102,stat_points,3,,15.5%,,,32,0,8,0,0,26
-Scolipede,102,stat_points,4,,10.3%,,,32,32,0,0,0,2
-Scolipede,102,stat_points,5,,7.2%,,,2,32,0,0,0,32
-Scolipede,102,stat_points,6,,7.2%,,,28,32,1,0,0,5
-Scolipede,102,stat_points,7,,6.2%,,,30,0,32,0,0,4
-Scolipede,102,stat_points,8,,5.2%,,,0,32,0,0,2,32
-Scolipede,102,stat_points,9,,3.1%,,,18,32,0,0,9,7
-Scolipede,102,stat_points,10,,1.0%,,,2,0,32,0,0,32
+Scolipede,102,teammate,2,Gyarados,,,,,,,,,
+Scolipede,102,teammate,3,Zangoose,,,,,,,,,
+Scolipede,102,teammate,4,Latios,,,,,,,,,
+Scolipede,102,teammate,5,Garchomp,,,,,,,,,
+Scolipede,102,teammate,6,Blastoise,,,,,,,,,
+Scolipede,102,teammate,7,Heatran,,,,,,,,,
+Scolipede,102,teammate,8,Barbaracle,,,,,,,,,
+Scolipede,102,teammate,9,Ceruledge,,,,,,,,,
+Scolipede,102,teammate,10,Dondozo,,,,,,,,,
+Scolipede,102,stat_alignment,1,Adamant,44.6%,Attack,Sp. Atk,,,,,,
+Scolipede,102,stat_alignment,2,Jolly,27.0%,Speed,Sp. Atk,,,,,,
+Scolipede,102,stat_alignment,3,Impish,14.2%,Defense,Sp. Atk,,,,,,
+Scolipede,102,stat_alignment,4,Timid,11.5%,Speed,Attack,,,,,,
+Scolipede,102,stat_alignment,5,Bold,2.7%,Defense,Attack,,,,,,
+Scolipede,102,stat_points,1,,16.2%,,,2,32,0,0,0,32
+Scolipede,102,stat_points,2,,16.2%,,,17,31,0,0,0,18
+Scolipede,102,stat_points,3,,11.5%,,,32,0,31,0,1,2
+Scolipede,102,stat_points,4,,11.5%,,,32,15,17,0,0,2
+Scolipede,102,stat_points,5,,10.1%,,,32,0,8,0,0,26
+Scolipede,102,stat_points,6,,6.8%,,,32,32,0,0,0,2
+Scolipede,102,stat_points,7,,6.1%,,,18,32,0,0,9,7
+Scolipede,102,stat_points,8,,4.7%,,,28,32,1,0,0,5
+Scolipede,102,stat_points,9,,4.1%,,,30,0,32,0,0,4
+Scolipede,102,stat_points,10,,3.4%,,,0,32,0,0,2,32
 Scolipede,102,ability,1,Speed Boost,100.0%,,,,,,,,

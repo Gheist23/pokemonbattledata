@@ -1,23 +1,27 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sceptile,147,move,1,Dragon Pulse,100.0%,,,,,,,,
-Sceptile,147,move,2,Earth Power,100.0%,,,,,,,,
-Sceptile,147,move,3,Detect,85.7%,,,,,,,,
-Sceptile,147,move,4,Leaf Storm,57.1%,,,,,,,,
-Sceptile,147,move,5,Giga Drain,42.9%,,,,,,,,
-Sceptile,147,move,6,Protect,14.3%,,,,,,,,
-Sceptile,147,held_item,1,Sceptilite,100.0%,,,,,,,,
-Sceptile,147,teammate,1,Rotom-Wash,,,,,,,,,
-Sceptile,147,teammate,2,Tyranitar,,,,,,,,,
-Sceptile,147,teammate,3,Garchomp,,,,,,,,,
-Sceptile,147,teammate,4,Excadrill,,,,,,,,,
-Sceptile,147,teammate,5,Sylveon,,,,,,,,,
-Sceptile,147,teammate,6,Indeedee-F,,,,,,,,,
-Sceptile,147,teammate,7,Regieleki,,,,,,,,,
-Sceptile,147,teammate,8,Basculegion,,,,,,,,,
-Sceptile,147,teammate,9,Armarouge,,,,,,,,,
-Sceptile,147,teammate,10,Heatran,,,,,,,,,
-Sceptile,147,stat_alignment,1,Timid,100.0%,Speed,Attack,,,,,,
-Sceptile,147,stat_points,1,,42.9%,,,3,0,0,32,0,31
-Sceptile,147,stat_points,2,,28.6%,,,2,0,0,32,0,32
-Sceptile,147,stat_points,3,,28.6%,,,14,0,4,16,0,32
-Sceptile,147,ability,1,Overgrow,100.0%,,,,,,,,
+Sceptile,166,move,1,Dragon Pulse,100.0%,,,,,,,,
+Sceptile,166,move,2,Earth Power,100.0%,,,,,,,,
+Sceptile,166,move,3,Detect,70.0%,,,,,,,,
+Sceptile,166,move,4,Leaf Storm,60.0%,,,,,,,,
+Sceptile,166,move,5,Giga Drain,30.0%,,,,,,,,
+Sceptile,166,move,6,Shed Tail,20.0%,,,,,,,,
+Sceptile,166,move,7,Protect,10.0%,,,,,,,,
+Sceptile,166,move,8,Energy Ball,10.0%,,,,,,,,
+Sceptile,166,held_item,1,Sceptilite,100.0%,,,,,,,,
+Sceptile,166,teammate,1,Rotom-Wash,,,,,,,,,
+Sceptile,166,teammate,2,Tyranitar,,,,,,,,,
+Sceptile,166,teammate,3,Excadrill,,,,,,,,,
+Sceptile,166,teammate,4,Indeedee-F,,,,,,,,,
+Sceptile,166,teammate,5,Garchomp,,,,,,,,,
+Sceptile,166,teammate,6,Heatran,,,,,,,,,
+Sceptile,166,teammate,7,Sylveon,,,,,,,,,
+Sceptile,166,teammate,8,Regieleki,,,,,,,,,
+Sceptile,166,teammate,9,Basculegion,,,,,,,,,
+Sceptile,166,teammate,10,Sneasler,,,,,,,,,
+Sceptile,166,stat_alignment,1,Timid,100.0%,Speed,Attack,,,,,,
+Sceptile,166,stat_points,1,,30.0%,,,3,0,0,32,0,31
+Sceptile,166,stat_points,2,,20.0%,,,2,0,0,32,0,32
+Sceptile,166,stat_points,3,,20.0%,,,14,0,4,16,0,32
+Sceptile,166,stat_points,4,,20.0%,,,15,0,21,0,0,30
+Sceptile,166,stat_points,5,,10.0%,,,1,0,1,32,0,32
+Sceptile,166,ability,1,Overgrow,100.0%,,,,,,,,

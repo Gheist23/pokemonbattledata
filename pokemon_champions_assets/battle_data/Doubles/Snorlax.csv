@@ -1,35 +1,37 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Snorlax,113,move,1,Self-Destruct,77.8%,,,,,,,,
-Snorlax,113,move,2,Double-Edge,72.2%,,,,,,,,
-Snorlax,113,move,3,Seed Bomb,66.7%,,,,,,,,
-Snorlax,113,move,4,High Horsepower,66.7%,,,,,,,,
-Snorlax,113,move,5,Protect,33.3%,,,,,,,,
-Snorlax,113,move,6,Fissure,22.2%,,,,,,,,
-Snorlax,113,move,7,Yawn,16.7%,,,,,,,,
-Snorlax,113,move,8,Body Press,16.7%,,,,,,,,
-Snorlax,113,move,9,Crunch,11.1%,,,,,,,,
-Snorlax,113,move,10,Encore,5.6%,,,,,,,,
-Snorlax,113,held_item,1,Choice Band,77.8%,,,,,,,,
-Snorlax,113,held_item,2,Leftovers,22.2%,,,,,,,,
-Snorlax,113,teammate,1,Incineroar,,,,,,,,,
-Snorlax,113,teammate,2,Rillaboom,,,,,,,,,
-Snorlax,113,teammate,3,Farigiraf,,,,,,,,,
-Snorlax,113,teammate,4,Camerupt,,,,,,,,,
-Snorlax,113,teammate,5,Conkeldurr,,,,,,,,,
-Snorlax,113,teammate,6,Gengar,,,,,,,,,
-Snorlax,113,teammate,7,Dragonite,,,,,,,,,
-Snorlax,113,teammate,8,Gardevoir,,,,,,,,,
-Snorlax,113,teammate,9,Garchomp,,,,,,,,,
-Snorlax,113,teammate,10,Flamigo,,,,,,,,,
-Snorlax,113,stat_alignment,1,Brave,66.7%,Attack,Speed,,,,,,
-Snorlax,113,stat_alignment,2,Adamant,11.1%,Attack,Sp. Atk,,,,,,
-Snorlax,113,stat_alignment,3,Relaxed,11.1%,Defense,Speed,,,,,,
-Snorlax,113,stat_alignment,4,Bold,5.6%,Defense,Attack,,,,,,
-Snorlax,113,stat_alignment,5,Impish,5.6%,Defense,Sp. Atk,,,,,,
-Snorlax,113,stat_points,1,,66.7%,,,0,32,32,0,2,0
-Snorlax,113,stat_points,2,,11.1%,,,2,32,32,0,0,0
-Snorlax,113,stat_points,3,,5.6%,,,21,0,30,0,15,0
-Snorlax,113,stat_points,4,,5.6%,,,21,0,31,0,0,14
-Snorlax,113,stat_points,5,,5.6%,,,21,0,31,0,14,0
-Snorlax,113,stat_points,6,,5.6%,,,29,0,25,0,12,0
-Snorlax,113,ability,1,Thick Fat,100.0%,,,,,,,,
+Snorlax,96,move,1,Self-Destruct,75.5%,,,,,,,,
+Snorlax,96,move,2,Protect,69.8%,,,,,,,,
+Snorlax,96,move,3,Body Press,52.8%,,,,,,,,
+Snorlax,96,move,4,Crunch,47.2%,,,,,,,,
+Snorlax,96,move,5,Double-Edge,34.0%,,,,,,,,
+Snorlax,96,move,6,High Horsepower,30.2%,,,,,,,,
+Snorlax,96,move,7,Seed Bomb,28.3%,,,,,,,,
+Snorlax,96,move,8,Fissure,22.6%,,,,,,,,
+Snorlax,96,move,9,Yawn,17.0%,,,,,,,,
+Snorlax,96,move,10,Heavy Slam,11.3%,,,,,,,,
+Snorlax,96,held_item,1,Choice Band,75.5%,,,,,,,,
+Snorlax,96,held_item,2,Leftovers,22.6%,,,,,,,,
+Snorlax,96,held_item,3,Assault Vest,1.9%,,,,,,,,
+Snorlax,96,teammate,1,Gardevoir,,,,,,,,,
+Snorlax,96,teammate,2,Garchomp,,,,,,,,,
+Snorlax,96,teammate,3,Flamigo,,,,,,,,,
+Snorlax,96,teammate,4,Dondozo,,,,,,,,,
+Snorlax,96,teammate,5,Tatsugiri,,,,,,,,,
+Snorlax,96,teammate,6,Incineroar,,,,,,,,,
+Snorlax,96,teammate,7,Rillaboom,,,,,,,,,
+Snorlax,96,teammate,8,Farigiraf,,,,,,,,,
+Snorlax,96,teammate,9,Camerupt,,,,,,,,,
+Snorlax,96,teammate,10,Conkeldurr,,,,,,,,,
+Snorlax,96,stat_alignment,1,Adamant,47.2%,Attack,Sp. Atk,,,,,,
+Snorlax,96,stat_alignment,2,Brave,30.2%,Attack,Speed,,,,,,
+Snorlax,96,stat_alignment,3,Impish,11.3%,Defense,Sp. Atk,,,,,,
+Snorlax,96,stat_alignment,4,Bold,5.7%,Defense,Attack,,,,,,
+Snorlax,96,stat_alignment,5,Relaxed,5.7%,Defense,Speed,,,,,,
+Snorlax,96,stat_points,1,,47.2%,,,2,32,32,0,0,0
+Snorlax,96,stat_points,2,,28.3%,,,0,32,32,0,2,0
+Snorlax,96,stat_points,3,,11.3%,,,29,0,25,0,12,0
+Snorlax,96,stat_points,4,,5.7%,,,21,0,31,0,0,14
+Snorlax,96,stat_points,5,,3.8%,,,21,0,30,0,15,0
+Snorlax,96,stat_points,6,,1.9%,,,21,0,31,0,14,0
+Snorlax,96,stat_points,7,,1.9%,,,32,32,2,0,0,0
+Snorlax,96,ability,1,Thick Fat,100.0%,,,,,,,,

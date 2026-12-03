@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Golisopod,33,move,1,Leech Life,83.9%,,,,,,,,
-Golisopod,33,move,2,Iron Head,63.4%,,,,,,,,
-Golisopod,33,move,3,Sucker Punch,61.4%,,,,,,,,
-Golisopod,33,move,4,Drill Run,47.0%,,,,,,,,
-Golisopod,33,move,5,Protect,45.2%,,,,,,,,
-Golisopod,33,move,6,Swords Dance,28.0%,,,,,,,,
-Golisopod,33,move,7,First Impression,20.7%,,,,,,,,
-Golisopod,33,move,8,Liquidation,15.9%,,,,,,,,
-Golisopod,33,move,9,U-turn,13.5%,,,,,,,,
-Golisopod,33,move,10,Wide Guard,11.8%,,,,,,,,
-Golisopod,33,held_item,1,Golisopite,98.8%,,,,,,,,
-Golisopod,33,held_item,2,Sitrus Berry,1.2%,,,,,,,,
-Golisopod,33,teammate,1,Archaludon,,,,,,,,,
-Golisopod,33,teammate,2,Pelipper,,,,,,,,,
-Golisopod,33,teammate,3,Farigiraf,,,,,,,,,
-Golisopod,33,teammate,4,Rillaboom,,,,,,,,,
-Golisopod,33,teammate,5,Regidrago,,,,,,,,,
-Golisopod,33,teammate,6,Tatsugiri,,,,,,,,,
-Golisopod,33,teammate,7,Dondozo,,,,,,,,,
-Golisopod,33,teammate,8,Heatran,,,,,,,,,
-Golisopod,33,teammate,9,Raichu,,,,,,,,,
-Golisopod,33,teammate,10,Sneasler,,,,,,,,,
-Golisopod,33,stat_alignment,1,Adamant,71.5%,Attack,Sp. Atk,,,,,,
-Golisopod,33,stat_alignment,2,Brave,26.2%,Attack,Speed,,,,,,
-Golisopod,33,stat_alignment,3,Bold,2.0%,Defense,Attack,,,,,,
-Golisopod,33,stat_alignment,4,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
-Golisopod,33,stat_points,1,,36.6%,,,32,32,0,0,2,0
-Golisopod,33,stat_points,2,,16.4%,,,32,32,0,0,1,1
-Golisopod,33,stat_points,3,,6.6%,,,32,32,0,0,0,2
-Golisopod,33,stat_points,4,,5.2%,,,31,32,0,0,0,3
-Golisopod,33,stat_points,5,,4.3%,,,32,32,2,0,0,0
-Golisopod,33,stat_points,6,,4.0%,,,26,15,0,0,0,25
-Golisopod,33,stat_points,7,,3.5%,,,32,2,0,0,32,0
-Golisopod,33,stat_points,8,,3.2%,,,32,20,0,0,14,0
-Golisopod,33,stat_points,9,,2.3%,,,32,32,1,0,1,0
-Golisopod,33,stat_points,10,,2.0%,,,27,32,0,0,7,0
-Golisopod,33,ability,1,Emergency Exit,100.0%,,,,,,,,
+Golisopod,35,move,1,Leech Life,88.5%,,,,,,,,
+Golisopod,35,move,2,Iron Head,65.5%,,,,,,,,
+Golisopod,35,move,3,Sucker Punch,53.7%,,,,,,,,
+Golisopod,35,move,4,Protect,49.2%,,,,,,,,
+Golisopod,35,move,5,Drill Run,37.4%,,,,,,,,
+Golisopod,35,move,6,Swords Dance,26.0%,,,,,,,,
+Golisopod,35,move,7,First Impression,24.1%,,,,,,,,
+Golisopod,35,move,8,Liquidation,17.1%,,,,,,,,
+Golisopod,35,move,9,Wide Guard,12.6%,,,,,,,,
+Golisopod,35,move,10,Aqua Jet,10.0%,,,,,,,,
+Golisopod,35,held_item,1,Golisopite,93.7%,,,,,,,,
+Golisopod,35,held_item,2,Sitrus Berry,5.9%,,,,,,,,
+Golisopod,35,held_item,3,Assault Vest,0.3%,,,,,,,,
+Golisopod,35,teammate,1,Archaludon,,,,,,,,,
+Golisopod,35,teammate,2,Pelipper,,,,,,,,,
+Golisopod,35,teammate,3,Farigiraf,,,,,,,,,
+Golisopod,35,teammate,4,Raichu,,,,,,,,,
+Golisopod,35,teammate,5,Regieleki,,,,,,,,,
+Golisopod,35,teammate,6,Heatran,,,,,,,,,
+Golisopod,35,teammate,7,Rillaboom,,,,,,,,,
+Golisopod,35,teammate,8,Regidrago,,,,,,,,,
+Golisopod,35,teammate,9,Sneasler,,,,,,,,,
+Golisopod,35,teammate,10,Dondozo,,,,,,,,,
+Golisopod,35,stat_alignment,1,Adamant,61.6%,Attack,Sp. Atk,,,,,,
+Golisopod,35,stat_alignment,2,Brave,33.6%,Attack,Speed,,,,,,
+Golisopod,35,stat_alignment,3,Careful,3.4%,Sp. Def,Sp. Atk,,,,,,
+Golisopod,35,stat_alignment,4,Bold,1.2%,Defense,Attack,,,,,,
+Golisopod,35,stat_alignment,5,Sassy,0.2%,Sp. Def,Speed,,,,,,
+Golisopod,35,stat_points,1,,41.9%,,,32,32,0,0,2,0
+Golisopod,35,stat_points,2,,9.8%,,,32,32,0,0,1,1
+Golisopod,35,stat_points,3,,4.6%,,,32,32,2,0,0,0
+Golisopod,35,stat_points,4,,3.9%,,,31,32,0,0,0,3
+Golisopod,35,stat_points,5,,3.9%,,,32,32,0,0,0,2
+Golisopod,35,stat_points,6,,3.2%,,,32,32,1,0,1,0
+Golisopod,35,stat_points,7,,2.4%,,,26,15,0,0,0,25
+Golisopod,35,stat_points,8,,2.4%,,,30,32,2,0,2,0
+Golisopod,35,stat_points,9,,2.2%,,,32,0,17,0,17,0
+Golisopod,35,stat_points,10,,2.2%,,,32,2,0,0,32,0
+Golisopod,35,ability,1,Emergency Exit,100.0%,,,,,,,,

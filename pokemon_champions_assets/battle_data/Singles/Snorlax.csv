@@ -1,45 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Snorlax,63,move,1,Earthquake,75.3%,,,,,,,,
-Snorlax,63,move,2,Yawn,42.4%,,,,,,,,
-Snorlax,63,move,3,Ice Punch,42.4%,,,,,,,,
-Snorlax,63,move,4,Protect,31.6%,,,,,,,,
-Snorlax,63,move,5,Double-Edge,29.9%,,,,,,,,
-Snorlax,63,move,6,Fissure,29.5%,,,,,,,,
-Snorlax,63,move,7,Smack Down,18.1%,,,,,,,,
-Snorlax,63,move,8,Ice Beam,17.7%,,,,,,,,
-Snorlax,63,move,9,Heat Crash,16.3%,,,,,,,,
-Snorlax,63,move,10,Self-Destruct,15.3%,,,,,,,,
-Snorlax,63,held_item,1,Leftovers,47.6%,,,,,,,,
-Snorlax,63,held_item,2,Assault Vest,16.0%,,,,,,,,
-Snorlax,63,held_item,3,Sitrus Berry,15.6%,,,,,,,,
-Snorlax,63,held_item,4,Chople Berry,9.7%,,,,,,,,
-Snorlax,63,held_item,5,Chesto Berry,9.0%,,,,,,,,
-Snorlax,63,held_item,6,Choice Band,2.1%,,,,,,,,
-Snorlax,63,teammate,1,Garchomp,,,,,,,,,
-Snorlax,63,teammate,2,Lucario,,,,,,,,,
-Snorlax,63,teammate,3,Primarina,,,,,,,,,
-Snorlax,63,teammate,4,Golisopod,,,,,,,,,
-Snorlax,63,teammate,5,Latios,,,,,,,,,
-Snorlax,63,teammate,6,Gliscor,,,,,,,,,
-Snorlax,63,teammate,7,Salamence,,,,,,,,,
-Snorlax,63,teammate,8,Dondozo,,,,,,,,,
-Snorlax,63,teammate,9,Ninetales-Alola,,,,,,,,,
-Snorlax,63,teammate,10,Metagross,,,,,,,,,
-Snorlax,63,stat_alignment,1,Adamant,49.0%,Attack,Sp. Atk,,,,,,
-Snorlax,63,stat_alignment,2,Impish,20.1%,Defense,Sp. Atk,,,,,,
-Snorlax,63,stat_alignment,3,Careful,15.6%,Sp. Def,Sp. Atk,,,,,,
-Snorlax,63,stat_alignment,4,Relaxed,13.5%,Defense,Speed,,,,,,
-Snorlax,63,stat_alignment,5,Sassy,1.4%,Sp. Def,Speed,,,,,,
-Snorlax,63,stat_alignment,6,Brave,0.3%,Attack,Speed,,,,,,
-Snorlax,63,stat_points,1,,16.7%,,,28,0,32,0,6,0
-Snorlax,63,stat_points,2,,10.8%,,,2,32,32,0,0,0
-Snorlax,63,stat_points,3,,8.3%,,,32,32,0,0,2,0
-Snorlax,63,stat_points,4,,6.9%,,,20,32,13,0,0,1
-Snorlax,63,stat_points,5,,5.9%,,,6,32,28,0,0,0
-Snorlax,63,stat_points,6,,5.9%,,,32,0,28,0,6,0
-Snorlax,63,stat_points,7,,5.2%,,,32,0,2,0,32,0
-Snorlax,63,stat_points,8,,5.2%,,,32,2,0,0,32,0
-Snorlax,63,stat_points,9,,4.5%,,,0,32,32,0,2,0
-Snorlax,63,stat_points,10,,4.5%,,,4,30,32,0,0,0
-Snorlax,63,ability,1,Thick Fat,75.7%,,,,,,,,
-Snorlax,63,ability,2,Immunity,24.3%,,,,,,,,
+Snorlax,65,move,1,Earthquake,75.4%,,,,,,,,
+Snorlax,65,move,2,Yawn,48.6%,,,,,,,,
+Snorlax,65,move,3,Ice Punch,40.6%,,,,,,,,
+Snorlax,65,move,4,Protect,36.6%,,,,,,,,
+Snorlax,65,move,5,Fissure,33.1%,,,,,,,,
+Snorlax,65,move,6,Double-Edge,23.6%,,,,,,,,
+Snorlax,65,move,7,Smack Down,19.8%,,,,,,,,
+Snorlax,65,move,8,Rest,16.0%,,,,,,,,
+Snorlax,65,move,9,Ice Beam,15.5%,,,,,,,,
+Snorlax,65,move,10,Heat Crash,13.5%,,,,,,,,
+Snorlax,65,held_item,1,Leftovers,51.4%,,,,,,,,
+Snorlax,65,held_item,2,Assault Vest,15.0%,,,,,,,,
+Snorlax,65,held_item,3,Sitrus Berry,14.0%,,,,,,,,
+Snorlax,65,held_item,4,Chesto Berry,9.0%,,,,,,,,
+Snorlax,65,held_item,5,Chople Berry,8.0%,,,,,,,,
+Snorlax,65,held_item,6,Choice Band,1.5%,,,,,,,,
+Snorlax,65,held_item,7,Lum Berry,1.0%,,,,,,,,
+Snorlax,65,teammate,1,Garchomp,,,,,,,,,
+Snorlax,65,teammate,2,Golisopod,,,,,,,,,
+Snorlax,65,teammate,3,Latios,,,,,,,,,
+Snorlax,65,teammate,4,Gliscor,,,,,,,,,
+Snorlax,65,teammate,5,Primarina,,,,,,,,,
+Snorlax,65,teammate,6,Lucario,,,,,,,,,
+Snorlax,65,teammate,7,Dondozo,,,,,,,,,
+Snorlax,65,teammate,8,Salamence,,,,,,,,,
+Snorlax,65,teammate,9,Corviknight,,,,,,,,,
+Snorlax,65,teammate,10,Dragonite,,,,,,,,,
+Snorlax,65,stat_alignment,1,Adamant,43.9%,Attack,Sp. Atk,,,,,,
+Snorlax,65,stat_alignment,2,Careful,23.3%,Sp. Def,Sp. Atk,,,,,,
+Snorlax,65,stat_alignment,3,Impish,18.5%,Defense,Sp. Atk,,,,,,
+Snorlax,65,stat_alignment,4,Relaxed,11.3%,Defense,Speed,,,,,,
+Snorlax,65,stat_alignment,5,Sassy,2.5%,Sp. Def,Speed,,,,,,
+Snorlax,65,stat_alignment,6,Brave,0.3%,Attack,Speed,,,,,,
+Snorlax,65,stat_alignment,7,Bold,0.3%,Defense,Attack,,,,,,
+Snorlax,65,stat_points,1,,13.5%,,,28,0,32,0,6,0
+Snorlax,65,stat_points,2,,9.3%,,,2,32,32,0,0,0
+Snorlax,65,stat_points,3,,8.8%,,,32,0,2,0,32,0
+Snorlax,65,stat_points,4,,6.3%,,,20,32,13,0,0,1
+Snorlax,65,stat_points,5,,6.0%,,,32,32,0,0,2,0
+Snorlax,65,stat_points,6,,5.8%,,,22,0,32,0,12,0
+Snorlax,65,stat_points,7,,5.0%,,,32,2,0,0,32,0
+Snorlax,65,stat_points,8,,4.3%,,,0,32,32,0,2,0
+Snorlax,65,stat_points,9,,4.3%,,,6,32,28,0,0,0
+Snorlax,65,stat_points,10,,4.3%,,,22,32,0,0,12,0
+Snorlax,65,ability,1,Thick Fat,79.7%,,,,,,,,
+Snorlax,65,ability,2,Immunity,20.3%,,,,,,,,

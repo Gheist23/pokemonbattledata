@@ -1,34 +1,37 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kleavor,118,move,1,Stone Axe,100.0%,,,,,,,,
-Kleavor,118,move,2,Close Combat,87.9%,,,,,,,,
-Kleavor,118,move,3,X-Scissor,48.3%,,,,,,,,
-Kleavor,118,move,4,Aerial Ace,43.1%,,,,,,,,
-Kleavor,118,move,5,Quick Attack,36.2%,,,,,,,,
-Kleavor,118,move,6,Night Slash,32.8%,,,,,,,,
-Kleavor,118,move,7,U-turn,25.9%,,,,,,,,
-Kleavor,118,move,8,Brick Break,10.3%,,,,,,,,
-Kleavor,118,move,9,Bug Bite,8.6%,,,,,,,,
-Kleavor,118,move,10,Feint,5.2%,,,,,,,,
-Kleavor,118,held_item,1,Focus Sash,51.7%,,,,,,,,
-Kleavor,118,held_item,2,Choice Scarf,34.5%,,,,,,,,
-Kleavor,118,held_item,3,Red Card,8.6%,,,,,,,,
-Kleavor,118,held_item,4,Choice Band,5.2%,,,,,,,,
-Kleavor,118,teammate,1,Basculegion,,,,,,,,,
-Kleavor,118,teammate,2,Primarina,,,,,,,,,
-Kleavor,118,teammate,3,Scovillain,,,,,,,,,
-Kleavor,118,teammate,4,Heatran,,,,,,,,,
-Kleavor,118,teammate,5,Sylveon,,,,,,,,,
-Kleavor,118,teammate,6,Golisopod,,,,,,,,,
-Kleavor,118,teammate,7,Ninetales-Alola,,,,,,,,,
-Kleavor,118,teammate,8,Regice,,,,,,,,,
-Kleavor,118,teammate,9,Goodra-Hisui,,,,,,,,,
-Kleavor,118,teammate,10,Cinderace,,,,,,,,,
-Kleavor,118,stat_alignment,1,Adamant,53.4%,Attack,Sp. Atk,,,,,,
-Kleavor,118,stat_alignment,2,Jolly,37.9%,Speed,Sp. Atk,,,,,,
-Kleavor,118,stat_alignment,3,Careful,8.6%,Sp. Def,Sp. Atk,,,,,,
-Kleavor,118,stat_points,1,,55.2%,,,0,32,2,0,0,32
-Kleavor,118,stat_points,2,,29.3%,,,2,32,0,0,0,32
-Kleavor,118,stat_points,3,,8.6%,,,32,0,2,0,32,0
-Kleavor,118,stat_points,4,,5.2%,,,32,32,2,0,0,0
-Kleavor,118,stat_points,5,,1.7%,,,32,32,0,0,0,2
-Kleavor,118,ability,1,Sharpness,100.0%,,,,,,,,
+Kleavor,123,move,1,Stone Axe,100.0%,,,,,,,,
+Kleavor,123,move,2,Close Combat,86.5%,,,,,,,,
+Kleavor,123,move,3,X-Scissor,52.7%,,,,,,,,
+Kleavor,123,move,4,Night Slash,37.8%,,,,,,,,
+Kleavor,123,move,5,Aerial Ace,33.8%,,,,,,,,
+Kleavor,123,move,6,Quick Attack,33.8%,,,,,,,,
+Kleavor,123,move,7,U-turn,27.0%,,,,,,,,
+Kleavor,123,move,8,Feint,12.2%,,,,,,,,
+Kleavor,123,move,9,Brick Break,8.1%,,,,,,,,
+Kleavor,123,move,10,Bug Bite,6.8%,,,,,,,,
+Kleavor,123,held_item,1,Focus Sash,55.4%,,,,,,,,
+Kleavor,123,held_item,2,Choice Scarf,27.0%,,,,,,,,
+Kleavor,123,held_item,3,Choice Band,10.8%,,,,,,,,
+Kleavor,123,held_item,4,Red Card,6.8%,,,,,,,,
+Kleavor,123,teammate,1,Basculegion,,,,,,,,,
+Kleavor,123,teammate,2,Primarina,,,,,,,,,
+Kleavor,123,teammate,3,Scovillain,,,,,,,,,
+Kleavor,123,teammate,4,Heatran,,,,,,,,,
+Kleavor,123,teammate,5,Golisopod,,,,,,,,,
+Kleavor,123,teammate,6,Sylveon,,,,,,,,,
+Kleavor,123,teammate,7,Ninetales-Alola,,,,,,,,,
+Kleavor,123,teammate,8,Latios,,,,,,,,,
+Kleavor,123,teammate,9,Garchomp,,,,,,,,,
+Kleavor,123,teammate,10,Whimsicott,,,,,,,,,
+Kleavor,123,stat_alignment,1,Adamant,58.1%,Attack,Sp. Atk,,,,,,
+Kleavor,123,stat_alignment,2,Jolly,35.1%,Speed,Sp. Atk,,,,,,
+Kleavor,123,stat_alignment,3,Careful,6.8%,Sp. Def,Sp. Atk,,,,,,
+Kleavor,123,stat_points,1,,45.9%,,,0,32,2,0,0,32
+Kleavor,123,stat_points,2,,33.8%,,,2,32,0,0,0,32
+Kleavor,123,stat_points,3,,6.8%,,,32,0,2,0,32,0
+Kleavor,123,stat_points,4,,4.1%,,,26,32,0,0,0,8
+Kleavor,123,stat_points,5,,4.1%,,,32,32,2,0,0,0
+Kleavor,123,stat_points,6,,2.7%,,,0,32,0,0,2,32
+Kleavor,123,stat_points,7,,1.4%,,,0,32,1,0,1,32
+Kleavor,123,stat_points,8,,1.4%,,,32,32,0,0,0,2
+Kleavor,123,ability,1,Sharpness,100.0%,,,,,,,,

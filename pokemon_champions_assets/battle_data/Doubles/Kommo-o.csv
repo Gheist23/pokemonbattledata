@@ -1,41 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kommo-o,86,move,1,Aura Sphere,92.1%,,,,,,,,
-Kommo-o,86,move,2,Clanging Scales,92.1%,,,,,,,,
-Kommo-o,86,move,3,Protect,71.1%,,,,,,,,
-Kommo-o,86,move,4,Vacuum Wave,57.9%,,,,,,,,
-Kommo-o,86,move,5,Flamethrower,34.2%,,,,,,,,
-Kommo-o,86,move,6,Clangorous Soul,26.3%,,,,,,,,
-Kommo-o,86,move,7,Iron Defense,7.9%,,,,,,,,
-Kommo-o,86,move,8,Draco Meteor,7.9%,,,,,,,,
-Kommo-o,86,move,9,Body Press,7.9%,,,,,,,,
-Kommo-o,86,move,10,Flash Cannon,2.6%,,,,,,,,
-Kommo-o,86,held_item,1,Life Orb,63.2%,,,,,,,,
-Kommo-o,86,held_item,2,Leftovers,31.6%,,,,,,,,
-Kommo-o,86,held_item,3,Focus Sash,2.6%,,,,,,,,
-Kommo-o,86,held_item,4,Choice Specs,2.6%,,,,,,,,
-Kommo-o,86,teammate,1,Raichu,,,,,,,,,
-Kommo-o,86,teammate,2,Rillaboom,,,,,,,,,
-Kommo-o,86,teammate,3,Incineroar,,,,,,,,,
-Kommo-o,86,teammate,4,Gengar,,,,,,,,,
-Kommo-o,86,teammate,5,Farigiraf,,,,,,,,,
-Kommo-o,86,teammate,6,Kingambit,,,,,,,,,
-Kommo-o,86,teammate,7,Mawile,,,,,,,,,
-Kommo-o,86,teammate,8,Malamar,,,,,,,,,
-Kommo-o,86,teammate,9,Maushold-Four,,,,,,,,,
-Kommo-o,86,teammate,10,Primarina,,,,,,,,,
-Kommo-o,86,stat_alignment,1,Modest,52.6%,Sp. Atk,Attack,,,,,,
-Kommo-o,86,stat_alignment,2,Quiet,26.3%,Sp. Atk,Speed,,,,,,
-Kommo-o,86,stat_alignment,3,Timid,13.2%,Speed,Attack,,,,,,
-Kommo-o,86,stat_alignment,4,Bold,7.9%,Defense,Attack,,,,,,
-Kommo-o,86,stat_points,1,,26.3%,,,1,0,0,32,1,32
-Kommo-o,86,stat_points,2,,26.3%,,,32,0,0,32,2,0
-Kommo-o,86,stat_points,3,,13.2%,,,26,0,0,15,0,25
-Kommo-o,86,stat_points,4,,7.9%,,,26,0,32,1,7,0
-Kommo-o,86,stat_points,5,,2.6%,,,1,0,1,32,0,32
-Kommo-o,86,stat_points,6,,2.6%,,,2,0,12,20,0,32
-Kommo-o,86,stat_points,7,,2.6%,,,6,0,1,31,1,27
-Kommo-o,86,stat_points,8,,2.6%,,,9,0,5,20,3,29
-Kommo-o,86,stat_points,9,,2.6%,,,9,0,6,20,0,31
-Kommo-o,86,stat_points,10,,2.6%,,,11,0,0,20,3,32
-Kommo-o,86,ability,1,Soundproof,84.2%,,,,,,,,
-Kommo-o,86,ability,2,Bulletproof,15.8%,,,,,,,,
+Kommo-o,78,move,1,Aura Sphere,97.1%,,,,,,,,
+Kommo-o,78,move,2,Clanging Scales,97.1%,,,,,,,,
+Kommo-o,78,move,3,Protect,89.3%,,,,,,,,
+Kommo-o,78,move,4,Clangorous Soul,44.7%,,,,,,,,
+Kommo-o,78,move,5,Vacuum Wave,35.9%,,,,,,,,
+Kommo-o,78,move,6,Flamethrower,26.2%,,,,,,,,
+Kommo-o,78,move,7,Iron Defense,2.9%,,,,,,,,
+Kommo-o,78,move,8,Draco Meteor,2.9%,,,,,,,,
+Kommo-o,78,move,9,Body Press,2.9%,,,,,,,,
+Kommo-o,78,move,10,Flash Cannon,1.0%,,,,,,,,
+Kommo-o,78,held_item,1,Life Orb,56.3%,,,,,,,,
+Kommo-o,78,held_item,2,Leftovers,41.7%,,,,,,,,
+Kommo-o,78,held_item,3,Focus Sash,1.0%,,,,,,,,
+Kommo-o,78,held_item,4,Choice Specs,1.0%,,,,,,,,
+Kommo-o,78,teammate,1,Rillaboom,,,,,,,,,
+Kommo-o,78,teammate,2,Heatran,,,,,,,,,
+Kommo-o,78,teammate,3,Raichu,,,,,,,,,
+Kommo-o,78,teammate,4,Incineroar,,,,,,,,,
+Kommo-o,78,teammate,5,Froslass,,,,,,,,,
+Kommo-o,78,teammate,6,Gengar,,,,,,,,,
+Kommo-o,78,teammate,7,Kingambit,,,,,,,,,
+Kommo-o,78,teammate,8,Sinistcha,,,,,,,,,
+Kommo-o,78,teammate,9,Regice,,,,,,,,,
+Kommo-o,78,teammate,10,Charizard,,,,,,,,,
+Kommo-o,78,stat_alignment,1,Modest,73.8%,Sp. Atk,Attack,,,,,,
+Kommo-o,78,stat_alignment,2,Timid,10.7%,Speed,Attack,,,,,,
+Kommo-o,78,stat_alignment,3,Quiet,10.7%,Sp. Atk,Speed,,,,,,
+Kommo-o,78,stat_alignment,4,Bold,4.9%,Defense,Attack,,,,,,
+Kommo-o,78,stat_points,1,,31.1%,,,1,0,0,32,1,32
+Kommo-o,78,stat_points,2,,19.4%,,,27,0,1,24,3,11
+Kommo-o,78,stat_points,3,,9.7%,,,32,0,0,32,2,0
+Kommo-o,78,stat_points,4,,6.8%,,,9,0,6,20,0,31
+Kommo-o,78,stat_points,5,,6.8%,,,26,0,0,15,0,25
+Kommo-o,78,stat_points,6,,5.8%,,,11,0,0,20,3,32
+Kommo-o,78,stat_points,7,,2.9%,,,2,0,0,32,0,32
+Kommo-o,78,stat_points,8,,2.9%,,,26,0,32,1,7,0
+Kommo-o,78,stat_points,9,,1.9%,,,14,0,0,20,0,32
+Kommo-o,78,stat_points,10,,1.9%,,,26,0,5,30,5,0
+Kommo-o,78,ability,1,Soundproof,82.5%,,,,,,,,
+Kommo-o,78,ability,2,Bulletproof,15.5%,,,,,,,,
+Kommo-o,78,ability,3,Overcoat,1.9%,,,,,,,,

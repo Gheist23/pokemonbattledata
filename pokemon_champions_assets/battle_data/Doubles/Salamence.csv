@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Salamence,19,move,1,Protect,99.5%,,,,,,,,
-Salamence,19,move,2,Hyper Voice,96.1%,,,,,,,,
-Salamence,19,move,3,Tailwind,79.9%,,,,,,,,
-Salamence,19,move,4,Draco Meteor,79.2%,,,,,,,,
-Salamence,19,move,5,Double-Edge,14.0%,,,,,,,,
-Salamence,19,move,6,Flamethrower,12.2%,,,,,,,,
-Salamence,19,move,7,Fire Blast,6.9%,,,,,,,,
-Salamence,19,move,8,Dragon Pulse,4.4%,,,,,,,,
-Salamence,19,move,9,Dragon Dance,2.1%,,,,,,,,
-Salamence,19,move,10,Earthquake,2.1%,,,,,,,,
-Salamence,19,held_item,1,Salamencite,99.4%,,,,,,,,
-Salamence,19,held_item,2,Choice Scarf,0.2%,,,,,,,,
-Salamence,19,held_item,3,Choice Specs,0.2%,,,,,,,,
-Salamence,19,held_item,4,Rocky Helmet,0.1%,,,,,,,,
-Salamence,19,teammate,1,Rillaboom,,,,,,,,,
-Salamence,19,teammate,2,Heatran,,,,,,,,,
-Salamence,19,teammate,3,Sneasler,,,,,,,,,
-Salamence,19,teammate,4,Basculegion,,,,,,,,,
-Salamence,19,teammate,5,Raichu,,,,,,,,,
-Salamence,19,teammate,6,Primarina,,,,,,,,,
-Salamence,19,teammate,7,Froslass,,,,,,,,,
-Salamence,19,teammate,8,Regieleki,,,,,,,,,
-Salamence,19,teammate,9,Whimsicott,,,,,,,,,
-Salamence,19,teammate,10,Kingambit,,,,,,,,,
-Salamence,19,stat_alignment,1,Timid,68.6%,Speed,Attack,,,,,,
-Salamence,19,stat_alignment,2,Modest,16.0%,Sp. Atk,Attack,,,,,,
-Salamence,19,stat_alignment,3,Hasty,7.1%,Speed,Defense,,,,,,
-Salamence,19,stat_alignment,4,Naive,4.5%,Speed,Sp. Def,,,,,,
-Salamence,19,stat_alignment,5,Adamant,2.5%,Attack,Sp. Atk,,,,,,
-Salamence,19,stat_alignment,6,Jolly,1.2%,Speed,Sp. Atk,,,,,,
-Salamence,19,stat_alignment,7,Naughty,0.1%,Attack,Sp. Def,,,,,,
-Salamence,19,stat_points,1,,28.7%,,,2,0,0,32,0,32
-Salamence,19,stat_points,2,,9.9%,,,13,0,0,15,6,32
-Salamence,19,stat_points,3,,7.4%,,,1,0,0,32,1,32
-Salamence,19,stat_points,4,,3.7%,,,0,20,0,14,0,32
-Salamence,19,stat_points,5,,3.7%,,,7,0,0,17,10,32
-Salamence,19,stat_points,6,,3.0%,,,4,0,0,30,0,32
-Salamence,19,stat_points,7,,2.6%,,,32,0,0,32,0,2
-Salamence,19,stat_points,8,,2.5%,,,1,0,0,30,5,30
-Salamence,19,stat_points,9,,2.2%,,,13,0,0,0,30,23
-Salamence,19,stat_points,10,,2.0%,,,5,0,1,26,2,32
-Salamence,19,ability,1,Intimidate,99.9%,,,,,,,,
-Salamence,19,ability,2,Moxie,0.1%,,,,,,,,
+Salamence,17,move,1,Protect,99.3%,,,,,,,,
+Salamence,17,move,2,Hyper Voice,96.6%,,,,,,,,
+Salamence,17,move,3,Tailwind,81.8%,,,,,,,,
+Salamence,17,move,4,Draco Meteor,80.6%,,,,,,,,
+Salamence,17,move,5,Flamethrower,11.6%,,,,,,,,
+Salamence,17,move,6,Double-Edge,10.4%,,,,,,,,
+Salamence,17,move,7,Dragon Pulse,6.4%,,,,,,,,
+Salamence,17,move,8,Fire Blast,5.2%,,,,,,,,
+Salamence,17,move,9,Earthquake,1.9%,,,,,,,,
+Salamence,17,move,10,Dragon Dance,1.4%,,,,,,,,
+Salamence,17,held_item,1,Salamencite,99.5%,,,,,,,,
+Salamence,17,held_item,2,Choice Scarf,0.3%,,,,,,,,
+Salamence,17,held_item,3,Choice Specs,0.1%,,,,,,,,
+Salamence,17,held_item,4,Rocky Helmet,0.1%,,,,,,,,
+Salamence,17,teammate,1,Rillaboom,,,,,,,,,
+Salamence,17,teammate,2,Heatran,,,,,,,,,
+Salamence,17,teammate,3,Sneasler,,,,,,,,,
+Salamence,17,teammate,4,Basculegion,,,,,,,,,
+Salamence,17,teammate,5,Froslass,,,,,,,,,
+Salamence,17,teammate,6,Primarina,,,,,,,,,
+Salamence,17,teammate,7,Regieleki,,,,,,,,,
+Salamence,17,teammate,8,Raichu,,,,,,,,,
+Salamence,17,teammate,9,Whimsicott,,,,,,,,,
+Salamence,17,teammate,10,Floette-Eternal,,,,,,,,,
+Salamence,17,stat_alignment,1,Timid,70.4%,Speed,Attack,,,,,,
+Salamence,17,stat_alignment,2,Modest,17.8%,Sp. Atk,Attack,,,,,,
+Salamence,17,stat_alignment,3,Hasty,4.8%,Speed,Defense,,,,,,
+Salamence,17,stat_alignment,4,Naive,3.2%,Speed,Sp. Def,,,,,,
+Salamence,17,stat_alignment,5,Adamant,1.6%,Attack,Sp. Atk,,,,,,
+Salamence,17,stat_alignment,6,Jolly,1.4%,Speed,Sp. Atk,,,,,,
+Salamence,17,stat_alignment,7,Mild,0.5%,Sp. Atk,Defense,,,,,,
+Salamence,17,stat_alignment,8,Lonely,0.2%,Attack,Defense,,,,,,
+Salamence,17,stat_alignment,9,Naughty,0.1%,Attack,Sp. Def,,,,,,
+Salamence,17,stat_points,1,,28.8%,,,2,0,0,32,0,32
+Salamence,17,stat_points,2,,8.0%,,,1,0,0,32,1,32
+Salamence,17,stat_points,3,,7.1%,,,13,0,0,15,6,32
+Salamence,17,stat_points,4,,3.9%,,,0,0,0,32,2,32
+Salamence,17,stat_points,5,,2.6%,,,19,0,0,20,3,24
+Salamence,17,stat_points,6,,2.4%,,,4,0,0,30,0,32
+Salamence,17,stat_points,7,,2.4%,,,1,0,1,32,0,32
+Salamence,17,stat_points,8,,2.3%,,,7,0,0,17,10,32
+Salamence,17,stat_points,9,,2.2%,,,0,20,0,14,0,32
+Salamence,17,stat_points,10,,1.7%,,,7,0,10,17,0,32
+Salamence,17,ability,1,Intimidate,99.8%,,,,,,,,
+Salamence,17,ability,2,Moxie,0.2%,,,,,,,,

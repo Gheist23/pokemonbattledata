@@ -1,43 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tyranitar,34,move,1,Knock Off,100.0%,,,,,,,,
-Tyranitar,34,move,2,Rock Slide,99.7%,,,,,,,,
-Tyranitar,34,move,3,Protect,86.6%,,,,,,,,
-Tyranitar,34,move,4,Low Kick,46.6%,,,,,,,,
-Tyranitar,34,move,5,Dragon Dance,27.2%,,,,,,,,
-Tyranitar,34,move,6,Ice Punch,17.4%,,,,,,,,
-Tyranitar,34,move,7,Superpower,12.4%,,,,,,,,
-Tyranitar,34,move,8,High Horsepower,6.7%,,,,,,,,
-Tyranitar,34,move,9,Thunder Punch,1.7%,,,,,,,,
-Tyranitar,34,move,10,Fire Punch,1.0%,,,,,,,,
-Tyranitar,34,held_item,1,Tyranitarite,72.8%,,,,,,,,
-Tyranitar,34,held_item,2,Weakness Policy,7.4%,,,,,,,,
-Tyranitar,34,held_item,3,Choice Scarf,6.4%,,,,,,,,
-Tyranitar,34,held_item,4,Assault Vest,5.4%,,,,,,,,
-Tyranitar,34,held_item,5,Smooth Rock,3.7%,,,,,,,,
-Tyranitar,34,held_item,6,Focus Sash,2.7%,,,,,,,,
-Tyranitar,34,held_item,7,Choice Band,1.7%,,,,,,,,
-Tyranitar,34,teammate,1,Excadrill,,,,,,,,,
-Tyranitar,34,teammate,2,Milotic,,,,,,,,,
-Tyranitar,34,teammate,3,Staraptor,,,,,,,,,
-Tyranitar,34,teammate,4,Sinistcha,,,,,,,,,
-Tyranitar,34,teammate,5,Gholdengo,,,,,,,,,
-Tyranitar,34,teammate,6,Rillaboom,,,,,,,,,
-Tyranitar,34,teammate,7,Sneasler,,,,,,,,,
-Tyranitar,34,teammate,8,Heatran,,,,,,,,,
-Tyranitar,34,teammate,9,Salamence,,,,,,,,,
-Tyranitar,34,teammate,10,Indeedee-F,,,,,,,,,
-Tyranitar,34,stat_alignment,1,Jolly,46.0%,Speed,Sp. Atk,,,,,,
-Tyranitar,34,stat_alignment,2,Adamant,45.6%,Attack,Sp. Atk,,,,,,
-Tyranitar,34,stat_alignment,3,Brave,5.7%,Attack,Speed,,,,,,
-Tyranitar,34,stat_alignment,4,Careful,2.7%,Sp. Def,Sp. Atk,,,,,,
-Tyranitar,34,stat_points,1,,30.2%,,,18,16,0,0,0,32
-Tyranitar,34,stat_points,2,,12.8%,,,2,32,0,0,0,32
-Tyranitar,34,stat_points,3,,12.1%,,,32,32,0,0,2,0
-Tyranitar,34,stat_points,4,,7.0%,,,2,32,0,0,32,0
-Tyranitar,34,stat_points,5,,5.7%,,,12,26,0,0,1,27
-Tyranitar,34,stat_points,6,,4.7%,,,0,32,2,0,0,32
-Tyranitar,34,stat_points,7,,4.0%,,,16,16,1,0,1,32
-Tyranitar,34,stat_points,8,,3.7%,,,17,17,0,0,0,32
-Tyranitar,34,stat_points,9,,3.7%,,,32,32,2,0,0,0
-Tyranitar,34,stat_points,10,,2.7%,,,32,14,0,0,20,0
-Tyranitar,34,ability,1,Sand Stream,100.0%,,,,,,,,
+Tyranitar,32,move,1,Knock Off,100.0%,,,,,,,,
+Tyranitar,32,move,2,Rock Slide,99.0%,,,,,,,,
+Tyranitar,32,move,3,Protect,90.7%,,,,,,,,
+Tyranitar,32,move,4,Low Kick,41.6%,,,,,,,,
+Tyranitar,32,move,5,Dragon Dance,32.0%,,,,,,,,
+Tyranitar,32,move,6,Ice Punch,14.1%,,,,,,,,
+Tyranitar,32,move,7,Superpower,10.9%,,,,,,,,
+Tyranitar,32,move,8,High Horsepower,6.1%,,,,,,,,
+Tyranitar,32,move,9,Fire Punch,1.7%,,,,,,,,
+Tyranitar,32,move,10,Brick Break,1.2%,,,,,,,,
+Tyranitar,32,held_item,1,Tyranitarite,81.3%,,,,,,,,
+Tyranitar,32,held_item,2,Weakness Policy,4.0%,,,,,,,,
+Tyranitar,32,held_item,3,Assault Vest,4.0%,,,,,,,,
+Tyranitar,32,held_item,4,Choice Scarf,3.8%,,,,,,,,
+Tyranitar,32,held_item,5,Focus Sash,2.5%,,,,,,,,
+Tyranitar,32,held_item,6,Smooth Rock,1.8%,,,,,,,,
+Tyranitar,32,held_item,7,Choice Band,1.5%,,,,,,,,
+Tyranitar,32,held_item,8,Chople Berry,0.8%,,,,,,,,
+Tyranitar,32,held_item,9,Life Orb,0.3%,,,,,,,,
+Tyranitar,32,teammate,1,Excadrill,,,,,,,,,
+Tyranitar,32,teammate,2,Milotic,,,,,,,,,
+Tyranitar,32,teammate,3,Staraptor,,,,,,,,,
+Tyranitar,32,teammate,4,Sinistcha,,,,,,,,,
+Tyranitar,32,teammate,5,Gholdengo,,,,,,,,,
+Tyranitar,32,teammate,6,Rillaboom,,,,,,,,,
+Tyranitar,32,teammate,7,Sneasler,,,,,,,,,
+Tyranitar,32,teammate,8,Indeedee-F,,,,,,,,,
+Tyranitar,32,teammate,9,Salamence,,,,,,,,,
+Tyranitar,32,teammate,10,Heatran,,,,,,,,,
+Tyranitar,32,stat_alignment,1,Jolly,50.7%,Speed,Sp. Atk,,,,,,
+Tyranitar,32,stat_alignment,2,Adamant,44.2%,Attack,Sp. Atk,,,,,,
+Tyranitar,32,stat_alignment,3,Brave,3.8%,Attack,Speed,,,,,,
+Tyranitar,32,stat_alignment,4,Careful,1.3%,Sp. Def,Sp. Atk,,,,,,
+Tyranitar,32,stat_points,1,,30.6%,,,18,16,0,0,0,32
+Tyranitar,32,stat_points,2,,11.9%,,,2,32,0,0,0,32
+Tyranitar,32,stat_points,3,,8.9%,,,32,32,0,0,2,0
+Tyranitar,32,stat_points,4,,8.4%,,,17,17,0,0,0,32
+Tyranitar,32,stat_points,5,,7.5%,,,2,32,0,0,32,0
+Tyranitar,32,stat_points,6,,6.5%,,,12,26,0,0,1,27
+Tyranitar,32,stat_points,7,,3.3%,,,32,32,2,0,0,0
+Tyranitar,32,stat_points,8,,3.1%,,,16,16,1,0,1,32
+Tyranitar,32,stat_points,9,,3.0%,,,0,32,2,0,0,32
+Tyranitar,32,stat_points,10,,1.8%,,,24,10,0,0,0,32
+Tyranitar,32,ability,1,Sand Stream,100.0%,,,,,,,,

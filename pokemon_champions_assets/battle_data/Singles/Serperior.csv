@@ -1,37 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Serperior,140,move,1,Leaf Storm,100.0%,,,,,,,,
-Serperior,140,move,2,Dragon Pulse,51.6%,,,,,,,,
-Serperior,140,move,3,Glare,48.4%,,,,,,,,
-Serperior,140,move,4,Taunt,38.7%,,,,,,,,
-Serperior,140,move,5,Light Screen,35.5%,,,,,,,,
-Serperior,140,move,6,Reflect,35.5%,,,,,,,,
-Serperior,140,move,7,Giga Drain,32.3%,,,,,,,,
-Serperior,140,move,8,Knock Off,19.4%,,,,,,,,
-Serperior,140,move,9,Mirror Coat,12.9%,,,,,,,,
-Serperior,140,move,10,Mean Look,9.7%,,,,,,,,
-Serperior,140,held_item,1,Light Clay,35.5%,,,,,,,,
-Serperior,140,held_item,2,Assault Vest,32.3%,,,,,,,,
-Serperior,140,held_item,3,Sitrus Berry,19.4%,,,,,,,,
-Serperior,140,held_item,4,Leftovers,12.9%,,,,,,,,
-Serperior,140,teammate,1,Blaziken,,,,,,,,,
-Serperior,140,teammate,2,Heatran,,,,,,,,,
-Serperior,140,teammate,3,Corviknight,,,,,,,,,
-Serperior,140,teammate,4,Gyarados,,,,,,,,,
-Serperior,140,teammate,5,Staraptor,,,,,,,,,
-Serperior,140,teammate,6,Clefable,,,,,,,,,
-Serperior,140,teammate,7,Bellibolt,,,,,,,,,
-Serperior,140,teammate,8,Tatsugiri-Stretchy,,,,,,,,,
-Serperior,140,teammate,9,Latias,,,,,,,,,
-Serperior,140,teammate,10,Raichu,,,,,,,,,
-Serperior,140,stat_alignment,1,Timid,67.7%,Speed,Attack,,,,,,
-Serperior,140,stat_alignment,2,Bold,19.4%,Defense,Attack,,,,,,
-Serperior,140,stat_alignment,3,Calm,12.9%,Sp. Def,Attack,,,,,,
-Serperior,140,stat_points,1,,25.8%,,,31,0,0,8,0,27
-Serperior,140,stat_points,2,,19.4%,,,23,0,25,0,0,18
-Serperior,140,stat_points,3,,12.9%,,,31,0,0,3,32,0
-Serperior,140,stat_points,4,,9.7%,,,2,0,0,32,0,32
-Serperior,140,stat_points,5,,9.7%,,,11,0,0,25,0,30
-Serperior,140,stat_points,6,,9.7%,,,31,0,0,3,0,32
-Serperior,140,stat_points,7,,9.7%,,,31,0,1,0,2,32
-Serperior,140,stat_points,8,,3.2%,,,24,0,0,10,0,32
-Serperior,140,ability,1,Contrary,100.0%,,,,,,,,
+Serperior,136,move,1,Leaf Storm,100.0%,,,,,,,,
+Serperior,136,move,2,Glare,56.4%,,,,,,,,
+Serperior,136,move,3,Dragon Pulse,41.8%,,,,,,,,
+Serperior,136,move,4,Light Screen,36.4%,,,,,,,,
+Serperior,136,move,5,Reflect,36.4%,,,,,,,,
+Serperior,136,move,6,Giga Drain,30.9%,,,,,,,,
+Serperior,136,move,7,Taunt,21.8%,,,,,,,,
+Serperior,136,move,8,Knock Off,21.8%,,,,,,,,
+Serperior,136,move,9,Synthesis,18.2%,,,,,,,,
+Serperior,136,move,10,Leech Seed,16.4%,,,,,,,,
+Serperior,136,held_item,1,Light Clay,36.4%,,,,,,,,
+Serperior,136,held_item,2,Assault Vest,30.9%,,,,,,,,
+Serperior,136,held_item,3,Leftovers,21.8%,,,,,,,,
+Serperior,136,held_item,4,Sitrus Berry,10.9%,,,,,,,,
+Serperior,136,teammate,1,Heatran,,,,,,,,,
+Serperior,136,teammate,2,Latias,,,,,,,,,
+Serperior,136,teammate,3,Baxcalibur,,,,,,,,,
+Serperior,136,teammate,4,Staraptor,,,,,,,,,
+Serperior,136,teammate,5,Blaziken,,,,,,,,,
+Serperior,136,teammate,6,Zoroark-Hisui,,,,,,,,,
+Serperior,136,teammate,7,Raichu,,,,,,,,,
+Serperior,136,teammate,8,Lopunny,,,,,,,,,
+Serperior,136,teammate,9,Basculegion,,,,,,,,,
+Serperior,136,teammate,10,Corviknight,,,,,,,,,
+Serperior,136,stat_alignment,1,Timid,56.4%,Speed,Attack,,,,,,
+Serperior,136,stat_alignment,2,Calm,21.8%,Sp. Def,Attack,,,,,,
+Serperior,136,stat_alignment,3,Bold,21.8%,Defense,Attack,,,,,,
+Serperior,136,stat_points,1,,21.8%,,,23,0,25,0,0,18
+Serperior,136,stat_points,2,,16.4%,,,31,0,3,0,0,32
+Serperior,136,stat_points,3,,14.5%,,,31,0,0,8,0,27
+Serperior,136,stat_points,4,,12.7%,,,32,0,2,0,32,0
+Serperior,136,stat_points,5,,9.1%,,,31,0,0,3,32,0
+Serperior,136,stat_points,6,,5.5%,,,2,0,0,32,0,32
+Serperior,136,stat_points,7,,5.5%,,,11,0,0,25,0,30
+Serperior,136,stat_points,8,,5.5%,,,31,0,0,3,0,32
+Serperior,136,stat_points,9,,5.5%,,,31,0,1,0,2,32
+Serperior,136,stat_points,10,,1.8%,,,24,0,0,10,0,32
+Serperior,136,ability,1,Contrary,100.0%,,,,,,,,

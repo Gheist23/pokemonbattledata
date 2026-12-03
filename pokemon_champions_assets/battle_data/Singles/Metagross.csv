@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Metagross,20,move,1,Ice Punch,88.6%,,,,,,,,
-Metagross,20,move,2,Bullet Punch,75.0%,,,,,,,,
-Metagross,20,move,3,Psychic Fangs,71.8%,,,,,,,,
-Metagross,20,move,4,Earthquake,54.5%,,,,,,,,
-Metagross,20,move,5,Thunder Punch,30.6%,,,,,,,,
-Metagross,20,move,6,Body Press,18.1%,,,,,,,,
-Metagross,20,move,7,Iron Defense,18.0%,,,,,,,,
-Metagross,20,move,8,Hammer Arm,10.9%,,,,,,,,
-Metagross,20,move,9,Iron Head,8.1%,,,,,,,,
-Metagross,20,move,10,Meteor Mash,7.0%,,,,,,,,
-Metagross,20,held_item,1,Metagrossite,98.9%,,,,,,,,
-Metagross,20,held_item,2,Assault Vest,0.4%,,,,,,,,
-Metagross,20,held_item,3,Life Orb,0.3%,,,,,,,,
+Metagross,20,move,1,Ice Punch,85.9%,,,,,,,,
+Metagross,20,move,2,Bullet Punch,76.0%,,,,,,,,
+Metagross,20,move,3,Psychic Fangs,73.1%,,,,,,,,
+Metagross,20,move,4,Earthquake,54.6%,,,,,,,,
+Metagross,20,move,5,Thunder Punch,31.1%,,,,,,,,
+Metagross,20,move,6,Body Press,18.3%,,,,,,,,
+Metagross,20,move,7,Iron Defense,18.2%,,,,,,,,
+Metagross,20,move,8,Hammer Arm,10.1%,,,,,,,,
+Metagross,20,move,9,Iron Head,9.2%,,,,,,,,
+Metagross,20,move,10,Meteor Mash,6.3%,,,,,,,,
+Metagross,20,held_item,1,Metagrossite,98.7%,,,,,,,,
+Metagross,20,held_item,2,Life Orb,0.7%,,,,,,,,
+Metagross,20,held_item,3,Assault Vest,0.4%,,,,,,,,
 Metagross,20,held_item,4,Focus Sash,0.2%,,,,,,,,
 Metagross,20,held_item,5,Choice Band,0.1%,,,,,,,,
 Metagross,20,held_item,6,Leftovers,0.1%,,,,,,,,
@@ -22,23 +22,23 @@ Metagross,20,teammate,4,Latios,,,,,,,,,
 Metagross,20,teammate,5,Rillaboom,,,,,,,,,
 Metagross,20,teammate,6,Mimikyu,,,,,,,,,
 Metagross,20,teammate,7,Archaludon,,,,,,,,,
-Metagross,20,teammate,8,Hydreigon,,,,,,,,,
-Metagross,20,teammate,9,Charizard,,,,,,,,,
-Metagross,20,teammate,10,Hippowdon,,,,,,,,,
-Metagross,20,stat_alignment,1,Adamant,54.9%,Attack,Sp. Atk,,,,,,
-Metagross,20,stat_alignment,2,Jolly,40.5%,Speed,Sp. Atk,,,,,,
-Metagross,20,stat_alignment,3,Impish,4.1%,Defense,Sp. Atk,,,,,,
-Metagross,20,stat_alignment,4,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Metagross,20,stat_alignment,5,Naive,0.2%,Speed,Sp. Def,,,,,,
+Metagross,20,teammate,8,Hippowdon,,,,,,,,,
+Metagross,20,teammate,9,Hydreigon,,,,,,,,,
+Metagross,20,teammate,10,Dragonite,,,,,,,,,
+Metagross,20,stat_alignment,1,Adamant,54.8%,Attack,Sp. Atk,,,,,,
+Metagross,20,stat_alignment,2,Jolly,40.1%,Speed,Sp. Atk,,,,,,
+Metagross,20,stat_alignment,3,Impish,4.5%,Defense,Sp. Atk,,,,,,
+Metagross,20,stat_alignment,4,Naive,0.4%,Speed,Sp. Def,,,,,,
+Metagross,20,stat_alignment,5,Naughty,0.2%,Attack,Sp. Def,,,,,,
 Metagross,20,stat_alignment,6,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Metagross,20,stat_points,1,,17.3%,,,2,32,0,0,0,32
-Metagross,20,stat_points,2,,13.2%,,,8,32,0,0,0,26
-Metagross,20,stat_points,3,,7.7%,,,18,0,20,0,0,28
-Metagross,20,stat_points,4,,5.1%,,,12,32,0,0,0,22
-Metagross,20,stat_points,5,,4.6%,,,8,32,1,0,0,25
-Metagross,20,stat_points,6,,4.0%,,,9,32,0,0,0,25
-Metagross,20,stat_points,7,,3.5%,,,20,0,20,0,0,26
-Metagross,20,stat_points,8,,3.2%,,,14,25,1,0,0,26
-Metagross,20,stat_points,9,,3.2%,,,20,0,21,0,0,25
-Metagross,20,stat_points,10,,2.9%,,,32,32,2,0,0,0
+Metagross,20,stat_points,1,,17.2%,,,2,32,0,0,0,32
+Metagross,20,stat_points,2,,11.3%,,,8,32,0,0,0,26
+Metagross,20,stat_points,3,,7.3%,,,18,0,20,0,0,28
+Metagross,20,stat_points,4,,4.2%,,,9,32,0,0,0,25
+Metagross,20,stat_points,5,,4.0%,,,12,32,0,0,0,22
+Metagross,20,stat_points,6,,3.9%,,,8,32,1,0,0,25
+Metagross,20,stat_points,7,,2.7%,,,32,32,2,0,0,0
+Metagross,20,stat_points,8,,2.4%,,,20,0,20,0,0,26
+Metagross,20,stat_points,9,,2.3%,,,0,32,0,0,0,32
+Metagross,20,stat_points,10,,2.2%,,,14,25,1,0,0,26
 Metagross,20,ability,1,Clear Body,100.0%,,,,,,,,

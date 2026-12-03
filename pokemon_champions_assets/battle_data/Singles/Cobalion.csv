@@ -1,47 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cobalion,105,move,1,Body Press,62.6%,,,,,,,,
-Cobalion,105,move,2,Iron Head,57.1%,,,,,,,,
-Cobalion,105,move,3,Iron Defense,46.2%,,,,,,,,
-Cobalion,105,move,4,Taunt,40.7%,,,,,,,,
-Cobalion,105,move,5,Stealth Rock,36.3%,,,,,,,,
-Cobalion,105,move,6,Volt Switch,25.3%,,,,,,,,
-Cobalion,105,move,7,Thunder Wave,24.2%,,,,,,,,
-Cobalion,105,move,8,Vacuum Wave,19.8%,,,,,,,,
-Cobalion,105,move,9,Heavy Slam,18.7%,,,,,,,,
-Cobalion,105,move,10,Focus Blast,14.3%,,,,,,,,
-Cobalion,105,held_item,1,Sitrus Berry,41.8%,,,,,,,,
-Cobalion,105,held_item,2,Assault Vest,16.5%,,,,,,,,
-Cobalion,105,held_item,3,Focus Sash,15.4%,,,,,,,,
-Cobalion,105,held_item,4,Rocky Helmet,11.0%,,,,,,,,
-Cobalion,105,held_item,5,Leftovers,9.9%,,,,,,,,
-Cobalion,105,held_item,6,Choice Scarf,2.2%,,,,,,,,
-Cobalion,105,held_item,7,Choice Band,1.1%,,,,,,,,
-Cobalion,105,held_item,8,Life Orb,1.1%,,,,,,,,
-Cobalion,105,held_item,9,Weakness Policy,1.1%,,,,,,,,
-Cobalion,105,teammate,1,Garchomp,,,,,,,,,
-Cobalion,105,teammate,2,Latios,,,,,,,,,
-Cobalion,105,teammate,3,Gyarados,,,,,,,,,
-Cobalion,105,teammate,4,Salamence,,,,,,,,,
-Cobalion,105,teammate,5,Primarina,,,,,,,,,
-Cobalion,105,teammate,6,Meowscarada,,,,,,,,,
-Cobalion,105,teammate,7,Zangoose,,,,,,,,,
-Cobalion,105,teammate,8,Toxapex,,,,,,,,,
-Cobalion,105,teammate,9,Heatran,,,,,,,,,
-Cobalion,105,teammate,10,Golisopod,,,,,,,,,
-Cobalion,105,stat_alignment,1,Impish,50.5%,Defense,Sp. Atk,,,,,,
-Cobalion,105,stat_alignment,2,Jolly,17.6%,Speed,Sp. Atk,,,,,,
-Cobalion,105,stat_alignment,3,Timid,15.4%,Speed,Attack,,,,,,
-Cobalion,105,stat_alignment,4,Relaxed,9.9%,Defense,Speed,,,,,,
-Cobalion,105,stat_alignment,5,Bold,4.4%,Defense,Attack,,,,,,
-Cobalion,105,stat_alignment,6,Sassy,2.2%,Sp. Def,Speed,,,,,,
-Cobalion,105,stat_points,1,,18.7%,,,32,0,32,0,0,0
-Cobalion,105,stat_points,2,,14.3%,,,2,0,0,32,0,32
-Cobalion,105,stat_points,3,,13.2%,,,32,0,32,0,0,2
-Cobalion,105,stat_points,4,,12.1%,,,32,0,32,0,2,0
-Cobalion,105,stat_points,5,,9.9%,,,27,0,21,0,18,0
-Cobalion,105,stat_points,6,,7.7%,,,2,32,0,0,0,32
-Cobalion,105,stat_points,7,,7.7%,,,31,0,3,0,0,32
-Cobalion,105,stat_points,8,,4.4%,,,27,0,18,0,0,21
-Cobalion,105,stat_points,9,,4.4%,,,32,0,11,0,23,0
-Cobalion,105,stat_points,10,,2.2%,,,29,0,9,0,28,0
-Cobalion,105,ability,1,Justified,100.0%,,,,,,,,
+Cobalion,100,move,1,Iron Head,61.6%,,,,,,,,
+Cobalion,100,move,2,Body Press,59.8%,,,,,,,,
+Cobalion,100,move,3,Iron Defense,45.1%,,,,,,,,
+Cobalion,100,move,4,Stealth Rock,43.3%,,,,,,,,
+Cobalion,100,move,5,Taunt,40.9%,,,,,,,,
+Cobalion,100,move,6,Volt Switch,21.3%,,,,,,,,
+Cobalion,100,move,7,Vacuum Wave,20.7%,,,,,,,,
+Cobalion,100,move,8,Steel Beam,15.9%,,,,,,,,
+Cobalion,100,move,9,Thunder Wave,15.9%,,,,,,,,
+Cobalion,100,move,10,Focus Blast,14.6%,,,,,,,,
+Cobalion,100,held_item,1,Sitrus Berry,34.1%,,,,,,,,
+Cobalion,100,held_item,2,Leftovers,18.9%,,,,,,,,
+Cobalion,100,held_item,3,Focus Sash,15.9%,,,,,,,,
+Cobalion,100,held_item,4,Assault Vest,12.2%,,,,,,,,
+Cobalion,100,held_item,5,Rocky Helmet,7.3%,,,,,,,,
+Cobalion,100,held_item,6,Choice Scarf,3.7%,,,,,,,,
+Cobalion,100,held_item,7,Choice Band,2.4%,,,,,,,,
+Cobalion,100,held_item,8,Lum Berry,1.2%,,,,,,,,
+Cobalion,100,held_item,9,Chople Berry,1.2%,,,,,,,,
+Cobalion,100,held_item,10,Air Balloon,1.2%,,,,,,,,
+Cobalion,100,teammate,1,Garchomp,,,,,,,,,
+Cobalion,100,teammate,2,Gholdengo,,,,,,,,,
+Cobalion,100,teammate,3,Latios,,,,,,,,,
+Cobalion,100,teammate,4,Salamence,,,,,,,,,
+Cobalion,100,teammate,5,Latias,,,,,,,,,
+Cobalion,100,teammate,6,Primarina,,,,,,,,,
+Cobalion,100,teammate,7,Gyarados,,,,,,,,,
+Cobalion,100,teammate,8,Heatran,,,,,,,,,
+Cobalion,100,teammate,9,Baxcalibur,,,,,,,,,
+Cobalion,100,teammate,10,Gliscor,,,,,,,,,
+Cobalion,100,stat_alignment,1,Impish,36.6%,Defense,Sp. Atk,,,,,,
+Cobalion,100,stat_alignment,2,Jolly,25.6%,Speed,Sp. Atk,,,,,,
+Cobalion,100,stat_alignment,3,Timid,17.1%,Speed,Attack,,,,,,
+Cobalion,100,stat_alignment,4,Adamant,8.5%,Attack,Sp. Atk,,,,,,
+Cobalion,100,stat_alignment,5,Bold,5.5%,Defense,Attack,,,,,,
+Cobalion,100,stat_alignment,6,Relaxed,5.5%,Defense,Speed,,,,,,
+Cobalion,100,stat_alignment,7,Sassy,1.2%,Sp. Def,Speed,,,,,,
+Cobalion,100,stat_points,1,,14.6%,,,2,0,0,32,0,32
+Cobalion,100,stat_points,2,,11.6%,,,31,0,32,0,0,3
+Cobalion,100,stat_points,3,,11.0%,,,2,32,0,0,0,32
+Cobalion,100,stat_points,4,,10.4%,,,32,0,32,0,0,0
+Cobalion,100,stat_points,5,,8.5%,,,32,0,32,0,0,2
+Cobalion,100,stat_points,6,,6.7%,,,32,0,32,0,2,0
+Cobalion,100,stat_points,7,,5.5%,,,27,0,21,0,18,0
+Cobalion,100,stat_points,8,,5.5%,,,32,0,11,0,23,0
+Cobalion,100,stat_points,9,,4.9%,,,32,32,0,0,0,0
+Cobalion,100,stat_points,10,,4.3%,,,31,0,3,0,0,32
+Cobalion,100,ability,1,Justified,100.0%,,,,,,,,

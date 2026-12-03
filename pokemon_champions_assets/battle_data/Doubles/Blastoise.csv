@@ -1,32 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blastoise,100,move,1,Dark Pulse,100.0%,,,,,,,,
-Blastoise,100,move,2,Water Spout,91.7%,,,,,,,,
-Blastoise,100,move,3,Protect,83.3%,,,,,,,,
-Blastoise,100,move,4,Haze,50.0%,,,,,,,,
-Blastoise,100,move,5,Shell Smash,29.2%,,,,,,,,
-Blastoise,100,move,6,Fake Out,12.5%,,,,,,,,
-Blastoise,100,move,7,Aura Sphere,12.5%,,,,,,,,
-Blastoise,100,move,8,Muddy Water,8.3%,,,,,,,,
-Blastoise,100,move,9,Terrain Pulse,8.3%,,,,,,,,
-Blastoise,100,move,10,Ice Beam,4.2%,,,,,,,,
-Blastoise,100,held_item,1,Blastoisinite,100.0%,,,,,,,,
-Blastoise,100,teammate,1,Regidrago,,,,,,,,,
-Blastoise,100,teammate,2,Heatran,,,,,,,,,
-Blastoise,100,teammate,3,Whimsicott,,,,,,,,,
-Blastoise,100,teammate,4,Sylveon,,,,,,,,,
-Blastoise,100,teammate,5,Indeedee-F,,,,,,,,,
-Blastoise,100,teammate,6,Sneasler,,,,,,,,,
-Blastoise,100,teammate,7,Froslass,,,,,,,,,
-Blastoise,100,teammate,8,Farigiraf,,,,,,,,,
-Blastoise,100,teammate,9,Gardevoir,,,,,,,,,
-Blastoise,100,teammate,10,Armarouge,,,,,,,,,
-Blastoise,100,stat_alignment,1,Timid,58.3%,Speed,Attack,,,,,,
-Blastoise,100,stat_alignment,2,Modest,37.5%,Sp. Atk,Attack,,,,,,
-Blastoise,100,stat_alignment,3,Quiet,4.2%,Sp. Atk,Speed,,,,,,
-Blastoise,100,stat_points,1,,75.0%,,,2,0,0,32,0,32
-Blastoise,100,stat_points,2,,8.3%,,,1,0,1,32,0,32
-Blastoise,100,stat_points,3,,8.3%,,,5,0,0,29,0,32
-Blastoise,100,stat_points,4,,4.2%,,,10,0,1,32,0,23
-Blastoise,100,stat_points,5,,4.2%,,,32,0,2,32,0,0
-Blastoise,100,ability,1,Rain Dish,95.8%,,,,,,,,
-Blastoise,100,ability,2,Torrent,4.2%,,,,,,,,
+Blastoise,90,move,1,Water Spout,91.3%,,,,,,,,
+Blastoise,90,move,2,Dark Pulse,76.8%,,,,,,,,
+Blastoise,90,move,3,Protect,71.0%,,,,,,,,
+Blastoise,90,move,4,Shell Smash,50.7%,,,,,,,,
+Blastoise,90,move,5,Haze,21.7%,,,,,,,,
+Blastoise,90,move,6,Aura Sphere,18.8%,,,,,,,,
+Blastoise,90,move,7,Fake Out,14.5%,,,,,,,,
+Blastoise,90,move,8,Terrain Pulse,13.0%,,,,,,,,
+Blastoise,90,move,9,Water Pulse,11.6%,,,,,,,,
+Blastoise,90,move,10,Ice Beam,8.7%,,,,,,,,
+Blastoise,90,held_item,1,Blastoisinite,94.2%,,,,,,,,
+Blastoise,90,held_item,2,Psychic Seed,5.8%,,,,,,,,
+Blastoise,90,teammate,1,Regidrago,,,,,,,,,
+Blastoise,90,teammate,2,Indeedee-F,,,,,,,,,
+Blastoise,90,teammate,3,Sneasler,,,,,,,,,
+Blastoise,90,teammate,4,Whimsicott,,,,,,,,,
+Blastoise,90,teammate,5,Heatran,,,,,,,,,
+Blastoise,90,teammate,6,Sylveon,,,,,,,,,
+Blastoise,90,teammate,7,Farigiraf,,,,,,,,,
+Blastoise,90,teammate,8,Armarouge,,,,,,,,,
+Blastoise,90,teammate,9,Raichu,,,,,,,,,
+Blastoise,90,teammate,10,Typhlosion-Hisui,,,,,,,,,
+Blastoise,90,stat_alignment,1,Timid,39.1%,Speed,Attack,,,,,,
+Blastoise,90,stat_alignment,2,Modest,36.2%,Sp. Atk,Attack,,,,,,
+Blastoise,90,stat_alignment,3,Quiet,23.2%,Sp. Atk,Speed,,,,,,
+Blastoise,90,stat_alignment,4,Brave,1.4%,Attack,Speed,,,,,,
+Blastoise,90,stat_points,1,,44.9%,,,2,0,0,32,0,32
+Blastoise,90,stat_points,2,,18.8%,,,32,0,2,32,0,0
+Blastoise,90,stat_points,3,,8.7%,,,1,0,1,32,0,32
+Blastoise,90,stat_points,4,,7.2%,,,6,0,0,32,0,28
+Blastoise,90,stat_points,5,,7.2%,,,29,0,0,32,0,5
+Blastoise,90,stat_points,6,,5.8%,,,32,0,32,0,0,0
+Blastoise,90,stat_points,7,,2.9%,,,5,0,0,29,0,32
+Blastoise,90,stat_points,8,,2.9%,,,10,0,1,32,0,23
+Blastoise,90,stat_points,9,,1.4%,,,4,0,0,32,0,30
+Blastoise,90,ability,1,Rain Dish,92.8%,,,,,,,,
+Blastoise,90,ability,2,Torrent,7.2%,,,,,,,,

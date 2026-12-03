@@ -13,6 +13,7 @@ import { TEAM_CHECK_RULES, teamCheckRulesOption } from "./team-checks.js";
 import { holdsLastResort, lastResortOn, pricedMoves } from "./last-resort.js";
 import { floorThreatVariants } from "./threat-item-floor.js";
 import { COUNTS as KO_ODDS_COUNTS, LABEL_KEY as KO_ODDS_LABEL_KEY, chanceCurve, defences, flagLeftovers, itemLabel, koOddsItemsOn } from "./ko-odds-items.js";
+import { applyStatusItem, statusItemsOn, variantStatus } from "./status-items.js";
 
 // --- settings (TEAM_ANALYSIS_DEFAULT_SETTINGS_V35 after every override) ---------
 
@@ -416,7 +417,8 @@ export class TeamEvaluator {
    */
   constructor(data, engine, format, settings, { pairedSpreads = PAIRED_SPREADS, scoreRules = SCORE_RULES, checkRules = TEAM_CHECK_RULES, selfCost = SELF_COST, koLabel = KO_LABEL_ON, chargeKo = CHARGE_KO_ON, speedAbilityRule = undefined, duplicateMegaRule = undefined, statProfileRule = undefined, fieldDependencyRule = undefined, speedPlanRule = undefined,
     speedAnswersRule = undefined, lastResortRule = undefined, fieldSetterRule = undefined, megaExclusivityRule = undefined, itemClauseRankingRule = undefined,
-    threatItemFloorRule = undefined, koOddsItemsRule = undefined, sharedWeaknessOnceRule = undefined, suggestionCapOrderRule = undefined } = {}) {
+    threatItemFloorRule = undefined, koOddsItemsRule = undefined, sharedWeaknessOnceRule = undefined, suggestionCapOrderRule = undefined,
+    statusItemRule = undefined } = {}) {
     this.pairedSpreads = pairedOption(pairedSpreads);
     this.scoreRules = scoreRulesOption(scoreRules);
     // V514 Team Building Checks. TeamChecks reads it off the evaluator, so nothing
@@ -463,6 +465,12 @@ export class TeamEvaluator {
     // base odds (`rawOdds`). A recording made before it carries no `ko_odds_items` stamp, so the
     // replay suites pass 0; absent means production (on).
     this.koOddsItemsRule = koOddsItemsRule;
+    // V576: a Toxic Orb poisons its holder and a Flame Orb burns it, so Toxic Boost, Guts,
+    // Flare Boost, Marvel Scale, Facade and the burn's own halving are all priced on the set
+    // that really causes them (builder/status-items.js). Read by `teamMon`, `commonMon` and
+    // `variantsForMon`, which is every Pokemon the four scores are measured on. Every recorded
+    // vector predates the rule, so those suites pass 0; absent means production (on).
+    this.statusItemRule = statusItemRule;
     // V575: rows the 0-100 limit cut are ordered by the score before the cut (team-suggest.js
     // `rankOf`). Nothing here reads it: every TeamSuggestions built on this evaluator does, so a
     // replay's internal ones (Auto Build's, Optimize's, the Tournament Test's) follow the
@@ -984,6 +992,15 @@ export class TeamEvaluator {
     const special = String(meta.special || "").toLowerCase();
     const ability = engineKey(attacker.ability);
     const defAbility = engineKey(defender.ability);
+    // V576: a status this Pokemon already HAS is not a condition to explore. The axes below ask
+    // what happens if the user is statused; an orb holder's item answers that before the battle
+    // starts, and `bestV366` can swap in the range candidate, so an axis offering "no status" to
+    // a Toxic Orb holder would price a state its item forbids. Same guard `marvel scale` has had
+    // on the defender's side all along, for the same reason.
+    // Gated on the rule, not only on the field: a recorded vector may hand in a Pokemon that
+    // really is statused, and with the rule off this must answer exactly what it answered before
+    // the rule existed, axis and all.
+    const knownStatus = statusItemsOn(this) ? String(attacker.status || "").trim() : "";
     const axes = new Map();
     const add = (name, values) => {
       const bucket = axes.get(name) || [];
@@ -1007,7 +1024,7 @@ export class TeamEvaluator {
     else if (special === "flail" || special === "eruption") add("attacker_hp", [[1, "user at 1% HP"], [100, "user at full HP"]]);
     else if (special === "target_hp_power") add("defender_hp", [[1, "target at 1% HP"], [100, "target at full HP"]]);
     else if (special === "brine") add("defender_hp", [[50, "target at half HP"], [100, "target at full HP"]]);
-    else if (special === "facade") add("attacker_status", [["", "user has no status"], ["Burned", "user is statused"]]);
+    else if (special === "facade" && !knownStatus) add("attacker_status", [["", "user has no status"], ["Burned", "user is statused"]]);
     else if (special === "hex") add("defender_status", [["", "target has no status"], ["Burned", "target is statused"]]);
     else if (special === "venoshock") add("defender_status", [["", "target is not poisoned"], ["Poisoned", "target is poisoned"]]);
     else if (special === "stored_power") add("positive_stages", [[0, "no positive stages"], [6, "maximum positive stages"]]);
@@ -1026,9 +1043,9 @@ export class TeamEvaluator {
     // Plus and Minus need a partner beside them, which Singles never has.
     if ((ability === "plus" || ability === "minus") && this.format !== "Singles") add("plus_minus_partner", [[false, "no Plus/Minus partner"], [true, "Plus/Minus partner active"]]);
     if (ability in PINCH_ABILITIES) add("attacker_hp", [[100, `${attacker.ability} inactive`], [33, `${attacker.ability} active`]]);
-    if (ability === "guts") add("attacker_status", [["", "Guts inactive"], ["Burned", "Guts active"]]);
-    if (ability === "toxic boost") add("attacker_status", [["", "Toxic Boost inactive"], ["Poisoned", "Toxic Boost active"]]);
-    if (ability === "flare boost") add("attacker_status", [["", "Flare Boost inactive"], ["Burned", "Flare Boost active"]]);
+    if (ability === "guts" && !knownStatus) add("attacker_status", [["", "Guts inactive"], ["Burned", "Guts active"]]);
+    if (ability === "toxic boost" && !knownStatus) add("attacker_status", [["", "Toxic Boost inactive"], ["Poisoned", "Toxic Boost active"]]);
+    if (ability === "flare boost" && !knownStatus) add("attacker_status", [["", "Flare Boost inactive"], ["Burned", "Flare Boost active"]]);
     if (ability === "rivalry" && (!["Male", "Female"].includes(String(attacker.gender || "")) || !["Male", "Female"].includes(String(defender.gender || "")))) add("rivalry", [["same", "same gender"], ["opposite", "opposite gender"]]);
     if (MANUAL_DAMAGE_ABILITIES.has(ability)) add("manual_trigger", [[false, `${attacker.ability} inactive`], [true, `${attacker.ability} triggered`]]);
     if (ability === "solar power" || ability === "orichalcum pulse") add("weather", [["None", "no Sun"], ["Sun", "Sun"]]);
@@ -1817,6 +1834,14 @@ export class TeamEvaluator {
     if (excludedAbilities.has(compact(mon.ability))) mon.ability = "";
     if (this.engine.isMegaStone(mon.item)) mon.form_name = this.megaFormForItem(mon.pokemon_name, mon.item);
     mon.analysis_side = "threat";
+    // V576: the threat's own orb too, so the rule is not one-sided. Measured on today's ranked
+    // meta: at the default Top-30 depth only Tatsugiri's third item is an orb (Toxic Orb 7.7%,
+    // just over V568's 5% floor), and poison does nothing for a Pokemon with neither Toxic Boost
+    // nor Facade, so this half moves nothing today. It earns its place deeper in the same file:
+    // Zangoose is #42 with a Toxic Orb in 95.8% of its games, Conkeldurr #85 with a Flame Orb in
+    // 87%, Flareon #217 with a Toxic Orb in all of them -- every one reachable by raising Top-X,
+    // and by the pools Auto Build and Suggestions draw their candidates from.
+    applyStatusItem(mon, statusItemsOn(this), "threat");
     this.applyStages(mon, this.settings.threat_stages);
     // V124: the requested name decides the form, even over the stone's Mega.
     mon.pokemon_name = pokemon;
@@ -1896,7 +1921,7 @@ export class TeamEvaluator {
         moves: moveNames.slice(0, lm),
         current_hp_percent: mon.current_hp_percent,
         attack_stage: mon.attack_stage, defense_stage: mon.defense_stage, sp_attack_stage: mon.sp_attack_stage, sp_defense_stage: mon.sp_defense_stage, speed_stage: mon.speed_stage,
-        status: mon.status || "",
+        status: variantStatus(item, mon.item, mon.status, statusItemsOn(this)),
       });
       variant.analysis_side = side;
       if (excludedAbilities.has(compact(variant.ability))) variant.ability = "";
@@ -2039,6 +2064,8 @@ export class TeamEvaluator {
         mon.ability = this.megaAbility(mon.pokemon_name, megaForm, mon.ability);
       }
     }
+    // V576: the orb statuses its own holder, so the set is scored with it (status-items.js).
+    applyStatusItem(mon, statusItemsOn(this), "team");
     this.applyStages(mon, this.settings.my_stages);
     return mon;
   }

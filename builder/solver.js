@@ -1721,6 +1721,10 @@ export class Solver {
             continue;
           }
         }
+        // MAGIC GUARD (V579): the board's own poison takes nothing from it either. The HEAL
+        // above is deliberately before this, because a Poison Heal holder that also has Magic
+        // Guard still gains -- the Ability stops damage, not health.
+        if (m.k?.magicGuard) continue;
         let cost = 0;
         if (m.psn) cost = 1 / 8;
         else if (m.tox) {

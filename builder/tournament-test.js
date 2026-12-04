@@ -98,6 +98,7 @@ import {
   BURN_FED, BURN_IMMUNE, POISON_FED, POISON_HEAL_SHARE, POISON_IMMUNE, STATUS_PROFIT,
   poisonFeeds, proofSet, statusProfitOption,
 } from "./status-profit.js";
+import { MAGIC_GUARD, guardsAgainstResidual, magicGuardOption } from "./magic-guard.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
  *
@@ -1108,6 +1109,21 @@ export const TOURNAMENT_COMMANDER = 0;
 export const TOURNAMENT_STATUS_ITEMS = 0;
 
 /**
+ * V579: MAGIC GUARD STOPS INDIRECT DAMAGE. `builder/magic-guard.js` carries the measurement
+ * and the enumeration of what that means; what matters here is why this one opts out where
+ * V578 did not.
+ *
+ * V578 defaulted ON because it provably could not reach a published number. This one can:
+ * `endOfTurn`, `hazardDamage`, `answerContact` and `oweSelf` are all this class's own code,
+ * and a Magic Guard holder in a Tournament Test game simply stops paying. On the live Doubles
+ * ladder that is Reuniclus (#241, the Ability in 100% of its games AND a Life Orb in 100% of
+ * them), Clefable (#79, 13.4%) and Alakazam (#124, 12.6%).
+ *
+ * 0 here, and the Solver and /play/ ask for 1 -- exactly what TOURNAMENT_STATUS_ITEMS does.
+ */
+export const TOURNAMENT_MAGIC_GUARD = 0;
+
+/**
  * The four hazards, packed into ONE integer a side.
  *
  * Packed rather than an object because the board is COPIED in four places and every copy
@@ -1366,6 +1382,11 @@ export function tournamentLastResortOption(value) {
 /** V577's rule as a version: absent means `TOURNAMENT_STATUS_ITEMS`, 0 means off. */
 export function tournamentStatusItemsOption(value) {
   return ruleVersion(value, TOURNAMENT_STATUS_ITEMS);
+}
+
+/** V579's rule as a version: absent means `TOURNAMENT_MAGIC_GUARD`, 0 means off. */
+export function tournamentMagicGuardOption(value) {
+  return ruleVersion(value, TOURNAMENT_MAGIC_GUARD);
 }
 
 export function tournamentCommanderOption(value) {
@@ -1882,7 +1903,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, magicGuardRule = TOURNAMENT_MAGIC_GUARD, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1918,6 +1939,7 @@ export class TournamentTest {
     // (unchanged here) or V577's orb (0 in the Tournament Test). The option exists so a suite
     // can make the rule inert and show the world before it.
     this.statusProfitRule = statusProfitOption(statusProfitRule);
+    this.magicGuardRule = tournamentMagicGuardOption(magicGuardRule);
     this.commanderRule = tournamentCommanderOption(commanderRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
@@ -1957,6 +1979,7 @@ export class TournamentTest {
     this.lastResortOn = this.lastResortRule >= 1;
     this.statusItemsOn = this.statusItemsRule >= 1;
     this.statusProfitOn = this.statusProfitRule >= 1;
+    this.magicGuardOn = this.magicGuardRule >= 1;
     // Nor does Commander (TOURNAMENT_COMMANDER): the Ability's name and Dondozo's are the rule.
     this.commanderOn = this.commanderRule >= 1;
     /**
@@ -2780,6 +2803,10 @@ export class TournamentTest {
       // slot can only drop the condition's cost. A Guts Conkeldurr a board called burned took
       // +45.2% damage and paid nothing until this existed.
       burnImmune: types.includes("Fire") || BURN_IMMUNE.has(ability),
+      // V579: "takes damage only from attacks". Read once here, because nine separate
+      // chargers ask it and the Ability name is the whole rule (see `magic-guard.js` for
+      // why the registry op is asked as well although this site does not export it).
+      magicGuard: guardsAgainstResidual(ability, this.abilityEffects, this.magicGuardOn),
       // Its own max HP in whole points. `hp` on the board is a SHARE of it, and the engine prices
       // a retaliation move from whole points, so the two have to be converted somewhere.
       maxHp: Math.max(1, Number(stats.hp) || 1),
@@ -4081,7 +4108,11 @@ export class TournamentTest {
   answerContact(att, target, hit) {
     const info = att.u.moves[hit.slot];
     if (!info?.contact || !alive(att)) return;
-    const share = target.k.contactAnswer || 0;
+    // MAGIC GUARD IS NOT HURT BY TOUCHING IT (V579): a Rocky Helmet, Rough Skin and Iron Barbs
+    // all take HP without attacking, so the holder of the Ability pays none of it. Only the
+    // DAMAGE is spared -- Flame Body, Static and Poison Point below still land their condition,
+    // because the Ability stops what is taken and not what is applied.
+    const share = att.k?.magicGuard ? 0 : (target.k.contactAnswer || 0);
     if (share > 0) att.resid += share;
     // Which of the two it was. `contactHelmet` is the helmet's part of the total above, so the
     // remainder is the Ability's -- and a Pokemon carrying a Rocky Helmet AND Rough Skin charges
@@ -5152,6 +5183,10 @@ export class TournamentTest {
       for (const m of side) {
         if (!m || m.out) continue;
         if (m.seededBy !== 0 && m.seededBy !== 1) continue;
+        // MAGIC GUARD (V579): the move does NOTHING to its holder -- so the drinker gets nothing
+        // either, rather than nobody being hurt and somebody being fed. `continue` before the
+        // charge is what says both at once.
+        if (m.k.magicGuard) continue;
         m.resid = (m.resid || 0) + 1 / 8;
         this.chargeWhy(m, "seed", 1 / 8);
         const drinker = (active[m.seededBy] || []).find((x) => x && !x.out);
@@ -5377,6 +5412,12 @@ export class TournamentTest {
   oweSelf(att, share) {
     const cost = Number(share) || 0;
     if (!(cost > 0) || !att) return;
+    // MAGIC GUARD OWES NOTHING FOR ITS OWN MOVE (V579): neither the Life Orb's tenth nor the
+    // move's recoil is an attack on its user. The single most expensive channel the Ability was
+    // missing -- a Life Orb Reuniclus is Magic Guard in 100% of its games and holds the orb in
+    // 100% of them, and paid a tenth of its bar for every attack it landed. This engine has no
+    // Struggle (see `magic-guard.js`), so it needs no exception for the one recoil that stays.
+    if (att.k?.magicGuard) return;
     att.selfOwed = (att.selfOwed || 0) + cost;
     // A LIFE ORB OR THE MOVE'S OWN RECOIL, told apart rather than lumped together as "recoil".
     // `resultRecoilShare` hands over one number for both (`self-cost.js` adds the orb's tenth to
@@ -6877,7 +6918,10 @@ export class TournamentTest {
             m.resid -= 1 / 16;
             this.chargeWhy(m, "grassy", -1 / 16);
           }
-          if (board && m.k.chippedBy && board.w === m.k.chippedBy) {
+          // ...AND NOT A MAGIC GUARD HOLDER (V579): the sandstorm is not an attack. Its own
+          // immunity list (`chippedBy`) is built from TYPES and the weather Abilities, so the
+          // question has to be asked here as well.
+          if (board && m.k.chippedBy && board.w === m.k.chippedBy && !m.k.magicGuard) {
             m.resid += 1 / 16;
             // NAMED BY THE WEATHER, not by the word "weather": the sandstorm and the hail say
             // different things, and `WEATHERS` is the one list both ends of this already read.
@@ -6901,16 +6945,21 @@ export class TournamentTest {
           // proportion. Without this the Ability was modelled NOWHERE on the site, so V577's
           // Toxic Orb took 43.75% of a Breloom's bar by turn four and handed it nothing.
           const fedByPoison = poisonFeeds(m.u?.mon?.ability, this.statusProfitOn);
-          const psnChip = fedByPoison ? 0 : (1 / 8) * own("psn");
-          const toxChip = fedByPoison ? 0 : (1 / 16) * own("tox") * Math.min(15, m.toxTurns);
+          // MAGIC GUARD TAKES NONE OF THE THREE (V579) -- and still HEALS if it is a Poison Heal
+          // holder, because that is a gain and not damage. The condition itself is untouched:
+          // the Ability stops what a status costs, not the status.
+          const guarded = Boolean(m.k.magicGuard);
+          const psnChip = fedByPoison || guarded ? 0 : (1 / 8) * own("psn");
+          const toxChip = fedByPoison || guarded ? 0 : (1 / 16) * own("tox") * Math.min(15, m.toxTurns);
+          const burnChip = guarded ? 0 : (1 / 16) * own("brn");
           const healed = fedByPoison ? POISON_HEAL_SHARE * (own("psn") + own("tox")) : 0;
-          const chip = psnChip + toxChip + (1 / 16) * own("brn") - healed;
+          const chip = psnChip + toxChip + burnChip - healed;
           this.chargeWhy(m, "psn", psnChip);
           this.chargeWhy(m, "tox", toxChip);
           // Negative, which is this channel's own sign for a gain ("positive took health,
           // negative gave it back" -- `play-game.js`'s `whyOf`).
           this.chargeWhy(m, "poisonheal", -healed);
-          this.chargeWhy(m, "burn", (1 / 16) * own("brn"));
+          this.chargeWhy(m, "burn", burnChip);
           const owed = (m.resid || 0) + chip;
           m.resid = 0;
           // Sleep wears off -- one to three turns, so about half of it goes each turn -- and a
@@ -6949,7 +6998,7 @@ export class TournamentTest {
         // `TournamentTest.endOfTurn`"). The `st` chip above skips exactly this one (`baked`), so
         // between them the sixteenth is taken once; a burn LANDED mid-run has no boolean and is
         // paid there instead.
-        if (alive(m) && m.burn) {
+        if (alive(m) && m.burn && !m.k.magicGuard) {
           m.hp -= 1 / 16;
           this.chargeWhy(m, "burn", 1 / 16);
           if (m.hp <= 1e-9) {
@@ -7240,6 +7289,9 @@ export class TournamentTest {
   /** One share of a Pokemon's maximum, taken on the way in. */
   hazardDamage(m, share, events, what) {
     if (!(share > 0) || !alive(m)) return;
+    // MAGIC GUARD WALKS THROUGH THEM (V579). `builder/engine.js` has had this right all along
+    // (`if (hazards && ability === "magic guard")`); the turn engine never asked.
+    if (m.k?.magicGuard) return;
     m.hp -= share;
     // A REPLACEMENT WALKING INTO A HAZARD. `refill` is also the moment the page settles the
     // turn's health, so this lands in the same end-of-turn pass as a burn and used to come out

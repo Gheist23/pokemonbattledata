@@ -99,6 +99,10 @@ import {
   poisonFeeds, proofSet, statusProfitOption,
 } from "./status-profit.js";
 import { MAGIC_GUARD, guardsAgainstResidual, magicGuardOption } from "./magic-guard.js";
+import {
+  BLACK_SLUDGE, BLACK_SLUDGE_HEAL, BLACK_SLUDGE_HURT,
+  blackSludgeHeals, blackSludgeHurts, blackSludgeOption,
+} from "./black-sludge.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
  *
@@ -1903,7 +1907,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, magicGuardRule = TOURNAMENT_MAGIC_GUARD, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, magicGuardRule = TOURNAMENT_MAGIC_GUARD, blackSludgeRule = BLACK_SLUDGE, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1940,6 +1944,7 @@ export class TournamentTest {
     // can make the rule inert and show the world before it.
     this.statusProfitRule = statusProfitOption(statusProfitRule);
     this.magicGuardRule = tournamentMagicGuardOption(magicGuardRule);
+    this.blackSludgeRule = blackSludgeOption(blackSludgeRule);
     this.commanderRule = tournamentCommanderOption(commanderRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
@@ -1980,6 +1985,7 @@ export class TournamentTest {
     this.statusItemsOn = this.statusItemsRule >= 1;
     this.statusProfitOn = this.statusProfitRule >= 1;
     this.magicGuardOn = this.magicGuardRule >= 1;
+    this.blackSludgeOn = this.blackSludgeRule >= 1;
     // Nor does Commander (TOURNAMENT_COMMANDER): the Ability's name and Dondozo's are the rule.
     this.commanderOn = this.commanderRule >= 1;
     /**
@@ -2914,7 +2920,16 @@ export class TournamentTest {
       // Which fields of `st` a cure berry clears, or null for every other item.
       cures: CURE_BERRIES[item] || null,
       // A sixteenth back at the end of every turn.
-      leftovers: item === "leftovers" || item === "blacksludge",
+      //
+      // V580: AND BLACK SLUDGE IS NOT LEFTOVERS. It used to be an alias here, which healed
+      // every holder a sixteenth; the game heals only a Poison one and takes an eighth from
+      // everything else. Three flags rather than one, because the two halves are different
+      // fractions AND because `causeOf` and the log name the cause off the flag -- folding
+      // the mend back into `leftovers` would have a Black Sludge holder told it "restored a
+      // little health" with the wrong item named.
+      leftovers: item === "leftovers",
+      sludgeHeals: blackSludgeHeals(item, types, this.blackSludgeOn),
+      sludgeHurts: blackSludgeHurts(item, types, this.blackSludgeOn),
       // THREE ITEMS THE ENGINE HAD NEVER HEARD OF.
       //
       // Audited 20 Nov 2026 the way the move ops were: every item the meta actually brings, set
@@ -4212,6 +4227,34 @@ export class TournamentTest {
           if (SCREEN_KINDS.includes(kind) && screenTurns(board.sc[at], kind) > 0) {
             board.sc[at] = setScreenTurns(board.sc[at], kind, 0);
           }
+        }
+        continue;
+      }
+      if (fx.op === "hazard") {
+        // STONE AXE and CEASELESS EDGE lay their layer on the side they hit, and both are
+        // DAMAGING, so their ops arrive here and never reach `runEffectOps` -- the same trap
+        // `clear_screen` above was in. The branch there is the status-move one; this is its
+        // twin for a move that does damage first.
+        if (!this.hazardsOn || !board || !target) continue;
+        const kind = String(fx.hazard || "");
+        if (!HAZARD_SPEC[kind]) continue;
+        const at = target.s === 1 ? 1 : 0;
+        const have = hazardLayers(board.hz[at], kind);
+        const cap = Math.max(1, Math.trunc(Number(fx.max_layers) || 1));
+        if (have >= cap) continue;
+        board.hz[at] = setHazardLayers(board.hz[at], kind, have + 1);
+        continue;
+      }
+      if (fx.op === "clear_user_hazards" || fx.op === "clear_field_conditions"
+        || fx.op === "clear_substitutes_hazards") {
+        // RAPID SPIN -- which is the common one -- and MORTAL SPIN sweep the user's own side,
+        // and they are damaging too, so the reader in `runEffectOps` was out of their reach and
+        // a Rapid Spin cleared nothing at all.
+        if (!this.hazardsOn || !board) continue;
+        const scope = String(fx.scope || "");
+        const sides = fx.op === "clear_user_hazards" && scope !== "all" ? [att.s] : [0, 1];
+        for (const side of sides) {
+          if (board.hz[side]) board.hz[side] = 0;
         }
         continue;
       }
@@ -6912,6 +6955,17 @@ export class TournamentTest {
           // everything standing on the ground; sand and hail take a sixteenth from everything not
           // built for them. These are the four the comments promised and nothing delivered.
           if (m.k.leftovers) { m.resid -= 1 / 16; this.chargeWhy(m, "leftovers", -1 / 16); }
+          // V580. BLACK SLUDGE, both halves. The chip is residual damage, so V579's Magic
+          // Guard stands in front of it exactly as it does for the burn and the sandstorm;
+          // the MEND is not damage and is not gated, the same way Poison Heal is not.
+          if (m.k.sludgeHeals) {
+            m.resid -= BLACK_SLUDGE_HEAL;
+            this.chargeWhy(m, "sludgeheal", -BLACK_SLUDGE_HEAL);
+          }
+          if (m.k.sludgeHurts && !m.k.magicGuard) {
+            m.resid += BLACK_SLUDGE_HURT;
+            this.chargeWhy(m, "blacksludge", BLACK_SLUDGE_HURT);
+          }
           // AQUA RING, beside Leftovers and settled the same way.
           if (this.abilityOpsOn && m.aquaRing) { m.resid -= 1 / 16; this.chargeWhy(m, "aquaring", -1 / 16); }
           if (board && board.t === GRASSY && this.grounded(m)) {

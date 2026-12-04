@@ -1859,6 +1859,11 @@ export class PlayGame {
       if (m.k?.chippedBy && field.w === m.k.chippedBy) return WEATHERS[field.w] || "";
       if (field.t === TERRAINS.indexOf("Grassy") && m.u?.grounded) return "grassy";
       if (m.k?.leftovers) return "leftovers";
+      // V580: both halves here too. This is the fallback for a board settled with the
+      // recording off, so leaving the Sludge out would send a real health move to the bare
+      // "was worn down" -- V578 measured that exact silence over a bar going UP.
+      if (m.k?.sludgeHeals) return "sludgeheal";
+      if (m.k?.sludgeHurts) return "blacksludge";
       return "";
     };
 

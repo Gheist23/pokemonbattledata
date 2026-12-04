@@ -79,6 +79,11 @@ const RESIDUAL_SAID = {
   Snow: "was pelted by the hail",
   grassy: "was healed by the Grassy Terrain",
   leftovers: "restored a little health",
+  // V580, and two words rather than one: this table is one phrase per cause, and Black
+  // Sludge is the only item on the field that both heals and hurts depending on who holds
+  // it. One cause for each half, or the mend would read as the chip.
+  sludgeheal: "restored health with its Black Sludge",
+  blacksludge: "was hurt by the Black Sludge it was holding",
   // V578. Without this a Poison Heal holder's MEND fell through to the bare "was worn
   // down" -- the very line this table exists to stop, and over a health bar going UP.
   poisonheal: "restored health with Poison Heal",

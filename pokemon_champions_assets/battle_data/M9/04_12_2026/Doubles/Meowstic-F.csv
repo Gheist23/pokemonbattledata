@@ -1,37 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowstic-F,164,move,1,Expanding Force,98.5%,,,,,,,,
-Meowstic-F,164,move,2,Protect,91.3%,,,,,,,,
-Meowstic-F,164,move,3,Thunderbolt,73.8%,,,,,,,,
-Meowstic-F,164,move,4,Fake Out,36.4%,,,,,,,,
-Meowstic-F,164,move,5,Dark Pulse,33.5%,,,,,,,,
-Meowstic-F,164,move,6,Alluring Voice,24.8%,,,,,,,,
-Meowstic-F,164,move,7,Calm Mind,15.5%,,,,,,,,
-Meowstic-F,164,move,8,Nasty Plot,11.2%,,,,,,,,
-Meowstic-F,164,move,9,Shadow Ball,9.7%,,,,,,,,
-Meowstic-F,164,move,10,Helping Hand,1.5%,,,,,,,,
-Meowstic-F,164,held_item,1,Meowsticite,97.1%,,,,,,,,
-Meowstic-F,164,held_item,2,Eject Button,1.5%,,,,,,,,
-Meowstic-F,164,held_item,3,Adrenaline Orb,1.5%,,,,,,,,
+Meowstic-F,164,move,1,Expanding Force,98.8%,,,,,,,,
+Meowstic-F,164,move,2,Protect,86.1%,,,,,,,,
+Meowstic-F,164,move,3,Thunderbolt,74.1%,,,,,,,,
+Meowstic-F,164,move,4,Fake Out,41.3%,,,,,,,,
+Meowstic-F,164,move,5,Alluring Voice,34.0%,,,,,,,,
+Meowstic-F,164,move,6,Dark Pulse,27.0%,,,,,,,,
+Meowstic-F,164,move,7,Calm Mind,13.9%,,,,,,,,
+Meowstic-F,164,move,8,Shadow Ball,9.3%,,,,,,,,
+Meowstic-F,164,move,9,Nasty Plot,9.3%,,,,,,,,
+Meowstic-F,164,move,10,Hyper Beam,1.9%,,,,,,,,
+Meowstic-F,164,held_item,1,Meowsticite,95.8%,,,,,,,,
+Meowstic-F,164,held_item,2,Gyaradosite,1.9%,,,,,,,,
+Meowstic-F,164,held_item,3,Eject Button,1.2%,,,,,,,,
+Meowstic-F,164,held_item,4,Adrenaline Orb,1.2%,,,,,,,,
 Meowstic-F,164,teammate,1,Sneasler,,,,,,,,,
 Meowstic-F,164,teammate,2,Indeedee-F,,,,,,,,,
 Meowstic-F,164,teammate,3,Indeedee,,,,,,,,,
 Meowstic-F,164,teammate,4,Hatterene,,,,,,,,,
 Meowstic-F,164,teammate,5,Kingambit,,,,,,,,,
-Meowstic-F,164,teammate,6,Whimsicott,,,,,,,,,
-Meowstic-F,164,teammate,7,Torkoal,,,,,,,,,
-Meowstic-F,164,teammate,8,Emboar,,,,,,,,,
-Meowstic-F,164,teammate,9,Golisopod,,,,,,,,,
-Meowstic-F,164,teammate,10,Armarouge,,,,,,,,,
-Meowstic-F,164,stat_alignment,1,Timid,95.1%,Speed,Attack,,,,,,
-Meowstic-F,164,stat_alignment,2,Modest,3.9%,Sp. Atk,Attack,,,,,,
-Meowstic-F,164,stat_alignment,3,Quiet,1.0%,Sp. Atk,Speed,,,,,,
-Meowstic-F,164,stat_points,1,,57.8%,,,2,0,0,32,0,32
-Meowstic-F,164,stat_points,2,,15.5%,,,3,0,0,32,0,31
-Meowstic-F,164,stat_points,3,,8.7%,,,3,0,2,32,0,29
-Meowstic-F,164,stat_points,4,,7.3%,,,22,0,4,7,1,32
-Meowstic-F,164,stat_points,5,,4.4%,,,0,0,2,32,0,32
-Meowstic-F,164,stat_points,6,,2.4%,,,5,0,0,32,0,29
-Meowstic-F,164,stat_points,7,,1.5%,,,0,0,0,32,2,32
-Meowstic-F,164,stat_points,8,,1.5%,,,32,0,32,0,0,2
-Meowstic-F,164,stat_points,9,,1.0%,,,32,0,2,32,0,0
-Meowstic-F,164,ability,1,Competitive,100.0%,,,,,,,,
+Meowstic-F,164,teammate,6,Armarouge,,,,,,,,,
+Meowstic-F,164,teammate,7,Whimsicott,,,,,,,,,
+Meowstic-F,164,teammate,8,Torkoal,,,,,,,,,
+Meowstic-F,164,teammate,9,Emboar,,,,,,,,,
+Meowstic-F,164,teammate,10,Golisopod,,,,,,,,,
+Meowstic-F,164,stat_alignment,1,Timid,94.2%,Speed,Attack,,,,,,
+Meowstic-F,164,stat_alignment,2,Modest,3.1%,Sp. Atk,Attack,,,,,,
+Meowstic-F,164,stat_alignment,3,Hardy,1.9%,,,,,,,,
+Meowstic-F,164,stat_alignment,4,Quiet,0.8%,Sp. Atk,Speed,,,,,,
+Meowstic-F,164,stat_points,1,,56.0%,,,2,0,0,32,0,32
+Meowstic-F,164,stat_points,2,,12.4%,,,3,0,0,32,0,31
+Meowstic-F,164,stat_points,3,,12.4%,,,22,0,4,7,1,32
+Meowstic-F,164,stat_points,4,,6.9%,,,3,0,2,32,0,29
+Meowstic-F,164,stat_points,5,,5.0%,,,0,0,2,32,0,32
+Meowstic-F,164,stat_points,6,,1.9%,,,0,0,0,0,0,0
+Meowstic-F,164,stat_points,7,,1.9%,,,5,0,0,32,0,29
+Meowstic-F,164,stat_points,8,,1.2%,,,0,0,0,32,2,32
+Meowstic-F,164,stat_points,9,,1.2%,,,32,0,32,0,0,2
+Meowstic-F,164,stat_points,10,,0.8%,,,32,0,2,32,0,0
+Meowstic-F,164,ability,1,Competitive,98.1%,,,,,,,,
+Meowstic-F,164,ability,2,Keen Eye,1.9%,,,,,,,,

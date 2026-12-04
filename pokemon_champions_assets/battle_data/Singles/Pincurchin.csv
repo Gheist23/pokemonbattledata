@@ -1,50 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pincurchin,217,move,1,Rising Voltage,92.7%,,,,,,,,
-Pincurchin,217,move,2,Memento,74.6%,,,,,,,,
-Pincurchin,217,move,3,Sucker Punch,52.2%,,,,,,,,
-Pincurchin,217,move,4,Spikes,49.3%,,,,,,,,
-Pincurchin,217,move,5,Scald,43.4%,,,,,,,,
-Pincurchin,217,move,6,Hydro Pump,13.2%,,,,,,,,
-Pincurchin,217,move,7,Pain Split,11.2%,,,,,,,,
-Pincurchin,217,move,8,Thunderbolt,9.8%,,,,,,,,
-Pincurchin,217,move,9,Toxic Spikes,9.3%,,,,,,,,
-Pincurchin,217,move,10,Thunder Wave,8.8%,,,,,,,,
-Pincurchin,217,held_item,1,Terrain Extender,62.4%,,,,,,,,
-Pincurchin,217,held_item,2,Choice Specs,13.2%,,,,,,,,
-Pincurchin,217,held_item,3,Focus Sash,11.7%,,,,,,,,
-Pincurchin,217,held_item,4,Life Orb,4.9%,,,,,,,,
-Pincurchin,217,held_item,5,Eject Button,3.4%,,,,,,,,
-Pincurchin,217,held_item,6,Air Balloon,2.0%,,,,,,,,
-Pincurchin,217,held_item,7,Magnet,1.0%,,,,,,,,
-Pincurchin,217,held_item,8,Damp Rock,1.0%,,,,,,,,
-Pincurchin,217,held_item,9,Electric Seed,0.5%,,,,,,,,
-Pincurchin,217,teammate,1,Regieleki,,,,,,,,,
-Pincurchin,217,teammate,2,Raichu-Alola,,,,,,,,,
-Pincurchin,217,teammate,3,Gyarados,,,,,,,,,
-Pincurchin,217,teammate,4,Garchomp,,,,,,,,,
-Pincurchin,217,teammate,5,Corviknight,,,,,,,,,
-Pincurchin,217,teammate,6,Golisopod,,,,,,,,,
-Pincurchin,217,teammate,7,Staraptor,,,,,,,,,
-Pincurchin,217,teammate,8,Aegislash,,,,,,,,,
-Pincurchin,217,teammate,9,Heatran,,,,,,,,,
-Pincurchin,217,teammate,10,Tatsugiri-Droopy,,,,,,,,,
-Pincurchin,217,stat_alignment,1,Bold,43.4%,Defense,Attack,,,,,,
-Pincurchin,217,stat_alignment,2,Quiet,25.4%,Sp. Atk,Speed,,,,,,
-Pincurchin,217,stat_alignment,3,Relaxed,13.2%,Defense,Speed,,,,,,
-Pincurchin,217,stat_alignment,4,Modest,6.3%,Sp. Atk,Attack,,,,,,
-Pincurchin,217,stat_alignment,5,Calm,5.9%,Sp. Def,Attack,,,,,,
-Pincurchin,217,stat_alignment,6,Brave,2.9%,Attack,Speed,,,,,,
-Pincurchin,217,stat_alignment,7,Rash,2.4%,Sp. Atk,Sp. Def,,,,,,
-Pincurchin,217,stat_alignment,8,Adamant,0.5%,Attack,Sp. Atk,,,,,,
-Pincurchin,217,stat_points,1,,32.7%,,,32,0,32,0,2,0
-Pincurchin,217,stat_points,2,,20.0%,,,32,0,2,32,0,0
-Pincurchin,217,stat_points,3,,8.8%,,,32,0,25,0,9,0
-Pincurchin,217,stat_points,4,,5.9%,,,0,0,32,2,32,0
-Pincurchin,217,stat_points,5,,5.4%,,,2,32,0,32,0,0
-Pincurchin,217,stat_points,6,,4.9%,,,32,0,14,0,20,0
-Pincurchin,217,stat_points,7,,4.4%,,,32,0,32,2,0,0
-Pincurchin,217,stat_points,8,,3.4%,,,32,0,11,14,9,0
-Pincurchin,217,stat_points,9,,2.9%,,,32,2,0,32,0,0
-Pincurchin,217,stat_points,10,,2.4%,,,0,32,6,0,28,0
-Pincurchin,217,ability,1,Electric Surge,95.1%,,,,,,,,
-Pincurchin,217,ability,2,Lightning Rod,4.9%,,,,,,,,
+Pincurchin,214,move,1,Rising Voltage,84.7%,,,,,,,,
+Pincurchin,214,move,2,Memento,73.9%,,,,,,,,
+Pincurchin,214,move,3,Sucker Punch,51.4%,,,,,,,,
+Pincurchin,214,move,4,Spikes,49.0%,,,,,,,,
+Pincurchin,214,move,5,Scald,36.5%,,,,,,,,
+Pincurchin,214,move,6,Thunder Wave,14.9%,,,,,,,,
+Pincurchin,214,move,7,Self-Destruct,14.1%,,,,,,,,
+Pincurchin,214,move,8,Toxic Spikes,10.8%,,,,,,,,
+Pincurchin,214,move,9,Hydro Pump,10.8%,,,,,,,,
+Pincurchin,214,move,10,Pain Split,10.0%,,,,,,,,
+Pincurchin,214,held_item,1,Terrain Extender,63.5%,,,,,,,,
+Pincurchin,214,held_item,2,Focus Sash,11.6%,,,,,,,,
+Pincurchin,214,held_item,3,Choice Specs,10.8%,,,,,,,,
+Pincurchin,214,held_item,4,Eject Button,4.4%,,,,,,,,
+Pincurchin,214,held_item,5,Life Orb,4.0%,,,,,,,,
+Pincurchin,214,held_item,6,Assault Vest,2.0%,,,,,,,,
+Pincurchin,214,held_item,7,Air Balloon,1.6%,,,,,,,,
+Pincurchin,214,held_item,8,Magnet,0.8%,,,,,,,,
+Pincurchin,214,held_item,9,Damp Rock,0.8%,,,,,,,,
+Pincurchin,214,held_item,10,Electric Seed,0.4%,,,,,,,,
+Pincurchin,214,teammate,1,Regieleki,,,,,,,,,
+Pincurchin,214,teammate,2,Raichu-Alola,,,,,,,,,
+Pincurchin,214,teammate,3,Garchomp,,,,,,,,,
+Pincurchin,214,teammate,4,Golisopod,,,,,,,,,
+Pincurchin,214,teammate,5,Gyarados,,,,,,,,,
+Pincurchin,214,teammate,6,Corviknight,,,,,,,,,
+Pincurchin,214,teammate,7,Blastoise,,,,,,,,,
+Pincurchin,214,teammate,8,Primarina,,,,,,,,,
+Pincurchin,214,teammate,9,Staraptor,,,,,,,,,
+Pincurchin,214,teammate,10,Aegislash,,,,,,,,,
+Pincurchin,214,stat_alignment,1,Bold,36.5%,Defense,Attack,,,,,,
+Pincurchin,214,stat_alignment,2,Quiet,24.9%,Sp. Atk,Speed,,,,,,
+Pincurchin,214,stat_alignment,3,Relaxed,18.9%,Defense,Speed,,,,,,
+Pincurchin,214,stat_alignment,4,Modest,6.0%,Sp. Atk,Attack,,,,,,
+Pincurchin,214,stat_alignment,5,Calm,4.8%,Sp. Def,Attack,,,,,,
+Pincurchin,214,stat_alignment,6,Adamant,3.6%,Attack,Sp. Atk,,,,,,
+Pincurchin,214,stat_alignment,7,Brave,2.4%,Attack,Speed,,,,,,
+Pincurchin,214,stat_alignment,8,Rash,2.0%,Sp. Atk,Sp. Def,,,,,,
+Pincurchin,214,stat_alignment,9,Impish,0.8%,Defense,Sp. Atk,,,,,,
+Pincurchin,214,stat_points,1,,34.5%,,,32,0,32,0,2,0
+Pincurchin,214,stat_points,2,,16.5%,,,32,0,2,32,0,0
+Pincurchin,214,stat_points,3,,7.2%,,,32,0,25,0,9,0
+Pincurchin,214,stat_points,4,,4.8%,,,0,0,32,2,32,0
+Pincurchin,214,stat_points,5,,4.4%,,,2,32,0,32,0,0
+Pincurchin,214,stat_points,6,,4.0%,,,32,0,14,0,20,0
+Pincurchin,214,stat_points,7,,4.0%,,,32,0,32,2,0,0
+Pincurchin,214,stat_points,8,,3.6%,,,32,32,0,0,2,0
+Pincurchin,214,stat_points,9,,2.8%,,,32,0,11,14,9,0
+Pincurchin,214,stat_points,10,,2.4%,,,32,2,0,32,0,0
+Pincurchin,214,ability,1,Electric Surge,96.0%,,,,,,,,
+Pincurchin,214,ability,2,Lightning Rod,4.0%,,,,,,,,

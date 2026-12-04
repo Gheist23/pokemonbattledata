@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Liepard,235,move,1,Encore,82.7%,,,,,,,,
-Liepard,235,move,2,Foul Play,71.2%,,,,,,,,
-Liepard,235,move,3,U-turn,40.3%,,,,,,,,
-Liepard,235,move,4,Taunt,39.6%,,,,,,,,
-Liepard,235,move,5,Protect,20.9%,,,,,,,,
-Liepard,235,move,6,Substitute,18.7%,,,,,,,,
-Liepard,235,move,7,Copycat,18.0%,,,,,,,,
-Liepard,235,move,8,Nasty Plot,17.3%,,,,,,,,
-Liepard,235,move,9,Dark Pulse,15.1%,,,,,,,,
-Liepard,235,move,10,Grass Knot,15.1%,,,,,,,,
-Liepard,235,held_item,1,Air Balloon,39.6%,,,,,,,,
-Liepard,235,held_item,2,Focus Sash,37.4%,,,,,,,,
-Liepard,235,held_item,3,Bright Powder,10.1%,,,,,,,,
-Liepard,235,held_item,4,Black Glasses,8.6%,,,,,,,,
-Liepard,235,held_item,5,Eject Button,2.9%,,,,,,,,
-Liepard,235,held_item,6,Leftovers,0.7%,,,,,,,,
-Liepard,235,held_item,7,Flame Orb,0.7%,,,,,,,,
-Liepard,235,teammate,1,Raichu,,,,,,,,,
-Liepard,235,teammate,2,Victreebel,,,,,,,,,
-Liepard,235,teammate,3,Volcarona,,,,,,,,,
-Liepard,235,teammate,4,Aurorus,,,,,,,,,
-Liepard,235,teammate,5,Grapploct,,,,,,,,,
-Liepard,235,teammate,6,Primarina,,,,,,,,,
-Liepard,235,teammate,7,Abomasnow,,,,,,,,,
-Liepard,235,teammate,8,Indeedee,,,,,,,,,
-Liepard,235,teammate,9,Machamp,,,,,,,,,
-Liepard,235,teammate,10,Swampert,,,,,,,,,
-Liepard,235,stat_alignment,1,Jolly,40.3%,Speed,Sp. Atk,,,,,,
-Liepard,235,stat_alignment,2,Bold,25.2%,Defense,Attack,,,,,,
-Liepard,235,stat_alignment,3,Modest,18.0%,Sp. Atk,Attack,,,,,,
-Liepard,235,stat_alignment,4,Impish,11.5%,Defense,Sp. Atk,,,,,,
-Liepard,235,stat_alignment,5,Lonely,3.6%,Attack,Defense,,,,,,
-Liepard,235,stat_alignment,6,Adamant,1.4%,Attack,Sp. Atk,,,,,,
-Liepard,235,stat_points,1,,39.6%,,,2,32,0,0,0,32
-Liepard,235,stat_points,2,,17.3%,,,0,0,32,0,2,32
-Liepard,235,stat_points,3,,15.1%,,,0,0,0,32,0,32
-Liepard,235,stat_points,4,,10.1%,,,32,0,32,0,0,2
-Liepard,235,stat_points,5,,8.6%,,,30,4,32,0,0,0
-Liepard,235,stat_points,6,,2.9%,,,32,0,0,32,2,0
-Liepard,235,stat_points,7,,2.2%,,,0,32,0,32,0,2
-Liepard,235,stat_points,8,,1.4%,,,0,32,0,0,2,32
-Liepard,235,stat_points,9,,1.4%,,,32,32,0,0,2,0
-Liepard,235,stat_points,10,,0.7%,,,32,0,32,0,2,0
-Liepard,235,ability,1,Prankster,84.9%,,,,,,,,
-Liepard,235,ability,2,Unburden,15.1%,,,,,,,,
+Liepard,233,move,1,Encore,77.9%,,,,,,,,
+Liepard,233,move,2,Foul Play,67.5%,,,,,,,,
+Liepard,233,move,3,U-turn,37.0%,,,,,,,,
+Liepard,233,move,4,Taunt,36.4%,,,,,,,,
+Liepard,233,move,5,Nasty Plot,22.1%,,,,,,,,
+Liepard,233,move,6,Dark Pulse,20.1%,,,,,,,,
+Liepard,233,move,7,Burning Jealousy,20.1%,,,,,,,,
+Liepard,233,move,8,Substitute,19.5%,,,,,,,,
+Liepard,233,move,9,Protect,18.8%,,,,,,,,
+Liepard,233,move,10,Copycat,18.8%,,,,,,,,
+Liepard,233,held_item,1,Air Balloon,36.4%,,,,,,,,
+Liepard,233,held_item,2,Focus Sash,35.7%,,,,,,,,
+Liepard,233,held_item,3,Black Glasses,10.4%,,,,,,,,
+Liepard,233,held_item,4,Bright Powder,9.1%,,,,,,,,
+Liepard,233,held_item,5,Normal Gem,4.5%,,,,,,,,
+Liepard,233,held_item,6,Eject Button,2.6%,,,,,,,,
+Liepard,233,held_item,7,Leftovers,0.6%,,,,,,,,
+Liepard,233,held_item,8,Flame Orb,0.6%,,,,,,,,
+Liepard,233,teammate,1,Raichu,,,,,,,,,
+Liepard,233,teammate,2,Victreebel,,,,,,,,,
+Liepard,233,teammate,3,Volcarona,,,,,,,,,
+Liepard,233,teammate,4,Aurorus,,,,,,,,,
+Liepard,233,teammate,5,Grapploct,,,,,,,,,
+Liepard,233,teammate,6,Primarina,,,,,,,,,
+Liepard,233,teammate,7,Abomasnow,,,,,,,,,
+Liepard,233,teammate,8,Indeedee,,,,,,,,,
+Liepard,233,teammate,9,Machamp,,,,,,,,,
+Liepard,233,teammate,10,Swampert,,,,,,,,,
+Liepard,233,stat_alignment,1,Jolly,37.0%,Speed,Sp. Atk,,,,,,
+Liepard,233,stat_alignment,2,Modest,22.7%,Sp. Atk,Attack,,,,,,
+Liepard,233,stat_alignment,3,Bold,22.7%,Defense,Attack,,,,,,
+Liepard,233,stat_alignment,4,Impish,13.0%,Defense,Sp. Atk,,,,,,
+Liepard,233,stat_alignment,5,Lonely,3.2%,Attack,Defense,,,,,,
+Liepard,233,stat_alignment,6,Adamant,1.3%,Attack,Sp. Atk,,,,,,
+Liepard,233,stat_points,1,,36.4%,,,2,32,0,0,0,32
+Liepard,233,stat_points,2,,15.6%,,,0,0,0,32,0,32
+Liepard,233,stat_points,3,,15.6%,,,0,0,32,0,2,32
+Liepard,233,stat_points,4,,10.4%,,,30,4,32,0,0,0
+Liepard,233,stat_points,5,,9.1%,,,32,0,32,0,0,2
+Liepard,233,stat_points,6,,4.5%,,,15,0,0,32,0,19
+Liepard,233,stat_points,7,,2.6%,,,32,0,0,32,2,0
+Liepard,233,stat_points,8,,1.9%,,,0,32,0,32,0,2
+Liepard,233,stat_points,9,,1.3%,,,0,32,0,0,2,32
+Liepard,233,stat_points,10,,1.3%,,,32,32,0,0,2,0
+Liepard,233,ability,1,Prankster,79.9%,,,,,,,,
+Liepard,233,ability,2,Unburden,20.1%,,,,,,,,

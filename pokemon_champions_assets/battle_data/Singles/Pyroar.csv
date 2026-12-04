@@ -1,37 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pyroar,157,move,1,Flamethrower,82.7%,,,,,,,,
-Pyroar,157,move,2,Scorching Sands,69.5%,,,,,,,,
-Pyroar,157,move,3,Overheat,66.2%,,,,,,,,
-Pyroar,157,move,4,Hyper Voice,45.8%,,,,,,,,
-Pyroar,157,move,5,Yawn,33.1%,,,,,,,,
-Pyroar,157,move,6,Dark Pulse,31.7%,,,,,,,,
-Pyroar,157,move,7,Flame Charge,14.7%,,,,,,,,
-Pyroar,157,move,8,Substitute,13.6%,,,,,,,,
-Pyroar,157,move,9,Hyper Beam,8.6%,,,,,,,,
-Pyroar,157,move,10,Sunny Day,7.0%,,,,,,,,
-Pyroar,157,held_item,1,Pyroarite,100.0%,,,,,,,,
-Pyroar,157,teammate,1,Primarina,,,,,,,,,
-Pyroar,157,teammate,2,Gyarados,,,,,,,,,
-Pyroar,157,teammate,3,Zangoose,,,,,,,,,
-Pyroar,157,teammate,4,Garchomp,,,,,,,,,
-Pyroar,157,teammate,5,Araquanid,,,,,,,,,
-Pyroar,157,teammate,6,Skarmory,,,,,,,,,
-Pyroar,157,teammate,7,Tyranitar,,,,,,,,,
-Pyroar,157,teammate,8,Golisopod,,,,,,,,,
-Pyroar,157,teammate,9,Latias,,,,,,,,,
-Pyroar,157,teammate,10,Gholdengo,,,,,,,,,
-Pyroar,157,stat_alignment,1,Timid,54.4%,Speed,Attack,,,,,,
-Pyroar,157,stat_alignment,2,Modest,45.6%,Sp. Atk,Attack,,,,,,
-Pyroar,157,stat_points,1,,38.1%,,,2,0,0,32,0,32
-Pyroar,157,stat_points,2,,12.1%,,,0,0,2,32,0,32
-Pyroar,157,stat_points,3,,9.0%,,,10,0,0,32,0,24
-Pyroar,157,stat_points,4,,8.4%,,,32,0,2,32,0,0
-Pyroar,157,stat_points,5,,6.1%,,,4,0,0,32,0,30
-Pyroar,157,stat_points,6,,5.0%,,,15,0,0,0,18,32
-Pyroar,157,stat_points,7,,3.4%,,,2,0,32,32,0,0
-Pyroar,157,stat_points,8,,2.3%,,,14,0,0,32,0,20
-Pyroar,157,stat_points,9,,2.3%,,,14,0,1,32,0,19
-Pyroar,157,stat_points,10,,2.0%,,,32,0,0,11,19,4
-Pyroar,157,ability,1,Unnerve,77.0%,,,,,,,,
-Pyroar,157,ability,2,Rivalry,13.4%,,,,,,,,
-Pyroar,157,ability,3,Moxie,9.6%,,,,,,,,
+Pyroar,158,move,1,Flamethrower,82.1%,,,,,,,,
+Pyroar,158,move,2,Scorching Sands,70.0%,,,,,,,,
+Pyroar,158,move,3,Overheat,66.2%,,,,,,,,
+Pyroar,158,move,4,Hyper Voice,45.2%,,,,,,,,
+Pyroar,158,move,5,Yawn,33.6%,,,,,,,,
+Pyroar,158,move,6,Dark Pulse,31.5%,,,,,,,,
+Pyroar,158,move,7,Flame Charge,15.7%,,,,,,,,
+Pyroar,158,move,8,Substitute,13.0%,,,,,,,,
+Pyroar,158,move,9,Hyper Beam,8.6%,,,,,,,,
+Pyroar,158,move,10,Taunt,7.9%,,,,,,,,
+Pyroar,158,held_item,1,Pyroarite,99.5%,,,,,,,,
+Pyroar,158,held_item,2,Choice Specs,0.3%,,,,,,,,
+Pyroar,158,held_item,3,Assault Vest,0.3%,,,,,,,,
+Pyroar,158,teammate,1,Primarina,,,,,,,,,
+Pyroar,158,teammate,2,Zangoose,,,,,,,,,
+Pyroar,158,teammate,3,Gyarados,,,,,,,,,
+Pyroar,158,teammate,4,Garchomp,,,,,,,,,
+Pyroar,158,teammate,5,Araquanid,,,,,,,,,
+Pyroar,158,teammate,6,Golisopod,,,,,,,,,
+Pyroar,158,teammate,7,Skarmory,,,,,,,,,
+Pyroar,158,teammate,8,Tyranitar,,,,,,,,,
+Pyroar,158,teammate,9,Latias,,,,,,,,,
+Pyroar,158,teammate,10,Meowscarada,,,,,,,,,
+Pyroar,158,stat_alignment,1,Timid,54.1%,Speed,Attack,,,,,,
+Pyroar,158,stat_alignment,2,Modest,45.7%,Sp. Atk,Attack,,,,,,
+Pyroar,158,stat_alignment,3,Hasty,0.3%,Speed,Defense,,,,,,
+Pyroar,158,stat_points,1,,41.8%,,,2,0,0,32,0,32
+Pyroar,158,stat_points,2,,11.1%,,,0,0,2,32,0,32
+Pyroar,158,stat_points,3,,8.2%,,,32,0,2,32,0,0
+Pyroar,158,stat_points,4,,8.1%,,,10,0,0,32,0,24
+Pyroar,158,stat_points,5,,5.5%,,,4,0,0,32,0,30
+Pyroar,158,stat_points,6,,4.5%,,,15,0,0,0,18,32
+Pyroar,158,stat_points,7,,3.1%,,,2,0,32,32,0,0
+Pyroar,158,stat_points,8,,2.8%,,,14,0,0,32,0,20
+Pyroar,158,stat_points,9,,2.1%,,,14,0,1,32,0,19
+Pyroar,158,stat_points,10,,1.8%,,,32,0,0,11,19,4
+Pyroar,158,ability,1,Unnerve,76.3%,,,,,,,,
+Pyroar,158,ability,2,Rivalry,14.3%,,,,,,,,
+Pyroar,158,ability,3,Moxie,9.4%,,,,,,,,

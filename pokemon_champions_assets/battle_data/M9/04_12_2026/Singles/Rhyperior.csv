@@ -1,49 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rhyperior,186,move,1,Earthquake,85.4%,,,,,,,,
-Rhyperior,186,move,2,Temper Flare,46.5%,,,,,,,,
-Rhyperior,186,move,3,Stone Edge,45.4%,,,,,,,,
-Rhyperior,186,move,4,Ice Punch,40.6%,,,,,,,,
-Rhyperior,186,move,5,Metal Burst,27.3%,,,,,,,,
-Rhyperior,186,move,6,Supercell Slam,24.2%,,,,,,,,
-Rhyperior,186,move,7,Avalanche,15.5%,,,,,,,,
-Rhyperior,186,move,8,Endeavor,14.6%,,,,,,,,
-Rhyperior,186,move,9,Stomping Tantrum,14.6%,,,,,,,,
-Rhyperior,186,move,10,Fire Punch,13.8%,,,,,,,,
-Rhyperior,186,held_item,1,Assault Vest,49.3%,,,,,,,,
-Rhyperior,186,held_item,2,Focus Sash,18.0%,,,,,,,,
-Rhyperior,186,held_item,3,Sitrus Berry,8.7%,,,,,,,,
-Rhyperior,186,held_item,4,Expert Belt,8.2%,,,,,,,,
-Rhyperior,186,held_item,5,Choice Band,6.2%,,,,,,,,
-Rhyperior,186,held_item,6,Weakness Policy,5.1%,,,,,,,,
-Rhyperior,186,held_item,7,Lum Berry,2.0%,,,,,,,,
-Rhyperior,186,held_item,8,Rindo Berry,0.8%,,,,,,,,
-Rhyperior,186,held_item,9,Shuca Berry,0.8%,,,,,,,,
-Rhyperior,186,held_item,10,Life Orb,0.6%,,,,,,,,
-Rhyperior,186,teammate,1,Greninja-Bond,,,,,,,,,
-Rhyperior,186,teammate,2,Primarina,,,,,,,,,
-Rhyperior,186,teammate,3,Dragonite,,,,,,,,,
-Rhyperior,186,teammate,4,Heatran,,,,,,,,,
-Rhyperior,186,teammate,5,Lucario,,,,,,,,,
-Rhyperior,186,teammate,6,Golisopod,,,,,,,,,
-Rhyperior,186,teammate,7,Tyranitar,,,,,,,,,
-Rhyperior,186,teammate,8,Latios,,,,,,,,,
-Rhyperior,186,teammate,9,Zangoose,,,,,,,,,
-Rhyperior,186,teammate,10,Whimsicott,,,,,,,,,
-Rhyperior,186,stat_alignment,1,Adamant,86.5%,Attack,Sp. Atk,,,,,,
-Rhyperior,186,stat_alignment,2,Careful,7.6%,Sp. Def,Sp. Atk,,,,,,
-Rhyperior,186,stat_alignment,3,Brave,2.5%,Attack,Speed,,,,,,
-Rhyperior,186,stat_alignment,4,Calm,2.3%,Sp. Def,Attack,,,,,,
-Rhyperior,186,stat_alignment,5,Impish,0.8%,Defense,Sp. Atk,,,,,,
-Rhyperior,186,stat_alignment,6,Jolly,0.3%,Speed,Sp. Atk,,,,,,
-Rhyperior,186,stat_points,1,,25.1%,,,32,32,2,0,0,0
-Rhyperior,186,stat_points,2,,12.7%,,,0,32,0,0,32,2
-Rhyperior,186,stat_points,3,,9.9%,,,32,32,0,0,2,0
-Rhyperior,186,stat_points,4,,6.5%,,,32,2,0,0,32,0
-Rhyperior,186,stat_points,5,,4.5%,,,31,32,0,0,3,0
-Rhyperior,186,stat_points,6,,4.2%,,,2,32,0,0,32,0
-Rhyperior,186,stat_points,7,,3.9%,,,30,32,0,0,0,4
-Rhyperior,186,stat_points,8,,3.4%,,,1,32,3,0,0,30
-Rhyperior,186,stat_points,9,,3.1%,,,31,32,0,0,1,2
-Rhyperior,186,stat_points,10,,2.5%,,,15,20,0,0,6,25
-Rhyperior,186,ability,1,Solid Rock,99.4%,,,,,,,,
-Rhyperior,186,ability,2,Lightning Rod,0.6%,,,,,,,,
+Rhyperior,184,move,1,Earthquake,80.6%,,,,,,,,
+Rhyperior,184,move,2,Temper Flare,47.5%,,,,,,,,
+Rhyperior,184,move,3,Stone Edge,42.4%,,,,,,,,
+Rhyperior,184,move,4,Ice Punch,38.9%,,,,,,,,
+Rhyperior,184,move,5,Metal Burst,31.6%,,,,,,,,
+Rhyperior,184,move,6,Supercell Slam,23.4%,,,,,,,,
+Rhyperior,184,move,7,Endeavor,19.4%,,,,,,,,
+Rhyperior,184,move,8,Stomping Tantrum,19.4%,,,,,,,,
+Rhyperior,184,move,9,Rock Blast,14.3%,,,,,,,,
+Rhyperior,184,move,10,Fire Punch,14.3%,,,,,,,,
+Rhyperior,184,held_item,1,Assault Vest,46.6%,,,,,,,,
+Rhyperior,184,held_item,2,Focus Sash,23.7%,,,,,,,,
+Rhyperior,184,held_item,3,Sitrus Berry,7.3%,,,,,,,,
+Rhyperior,184,held_item,4,Expert Belt,6.8%,,,,,,,,
+Rhyperior,184,held_item,5,Weakness Policy,6.6%,,,,,,,,
+Rhyperior,184,held_item,6,Choice Band,5.4%,,,,,,,,
+Rhyperior,184,held_item,7,Lum Berry,1.6%,,,,,,,,
+Rhyperior,184,held_item,8,Rindo Berry,0.7%,,,,,,,,
+Rhyperior,184,held_item,9,Shuca Berry,0.7%,,,,,,,,
+Rhyperior,184,held_item,10,Life Orb,0.5%,,,,,,,,
+Rhyperior,184,teammate,1,Greninja-Bond,,,,,,,,,
+Rhyperior,184,teammate,2,Dragonite,,,,,,,,,
+Rhyperior,184,teammate,3,Zangoose,,,,,,,,,
+Rhyperior,184,teammate,4,Lucario,,,,,,,,,
+Rhyperior,184,teammate,5,Heatran,,,,,,,,,
+Rhyperior,184,teammate,6,Whimsicott,,,,,,,,,
+Rhyperior,184,teammate,7,Primarina,,,,,,,,,
+Rhyperior,184,teammate,8,Golisopod,,,,,,,,,
+Rhyperior,184,teammate,9,Tyranitar,,,,,,,,,
+Rhyperior,184,teammate,10,Latios,,,,,,,,,
+Rhyperior,184,stat_alignment,1,Adamant,85.9%,Attack,Sp. Atk,,,,,,
+Rhyperior,184,stat_alignment,2,Careful,6.3%,Sp. Def,Sp. Atk,,,,,,
+Rhyperior,184,stat_alignment,3,Brave,2.6%,Attack,Speed,,,,,,
+Rhyperior,184,stat_alignment,4,Jolly,2.3%,Speed,Sp. Atk,,,,,,
+Rhyperior,184,stat_alignment,5,Calm,2.1%,Sp. Def,Attack,,,,,,
+Rhyperior,184,stat_alignment,6,Impish,0.7%,Defense,Sp. Atk,,,,,,
+Rhyperior,184,stat_points,1,,31.1%,,,32,32,2,0,0,0
+Rhyperior,184,stat_points,2,,12.2%,,,0,32,0,0,32,2
+Rhyperior,184,stat_points,3,,8.2%,,,32,32,0,0,2,0
+Rhyperior,184,stat_points,4,,5.4%,,,32,2,0,0,32,0
+Rhyperior,184,stat_points,5,,3.7%,,,31,32,0,0,3,0
+Rhyperior,184,stat_points,6,,3.5%,,,2,32,0,0,32,0
+Rhyperior,184,stat_points,7,,3.3%,,,30,32,0,0,0,4
+Rhyperior,184,stat_points,8,,2.8%,,,1,32,3,0,0,30
+Rhyperior,184,stat_points,9,,2.6%,,,31,32,0,0,1,2
+Rhyperior,184,stat_points,10,,2.3%,,,1,32,0,0,1,32
+Rhyperior,184,ability,1,Solid Rock,98.1%,,,,,,,,
+Rhyperior,184,ability,2,Reckless,1.4%,,,,,,,,
+Rhyperior,184,ability,3,Lightning Rod,0.5%,,,,,,,,

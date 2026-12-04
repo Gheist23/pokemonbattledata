@@ -1,41 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Noivern,191,move,1,Tailwind,93.9%,,,,,,,,
-Noivern,191,move,2,Air Slash,71.2%,,,,,,,,
-Noivern,191,move,3,Draco Meteor,62.9%,,,,,,,,
-Noivern,191,move,4,Super Fang,43.9%,,,,,,,,
-Noivern,191,move,5,Protect,35.6%,,,,,,,,
-Noivern,191,move,6,Taunt,27.3%,,,,,,,,
-Noivern,191,move,7,Dragon Pulse,16.7%,,,,,,,,
-Noivern,191,move,8,Air Cutter,11.4%,,,,,,,,
-Noivern,191,move,9,Flamethrower,10.6%,,,,,,,,
-Noivern,191,move,10,Dragon Cheer,6.8%,,,,,,,,
-Noivern,191,held_item,1,Focus Sash,73.5%,,,,,,,,
-Noivern,191,held_item,2,Sitrus Berry,10.6%,,,,,,,,
-Noivern,191,held_item,3,Choice Specs,6.1%,,,,,,,,
-Noivern,191,held_item,4,Haban Berry,5.3%,,,,,,,,
-Noivern,191,held_item,5,Choice Scarf,3.0%,,,,,,,,
-Noivern,191,held_item,6,Yache Berry,0.8%,,,,,,,,
-Noivern,191,held_item,7,Normal Gem,0.8%,,,,,,,,
-Noivern,191,teammate,1,Regieleki,,,,,,,,,
-Noivern,191,teammate,2,Kingambit,,,,,,,,,
-Noivern,191,teammate,3,Milotic,,,,,,,,,
-Noivern,191,teammate,4,Sneasler,,,,,,,,,
-Noivern,191,teammate,5,Froslass,,,,,,,,,
-Noivern,191,teammate,6,Tatsugiri,,,,,,,,,
-Noivern,191,teammate,7,Rillaboom,,,,,,,,,
-Noivern,191,teammate,8,Armarouge,,,,,,,,,
-Noivern,191,teammate,9,Tsareena,,,,,,,,,
-Noivern,191,teammate,10,Overqwil,,,,,,,,,
-Noivern,191,stat_alignment,1,Timid,96.2%,Speed,Attack,,,,,,
-Noivern,191,stat_alignment,2,Modest,3.8%,Sp. Atk,Attack,,,,,,
-Noivern,191,stat_points,1,,66.7%,,,2,0,0,32,0,32
-Noivern,191,stat_points,2,,10.6%,,,32,0,1,0,1,32
-Noivern,191,stat_points,3,,9.1%,,,0,0,2,32,0,32
-Noivern,191,stat_points,4,,5.3%,,,1,0,2,32,1,30
-Noivern,191,stat_points,5,,3.8%,,,1,0,0,32,1,32
-Noivern,191,stat_points,6,,3.0%,,,32,0,0,2,0,32
-Noivern,191,stat_points,7,,0.8%,,,4,0,0,32,0,30
-Noivern,191,stat_points,8,,0.8%,,,12,0,2,32,4,16
-Noivern,191,ability,1,Infiltrator,47.7%,,,,,,,,
-Noivern,191,ability,2,Frisk,31.8%,,,,,,,,
-Noivern,191,ability,3,Telepathy,20.5%,,,,,,,,
+Noivern,185,move,1,Tailwind,95.3%,,,,,,,,
+Noivern,185,move,2,Air Slash,77.2%,,,,,,,,
+Noivern,185,move,3,Draco Meteor,53.2%,,,,,,,,
+Noivern,185,move,4,Super Fang,52.0%,,,,,,,,
+Noivern,185,move,5,Taunt,36.8%,,,,,,,,
+Noivern,185,move,6,Protect,32.2%,,,,,,,,
+Noivern,185,move,7,Dragon Pulse,12.9%,,,,,,,,
+Noivern,185,move,8,Air Cutter,8.8%,,,,,,,,
+Noivern,185,move,9,Flamethrower,8.2%,,,,,,,,
+Noivern,185,move,10,Dragon Cheer,5.3%,,,,,,,,
+Noivern,185,held_item,1,Focus Sash,64.3%,,,,,,,,
+Noivern,185,held_item,2,Sitrus Berry,20.5%,,,,,,,,
+Noivern,185,held_item,3,Choice Specs,4.7%,,,,,,,,
+Noivern,185,held_item,4,Haban Berry,4.1%,,,,,,,,
+Noivern,185,held_item,5,Yache Berry,2.9%,,,,,,,,
+Noivern,185,held_item,6,Choice Scarf,2.9%,,,,,,,,
+Noivern,185,held_item,7,Normal Gem,0.6%,,,,,,,,
+Noivern,185,teammate,1,Regieleki,,,,,,,,,
+Noivern,185,teammate,2,Kingambit,,,,,,,,,
+Noivern,185,teammate,3,Milotic,,,,,,,,,
+Noivern,185,teammate,4,Sneasler,,,,,,,,,
+Noivern,185,teammate,5,Froslass,,,,,,,,,
+Noivern,185,teammate,6,Armarouge,,,,,,,,,
+Noivern,185,teammate,7,Lopunny,,,,,,,,,
+Noivern,185,teammate,8,Meowscarada,,,,,,,,,
+Noivern,185,teammate,9,Ninetales-Alola,,,,,,,,,
+Noivern,185,teammate,10,Rillaboom,,,,,,,,,
+Noivern,185,stat_alignment,1,Timid,91.2%,Speed,Attack,,,,,,
+Noivern,185,stat_alignment,2,Modest,5.3%,Sp. Atk,Attack,,,,,,
+Noivern,185,stat_alignment,3,Hasty,3.5%,Speed,Defense,,,,,,
+Noivern,185,stat_points,1,,57.3%,,,2,0,0,32,0,32
+Noivern,185,stat_points,2,,20.5%,,,32,0,1,0,1,32
+Noivern,185,stat_points,3,,9.4%,,,0,0,2,32,0,32
+Noivern,185,stat_points,4,,4.1%,,,1,0,2,32,1,30
+Noivern,185,stat_points,5,,2.9%,,,1,0,0,32,1,32
+Noivern,185,stat_points,6,,2.9%,,,12,0,2,32,4,16
+Noivern,185,stat_points,7,,2.3%,,,32,0,0,2,0,32
+Noivern,185,stat_points,8,,0.6%,,,4,0,0,32,0,30
+Noivern,185,ability,1,Infiltrator,55.6%,,,,,,,,
+Noivern,185,ability,2,Frisk,25.1%,,,,,,,,
+Noivern,185,ability,3,Telepathy,19.3%,,,,,,,,

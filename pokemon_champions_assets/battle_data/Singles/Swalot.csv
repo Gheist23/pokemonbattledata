@@ -1,36 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Swalot,263,move,1,Encore,60.5%,,,,,,,,
-Swalot,263,move,2,Toxic Spikes,55.3%,,,,,,,,
-Swalot,263,move,3,Sludge Bomb,47.4%,,,,,,,,
-Swalot,263,move,4,Ice Beam,47.4%,,,,,,,,
-Swalot,263,move,5,Pain Split,36.8%,,,,,,,,
-Swalot,263,move,6,Mud Shot,23.7%,,,,,,,,
-Swalot,263,move,7,Yawn,21.1%,,,,,,,,
-Swalot,263,move,8,Gunk Shot,21.1%,,,,,,,,
-Swalot,263,move,9,Earthquake,21.1%,,,,,,,,
-Swalot,263,move,10,Sludge Wave,15.8%,,,,,,,,
-Swalot,263,held_item,1,Air Balloon,50.0%,,,,,,,,
-Swalot,263,held_item,2,Leftovers,34.2%,,,,,,,,
-Swalot,263,held_item,3,Sitrus Berry,15.8%,,,,,,,,
-Swalot,263,teammate,1,Rillaboom,,,,,,,,,
-Swalot,263,teammate,2,Blastoise,,,,,,,,,
-Swalot,263,teammate,3,Absol,,,,,,,,,
-Swalot,263,teammate,4,Stunfisk,,,,,,,,,
-Swalot,263,teammate,5,Scovillain,,,,,,,,,
-Swalot,263,teammate,6,Mimikyu,,,,,,,,,
-Swalot,263,teammate,7,Skarmory,,,,,,,,,
-Swalot,263,teammate,8,Heatran,,,,,,,,,
-Swalot,263,teammate,9,Tatsugiri-Stretchy,,,,,,,,,
-Swalot,263,teammate,10,Ditto,,,,,,,,,
-Swalot,263,stat_alignment,1,Modest,50.0%,Sp. Atk,Attack,,,,,,
-Swalot,263,stat_alignment,2,Calm,21.1%,Sp. Def,Attack,,,,,,
-Swalot,263,stat_alignment,3,Careful,21.1%,Sp. Def,Sp. Atk,,,,,,
-Swalot,263,stat_alignment,4,Impish,7.9%,Defense,Sp. Atk,,,,,,
-Swalot,263,stat_points,1,,47.4%,,,32,0,17,16,0,1
-Swalot,263,stat_points,2,,21.1%,,,2,32,0,0,32,0
-Swalot,263,stat_points,3,,15.8%,,,2,0,0,32,32,0
-Swalot,263,stat_points,4,,7.9%,,,32,0,32,0,2,0
-Swalot,263,stat_points,5,,5.3%,,,32,0,2,0,32,0
-Swalot,263,stat_points,6,,2.6%,,,32,0,0,32,2,0
-Swalot,263,ability,1,Liquid Ooze,84.2%,,,,,,,,
-Swalot,263,ability,2,Sticky Hold,15.8%,,,,,,,,
+Swalot,261,move,1,Encore,66.7%,,,,,,,,
+Swalot,261,move,2,Toxic Spikes,58.8%,,,,,,,,
+Swalot,261,move,3,Ice Beam,43.1%,,,,,,,,
+Swalot,261,move,4,Pain Split,39.2%,,,,,,,,
+Swalot,261,move,5,Sludge Bomb,35.3%,,,,,,,,
+Swalot,261,move,6,Gunk Shot,19.6%,,,,,,,,
+Swalot,261,move,7,Earthquake,19.6%,,,,,,,,
+Swalot,261,move,8,Mud Shot,17.6%,,,,,,,,
+Swalot,261,move,9,Fire Punch,17.6%,,,,,,,,
+Swalot,261,move,10,Destiny Bond,15.7%,,,,,,,,
+Swalot,261,held_item,1,Air Balloon,37.3%,,,,,,,,
+Swalot,261,held_item,2,Leftovers,29.4%,,,,,,,,
+Swalot,261,held_item,3,Rocky Helmet,17.6%,,,,,,,,
+Swalot,261,held_item,4,Sitrus Berry,11.8%,,,,,,,,
+Swalot,261,held_item,5,Quick Claw,3.9%,,,,,,,,
+Swalot,261,teammate,1,Rillaboom,,,,,,,,,
+Swalot,261,teammate,2,Blastoise,,,,,,,,,
+Swalot,261,teammate,3,Absol,,,,,,,,,
+Swalot,261,teammate,4,Stunfisk,,,,,,,,,
+Swalot,261,teammate,5,Scovillain,,,,,,,,,
+Swalot,261,teammate,6,Mimikyu,,,,,,,,,
+Swalot,261,teammate,7,Skarmory,,,,,,,,,
+Swalot,261,teammate,8,Heatran,,,,,,,,,
+Swalot,261,teammate,9,Tatsugiri-Stretchy,,,,,,,,,
+Swalot,261,teammate,10,Latios,,,,,,,,,
+Swalot,261,stat_alignment,1,Modest,41.2%,Sp. Atk,Attack,,,,,,
+Swalot,261,stat_alignment,2,Impish,23.5%,Defense,Sp. Atk,,,,,,
+Swalot,261,stat_alignment,3,Calm,15.7%,Sp. Def,Attack,,,,,,
+Swalot,261,stat_alignment,4,Careful,15.7%,Sp. Def,Sp. Atk,,,,,,
+Swalot,261,stat_alignment,5,Brave,3.9%,Attack,Speed,,,,,,
+Swalot,261,stat_points,1,,35.3%,,,32,0,17,16,0,1
+Swalot,261,stat_points,2,,23.5%,,,32,0,32,0,2,0
+Swalot,261,stat_points,3,,15.7%,,,2,32,0,0,32,0
+Swalot,261,stat_points,4,,11.8%,,,2,0,0,32,32,0
+Swalot,261,stat_points,5,,3.9%,,,0,0,2,32,32,0
+Swalot,261,stat_points,6,,3.9%,,,0,32,0,0,32,2
+Swalot,261,stat_points,7,,3.9%,,,32,0,2,0,32,0
+Swalot,261,stat_points,8,,2.0%,,,32,0,0,32,2,0
+Swalot,261,ability,1,Liquid Ooze,84.3%,,,,,,,,
+Swalot,261,ability,2,Sticky Hold,15.7%,,,,,,,,

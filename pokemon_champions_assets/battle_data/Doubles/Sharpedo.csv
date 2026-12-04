@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sharpedo,189,move,1,Protect,99.3%,,,,,,,,
-Sharpedo,189,move,2,Crunch,90.3%,,,,,,,,
-Sharpedo,189,move,3,Psychic Fangs,61.2%,,,,,,,,
-Sharpedo,189,move,4,Liquidation,57.5%,,,,,,,,
-Sharpedo,189,move,5,Close Combat,19.4%,,,,,,,,
-Sharpedo,189,move,6,Waterfall,18.7%,,,,,,,,
-Sharpedo,189,move,7,Destiny Bond,18.7%,,,,,,,,
-Sharpedo,189,move,8,Ice Fang,11.2%,,,,,,,,
-Sharpedo,189,move,9,Earthquake,10.4%,,,,,,,,
-Sharpedo,189,move,10,Flip Turn,9.7%,,,,,,,,
-Sharpedo,189,held_item,1,Sharpedonite,70.9%,,,,,,,,
-Sharpedo,189,held_item,2,Quick Claw,18.7%,,,,,,,,
-Sharpedo,189,held_item,3,Soft Sand,6.0%,,,,,,,,
-Sharpedo,189,held_item,4,Focus Sash,4.5%,,,,,,,,
-Sharpedo,189,teammate,1,Rillaboom,,,,,,,,,
-Sharpedo,189,teammate,2,Garchomp,,,,,,,,,
-Sharpedo,189,teammate,3,Politoed,,,,,,,,,
-Sharpedo,189,teammate,4,Gholdengo,,,,,,,,,
-Sharpedo,189,teammate,5,Charizard,,,,,,,,,
-Sharpedo,189,teammate,6,Pelipper,,,,,,,,,
-Sharpedo,189,teammate,7,Cobalion,,,,,,,,,
-Sharpedo,189,teammate,8,Sableye,,,,,,,,,
-Sharpedo,189,teammate,9,Registeel,,,,,,,,,
-Sharpedo,189,teammate,10,Indeedee-F,,,,,,,,,
-Sharpedo,189,stat_alignment,1,Jolly,36.6%,Speed,Sp. Atk,,,,,,
-Sharpedo,189,stat_alignment,2,Adamant,23.1%,Attack,Sp. Atk,,,,,,
-Sharpedo,189,stat_alignment,3,Careful,21.6%,Sp. Def,Sp. Atk,,,,,,
-Sharpedo,189,stat_alignment,4,Lonely,18.7%,Attack,Defense,,,,,,
-Sharpedo,189,stat_points,1,,23.1%,,,32,0,0,0,32,2
-Sharpedo,189,stat_points,2,,21.6%,,,0,32,0,0,2,32
-Sharpedo,189,stat_points,3,,19.4%,,,0,32,0,0,0,32
-Sharpedo,189,stat_points,4,,15.7%,,,2,32,0,0,0,32
-Sharpedo,189,stat_points,5,,6.7%,,,13,31,2,0,1,19
-Sharpedo,189,stat_points,6,,4.5%,,,7,20,7,0,0,32
-Sharpedo,189,stat_points,7,,3.0%,,,32,32,0,0,0,2
-Sharpedo,189,stat_points,8,,1.5%,,,9,32,0,0,0,25
-Sharpedo,189,stat_points,9,,1.5%,,,14,32,0,0,0,20
-Sharpedo,189,stat_points,10,,0.7%,,,1,32,0,0,6,27
-Sharpedo,189,ability,1,Speed Boost,100.0%,,,,,,,,
+Sharpedo,187,move,1,Protect,99.4%,,,,,,,,
+Sharpedo,187,move,2,Crunch,91.7%,,,,,,,,
+Sharpedo,187,move,3,Liquidation,57.3%,,,,,,,,
+Sharpedo,187,move,4,Psychic Fangs,54.1%,,,,,,,,
+Sharpedo,187,move,5,Waterfall,20.4%,,,,,,,,
+Sharpedo,187,move,6,Destiny Bond,20.4%,,,,,,,,
+Sharpedo,187,move,7,Ice Fang,19.1%,,,,,,,,
+Sharpedo,187,move,8,Close Combat,17.2%,,,,,,,,
+Sharpedo,187,move,9,Earthquake,8.9%,,,,,,,,
+Sharpedo,187,move,10,Flip Turn,8.3%,,,,,,,,
+Sharpedo,187,held_item,1,Sharpedonite,70.1%,,,,,,,,
+Sharpedo,187,held_item,2,Quick Claw,20.4%,,,,,,,,
+Sharpedo,187,held_item,3,Soft Sand,5.1%,,,,,,,,
+Sharpedo,187,held_item,4,Focus Sash,4.5%,,,,,,,,
+Sharpedo,187,teammate,1,Rillaboom,,,,,,,,,
+Sharpedo,187,teammate,2,Garchomp,,,,,,,,,
+Sharpedo,187,teammate,3,Politoed,,,,,,,,,
+Sharpedo,187,teammate,4,Charizard,,,,,,,,,
+Sharpedo,187,teammate,5,Indeedee-F,,,,,,,,,
+Sharpedo,187,teammate,6,Registeel,,,,,,,,,
+Sharpedo,187,teammate,7,Gholdengo,,,,,,,,,
+Sharpedo,187,teammate,8,Sneasler,,,,,,,,,
+Sharpedo,187,teammate,9,Pelipper,,,,,,,,,
+Sharpedo,187,teammate,10,Cobalion,,,,,,,,,
+Sharpedo,187,stat_alignment,1,Jolly,31.2%,Speed,Sp. Atk,,,,,,
+Sharpedo,187,stat_alignment,2,Adamant,29.3%,Attack,Sp. Atk,,,,,,
+Sharpedo,187,stat_alignment,3,Lonely,20.4%,Attack,Defense,,,,,,
+Sharpedo,187,stat_alignment,4,Careful,18.5%,Sp. Def,Sp. Atk,,,,,,
+Sharpedo,187,stat_alignment,5,Naughty,0.6%,Attack,Sp. Def,,,,,,
+Sharpedo,187,stat_points,1,,21.0%,,,0,32,0,0,0,32
+Sharpedo,187,stat_points,2,,19.7%,,,32,0,0,0,32,2
+Sharpedo,187,stat_points,3,,18.5%,,,0,32,0,0,2,32
+Sharpedo,187,stat_points,4,,15.3%,,,2,32,0,0,0,32
+Sharpedo,187,stat_points,5,,9.6%,,,14,32,0,0,0,20
+Sharpedo,187,stat_points,6,,5.7%,,,13,31,2,0,1,19
+Sharpedo,187,stat_points,7,,3.8%,,,7,20,7,0,0,32
+Sharpedo,187,stat_points,8,,2.5%,,,32,32,0,0,0,2
+Sharpedo,187,stat_points,9,,1.3%,,,9,32,0,0,0,25
+Sharpedo,187,stat_points,10,,0.6%,,,1,32,0,0,6,27
+Sharpedo,187,ability,1,Speed Boost,100.0%,,,,,,,,

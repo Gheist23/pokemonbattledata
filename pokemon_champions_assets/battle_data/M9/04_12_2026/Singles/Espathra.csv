@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Espathra,94,move,1,Protect,80.0%,,,,,,,,
-Espathra,94,move,2,Lumina Crash,78.9%,,,,,,,,
-Espathra,94,move,3,Baton Pass,56.4%,,,,,,,,
-Espathra,94,move,4,Calm Mind,47.3%,,,,,,,,
-Espathra,94,move,5,Dazzling Gleam,43.1%,,,,,,,,
-Espathra,94,move,6,Shadow Ball,30.9%,,,,,,,,
-Espathra,94,move,7,Reflect,12.5%,,,,,,,,
-Espathra,94,move,8,Light Screen,10.1%,,,,,,,,
-Espathra,94,move,9,Energy Ball,9.8%,,,,,,,,
-Espathra,94,move,10,Substitute,9.7%,,,,,,,,
-Espathra,94,held_item,1,Focus Sash,45.7%,,,,,,,,
-Espathra,94,held_item,2,Sitrus Berry,19.6%,,,,,,,,
-Espathra,94,held_item,3,Leftovers,10.2%,,,,,,,,
-Espathra,94,held_item,4,Light Clay,8.8%,,,,,,,,
-Espathra,94,held_item,5,Grassy Seed,6.5%,,,,,,,,
-Espathra,94,held_item,6,Weakness Policy,2.2%,,,,,,,,
-Espathra,94,held_item,7,Choice Specs,1.4%,,,,,,,,
-Espathra,94,held_item,8,Mental Herb,1.2%,,,,,,,,
-Espathra,94,held_item,9,Rocky Helmet,0.7%,,,,,,,,
-Espathra,94,held_item,10,Electric Seed,0.7%,,,,,,,,
-Espathra,94,teammate,1,Garchomp,,,,,,,,,
-Espathra,94,teammate,2,Clefable,,,,,,,,,
-Espathra,94,teammate,3,Lucario,,,,,,,,,
-Espathra,94,teammate,4,Mimikyu,,,,,,,,,
-Espathra,94,teammate,5,Archaludon,,,,,,,,,
-Espathra,94,teammate,6,Primarina,,,,,,,,,
-Espathra,94,teammate,7,Golisopod,,,,,,,,,
-Espathra,94,teammate,8,Gholdengo,,,,,,,,,
-Espathra,94,teammate,9,Greninja-Bond,,,,,,,,,
-Espathra,94,teammate,10,Basculegion,,,,,,,,,
-Espathra,94,stat_alignment,1,Modest,40.8%,Sp. Atk,Attack,,,,,,
-Espathra,94,stat_alignment,2,Timid,28.2%,Speed,Attack,,,,,,
-Espathra,94,stat_alignment,3,Bold,23.3%,Defense,Attack,,,,,,
-Espathra,94,stat_alignment,4,Calm,6.5%,Sp. Def,Attack,,,,,,
-Espathra,94,stat_alignment,5,Mild,0.8%,Sp. Atk,Defense,,,,,,
-Espathra,94,stat_alignment,6,Impish,0.3%,Defense,Sp. Atk,,,,,,
-Espathra,94,stat_alignment,7,Docile,0.1%,,,,,,,,
-Espathra,94,stat_points,1,,17.7%,,,1,0,1,32,0,32
-Espathra,94,stat_points,2,,8.1%,,,2,0,0,32,0,32
-Espathra,94,stat_points,3,,7.8%,,,32,0,32,0,2,0
-Espathra,94,stat_points,4,,3.7%,,,32,0,32,0,0,2
-Espathra,94,stat_points,5,,3.2%,,,31,0,23,0,0,12
-Espathra,94,stat_points,6,,2.6%,,,1,0,0,32,1,32
-Espathra,94,stat_points,7,,2.6%,,,26,0,2,32,0,6
-Espathra,94,stat_points,8,,2.3%,,,0,0,2,32,0,32
-Espathra,94,stat_points,9,,2.2%,,,32,0,10,0,12,12
-Espathra,94,stat_points,10,,1.6%,,,32,0,2,0,32,0
-Espathra,94,ability,1,Speed Boost,99.6%,,,,,,,,
-Espathra,94,ability,2,Opportunist,0.3%,,,,,,,,
-Espathra,94,ability,3,Frisk,0.1%,,,,,,,,
+Espathra,92,move,1,Protect,78.9%,,,,,,,,
+Espathra,92,move,2,Lumina Crash,78.2%,,,,,,,,
+Espathra,92,move,3,Baton Pass,56.8%,,,,,,,,
+Espathra,92,move,4,Calm Mind,47.4%,,,,,,,,
+Espathra,92,move,5,Dazzling Gleam,41.6%,,,,,,,,
+Espathra,92,move,6,Shadow Ball,29.7%,,,,,,,,
+Espathra,92,move,7,Reflect,13.3%,,,,,,,,
+Espathra,92,move,8,Light Screen,10.7%,,,,,,,,
+Espathra,92,move,9,Substitute,10.5%,,,,,,,,
+Espathra,92,move,10,Stored Power,10.2%,,,,,,,,
+Espathra,92,held_item,1,Focus Sash,45.2%,,,,,,,,
+Espathra,92,held_item,2,Sitrus Berry,20.3%,,,,,,,,
+Espathra,92,held_item,3,Leftovers,10.9%,,,,,,,,
+Espathra,92,held_item,4,Light Clay,8.5%,,,,,,,,
+Espathra,92,held_item,5,Grassy Seed,5.9%,,,,,,,,
+Espathra,92,held_item,6,Weakness Policy,1.9%,,,,,,,,
+Espathra,92,held_item,7,Choice Specs,1.2%,,,,,,,,
+Espathra,92,held_item,8,Mental Herb,1.1%,,,,,,,,
+Espathra,92,held_item,9,Electric Seed,0.9%,,,,,,,,
+Espathra,92,held_item,10,Bright Powder,0.6%,,,,,,,,
+Espathra,92,teammate,1,Garchomp,,,,,,,,,
+Espathra,92,teammate,2,Clefable,,,,,,,,,
+Espathra,92,teammate,3,Lucario,,,,,,,,,
+Espathra,92,teammate,4,Mimikyu,,,,,,,,,
+Espathra,92,teammate,5,Archaludon,,,,,,,,,
+Espathra,92,teammate,6,Primarina,,,,,,,,,
+Espathra,92,teammate,7,Golisopod,,,,,,,,,
+Espathra,92,teammate,8,Heatran,,,,,,,,,
+Espathra,92,teammate,9,Greninja-Bond,,,,,,,,,
+Espathra,92,teammate,10,Gholdengo,,,,,,,,,
+Espathra,92,stat_alignment,1,Modest,39.9%,Sp. Atk,Attack,,,,,,
+Espathra,92,stat_alignment,2,Timid,29.1%,Speed,Attack,,,,,,
+Espathra,92,stat_alignment,3,Bold,22.1%,Defense,Attack,,,,,,
+Espathra,92,stat_alignment,4,Calm,7.5%,Sp. Def,Attack,,,,,,
+Espathra,92,stat_alignment,5,Mild,0.9%,Sp. Atk,Defense,,,,,,
+Espathra,92,stat_alignment,6,Impish,0.3%,Defense,Sp. Atk,,,,,,
+Espathra,92,stat_alignment,7,Docile,0.1%,,,,,,,,
+Espathra,92,stat_alignment,8,Hasty,0.0%,Speed,Defense,,,,,,
+Espathra,92,stat_points,1,,17.0%,,,1,0,1,32,0,32
+Espathra,92,stat_points,2,,8.0%,,,2,0,0,32,0,32
+Espathra,92,stat_points,3,,7.3%,,,32,0,32,0,2,0
+Espathra,92,stat_points,4,,3.8%,,,32,0,32,0,0,2
+Espathra,92,stat_points,5,,2.9%,,,1,0,0,32,1,32
+Espathra,92,stat_points,6,,2.9%,,,31,0,23,0,0,12
+Espathra,92,stat_points,7,,2.8%,,,26,0,2,32,0,6
+Espathra,92,stat_points,8,,2.3%,,,0,0,2,32,0,32
+Espathra,92,stat_points,9,,2.2%,,,11,0,11,0,12,32
+Espathra,92,stat_points,10,,2.0%,,,32,0,10,0,12,12
+Espathra,92,ability,1,Speed Boost,99.6%,,,,,,,,
+Espathra,92,ability,2,Opportunist,0.3%,,,,,,,,
+Espathra,92,ability,3,Frisk,0.1%,,,,,,,,

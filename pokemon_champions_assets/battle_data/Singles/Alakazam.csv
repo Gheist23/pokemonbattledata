@@ -1,39 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Alakazam,209,move,1,Focus Blast,71.1%,,,,,,,,
-Alakazam,209,move,2,Nasty Plot,68.7%,,,,,,,,
-Alakazam,209,move,3,Shadow Ball,66.3%,,,,,,,,
-Alakazam,209,move,4,Expanding Force,58.1%,,,,,,,,
-Alakazam,209,move,5,Dazzling Gleam,46.7%,,,,,,,,
-Alakazam,209,move,6,Psychic,39.4%,,,,,,,,
-Alakazam,209,move,7,Energy Ball,13.4%,,,,,,,,
-Alakazam,209,move,8,Encore,11.0%,,,,,,,,
-Alakazam,209,move,9,Psyshock,5.7%,,,,,,,,
-Alakazam,209,move,10,Psychic Terrain,5.3%,,,,,,,,
-Alakazam,209,held_item,1,Alakazite,58.1%,,,,,,,,
-Alakazam,209,held_item,2,Focus Sash,34.6%,,,,,,,,
-Alakazam,209,held_item,3,Choice Specs,6.5%,,,,,,,,
-Alakazam,209,held_item,4,Sitrus Berry,0.4%,,,,,,,,
-Alakazam,209,held_item,5,Life Orb,0.4%,,,,,,,,
-Alakazam,209,teammate,1,Indeedee,,,,,,,,,
-Alakazam,209,teammate,2,Sneasler,,,,,,,,,
-Alakazam,209,teammate,3,Ninetales-Alola,,,,,,,,,
-Alakazam,209,teammate,4,Emboar,,,,,,,,,
-Alakazam,209,teammate,5,Samurott-Hisui,,,,,,,,,
-Alakazam,209,teammate,6,Dondozo,,,,,,,,,
-Alakazam,209,teammate,7,Slowbro,,,,,,,,,
-Alakazam,209,teammate,8,Salamence,,,,,,,,,
-Alakazam,209,teammate,9,Gourgeist-Super,,,,,,,,,
-Alakazam,209,teammate,10,Crabominable,,,,,,,,,
-Alakazam,209,stat_alignment,1,Timid,74.0%,Speed,Attack,,,,,,
-Alakazam,209,stat_alignment,2,Modest,25.6%,Sp. Atk,Attack,,,,,,
-Alakazam,209,stat_alignment,3,Hasty,0.4%,Speed,Defense,,,,,,
-Alakazam,209,stat_points,1,,59.8%,,,2,0,0,32,0,32
-Alakazam,209,stat_points,2,,19.5%,,,1,0,0,32,1,32
-Alakazam,209,stat_points,3,,6.5%,,,1,0,1,32,0,32
-Alakazam,209,stat_points,4,,5.3%,,,0,0,2,32,0,32
-Alakazam,209,stat_points,5,,4.5%,,,0,0,0,32,2,32
-Alakazam,209,stat_points,6,,3.3%,,,5,0,0,25,4,32
-Alakazam,209,stat_points,7,,1.2%,,,8,0,0,32,0,26
-Alakazam,209,ability,1,Magic Guard,92.3%,,,,,,,,
-Alakazam,209,ability,2,Inner Focus,4.5%,,,,,,,,
-Alakazam,209,ability,3,Synchronize,3.3%,,,,,,,,
+Alakazam,200,move,1,Focus Blast,73.9%,,,,,,,,
+Alakazam,200,move,2,Nasty Plot,69.7%,,,,,,,,
+Alakazam,200,move,3,Shadow Ball,63.7%,,,,,,,,
+Alakazam,200,move,4,Expanding Force,49.4%,,,,,,,,
+Alakazam,200,move,5,Psychic,48.4%,,,,,,,,
+Alakazam,200,move,6,Dazzling Gleam,37.6%,,,,,,,,
+Alakazam,200,move,7,Energy Ball,22.6%,,,,,,,,
+Alakazam,200,move,8,Encore,9.9%,,,,,,,,
+Alakazam,200,move,9,Psyshock,5.4%,,,,,,,,
+Alakazam,200,move,10,Psychic Terrain,5.1%,,,,,,,,
+Alakazam,200,held_item,1,Alakazite,62.7%,,,,,,,,
+Alakazam,200,held_item,2,Focus Sash,30.9%,,,,,,,,
+Alakazam,200,held_item,3,Choice Specs,5.4%,,,,,,,,
+Alakazam,200,held_item,4,Life Orb,0.6%,,,,,,,,
+Alakazam,200,held_item,5,Sitrus Berry,0.3%,,,,,,,,
+Alakazam,200,teammate,1,Indeedee,,,,,,,,,
+Alakazam,200,teammate,2,Sneasler,,,,,,,,,
+Alakazam,200,teammate,3,Ninetales-Alola,,,,,,,,,
+Alakazam,200,teammate,4,Kecleon,,,,,,,,,
+Alakazam,200,teammate,5,Sableye,,,,,,,,,
+Alakazam,200,teammate,6,Emboar,,,,,,,,,
+Alakazam,200,teammate,7,Dondozo,,,,,,,,,
+Alakazam,200,teammate,8,Samurott-Hisui,,,,,,,,,
+Alakazam,200,teammate,9,Golisopod,,,,,,,,,
+Alakazam,200,teammate,10,Salamence,,,,,,,,,
+Alakazam,200,stat_alignment,1,Timid,77.7%,Speed,Attack,,,,,,
+Alakazam,200,stat_alignment,2,Modest,22.0%,Sp. Atk,Attack,,,,,,
+Alakazam,200,stat_alignment,3,Hasty,0.3%,Speed,Defense,,,,,,
+Alakazam,200,stat_points,1,,65.0%,,,2,0,0,32,0,32
+Alakazam,200,stat_points,2,,15.3%,,,1,0,0,32,1,32
+Alakazam,200,stat_points,3,,7.3%,,,0,0,2,32,0,32
+Alakazam,200,stat_points,4,,5.1%,,,1,0,1,32,0,32
+Alakazam,200,stat_points,5,,3.5%,,,0,0,0,32,2,32
+Alakazam,200,stat_points,6,,2.5%,,,5,0,0,25,4,32
+Alakazam,200,stat_points,7,,1.0%,,,8,0,0,32,0,26
+Alakazam,200,stat_points,8,,0.3%,,,7,0,0,32,0,27
+Alakazam,200,ability,1,Magic Guard,92.0%,,,,,,,,
+Alakazam,200,ability,2,Synchronize,4.5%,,,,,,,,
+Alakazam,200,ability,3,Inner Focus,3.5%,,,,,,,,

@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gallade,76,move,1,Sacred Sword,97.4%,,,,,,,,
-Gallade,76,move,2,Psycho Cut,92.8%,,,,,,,,
-Gallade,76,move,3,Protect,38.8%,,,,,,,,
-Gallade,76,move,4,Leaf Blade,37.6%,,,,,,,,
-Gallade,76,move,5,Wide Guard,31.2%,,,,,,,,
-Gallade,76,move,6,Trick Room,27.0%,,,,,,,,
-Gallade,76,move,7,Night Slash,15.8%,,,,,,,,
-Gallade,76,move,8,Shadow Sneak,12.5%,,,,,,,,
-Gallade,76,move,9,Upper Hand,6.4%,,,,,,,,
-Gallade,76,move,10,Destiny Bond,5.3%,,,,,,,,
-Gallade,76,held_item,1,Scope Lens,17.0%,,,,,,,,
-Gallade,76,held_item,2,Choice Scarf,13.7%,,,,,,,,
-Gallade,76,held_item,3,Focus Sash,12.1%,,,,,,,,
-Gallade,76,held_item,4,Life Orb,11.3%,,,,,,,,
-Gallade,76,held_item,5,Assault Vest,11.3%,,,,,,,,
-Gallade,76,held_item,6,Iron Ball,9.8%,,,,,,,,
-Gallade,76,held_item,7,Galladite,8.1%,,,,,,,,
-Gallade,76,held_item,8,Expert Belt,3.6%,,,,,,,,
-Gallade,76,held_item,9,Sitrus Berry,2.7%,,,,,,,,
-Gallade,76,held_item,10,White Herb,2.6%,,,,,,,,
-Gallade,76,teammate,1,Whimsicott,,,,,,,,,
-Gallade,76,teammate,2,Indeedee-F,,,,,,,,,
-Gallade,76,teammate,3,Heatran,,,,,,,,,
-Gallade,76,teammate,4,Regidrago,,,,,,,,,
-Gallade,76,teammate,5,Farigiraf,,,,,,,,,
-Gallade,76,teammate,6,Rillaboom,,,,,,,,,
-Gallade,76,teammate,7,Regieleki,,,,,,,,,
-Gallade,76,teammate,8,Sinistcha,,,,,,,,,
-Gallade,76,teammate,9,Charizard,,,,,,,,,
-Gallade,76,teammate,10,Greninja,,,,,,,,,
-Gallade,76,stat_alignment,1,Adamant,68.9%,Attack,Sp. Atk,,,,,,
-Gallade,76,stat_alignment,2,Brave,17.4%,Attack,Speed,,,,,,
-Gallade,76,stat_alignment,3,Jolly,8.9%,Speed,Sp. Atk,,,,,,
-Gallade,76,stat_alignment,4,Sassy,2.5%,Sp. Def,Speed,,,,,,
-Gallade,76,stat_alignment,5,Relaxed,1.2%,Defense,Speed,,,,,,
-Gallade,76,stat_alignment,6,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
-Gallade,76,stat_points,1,,35.1%,,,2,32,0,0,0,32
-Gallade,76,stat_points,2,,14.4%,,,32,32,2,0,0,0
-Gallade,76,stat_points,3,,5.0%,,,3,25,7,0,0,31
-Gallade,76,stat_points,4,,3.3%,,,0,32,2,0,0,32
-Gallade,76,stat_points,5,,3.1%,,,8,32,1,0,0,25
-Gallade,76,stat_points,6,,3.1%,,,9,25,0,0,0,32
-Gallade,76,stat_points,7,,2.8%,,,0,32,0,0,0,32
-Gallade,76,stat_points,8,,2.8%,,,32,32,0,0,2,0
-Gallade,76,stat_points,9,,2.4%,,,21,32,13,0,0,0
-Gallade,76,stat_points,10,,2.3%,,,32,5,27,0,2,0
-Gallade,76,ability,1,Sharpness,96.7%,,,,,,,,
-Gallade,76,ability,2,Justified,2.7%,,,,,,,,
-Gallade,76,ability,3,Steadfast,0.6%,,,,,,,,
+Gallade,77,move,1,Sacred Sword,95.6%,,,,,,,,
+Gallade,77,move,2,Psycho Cut,89.7%,,,,,,,,
+Gallade,77,move,3,Protect,40.2%,,,,,,,,
+Gallade,77,move,4,Leaf Blade,34.6%,,,,,,,,
+Gallade,77,move,5,Wide Guard,30.2%,,,,,,,,
+Gallade,77,move,6,Trick Room,28.4%,,,,,,,,
+Gallade,77,move,7,Night Slash,18.9%,,,,,,,,
+Gallade,77,move,8,Shadow Sneak,11.2%,,,,,,,,
+Gallade,77,move,9,Upper Hand,6.9%,,,,,,,,
+Gallade,77,move,10,Triple Axel,5.9%,,,,,,,,
+Gallade,77,held_item,1,Scope Lens,15.3%,,,,,,,,
+Gallade,77,held_item,2,Focus Sash,12.8%,,,,,,,,
+Gallade,77,held_item,3,Choice Scarf,12.8%,,,,,,,,
+Gallade,77,held_item,4,Assault Vest,11.4%,,,,,,,,
+Gallade,77,held_item,5,Life Orb,10.8%,,,,,,,,
+Gallade,77,held_item,6,Iron Ball,10.3%,,,,,,,,
+Gallade,77,held_item,7,Galladite,10.3%,,,,,,,,
+Gallade,77,held_item,8,Expert Belt,3.0%,,,,,,,,
+Gallade,77,held_item,9,White Herb,2.7%,,,,,,,,
+Gallade,77,held_item,10,Sitrus Berry,2.3%,,,,,,,,
+Gallade,77,teammate,1,Heatran,,,,,,,,,
+Gallade,77,teammate,2,Whimsicott,,,,,,,,,
+Gallade,77,teammate,3,Indeedee-F,,,,,,,,,
+Gallade,77,teammate,4,Rillaboom,,,,,,,,,
+Gallade,77,teammate,5,Farigiraf,,,,,,,,,
+Gallade,77,teammate,6,Regidrago,,,,,,,,,
+Gallade,77,teammate,7,Regieleki,,,,,,,,,
+Gallade,77,teammate,8,Sinistcha,,,,,,,,,
+Gallade,77,teammate,9,Charizard,,,,,,,,,
+Gallade,77,teammate,10,Greninja,,,,,,,,,
+Gallade,77,stat_alignment,1,Adamant,68.7%,Attack,Sp. Atk,,,,,,
+Gallade,77,stat_alignment,2,Brave,17.5%,Attack,Speed,,,,,,
+Gallade,77,stat_alignment,3,Jolly,9.8%,Speed,Sp. Atk,,,,,,
+Gallade,77,stat_alignment,4,Sassy,2.0%,Sp. Def,Speed,,,,,,
+Gallade,77,stat_alignment,5,Relaxed,1.0%,Defense,Speed,,,,,,
+Gallade,77,stat_alignment,6,Careful,0.9%,Sp. Def,Sp. Atk,,,,,,
+Gallade,77,stat_alignment,7,Lonely,0.2%,Attack,Defense,,,,,,
+Gallade,77,stat_points,1,,33.9%,,,2,32,0,0,0,32
+Gallade,77,stat_points,2,,16.0%,,,32,32,2,0,0,0
+Gallade,77,stat_points,3,,4.0%,,,3,25,7,0,0,31
+Gallade,77,stat_points,4,,2.9%,,,9,25,0,0,0,32
+Gallade,77,stat_points,5,,2.7%,,,0,32,0,0,0,32
+Gallade,77,stat_points,6,,2.7%,,,0,32,2,0,0,32
+Gallade,77,stat_points,7,,2.5%,,,8,32,1,0,0,25
+Gallade,77,stat_points,8,,2.3%,,,15,32,0,0,0,19
+Gallade,77,stat_points,9,,2.3%,,,32,32,0,0,2,0
+Gallade,77,stat_points,10,,2.1%,,,0,32,1,0,0,32
+Gallade,77,ability,1,Sharpness,94.7%,,,,,,,,
+Gallade,77,ability,2,Justified,4.8%,,,,,,,,
+Gallade,77,ability,3,Steadfast,0.5%,,,,,,,,

@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Alakazam,125,move,1,Expanding Force,98.5%,,,,,,,,
-Alakazam,125,move,2,Protect,79.7%,,,,,,,,
-Alakazam,125,move,3,Focus Blast,55.6%,,,,,,,,
-Alakazam,125,move,4,Speed Swap,52.9%,,,,,,,,
-Alakazam,125,move,5,Dazzling Gleam,26.1%,,,,,,,,
-Alakazam,125,move,6,Shadow Ball,19.9%,,,,,,,,
-Alakazam,125,move,7,Skill Swap,13.0%,,,,,,,,
-Alakazam,125,move,8,Energy Ball,12.6%,,,,,,,,
-Alakazam,125,move,9,Trick Room,10.3%,,,,,,,,
-Alakazam,125,move,10,Sunny Day,6.1%,,,,,,,,
-Alakazam,125,held_item,1,Alakazite,72.8%,,,,,,,,
-Alakazam,125,held_item,2,Focus Sash,20.7%,,,,,,,,
-Alakazam,125,held_item,3,Colbur Berry,2.7%,,,,,,,,
-Alakazam,125,held_item,4,Choice Specs,2.3%,,,,,,,,
-Alakazam,125,held_item,5,Kasib Berry,0.8%,,,,,,,,
-Alakazam,125,held_item,6,Life Orb,0.8%,,,,,,,,
-Alakazam,125,teammate,1,Indeedee-F,,,,,,,,,
-Alakazam,125,teammate,2,Torkoal,,,,,,,,,
-Alakazam,125,teammate,3,Indeedee,,,,,,,,,
-Alakazam,125,teammate,4,Annihilape,,,,,,,,,
-Alakazam,125,teammate,5,Venusaur,,,,,,,,,
-Alakazam,125,teammate,6,Houndoom,,,,,,,,,
-Alakazam,125,teammate,7,Basculegion,,,,,,,,,
-Alakazam,125,teammate,8,Rillaboom,,,,,,,,,
-Alakazam,125,teammate,9,Regirock,,,,,,,,,
-Alakazam,125,teammate,10,Sneasler,,,,,,,,,
-Alakazam,125,stat_alignment,1,Timid,65.9%,Speed,Attack,,,,,,
-Alakazam,125,stat_alignment,2,Modest,34.1%,Sp. Atk,Attack,,,,,,
-Alakazam,125,stat_points,1,,70.5%,,,2,0,0,32,0,32
-Alakazam,125,stat_points,2,,6.5%,,,1,0,1,32,0,32
-Alakazam,125,stat_points,3,,6.1%,,,3,0,0,32,0,31
-Alakazam,125,stat_points,4,,3.1%,,,0,0,2,32,0,32
-Alakazam,125,stat_points,5,,3.1%,,,32,0,32,2,0,0
-Alakazam,125,stat_points,6,,2.7%,,,0,0,5,32,0,29
-Alakazam,125,stat_points,7,,2.7%,,,9,0,0,25,0,32
-Alakazam,125,stat_points,8,,1.5%,,,17,0,0,32,0,17
-Alakazam,125,stat_points,9,,0.8%,,,0,0,0,32,2,32
-Alakazam,125,stat_points,10,,0.8%,,,8,0,0,32,0,26
-Alakazam,125,ability,1,Inner Focus,87.7%,,,,,,,,
-Alakazam,125,ability,2,Magic Guard,12.3%,,,,,,,,
+Alakazam,124,move,1,Expanding Force,96.0%,,,,,,,,
+Alakazam,124,move,2,Protect,77.9%,,,,,,,,
+Alakazam,124,move,3,Speed Swap,56.7%,,,,,,,,
+Alakazam,124,move,4,Focus Blast,52.5%,,,,,,,,
+Alakazam,124,move,5,Dazzling Gleam,24.8%,,,,,,,,
+Alakazam,124,move,6,Shadow Ball,17.8%,,,,,,,,
+Alakazam,124,move,7,Skill Swap,13.8%,,,,,,,,
+Alakazam,124,move,8,Trick Room,12.6%,,,,,,,,
+Alakazam,124,move,9,Energy Ball,12.3%,,,,,,,,
+Alakazam,124,move,10,Imprison,9.2%,,,,,,,,
+Alakazam,124,held_item,1,Alakazite,69.3%,,,,,,,,
+Alakazam,124,held_item,2,Focus Sash,22.1%,,,,,,,,
+Alakazam,124,held_item,3,Choice Specs,2.5%,,,,,,,,
+Alakazam,124,held_item,4,Red Card,2.5%,,,,,,,,
+Alakazam,124,held_item,5,Colbur Berry,2.1%,,,,,,,,
+Alakazam,124,held_item,6,Life Orb,0.9%,,,,,,,,
+Alakazam,124,held_item,7,Kasib Berry,0.6%,,,,,,,,
+Alakazam,124,teammate,1,Indeedee-F,,,,,,,,,
+Alakazam,124,teammate,2,Torkoal,,,,,,,,,
+Alakazam,124,teammate,3,Indeedee,,,,,,,,,
+Alakazam,124,teammate,4,Basculegion,,,,,,,,,
+Alakazam,124,teammate,5,Rillaboom,,,,,,,,,
+Alakazam,124,teammate,6,Regirock,,,,,,,,,
+Alakazam,124,teammate,7,Venusaur,,,,,,,,,
+Alakazam,124,teammate,8,Annihilape,,,,,,,,,
+Alakazam,124,teammate,9,Houndoom,,,,,,,,,
+Alakazam,124,teammate,10,Golisopod,,,,,,,,,
+Alakazam,124,stat_alignment,1,Timid,70.6%,Speed,Attack,,,,,,
+Alakazam,124,stat_alignment,2,Modest,29.4%,Sp. Atk,Attack,,,,,,
+Alakazam,124,stat_points,1,,70.2%,,,2,0,0,32,0,32
+Alakazam,124,stat_points,2,,9.5%,,,1,0,1,32,0,32
+Alakazam,124,stat_points,3,,4.9%,,,3,0,0,32,0,31
+Alakazam,124,stat_points,4,,3.1%,,,0,0,2,32,0,32
+Alakazam,124,stat_points,5,,2.5%,,,0,0,5,32,0,29
+Alakazam,124,stat_points,6,,2.5%,,,32,0,32,2,0,0
+Alakazam,124,stat_points,7,,2.1%,,,9,0,0,25,0,32
+Alakazam,124,stat_points,8,,1.2%,,,17,0,0,32,0,17
+Alakazam,124,stat_points,9,,0.6%,,,0,0,0,32,2,32
+Alakazam,124,stat_points,10,,0.6%,,,8,0,0,32,0,26
+Alakazam,124,ability,1,Inner Focus,87.1%,,,,,,,,
+Alakazam,124,ability,2,Magic Guard,12.6%,,,,,,,,
+Alakazam,124,ability,3,Synchronize,0.3%,,,,,,,,

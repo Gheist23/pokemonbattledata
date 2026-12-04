@@ -1,31 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Wigglytuff,257,move,1,Moonblast,78.3%,,,,,,,,
-Wigglytuff,257,move,2,Fire Blast,47.8%,,,,,,,,
-Wigglytuff,257,move,3,Tri Attack,34.8%,,,,,,,,
-Wigglytuff,257,move,4,Ice Beam,34.8%,,,,,,,,
-Wigglytuff,257,move,5,Baton Pass,30.4%,,,,,,,,
-Wigglytuff,257,move,6,Stockpile,30.4%,,,,,,,,
-Wigglytuff,257,move,7,Flamethrower,30.4%,,,,,,,,
-Wigglytuff,257,move,8,Light Screen,21.7%,,,,,,,,
-Wigglytuff,257,move,9,Encore,21.7%,,,,,,,,
-Wigglytuff,257,move,10,Dazzling Gleam,21.7%,,,,,,,,
-Wigglytuff,257,held_item,1,Sitrus Berry,60.9%,,,,,,,,
-Wigglytuff,257,held_item,2,Rocky Helmet,17.4%,,,,,,,,
-Wigglytuff,257,teammate,1,Latias,,,,,,,,,
-Wigglytuff,257,teammate,2,Gliscor,,,,,,,,,
-Wigglytuff,257,teammate,3,Heatran,,,,,,,,,
-Wigglytuff,257,teammate,4,Rillaboom,,,,,,,,,
-Wigglytuff,257,teammate,5,Charizard,,,,,,,,,
-Wigglytuff,257,teammate,6,Swampert,,,,,,,,,
-Wigglytuff,257,teammate,7,Zangoose,,,,,,,,,
-Wigglytuff,257,teammate,8,Salamence,,,,,,,,,
-Wigglytuff,257,teammate,9,Empoleon,,,,,,,,,
-Wigglytuff,257,teammate,10,Araquanid,,,,,,,,,
-Wigglytuff,257,stat_alignment,1,Bold,65.2%,Defense,Attack,,,,,,
-Wigglytuff,257,stat_alignment,2,Modest,34.8%,Sp. Atk,Attack,,,,,,
-Wigglytuff,257,stat_points,1,,39.1%,,,0,0,32,32,0,2
-Wigglytuff,257,stat_points,2,,30.4%,,,2,0,32,4,28,0
-Wigglytuff,257,stat_points,3,,17.4%,,,0,0,32,32,2,0
-Wigglytuff,257,stat_points,4,,13.0%,,,0,0,31,32,0,3
-Wigglytuff,257,ability,1,Competitive,78.3%,,,,,,,,
-Wigglytuff,257,ability,2,Cute Charm,21.7%,,,,,,,,
+Wigglytuff,247,move,1,Stealth Rock,54.5%,,,,,,,,
+Wigglytuff,247,move,2,Wish,47.3%,,,,,,,,
+Wigglytuff,247,move,3,Protect,41.8%,,,,,,,,
+Wigglytuff,247,move,4,Moonblast,40.0%,,,,,,,,
+Wigglytuff,247,move,5,Perish Song,38.2%,,,,,,,,
+Wigglytuff,247,move,6,Fire Blast,25.5%,,,,,,,,
+Wigglytuff,247,move,7,Ice Beam,21.8%,,,,,,,,
+Wigglytuff,247,move,8,Flamethrower,20.0%,,,,,,,,
+Wigglytuff,247,move,9,Baton Pass,16.4%,,,,,,,,
+Wigglytuff,247,move,10,Tri Attack,14.5%,,,,,,,,
+Wigglytuff,247,held_item,1,Sitrus Berry,67.3%,,,,,,,,
+Wigglytuff,247,held_item,2,Rocky Helmet,14.5%,,,,,,,,
+Wigglytuff,247,held_item,3,Leftovers,9.1%,,,,,,,,
+Wigglytuff,247,teammate,1,Gliscor,,,,,,,,,
+Wigglytuff,247,teammate,2,Heatran,,,,,,,,,
+Wigglytuff,247,teammate,3,Rillaboom,,,,,,,,,
+Wigglytuff,247,teammate,4,Latios,,,,,,,,,
+Wigglytuff,247,teammate,5,Ceruledge,,,,,,,,,
+Wigglytuff,247,teammate,6,Latias,,,,,,,,,
+Wigglytuff,247,teammate,7,Zangoose,,,,,,,,,
+Wigglytuff,247,teammate,8,Charizard,,,,,,,,,
+Wigglytuff,247,teammate,9,Swampert,,,,,,,,,
+Wigglytuff,247,teammate,10,Salamence,,,,,,,,,
+Wigglytuff,247,stat_alignment,1,Bold,74.5%,Defense,Attack,,,,,,
+Wigglytuff,247,stat_alignment,2,Modest,21.8%,Sp. Atk,Attack,,,,,,
+Wigglytuff,247,stat_alignment,3,Sassy,3.6%,Sp. Def,Speed,,,,,,
+Wigglytuff,247,stat_points,1,,41.8%,,,2,0,32,0,32,0
+Wigglytuff,247,stat_points,2,,16.4%,,,0,0,32,32,0,2
+Wigglytuff,247,stat_points,3,,12.7%,,,2,0,32,4,28,0
+Wigglytuff,247,stat_points,4,,7.3%,,,0,0,32,32,2,0
+Wigglytuff,247,stat_points,5,,7.3%,,,2,0,32,32,0,0
+Wigglytuff,247,stat_points,6,,5.5%,,,0,0,31,32,0,3
+Wigglytuff,247,stat_points,7,,5.5%,,,1,0,32,32,1,0
+Wigglytuff,247,stat_points,8,,3.6%,,,28,0,16,0,22,0
+Wigglytuff,247,ability,1,Frisk,49.1%,,,,,,,,
+Wigglytuff,247,ability,2,Competitive,38.2%,,,,,,,,
+Wigglytuff,247,ability,3,Cute Charm,12.7%,,,,,,,,

@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Klefki,189,move,1,Light Screen,71.5%,,,,,,,,
-Klefki,189,move,2,Reflect,71.5%,,,,,,,,
-Klefki,189,move,3,Steel Beam,47.9%,,,,,,,,
-Klefki,189,move,4,Spikes,29.7%,,,,,,,,
-Klefki,189,move,5,Calm Mind,28.5%,,,,,,,,
-Klefki,189,move,6,Draining Kiss,28.5%,,,,,,,,
-Klefki,189,move,7,Magnet Rise,27.9%,,,,,,,,
-Klefki,189,move,8,Foul Play,27.3%,,,,,,,,
-Klefki,189,move,9,Iron Defense,21.8%,,,,,,,,
-Klefki,189,move,10,Trick Room,21.2%,,,,,,,,
-Klefki,189,held_item,1,Light Clay,71.5%,,,,,,,,
-Klefki,189,held_item,2,Leftovers,26.7%,,,,,,,,
-Klefki,189,held_item,3,Big Root,1.2%,,,,,,,,
-Klefki,189,held_item,4,Air Balloon,0.6%,,,,,,,,
-Klefki,189,teammate,1,Salamence,,,,,,,,,
-Klefki,189,teammate,2,Volcarona,,,,,,,,,
-Klefki,189,teammate,3,Dondozo,,,,,,,,,
-Klefki,189,teammate,4,Regidrago,,,,,,,,,
-Klefki,189,teammate,5,Zangoose,,,,,,,,,
-Klefki,189,teammate,6,Garchomp,,,,,,,,,
-Klefki,189,teammate,7,Greninja,,,,,,,,,
-Klefki,189,teammate,8,Decidueye-Hisui,,,,,,,,,
-Klefki,189,teammate,9,Bellibolt,,,,,,,,,
-Klefki,189,teammate,10,Golisopod,,,,,,,,,
-Klefki,189,stat_alignment,1,Bold,43.0%,Defense,Attack,,,,,,
-Klefki,189,stat_alignment,2,Calm,32.1%,Sp. Def,Attack,,,,,,
-Klefki,189,stat_alignment,3,Relaxed,21.2%,Defense,Speed,,,,,,
-Klefki,189,stat_alignment,4,Modest,3.6%,Sp. Atk,Attack,,,,,,
-Klefki,189,stat_points,1,,35.2%,,,32,0,32,0,2,0
-Klefki,189,stat_points,2,,21.8%,,,32,0,0,2,32,0
-Klefki,189,stat_points,3,,19.4%,,,32,0,21,0,13,0
-Klefki,189,stat_points,4,,7.3%,,,31,0,32,0,3,0
-Klefki,189,stat_points,5,,5.5%,,,32,0,20,0,13,1
-Klefki,189,stat_points,6,,2.4%,,,27,0,29,10,0,0
-Klefki,189,stat_points,7,,2.4%,,,32,0,1,0,32,0
-Klefki,189,stat_points,8,,1.8%,,,29,0,5,0,32,0
-Klefki,189,stat_points,9,,1.8%,,,32,0,16,0,18,0
-Klefki,189,stat_points,10,,1.2%,,,30,0,0,32,4,0
-Klefki,189,ability,1,Prankster,100.0%,,,,,,,,
+Klefki,187,move,1,Light Screen,78.0%,,,,,,,,
+Klefki,187,move,2,Reflect,78.0%,,,,,,,,
+Klefki,187,move,3,Steel Beam,53.3%,,,,,,,,
+Klefki,187,move,4,Trick Room,27.6%,,,,,,,,
+Klefki,187,move,5,Foul Play,27.6%,,,,,,,,
+Klefki,187,move,6,Spikes,25.7%,,,,,,,,
+Klefki,187,move,7,Calm Mind,22.0%,,,,,,,,
+Klefki,187,move,8,Draining Kiss,22.0%,,,,,,,,
+Klefki,187,move,9,Magnet Rise,21.5%,,,,,,,,
+Klefki,187,move,10,Thunder Wave,18.7%,,,,,,,,
+Klefki,187,held_item,1,Light Clay,73.8%,,,,,,,,
+Klefki,187,held_item,2,Leftovers,22.4%,,,,,,,,
+Klefki,187,held_item,3,Eject Button,2.3%,,,,,,,,
+Klefki,187,held_item,4,Big Root,0.9%,,,,,,,,
+Klefki,187,held_item,5,Air Balloon,0.5%,,,,,,,,
+Klefki,187,teammate,1,Salamence,,,,,,,,,
+Klefki,187,teammate,2,Dondozo,,,,,,,,,
+Klefki,187,teammate,3,Regidrago,,,,,,,,,
+Klefki,187,teammate,4,Zangoose,,,,,,,,,
+Klefki,187,teammate,5,Volcarona,,,,,,,,,
+Klefki,187,teammate,6,Golisopod,,,,,,,,,
+Klefki,187,teammate,7,Garchomp,,,,,,,,,
+Klefki,187,teammate,8,Greninja,,,,,,,,,
+Klefki,187,teammate,9,Decidueye-Hisui,,,,,,,,,
+Klefki,187,teammate,10,Bellibolt,,,,,,,,,
+Klefki,187,stat_alignment,1,Bold,40.2%,Defense,Attack,,,,,,
+Klefki,187,stat_alignment,2,Calm,28.5%,Sp. Def,Attack,,,,,,
+Klefki,187,stat_alignment,3,Relaxed,27.6%,Defense,Speed,,,,,,
+Klefki,187,stat_alignment,4,Modest,3.7%,Sp. Atk,Attack,,,,,,
+Klefki,187,stat_points,1,,40.7%,,,32,0,32,0,2,0
+Klefki,187,stat_points,2,,17.8%,,,32,0,0,2,32,0
+Klefki,187,stat_points,3,,15.0%,,,32,0,21,0,13,0
+Klefki,187,stat_points,4,,5.6%,,,31,0,32,0,3,0
+Klefki,187,stat_points,5,,4.2%,,,32,0,20,0,13,1
+Klefki,187,stat_points,6,,3.7%,,,2,0,32,0,32,0
+Klefki,187,stat_points,7,,2.3%,,,27,0,29,10,0,0
+Klefki,187,stat_points,8,,2.3%,,,29,0,19,0,18,0
+Klefki,187,stat_points,9,,1.9%,,,32,0,1,0,32,0
+Klefki,187,stat_points,10,,1.4%,,,29,0,5,0,32,0
+Klefki,187,ability,1,Prankster,100.0%,,,,,,,,

@@ -1,39 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cryogonal,197,move,1,Freeze-Dry,88.3%,,,,,,,,
-Cryogonal,197,move,2,Sheer Cold,65.0%,,,,,,,,
-Cryogonal,197,move,3,Ice Beam,55.0%,,,,,,,,
-Cryogonal,197,move,4,Ice Shard,50.0%,,,,,,,,
-Cryogonal,197,move,5,Protect,41.7%,,,,,,,,
-Cryogonal,197,move,6,Haze,31.7%,,,,,,,,
-Cryogonal,197,move,7,Icy Wind,31.7%,,,,,,,,
-Cryogonal,197,move,8,Frost Breath,11.7%,,,,,,,,
-Cryogonal,197,move,9,Reflect,6.7%,,,,,,,,
-Cryogonal,197,move,10,Blizzard,6.7%,,,,,,,,
-Cryogonal,197,held_item,1,Choice Scarf,50.0%,,,,,,,,
-Cryogonal,197,held_item,2,Focus Sash,28.3%,,,,,,,,
-Cryogonal,197,held_item,3,Never-Melt Ice,11.7%,,,,,,,,
-Cryogonal,197,held_item,4,Bright Powder,5.0%,,,,,,,,
-Cryogonal,197,held_item,5,Black Belt,3.3%,,,,,,,,
-Cryogonal,197,held_item,6,Sitrus Berry,1.7%,,,,,,,,
-Cryogonal,197,teammate,1,Regieleki,,,,,,,,,
-Cryogonal,197,teammate,2,Raichu,,,,,,,,,
-Cryogonal,197,teammate,3,Ceruledge,,,,,,,,,
-Cryogonal,197,teammate,4,Whimsicott,,,,,,,,,
-Cryogonal,197,teammate,5,Dondozo,,,,,,,,,
-Cryogonal,197,teammate,6,Tatsugiri,,,,,,,,,
-Cryogonal,197,teammate,7,Garchomp,,,,,,,,,
-Cryogonal,197,teammate,8,Regidrago,,,,,,,,,
-Cryogonal,197,teammate,9,Incineroar,,,,,,,,,
-Cryogonal,197,teammate,10,Hawlucha,,,,,,,,,
-Cryogonal,197,stat_alignment,1,Timid,88.3%,Speed,Attack,,,,,,
-Cryogonal,197,stat_alignment,2,Modest,10.0%,Sp. Atk,Attack,,,,,,
-Cryogonal,197,stat_alignment,3,Jolly,1.7%,Speed,Sp. Atk,,,,,,
-Cryogonal,197,stat_points,1,,55.0%,,,2,0,0,32,0,32
-Cryogonal,197,stat_points,2,,13.3%,,,0,0,2,32,0,32
-Cryogonal,197,stat_points,3,,10.0%,,,0,0,0,32,0,32
-Cryogonal,197,stat_points,4,,6.7%,,,3,0,31,0,0,32
-Cryogonal,197,stat_points,5,,6.7%,,,32,0,2,0,0,32
-Cryogonal,197,stat_points,6,,5.0%,,,4,0,0,32,0,30
-Cryogonal,197,stat_points,7,,1.7%,,,6,0,28,0,0,32
-Cryogonal,197,stat_points,8,,1.7%,,,10,0,24,0,0,32
-Cryogonal,197,ability,1,Levitate,100.0%,,,,,,,,
+Cryogonal,190,move,1,Freeze-Dry,86.8%,,,,,,,,
+Cryogonal,190,move,2,Protect,56.0%,,,,,,,,
+Cryogonal,190,move,3,Haze,54.9%,,,,,,,,
+Cryogonal,190,move,4,Sheer Cold,42.9%,,,,,,,,
+Cryogonal,190,move,5,Icy Wind,39.6%,,,,,,,,
+Cryogonal,190,move,6,Ice Beam,39.6%,,,,,,,,
+Cryogonal,190,move,7,Ice Shard,33.0%,,,,,,,,
+Cryogonal,190,move,8,Ancient Power,14.3%,,,,,,,,
+Cryogonal,190,move,9,Blizzard,9.9%,,,,,,,,
+Cryogonal,190,move,10,Frost Breath,7.7%,,,,,,,,
+Cryogonal,190,held_item,1,Choice Scarf,33.0%,,,,,,,,
+Cryogonal,190,held_item,2,Focus Sash,31.9%,,,,,,,,
+Cryogonal,190,held_item,3,Black Belt,14.3%,,,,,,,,
+Cryogonal,190,held_item,4,Never-Melt Ice,11.0%,,,,,,,,
+Cryogonal,190,held_item,5,Choice Specs,5.5%,,,,,,,,
+Cryogonal,190,held_item,6,Bright Powder,3.3%,,,,,,,,
+Cryogonal,190,held_item,7,Sitrus Berry,1.1%,,,,,,,,
+Cryogonal,190,teammate,1,Regieleki,,,,,,,,,
+Cryogonal,190,teammate,2,Kingambit,,,,,,,,,
+Cryogonal,190,teammate,3,Raichu,,,,,,,,,
+Cryogonal,190,teammate,4,Whimsicott,,,,,,,,,
+Cryogonal,190,teammate,5,Garchomp,,,,,,,,,
+Cryogonal,190,teammate,6,Ceruledge,,,,,,,,,
+Cryogonal,190,teammate,7,Dondozo,,,,,,,,,
+Cryogonal,190,teammate,8,Tatsugiri,,,,,,,,,
+Cryogonal,190,teammate,9,Regidrago,,,,,,,,,
+Cryogonal,190,teammate,10,Gholdengo,,,,,,,,,
+Cryogonal,190,stat_alignment,1,Timid,92.3%,Speed,Attack,,,,,,
+Cryogonal,190,stat_alignment,2,Modest,6.6%,Sp. Atk,Attack,,,,,,
+Cryogonal,190,stat_alignment,3,Jolly,1.1%,Speed,Sp. Atk,,,,,,
+Cryogonal,190,stat_points,1,,54.9%,,,2,0,0,32,0,32
+Cryogonal,190,stat_points,2,,20.9%,,,0,0,2,32,0,32
+Cryogonal,190,stat_points,3,,6.6%,,,0,0,0,32,0,32
+Cryogonal,190,stat_points,4,,6.6%,,,4,0,0,32,0,30
+Cryogonal,190,stat_points,5,,4.4%,,,3,0,31,0,0,32
+Cryogonal,190,stat_points,6,,4.4%,,,32,0,2,0,0,32
+Cryogonal,190,stat_points,7,,1.1%,,,6,0,28,0,0,32
+Cryogonal,190,stat_points,8,,1.1%,,,10,0,24,0,0,32
+Cryogonal,190,ability,1,Levitate,100.0%,,,,,,,,

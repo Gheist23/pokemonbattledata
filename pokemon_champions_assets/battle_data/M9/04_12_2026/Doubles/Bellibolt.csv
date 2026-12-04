@@ -1,40 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Bellibolt,174,move,1,Protect,99.0%,,,,,,,,
-Bellibolt,174,move,2,Parabolic Charge,99.0%,,,,,,,,
-Bellibolt,174,move,3,Soak,69.7%,,,,,,,,
-Bellibolt,174,move,4,Volt Switch,42.4%,,,,,,,,
-Bellibolt,174,move,5,Thunderbolt,39.4%,,,,,,,,
-Bellibolt,174,move,6,Muddy Water,23.2%,,,,,,,,
-Bellibolt,174,move,7,Acid Spray,9.1%,,,,,,,,
-Bellibolt,174,move,8,Sucker Punch,7.1%,,,,,,,,
-Bellibolt,174,move,9,Electroweb,5.1%,,,,,,,,
-Bellibolt,174,move,10,Discharge,2.0%,,,,,,,,
-Bellibolt,174,held_item,1,Magnet,63.6%,,,,,,,,
-Bellibolt,174,held_item,2,Leftovers,33.3%,,,,,,,,
-Bellibolt,174,held_item,3,Sitrus Berry,2.0%,,,,,,,,
-Bellibolt,174,held_item,4,Assault Vest,1.0%,,,,,,,,
-Bellibolt,174,teammate,1,Grimmsnarl,,,,,,,,,
-Bellibolt,174,teammate,2,Indeedee,,,,,,,,,
-Bellibolt,174,teammate,3,Scovillain,,,,,,,,,
-Bellibolt,174,teammate,4,Annihilape,,,,,,,,,
-Bellibolt,174,teammate,5,Camerupt,,,,,,,,,
-Bellibolt,174,teammate,6,Zangoose,,,,,,,,,
-Bellibolt,174,teammate,7,Farigiraf,,,,,,,,,
-Bellibolt,174,teammate,8,Metagross,,,,,,,,,
-Bellibolt,174,teammate,9,Kecleon,,,,,,,,,
-Bellibolt,174,teammate,10,Garchomp,,,,,,,,,
-Bellibolt,174,stat_alignment,1,Quiet,74.7%,Sp. Atk,Speed,,,,,,
-Bellibolt,174,stat_alignment,2,Modest,15.2%,Sp. Atk,Attack,,,,,,
-Bellibolt,174,stat_alignment,3,Bold,7.1%,Defense,Attack,,,,,,
-Bellibolt,174,stat_alignment,4,Calm,2.0%,Sp. Def,Attack,,,,,,
-Bellibolt,174,stat_alignment,5,Relaxed,1.0%,Defense,Speed,,,,,,
-Bellibolt,174,stat_points,1,,41.4%,,,20,0,9,24,13,0
-Bellibolt,174,stat_points,2,,18.2%,,,13,0,21,17,15,0
-Bellibolt,174,stat_points,3,,10.1%,,,32,0,32,0,2,0
-Bellibolt,174,stat_points,4,,9.1%,,,32,0,0,32,0,2
-Bellibolt,174,stat_points,5,,6.1%,,,24,0,13,28,1,0
-Bellibolt,174,stat_points,6,,5.1%,,,32,0,2,32,0,0
-Bellibolt,174,stat_points,7,,5.1%,,,32,0,12,1,21,0
-Bellibolt,174,stat_points,8,,4.0%,,,24,0,10,32,0,0
-Bellibolt,174,stat_points,9,,1.0%,,,32,0,0,32,2,0
-Bellibolt,174,ability,1,Electromorphosis,100.0%,,,,,,,,
+Bellibolt,173,move,1,Parabolic Charge,99.2%,,,,,,,,
+Bellibolt,173,move,2,Protect,97.6%,,,,,,,,
+Bellibolt,173,move,3,Soak,72.4%,,,,,,,,
+Bellibolt,173,move,4,Thunderbolt,37.4%,,,,,,,,
+Bellibolt,173,move,5,Volt Switch,34.1%,,,,,,,,
+Bellibolt,173,move,6,Muddy Water,18.7%,,,,,,,,
+Bellibolt,173,move,7,Acid Spray,7.3%,,,,,,,,
+Bellibolt,173,move,8,Sucker Punch,6.5%,,,,,,,,
+Bellibolt,173,move,9,Slack Off,5.7%,,,,,,,,
+Bellibolt,173,move,10,Discharge,4.1%,,,,,,,,
+Bellibolt,173,held_item,1,Magnet,56.9%,,,,,,,,
+Bellibolt,173,held_item,2,Leftovers,29.3%,,,,,,,,
+Bellibolt,173,held_item,3,Weakness Policy,8.1%,,,,,,,,
+Bellibolt,173,held_item,4,Sitrus Berry,1.6%,,,,,,,,
+Bellibolt,173,held_item,5,Shuca Berry,1.6%,,,,,,,,
+Bellibolt,173,held_item,6,Life Orb,0.8%,,,,,,,,
+Bellibolt,173,held_item,7,Assault Vest,0.8%,,,,,,,,
+Bellibolt,173,held_item,8,Electric Seed,0.8%,,,,,,,,
+Bellibolt,173,teammate,1,Grimmsnarl,,,,,,,,,
+Bellibolt,173,teammate,2,Annihilape,,,,,,,,,
+Bellibolt,173,teammate,3,Indeedee,,,,,,,,,
+Bellibolt,173,teammate,4,Scovillain,,,,,,,,,
+Bellibolt,173,teammate,5,Camerupt,,,,,,,,,
+Bellibolt,173,teammate,6,Garchomp,,,,,,,,,
+Bellibolt,173,teammate,7,Farigiraf,,,,,,,,,
+Bellibolt,173,teammate,8,Zangoose,,,,,,,,,
+Bellibolt,173,teammate,9,Metagross,,,,,,,,,
+Bellibolt,173,teammate,10,Rillaboom,,,,,,,,,
+Bellibolt,173,stat_alignment,1,Quiet,65.0%,Sp. Atk,Speed,,,,,,
+Bellibolt,173,stat_alignment,2,Modest,16.3%,Sp. Atk,Attack,,,,,,
+Bellibolt,173,stat_alignment,3,Bold,6.5%,Defense,Attack,,,,,,
+Bellibolt,173,stat_alignment,4,Sassy,4.9%,Sp. Def,Speed,,,,,,
+Bellibolt,173,stat_alignment,5,Relaxed,4.1%,Defense,Speed,,,,,,
+Bellibolt,173,stat_alignment,6,Calm,3.3%,Sp. Def,Attack,,,,,,
+Bellibolt,173,stat_points,1,,33.3%,,,20,0,9,24,13,0
+Bellibolt,173,stat_points,2,,14.6%,,,13,0,21,17,15,0
+Bellibolt,173,stat_points,3,,8.9%,,,32,0,32,0,2,0
+Bellibolt,173,stat_points,4,,7.3%,,,32,0,0,32,0,2
+Bellibolt,173,stat_points,5,,7.3%,,,32,0,2,32,0,0
+Bellibolt,173,stat_points,6,,4.9%,,,24,0,13,28,1,0
+Bellibolt,173,stat_points,7,,4.9%,,,32,0,0,32,2,0
+Bellibolt,173,stat_points,8,,4.9%,,,32,0,2,15,17,0
+Bellibolt,173,stat_points,9,,4.1%,,,32,0,12,1,21,0
+Bellibolt,173,stat_points,10,,3.3%,,,24,0,8,17,17,0
+Bellibolt,173,ability,1,Electromorphosis,100.0%,,,,,,,,

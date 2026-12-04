@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ditto,145,move,1,Transform,100.0%,,,,,,,,
-Ditto,145,held_item,1,Choice Scarf,42.8%,,,,,,,,
-Ditto,145,held_item,2,Sitrus Berry,24.5%,,,,,,,,
-Ditto,145,held_item,3,Leftovers,10.1%,,,,,,,,
-Ditto,145,held_item,4,Quick Claw,8.8%,,,,,,,,
-Ditto,145,held_item,5,Wide Lens,5.7%,,,,,,,,
-Ditto,145,held_item,6,Life Orb,5.7%,,,,,,,,
-Ditto,145,held_item,7,Focus Sash,1.3%,,,,,,,,
-Ditto,145,held_item,8,Mirror Herb,0.6%,,,,,,,,
-Ditto,145,held_item,9,Bright Powder,0.6%,,,,,,,,
-Ditto,145,teammate,1,Rillaboom,,,,,,,,,
-Ditto,145,teammate,2,Whimsicott,,,,,,,,,
-Ditto,145,teammate,3,Regidrago,,,,,,,,,
-Ditto,145,teammate,4,Dondozo,,,,,,,,,
-Ditto,145,teammate,5,Tatsugiri,,,,,,,,,
-Ditto,145,teammate,6,Heatran,,,,,,,,,
-Ditto,145,teammate,7,Salamence,,,,,,,,,
-Ditto,145,teammate,8,Regieleki,,,,,,,,,
-Ditto,145,teammate,9,Farigiraf,,,,,,,,,
-Ditto,145,teammate,10,Primarina,,,,,,,,,
-Ditto,145,stat_alignment,1,Jolly,26.4%,Speed,Sp. Atk,,,,,,
-Ditto,145,stat_alignment,2,Serious,19.5%,,,,,,,,
-Ditto,145,stat_alignment,3,Timid,10.7%,Speed,Attack,,,,,,
-Ditto,145,stat_alignment,4,Lax,9.4%,Defense,Sp. Def,,,,,,
-Ditto,145,stat_alignment,5,Calm,7.5%,Sp. Def,Attack,,,,,,
-Ditto,145,stat_alignment,6,Mild,6.3%,Sp. Atk,Defense,,,,,,
-Ditto,145,stat_alignment,7,Lonely,5.7%,Attack,Defense,,,,,,
-Ditto,145,stat_alignment,8,Naive,5.7%,Speed,Sp. Def,,,,,,
-Ditto,145,stat_alignment,9,Modest,2.5%,Sp. Atk,Attack,,,,,,
-Ditto,145,stat_alignment,10,Impish,2.5%,Defense,Sp. Atk,,,,,,
-Ditto,145,stat_points,1,,38.4%,,,32,0,0,0,2,32
-Ditto,145,stat_points,2,,10.7%,,,32,2,0,0,0,32
-Ditto,145,stat_points,3,,10.1%,,,32,1,0,1,0,32
-Ditto,145,stat_points,4,,9.4%,,,32,0,32,0,2,0
-Ditto,145,stat_points,5,,8.8%,,,32,0,2,0,0,32
-Ditto,145,stat_points,6,,7.5%,,,32,0,0,0,0,0
-Ditto,145,stat_points,7,,6.3%,,,32,7,0,7,0,20
-Ditto,145,stat_points,8,,2.5%,,,2,32,0,32,0,0
-Ditto,145,stat_points,9,,1.9%,,,32,32,0,0,2,0
-Ditto,145,stat_points,10,,1.3%,,,32,0,0,0,0,32
-Ditto,145,ability,1,Imposter,100.0%,,,,,,,,
+Ditto,137,move,1,Transform,100.0%,,,,,,,,
+Ditto,137,held_item,1,Choice Scarf,45.1%,,,,,,,,
+Ditto,137,held_item,2,Sitrus Berry,18.0%,,,,,,,,
+Ditto,137,held_item,3,Leftovers,9.8%,,,,,,,,
+Ditto,137,held_item,4,Quick Claw,6.1%,,,,,,,,
+Ditto,137,held_item,5,Life Orb,5.3%,,,,,,,,
+Ditto,137,held_item,6,Assault Vest,4.5%,,,,,,,,
+Ditto,137,held_item,7,Bright Powder,3.7%,,,,,,,,
+Ditto,137,held_item,8,Wide Lens,3.7%,,,,,,,,
+Ditto,137,held_item,9,Mirror Herb,2.9%,,,,,,,,
+Ditto,137,held_item,10,Focus Sash,0.8%,,,,,,,,
+Ditto,137,teammate,1,Whimsicott,,,,,,,,,
+Ditto,137,teammate,2,Rillaboom,,,,,,,,,
+Ditto,137,teammate,3,Regidrago,,,,,,,,,
+Ditto,137,teammate,4,Heatran,,,,,,,,,
+Ditto,137,teammate,5,Tatsugiri,,,,,,,,,
+Ditto,137,teammate,6,Dondozo,,,,,,,,,
+Ditto,137,teammate,7,Raichu,,,,,,,,,
+Ditto,137,teammate,8,Primarina,,,,,,,,,
+Ditto,137,teammate,9,Latias,,,,,,,,,
+Ditto,137,teammate,10,Farigiraf,,,,,,,,,
+Ditto,137,stat_alignment,1,Jolly,31.6%,Speed,Sp. Atk,,,,,,
+Ditto,137,stat_alignment,2,Timid,15.2%,Speed,Attack,,,,,,
+Ditto,137,stat_alignment,3,Serious,13.1%,,,,,,,,
+Ditto,137,stat_alignment,4,Lax,6.1%,Defense,Sp. Def,,,,,,
+Ditto,137,stat_alignment,5,Brave,4.9%,Attack,Speed,,,,,,
+Ditto,137,stat_alignment,6,Calm,4.9%,Sp. Def,Attack,,,,,,
+Ditto,137,stat_alignment,7,Lonely,4.5%,Attack,Defense,,,,,,
+Ditto,137,stat_alignment,8,Mild,4.5%,Sp. Atk,Defense,,,,,,
+Ditto,137,stat_alignment,9,Naive,3.7%,Speed,Sp. Def,,,,,,
+Ditto,137,stat_alignment,10,Naughty,3.3%,Attack,Sp. Def,,,,,,
+Ditto,137,stat_points,1,,25.8%,,,32,0,0,0,2,32
+Ditto,137,stat_points,2,,12.7%,,,32,0,0,0,0,32
+Ditto,137,stat_points,3,,11.5%,,,32,0,2,0,0,32
+Ditto,137,stat_points,4,,11.1%,,,32,0,32,0,2,0
+Ditto,137,stat_points,5,,7.4%,,,32,2,0,0,0,32
+Ditto,137,stat_points,6,,6.6%,,,32,1,0,1,0,32
+Ditto,137,stat_points,7,,4.9%,,,32,0,0,0,0,0
+Ditto,137,stat_points,8,,4.9%,,,32,32,0,0,2,0
+Ditto,137,stat_points,9,,4.1%,,,32,7,0,7,0,20
+Ditto,137,stat_points,10,,3.3%,,,32,32,2,0,0,0
+Ditto,137,ability,1,Imposter,100.0%,,,,,,,,

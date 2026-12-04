@@ -1,35 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Avalugg,240,move,1,Recover,96.2%,,,,,,,,
-Avalugg,240,move,2,Iron Defense,96.2%,,,,,,,,
-Avalugg,240,move,3,Body Press,92.3%,,,,,,,,
-Avalugg,240,move,4,Avalanche,69.2%,,,,,,,,
-Avalugg,240,move,5,Mirror Coat,28.8%,,,,,,,,
-Avalugg,240,move,6,Earthquake,5.8%,,,,,,,,
-Avalugg,240,move,7,Icicle Spear,3.8%,,,,,,,,
-Avalugg,240,move,8,Rapid Spin,1.9%,,,,,,,,
-Avalugg,240,move,9,Gyro Ball,1.9%,,,,,,,,
-Avalugg,240,move,10,Stone Edge,1.9%,,,,,,,,
-Avalugg,240,held_item,1,Rocky Helmet,88.5%,,,,,,,,
-Avalugg,240,held_item,2,Sitrus Berry,3.8%,,,,,,,,
-Avalugg,240,held_item,3,Leftovers,3.8%,,,,,,,,
-Avalugg,240,held_item,4,Lum Berry,1.9%,,,,,,,,
-Avalugg,240,held_item,5,Air Balloon,1.9%,,,,,,,,
-Avalugg,240,teammate,1,Cryogonal,,,,,,,,,
-Avalugg,240,teammate,2,Lucario,,,,,,,,,
-Avalugg,240,teammate,3,Abomasnow,,,,,,,,,
-Avalugg,240,teammate,4,Charizard,,,,,,,,,
-Avalugg,240,teammate,5,Froslass,,,,,,,,,
-Avalugg,240,teammate,6,Baxcalibur,,,,,,,,,
-Avalugg,240,teammate,7,Rotom-Frost,,,,,,,,,
-Avalugg,240,teammate,8,Kingambit,,,,,,,,,
-Avalugg,240,teammate,9,Weavile,,,,,,,,,
-Avalugg,240,teammate,10,Glaceon,,,,,,,,,
-Avalugg,240,stat_alignment,1,Impish,96.2%,Defense,Sp. Atk,,,,,,
-Avalugg,240,stat_alignment,2,Adamant,3.8%,Attack,Sp. Atk,,,,,,
-Avalugg,240,stat_points,1,,55.8%,,,32,0,32,0,1,0
-Avalugg,240,stat_points,2,,34.6%,,,32,2,32,0,0,0
-Avalugg,240,stat_points,3,,3.8%,,,32,0,26,0,8,0
-Avalugg,240,stat_points,4,,1.9%,,,17,32,17,0,0,0
-Avalugg,240,stat_points,5,,1.9%,,,19,0,32,0,0,15
-Avalugg,240,stat_points,6,,1.9%,,,31,32,3,0,0,0
-Avalugg,240,ability,1,Sturdy,100.0%,,,,,,,,
+Avalugg,242,move,1,Recover,95.7%,,,,,,,,
+Avalugg,242,move,2,Iron Defense,94.3%,,,,,,,,
+Avalugg,242,move,3,Body Press,84.3%,,,,,,,,
+Avalugg,242,move,4,Avalanche,62.9%,,,,,,,,
+Avalugg,242,move,5,Mirror Coat,42.9%,,,,,,,,
+Avalugg,242,move,6,Earthquake,5.7%,,,,,,,,
+Avalugg,242,move,7,Heavy Slam,4.3%,,,,,,,,
+Avalugg,242,move,8,Icicle Spear,2.9%,,,,,,,,
+Avalugg,242,move,9,Rapid Spin,1.4%,,,,,,,,
+Avalugg,242,move,10,Gyro Ball,1.4%,,,,,,,,
+Avalugg,242,held_item,1,Rocky Helmet,84.3%,,,,,,,,
+Avalugg,242,held_item,2,Leftovers,7.1%,,,,,,,,
+Avalugg,242,held_item,3,Sitrus Berry,4.3%,,,,,,,,
+Avalugg,242,held_item,4,Lum Berry,1.4%,,,,,,,,
+Avalugg,242,held_item,5,Focus Band,1.4%,,,,,,,,
+Avalugg,242,held_item,6,Air Balloon,1.4%,,,,,,,,
+Avalugg,242,teammate,1,Cryogonal,,,,,,,,,
+Avalugg,242,teammate,2,Lucario,,,,,,,,,
+Avalugg,242,teammate,3,Abomasnow,,,,,,,,,
+Avalugg,242,teammate,4,Charizard,,,,,,,,,
+Avalugg,242,teammate,5,Froslass,,,,,,,,,
+Avalugg,242,teammate,6,Baxcalibur,,,,,,,,,
+Avalugg,242,teammate,7,Glaceon,,,,,,,,,
+Avalugg,242,teammate,8,Rotom-Frost,,,,,,,,,
+Avalugg,242,teammate,9,Weavile,,,,,,,,,
+Avalugg,242,teammate,10,Kingambit,,,,,,,,,
+Avalugg,242,stat_alignment,1,Impish,94.3%,Defense,Sp. Atk,,,,,,
+Avalugg,242,stat_alignment,2,Adamant,2.9%,Attack,Sp. Atk,,,,,,
+Avalugg,242,stat_alignment,3,Jolly,1.4%,Speed,Sp. Atk,,,,,,
+Avalugg,242,stat_alignment,4,Lax,1.4%,Defense,Sp. Def,,,,,,
+Avalugg,242,stat_points,1,,41.4%,,,32,0,32,0,1,0
+Avalugg,242,stat_points,2,,37.1%,,,32,2,32,0,0,0
+Avalugg,242,stat_points,3,,12.9%,,,32,0,26,0,8,0
+Avalugg,242,stat_points,4,,1.4%,,,2,32,0,0,0,32
+Avalugg,242,stat_points,5,,1.4%,,,17,32,17,0,0,0
+Avalugg,242,stat_points,6,,1.4%,,,19,0,32,0,0,15
+Avalugg,242,stat_points,7,,1.4%,,,31,32,3,0,0,0
+Avalugg,242,stat_points,8,,1.4%,,,32,0,32,0,0,2
+Avalugg,242,stat_points,9,,1.4%,,,32,0,32,0,2,0
+Avalugg,242,ability,1,Sturdy,100.0%,,,,,,,,

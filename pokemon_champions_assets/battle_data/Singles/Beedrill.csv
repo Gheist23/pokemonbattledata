@@ -1,34 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beedrill,200,move,1,U-turn,93.5%,,,,,,,,
-Beedrill,200,move,2,Poison Jab,87.0%,,,,,,,,
-Beedrill,200,move,3,Drill Run,80.4%,,,,,,,,
-Beedrill,200,move,4,Knock Off,33.3%,,,,,,,,
-Beedrill,200,move,5,Toxic Spikes,21.7%,,,,,,,,
-Beedrill,200,move,6,Fell Stinger,18.8%,,,,,,,,
-Beedrill,200,move,7,Roost,17.4%,,,,,,,,
-Beedrill,200,move,8,Skitter Smack,13.0%,,,,,,,,
-Beedrill,200,move,9,Toxic,13.0%,,,,,,,,
-Beedrill,200,move,10,Swords Dance,8.0%,,,,,,,,
-Beedrill,200,held_item,1,Beedrillite,100.0%,,,,,,,,
-Beedrill,200,teammate,1,Corviknight,,,,,,,,,
-Beedrill,200,teammate,2,Milotic,,,,,,,,,
-Beedrill,200,teammate,3,Heatran,,,,,,,,,
-Beedrill,200,teammate,4,Garchomp,,,,,,,,,
-Beedrill,200,teammate,5,Primarina,,,,,,,,,
-Beedrill,200,teammate,6,Sableye,,,,,,,,,
-Beedrill,200,teammate,7,Kleavor,,,,,,,,,
-Beedrill,200,teammate,8,Lucario,,,,,,,,,
-Beedrill,200,teammate,9,Altaria,,,,,,,,,
-Beedrill,200,teammate,10,Sylveon,,,,,,,,,
-Beedrill,200,stat_alignment,1,Jolly,68.8%,Speed,Sp. Atk,,,,,,
-Beedrill,200,stat_alignment,2,Adamant,31.2%,Attack,Sp. Atk,,,,,,
-Beedrill,200,stat_points,1,,32.6%,,,1,32,1,0,0,32
-Beedrill,200,stat_points,2,,32.6%,,,2,32,0,0,0,32
-Beedrill,200,stat_points,3,,15.2%,,,1,32,2,0,0,31
-Beedrill,200,stat_points,4,,8.7%,,,0,32,0,0,2,32
-Beedrill,200,stat_points,5,,4.3%,,,1,32,0,0,1,32
-Beedrill,200,stat_points,6,,4.3%,,,32,0,32,0,2,0
-Beedrill,200,stat_points,7,,1.4%,,,31,10,0,0,11,14
-Beedrill,200,stat_points,8,,0.7%,,,3,29,3,0,0,31
-Beedrill,200,ability,1,Swarm,89.9%,,,,,,,,
-Beedrill,200,ability,2,Sniper,10.1%,,,,,,,,
+Beedrill,184,move,1,Poison Jab,91.4%,,,,,,,,
+Beedrill,184,move,2,Drill Run,86.8%,,,,,,,,
+Beedrill,184,move,3,U-turn,82.7%,,,,,,,,
+Beedrill,184,move,4,Knock Off,39.5%,,,,,,,,
+Beedrill,184,move,5,Fell Stinger,20.0%,,,,,,,,
+Beedrill,184,move,6,Toxic Spikes,19.5%,,,,,,,,
+Beedrill,184,move,7,Pin Missile,13.6%,,,,,,,,
+Beedrill,184,move,8,Roost,11.4%,,,,,,,,
+Beedrill,184,move,9,Throat Chop,8.2%,,,,,,,,
+Beedrill,184,move,10,Skitter Smack,8.2%,,,,,,,,
+Beedrill,184,held_item,1,Beedrillite,100.0%,,,,,,,,
+Beedrill,184,teammate,1,Corviknight,,,,,,,,,
+Beedrill,184,teammate,2,Primarina,,,,,,,,,
+Beedrill,184,teammate,3,Lucario,,,,,,,,,
+Beedrill,184,teammate,4,Milotic,,,,,,,,,
+Beedrill,184,teammate,5,Heatran,,,,,,,,,
+Beedrill,184,teammate,6,Garchomp,,,,,,,,,
+Beedrill,184,teammate,7,Kleavor,,,,,,,,,
+Beedrill,184,teammate,8,Glimmora,,,,,,,,,
+Beedrill,184,teammate,9,Basculegion,,,,,,,,,
+Beedrill,184,teammate,10,Sableye,,,,,,,,,
+Beedrill,184,stat_alignment,1,Jolly,71.4%,Speed,Sp. Atk,,,,,,
+Beedrill,184,stat_alignment,2,Adamant,25.5%,Attack,Sp. Atk,,,,,,
+Beedrill,184,stat_alignment,3,Lonely,3.2%,Attack,Defense,,,,,,
+Beedrill,184,stat_points,1,,40.9%,,,1,32,1,0,0,32
+Beedrill,184,stat_points,2,,26.8%,,,2,32,0,0,0,32
+Beedrill,184,stat_points,3,,10.9%,,,1,32,2,0,0,31
+Beedrill,184,stat_points,4,,6.4%,,,1,32,0,0,1,32
+Beedrill,184,stat_points,5,,5.5%,,,0,32,0,0,2,32
+Beedrill,184,stat_points,6,,4.5%,,,31,10,0,0,11,14
+Beedrill,184,stat_points,7,,2.7%,,,32,0,32,0,2,0
+Beedrill,184,stat_points,8,,1.8%,,,3,29,3,0,0,31
+Beedrill,184,stat_points,9,,0.5%,,,1,18,0,0,29,18
+Beedrill,184,ability,1,Swarm,81.4%,,,,,,,,
+Beedrill,184,ability,2,Sniper,18.6%,,,,,,,,

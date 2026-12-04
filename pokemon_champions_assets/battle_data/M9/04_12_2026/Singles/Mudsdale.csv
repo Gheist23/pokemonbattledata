@@ -1,41 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mudsdale,214,move,1,Earthquake,95.3%,,,,,,,,
-Mudsdale,214,move,2,Stealth Rock,72.6%,,,,,,,,
-Mudsdale,214,move,3,Body Press,62.3%,,,,,,,,
-Mudsdale,214,move,4,Roar,42.5%,,,,,,,,
-Mudsdale,214,move,5,Rest,25.5%,,,,,,,,
-Mudsdale,214,move,6,Stone Edge,24.5%,,,,,,,,
-Mudsdale,214,move,7,Smack Down,17.0%,,,,,,,,
-Mudsdale,214,move,8,Curse,16.0%,,,,,,,,
-Mudsdale,214,move,9,Protect,8.5%,,,,,,,,
-Mudsdale,214,move,10,Fissure,8.5%,,,,,,,,
-Mudsdale,214,held_item,1,Leftovers,34.9%,,,,,,,,
-Mudsdale,214,held_item,2,Sitrus Berry,30.2%,,,,,,,,
-Mudsdale,214,held_item,3,Chesto Berry,24.5%,,,,,,,,
-Mudsdale,214,held_item,4,Assault Vest,6.6%,,,,,,,,
-Mudsdale,214,held_item,5,Eject Button,3.8%,,,,,,,,
-Mudsdale,214,teammate,1,Primarina,,,,,,,,,
-Mudsdale,214,teammate,2,Volcarona,,,,,,,,,
-Mudsdale,214,teammate,3,Lucario,,,,,,,,,
-Mudsdale,214,teammate,4,Mimikyu,,,,,,,,,
-Mudsdale,214,teammate,5,Baxcalibur,,,,,,,,,
-Mudsdale,214,teammate,6,Meowscarada,,,,,,,,,
-Mudsdale,214,teammate,7,Latios,,,,,,,,,
-Mudsdale,214,teammate,8,Kingambit,,,,,,,,,
-Mudsdale,214,teammate,9,Metagross,,,,,,,,,
-Mudsdale,214,teammate,10,Gliscor,,,,,,,,,
-Mudsdale,214,stat_alignment,1,Impish,69.8%,Defense,Sp. Atk,,,,,,
-Mudsdale,214,stat_alignment,2,Adamant,20.8%,Attack,Sp. Atk,,,,,,
-Mudsdale,214,stat_alignment,3,Careful,5.7%,Sp. Def,Sp. Atk,,,,,,
-Mudsdale,214,stat_alignment,4,Relaxed,3.8%,Defense,Speed,,,,,,
-Mudsdale,214,stat_points,1,,18.9%,,,32,0,32,0,2,0
-Mudsdale,214,stat_points,2,,18.9%,,,32,2,32,0,0,0
-Mudsdale,214,stat_points,3,,17.0%,,,32,2,0,0,32,0
-Mudsdale,214,stat_points,4,,13.2%,,,32,0,11,0,23,0
-Mudsdale,214,stat_points,5,,8.5%,,,32,0,20,0,14,0
-Mudsdale,214,stat_points,6,,4.7%,,,32,32,0,0,2,0
-Mudsdale,214,stat_points,7,,3.8%,,,30,25,9,0,2,0
-Mudsdale,214,stat_points,8,,3.8%,,,32,0,2,0,32,0
-Mudsdale,214,stat_points,9,,3.8%,,,32,0,9,0,25,0
-Mudsdale,214,stat_points,10,,3.8%,,,32,0,29,0,5,0
-Mudsdale,214,ability,1,Stamina,100.0%,,,,,,,,
+Mudsdale,204,move,1,Earthquake,94.2%,,,,,,,,
+Mudsdale,204,move,2,Stealth Rock,76.3%,,,,,,,,
+Mudsdale,204,move,3,Body Press,65.9%,,,,,,,,
+Mudsdale,204,move,4,Roar,43.4%,,,,,,,,
+Mudsdale,204,move,5,Stone Edge,20.8%,,,,,,,,
+Mudsdale,204,move,6,Rest,18.5%,,,,,,,,
+Mudsdale,204,move,7,Protect,12.7%,,,,,,,,
+Mudsdale,204,move,8,Smack Down,11.6%,,,,,,,,
+Mudsdale,204,move,9,Rock Slide,9.8%,,,,,,,,
+Mudsdale,204,move,10,Curse,9.8%,,,,,,,,
+Mudsdale,204,held_item,1,Leftovers,36.4%,,,,,,,,
+Mudsdale,204,held_item,2,Sitrus Berry,34.1%,,,,,,,,
+Mudsdale,204,held_item,3,Chesto Berry,17.3%,,,,,,,,
+Mudsdale,204,held_item,4,Assault Vest,9.2%,,,,,,,,
+Mudsdale,204,held_item,5,Eject Button,2.3%,,,,,,,,
+Mudsdale,204,held_item,6,Quick Claw,0.6%,,,,,,,,
+Mudsdale,204,teammate,1,Kingambit,,,,,,,,,
+Mudsdale,204,teammate,2,Primarina,,,,,,,,,
+Mudsdale,204,teammate,3,Latias,,,,,,,,,
+Mudsdale,204,teammate,4,Baxcalibur,,,,,,,,,
+Mudsdale,204,teammate,5,Golisopod,,,,,,,,,
+Mudsdale,204,teammate,6,Latios,,,,,,,,,
+Mudsdale,204,teammate,7,Venusaur,,,,,,,,,
+Mudsdale,204,teammate,8,Tyranitar,,,,,,,,,
+Mudsdale,204,teammate,9,Mimikyu,,,,,,,,,
+Mudsdale,204,teammate,10,Volcarona,,,,,,,,,
+Mudsdale,204,stat_alignment,1,Impish,62.4%,Defense,Sp. Atk,,,,,,
+Mudsdale,204,stat_alignment,2,Careful,17.9%,Sp. Def,Sp. Atk,,,,,,
+Mudsdale,204,stat_alignment,3,Adamant,17.3%,Attack,Sp. Atk,,,,,,
+Mudsdale,204,stat_alignment,4,Relaxed,2.3%,Defense,Speed,,,,,,
+Mudsdale,204,stat_points,1,,20.8%,,,32,0,32,0,2,0
+Mudsdale,204,stat_points,2,,13.9%,,,32,0,11,0,23,0
+Mudsdale,204,stat_points,3,,12.7%,,,32,2,32,0,0,0
+Mudsdale,204,stat_points,4,,10.4%,,,32,2,0,0,32,0
+Mudsdale,204,stat_points,5,,9.8%,,,32,0,29,0,5,0
+Mudsdale,204,stat_points,6,,6.9%,,,30,25,9,0,2,0
+Mudsdale,204,stat_points,7,,5.8%,,,32,0,0,0,32,0
+Mudsdale,204,stat_points,8,,5.8%,,,32,0,20,0,14,0
+Mudsdale,204,stat_points,9,,4.6%,,,32,0,2,0,32,0
+Mudsdale,204,stat_points,10,,2.9%,,,32,32,0,0,2,0
+Mudsdale,204,ability,1,Stamina,100.0%,,,,,,,,

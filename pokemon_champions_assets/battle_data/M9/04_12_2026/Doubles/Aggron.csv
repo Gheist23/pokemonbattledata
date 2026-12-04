@@ -1,36 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aggron,229,move,1,Heavy Slam,100.0%,,,,,,,,
-Aggron,229,move,2,Protect,90.0%,,,,,,,,
-Aggron,229,move,3,Iron Defense,90.0%,,,,,,,,
-Aggron,229,move,4,Body Press,90.0%,,,,,,,,
-Aggron,229,move,5,Rest,10.0%,,,,,,,,
-Aggron,229,move,6,Stone Edge,6.7%,,,,,,,,
-Aggron,229,move,7,Thunder Punch,6.7%,,,,,,,,
-Aggron,229,move,8,Head Smash,3.3%,,,,,,,,
-Aggron,229,move,9,High Horsepower,3.3%,,,,,,,,
-Aggron,229,held_item,1,Aggronite,96.7%,,,,,,,,
-Aggron,229,held_item,2,Life Orb,3.3%,,,,,,,,
-Aggron,229,teammate,1,Incineroar,,,,,,,,,
-Aggron,229,teammate,2,Primarina,,,,,,,,,
-Aggron,229,teammate,3,Hydreigon,,,,,,,,,
-Aggron,229,teammate,4,Regieleki,,,,,,,,,
-Aggron,229,teammate,5,Sinistcha,,,,,,,,,
-Aggron,229,teammate,6,Annihilape,,,,,,,,,
-Aggron,229,teammate,7,Sableye,,,,,,,,,
-Aggron,229,teammate,8,Glimmora,,,,,,,,,
-Aggron,229,teammate,9,Dondozo,,,,,,,,,
-Aggron,229,teammate,10,Tatsugiri-Droopy,,,,,,,,,
-Aggron,229,stat_alignment,1,Impish,53.3%,Defense,Sp. Atk,,,,,,
-Aggron,229,stat_alignment,2,Careful,26.7%,Sp. Def,Sp. Atk,,,,,,
-Aggron,229,stat_alignment,3,Sassy,10.0%,Sp. Def,Speed,,,,,,
-Aggron,229,stat_alignment,4,Brave,6.7%,Attack,Speed,,,,,,
-Aggron,229,stat_alignment,5,Adamant,3.3%,Attack,Sp. Atk,,,,,,
-Aggron,229,stat_points,1,,76.7%,,,32,0,2,0,32,0
-Aggron,229,stat_points,2,,6.7%,,,17,32,2,0,15,0
-Aggron,229,stat_points,3,,6.7%,,,32,0,17,0,17,0
-Aggron,229,stat_points,4,,3.3%,,,2,32,0,0,0,32
-Aggron,229,stat_points,5,,3.3%,,,32,0,0,0,32,0
-Aggron,229,stat_points,6,,3.3%,,,32,0,32,0,2,0
-Aggron,229,ability,1,Heavy Metal,50.0%,,,,,,,,
-Aggron,229,ability,2,Sturdy,46.7%,,,,,,,,
-Aggron,229,ability,3,Rock Head,3.3%,,,,,,,,
+Aggron,221,move,1,Heavy Slam,100.0%,,,,,,,,
+Aggron,221,move,2,Body Press,89.1%,,,,,,,,
+Aggron,221,move,3,Iron Defense,87.0%,,,,,,,,
+Aggron,221,move,4,Protect,82.6%,,,,,,,,
+Aggron,221,move,5,Thunder Punch,15.2%,,,,,,,,
+Aggron,221,move,6,Rest,8.7%,,,,,,,,
+Aggron,221,move,7,Stone Edge,8.7%,,,,,,,,
+Aggron,221,move,8,Rock Slide,2.2%,,,,,,,,
+Aggron,221,move,9,Crunch,2.2%,,,,,,,,
+Aggron,221,move,10,Head Smash,2.2%,,,,,,,,
+Aggron,221,held_item,1,Aggronite,97.8%,,,,,,,,
+Aggron,221,held_item,2,Life Orb,2.2%,,,,,,,,
+Aggron,221,teammate,1,Sinistcha,,,,,,,,,
+Aggron,221,teammate,2,Incineroar,,,,,,,,,
+Aggron,221,teammate,3,Annihilape,,,,,,,,,
+Aggron,221,teammate,4,Primarina,,,,,,,,,
+Aggron,221,teammate,5,Rillaboom,,,,,,,,,
+Aggron,221,teammate,6,Regieleki,,,,,,,,,
+Aggron,221,teammate,7,Hydreigon,,,,,,,,,
+Aggron,221,teammate,8,Sableye,,,,,,,,,
+Aggron,221,teammate,9,Kingambit,,,,,,,,,
+Aggron,221,teammate,10,Pelipper,,,,,,,,,
+Aggron,221,stat_alignment,1,Impish,37.0%,Defense,Sp. Atk,,,,,,
+Aggron,221,stat_alignment,2,Sassy,28.3%,Sp. Def,Speed,,,,,,
+Aggron,221,stat_alignment,3,Careful,17.4%,Sp. Def,Sp. Atk,,,,,,
+Aggron,221,stat_alignment,4,Brave,15.2%,Attack,Speed,,,,,,
+Aggron,221,stat_alignment,5,Adamant,2.2%,Attack,Sp. Atk,,,,,,
+Aggron,221,stat_points,1,,71.7%,,,32,0,2,0,32,0
+Aggron,221,stat_points,2,,8.7%,,,17,32,2,0,15,0
+Aggron,221,stat_points,3,,6.5%,,,32,2,0,0,32,0
+Aggron,221,stat_points,4,,4.3%,,,32,0,17,0,17,0
+Aggron,221,stat_points,5,,2.2%,,,0,2,32,0,32,0
+Aggron,221,stat_points,6,,2.2%,,,2,32,0,0,0,32
+Aggron,221,stat_points,7,,2.2%,,,32,0,0,0,32,0
+Aggron,221,stat_points,8,,2.2%,,,32,0,32,0,2,0
+Aggron,221,ability,1,Sturdy,58.7%,,,,,,,,
+Aggron,221,ability,2,Heavy Metal,39.1%,,,,,,,,
+Aggron,221,ability,3,Rock Head,2.2%,,,,,,,,

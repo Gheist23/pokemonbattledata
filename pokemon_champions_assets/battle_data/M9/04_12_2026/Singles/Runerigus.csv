@@ -1,47 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Runerigus,162,move,1,Stealth Rock,69.1%,,,,,,,,
-Runerigus,162,move,2,Earthquake,68.8%,,,,,,,,
-Runerigus,162,move,3,Will-O-Wisp,49.2%,,,,,,,,
-Runerigus,162,move,4,Poltergeist,46.3%,,,,,,,,
-Runerigus,162,move,5,Trick Room,44.7%,,,,,,,,
-Runerigus,162,move,6,Curse,31.8%,,,,,,,,
-Runerigus,162,move,7,Memento,28.0%,,,,,,,,
-Runerigus,162,move,8,Destiny Bond,16.7%,,,,,,,,
-Runerigus,162,move,9,Taunt,7.1%,,,,,,,,
-Runerigus,162,move,10,Night Shade,6.4%,,,,,,,,
-Runerigus,162,held_item,1,Sitrus Berry,34.4%,,,,,,,,
-Runerigus,162,held_item,2,Leftovers,32.2%,,,,,,,,
-Runerigus,162,held_item,3,Rocky Helmet,16.1%,,,,,,,,
-Runerigus,162,held_item,4,Red Card,6.8%,,,,,,,,
-Runerigus,162,held_item,5,Focus Sash,4.2%,,,,,,,,
-Runerigus,162,held_item,6,Kasib Berry,3.5%,,,,,,,,
-Runerigus,162,held_item,7,Mental Herb,2.6%,,,,,,,,
-Runerigus,162,held_item,8,Choice Band,0.3%,,,,,,,,
-Runerigus,162,teammate,1,Golisopod,,,,,,,,,
-Runerigus,162,teammate,2,Latias,,,,,,,,,
-Runerigus,162,teammate,3,Heatran,,,,,,,,,
-Runerigus,162,teammate,4,Grimmsnarl,,,,,,,,,
-Runerigus,162,teammate,5,Zangoose,,,,,,,,,
-Runerigus,162,teammate,6,Orthworm,,,,,,,,,
-Runerigus,162,teammate,7,Primarina,,,,,,,,,
-Runerigus,162,teammate,8,Volcarona,,,,,,,,,
-Runerigus,162,teammate,9,Greninja,,,,,,,,,
-Runerigus,162,teammate,10,Furfrou,,,,,,,,,
-Runerigus,162,stat_alignment,1,Impish,34.4%,Defense,Sp. Atk,,,,,,
-Runerigus,162,stat_alignment,2,Sassy,21.9%,Sp. Def,Speed,,,,,,
-Runerigus,162,stat_alignment,3,Careful,15.1%,Sp. Def,Sp. Atk,,,,,,
-Runerigus,162,stat_alignment,4,Relaxed,12.2%,Defense,Speed,,,,,,
-Runerigus,162,stat_alignment,5,Adamant,8.4%,Attack,Sp. Atk,,,,,,
-Runerigus,162,stat_alignment,6,Bold,7.7%,Defense,Attack,,,,,,
-Runerigus,162,stat_alignment,7,Jolly,0.3%,Speed,Sp. Atk,,,,,,
-Runerigus,162,stat_points,1,,24.1%,,,32,0,32,0,2,0
-Runerigus,162,stat_points,2,,13.8%,,,32,0,2,0,32,0
-Runerigus,162,stat_points,3,,12.5%,,,26,8,0,0,32,0
-Runerigus,162,stat_points,4,,9.3%,,,32,0,5,0,29,0
-Runerigus,162,stat_points,5,,7.1%,,,32,32,2,0,0,0
-Runerigus,162,stat_points,6,,6.4%,,,26,0,8,0,32,0
-Runerigus,162,stat_points,7,,6.4%,,,32,2,0,0,32,0
-Runerigus,162,stat_points,8,,5.1%,,,32,0,9,0,25,0
-Runerigus,162,stat_points,9,,4.8%,,,28,32,0,0,6,0
-Runerigus,162,stat_points,10,,3.5%,,,32,0,17,0,17,0
-Runerigus,162,ability,1,Wandering Spirit,100.0%,,,,,,,,
+Runerigus,161,move,1,Earthquake,72.0%,,,,,,,,
+Runerigus,161,move,2,Stealth Rock,66.2%,,,,,,,,
+Runerigus,161,move,3,Will-O-Wisp,52.7%,,,,,,,,
+Runerigus,161,move,4,Poltergeist,51.4%,,,,,,,,
+Runerigus,161,move,5,Trick Room,42.0%,,,,,,,,
+Runerigus,161,move,6,Curse,29.0%,,,,,,,,
+Runerigus,161,move,7,Memento,23.2%,,,,,,,,
+Runerigus,161,move,8,Destiny Bond,14.8%,,,,,,,,
+Runerigus,161,move,9,Body Press,7.1%,,,,,,,,
+Runerigus,161,move,10,Hex,6.4%,,,,,,,,
+Runerigus,161,held_item,1,Leftovers,38.9%,,,,,,,,
+Runerigus,161,held_item,2,Sitrus Berry,32.6%,,,,,,,,
+Runerigus,161,held_item,3,Rocky Helmet,13.0%,,,,,,,,
+Runerigus,161,held_item,4,Red Card,5.3%,,,,,,,,
+Runerigus,161,held_item,5,Kasib Berry,3.8%,,,,,,,,
+Runerigus,161,held_item,6,Focus Sash,3.3%,,,,,,,,
+Runerigus,161,held_item,7,Mental Herb,2.0%,,,,,,,,
+Runerigus,161,held_item,8,Expert Belt,0.5%,,,,,,,,
+Runerigus,161,held_item,9,Choice Band,0.3%,,,,,,,,
+Runerigus,161,held_item,10,Weakness Policy,0.3%,,,,,,,,
+Runerigus,161,teammate,1,Golisopod,,,,,,,,,
+Runerigus,161,teammate,2,Primarina,,,,,,,,,
+Runerigus,161,teammate,3,Latias,,,,,,,,,
+Runerigus,161,teammate,4,Heatran,,,,,,,,,
+Runerigus,161,teammate,5,Grimmsnarl,,,,,,,,,
+Runerigus,161,teammate,6,Zangoose,,,,,,,,,
+Runerigus,161,teammate,7,Latios,,,,,,,,,
+Runerigus,161,teammate,8,Garchomp,,,,,,,,,
+Runerigus,161,teammate,9,Orthworm,,,,,,,,,
+Runerigus,161,teammate,10,Volcarona,,,,,,,,,
+Runerigus,161,stat_alignment,1,Impish,37.2%,Defense,Sp. Atk,,,,,,
+Runerigus,161,stat_alignment,2,Sassy,17.3%,Sp. Def,Speed,,,,,,
+Runerigus,161,stat_alignment,3,Careful,14.5%,Sp. Def,Sp. Atk,,,,,,
+Runerigus,161,stat_alignment,4,Relaxed,12.2%,Defense,Speed,,,,,,
+Runerigus,161,stat_alignment,5,Adamant,10.7%,Attack,Sp. Atk,,,,,,
+Runerigus,161,stat_alignment,6,Bold,7.6%,Defense,Attack,,,,,,
+Runerigus,161,stat_alignment,7,Jolly,0.3%,Speed,Sp. Atk,,,,,,
+Runerigus,161,stat_alignment,8,Brave,0.3%,Attack,Speed,,,,,,
+Runerigus,161,stat_points,1,,26.0%,,,32,0,32,0,2,0
+Runerigus,161,stat_points,2,,11.7%,,,32,0,2,0,32,0
+Runerigus,161,stat_points,3,,9.9%,,,26,8,0,0,32,0
+Runerigus,161,stat_points,4,,8.4%,,,32,32,2,0,0,0
+Runerigus,161,stat_points,5,,7.4%,,,26,0,8,0,32,0
+Runerigus,161,stat_points,6,,7.4%,,,32,0,5,0,29,0
+Runerigus,161,stat_points,7,,5.1%,,,32,2,0,0,32,0
+Runerigus,161,stat_points,8,,4.6%,,,28,32,0,0,6,0
+Runerigus,161,stat_points,9,,4.1%,,,32,0,9,0,25,0
+Runerigus,161,stat_points,10,,3.8%,,,32,0,17,0,17,0
+Runerigus,161,ability,1,Wandering Spirit,100.0%,,,,,,,,

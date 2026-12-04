@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kecleon,143,move,1,First Impression,80.3%,,,,,,,,
-Kecleon,143,move,2,Fire Punch,53.1%,,,,,,,,
-Kecleon,143,move,3,Power Whip,45.8%,,,,,,,,
-Kecleon,143,move,4,Low Kick,28.3%,,,,,,,,
-Kecleon,143,move,5,Sucker Punch,26.3%,,,,,,,,
-Kecleon,143,move,6,Stealth Rock,23.1%,,,,,,,,
-Kecleon,143,move,7,Ice Punch,19.7%,,,,,,,,
-Kecleon,143,move,8,Thunder Wave,17.9%,,,,,,,,
-Kecleon,143,move,9,Shadow Sneak,16.8%,,,,,,,,
-Kecleon,143,move,10,Foul Play,12.0%,,,,,,,,
-Kecleon,143,held_item,1,Life Orb,37.0%,,,,,,,,
-Kecleon,143,held_item,2,Focus Sash,31.3%,,,,,,,,
-Kecleon,143,held_item,3,Choice Band,15.2%,,,,,,,,
-Kecleon,143,held_item,4,Assault Vest,10.2%,,,,,,,,
-Kecleon,143,held_item,5,Expert Belt,3.2%,,,,,,,,
-Kecleon,143,held_item,6,Sitrus Berry,1.6%,,,,,,,,
-Kecleon,143,held_item,7,Rocky Helmet,1.1%,,,,,,,,
+Kecleon,143,move,1,First Impression,79.8%,,,,,,,,
+Kecleon,143,move,2,Fire Punch,59.0%,,,,,,,,
+Kecleon,143,move,3,Power Whip,47.5%,,,,,,,,
+Kecleon,143,move,4,Sucker Punch,28.3%,,,,,,,,
+Kecleon,143,move,5,Low Kick,27.8%,,,,,,,,
+Kecleon,143,move,6,Shadow Sneak,23.7%,,,,,,,,
+Kecleon,143,move,7,Ice Punch,21.9%,,,,,,,,
+Kecleon,143,move,8,Stealth Rock,19.1%,,,,,,,,
+Kecleon,143,move,9,Thunder Wave,13.0%,,,,,,,,
+Kecleon,143,move,10,Drain Punch,10.7%,,,,,,,,
+Kecleon,143,held_item,1,Life Orb,43.9%,,,,,,,,
+Kecleon,143,held_item,2,Focus Sash,24.6%,,,,,,,,
+Kecleon,143,held_item,3,Choice Band,15.1%,,,,,,,,
+Kecleon,143,held_item,4,Assault Vest,11.3%,,,,,,,,
+Kecleon,143,held_item,5,Expert Belt,2.5%,,,,,,,,
+Kecleon,143,held_item,6,Sitrus Berry,1.4%,,,,,,,,
+Kecleon,143,held_item,7,Rocky Helmet,0.8%,,,,,,,,
 Kecleon,143,held_item,8,Mental Herb,0.2%,,,,,,,,
 Kecleon,143,teammate,1,Zangoose,,,,,,,,,
-Kecleon,143,teammate,2,Heatran,,,,,,,,,
-Kecleon,143,teammate,3,Regirock,,,,,,,,,
-Kecleon,143,teammate,4,Salamence,,,,,,,,,
-Kecleon,143,teammate,5,Ninetales-Alola,,,,,,,,,
-Kecleon,143,teammate,6,Tyranitar,,,,,,,,,
-Kecleon,143,teammate,7,Golisopod,,,,,,,,,
-Kecleon,143,teammate,8,Latios,,,,,,,,,
-Kecleon,143,teammate,9,Primarina,,,,,,,,,
-Kecleon,143,teammate,10,Rillaboom,,,,,,,,,
-Kecleon,143,stat_alignment,1,Adamant,82.8%,Attack,Sp. Atk,,,,,,
-Kecleon,143,stat_alignment,2,Modest,8.6%,Sp. Atk,Attack,,,,,,
-Kecleon,143,stat_alignment,3,Jolly,5.4%,Speed,Sp. Atk,,,,,,
-Kecleon,143,stat_alignment,4,Impish,1.8%,Defense,Sp. Atk,,,,,,
-Kecleon,143,stat_alignment,5,Brave,0.5%,Attack,Speed,,,,,,
-Kecleon,143,stat_alignment,6,Lonely,0.2%,Attack,Defense,,,,,,
-Kecleon,143,stat_alignment,7,Sassy,0.2%,Sp. Def,Speed,,,,,,
-Kecleon,143,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Kecleon,143,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
-Kecleon,143,stat_points,1,,15.0%,,,0,32,2,0,0,32
-Kecleon,143,stat_points,2,,11.6%,,,0,30,4,0,0,32
-Kecleon,143,stat_points,3,,9.5%,,,2,32,0,0,0,32
-Kecleon,143,stat_points,4,,9.5%,,,32,32,2,0,0,0
-Kecleon,143,stat_points,5,,9.1%,,,14,20,0,0,0,32
-Kecleon,143,stat_points,6,,7.3%,,,14,0,0,32,0,20
-Kecleon,143,stat_points,7,,7.3%,,,32,32,0,0,2,0
-Kecleon,143,stat_points,8,,3.6%,,,32,32,0,0,0,2
-Kecleon,143,stat_points,9,,3.2%,,,32,30,2,0,0,2
-Kecleon,143,stat_points,10,,2.5%,,,0,32,2,0,32,0
+Kecleon,143,teammate,2,Regirock,,,,,,,,,
+Kecleon,143,teammate,3,Heatran,,,,,,,,,
+Kecleon,143,teammate,4,Golisopod,,,,,,,,,
+Kecleon,143,teammate,5,Primarina,,,,,,,,,
+Kecleon,143,teammate,6,Salamence,,,,,,,,,
+Kecleon,143,teammate,7,Latias,,,,,,,,,
+Kecleon,143,teammate,8,Rillaboom,,,,,,,,,
+Kecleon,143,teammate,9,Latios,,,,,,,,,
+Kecleon,143,teammate,10,Regieleki,,,,,,,,,
+Kecleon,143,stat_alignment,1,Adamant,85.9%,Attack,Sp. Atk,,,,,,
+Kecleon,143,stat_alignment,2,Modest,6.0%,Sp. Atk,Attack,,,,,,
+Kecleon,143,stat_alignment,3,Jolly,4.3%,Speed,Sp. Atk,,,,,,
+Kecleon,143,stat_alignment,4,Impish,2.2%,Defense,Sp. Atk,,,,,,
+Kecleon,143,stat_alignment,5,Mild,0.6%,Sp. Atk,Defense,,,,,,
+Kecleon,143,stat_alignment,6,Brave,0.3%,Attack,Speed,,,,,,
+Kecleon,143,stat_alignment,7,Lonely,0.2%,Attack,Defense,,,,,,
+Kecleon,143,stat_alignment,8,Sassy,0.2%,Sp. Def,Speed,,,,,,
+Kecleon,143,stat_alignment,9,Naughty,0.2%,Attack,Sp. Def,,,,,,
+Kecleon,143,stat_alignment,10,Bold,0.2%,Defense,Attack,,,,,,
+Kecleon,143,stat_points,1,,11.8%,,,0,32,2,0,0,32
+Kecleon,143,stat_points,2,,11.3%,,,32,32,2,0,0,0
+Kecleon,143,stat_points,3,,10.7%,,,2,32,0,0,0,32
+Kecleon,143,stat_points,4,,9.4%,,,32,32,0,0,2,0
+Kecleon,143,stat_points,5,,8.1%,,,0,30,4,0,0,32
+Kecleon,143,stat_points,6,,6.4%,,,14,20,0,0,0,32
+Kecleon,143,stat_points,7,,5.1%,,,14,0,0,32,0,20
+Kecleon,143,stat_points,8,,4.6%,,,32,32,0,0,0,2
+Kecleon,143,stat_points,9,,4.0%,,,6,32,0,0,0,28
+Kecleon,143,stat_points,10,,3.2%,,,11,32,0,0,0,23
 Kecleon,143,ability,1,Protean,99.8%,,,,,,,,
 Kecleon,143,ability,2,Color Change,0.2%,,,,,,,,

@@ -1,45 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Krookodile,170,move,1,Earthquake,90.9%,,,,,,,,
-Krookodile,170,move,2,Stealth Rock,72.7%,,,,,,,,
-Krookodile,170,move,3,Knock Off,46.2%,,,,,,,,
-Krookodile,170,move,4,Rock Tomb,44.7%,,,,,,,,
-Krookodile,170,move,5,Foul Play,25.7%,,,,,,,,
-Krookodile,170,move,6,Dragon Tail,24.1%,,,,,,,,
-Krookodile,170,move,7,Taunt,22.5%,,,,,,,,
-Krookodile,170,move,8,Close Combat,20.2%,,,,,,,,
-Krookodile,170,move,9,Counter,13.8%,,,,,,,,
-Krookodile,170,move,10,Gunk Shot,10.7%,,,,,,,,
-Krookodile,170,held_item,1,Focus Sash,37.9%,,,,,,,,
-Krookodile,170,held_item,2,Sitrus Berry,33.2%,,,,,,,,
-Krookodile,170,held_item,3,Assault Vest,11.5%,,,,,,,,
-Krookodile,170,held_item,4,Choice Scarf,10.7%,,,,,,,,
-Krookodile,170,held_item,5,Lum Berry,3.6%,,,,,,,,
-Krookodile,170,held_item,6,Leftovers,1.6%,,,,,,,,
-Krookodile,170,held_item,7,Choice Band,1.2%,,,,,,,,
-Krookodile,170,held_item,8,Life Orb,0.4%,,,,,,,,
-Krookodile,170,teammate,1,Primarina,,,,,,,,,
-Krookodile,170,teammate,2,Aegislash,,,,,,,,,
-Krookodile,170,teammate,3,Heatran,,,,,,,,,
-Krookodile,170,teammate,4,Pidgeot,,,,,,,,,
-Krookodile,170,teammate,5,Latios,,,,,,,,,
-Krookodile,170,teammate,6,Zangoose,,,,,,,,,
-Krookodile,170,teammate,7,Venusaur,,,,,,,,,
-Krookodile,170,teammate,8,Scizor,,,,,,,,,
-Krookodile,170,teammate,9,Greninja-Bond,,,,,,,,,
-Krookodile,170,teammate,10,Corviknight,,,,,,,,,
-Krookodile,170,stat_alignment,1,Adamant,54.9%,Attack,Sp. Atk,,,,,,
-Krookodile,170,stat_alignment,2,Jolly,37.9%,Speed,Sp. Atk,,,,,,
-Krookodile,170,stat_alignment,3,Impish,5.5%,Defense,Sp. Atk,,,,,,
-Krookodile,170,stat_alignment,4,Careful,1.6%,Sp. Def,Sp. Atk,,,,,,
-Krookodile,170,stat_points,1,,26.1%,,,1,32,1,0,0,32
-Krookodile,170,stat_points,2,,24.5%,,,32,0,32,0,2,0
-Krookodile,170,stat_points,3,,13.8%,,,1,27,0,0,8,30
-Krookodile,170,stat_points,4,,9.1%,,,2,32,0,0,0,32
-Krookodile,170,stat_points,5,,9.1%,,,5,31,0,0,30,0
-Krookodile,170,stat_points,6,,5.1%,,,32,32,2,0,0,0
-Krookodile,170,stat_points,7,,3.2%,,,31,0,32,0,0,3
-Krookodile,170,stat_points,8,,2.4%,,,0,32,0,0,2,32
-Krookodile,170,stat_points,9,,2.0%,,,31,0,32,0,1,2
-Krookodile,170,stat_points,10,,1.6%,,,24,32,0,0,10,0
-Krookodile,170,ability,1,Intimidate,90.5%,,,,,,,,
-Krookodile,170,ability,2,Moxie,9.5%,,,,,,,,
+Krookodile,165,move,1,Earthquake,84.6%,,,,,,,,
+Krookodile,165,move,2,Stealth Rock,72.7%,,,,,,,,
+Krookodile,165,move,3,Rock Tomb,41.6%,,,,,,,,
+Krookodile,165,move,4,Knock Off,40.3%,,,,,,,,
+Krookodile,165,move,5,Counter,24.3%,,,,,,,,
+Krookodile,165,move,6,Dragon Tail,22.7%,,,,,,,,
+Krookodile,165,move,7,Taunt,21.1%,,,,,,,,
+Krookodile,165,move,8,Foul Play,17.8%,,,,,,,,
+Krookodile,165,move,9,Close Combat,13.8%,,,,,,,,
+Krookodile,165,move,10,Gunk Shot,11.6%,,,,,,,,
+Krookodile,165,held_item,1,Focus Sash,46.8%,,,,,,,,
+Krookodile,165,held_item,2,Sitrus Berry,24.9%,,,,,,,,
+Krookodile,165,held_item,3,Assault Vest,10.3%,,,,,,,,
+Krookodile,165,held_item,4,Choice Scarf,7.3%,,,,,,,,
+Krookodile,165,held_item,5,Lum Berry,5.7%,,,,,,,,
+Krookodile,165,held_item,6,Chople Berry,1.9%,,,,,,,,
+Krookodile,165,held_item,7,Leftovers,1.1%,,,,,,,,
+Krookodile,165,held_item,8,Choice Band,0.8%,,,,,,,,
+Krookodile,165,held_item,9,Light Ball,0.5%,,,,,,,,
+Krookodile,165,held_item,10,Life Orb,0.5%,,,,,,,,
+Krookodile,165,teammate,1,Primarina,,,,,,,,,
+Krookodile,165,teammate,2,Heatran,,,,,,,,,
+Krookodile,165,teammate,3,Latios,,,,,,,,,
+Krookodile,165,teammate,4,Scizor,,,,,,,,,
+Krookodile,165,teammate,5,Greninja-Bond,,,,,,,,,
+Krookodile,165,teammate,6,Aegislash,,,,,,,,,
+Krookodile,165,teammate,7,Pidgeot,,,,,,,,,
+Krookodile,165,teammate,8,Gyarados,,,,,,,,,
+Krookodile,165,teammate,9,Zangoose,,,,,,,,,
+Krookodile,165,teammate,10,Ceruledge,,,,,,,,,
+Krookodile,165,stat_alignment,1,Adamant,45.9%,Attack,Sp. Atk,,,,,,
+Krookodile,165,stat_alignment,2,Jolly,38.4%,Speed,Sp. Atk,,,,,,
+Krookodile,165,stat_alignment,3,Careful,8.9%,Sp. Def,Sp. Atk,,,,,,
+Krookodile,165,stat_alignment,4,Impish,6.8%,Defense,Sp. Atk,,,,,,
+Krookodile,165,stat_points,1,,30.5%,,,1,32,1,0,0,32
+Krookodile,165,stat_points,2,,17.3%,,,32,0,32,0,2,0
+Krookodile,165,stat_points,3,,9.5%,,,1,27,0,0,8,30
+Krookodile,165,stat_points,4,,8.6%,,,32,32,2,0,0,0
+Krookodile,165,stat_points,5,,6.5%,,,2,32,0,0,0,32
+Krookodile,165,stat_points,6,,6.2%,,,5,31,0,0,30,0
+Krookodile,165,stat_points,7,,5.9%,,,32,2,0,0,32,0
+Krookodile,165,stat_points,8,,3.8%,,,31,0,32,0,0,3
+Krookodile,165,stat_points,9,,2.2%,,,31,0,32,0,1,2
+Krookodile,165,stat_points,10,,1.9%,,,29,0,0,0,24,13
+Krookodile,165,ability,1,Intimidate,88.9%,,,,,,,,
+Krookodile,165,ability,2,Moxie,11.1%,,,,,,,,

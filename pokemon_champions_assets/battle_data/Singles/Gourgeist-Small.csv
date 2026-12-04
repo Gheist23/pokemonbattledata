@@ -1,38 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gourgeist-Small,226,move,1,Moonblast,81.6%,,,,,,,,
-Gourgeist-Small,226,move,2,Focus Blast,72.4%,,,,,,,,
-Gourgeist-Small,226,move,3,Flamethrower,71.1%,,,,,,,,
-Gourgeist-Small,226,move,4,Giga Drain,60.5%,,,,,,,,
-Gourgeist-Small,226,move,5,Trick,31.6%,,,,,,,,
-Gourgeist-Small,226,move,6,Poltergeist,18.4%,,,,,,,,
-Gourgeist-Small,226,move,7,Protect,15.8%,,,,,,,,
-Gourgeist-Small,226,move,8,Will-O-Wisp,15.8%,,,,,,,,
-Gourgeist-Small,226,move,9,Shadow Sneak,15.8%,,,,,,,,
-Gourgeist-Small,226,move,10,Fire Blast,10.5%,,,,,,,,
-Gourgeist-Small,226,held_item,1,Choice Specs,80.3%,,,,,,,,
-Gourgeist-Small,226,held_item,2,Spell Tag,15.8%,,,,,,,,
-Gourgeist-Small,226,held_item,3,Choice Scarf,2.6%,,,,,,,,
-Gourgeist-Small,226,held_item,4,Focus Sash,1.3%,,,,,,,,
-Gourgeist-Small,226,teammate,1,Gardevoir,,,,,,,,,
-Gourgeist-Small,226,teammate,2,Greninja,,,,,,,,,
-Gourgeist-Small,226,teammate,3,Golisopod,,,,,,,,,
-Gourgeist-Small,226,teammate,4,Regice,,,,,,,,,
-Gourgeist-Small,226,teammate,5,Greninja-Bond,,,,,,,,,
-Gourgeist-Small,226,teammate,6,Mimikyu,,,,,,,,,
-Gourgeist-Small,226,teammate,7,Gyarados,,,,,,,,,
-Gourgeist-Small,226,teammate,8,Excadrill,,,,,,,,,
-Gourgeist-Small,226,teammate,9,Hydreigon,,,,,,,,,
-Gourgeist-Small,226,teammate,10,Heatran,,,,,,,,,
-Gourgeist-Small,226,stat_alignment,1,Modest,55.3%,Sp. Atk,Attack,,,,,,
-Gourgeist-Small,226,stat_alignment,2,Bold,26.3%,Defense,Attack,,,,,,
-Gourgeist-Small,226,stat_alignment,3,Adamant,10.5%,Attack,Sp. Atk,,,,,,
-Gourgeist-Small,226,stat_alignment,4,Jolly,7.9%,Speed,Sp. Atk,,,,,,
-Gourgeist-Small,226,stat_points,1,,27.6%,,,1,0,6,32,25,2
-Gourgeist-Small,226,stat_points,2,,27.6%,,,1,0,26,32,5,2
-Gourgeist-Small,226,stat_points,3,,26.3%,,,1,0,31,32,0,2
-Gourgeist-Small,226,stat_points,4,,9.2%,,,1,32,0,0,0,32
-Gourgeist-Small,226,stat_points,5,,6.6%,,,1,32,6,0,27,0
-Gourgeist-Small,226,stat_points,6,,1.3%,,,1,15,18,0,0,32
-Gourgeist-Small,226,stat_points,7,,1.3%,,,1,32,1,0,0,32
-Gourgeist-Small,226,ability,1,Frisk,98.7%,,,,,,,,
-Gourgeist-Small,226,ability,2,Insomnia,1.3%,,,,,,,,
+Gourgeist-Small,228,move,1,Moonblast,66.7%,,,,,,,,
+Gourgeist-Small,228,move,2,Flamethrower,60.2%,,,,,,,,
+Gourgeist-Small,228,move,3,Focus Blast,59.1%,,,,,,,,
+Gourgeist-Small,228,move,4,Giga Drain,49.5%,,,,,,,,
+Gourgeist-Small,228,move,5,Protect,29.0%,,,,,,,,
+Gourgeist-Small,228,move,6,Trick,25.8%,,,,,,,,
+Gourgeist-Small,228,move,7,Fire Blast,22.6%,,,,,,,,
+Gourgeist-Small,228,move,8,Will-O-Wisp,19.4%,,,,,,,,
+Gourgeist-Small,228,move,9,Poltergeist,17.2%,,,,,,,,
+Gourgeist-Small,228,move,10,Shadow Sneak,15.1%,,,,,,,,
+Gourgeist-Small,228,held_item,1,Choice Specs,65.6%,,,,,,,,
+Gourgeist-Small,228,held_item,2,Charcoal,16.1%,,,,,,,,
+Gourgeist-Small,228,held_item,3,Spell Tag,15.1%,,,,,,,,
+Gourgeist-Small,228,held_item,4,Choice Scarf,2.2%,,,,,,,,
+Gourgeist-Small,228,held_item,5,Focus Sash,1.1%,,,,,,,,
+Gourgeist-Small,228,teammate,1,Gardevoir,,,,,,,,,
+Gourgeist-Small,228,teammate,2,Greninja,,,,,,,,,
+Gourgeist-Small,228,teammate,3,Golisopod,,,,,,,,,
+Gourgeist-Small,228,teammate,4,Mimikyu,,,,,,,,,
+Gourgeist-Small,228,teammate,5,Regice,,,,,,,,,
+Gourgeist-Small,228,teammate,6,Greninja-Bond,,,,,,,,,
+Gourgeist-Small,228,teammate,7,Gyarados,,,,,,,,,
+Gourgeist-Small,228,teammate,8,Excadrill,,,,,,,,,
+Gourgeist-Small,228,teammate,9,Hydreigon,,,,,,,,,
+Gourgeist-Small,228,teammate,10,Heatran,,,,,,,,,
+Gourgeist-Small,228,stat_alignment,1,Modest,45.2%,Sp. Atk,Attack,,,,,,
+Gourgeist-Small,228,stat_alignment,2,Bold,21.5%,Defense,Attack,,,,,,
+Gourgeist-Small,228,stat_alignment,3,Timid,16.1%,Speed,Attack,,,,,,
+Gourgeist-Small,228,stat_alignment,4,Adamant,10.8%,Attack,Sp. Atk,,,,,,
+Gourgeist-Small,228,stat_alignment,5,Jolly,6.5%,Speed,Sp. Atk,,,,,,
+Gourgeist-Small,228,stat_points,1,,22.6%,,,1,0,6,32,25,2
+Gourgeist-Small,228,stat_points,2,,22.6%,,,1,0,26,32,5,2
+Gourgeist-Small,228,stat_points,3,,21.5%,,,1,0,31,32,0,2
+Gourgeist-Small,228,stat_points,4,,16.1%,,,1,0,13,30,0,22
+Gourgeist-Small,228,stat_points,5,,9.7%,,,1,32,0,0,0,32
+Gourgeist-Small,228,stat_points,6,,5.4%,,,1,32,6,0,27,0
+Gourgeist-Small,228,stat_points,7,,1.1%,,,1,15,18,0,0,32
+Gourgeist-Small,228,stat_points,8,,1.1%,,,1,32,1,0,0,32
+Gourgeist-Small,228,ability,1,Frisk,98.9%,,,,,,,,
+Gourgeist-Small,228,ability,2,Insomnia,1.1%,,,,,,,,

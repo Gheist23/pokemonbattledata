@@ -1,36 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slowbro-Galar,213,move,1,Shell Side Arm,81.3%,,,,,,,,
-Slowbro-Galar,213,move,2,Protect,52.1%,,,,,,,,
-Slowbro-Galar,213,move,3,Psychic,52.1%,,,,,,,,
-Slowbro-Galar,213,move,4,Ice Beam,50.0%,,,,,,,,
-Slowbro-Galar,213,move,5,Expanding Force,47.9%,,,,,,,,
-Slowbro-Galar,213,move,6,Flamethrower,31.3%,,,,,,,,
-Slowbro-Galar,213,move,7,Power Gem,25.0%,,,,,,,,
-Slowbro-Galar,213,move,8,Haze,20.8%,,,,,,,,
-Slowbro-Galar,213,move,9,Sludge Bomb,18.8%,,,,,,,,
-Slowbro-Galar,213,move,10,Focus Blast,8.3%,,,,,,,,
-Slowbro-Galar,213,held_item,1,Quick Claw,79.2%,,,,,,,,
-Slowbro-Galar,213,held_item,2,Life Orb,16.7%,,,,,,,,
-Slowbro-Galar,213,held_item,3,Twisted Spoon,2.1%,,,,,,,,
-Slowbro-Galar,213,held_item,4,Expert Belt,2.1%,,,,,,,,
-Slowbro-Galar,213,teammate,1,Garchomp,,,,,,,,,
-Slowbro-Galar,213,teammate,2,Farigiraf,,,,,,,,,
-Slowbro-Galar,213,teammate,3,Heatran,,,,,,,,,
-Slowbro-Galar,213,teammate,4,Rillaboom,,,,,,,,,
-Slowbro-Galar,213,teammate,5,Indeedee,,,,,,,,,
-Slowbro-Galar,213,teammate,6,Swampert,,,,,,,,,
-Slowbro-Galar,213,teammate,7,Staraptor,,,,,,,,,
-Slowbro-Galar,213,teammate,8,Ninetales-Alola,,,,,,,,,
-Slowbro-Galar,213,teammate,9,Arcanine-Hisui,,,,,,,,,
-Slowbro-Galar,213,teammate,10,Lucario,,,,,,,,,
-Slowbro-Galar,213,stat_alignment,1,Modest,60.4%,Sp. Atk,Attack,,,,,,
-Slowbro-Galar,213,stat_alignment,2,Bold,25.0%,Defense,Attack,,,,,,
-Slowbro-Galar,213,stat_alignment,3,Quiet,14.6%,Sp. Atk,Speed,,,,,,
-Slowbro-Galar,213,stat_points,1,,33.3%,,,32,0,0,32,2,0
-Slowbro-Galar,213,stat_points,2,,27.1%,,,14,0,2,32,18,0
-Slowbro-Galar,213,stat_points,3,,25.0%,,,0,0,2,32,32,0
-Slowbro-Galar,213,stat_points,4,,8.3%,,,19,0,0,21,26,0
-Slowbro-Galar,213,stat_points,5,,2.1%,,,2,0,32,32,0,0
-Slowbro-Galar,213,stat_points,6,,2.1%,,,31,0,0,32,3,0
-Slowbro-Galar,213,stat_points,7,,2.1%,,,31,0,3,32,0,0
-Slowbro-Galar,213,ability,1,Quick Draw,100.0%,,,,,,,,
+Slowbro-Galar,209,move,1,Shell Side Arm,85.5%,,,,,,,,
+Slowbro-Galar,209,move,2,Psychic,53.2%,,,,,,,,
+Slowbro-Galar,209,move,3,Protect,50.0%,,,,,,,,
+Slowbro-Galar,209,move,4,Ice Beam,50.0%,,,,,,,,
+Slowbro-Galar,209,move,5,Expanding Force,41.9%,,,,,,,,
+Slowbro-Galar,209,move,6,Flamethrower,30.6%,,,,,,,,
+Slowbro-Galar,209,move,7,Haze,19.4%,,,,,,,,
+Slowbro-Galar,209,move,8,Power Gem,19.4%,,,,,,,,
+Slowbro-Galar,209,move,9,Fire Blast,14.5%,,,,,,,,
+Slowbro-Galar,209,move,10,Sludge Bomb,14.5%,,,,,,,,
+Slowbro-Galar,209,held_item,1,Quick Claw,72.6%,,,,,,,,
+Slowbro-Galar,209,held_item,2,Expert Belt,12.9%,,,,,,,,
+Slowbro-Galar,209,held_item,3,Life Orb,12.9%,,,,,,,,
+Slowbro-Galar,209,held_item,4,Twisted Spoon,1.6%,,,,,,,,
+Slowbro-Galar,209,teammate,1,Garchomp,,,,,,,,,
+Slowbro-Galar,209,teammate,2,Farigiraf,,,,,,,,,
+Slowbro-Galar,209,teammate,3,Indeedee,,,,,,,,,
+Slowbro-Galar,209,teammate,4,Staraptor,,,,,,,,,
+Slowbro-Galar,209,teammate,5,Heatran,,,,,,,,,
+Slowbro-Galar,209,teammate,6,Rillaboom,,,,,,,,,
+Slowbro-Galar,209,teammate,7,Swampert,,,,,,,,,
+Slowbro-Galar,209,teammate,8,Ninetales-Alola,,,,,,,,,
+Slowbro-Galar,209,teammate,9,Arcanine-Hisui,,,,,,,,,
+Slowbro-Galar,209,teammate,10,Snorlax,,,,,,,,,
+Slowbro-Galar,209,stat_alignment,1,Modest,51.6%,Sp. Atk,Attack,,,,,,
+Slowbro-Galar,209,stat_alignment,2,Quiet,27.4%,Sp. Atk,Speed,,,,,,
+Slowbro-Galar,209,stat_alignment,3,Bold,19.4%,Defense,Attack,,,,,,
+Slowbro-Galar,209,stat_alignment,4,Relaxed,1.6%,Defense,Speed,,,,,,
+Slowbro-Galar,209,stat_points,1,,25.8%,,,14,0,2,32,18,0
+Slowbro-Galar,209,stat_points,2,,25.8%,,,32,0,0,32,2,0
+Slowbro-Galar,209,stat_points,3,,19.4%,,,0,0,2,32,32,0
+Slowbro-Galar,209,stat_points,4,,12.9%,,,31,0,0,32,3,0
+Slowbro-Galar,209,stat_points,5,,6.5%,,,19,0,0,21,26,0
+Slowbro-Galar,209,stat_points,6,,3.2%,,,31,0,3,32,0,0
+Slowbro-Galar,209,stat_points,7,,3.2%,,,32,0,2,32,0,0
+Slowbro-Galar,209,stat_points,8,,1.6%,,,2,0,32,32,0,0
+Slowbro-Galar,209,stat_points,9,,1.6%,,,30,0,25,0,11,0
+Slowbro-Galar,209,ability,1,Quick Draw,100.0%,,,,,,,,

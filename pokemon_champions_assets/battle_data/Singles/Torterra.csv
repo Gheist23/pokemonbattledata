@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Torterra,228,move,1,Shell Smash,95.9%,,,,,,,,
-Torterra,228,move,2,Bullet Seed,56.2%,,,,,,,,
-Torterra,228,move,3,Earthquake,49.3%,,,,,,,,
-Torterra,228,move,4,Headlong Rush,46.6%,,,,,,,,
-Torterra,228,move,5,Outrage,26.0%,,,,,,,,
-Torterra,228,move,6,Seed Bomb,21.9%,,,,,,,,
-Torterra,228,move,7,Rock Blast,20.5%,,,,,,,,
-Torterra,228,move,8,Wood Hammer,20.5%,,,,,,,,
-Torterra,228,move,9,Rock Slide,19.2%,,,,,,,,
-Torterra,228,move,10,Crunch,15.1%,,,,,,,,
-Torterra,228,held_item,1,White Herb,63.0%,,,,,,,,
-Torterra,228,held_item,2,Lum Berry,15.1%,,,,,,,,
-Torterra,228,held_item,3,Focus Sash,15.1%,,,,,,,,
-Torterra,228,held_item,4,Leftovers,2.7%,,,,,,,,
-Torterra,228,held_item,5,Sitrus Berry,1.4%,,,,,,,,
-Torterra,228,teammate,1,Heatran,,,,,,,,,
-Torterra,228,teammate,2,Blastoise,,,,,,,,,
-Torterra,228,teammate,3,Gyarados,,,,,,,,,
-Torterra,228,teammate,4,Primarina,,,,,,,,,
-Torterra,228,teammate,5,Corviknight,,,,,,,,,
-Torterra,228,teammate,6,Absol,,,,,,,,,
-Torterra,228,teammate,7,Latias,,,,,,,,,
-Torterra,228,teammate,8,Froslass,,,,,,,,,
-Torterra,228,teammate,9,Staraptor,,,,,,,,,
-Torterra,228,teammate,10,Golisopod,,,,,,,,,
-Torterra,228,stat_alignment,1,Adamant,64.4%,Attack,Sp. Atk,,,,,,
-Torterra,228,stat_alignment,2,Jolly,28.8%,Speed,Sp. Atk,,,,,,
-Torterra,228,stat_alignment,3,Careful,4.1%,Sp. Def,Sp. Atk,,,,,,
-Torterra,228,stat_alignment,4,Lax,2.7%,Defense,Sp. Def,,,,,,
-Torterra,228,stat_points,1,,61.6%,,,2,32,0,0,0,32
-Torterra,228,stat_points,2,,13.7%,,,0,32,0,0,0,32
-Torterra,228,stat_points,3,,13.7%,,,5,31,4,0,0,26
-Torterra,228,stat_points,4,,2.7%,,,2,32,0,0,32,0
-Torterra,228,stat_points,5,,2.7%,,,18,3,26,7,0,12
-Torterra,228,stat_points,6,,2.7%,,,31,3,0,0,32,0
-Torterra,228,stat_points,7,,1.4%,,,23,11,7,0,0,25
-Torterra,228,stat_points,8,,1.4%,,,32,0,2,0,32,0
-Torterra,228,ability,1,Shell Armor,64.4%,,,,,,,,
-Torterra,228,ability,2,Overgrow,35.6%,,,,,,,,
+Torterra,233,move,1,Shell Smash,95.2%,,,,,,,,
+Torterra,233,move,2,Bullet Seed,59.0%,,,,,,,,
+Torterra,233,move,3,Headlong Rush,53.0%,,,,,,,,
+Torterra,233,move,4,Earthquake,43.4%,,,,,,,,
+Torterra,233,move,5,Outrage,28.9%,,,,,,,,
+Torterra,233,move,6,Rock Blast,22.9%,,,,,,,,
+Torterra,233,move,7,Seed Bomb,20.5%,,,,,,,,
+Torterra,233,move,8,Wood Hammer,19.3%,,,,,,,,
+Torterra,233,move,9,Rock Slide,16.9%,,,,,,,,
+Torterra,233,move,10,Crunch,13.3%,,,,,,,,
+Torterra,233,held_item,1,White Herb,55.4%,,,,,,,,
+Torterra,233,held_item,2,Lum Berry,19.3%,,,,,,,,
+Torterra,233,held_item,3,Focus Sash,18.1%,,,,,,,,
+Torterra,233,held_item,4,Leftovers,3.6%,,,,,,,,
+Torterra,233,held_item,5,Sitrus Berry,1.2%,,,,,,,,
+Torterra,233,teammate,1,Heatran,,,,,,,,,
+Torterra,233,teammate,2,Blastoise,,,,,,,,,
+Torterra,233,teammate,3,Gyarados,,,,,,,,,
+Torterra,233,teammate,4,Latias,,,,,,,,,
+Torterra,233,teammate,5,Primarina,,,,,,,,,
+Torterra,233,teammate,6,Staraptor,,,,,,,,,
+Torterra,233,teammate,7,Corviknight,,,,,,,,,
+Torterra,233,teammate,8,Grimmsnarl,,,,,,,,,
+Torterra,233,teammate,9,Sneasler,,,,,,,,,
+Torterra,233,teammate,10,Armarouge,,,,,,,,,
+Torterra,233,stat_alignment,1,Adamant,60.2%,Attack,Sp. Atk,,,,,,
+Torterra,233,stat_alignment,2,Jolly,32.5%,Speed,Sp. Atk,,,,,,
+Torterra,233,stat_alignment,3,Careful,4.8%,Sp. Def,Sp. Atk,,,,,,
+Torterra,233,stat_alignment,4,Lax,2.4%,Defense,Sp. Def,,,,,,
+Torterra,233,stat_points,1,,57.8%,,,2,32,0,0,0,32
+Torterra,233,stat_points,2,,18.1%,,,5,31,4,0,0,26
+Torterra,233,stat_points,3,,12.0%,,,0,32,0,0,0,32
+Torterra,233,stat_points,4,,3.6%,,,31,3,0,0,32,0
+Torterra,233,stat_points,5,,2.4%,,,2,32,0,0,32,0
+Torterra,233,stat_points,6,,2.4%,,,18,3,26,7,0,12
+Torterra,233,stat_points,7,,1.2%,,,1,32,1,0,0,32
+Torterra,233,stat_points,8,,1.2%,,,23,11,7,0,0,25
+Torterra,233,stat_points,9,,1.2%,,,32,0,2,0,32,0
+Torterra,233,ability,1,Shell Armor,67.5%,,,,,,,,
+Torterra,233,ability,2,Overgrow,32.5%,,,,,,,,

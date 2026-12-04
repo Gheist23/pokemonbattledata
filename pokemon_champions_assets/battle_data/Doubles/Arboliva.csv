@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arboliva,171,move,1,Pollen Puff,78.6%,,,,,,,,
-Arboliva,171,move,2,Giga Drain,70.9%,,,,,,,,
-Arboliva,171,move,3,Protect,57.3%,,,,,,,,
-Arboliva,171,move,4,Earth Power,56.3%,,,,,,,,
-Arboliva,171,move,5,Leech Seed,40.8%,,,,,,,,
-Arboliva,171,move,6,Terrain Pulse,22.3%,,,,,,,,
-Arboliva,171,move,7,Weather Ball,21.4%,,,,,,,,
-Arboliva,171,move,8,Strength Sap,19.4%,,,,,,,,
-Arboliva,171,move,9,Hyper Voice,18.4%,,,,,,,,
-Arboliva,171,move,10,Grass Knot,7.8%,,,,,,,,
-Arboliva,171,held_item,1,Life Orb,37.9%,,,,,,,,
-Arboliva,171,held_item,2,Big Root,32.0%,,,,,,,,
-Arboliva,171,held_item,3,Expert Belt,9.7%,,,,,,,,
-Arboliva,171,held_item,4,Sitrus Berry,8.7%,,,,,,,,
-Arboliva,171,held_item,5,Assault Vest,8.7%,,,,,,,,
-Arboliva,171,held_item,6,Occa Berry,2.9%,,,,,,,,
-Arboliva,171,teammate,1,Farigiraf,,,,,,,,,
-Arboliva,171,teammate,2,Tyranitar,,,,,,,,,
-Arboliva,171,teammate,3,Swampert,,,,,,,,,
-Arboliva,171,teammate,4,Pelipper,,,,,,,,,
-Arboliva,171,teammate,5,Archaludon,,,,,,,,,
-Arboliva,171,teammate,6,Hatterene,,,,,,,,,
-Arboliva,171,teammate,7,Sylveon,,,,,,,,,
-Arboliva,171,teammate,8,Garchomp,,,,,,,,,
-Arboliva,171,teammate,9,Mamoswine,,,,,,,,,
-Arboliva,171,teammate,10,Ceruledge,,,,,,,,,
-Arboliva,171,stat_alignment,1,Quiet,58.3%,Sp. Atk,Speed,,,,,,
-Arboliva,171,stat_alignment,2,Calm,32.0%,Sp. Def,Attack,,,,,,
-Arboliva,171,stat_alignment,3,Bold,8.7%,Defense,Attack,,,,,,
-Arboliva,171,stat_alignment,4,Modest,1.0%,Sp. Atk,Attack,,,,,,
-Arboliva,171,stat_points,1,,37.9%,,,32,0,2,32,0,0
-Arboliva,171,stat_points,2,,32.0%,,,2,0,0,32,32,0
-Arboliva,171,stat_points,3,,9.7%,,,0,0,32,32,2,0
-Arboliva,171,stat_points,4,,8.7%,,,32,0,17,0,17,0
-Arboliva,171,stat_points,5,,7.8%,,,26,0,2,25,13,0
-Arboliva,171,stat_points,6,,2.9%,,,15,0,19,32,0,0
-Arboliva,171,stat_points,7,,1.0%,,,32,0,9,25,0,0
-Arboliva,171,ability,1,Seed Sower,91.3%,,,,,,,,
-Arboliva,171,ability,2,Harvest,8.7%,,,,,,,,
+Arboliva,178,move,1,Pollen Puff,75.2%,,,,,,,,
+Arboliva,178,move,2,Giga Drain,72.5%,,,,,,,,
+Arboliva,178,move,3,Protect,55.0%,,,,,,,,
+Arboliva,178,move,4,Earth Power,53.2%,,,,,,,,
+Arboliva,178,move,5,Leech Seed,39.4%,,,,,,,,
+Arboliva,178,move,6,Terrain Pulse,25.7%,,,,,,,,
+Arboliva,178,move,7,Weather Ball,20.2%,,,,,,,,
+Arboliva,178,move,8,Strength Sap,18.3%,,,,,,,,
+Arboliva,178,move,9,Hyper Voice,17.4%,,,,,,,,
+Arboliva,178,move,10,Grass Knot,7.3%,,,,,,,,
+Arboliva,178,held_item,1,Life Orb,35.8%,,,,,,,,
+Arboliva,178,held_item,2,Big Root,31.2%,,,,,,,,
+Arboliva,178,held_item,3,Expert Belt,9.2%,,,,,,,,
+Arboliva,178,held_item,4,Sitrus Berry,8.3%,,,,,,,,
+Arboliva,178,held_item,5,Assault Vest,8.3%,,,,,,,,
+Arboliva,178,held_item,6,Choice Specs,4.6%,,,,,,,,
+Arboliva,178,held_item,7,Occa Berry,2.8%,,,,,,,,
+Arboliva,178,teammate,1,Farigiraf,,,,,,,,,
+Arboliva,178,teammate,2,Tyranitar,,,,,,,,,
+Arboliva,178,teammate,3,Swampert,,,,,,,,,
+Arboliva,178,teammate,4,Pelipper,,,,,,,,,
+Arboliva,178,teammate,5,Archaludon,,,,,,,,,
+Arboliva,178,teammate,6,Hatterene,,,,,,,,,
+Arboliva,178,teammate,7,Sylveon,,,,,,,,,
+Arboliva,178,teammate,8,Garchomp,,,,,,,,,
+Arboliva,178,teammate,9,Mamoswine,,,,,,,,,
+Arboliva,178,teammate,10,Ceruledge,,,,,,,,,
+Arboliva,178,stat_alignment,1,Quiet,55.0%,Sp. Atk,Speed,,,,,,
+Arboliva,178,stat_alignment,2,Calm,31.2%,Sp. Def,Attack,,,,,,
+Arboliva,178,stat_alignment,3,Bold,8.3%,Defense,Attack,,,,,,
+Arboliva,178,stat_alignment,4,Modest,5.5%,Sp. Atk,Attack,,,,,,
+Arboliva,178,stat_points,1,,35.8%,,,32,0,2,32,0,0
+Arboliva,178,stat_points,2,,31.2%,,,2,0,0,32,32,0
+Arboliva,178,stat_points,3,,9.2%,,,0,0,32,32,2,0
+Arboliva,178,stat_points,4,,8.3%,,,32,0,17,0,17,0
+Arboliva,178,stat_points,5,,7.3%,,,26,0,2,25,13,0
+Arboliva,178,stat_points,6,,4.6%,,,32,0,0,32,2,0
+Arboliva,178,stat_points,7,,2.8%,,,15,0,19,32,0,0
+Arboliva,178,stat_points,8,,0.9%,,,32,0,9,25,0,0
+Arboliva,178,ability,1,Seed Sower,91.7%,,,,,,,,
+Arboliva,178,ability,2,Harvest,8.3%,,,,,,,,

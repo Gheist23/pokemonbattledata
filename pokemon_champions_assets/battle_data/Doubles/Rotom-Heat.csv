@@ -1,42 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Rotom-Heat,132,move,1,Overheat,100.0%,,,,,,,,
-Rotom-Heat,132,move,2,Volt Switch,73.1%,,,,,,,,
-Rotom-Heat,132,move,3,Thunderbolt,48.5%,,,,,,,,
-Rotom-Heat,132,move,4,Trick,45.8%,,,,,,,,
-Rotom-Heat,132,move,5,Discharge,45.8%,,,,,,,,
-Rotom-Heat,132,move,6,Will-O-Wisp,36.6%,,,,,,,,
-Rotom-Heat,132,move,7,Electroweb,24.2%,,,,,,,,
-Rotom-Heat,132,move,8,Dark Pulse,14.5%,,,,,,,,
-Rotom-Heat,132,move,9,Protect,4.0%,,,,,,,,
-Rotom-Heat,132,move,10,Helping Hand,4.0%,,,,,,,,
-Rotom-Heat,132,held_item,1,Choice Scarf,70.9%,,,,,,,,
-Rotom-Heat,132,held_item,2,Leftovers,15.9%,,,,,,,,
-Rotom-Heat,132,held_item,3,Sitrus Berry,7.0%,,,,,,,,
-Rotom-Heat,132,held_item,4,Choice Specs,4.8%,,,,,,,,
-Rotom-Heat,132,held_item,5,White Herb,1.3%,,,,,,,,
+Rotom-Heat,132,move,2,Volt Switch,65.9%,,,,,,,,
+Rotom-Heat,132,move,3,Discharge,50.3%,,,,,,,,
+Rotom-Heat,132,move,4,Trick,46.2%,,,,,,,,
+Rotom-Heat,132,move,5,Thunderbolt,46.2%,,,,,,,,
+Rotom-Heat,132,move,6,Will-O-Wisp,32.8%,,,,,,,,
+Rotom-Heat,132,move,7,Electroweb,23.1%,,,,,,,,
+Rotom-Heat,132,move,8,Dark Pulse,13.4%,,,,,,,,
+Rotom-Heat,132,move,9,Sunny Day,11.0%,,,,,,,,
+Rotom-Heat,132,move,10,Protect,3.8%,,,,,,,,
+Rotom-Heat,132,held_item,1,Choice Scarf,69.0%,,,,,,,,
+Rotom-Heat,132,held_item,2,Leftovers,15.5%,,,,,,,,
+Rotom-Heat,132,held_item,3,Sitrus Berry,6.9%,,,,,,,,
+Rotom-Heat,132,held_item,4,Choice Specs,6.9%,,,,,,,,
+Rotom-Heat,132,held_item,5,White Herb,1.0%,,,,,,,,
+Rotom-Heat,132,held_item,6,Magnet,0.3%,,,,,,,,
+Rotom-Heat,132,held_item,7,Life Orb,0.3%,,,,,,,,
 Rotom-Heat,132,teammate,1,Sceptile,,,,,,,,,
 Rotom-Heat,132,teammate,2,Sneasler,,,,,,,,,
 Rotom-Heat,132,teammate,3,Tyranitar,,,,,,,,,
 Rotom-Heat,132,teammate,4,Excadrill,,,,,,,,,
 Rotom-Heat,132,teammate,5,Dondozo,,,,,,,,,
-Rotom-Heat,132,teammate,6,Indeedee-F,,,,,,,,,
-Rotom-Heat,132,teammate,7,Garchomp,,,,,,,,,
-Rotom-Heat,132,teammate,8,Grimmsnarl,,,,,,,,,
-Rotom-Heat,132,teammate,9,Aerodactyl,,,,,,,,,
-Rotom-Heat,132,teammate,10,Golisopod,,,,,,,,,
-Rotom-Heat,132,stat_alignment,1,Timid,60.8%,Speed,Attack,,,,,,
-Rotom-Heat,132,stat_alignment,2,Modest,26.9%,Sp. Atk,Attack,,,,,,
-Rotom-Heat,132,stat_alignment,3,Calm,6.2%,Sp. Def,Attack,,,,,,
-Rotom-Heat,132,stat_alignment,4,Bold,5.7%,Defense,Attack,,,,,,
-Rotom-Heat,132,stat_alignment,5,Quiet,0.4%,Sp. Atk,Speed,,,,,,
-Rotom-Heat,132,stat_points,1,,36.6%,,,2,0,0,32,0,32
+Rotom-Heat,132,teammate,6,Garchomp,,,,,,,,,
+Rotom-Heat,132,teammate,7,Indeedee-F,,,,,,,,,
+Rotom-Heat,132,teammate,8,Golisopod,,,,,,,,,
+Rotom-Heat,132,teammate,9,Whimsicott,,,,,,,,,
+Rotom-Heat,132,teammate,10,Regigigas,,,,,,,,,
+Rotom-Heat,132,stat_alignment,1,Timid,63.8%,Speed,Attack,,,,,,
+Rotom-Heat,132,stat_alignment,2,Modest,22.1%,Sp. Atk,Attack,,,,,,
+Rotom-Heat,132,stat_alignment,3,Bold,7.9%,Defense,Attack,,,,,,
+Rotom-Heat,132,stat_alignment,4,Calm,4.8%,Sp. Def,Attack,,,,,,
+Rotom-Heat,132,stat_alignment,5,Quiet,1.4%,Sp. Atk,Speed,,,,,,
+Rotom-Heat,132,stat_points,1,,32.1%,,,2,0,0,32,0,32
 Rotom-Heat,132,stat_points,2,,11.0%,,,0,0,0,32,2,32
-Rotom-Heat,132,stat_points,3,,9.3%,,,32,0,0,32,0,1
-Rotom-Heat,132,stat_points,4,,8.4%,,,3,0,0,32,0,31
-Rotom-Heat,132,stat_points,5,,6.2%,,,32,0,15,0,19,0
-Rotom-Heat,132,stat_points,6,,5.3%,,,0,0,2,32,0,32
-Rotom-Heat,132,stat_points,7,,4.0%,,,8,0,0,32,0,26
-Rotom-Heat,132,stat_points,8,,4.0%,,,32,0,7,14,13,0
-Rotom-Heat,132,stat_points,9,,2.2%,,,6,0,0,28,0,32
-Rotom-Heat,132,stat_points,10,,1.8%,,,24,0,0,18,0,24
+Rotom-Heat,132,stat_points,3,,7.9%,,,6,0,1,32,1,26
+Rotom-Heat,132,stat_points,4,,7.6%,,,0,0,2,32,0,32
+Rotom-Heat,132,stat_points,5,,7.2%,,,32,0,0,32,0,1
+Rotom-Heat,132,stat_points,6,,6.6%,,,3,0,0,32,0,31
+Rotom-Heat,132,stat_points,7,,4.8%,,,32,0,15,0,19,0
+Rotom-Heat,132,stat_points,8,,3.4%,,,32,0,7,14,13,0
+Rotom-Heat,132,stat_points,9,,3.1%,,,8,0,0,32,0,26
+Rotom-Heat,132,stat_points,10,,3.1%,,,32,0,0,13,9,12
 Rotom-Heat,132,ability,1,Levitate,100.0%,,,,,,,,

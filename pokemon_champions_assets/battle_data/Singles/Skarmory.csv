@@ -1,52 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Skarmory,69,move,1,Roost,58.9%,,,,,,,,
-Skarmory,69,move,2,Brave Bird,46.8%,,,,,,,,
-Skarmory,69,move,3,Drill Run,41.4%,,,,,,,,
-Skarmory,69,move,4,Swords Dance,39.1%,,,,,,,,
-Skarmory,69,move,5,Stealth Rock,38.8%,,,,,,,,
-Skarmory,69,move,6,Iron Head,37.4%,,,,,,,,
-Skarmory,69,move,7,Body Press,31.0%,,,,,,,,
-Skarmory,69,move,8,Whirlwind,26.9%,,,,,,,,
-Skarmory,69,move,9,Iron Defense,26.5%,,,,,,,,
-Skarmory,69,move,10,Taunt,25.8%,,,,,,,,
-Skarmory,69,held_item,1,Skarmorite,47.6%,,,,,,,,
-Skarmory,69,held_item,2,Rocky Helmet,43.3%,,,,,,,,
-Skarmory,69,held_item,3,Red Card,5.5%,,,,,,,,
-Skarmory,69,held_item,4,Sitrus Berry,1.5%,,,,,,,,
-Skarmory,69,held_item,5,Leftovers,0.9%,,,,,,,,
-Skarmory,69,held_item,6,Quick Claw,0.4%,,,,,,,,
-Skarmory,69,held_item,7,Soft Sand,0.4%,,,,,,,,
+Skarmory,69,move,1,Roost,61.4%,,,,,,,,
+Skarmory,69,move,2,Brave Bird,44.7%,,,,,,,,
+Skarmory,69,move,3,Drill Run,40.2%,,,,,,,,
+Skarmory,69,move,4,Stealth Rock,39.0%,,,,,,,,
+Skarmory,69,move,5,Swords Dance,37.4%,,,,,,,,
+Skarmory,69,move,6,Iron Head,35.9%,,,,,,,,
+Skarmory,69,move,7,Body Press,32.2%,,,,,,,,
+Skarmory,69,move,8,Iron Defense,28.6%,,,,,,,,
+Skarmory,69,move,9,Whirlwind,26.8%,,,,,,,,
+Skarmory,69,move,10,Taunt,25.1%,,,,,,,,
+Skarmory,69,held_item,1,Skarmorite,45.8%,,,,,,,,
+Skarmory,69,held_item,2,Rocky Helmet,43.5%,,,,,,,,
+Skarmory,69,held_item,3,Red Card,5.6%,,,,,,,,
+Skarmory,69,held_item,4,Leftovers,2.4%,,,,,,,,
+Skarmory,69,held_item,5,Sitrus Berry,1.8%,,,,,,,,
+Skarmory,69,held_item,6,Quick Claw,0.3%,,,,,,,,
+Skarmory,69,held_item,7,Soft Sand,0.3%,,,,,,,,
 Skarmory,69,held_item,8,Black Belt,0.2%,,,,,,,,
-Skarmory,69,held_item,9,Mental Herb,0.2%,,,,,,,,
+Skarmory,69,held_item,9,Mental Herb,0.1%,,,,,,,,
+Skarmory,69,held_item,10,Bright Powder,0.0%,,,,,,,,
 Skarmory,69,teammate,1,Garchomp,,,,,,,,,
-Skarmory,69,teammate,2,Heatran,,,,,,,,,
-Skarmory,69,teammate,3,Primarina,,,,,,,,,
+Skarmory,69,teammate,2,Primarina,,,,,,,,,
+Skarmory,69,teammate,3,Heatran,,,,,,,,,
 Skarmory,69,teammate,4,Gliscor,,,,,,,,,
 Skarmory,69,teammate,5,Latias,,,,,,,,,
 Skarmory,69,teammate,6,Tyranitar,,,,,,,,,
 Skarmory,69,teammate,7,Latios,,,,,,,,,
-Skarmory,69,teammate,8,Dondozo,,,,,,,,,
+Skarmory,69,teammate,8,Dragonite,,,,,,,,,
 Skarmory,69,teammate,9,Regieleki,,,,,,,,,
-Skarmory,69,teammate,10,Dragonite,,,,,,,,,
-Skarmory,69,stat_alignment,1,Impish,32.9%,Defense,Sp. Atk,,,,,,
-Skarmory,69,stat_alignment,2,Jolly,31.6%,Speed,Sp. Atk,,,,,,
-Skarmory,69,stat_alignment,3,Adamant,18.1%,Attack,Sp. Atk,,,,,,
-Skarmory,69,stat_alignment,4,Bold,13.7%,Defense,Attack,,,,,,
-Skarmory,69,stat_alignment,5,Calm,1.6%,Sp. Def,Attack,,,,,,
-Skarmory,69,stat_alignment,6,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
-Skarmory,69,stat_alignment,7,Relaxed,0.6%,Defense,Speed,,,,,,
-Skarmory,69,stat_alignment,8,Timid,0.3%,Speed,Attack,,,,,,
+Skarmory,69,teammate,10,Dondozo,,,,,,,,,
+Skarmory,69,stat_alignment,1,Impish,34.6%,Defense,Sp. Atk,,,,,,
+Skarmory,69,stat_alignment,2,Jolly,28.7%,Speed,Sp. Atk,,,,,,
+Skarmory,69,stat_alignment,3,Adamant,18.4%,Attack,Sp. Atk,,,,,,
+Skarmory,69,stat_alignment,4,Bold,13.8%,Defense,Attack,,,,,,
+Skarmory,69,stat_alignment,5,Careful,1.8%,Sp. Def,Sp. Atk,,,,,,
+Skarmory,69,stat_alignment,6,Calm,1.7%,Sp. Def,Attack,,,,,,
+Skarmory,69,stat_alignment,7,Relaxed,0.7%,Defense,Speed,,,,,,
+Skarmory,69,stat_alignment,8,Timid,0.2%,Speed,Attack,,,,,,
 Skarmory,69,stat_alignment,9,Brave,0.0%,Attack,Speed,,,,,,
-Skarmory,69,stat_points,1,,10.7%,,,32,0,32,0,2,0
-Skarmory,69,stat_points,2,,7.4%,,,2,32,0,0,0,32
-Skarmory,69,stat_points,3,,6.1%,,,32,0,32,0,0,2
-Skarmory,69,stat_points,4,,6.1%,,,1,32,0,0,1,32
-Skarmory,69,stat_points,5,,6.1%,,,1,32,1,0,0,32
-Skarmory,69,stat_points,6,,4.5%,,,31,0,32,0,3,0
-Skarmory,69,stat_points,7,,3.9%,,,32,0,30,0,0,4
-Skarmory,69,stat_points,8,,3.9%,,,32,2,32,0,0,0
-Skarmory,69,stat_points,9,,2.5%,,,31,0,32,0,0,3
-Skarmory,69,stat_points,10,,2.5%,,,32,0,2,0,32,0
+Skarmory,69,stat_points,1,,11.4%,,,32,0,32,0,2,0
+Skarmory,69,stat_points,2,,7.8%,,,2,32,0,0,0,32
+Skarmory,69,stat_points,3,,6.4%,,,32,0,32,0,0,2
+Skarmory,69,stat_points,4,,5.5%,,,1,32,0,0,1,32
+Skarmory,69,stat_points,5,,5.1%,,,1,32,1,0,0,32
+Skarmory,69,stat_points,6,,4.2%,,,32,0,30,0,0,4
+Skarmory,69,stat_points,7,,4.0%,,,31,0,32,0,3,0
+Skarmory,69,stat_points,8,,3.3%,,,31,0,32,0,0,3
+Skarmory,69,stat_points,9,,3.3%,,,32,2,32,0,0,0
+Skarmory,69,stat_points,10,,3.0%,,,32,0,2,0,32,0
 Skarmory,69,ability,1,Sturdy,72.5%,,,,,,,,
-Skarmory,69,ability,2,Weak Armor,26.3%,,,,,,,,
-Skarmory,69,ability,3,Keen Eye,1.2%,,,,,,,,
+Skarmory,69,ability,2,Weak Armor,26.0%,,,,,,,,
+Skarmory,69,ability,3,Keen Eye,1.5%,,,,,,,,

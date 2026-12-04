@@ -1,39 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Manectric,157,move,1,Volt Switch,88.7%,,,,,,,,
-Manectric,157,move,2,Protect,87.9%,,,,,,,,
-Manectric,157,move,3,Snarl,70.2%,,,,,,,,
-Manectric,157,move,4,Thunderbolt,56.7%,,,,,,,,
-Manectric,157,move,5,Overheat,49.6%,,,,,,,,
-Manectric,157,move,6,Flamethrower,14.9%,,,,,,,,
-Manectric,157,move,7,Thunder,11.3%,,,,,,,,
-Manectric,157,move,8,Switcheroo,9.9%,,,,,,,,
-Manectric,157,move,9,Rising Voltage,6.4%,,,,,,,,
-Manectric,157,move,10,Light Screen,2.1%,,,,,,,,
-Manectric,157,held_item,1,Manectite,79.4%,,,,,,,,
-Manectric,157,held_item,2,Focus Sash,9.9%,,,,,,,,
-Manectric,157,held_item,3,Choice Scarf,9.9%,,,,,,,,
-Manectric,157,held_item,4,Shuca Berry,0.7%,,,,,,,,
-Manectric,157,teammate,1,Rillaboom,,,,,,,,,
-Manectric,157,teammate,2,Archaludon,,,,,,,,,
-Manectric,157,teammate,3,Grimmsnarl,,,,,,,,,
-Manectric,157,teammate,4,Incineroar,,,,,,,,,
-Manectric,157,teammate,5,Sinistcha,,,,,,,,,
-Manectric,157,teammate,6,Dondozo,,,,,,,,,
-Manectric,157,teammate,7,Golisopod,,,,,,,,,
-Manectric,157,teammate,8,Tatsugiri,,,,,,,,,
-Manectric,157,teammate,9,Primarina,,,,,,,,,
-Manectric,157,teammate,10,Pelipper,,,,,,,,,
-Manectric,157,stat_alignment,1,Timid,97.2%,Speed,Attack,,,,,,
-Manectric,157,stat_alignment,2,Modest,2.8%,Sp. Atk,Attack,,,,,,
-Manectric,157,stat_points,1,,44.0%,,,2,0,0,32,0,32
-Manectric,157,stat_points,2,,18.4%,,,23,0,0,15,0,28
-Manectric,157,stat_points,3,,12.8%,,,32,0,2,0,0,32
-Manectric,157,stat_points,4,,9.2%,,,0,0,2,32,0,32
-Manectric,157,stat_points,5,,5.0%,,,9,0,0,25,0,32
-Manectric,157,stat_points,6,,4.3%,,,32,0,0,2,0,32
-Manectric,157,stat_points,7,,2.1%,,,31,0,1,1,1,32
-Manectric,157,stat_points,8,,1.4%,,,0,0,2,32,2,30
-Manectric,157,stat_points,9,,1.4%,,,24,0,0,10,0,32
-Manectric,157,stat_points,10,,0.7%,,,4,0,0,32,0,30
-Manectric,157,ability,1,Lightning Rod,95.0%,,,,,,,,
-Manectric,157,ability,2,Minus,5.0%,,,,,,,,
+Manectric,152,move,1,Protect,87.2%,,,,,,,,
+Manectric,152,move,2,Volt Switch,80.1%,,,,,,,,
+Manectric,152,move,3,Snarl,69.9%,,,,,,,,
+Manectric,152,move,4,Thunderbolt,61.2%,,,,,,,,
+Manectric,152,move,5,Overheat,53.6%,,,,,,,,
+Manectric,152,move,6,Flamethrower,13.8%,,,,,,,,
+Manectric,152,move,7,Thunder,8.2%,,,,,,,,
+Manectric,152,move,8,Switcheroo,7.1%,,,,,,,,
+Manectric,152,move,9,Rising Voltage,4.6%,,,,,,,,
+Manectric,152,move,10,Electric Terrain,4.1%,,,,,,,,
+Manectric,152,held_item,1,Manectite,84.2%,,,,,,,,
+Manectric,152,held_item,2,Choice Scarf,8.2%,,,,,,,,
+Manectric,152,held_item,3,Focus Sash,7.1%,,,,,,,,
+Manectric,152,held_item,4,Shuca Berry,0.5%,,,,,,,,
+Manectric,152,teammate,1,Archaludon,,,,,,,,,
+Manectric,152,teammate,2,Rillaboom,,,,,,,,,
+Manectric,152,teammate,3,Grimmsnarl,,,,,,,,,
+Manectric,152,teammate,4,Primarina,,,,,,,,,
+Manectric,152,teammate,5,Whimsicott,,,,,,,,,
+Manectric,152,teammate,6,Tatsugiri,,,,,,,,,
+Manectric,152,teammate,7,Sneasler,,,,,,,,,
+Manectric,152,teammate,8,Sinistcha,,,,,,,,,
+Manectric,152,teammate,9,Incineroar,,,,,,,,,
+Manectric,152,teammate,10,Dondozo,,,,,,,,,
+Manectric,152,stat_alignment,1,Timid,92.9%,Speed,Attack,,,,,,
+Manectric,152,stat_alignment,2,Modest,7.1%,Sp. Atk,Attack,,,,,,
+Manectric,152,stat_points,1,,44.4%,,,2,0,0,32,0,32
+Manectric,152,stat_points,2,,13.3%,,,23,0,0,15,0,28
+Manectric,152,stat_points,3,,9.2%,,,32,0,2,0,0,32
+Manectric,152,stat_points,4,,7.7%,,,20,0,0,18,0,28
+Manectric,152,stat_points,5,,6.6%,,,0,0,2,32,0,32
+Manectric,152,stat_points,6,,6.6%,,,23,0,0,11,0,32
+Manectric,152,stat_points,7,,3.6%,,,9,0,0,25,0,32
+Manectric,152,stat_points,8,,3.1%,,,32,0,0,2,0,32
+Manectric,152,stat_points,9,,2.6%,,,31,0,1,1,1,32
+Manectric,152,stat_points,10,,1.0%,,,0,0,2,32,2,30
+Manectric,152,ability,1,Lightning Rod,94.9%,,,,,,,,
+Manectric,152,ability,2,Minus,3.6%,,,,,,,,
+Manectric,152,ability,3,Static,1.5%,,,,,,,,

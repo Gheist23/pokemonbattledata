@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slowking,134,move,1,Scald,94.4%,,,,,,,,
-Slowking,134,move,2,Chilly Reception,85.9%,,,,,,,,
-Slowking,134,move,3,Slack Off,55.7%,,,,,,,,
-Slowking,134,move,4,Yawn,54.7%,,,,,,,,
-Slowking,134,move,5,Ice Beam,36.6%,,,,,,,,
-Slowking,134,move,6,Psychic Noise,16.6%,,,,,,,,
-Slowking,134,move,7,Trick Room,12.9%,,,,,,,,
-Slowking,134,move,8,Protect,9.8%,,,,,,,,
-Slowking,134,move,9,Flamethrower,7.1%,,,,,,,,
-Slowking,134,move,10,Surf,5.2%,,,,,,,,
-Slowking,134,held_item,1,Sitrus Berry,53.0%,,,,,,,,
-Slowking,134,held_item,2,Leftovers,24.9%,,,,,,,,
-Slowking,134,held_item,3,Assault Vest,10.1%,,,,,,,,
-Slowking,134,held_item,4,Wacan Berry,5.6%,,,,,,,,
-Slowking,134,held_item,5,Icy Rock,1.9%,,,,,,,,
-Slowking,134,held_item,6,Expert Belt,1.7%,,,,,,,,
-Slowking,134,held_item,7,Weakness Policy,1.6%,,,,,,,,
-Slowking,134,held_item,8,Flame Orb,0.5%,,,,,,,,
-Slowking,134,held_item,9,Rocky Helmet,0.3%,,,,,,,,
-Slowking,134,held_item,10,Colbur Berry,0.2%,,,,,,,,
-Slowking,134,teammate,1,Golisopod,,,,,,,,,
-Slowking,134,teammate,2,Heatran,,,,,,,,,
-Slowking,134,teammate,3,Latios,,,,,,,,,
-Slowking,134,teammate,4,Gengar,,,,,,,,,
-Slowking,134,teammate,5,Hippowdon,,,,,,,,,
-Slowking,134,teammate,6,Gliscor,,,,,,,,,
-Slowking,134,teammate,7,Corviknight,,,,,,,,,
-Slowking,134,teammate,8,Rillaboom,,,,,,,,,
-Slowking,134,teammate,9,Garchomp,,,,,,,,,
-Slowking,134,teammate,10,Rotom-Heat,,,,,,,,,
-Slowking,134,stat_alignment,1,Sassy,36.1%,Sp. Def,Speed,,,,,,
-Slowking,134,stat_alignment,2,Calm,22.1%,Sp. Def,Attack,,,,,,
-Slowking,134,stat_alignment,3,Relaxed,17.2%,Defense,Speed,,,,,,
-Slowking,134,stat_alignment,4,Bold,11.8%,Defense,Attack,,,,,,
-Slowking,134,stat_alignment,5,Modest,7.0%,Sp. Atk,Attack,,,,,,
-Slowking,134,stat_alignment,6,Quiet,5.7%,Sp. Atk,Speed,,,,,,
-Slowking,134,stat_points,1,,21.4%,,,31,0,20,0,15,0
-Slowking,134,stat_points,2,,13.1%,,,32,0,2,0,32,0
-Slowking,134,stat_points,3,,12.4%,,,32,0,32,0,2,0
-Slowking,134,stat_points,4,,7.8%,,,32,0,14,0,20,0
-Slowking,134,stat_points,5,,5.4%,,,32,0,0,2,32,0
-Slowking,134,stat_points,6,,4.7%,,,32,0,24,0,9,0
-Slowking,134,stat_points,7,,3.5%,,,31,0,3,32,0,0
-Slowking,134,stat_points,8,,3.5%,,,31,0,5,0,30,0
-Slowking,134,stat_points,9,,3.1%,,,32,0,32,2,0,0
-Slowking,134,stat_points,10,,3.0%,,,31,0,3,0,32,0
-Slowking,134,ability,1,Regenerator,100.0%,,,,,,,,
+Slowking,131,move,1,Scald,94.6%,,,,,,,,
+Slowking,131,move,2,Chilly Reception,85.5%,,,,,,,,
+Slowking,131,move,3,Slack Off,61.6%,,,,,,,,
+Slowking,131,move,4,Yawn,56.2%,,,,,,,,
+Slowking,131,move,5,Ice Beam,34.1%,,,,,,,,
+Slowking,131,move,6,Psychic Noise,12.9%,,,,,,,,
+Slowking,131,move,7,Trick Room,12.7%,,,,,,,,
+Slowking,131,move,8,Protect,10.7%,,,,,,,,
+Slowking,131,move,9,Flamethrower,8.0%,,,,,,,,
+Slowking,131,move,10,Surf,4.7%,,,,,,,,
+Slowking,131,held_item,1,Sitrus Berry,55.0%,,,,,,,,
+Slowking,131,held_item,2,Leftovers,26.2%,,,,,,,,
+Slowking,131,held_item,3,Assault Vest,9.9%,,,,,,,,
+Slowking,131,held_item,4,Wacan Berry,3.9%,,,,,,,,
+Slowking,131,held_item,5,Icy Rock,1.4%,,,,,,,,
+Slowking,131,held_item,6,Expert Belt,1.2%,,,,,,,,
+Slowking,131,held_item,7,Weakness Policy,1.1%,,,,,,,,
+Slowking,131,held_item,8,Choice Band,0.4%,,,,,,,,
+Slowking,131,held_item,9,Flame Orb,0.4%,,,,,,,,
+Slowking,131,held_item,10,Rocky Helmet,0.2%,,,,,,,,
+Slowking,131,teammate,1,Golisopod,,,,,,,,,
+Slowking,131,teammate,2,Heatran,,,,,,,,,
+Slowking,131,teammate,3,Latios,,,,,,,,,
+Slowking,131,teammate,4,Gengar,,,,,,,,,
+Slowking,131,teammate,5,Hippowdon,,,,,,,,,
+Slowking,131,teammate,6,Gliscor,,,,,,,,,
+Slowking,131,teammate,7,Corviknight,,,,,,,,,
+Slowking,131,teammate,8,Garchomp,,,,,,,,,
+Slowking,131,teammate,9,Rillaboom,,,,,,,,,
+Slowking,131,teammate,10,Tyranitar,,,,,,,,,
+Slowking,131,stat_alignment,1,Sassy,38.1%,Sp. Def,Speed,,,,,,
+Slowking,131,stat_alignment,2,Calm,22.2%,Sp. Def,Attack,,,,,,
+Slowking,131,stat_alignment,3,Relaxed,15.6%,Defense,Speed,,,,,,
+Slowking,131,stat_alignment,4,Bold,12.3%,Defense,Attack,,,,,,
+Slowking,131,stat_alignment,5,Modest,7.1%,Sp. Atk,Attack,,,,,,
+Slowking,131,stat_alignment,6,Quiet,4.3%,Sp. Atk,Speed,,,,,,
+Slowking,131,stat_alignment,7,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
+Slowking,131,stat_points,1,,21.7%,,,31,0,20,0,15,0
+Slowking,131,stat_points,2,,12.8%,,,32,0,2,0,32,0
+Slowking,131,stat_points,3,,10.3%,,,32,0,32,0,2,0
+Slowking,131,stat_points,4,,7.9%,,,32,0,14,0,20,0
+Slowking,131,stat_points,5,,5.5%,,,31,0,32,0,3,0
+Slowking,131,stat_points,6,,5.0%,,,32,0,0,2,32,0
+Slowking,131,stat_points,7,,4.4%,,,32,0,24,0,9,0
+Slowking,131,stat_points,8,,3.9%,,,31,0,3,0,32,0
+Slowking,131,stat_points,9,,3.4%,,,31,0,15,0,20,0
+Slowking,131,stat_points,10,,3.2%,,,32,0,32,2,0,0
+Slowking,131,ability,1,Regenerator,99.3%,,,,,,,,
+Slowking,131,ability,2,Oblivious,0.7%,,,,,,,,

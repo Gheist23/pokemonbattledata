@@ -1,44 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Abomasnow,195,move,1,Blizzard,97.3%,,,,,,,,
-Abomasnow,195,move,2,Ice Shard,77.6%,,,,,,,,
-Abomasnow,195,move,3,Earth Power,66.0%,,,,,,,,
-Abomasnow,195,move,4,Giga Drain,62.6%,,,,,,,,
-Abomasnow,195,move,5,Aurora Veil,31.3%,,,,,,,,
-Abomasnow,195,move,6,Grass Knot,19.7%,,,,,,,,
-Abomasnow,195,move,7,Earthquake,13.6%,,,,,,,,
-Abomasnow,195,move,8,Leaf Storm,8.8%,,,,,,,,
-Abomasnow,195,move,9,Energy Ball,8.2%,,,,,,,,
-Abomasnow,195,move,10,Leech Seed,6.8%,,,,,,,,
-Abomasnow,195,held_item,1,Abomasite,63.9%,,,,,,,,
-Abomasnow,195,held_item,2,Focus Sash,25.9%,,,,,,,,
-Abomasnow,195,held_item,3,Assault Vest,6.8%,,,,,,,,
-Abomasnow,195,held_item,4,Life Orb,2.7%,,,,,,,,
-Abomasnow,195,held_item,5,Light Clay,0.7%,,,,,,,,
-Abomasnow,195,teammate,1,Heatran,,,,,,,,,
-Abomasnow,195,teammate,2,Primarina,,,,,,,,,
-Abomasnow,195,teammate,3,Latios,,,,,,,,,
-Abomasnow,195,teammate,4,Lucario,,,,,,,,,
-Abomasnow,195,teammate,5,Charizard,,,,,,,,,
-Abomasnow,195,teammate,6,Hippowdon,,,,,,,,,
-Abomasnow,195,teammate,7,Cryogonal,,,,,,,,,
-Abomasnow,195,teammate,8,Avalugg,,,,,,,,,
-Abomasnow,195,teammate,9,Gliscor,,,,,,,,,
-Abomasnow,195,teammate,10,Garchomp,,,,,,,,,
-Abomasnow,195,stat_alignment,1,Quiet,46.9%,Sp. Atk,Speed,,,,,,
-Abomasnow,195,stat_alignment,2,Modest,32.0%,Sp. Atk,Attack,,,,,,
-Abomasnow,195,stat_alignment,3,Relaxed,16.3%,Defense,Speed,,,,,,
-Abomasnow,195,stat_alignment,4,Adamant,2.7%,Attack,Sp. Atk,,,,,,
-Abomasnow,195,stat_alignment,5,Rash,1.4%,Sp. Atk,Sp. Def,,,,,,
-Abomasnow,195,stat_alignment,6,Careful,0.7%,Sp. Def,Sp. Atk,,,,,,
-Abomasnow,195,stat_points,1,,20.4%,,,26,0,0,32,8,0
-Abomasnow,195,stat_points,2,,19.7%,,,0,0,2,32,0,32
-Abomasnow,195,stat_points,3,,12.2%,,,32,2,0,32,0,0
-Abomasnow,195,stat_points,4,,10.9%,,,32,0,32,2,0,0
-Abomasnow,195,stat_points,5,,5.4%,,,32,0,2,32,0,0
-Abomasnow,195,stat_points,6,,4.8%,,,2,0,0,32,0,32
-Abomasnow,195,stat_points,7,,4.8%,,,26,0,32,0,8,0
-Abomasnow,195,stat_points,8,,4.8%,,,26,1,3,18,18,0
-Abomasnow,195,stat_points,9,,4.8%,,,32,0,26,8,0,0
-Abomasnow,195,stat_points,10,,4.1%,,,32,0,0,21,13,0
-Abomasnow,195,ability,1,Snow Warning,96.6%,,,,,,,,
-Abomasnow,195,ability,2,Soundproof,3.4%,,,,,,,,
+Abomasnow,186,move,1,Blizzard,97.2%,,,,,,,,
+Abomasnow,186,move,2,Ice Shard,80.5%,,,,,,,,
+Abomasnow,186,move,3,Earth Power,72.6%,,,,,,,,
+Abomasnow,186,move,4,Giga Drain,62.3%,,,,,,,,
+Abomasnow,186,move,5,Aurora Veil,22.3%,,,,,,,,
+Abomasnow,186,move,6,Grass Knot,13.5%,,,,,,,,
+Abomasnow,186,move,7,Energy Ball,13.0%,,,,,,,,
+Abomasnow,186,move,8,Earthquake,12.1%,,,,,,,,
+Abomasnow,186,move,9,Leaf Storm,6.5%,,,,,,,,
+Abomasnow,186,move,10,Wood Hammer,6.0%,,,,,,,,
+Abomasnow,186,held_item,1,Abomasite,67.0%,,,,,,,,
+Abomasnow,186,held_item,2,Focus Sash,26.0%,,,,,,,,
+Abomasnow,186,held_item,3,Assault Vest,4.7%,,,,,,,,
+Abomasnow,186,held_item,4,Life Orb,1.9%,,,,,,,,
+Abomasnow,186,held_item,5,Light Clay,0.5%,,,,,,,,
+Abomasnow,186,teammate,1,Primarina,,,,,,,,,
+Abomasnow,186,teammate,2,Heatran,,,,,,,,,
+Abomasnow,186,teammate,3,Latios,,,,,,,,,
+Abomasnow,186,teammate,4,Garchomp,,,,,,,,,
+Abomasnow,186,teammate,5,Charizard,,,,,,,,,
+Abomasnow,186,teammate,6,Lucario,,,,,,,,,
+Abomasnow,186,teammate,7,Hippowdon,,,,,,,,,
+Abomasnow,186,teammate,8,Corviknight,,,,,,,,,
+Abomasnow,186,teammate,9,Lopunny,,,,,,,,,
+Abomasnow,186,teammate,10,Cryogonal,,,,,,,,,
+Abomasnow,186,stat_alignment,1,Quiet,43.3%,Sp. Atk,Speed,,,,,,
+Abomasnow,186,stat_alignment,2,Modest,30.2%,Sp. Atk,Attack,,,,,,
+Abomasnow,186,stat_alignment,3,Relaxed,19.5%,Defense,Speed,,,,,,
+Abomasnow,186,stat_alignment,4,Brave,2.8%,Attack,Speed,,,,,,
+Abomasnow,186,stat_alignment,5,Adamant,2.8%,Attack,Sp. Atk,,,,,,
+Abomasnow,186,stat_alignment,6,Rash,0.9%,Sp. Atk,Sp. Def,,,,,,
+Abomasnow,186,stat_alignment,7,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Abomasnow,186,stat_points,1,,23.3%,,,32,2,0,32,0,0
+Abomasnow,186,stat_points,2,,17.2%,,,26,0,0,32,8,0
+Abomasnow,186,stat_points,3,,13.5%,,,0,0,2,32,0,32
+Abomasnow,186,stat_points,4,,10.7%,,,2,0,0,32,0,32
+Abomasnow,186,stat_points,5,,7.9%,,,32,0,32,2,0,0
+Abomasnow,186,stat_points,6,,4.2%,,,32,0,26,8,0,0
+Abomasnow,186,stat_points,7,,3.7%,,,32,0,2,32,0,0
+Abomasnow,186,stat_points,8,,3.3%,,,26,0,32,0,8,0
+Abomasnow,186,stat_points,9,,3.3%,,,26,1,3,18,18,0
+Abomasnow,186,stat_points,10,,2.8%,,,2,32,0,32,0,0
+Abomasnow,186,ability,1,Snow Warning,97.7%,,,,,,,,
+Abomasnow,186,ability,2,Soundproof,2.3%,,,,,,,,

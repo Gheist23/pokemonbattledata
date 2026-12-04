@@ -1,35 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Heracross,211,move,1,Close Combat,100.0%,,,,,,,,
-Heracross,211,move,2,Pin Missile,63.0%,,,,,,,,
-Heracross,211,move,3,Rock Blast,48.1%,,,,,,,,
-Heracross,211,move,4,Bullet Seed,38.9%,,,,,,,,
-Heracross,211,move,5,Megahorn,29.6%,,,,,,,,
-Heracross,211,move,6,Protect,25.9%,,,,,,,,
-Heracross,211,move,7,Knock Off,25.9%,,,,,,,,
-Heracross,211,move,8,Feint,25.9%,,,,,,,,
-Heracross,211,move,9,Upper Hand,16.7%,,,,,,,,
-Heracross,211,move,10,Detect,14.8%,,,,,,,,
-Heracross,211,held_item,1,Heracronite,70.4%,,,,,,,,
-Heracross,211,held_item,2,Assault Vest,25.9%,,,,,,,,
-Heracross,211,held_item,3,White Herb,3.7%,,,,,,,,
-Heracross,211,teammate,1,Whimsicott,,,,,,,,,
-Heracross,211,teammate,2,Garchomp,,,,,,,,,
-Heracross,211,teammate,3,Kingambit,,,,,,,,,
-Heracross,211,teammate,4,Farigiraf,,,,,,,,,
-Heracross,211,teammate,5,Heatran,,,,,,,,,
-Heracross,211,teammate,6,Gengar,,,,,,,,,
-Heracross,211,teammate,7,Staraptor,,,,,,,,,
-Heracross,211,teammate,8,Scizor,,,,,,,,,
-Heracross,211,teammate,9,Volcarona,,,,,,,,,
-Heracross,211,teammate,10,Araquanid,,,,,,,,,
-Heracross,211,stat_alignment,1,Adamant,68.5%,Attack,Sp. Atk,,,,,,
-Heracross,211,stat_alignment,2,Jolly,24.1%,Speed,Sp. Atk,,,,,,
-Heracross,211,stat_alignment,3,Brave,7.4%,Attack,Speed,,,,,,
-Heracross,211,stat_points,1,,25.9%,,,2,32,0,0,0,32
-Heracross,211,stat_points,2,,25.9%,,,32,15,5,0,5,9
-Heracross,211,stat_points,3,,22.2%,,,19,15,1,0,10,21
-Heracross,211,stat_points,4,,14.8%,,,32,32,2,0,0,0
-Heracross,211,stat_points,5,,7.4%,,,32,32,0,0,0,2
-Heracross,211,stat_points,6,,3.7%,,,26,17,5,0,5,13
-Heracross,211,ability,1,Moxie,92.6%,,,,,,,,
-Heracross,211,ability,2,Guts,7.4%,,,,,,,,
+Heracross,163,move,1,Close Combat,99.3%,,,,,,,,
+Heracross,163,move,2,Pin Missile,66.2%,,,,,,,,
+Heracross,163,move,3,Bullet Seed,51.0%,,,,,,,,
+Heracross,163,move,4,Rock Blast,41.4%,,,,,,,,
+Heracross,163,move,5,Protect,31.0%,,,,,,,,
+Heracross,163,move,6,Megahorn,22.8%,,,,,,,,
+Heracross,163,move,7,Knock Off,21.4%,,,,,,,,
+Heracross,163,move,8,Feint,21.4%,,,,,,,,
+Heracross,163,move,9,Detect,18.6%,,,,,,,,
+Heracross,163,move,10,Earthquake,10.3%,,,,,,,,
+Heracross,163,held_item,1,Heracronite,76.6%,,,,,,,,
+Heracross,163,held_item,2,Assault Vest,21.4%,,,,,,,,
+Heracross,163,held_item,3,White Herb,1.4%,,,,,,,,
+Heracross,163,held_item,4,Flame Orb,0.7%,,,,,,,,
+Heracross,163,teammate,1,Kingambit,,,,,,,,,
+Heracross,163,teammate,2,Whimsicott,,,,,,,,,
+Heracross,163,teammate,3,Garchomp,,,,,,,,,
+Heracross,163,teammate,4,Staraptor,,,,,,,,,
+Heracross,163,teammate,5,Heatran,,,,,,,,,
+Heracross,163,teammate,6,Farigiraf,,,,,,,,,
+Heracross,163,teammate,7,Pelipper,,,,,,,,,
+Heracross,163,teammate,8,Gengar,,,,,,,,,
+Heracross,163,teammate,9,Regieleki,,,,,,,,,
+Heracross,163,teammate,10,Maushold-Four,,,,,,,,,
+Heracross,163,stat_alignment,1,Adamant,69.0%,Attack,Sp. Atk,,,,,,
+Heracross,163,stat_alignment,2,Jolly,21.4%,Speed,Sp. Atk,,,,,,
+Heracross,163,stat_alignment,3,Brave,9.7%,Attack,Speed,,,,,,
+Heracross,163,stat_points,1,,22.1%,,,2,32,0,0,0,32
+Heracross,163,stat_points,2,,21.4%,,,0,32,2,0,0,32
+Heracross,163,stat_points,3,,19.3%,,,32,15,5,0,5,9
+Heracross,163,stat_points,4,,11.0%,,,32,32,2,0,0,0
+Heracross,163,stat_points,5,,8.3%,,,19,15,1,0,10,21
+Heracross,163,stat_points,6,,8.3%,,,32,32,0,0,0,2
+Heracross,163,stat_points,7,,4.8%,,,26,32,0,0,0,8
+Heracross,163,stat_points,8,,2.1%,,,22,15,5,0,5,19
+Heracross,163,stat_points,9,,1.4%,,,26,17,5,0,5,13
+Heracross,163,stat_points,10,,1.4%,,,32,32,0,0,2,0
+Heracross,163,ability,1,Moxie,91.7%,,,,,,,,
+Heracross,163,ability,2,Guts,8.3%,,,,,,,,

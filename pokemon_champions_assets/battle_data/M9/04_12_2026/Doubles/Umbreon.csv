@@ -1,47 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Umbreon,164,move,1,Foul Play,96.5%,,,,,,,,
-Umbreon,164,move,2,Snarl,78.8%,,,,,,,,
-Umbreon,164,move,3,Moonlight,52.2%,,,,,,,,
-Umbreon,164,move,4,Yawn,52.2%,,,,,,,,
-Umbreon,164,move,5,Toxic,26.5%,,,,,,,,
-Umbreon,164,move,6,Protect,23.0%,,,,,,,,
-Umbreon,164,move,7,Detect,16.8%,,,,,,,,
-Umbreon,164,move,8,Wish,15.0%,,,,,,,,
-Umbreon,164,move,9,Taunt,8.0%,,,,,,,,
-Umbreon,164,move,10,Skill Swap,8.0%,,,,,,,,
-Umbreon,164,held_item,1,Leftovers,42.5%,,,,,,,,
-Umbreon,164,held_item,2,Mirror Herb,18.6%,,,,,,,,
-Umbreon,164,held_item,3,Sitrus Berry,13.3%,,,,,,,,
-Umbreon,164,held_item,4,Lum Berry,8.8%,,,,,,,,
-Umbreon,164,held_item,5,Psychic Seed,7.1%,,,,,,,,
-Umbreon,164,held_item,6,Chople Berry,2.7%,,,,,,,,
-Umbreon,164,held_item,7,Mental Herb,2.7%,,,,,,,,
-Umbreon,164,held_item,8,Rocky Helmet,2.7%,,,,,,,,
-Umbreon,164,held_item,9,Roseli Berry,0.9%,,,,,,,,
+Umbreon,164,move,1,Foul Play,95.1%,,,,,,,,
+Umbreon,164,move,2,Snarl,75.5%,,,,,,,,
+Umbreon,164,move,3,Yawn,51.0%,,,,,,,,
+Umbreon,164,move,4,Moonlight,48.3%,,,,,,,,
+Umbreon,164,move,5,Protect,29.4%,,,,,,,,
+Umbreon,164,move,6,Toxic,23.8%,,,,,,,,
+Umbreon,164,move,7,Wish,18.2%,,,,,,,,
+Umbreon,164,move,8,Detect,17.5%,,,,,,,,
+Umbreon,164,move,9,Taunt,7.7%,,,,,,,,
+Umbreon,164,move,10,Skill Swap,6.3%,,,,,,,,
+Umbreon,164,held_item,1,Leftovers,44.1%,,,,,,,,
+Umbreon,164,held_item,2,Mirror Herb,14.7%,,,,,,,,
+Umbreon,164,held_item,3,Sitrus Berry,14.0%,,,,,,,,
+Umbreon,164,held_item,4,Lum Berry,10.5%,,,,,,,,
+Umbreon,164,held_item,5,Psychic Seed,6.3%,,,,,,,,
+Umbreon,164,held_item,6,Chople Berry,2.1%,,,,,,,,
+Umbreon,164,held_item,7,Mental Herb,2.1%,,,,,,,,
+Umbreon,164,held_item,8,Rocky Helmet,2.1%,,,,,,,,
+Umbreon,164,held_item,9,Roseli Berry,2.1%,,,,,,,,
+Umbreon,164,held_item,10,Wide Lens,1.4%,,,,,,,,
 Umbreon,164,teammate,1,Farigiraf,,,,,,,,,
-Umbreon,164,teammate,2,Heatran,,,,,,,,,
-Umbreon,164,teammate,3,Rillaboom,,,,,,,,,
+Umbreon,164,teammate,2,Rillaboom,,,,,,,,,
+Umbreon,164,teammate,3,Heatran,,,,,,,,,
 Umbreon,164,teammate,4,Incineroar,,,,,,,,,
-Umbreon,164,teammate,5,Garchomp,,,,,,,,,
-Umbreon,164,teammate,6,Sneasler,,,,,,,,,
-Umbreon,164,teammate,7,Dragonite,,,,,,,,,
-Umbreon,164,teammate,8,Ninetales-Alola,,,,,,,,,
-Umbreon,164,teammate,9,Whimsicott,,,,,,,,,
-Umbreon,164,teammate,10,Primarina,,,,,,,,,
-Umbreon,164,stat_alignment,1,Bold,50.4%,Defense,Attack,,,,,,
+Umbreon,164,teammate,5,Primarina,,,,,,,,,
+Umbreon,164,teammate,6,Dragonite,,,,,,,,,
+Umbreon,164,teammate,7,Garchomp,,,,,,,,,
+Umbreon,164,teammate,8,Sneasler,,,,,,,,,
+Umbreon,164,teammate,9,Ninetales-Alola,,,,,,,,,
+Umbreon,164,teammate,10,Whimsicott,,,,,,,,,
+Umbreon,164,stat_alignment,1,Bold,49.7%,Defense,Attack,,,,,,
 Umbreon,164,stat_alignment,2,Calm,30.1%,Sp. Def,Attack,,,,,,
-Umbreon,164,stat_alignment,3,Relaxed,10.6%,Defense,Speed,,,,,,
-Umbreon,164,stat_alignment,4,Sassy,4.4%,Sp. Def,Speed,,,,,,
-Umbreon,164,stat_alignment,5,Impish,4.4%,Defense,Sp. Atk,,,,,,
-Umbreon,164,stat_points,1,,26.5%,,,32,0,32,0,2,0
-Umbreon,164,stat_points,2,,14.2%,,,32,0,20,0,14,0
-Umbreon,164,stat_points,3,,9.7%,,,32,0,2,0,32,0
-Umbreon,164,stat_points,4,,8.8%,,,31,0,21,0,14,0
-Umbreon,164,stat_points,5,,7.1%,,,22,0,20,0,24,0
-Umbreon,164,stat_points,6,,7.1%,,,32,0,15,0,19,0
-Umbreon,164,stat_points,7,,4.4%,,,32,0,18,4,12,0
-Umbreon,164,stat_points,8,,4.4%,,,32,0,24,0,10,0
-Umbreon,164,stat_points,9,,2.7%,,,23,0,19,0,24,0
-Umbreon,164,stat_points,10,,2.7%,,,32,0,9,1,24,0
-Umbreon,164,ability,1,Inner Focus,90.3%,,,,,,,,
-Umbreon,164,ability,2,Synchronize,9.7%,,,,,,,,
+Umbreon,164,stat_alignment,3,Relaxed,9.8%,Defense,Speed,,,,,,
+Umbreon,164,stat_alignment,4,Impish,5.6%,Defense,Sp. Atk,,,,,,
+Umbreon,164,stat_alignment,5,Sassy,3.5%,Sp. Def,Speed,,,,,,
+Umbreon,164,stat_alignment,6,Careful,1.4%,Sp. Def,Sp. Atk,,,,,,
+Umbreon,164,stat_points,1,,27.3%,,,32,0,32,0,2,0
+Umbreon,164,stat_points,2,,12.6%,,,32,0,2,0,32,0
+Umbreon,164,stat_points,3,,11.2%,,,32,0,15,0,19,0
+Umbreon,164,stat_points,4,,11.2%,,,32,0,20,0,14,0
+Umbreon,164,stat_points,5,,7.0%,,,31,0,21,0,14,0
+Umbreon,164,stat_points,6,,5.6%,,,22,0,20,0,24,0
+Umbreon,164,stat_points,7,,3.5%,,,32,0,18,4,12,0
+Umbreon,164,stat_points,8,,3.5%,,,32,0,24,0,10,0
+Umbreon,164,stat_points,9,,2.8%,,,32,0,32,0,0,0
+Umbreon,164,stat_points,10,,2.1%,,,23,0,19,0,24,0
+Umbreon,164,ability,1,Inner Focus,92.3%,,,,,,,,
+Umbreon,164,ability,2,Synchronize,7.7%,,,,,,,,

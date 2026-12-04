@@ -1,37 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Quaquaval,228,move,1,Aqua Step,98.1%,,,,,,,,
-Quaquaval,228,move,2,Close Combat,92.6%,,,,,,,,
-Quaquaval,228,move,3,Ice Spinner,35.2%,,,,,,,,
-Quaquaval,228,move,4,Triple Axel,27.8%,,,,,,,,
-Quaquaval,228,move,5,Knock Off,25.9%,,,,,,,,
-Quaquaval,228,move,6,Wave Crash,24.1%,,,,,,,,
-Quaquaval,228,move,7,Swords Dance,18.5%,,,,,,,,
-Quaquaval,228,move,8,Aqua Jet,14.8%,,,,,,,,
-Quaquaval,228,move,9,U-turn,13.0%,,,,,,,,
-Quaquaval,228,move,10,Baton Pass,11.1%,,,,,,,,
-Quaquaval,228,held_item,1,Focus Sash,35.2%,,,,,,,,
-Quaquaval,228,held_item,2,Life Orb,20.4%,,,,,,,,
-Quaquaval,228,held_item,3,Choice Band,18.5%,,,,,,,,
-Quaquaval,228,held_item,4,Lum Berry,16.7%,,,,,,,,
-Quaquaval,228,held_item,5,Persim Berry,7.4%,,,,,,,,
-Quaquaval,228,held_item,6,Damp Rock,1.9%,,,,,,,,
-Quaquaval,228,teammate,1,Garchomp,,,,,,,,,
-Quaquaval,228,teammate,2,Golisopod,,,,,,,,,
-Quaquaval,228,teammate,3,Meganium,,,,,,,,,
-Quaquaval,228,teammate,4,Heatran,,,,,,,,,
-Quaquaval,228,teammate,5,Rillaboom,,,,,,,,,
-Quaquaval,228,teammate,6,Archaludon,,,,,,,,,
-Quaquaval,228,teammate,7,Gliscor,,,,,,,,,
-Quaquaval,228,teammate,8,Latios,,,,,,,,,
-Quaquaval,228,teammate,9,Sneasler,,,,,,,,,
-Quaquaval,228,teammate,10,Primarina,,,,,,,,,
-Quaquaval,228,stat_alignment,1,Jolly,75.9%,Speed,Sp. Atk,,,,,,
-Quaquaval,228,stat_alignment,2,Adamant,24.1%,Attack,Sp. Atk,,,,,,
-Quaquaval,228,stat_points,1,,35.2%,,,2,32,0,0,0,32
-Quaquaval,228,stat_points,2,,25.9%,,,0,32,0,0,0,32
-Quaquaval,228,stat_points,3,,16.7%,,,1,32,0,0,1,32
-Quaquaval,228,stat_points,4,,11.1%,,,0,32,0,0,2,32
-Quaquaval,228,stat_points,5,,7.4%,,,15,0,18,0,1,32
-Quaquaval,228,stat_points,6,,3.7%,,,1,32,1,0,0,32
-Quaquaval,228,ability,1,Moxie,92.6%,,,,,,,,
-Quaquaval,228,ability,2,Torrent,7.4%,,,,,,,,
+Quaquaval,213,move,1,Aqua Step,99.1%,,,,,,,,
+Quaquaval,213,move,2,Close Combat,78.0%,,,,,,,,
+Quaquaval,213,move,3,Ice Spinner,41.3%,,,,,,,,
+Quaquaval,213,move,4,Triple Axel,37.6%,,,,,,,,
+Quaquaval,213,move,5,Aqua Jet,32.1%,,,,,,,,
+Quaquaval,213,move,6,Brave Bird,23.9%,,,,,,,,
+Quaquaval,213,move,7,Brick Break,19.3%,,,,,,,,
+Quaquaval,213,move,8,Knock Off,13.8%,,,,,,,,
+Quaquaval,213,move,9,Wave Crash,11.9%,,,,,,,,
+Quaquaval,213,move,10,Swords Dance,9.2%,,,,,,,,
+Quaquaval,213,held_item,1,Focus Sash,45.0%,,,,,,,,
+Quaquaval,213,held_item,2,Quick Claw,17.4%,,,,,,,,
+Quaquaval,213,held_item,3,Choice Band,13.8%,,,,,,,,
+Quaquaval,213,held_item,4,Life Orb,11.0%,,,,,,,,
+Quaquaval,213,held_item,5,Lum Berry,8.3%,,,,,,,,
+Quaquaval,213,held_item,6,Persim Berry,3.7%,,,,,,,,
+Quaquaval,213,held_item,7,Damp Rock,0.9%,,,,,,,,
+Quaquaval,213,teammate,1,Heatran,,,,,,,,,
+Quaquaval,213,teammate,2,Garchomp,,,,,,,,,
+Quaquaval,213,teammate,3,Dragapult,,,,,,,,,
+Quaquaval,213,teammate,4,Skeledirge,,,,,,,,,
+Quaquaval,213,teammate,5,Zoroark-Hisui,,,,,,,,,
+Quaquaval,213,teammate,6,Meganium,,,,,,,,,
+Quaquaval,213,teammate,7,Golisopod,,,,,,,,,
+Quaquaval,213,teammate,8,Sceptile,,,,,,,,,
+Quaquaval,213,teammate,9,Staraptor,,,,,,,,,
+Quaquaval,213,teammate,10,Meowscarada,,,,,,,,,
+Quaquaval,213,stat_alignment,1,Jolly,63.3%,Speed,Sp. Atk,,,,,,
+Quaquaval,213,stat_alignment,2,Adamant,36.7%,Attack,Sp. Atk,,,,,,
+Quaquaval,213,stat_points,1,,44.0%,,,2,32,0,0,0,32
+Quaquaval,213,stat_points,2,,17.4%,,,0,32,2,0,0,32
+Quaquaval,213,stat_points,3,,15.6%,,,0,32,0,0,0,32
+Quaquaval,213,stat_points,4,,8.3%,,,1,32,0,0,1,32
+Quaquaval,213,stat_points,5,,5.5%,,,0,32,0,0,2,32
+Quaquaval,213,stat_points,6,,4.6%,,,1,32,1,0,0,32
+Quaquaval,213,stat_points,7,,3.7%,,,15,0,18,0,1,32
+Quaquaval,213,stat_points,8,,0.9%,,,0,32,0,2,0,32
+Quaquaval,213,ability,1,Moxie,96.3%,,,,,,,,
+Quaquaval,213,ability,2,Torrent,3.7%,,,,,,,,

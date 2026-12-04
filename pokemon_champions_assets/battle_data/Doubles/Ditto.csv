@@ -1,41 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ditto,148,move,1,Transform,100.0%,,,,,,,,
-Ditto,148,held_item,1,Choice Scarf,41.0%,,,,,,,,
-Ditto,148,held_item,2,Sitrus Berry,20.5%,,,,,,,,
-Ditto,148,held_item,3,Quick Claw,11.1%,,,,,,,,
-Ditto,148,held_item,4,Leftovers,11.1%,,,,,,,,
-Ditto,148,held_item,5,Wide Lens,7.7%,,,,,,,,
-Ditto,148,held_item,6,Life Orb,6.8%,,,,,,,,
-Ditto,148,held_item,7,Bright Powder,0.9%,,,,,,,,
-Ditto,148,held_item,8,Focus Sash,0.9%,,,,,,,,
-Ditto,148,teammate,1,Rillaboom,,,,,,,,,
-Ditto,148,teammate,2,Whimsicott,,,,,,,,,
-Ditto,148,teammate,3,Dondozo,,,,,,,,,
-Ditto,148,teammate,4,Tatsugiri,,,,,,,,,
-Ditto,148,teammate,5,Regidrago,,,,,,,,,
-Ditto,148,teammate,6,Farigiraf,,,,,,,,,
-Ditto,148,teammate,7,Heatran,,,,,,,,,
-Ditto,148,teammate,8,Salamence,,,,,,,,,
-Ditto,148,teammate,9,Camerupt,,,,,,,,,
-Ditto,148,teammate,10,Sinistcha,,,,,,,,,
-Ditto,148,stat_alignment,1,Jolly,35.9%,Speed,Sp. Atk,,,,,,
-Ditto,148,stat_alignment,2,Serious,17.1%,,,,,,,,
-Ditto,148,stat_alignment,3,Calm,10.3%,Sp. Def,Attack,,,,,,
-Ditto,148,stat_alignment,4,Lonely,7.7%,Attack,Defense,,,,,,
-Ditto,148,stat_alignment,5,Timid,7.7%,Speed,Attack,,,,,,
-Ditto,148,stat_alignment,6,Naive,6.8%,Speed,Sp. Def,,,,,,
-Ditto,148,stat_alignment,7,Mild,6.0%,Sp. Atk,Defense,,,,,,
-Ditto,148,stat_alignment,8,Modest,3.4%,Sp. Atk,Attack,,,,,,
-Ditto,148,stat_alignment,9,Impish,3.4%,Defense,Sp. Atk,,,,,,
-Ditto,148,stat_alignment,10,Rash,0.9%,Sp. Atk,Sp. Def,,,,,,
-Ditto,148,stat_points,1,,38.5%,,,32,0,0,0,2,32
-Ditto,148,stat_points,2,,13.7%,,,32,1,0,1,0,32
-Ditto,148,stat_points,3,,12.0%,,,32,2,0,0,0,32
-Ditto,148,stat_points,4,,10.3%,,,32,0,0,0,0,0
-Ditto,148,stat_points,5,,10.3%,,,32,0,2,0,0,32
-Ditto,148,stat_points,6,,7.7%,,,32,0,32,0,2,0
-Ditto,148,stat_points,7,,3.4%,,,2,32,0,32,0,0
-Ditto,148,stat_points,8,,0.9%,,,32,0,0,0,0,32
-Ditto,148,stat_points,9,,0.9%,,,32,0,0,0,32,2
-Ditto,148,stat_points,10,,0.9%,,,32,0,0,32,0,0
-Ditto,148,ability,1,Imposter,100.0%,,,,,,,,
+Ditto,145,move,1,Transform,100.0%,,,,,,,,
+Ditto,145,held_item,1,Choice Scarf,42.8%,,,,,,,,
+Ditto,145,held_item,2,Sitrus Berry,24.5%,,,,,,,,
+Ditto,145,held_item,3,Leftovers,10.1%,,,,,,,,
+Ditto,145,held_item,4,Quick Claw,8.8%,,,,,,,,
+Ditto,145,held_item,5,Wide Lens,5.7%,,,,,,,,
+Ditto,145,held_item,6,Life Orb,5.7%,,,,,,,,
+Ditto,145,held_item,7,Focus Sash,1.3%,,,,,,,,
+Ditto,145,held_item,8,Mirror Herb,0.6%,,,,,,,,
+Ditto,145,held_item,9,Bright Powder,0.6%,,,,,,,,
+Ditto,145,teammate,1,Rillaboom,,,,,,,,,
+Ditto,145,teammate,2,Whimsicott,,,,,,,,,
+Ditto,145,teammate,3,Regidrago,,,,,,,,,
+Ditto,145,teammate,4,Dondozo,,,,,,,,,
+Ditto,145,teammate,5,Tatsugiri,,,,,,,,,
+Ditto,145,teammate,6,Heatran,,,,,,,,,
+Ditto,145,teammate,7,Salamence,,,,,,,,,
+Ditto,145,teammate,8,Regieleki,,,,,,,,,
+Ditto,145,teammate,9,Farigiraf,,,,,,,,,
+Ditto,145,teammate,10,Primarina,,,,,,,,,
+Ditto,145,stat_alignment,1,Jolly,26.4%,Speed,Sp. Atk,,,,,,
+Ditto,145,stat_alignment,2,Serious,19.5%,,,,,,,,
+Ditto,145,stat_alignment,3,Timid,10.7%,Speed,Attack,,,,,,
+Ditto,145,stat_alignment,4,Lax,9.4%,Defense,Sp. Def,,,,,,
+Ditto,145,stat_alignment,5,Calm,7.5%,Sp. Def,Attack,,,,,,
+Ditto,145,stat_alignment,6,Mild,6.3%,Sp. Atk,Defense,,,,,,
+Ditto,145,stat_alignment,7,Lonely,5.7%,Attack,Defense,,,,,,
+Ditto,145,stat_alignment,8,Naive,5.7%,Speed,Sp. Def,,,,,,
+Ditto,145,stat_alignment,9,Modest,2.5%,Sp. Atk,Attack,,,,,,
+Ditto,145,stat_alignment,10,Impish,2.5%,Defense,Sp. Atk,,,,,,
+Ditto,145,stat_points,1,,38.4%,,,32,0,0,0,2,32
+Ditto,145,stat_points,2,,10.7%,,,32,2,0,0,0,32
+Ditto,145,stat_points,3,,10.1%,,,32,1,0,1,0,32
+Ditto,145,stat_points,4,,9.4%,,,32,0,32,0,2,0
+Ditto,145,stat_points,5,,8.8%,,,32,0,2,0,0,32
+Ditto,145,stat_points,6,,7.5%,,,32,0,0,0,0,0
+Ditto,145,stat_points,7,,6.3%,,,32,7,0,7,0,20
+Ditto,145,stat_points,8,,2.5%,,,2,32,0,32,0,0
+Ditto,145,stat_points,9,,1.9%,,,32,32,0,0,2,0
+Ditto,145,stat_points,10,,1.3%,,,32,0,0,0,0,32
+Ditto,145,ability,1,Imposter,100.0%,,,,,,,,

@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cofagrigus,187,move,1,Trick Room,96.7%,,,,,,,,
-Cofagrigus,187,move,2,Haze,66.7%,,,,,,,,
-Cofagrigus,187,move,3,Will-O-Wisp,56.7%,,,,,,,,
-Cofagrigus,187,move,4,Night Shade,45.0%,,,,,,,,
-Cofagrigus,187,move,5,Body Press,25.0%,,,,,,,,
-Cofagrigus,187,move,6,Shadow Ball,23.3%,,,,,,,,
-Cofagrigus,187,move,7,Ally Switch,21.7%,,,,,,,,
-Cofagrigus,187,move,8,Scary Face,18.3%,,,,,,,,
-Cofagrigus,187,move,9,Hex,16.7%,,,,,,,,
-Cofagrigus,187,move,10,Fake Tears,8.3%,,,,,,,,
-Cofagrigus,187,held_item,1,Sitrus Berry,51.7%,,,,,,,,
-Cofagrigus,187,held_item,2,Mental Herb,21.7%,,,,,,,,
-Cofagrigus,187,held_item,3,Colbur Berry,18.3%,,,,,,,,
-Cofagrigus,187,held_item,4,Rocky Helmet,5.0%,,,,,,,,
-Cofagrigus,187,held_item,5,Lum Berry,3.3%,,,,,,,,
-Cofagrigus,187,teammate,1,Regidrago,,,,,,,,,
-Cofagrigus,187,teammate,2,Heatran,,,,,,,,,
-Cofagrigus,187,teammate,3,Zangoose,,,,,,,,,
-Cofagrigus,187,teammate,4,Tyranitar,,,,,,,,,
-Cofagrigus,187,teammate,5,Rillaboom,,,,,,,,,
-Cofagrigus,187,teammate,6,Grimmsnarl,,,,,,,,,
-Cofagrigus,187,teammate,7,Whimsicott,,,,,,,,,
-Cofagrigus,187,teammate,8,Grafaiai,,,,,,,,,
-Cofagrigus,187,teammate,9,Meganium,,,,,,,,,
-Cofagrigus,187,teammate,10,Stunfisk,,,,,,,,,
-Cofagrigus,187,stat_alignment,1,Relaxed,58.3%,Defense,Speed,,,,,,
-Cofagrigus,187,stat_alignment,2,Sassy,35.0%,Sp. Def,Speed,,,,,,
-Cofagrigus,187,stat_alignment,3,Quiet,3.3%,Sp. Atk,Speed,,,,,,
-Cofagrigus,187,stat_alignment,4,Bold,1.7%,Defense,Attack,,,,,,
-Cofagrigus,187,stat_alignment,5,Impish,1.7%,Defense,Sp. Atk,,,,,,
-Cofagrigus,187,stat_points,1,,33.3%,,,32,0,5,0,29,0
-Cofagrigus,187,stat_points,2,,30.0%,,,32,0,2,0,32,0
-Cofagrigus,187,stat_points,3,,18.3%,,,32,0,17,0,17,0
-Cofagrigus,187,stat_points,4,,6.7%,,,32,0,6,0,28,0
-Cofagrigus,187,stat_points,5,,3.3%,,,30,0,32,0,4,0
-Cofagrigus,187,stat_points,6,,3.3%,,,32,0,0,0,32,0
-Cofagrigus,187,stat_points,7,,1.7%,,,26,0,8,0,32,0
-Cofagrigus,187,stat_points,8,,1.7%,,,32,0,17,2,15,0
-Cofagrigus,187,stat_points,9,,1.7%,,,32,0,32,0,2,0
-Cofagrigus,187,ability,1,Mummy,100.0%,,,,,,,,
+Cofagrigus,183,move,1,Trick Room,77.4%,,,,,,,,
+Cofagrigus,183,move,2,Haze,67.9%,,,,,,,,
+Cofagrigus,183,move,3,Will-O-Wisp,48.8%,,,,,,,,
+Cofagrigus,183,move,4,Body Press,41.7%,,,,,,,,
+Cofagrigus,183,move,5,Night Shade,35.7%,,,,,,,,
+Cofagrigus,183,move,6,Psychic,23.8%,,,,,,,,
+Cofagrigus,183,move,7,Iron Defense,22.6%,,,,,,,,
+Cofagrigus,183,move,8,Ally Switch,20.2%,,,,,,,,
+Cofagrigus,183,move,9,Shadow Ball,16.7%,,,,,,,,
+Cofagrigus,183,move,10,Hex,16.7%,,,,,,,,
+Cofagrigus,183,held_item,1,Sitrus Berry,36.9%,,,,,,,,
+Cofagrigus,183,held_item,2,Rocky Helmet,23.8%,,,,,,,,
+Cofagrigus,183,held_item,3,Colbur Berry,17.9%,,,,,,,,
+Cofagrigus,183,held_item,4,Mental Herb,15.5%,,,,,,,,
+Cofagrigus,183,held_item,5,Leftovers,3.6%,,,,,,,,
+Cofagrigus,183,held_item,6,Lum Berry,2.4%,,,,,,,,
+Cofagrigus,183,teammate,1,Heatran,,,,,,,,,
+Cofagrigus,183,teammate,2,Tyranitar,,,,,,,,,
+Cofagrigus,183,teammate,3,Rillaboom,,,,,,,,,
+Cofagrigus,183,teammate,4,Regidrago,,,,,,,,,
+Cofagrigus,183,teammate,5,Zangoose,,,,,,,,,
+Cofagrigus,183,teammate,6,Incineroar,,,,,,,,,
+Cofagrigus,183,teammate,7,Salamence,,,,,,,,,
+Cofagrigus,183,teammate,8,Grimmsnarl,,,,,,,,,
+Cofagrigus,183,teammate,9,Whimsicott,,,,,,,,,
+Cofagrigus,183,teammate,10,Stunfisk,,,,,,,,,
+Cofagrigus,183,stat_alignment,1,Relaxed,70.2%,Defense,Speed,,,,,,
+Cofagrigus,183,stat_alignment,2,Sassy,25.0%,Sp. Def,Speed,,,,,,
+Cofagrigus,183,stat_alignment,3,Quiet,2.4%,Sp. Atk,Speed,,,,,,
+Cofagrigus,183,stat_alignment,4,Bold,1.2%,Defense,Attack,,,,,,
+Cofagrigus,183,stat_alignment,5,Impish,1.2%,Defense,Sp. Atk,,,,,,
+Cofagrigus,183,stat_points,1,,38.1%,,,32,0,17,0,17,0
+Cofagrigus,183,stat_points,2,,23.8%,,,32,0,5,0,29,0
+Cofagrigus,183,stat_points,3,,21.4%,,,32,0,2,0,32,0
+Cofagrigus,183,stat_points,4,,4.8%,,,32,0,6,0,28,0
+Cofagrigus,183,stat_points,5,,3.6%,,,32,0,22,0,12,0
+Cofagrigus,183,stat_points,6,,2.4%,,,30,0,32,0,4,0
+Cofagrigus,183,stat_points,7,,2.4%,,,32,0,0,0,32,0
+Cofagrigus,183,stat_points,8,,1.2%,,,26,0,8,0,32,0
+Cofagrigus,183,stat_points,9,,1.2%,,,32,0,17,2,15,0
+Cofagrigus,183,stat_points,10,,1.2%,,,32,0,32,0,2,0
+Cofagrigus,183,ability,1,Mummy,100.0%,,,,,,,,

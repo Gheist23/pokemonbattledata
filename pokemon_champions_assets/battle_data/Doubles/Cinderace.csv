@@ -1,43 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cinderace,124,move,1,Pyro Ball,75.6%,,,,,,,,
-Cinderace,124,move,2,High Jump Kick,65.2%,,,,,,,,
-Cinderace,124,move,3,Gunk Shot,57.7%,,,,,,,,
-Cinderace,124,move,4,U-turn,53.2%,,,,,,,,
-Cinderace,124,move,5,Sucker Punch,49.8%,,,,,,,,
-Cinderace,124,move,6,Taunt,21.4%,,,,,,,,
-Cinderace,124,move,7,Smack Down,19.4%,,,,,,,,
-Cinderace,124,move,8,Court Change,13.4%,,,,,,,,
-Cinderace,124,move,9,Protect,10.9%,,,,,,,,
-Cinderace,124,move,10,Coaching,10.4%,,,,,,,,
-Cinderace,124,held_item,1,Choice Scarf,34.3%,,,,,,,,
-Cinderace,124,held_item,2,Wide Lens,24.9%,,,,,,,,
-Cinderace,124,held_item,3,Focus Sash,23.9%,,,,,,,,
-Cinderace,124,held_item,4,Life Orb,6.0%,,,,,,,,
-Cinderace,124,held_item,5,Choice Band,5.0%,,,,,,,,
-Cinderace,124,held_item,6,Muscle Band,3.5%,,,,,,,,
-Cinderace,124,held_item,7,Assault Vest,1.5%,,,,,,,,
-Cinderace,124,held_item,8,Sitrus Berry,0.5%,,,,,,,,
-Cinderace,124,held_item,9,Charcoal,0.5%,,,,,,,,
+Cinderace,124,move,1,Pyro Ball,81.3%,,,,,,,,
+Cinderace,124,move,2,High Jump Kick,61.2%,,,,,,,,
+Cinderace,124,move,3,U-turn,54.9%,,,,,,,,
+Cinderace,124,move,4,Gunk Shot,54.5%,,,,,,,,
+Cinderace,124,move,5,Sucker Punch,48.9%,,,,,,,,
+Cinderace,124,move,6,Taunt,18.7%,,,,,,,,
+Cinderace,124,move,7,Smack Down,17.5%,,,,,,,,
+Cinderace,124,move,8,Low Kick,14.2%,,,,,,,,
+Cinderace,124,move,9,Coaching,13.4%,,,,,,,,
+Cinderace,124,move,10,Court Change,12.7%,,,,,,,,
+Cinderace,124,held_item,1,Choice Scarf,34.7%,,,,,,,,
+Cinderace,124,held_item,2,Wide Lens,21.3%,,,,,,,,
+Cinderace,124,held_item,3,Focus Sash,19.8%,,,,,,,,
+Cinderace,124,held_item,4,Life Orb,8.2%,,,,,,,,
+Cinderace,124,held_item,5,Choice Band,7.8%,,,,,,,,
+Cinderace,124,held_item,6,Expert Belt,3.7%,,,,,,,,
+Cinderace,124,held_item,7,Muscle Band,2.6%,,,,,,,,
+Cinderace,124,held_item,8,Assault Vest,1.1%,,,,,,,,
+Cinderace,124,held_item,9,Sitrus Berry,0.4%,,,,,,,,
+Cinderace,124,held_item,10,Charcoal,0.4%,,,,,,,,
 Cinderace,124,teammate,1,Primarina,,,,,,,,,
 Cinderace,124,teammate,2,Salamence,,,,,,,,,
 Cinderace,124,teammate,3,Tsareena,,,,,,,,,
 Cinderace,124,teammate,4,Sylveon,,,,,,,,,
-Cinderace,124,teammate,5,Raichu,,,,,,,,,
-Cinderace,124,teammate,6,Whimsicott,,,,,,,,,
-Cinderace,124,teammate,7,Scizor,,,,,,,,,
-Cinderace,124,teammate,8,Indeedee,,,,,,,,,
-Cinderace,124,teammate,9,Staraptor,,,,,,,,,
-Cinderace,124,teammate,10,Latios,,,,,,,,,
-Cinderace,124,stat_alignment,1,Jolly,71.1%,Speed,Sp. Atk,,,,,,
-Cinderace,124,stat_alignment,2,Adamant,22.9%,Attack,Sp. Atk,,,,,,
-Cinderace,124,stat_alignment,3,Lonely,6.0%,Attack,Defense,,,,,,
-Cinderace,124,stat_points,1,,72.1%,,,2,32,0,0,0,32
-Cinderace,124,stat_points,2,,12.9%,,,32,0,1,0,1,32
-Cinderace,124,stat_points,3,,7.5%,,,1,32,1,0,0,32
-Cinderace,124,stat_points,4,,3.5%,,,0,32,2,0,0,32
-Cinderace,124,stat_points,5,,2.0%,,,6,32,0,0,0,28
-Cinderace,124,stat_points,6,,1.0%,,,0,32,1,0,1,32
-Cinderace,124,stat_points,7,,0.5%,,,19,32,0,0,0,15
-Cinderace,124,stat_points,8,,0.5%,,,32,4,0,0,0,30
-Cinderace,124,ability,1,Libero,99.5%,,,,,,,,
-Cinderace,124,ability,2,Blaze,0.5%,,,,,,,,
+Cinderace,124,teammate,5,Regieleki,,,,,,,,,
+Cinderace,124,teammate,6,Raichu,,,,,,,,,
+Cinderace,124,teammate,7,Staraptor,,,,,,,,,
+Cinderace,124,teammate,8,Whimsicott,,,,,,,,,
+Cinderace,124,teammate,9,Golisopod,,,,,,,,,
+Cinderace,124,teammate,10,Scizor,,,,,,,,,
+Cinderace,124,stat_alignment,1,Jolly,70.5%,Speed,Sp. Atk,,,,,,
+Cinderace,124,stat_alignment,2,Adamant,24.3%,Attack,Sp. Atk,,,,,,
+Cinderace,124,stat_alignment,3,Lonely,5.2%,Attack,Defense,,,,,,
+Cinderace,124,stat_points,1,,67.5%,,,2,32,0,0,0,32
+Cinderace,124,stat_points,2,,12.3%,,,32,0,1,0,1,32
+Cinderace,124,stat_points,3,,10.8%,,,1,32,1,0,0,32
+Cinderace,124,stat_points,4,,2.6%,,,0,32,2,0,0,32
+Cinderace,124,stat_points,5,,1.9%,,,32,32,0,0,2,0
+Cinderace,124,stat_points,6,,1.5%,,,6,32,0,0,0,28
+Cinderace,124,stat_points,7,,1.1%,,,0,32,0,0,2,32
+Cinderace,124,stat_points,8,,0.7%,,,0,32,1,0,1,32
+Cinderace,124,stat_points,9,,0.4%,,,0,32,0,0,0,32
+Cinderace,124,stat_points,10,,0.4%,,,19,32,0,0,0,15
+Cinderace,124,ability,1,Libero,99.6%,,,,,,,,
+Cinderace,124,ability,2,Blaze,0.4%,,,,,,,,

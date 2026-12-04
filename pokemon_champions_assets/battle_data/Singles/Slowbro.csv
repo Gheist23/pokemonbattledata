@@ -1,44 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slowbro,135,move,1,Scald,88.6%,,,,,,,,
-Slowbro,135,move,2,Ice Beam,64.4%,,,,,,,,
-Slowbro,135,move,3,Slack Off,53.2%,,,,,,,,
-Slowbro,135,move,4,Iron Defense,39.3%,,,,,,,,
-Slowbro,135,move,5,Flamethrower,25.5%,,,,,,,,
-Slowbro,135,move,6,Yawn,19.6%,,,,,,,,
-Slowbro,135,move,7,Psychic,19.1%,,,,,,,,
-Slowbro,135,move,8,Calm Mind,16.7%,,,,,,,,
-Slowbro,135,move,9,Trick Room,16.0%,,,,,,,,
-Slowbro,135,move,10,Body Press,15.4%,,,,,,,,
-Slowbro,135,held_item,1,Slowbronite,41.3%,,,,,,,,
-Slowbro,135,held_item,2,Leftovers,17.8%,,,,,,,,
-Slowbro,135,held_item,3,Choice Specs,15.6%,,,,,,,,
-Slowbro,135,held_item,4,Assault Vest,13.2%,,,,,,,,
-Slowbro,135,held_item,5,Rocky Helmet,11.6%,,,,,,,,
-Slowbro,135,held_item,6,Sitrus Berry,0.4%,,,,,,,,
-Slowbro,135,teammate,1,Garchomp,,,,,,,,,
-Slowbro,135,teammate,2,Heatran,,,,,,,,,
-Slowbro,135,teammate,3,Tyranitar,,,,,,,,,
-Slowbro,135,teammate,4,Golisopod,,,,,,,,,
-Slowbro,135,teammate,5,Rillaboom,,,,,,,,,
-Slowbro,135,teammate,6,Umbreon,,,,,,,,,
-Slowbro,135,teammate,7,Gliscor,,,,,,,,,
-Slowbro,135,teammate,8,Mawile,,,,,,,,,
-Slowbro,135,teammate,9,Porygon-Z,,,,,,,,,
-Slowbro,135,teammate,10,Dragonite,,,,,,,,,
-Slowbro,135,stat_alignment,1,Bold,43.5%,Defense,Attack,,,,,,
-Slowbro,135,stat_alignment,2,Modest,28.8%,Sp. Atk,Attack,,,,,,
-Slowbro,135,stat_alignment,3,Relaxed,16.9%,Defense,Speed,,,,,,
-Slowbro,135,stat_alignment,4,Calm,8.8%,Sp. Def,Attack,,,,,,
-Slowbro,135,stat_alignment,5,Sassy,2.0%,Sp. Def,Speed,,,,,,
-Slowbro,135,stat_points,1,,15.4%,,,6,0,32,0,28,0
-Slowbro,135,stat_points,2,,12.5%,,,32,0,24,0,10,0
-Slowbro,135,stat_points,3,,11.6%,,,32,0,32,0,2,0
-Slowbro,135,stat_points,4,,7.7%,,,32,0,2,0,32,0
-Slowbro,135,stat_points,5,,5.9%,,,32,0,32,2,0,0
-Slowbro,135,stat_points,6,,4.6%,,,32,0,0,32,2,0
-Slowbro,135,stat_points,7,,4.0%,,,31,0,32,3,0,0
-Slowbro,135,stat_points,8,,3.7%,,,31,0,5,30,0,0
-Slowbro,135,stat_points,9,,3.7%,,,31,0,16,19,0,0
-Slowbro,135,stat_points,10,,3.5%,,,13,0,0,32,21,0
-Slowbro,135,ability,1,Regenerator,92.1%,,,,,,,,
-Slowbro,135,ability,2,Oblivious,7.9%,,,,,,,,
+Slowbro,132,move,1,Scald,85.7%,,,,,,,,
+Slowbro,132,move,2,Ice Beam,60.1%,,,,,,,,
+Slowbro,132,move,3,Slack Off,54.7%,,,,,,,,
+Slowbro,132,move,4,Iron Defense,40.6%,,,,,,,,
+Slowbro,132,move,5,Flamethrower,25.6%,,,,,,,,
+Slowbro,132,move,6,Yawn,18.8%,,,,,,,,
+Slowbro,132,move,7,Body Press,16.5%,,,,,,,,
+Slowbro,132,move,8,Calm Mind,16.1%,,,,,,,,
+Slowbro,132,move,9,Psychic,14.8%,,,,,,,,
+Slowbro,132,move,10,Trick Room,14.6%,,,,,,,,
+Slowbro,132,held_item,1,Slowbronite,42.6%,,,,,,,,
+Slowbro,132,held_item,2,Leftovers,17.3%,,,,,,,,
+Slowbro,132,held_item,3,Assault Vest,15.3%,,,,,,,,
+Slowbro,132,held_item,4,Choice Specs,12.7%,,,,,,,,
+Slowbro,132,held_item,5,Rocky Helmet,10.9%,,,,,,,,
+Slowbro,132,held_item,6,Life Orb,0.8%,,,,,,,,
+Slowbro,132,held_item,7,Sitrus Berry,0.3%,,,,,,,,
+Slowbro,132,teammate,1,Heatran,,,,,,,,,
+Slowbro,132,teammate,2,Garchomp,,,,,,,,,
+Slowbro,132,teammate,3,Tyranitar,,,,,,,,,
+Slowbro,132,teammate,4,Golisopod,,,,,,,,,
+Slowbro,132,teammate,5,Gliscor,,,,,,,,,
+Slowbro,132,teammate,6,Umbreon,,,,,,,,,
+Slowbro,132,teammate,7,Rillaboom,,,,,,,,,
+Slowbro,132,teammate,8,Mawile,,,,,,,,,
+Slowbro,132,teammate,9,Porygon-Z,,,,,,,,,
+Slowbro,132,teammate,10,Dragonite,,,,,,,,,
+Slowbro,132,stat_alignment,1,Bold,43.8%,Defense,Attack,,,,,,
+Slowbro,132,stat_alignment,2,Modest,25.5%,Sp. Atk,Attack,,,,,,
+Slowbro,132,stat_alignment,3,Relaxed,15.3%,Defense,Speed,,,,,,
+Slowbro,132,stat_alignment,4,Calm,8.1%,Sp. Def,Attack,,,,,,
+Slowbro,132,stat_alignment,5,Sassy,7.3%,Sp. Def,Speed,,,,,,
+Slowbro,132,stat_points,1,,14.1%,,,6,0,32,0,28,0
+Slowbro,132,stat_points,2,,13.6%,,,32,0,32,0,2,0
+Slowbro,132,stat_points,3,,10.4%,,,32,0,24,0,10,0
+Slowbro,132,stat_points,4,,8.7%,,,32,0,2,0,32,0
+Slowbro,132,stat_points,5,,5.3%,,,32,0,32,2,0,0
+Slowbro,132,stat_points,6,,4.8%,,,31,0,3,32,0,0
+Slowbro,132,stat_points,7,,3.7%,,,21,0,25,0,20,0
+Slowbro,132,stat_points,8,,3.6%,,,32,0,0,32,2,0
+Slowbro,132,stat_points,9,,3.4%,,,31,0,32,3,0,0
+Slowbro,132,stat_points,10,,3.2%,,,32,0,14,0,20,0
+Slowbro,132,ability,1,Regenerator,90.2%,,,,,,,,
+Slowbro,132,ability,2,Oblivious,9.8%,,,,,,,,

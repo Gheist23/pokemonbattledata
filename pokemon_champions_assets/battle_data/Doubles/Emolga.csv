@@ -1,35 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Emolga,210,move,1,Tailwind,100.0%,,,,,,,,
-Emolga,210,move,2,Thunderbolt,73.0%,,,,,,,,
-Emolga,210,move,3,Protect,67.6%,,,,,,,,
-Emolga,210,move,4,Rain Dance,48.6%,,,,,,,,
-Emolga,210,move,5,Encore,27.0%,,,,,,,,
-Emolga,210,move,6,Nuzzle,24.3%,,,,,,,,
-Emolga,210,move,7,Taunt,18.9%,,,,,,,,
-Emolga,210,move,8,Helping Hand,13.5%,,,,,,,,
-Emolga,210,move,9,Air Slash,10.8%,,,,,,,,
-Emolga,210,move,10,Fling,5.4%,,,,,,,,
-Emolga,210,held_item,1,Focus Sash,86.5%,,,,,,,,
-Emolga,210,held_item,2,Sitrus Berry,8.1%,,,,,,,,
-Emolga,210,held_item,3,King's Rock,5.4%,,,,,,,,
-Emolga,210,teammate,1,Dondozo,,,,,,,,,
-Emolga,210,teammate,2,Golisopod,,,,,,,,,
-Emolga,210,teammate,3,Kingambit,,,,,,,,,
-Emolga,210,teammate,4,Tatsugiri-Stretchy,,,,,,,,,
-Emolga,210,teammate,5,Rillaboom,,,,,,,,,
-Emolga,210,teammate,6,Sneasler,,,,,,,,,
-Emolga,210,teammate,7,Tatsugiri-Droopy,,,,,,,,,
-Emolga,210,teammate,8,Pelipper,,,,,,,,,
-Emolga,210,teammate,9,Tatsugiri,,,,,,,,,
-Emolga,210,teammate,10,Farigiraf,,,,,,,,,
-Emolga,210,stat_alignment,1,Timid,89.2%,Speed,Attack,,,,,,
-Emolga,210,stat_alignment,2,Jolly,10.8%,Speed,Sp. Atk,,,,,,
-Emolga,210,stat_points,1,,48.6%,,,1,0,1,32,0,32
-Emolga,210,stat_points,2,,10.8%,,,2,0,0,32,0,32
-Emolga,210,stat_points,3,,10.8%,,,30,0,0,4,0,32
-Emolga,210,stat_points,4,,8.1%,,,32,0,0,2,0,32
-Emolga,210,stat_points,5,,8.1%,,,32,0,1,0,1,32
-Emolga,210,stat_points,6,,5.4%,,,0,0,0,32,0,32
-Emolga,210,stat_points,7,,5.4%,,,26,0,2,0,6,32
-Emolga,210,stat_points,8,,2.7%,,,31,0,1,0,2,32
-Emolga,210,ability,1,Motor Drive,100.0%,,,,,,,,
+Emolga,193,move,1,Tailwind,100.0%,,,,,,,,
+Emolga,193,move,2,Protect,65.2%,,,,,,,,
+Emolga,193,move,3,Thunderbolt,63.6%,,,,,,,,
+Emolga,193,move,4,Encore,40.9%,,,,,,,,
+Emolga,193,move,5,Rain Dance,40.9%,,,,,,,,
+Emolga,193,move,6,Nuzzle,30.3%,,,,,,,,
+Emolga,193,move,7,Air Slash,22.7%,,,,,,,,
+Emolga,193,move,8,Taunt,10.6%,,,,,,,,
+Emolga,193,move,9,Helping Hand,7.6%,,,,,,,,
+Emolga,193,move,10,Discharge,6.1%,,,,,,,,
+Emolga,193,held_item,1,Focus Sash,92.4%,,,,,,,,
+Emolga,193,held_item,2,Sitrus Berry,4.5%,,,,,,,,
+Emolga,193,held_item,3,King's Rock,3.0%,,,,,,,,
+Emolga,193,teammate,1,Dondozo,,,,,,,,,
+Emolga,193,teammate,2,Tatsugiri-Stretchy,,,,,,,,,
+Emolga,193,teammate,3,Kingambit,,,,,,,,,
+Emolga,193,teammate,4,Sneasler,,,,,,,,,
+Emolga,193,teammate,5,Golisopod,,,,,,,,,
+Emolga,193,teammate,6,Rillaboom,,,,,,,,,
+Emolga,193,teammate,7,Heatran,,,,,,,,,
+Emolga,193,teammate,8,Regidrago,,,,,,,,,
+Emolga,193,teammate,9,Clefable,,,,,,,,,
+Emolga,193,teammate,10,Gholdengo,,,,,,,,,
+Emolga,193,stat_alignment,1,Timid,93.9%,Speed,Attack,,,,,,
+Emolga,193,stat_alignment,2,Jolly,6.1%,Speed,Sp. Atk,,,,,,
+Emolga,193,stat_points,1,,50.0%,,,1,0,1,32,0,32
+Emolga,193,stat_points,2,,16.7%,,,29,0,0,5,0,32
+Emolga,193,stat_points,3,,10.6%,,,2,0,0,32,0,32
+Emolga,193,stat_points,4,,6.1%,,,30,0,0,4,0,32
+Emolga,193,stat_points,5,,4.5%,,,32,0,0,2,0,32
+Emolga,193,stat_points,6,,4.5%,,,32,0,1,0,1,32
+Emolga,193,stat_points,7,,3.0%,,,0,0,0,32,0,32
+Emolga,193,stat_points,8,,3.0%,,,26,0,2,0,6,32
+Emolga,193,stat_points,9,,1.5%,,,31,0,1,0,2,32
+Emolga,193,ability,1,Motor Drive,100.0%,,,,,,,,

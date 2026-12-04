@@ -1,34 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Steelix,184,move,1,Heavy Slam,91.9%,,,,,,,,
-Steelix,184,move,2,Protect,87.1%,,,,,,,,
-Steelix,184,move,3,Wide Guard,71.0%,,,,,,,,
-Steelix,184,move,4,High Horsepower,66.1%,,,,,,,,
-Steelix,184,move,5,Earthquake,33.9%,,,,,,,,
-Steelix,184,move,6,Body Press,27.4%,,,,,,,,
-Steelix,184,move,7,Stomping Tantrum,14.5%,,,,,,,,
-Steelix,184,move,8,Steel Roller,8.1%,,,,,,,,
-Steelix,184,held_item,1,Steelixite,87.1%,,,,,,,,
-Steelix,184,held_item,2,Weakness Policy,12.9%,,,,,,,,
-Steelix,184,teammate,1,Sinistcha,,,,,,,,,
-Steelix,184,teammate,2,Tyranitar,,,,,,,,,
-Steelix,184,teammate,3,Incineroar,,,,,,,,,
-Steelix,184,teammate,4,Primarina,,,,,,,,,
-Steelix,184,teammate,5,Regidrago,,,,,,,,,
-Steelix,184,teammate,6,Rillaboom,,,,,,,,,
-Steelix,184,teammate,7,Milotic,,,,,,,,,
-Steelix,184,teammate,8,Indeedee-F,,,,,,,,,
-Steelix,184,teammate,9,Excadrill,,,,,,,,,
-Steelix,184,teammate,10,Whimsicott,,,,,,,,,
-Steelix,184,stat_alignment,1,Brave,50.0%,Attack,Speed,,,,,,
-Steelix,184,stat_alignment,2,Sassy,19.4%,Sp. Def,Speed,,,,,,
-Steelix,184,stat_alignment,3,Relaxed,16.1%,Defense,Speed,,,,,,
-Steelix,184,stat_alignment,4,Adamant,14.5%,Attack,Sp. Atk,,,,,,
-Steelix,184,stat_points,1,,19.4%,,,2,32,32,0,0,0
-Steelix,184,stat_points,2,,19.4%,,,20,32,0,0,14,0
-Steelix,184,stat_points,3,,19.4%,,,32,32,0,0,2,0
-Steelix,184,stat_points,4,,14.5%,,,32,6,5,0,23,0
-Steelix,184,stat_points,5,,12.9%,,,32,32,0,0,0,2
-Steelix,184,stat_points,6,,8.1%,,,0,32,32,0,2,0
-Steelix,184,stat_points,7,,6.5%,,,32,25,9,0,0,0
-Steelix,184,ability,1,Sturdy,72.6%,,,,,,,,
-Steelix,184,ability,2,Sheer Force,27.4%,,,,,,,,
+Steelix,180,move,1,Heavy Slam,94.4%,,,,,,,,
+Steelix,180,move,2,Protect,75.6%,,,,,,,,
+Steelix,180,move,3,High Horsepower,64.4%,,,,,,,,
+Steelix,180,move,4,Wide Guard,58.9%,,,,,,,,
+Steelix,180,move,5,Earthquake,44.4%,,,,,,,,
+Steelix,180,move,6,Body Press,34.4%,,,,,,,,
+Steelix,180,move,7,Stomping Tantrum,10.0%,,,,,,,,
+Steelix,180,move,8,Rock Slide,8.9%,,,,,,,,
+Steelix,180,move,9,Steel Roller,5.6%,,,,,,,,
+Steelix,180,move,10,Iron Defense,3.3%,,,,,,,,
+Steelix,180,held_item,1,Steelixite,87.8%,,,,,,,,
+Steelix,180,held_item,2,Weakness Policy,8.9%,,,,,,,,
+Steelix,180,held_item,3,Sitrus Berry,3.3%,,,,,,,,
+Steelix,180,teammate,1,Tyranitar,,,,,,,,,
+Steelix,180,teammate,2,Sinistcha,,,,,,,,,
+Steelix,180,teammate,3,Incineroar,,,,,,,,,
+Steelix,180,teammate,4,Indeedee-F,,,,,,,,,
+Steelix,180,teammate,5,Primarina,,,,,,,,,
+Steelix,180,teammate,6,Rillaboom,,,,,,,,,
+Steelix,180,teammate,7,Regieleki,,,,,,,,,
+Steelix,180,teammate,8,Regidrago,,,,,,,,,
+Steelix,180,teammate,9,Sneasler,,,,,,,,,
+Steelix,180,teammate,10,Dragonite,,,,,,,,,
+Steelix,180,stat_alignment,1,Brave,61.1%,Attack,Speed,,,,,,
+Steelix,180,stat_alignment,2,Sassy,13.3%,Sp. Def,Speed,,,,,,
+Steelix,180,stat_alignment,3,Relaxed,11.1%,Defense,Speed,,,,,,
+Steelix,180,stat_alignment,4,Adamant,10.0%,Attack,Sp. Atk,,,,,,
+Steelix,180,stat_alignment,5,Impish,3.3%,Defense,Sp. Atk,,,,,,
+Steelix,180,stat_alignment,6,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
+Steelix,180,stat_points,1,,18.9%,,,32,32,0,0,2,0
+Steelix,180,stat_points,2,,13.3%,,,2,32,32,0,0,0
+Steelix,180,stat_points,3,,13.3%,,,20,32,0,0,14,0
+Steelix,180,stat_points,4,,12.2%,,,2,32,0,0,32,0
+Steelix,180,stat_points,5,,10.0%,,,32,6,5,0,23,0
+Steelix,180,stat_points,6,,8.9%,,,25,32,4,0,5,0
+Steelix,180,stat_points,7,,8.9%,,,32,32,0,0,0,2
+Steelix,180,stat_points,8,,5.6%,,,0,32,32,0,2,0
+Steelix,180,stat_points,9,,4.4%,,,32,25,9,0,0,0
+Steelix,180,stat_points,10,,3.3%,,,14,0,32,0,20,0
+Steelix,180,ability,1,Sturdy,68.9%,,,,,,,,
+Steelix,180,ability,2,Sheer Force,18.9%,,,,,,,,
+Steelix,180,ability,3,Rock Head,12.2%,,,,,,,,

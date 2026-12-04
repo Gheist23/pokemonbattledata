@@ -1,39 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kecleon,222,move,1,Fake Out,73.3%,,,,,,,,
-Kecleon,222,move,2,Trick Room,63.3%,,,,,,,,
-Kecleon,222,move,3,Sucker Punch,50.0%,,,,,,,,
-Kecleon,222,move,4,Shadow Sneak,50.0%,,,,,,,,
-Kecleon,222,move,5,Rock Tomb,30.0%,,,,,,,,
-Kecleon,222,move,6,Knock Off,20.0%,,,,,,,,
-Kecleon,222,move,7,Feint,20.0%,,,,,,,,
-Kecleon,222,move,8,Drain Punch,16.7%,,,,,,,,
-Kecleon,222,move,9,Foul Play,16.7%,,,,,,,,
-Kecleon,222,move,10,First Impression,16.7%,,,,,,,,
-Kecleon,222,held_item,1,Focus Sash,33.3%,,,,,,,,
-Kecleon,222,held_item,2,Chople Berry,30.0%,,,,,,,,
-Kecleon,222,held_item,3,Assault Vest,30.0%,,,,,,,,
-Kecleon,222,held_item,4,Quick Claw,3.3%,,,,,,,,
-Kecleon,222,held_item,5,Life Orb,3.3%,,,,,,,,
-Kecleon,222,teammate,1,Farigiraf,,,,,,,,,
-Kecleon,222,teammate,2,Camerupt,,,,,,,,,
-Kecleon,222,teammate,3,Zangoose,,,,,,,,,
-Kecleon,222,teammate,4,Bellibolt,,,,,,,,,
-Kecleon,222,teammate,5,Rillaboom,,,,,,,,,
-Kecleon,222,teammate,6,Grafaiai,,,,,,,,,
-Kecleon,222,teammate,7,Regidrago,,,,,,,,,
-Kecleon,222,teammate,8,Registeel,,,,,,,,,
-Kecleon,222,teammate,9,Kingambit,,,,,,,,,
-Kecleon,222,teammate,10,Charizard,,,,,,,,,
-Kecleon,222,stat_alignment,1,Sassy,33.3%,Sp. Def,Speed,,,,,,
-Kecleon,222,stat_alignment,2,Relaxed,30.0%,Defense,Speed,,,,,,
-Kecleon,222,stat_alignment,3,Brave,16.7%,Attack,Speed,,,,,,
-Kecleon,222,stat_alignment,4,Careful,16.7%,Sp. Def,Sp. Atk,,,,,,
-Kecleon,222,stat_alignment,5,Adamant,3.3%,Attack,Sp. Atk,,,,,,
-Kecleon,222,stat_points,1,,33.3%,,,2,32,0,0,32,0
-Kecleon,222,stat_points,2,,20.0%,,,32,0,30,0,4,0
-Kecleon,222,stat_points,3,,16.7%,,,32,4,0,0,30,0
-Kecleon,222,stat_points,4,,13.3%,,,31,12,0,23,0,0
-Kecleon,222,stat_points,5,,10.0%,,,32,14,20,0,0,0
-Kecleon,222,stat_points,6,,6.7%,,,32,32,2,0,0,0
-Kecleon,222,ability,1,Protean,96.7%,,,,,,,,
-Kecleon,222,ability,2,Color Change,3.3%,,,,,,,,
+Kecleon,192,move,1,Fake Out,79.5%,,,,,,,,
+Kecleon,192,move,2,Sucker Punch,57.5%,,,,,,,,
+Kecleon,192,move,3,Trick Room,49.3%,,,,,,,,
+Kecleon,192,move,4,Shadow Sneak,43.8%,,,,,,,,
+Kecleon,192,move,5,First Impression,35.6%,,,,,,,,
+Kecleon,192,move,6,Knock Off,21.9%,,,,,,,,
+Kecleon,192,move,7,Rock Tomb,15.1%,,,,,,,,
+Kecleon,192,move,8,Feint,15.1%,,,,,,,,
+Kecleon,192,move,9,Mega Kick,13.7%,,,,,,,,
+Kecleon,192,move,10,Foul Play,12.3%,,,,,,,,
+Kecleon,192,held_item,1,Assault Vest,31.5%,,,,,,,,
+Kecleon,192,held_item,2,Focus Sash,24.7%,,,,,,,,
+Kecleon,192,held_item,3,Choice Band,16.4%,,,,,,,,
+Kecleon,192,held_item,4,Chople Berry,13.7%,,,,,,,,
+Kecleon,192,held_item,5,Sitrus Berry,8.2%,,,,,,,,
+Kecleon,192,held_item,6,Quick Claw,4.1%,,,,,,,,
+Kecleon,192,held_item,7,Life Orb,1.4%,,,,,,,,
+Kecleon,192,teammate,1,Zangoose,,,,,,,,,
+Kecleon,192,teammate,2,Camerupt,,,,,,,,,
+Kecleon,192,teammate,3,Farigiraf,,,,,,,,,
+Kecleon,192,teammate,4,Bellibolt,,,,,,,,,
+Kecleon,192,teammate,5,Rillaboom,,,,,,,,,
+Kecleon,192,teammate,6,Greninja,,,,,,,,,
+Kecleon,192,teammate,7,Cinderace,,,,,,,,,
+Kecleon,192,teammate,8,Regidrago,,,,,,,,,
+Kecleon,192,teammate,9,Meowscarada,,,,,,,,,
+Kecleon,192,teammate,10,Maushold-Four,,,,,,,,,
+Kecleon,192,stat_alignment,1,Brave,32.9%,Attack,Speed,,,,,,
+Kecleon,192,stat_alignment,2,Sassy,24.7%,Sp. Def,Speed,,,,,,
+Kecleon,192,stat_alignment,3,Relaxed,13.7%,Defense,Speed,,,,,,
+Kecleon,192,stat_alignment,4,Impish,13.7%,Defense,Sp. Atk,,,,,,
+Kecleon,192,stat_alignment,5,Adamant,8.2%,Attack,Sp. Atk,,,,,,
+Kecleon,192,stat_alignment,6,Careful,6.8%,Sp. Def,Sp. Atk,,,,,,
+Kecleon,192,stat_points,1,,27.4%,,,32,32,2,0,0,0
+Kecleon,192,stat_points,2,,26.0%,,,2,32,0,0,32,0
+Kecleon,192,stat_points,3,,9.6%,,,32,0,30,0,4,0
+Kecleon,192,stat_points,4,,8.2%,,,32,0,20,0,14,0
+Kecleon,192,stat_points,5,,6.8%,,,31,12,0,23,0,0
+Kecleon,192,stat_points,6,,6.8%,,,32,4,0,0,30,0
+Kecleon,192,stat_points,7,,5.5%,,,32,0,32,0,2,0
+Kecleon,192,stat_points,8,,4.1%,,,18,32,2,0,14,0
+Kecleon,192,stat_points,9,,4.1%,,,32,14,20,0,0,0
+Kecleon,192,stat_points,10,,1.4%,,,32,32,0,0,2,0
+Kecleon,192,ability,1,Protean,93.2%,,,,,,,,
+Kecleon,192,ability,2,Color Change,6.8%,,,,,,,,

@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cobalion,76,move,1,Protect,85.3%,,,,,,,,
-Cobalion,76,move,2,Body Press,81.0%,,,,,,,,
-Cobalion,76,move,3,Iron Defense,60.8%,,,,,,,,
-Cobalion,76,move,4,Iron Head,59.3%,,,,,,,,
-Cobalion,76,move,5,Heavy Slam,19.4%,,,,,,,,
-Cobalion,76,move,6,Sacred Sword,19.3%,,,,,,,,
-Cobalion,76,move,7,Stone Edge,12.8%,,,,,,,,
-Cobalion,76,move,8,Quick Guard,10.3%,,,,,,,,
-Cobalion,76,move,9,Taunt,7.3%,,,,,,,,
-Cobalion,76,move,10,Flash Cannon,6.5%,,,,,,,,
-Cobalion,76,held_item,1,Grassy Seed,47.8%,,,,,,,,
-Cobalion,76,held_item,2,Leftovers,16.4%,,,,,,,,
-Cobalion,76,held_item,3,Electric Seed,11.9%,,,,,,,,
-Cobalion,76,held_item,4,Assault Vest,6.3%,,,,,,,,
-Cobalion,76,held_item,5,Sitrus Berry,5.6%,,,,,,,,
-Cobalion,76,held_item,6,Life Orb,3.6%,,,,,,,,
-Cobalion,76,held_item,7,Psychic Seed,2.0%,,,,,,,,
-Cobalion,76,held_item,8,Weakness Policy,1.6%,,,,,,,,
-Cobalion,76,held_item,9,Chople Berry,1.3%,,,,,,,,
-Cobalion,76,held_item,10,Rocky Helmet,1.1%,,,,,,,,
-Cobalion,76,teammate,1,Rillaboom,,,,,,,,,
-Cobalion,76,teammate,2,Raichu,,,,,,,,,
-Cobalion,76,teammate,3,Incineroar,,,,,,,,,
-Cobalion,76,teammate,4,Primarina,,,,,,,,,
-Cobalion,76,teammate,5,Regieleki,,,,,,,,,
-Cobalion,76,teammate,6,Latias,,,,,,,,,
-Cobalion,76,teammate,7,Heatran,,,,,,,,,
-Cobalion,76,teammate,8,Whimsicott,,,,,,,,,
-Cobalion,76,teammate,9,Regidrago,,,,,,,,,
-Cobalion,76,teammate,10,Garchomp,,,,,,,,,
-Cobalion,76,stat_alignment,1,Impish,48.3%,Defense,Sp. Atk,,,,,,
-Cobalion,76,stat_alignment,2,Jolly,34.8%,Speed,Sp. Atk,,,,,,
-Cobalion,76,stat_alignment,3,Careful,4.9%,Sp. Def,Sp. Atk,,,,,,
-Cobalion,76,stat_alignment,4,Calm,4.5%,Sp. Def,Attack,,,,,,
-Cobalion,76,stat_alignment,5,Adamant,3.6%,Attack,Sp. Atk,,,,,,
-Cobalion,76,stat_alignment,6,Relaxed,1.7%,Defense,Speed,,,,,,
-Cobalion,76,stat_alignment,7,Timid,1.3%,Speed,Attack,,,,,,
-Cobalion,76,stat_alignment,8,Bold,1.0%,Defense,Attack,,,,,,
-Cobalion,76,stat_points,1,,7.3%,,,32,0,21,0,13,0
-Cobalion,76,stat_points,2,,5.3%,,,2,32,0,0,0,32
-Cobalion,76,stat_points,3,,4.6%,,,32,0,2,0,32,0
-Cobalion,76,stat_points,4,,4.3%,,,6,0,30,0,0,30
-Cobalion,76,stat_points,5,,3.9%,,,29,0,11,0,15,11
-Cobalion,76,stat_points,6,,3.3%,,,22,0,31,0,13,0
-Cobalion,76,stat_points,7,,3.0%,,,21,0,31,0,8,6
-Cobalion,76,stat_points,8,,2.9%,,,15,15,31,0,0,5
-Cobalion,76,stat_points,9,,2.9%,,,20,5,22,0,1,18
-Cobalion,76,stat_points,10,,2.9%,,,23,0,11,0,0,32
-Cobalion,76,ability,1,Justified,100.0%,,,,,,,,
+Cobalion,74,move,1,Protect,85.5%,,,,,,,,
+Cobalion,74,move,2,Body Press,78.2%,,,,,,,,
+Cobalion,74,move,3,Iron Head,61.0%,,,,,,,,
+Cobalion,74,move,4,Iron Defense,59.1%,,,,,,,,
+Cobalion,74,move,5,Sacred Sword,21.1%,,,,,,,,
+Cobalion,74,move,6,Heavy Slam,19.0%,,,,,,,,
+Cobalion,74,move,7,Stone Edge,12.2%,,,,,,,,
+Cobalion,74,move,8,Quick Guard,8.3%,,,,,,,,
+Cobalion,74,move,9,Taunt,8.0%,,,,,,,,
+Cobalion,74,move,10,Coaching,6.9%,,,,,,,,
+Cobalion,74,held_item,1,Grassy Seed,50.6%,,,,,,,,
+Cobalion,74,held_item,2,Leftovers,13.8%,,,,,,,,
+Cobalion,74,held_item,3,Electric Seed,8.8%,,,,,,,,
+Cobalion,74,held_item,4,Assault Vest,7.5%,,,,,,,,
+Cobalion,74,held_item,5,Sitrus Berry,5.8%,,,,,,,,
+Cobalion,74,held_item,6,Life Orb,3.6%,,,,,,,,
+Cobalion,74,held_item,7,Chople Berry,2.7%,,,,,,,,
+Cobalion,74,held_item,8,Psychic Seed,2.1%,,,,,,,,
+Cobalion,74,held_item,9,Weakness Policy,1.5%,,,,,,,,
+Cobalion,74,held_item,10,Rocky Helmet,1.2%,,,,,,,,
+Cobalion,74,teammate,1,Rillaboom,,,,,,,,,
+Cobalion,74,teammate,2,Incineroar,,,,,,,,,
+Cobalion,74,teammate,3,Raichu,,,,,,,,,
+Cobalion,74,teammate,4,Regieleki,,,,,,,,,
+Cobalion,74,teammate,5,Primarina,,,,,,,,,
+Cobalion,74,teammate,6,Latias,,,,,,,,,
+Cobalion,74,teammate,7,Whimsicott,,,,,,,,,
+Cobalion,74,teammate,8,Heatran,,,,,,,,,
+Cobalion,74,teammate,9,Garchomp,,,,,,,,,
+Cobalion,74,teammate,10,Regidrago,,,,,,,,,
+Cobalion,74,stat_alignment,1,Impish,49.9%,Defense,Sp. Atk,,,,,,
+Cobalion,74,stat_alignment,2,Jolly,34.3%,Speed,Sp. Atk,,,,,,
+Cobalion,74,stat_alignment,3,Adamant,4.3%,Attack,Sp. Atk,,,,,,
+Cobalion,74,stat_alignment,4,Careful,3.6%,Sp. Def,Sp. Atk,,,,,,
+Cobalion,74,stat_alignment,5,Calm,3.3%,Sp. Def,Attack,,,,,,
+Cobalion,74,stat_alignment,6,Relaxed,1.8%,Defense,Speed,,,,,,
+Cobalion,74,stat_alignment,7,Bold,1.6%,Defense,Attack,,,,,,
+Cobalion,74,stat_alignment,8,Timid,1.0%,Speed,Attack,,,,,,
+Cobalion,74,stat_alignment,9,Hasty,0.2%,Speed,Defense,,,,,,
+Cobalion,74,stat_points,1,,8.4%,,,2,32,0,0,0,32
+Cobalion,74,stat_points,2,,8.4%,,,32,0,21,0,13,0
+Cobalion,74,stat_points,3,,4.3%,,,6,0,30,0,0,30
+Cobalion,74,stat_points,4,,3.9%,,,21,0,31,0,8,6
+Cobalion,74,stat_points,5,,3.4%,,,32,0,2,0,32,0
+Cobalion,74,stat_points,6,,2.9%,,,29,0,11,0,15,11
+Cobalion,74,stat_points,7,,2.4%,,,2,32,0,0,32,0
+Cobalion,74,stat_points,8,,2.4%,,,22,0,31,0,13,0
+Cobalion,74,stat_points,9,,2.1%,,,15,15,31,0,0,5
+Cobalion,74,stat_points,10,,2.1%,,,20,5,22,0,1,18
+Cobalion,74,ability,1,Justified,100.0%,,,,,,,,

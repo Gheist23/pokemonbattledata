@@ -1,38 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aerodactyl,226,move,1,Ice Fang,82.8%,,,,,,,,
-Aerodactyl,226,move,2,Dual Wingbeat,67.2%,,,,,,,,
-Aerodactyl,226,move,3,Dragon Dance,37.9%,,,,,,,,
-Aerodactyl,226,move,4,Stone Edge,37.9%,,,,,,,,
-Aerodactyl,226,move,5,Taunt,36.2%,,,,,,,,
-Aerodactyl,226,move,6,Earthquake,32.8%,,,,,,,,
-Aerodactyl,226,move,7,Rock Slide,24.1%,,,,,,,,
-Aerodactyl,226,move,8,Rock Tomb,24.1%,,,,,,,,
-Aerodactyl,226,move,9,Crunch,17.2%,,,,,,,,
-Aerodactyl,226,move,10,Fire Fang,12.1%,,,,,,,,
-Aerodactyl,226,held_item,1,Aerodactylite,87.9%,,,,,,,,
-Aerodactyl,226,held_item,2,Focus Sash,10.3%,,,,,,,,
-Aerodactyl,226,held_item,3,King's Rock,1.7%,,,,,,,,
-Aerodactyl,226,teammate,1,Heatran,,,,,,,,,
-Aerodactyl,226,teammate,2,Zangoose,,,,,,,,,
-Aerodactyl,226,teammate,3,Slowking-Galar,,,,,,,,,
-Aerodactyl,226,teammate,4,Orthworm,,,,,,,,,
-Aerodactyl,226,teammate,5,Tatsugiri-Stretchy,,,,,,,,,
-Aerodactyl,226,teammate,6,Mamoswine,,,,,,,,,
-Aerodactyl,226,teammate,7,Meganium,,,,,,,,,
-Aerodactyl,226,teammate,8,Rampardos,,,,,,,,,
-Aerodactyl,226,teammate,9,Aegislash,,,,,,,,,
-Aerodactyl,226,teammate,10,Primarina,,,,,,,,,
-Aerodactyl,226,stat_alignment,1,Jolly,60.3%,Speed,Sp. Atk,,,,,,
-Aerodactyl,226,stat_alignment,2,Adamant,39.7%,Attack,Sp. Atk,,,,,,
-Aerodactyl,226,stat_points,1,,63.8%,,,2,32,0,0,0,32
-Aerodactyl,226,stat_points,2,,12.1%,,,2,31,1,0,1,31
-Aerodactyl,226,stat_points,3,,8.6%,,,2,0,32,0,0,32
-Aerodactyl,226,stat_points,4,,5.2%,,,8,32,0,0,0,26
-Aerodactyl,226,stat_points,5,,3.4%,,,2,32,1,0,0,31
-Aerodactyl,226,stat_points,6,,1.7%,,,0,32,2,0,0,32
-Aerodactyl,226,stat_points,7,,1.7%,,,1,32,0,0,0,32
-Aerodactyl,226,stat_points,8,,1.7%,,,1,32,0,0,1,32
-Aerodactyl,226,stat_points,9,,1.7%,,,6,32,10,0,0,18
-Aerodactyl,226,ability,1,Pressure,50.0%,,,,,,,,
-Aerodactyl,226,ability,2,Unnerve,44.8%,,,,,,,,
-Aerodactyl,226,ability,3,Rock Head,5.2%,,,,,,,,
+Aerodactyl,222,move,1,Ice Fang,73.5%,,,,,,,,
+Aerodactyl,222,move,2,Dual Wingbeat,60.2%,,,,,,,,
+Aerodactyl,222,move,3,Taunt,47.0%,,,,,,,,
+Aerodactyl,222,move,4,Earthquake,32.5%,,,,,,,,
+Aerodactyl,222,move,5,Dragon Dance,30.1%,,,,,,,,
+Aerodactyl,222,move,6,Stone Edge,30.1%,,,,,,,,
+Aerodactyl,222,move,7,Rock Tomb,28.9%,,,,,,,,
+Aerodactyl,222,move,8,Tailwind,22.9%,,,,,,,,
+Aerodactyl,222,move,9,Stealth Rock,22.9%,,,,,,,,
+Aerodactyl,222,move,10,Rock Slide,20.5%,,,,,,,,
+Aerodactyl,222,held_item,1,Aerodactylite,75.9%,,,,,,,,
+Aerodactyl,222,held_item,2,Focus Sash,22.9%,,,,,,,,
+Aerodactyl,222,held_item,3,King's Rock,1.2%,,,,,,,,
+Aerodactyl,222,teammate,1,Zangoose,,,,,,,,,
+Aerodactyl,222,teammate,2,Heatran,,,,,,,,,
+Aerodactyl,222,teammate,3,Slowking-Galar,,,,,,,,,
+Aerodactyl,222,teammate,4,Orthworm,,,,,,,,,
+Aerodactyl,222,teammate,5,Tatsugiri-Stretchy,,,,,,,,,
+Aerodactyl,222,teammate,6,Mamoswine,,,,,,,,,
+Aerodactyl,222,teammate,7,Meganium,,,,,,,,,
+Aerodactyl,222,teammate,8,Terrakion,,,,,,,,,
+Aerodactyl,222,teammate,9,Cinderace,,,,,,,,,
+Aerodactyl,222,teammate,10,Sceptile,,,,,,,,,
+Aerodactyl,222,stat_alignment,1,Jolly,69.9%,Speed,Sp. Atk,,,,,,
+Aerodactyl,222,stat_alignment,2,Adamant,30.1%,Attack,Sp. Atk,,,,,,
+Aerodactyl,222,stat_points,1,,57.8%,,,2,32,0,0,0,32
+Aerodactyl,222,stat_points,2,,10.8%,,,2,0,32,0,0,32
+Aerodactyl,222,stat_points,3,,8.4%,,,2,31,1,0,1,31
+Aerodactyl,222,stat_points,4,,7.2%,,,6,32,10,0,0,18
+Aerodactyl,222,stat_points,5,,3.6%,,,0,32,0,0,2,32
+Aerodactyl,222,stat_points,6,,3.6%,,,8,32,0,0,0,26
+Aerodactyl,222,stat_points,7,,2.4%,,,2,32,1,0,0,31
+Aerodactyl,222,stat_points,8,,1.2%,,,0,32,2,0,0,32
+Aerodactyl,222,stat_points,9,,1.2%,,,1,32,0,0,0,32
+Aerodactyl,222,stat_points,10,,1.2%,,,1,32,0,0,1,32
+Aerodactyl,222,ability,1,Pressure,49.4%,,,,,,,,
+Aerodactyl,222,ability,2,Unnerve,45.8%,,,,,,,,
+Aerodactyl,222,ability,3,Rock Head,4.8%,,,,,,,,

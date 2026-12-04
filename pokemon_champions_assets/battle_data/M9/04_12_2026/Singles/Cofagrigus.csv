@@ -1,37 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cofagrigus,176,move,1,Body Press,67.3%,,,,,,,,
-Cofagrigus,176,move,2,Trick Room,41.7%,,,,,,,,
-Cofagrigus,176,move,3,Will-O-Wisp,41.1%,,,,,,,,
-Cofagrigus,176,move,4,Iron Defense,39.9%,,,,,,,,
-Cofagrigus,176,move,5,Memento,38.7%,,,,,,,,
-Cofagrigus,176,move,6,Curse,37.5%,,,,,,,,
-Cofagrigus,176,move,7,Hex,35.1%,,,,,,,,
-Cofagrigus,176,move,8,Night Shade,27.4%,,,,,,,,
-Cofagrigus,176,move,9,Shadow Ball,22.6%,,,,,,,,
-Cofagrigus,176,move,10,Rest,21.4%,,,,,,,,
-Cofagrigus,176,held_item,1,Sitrus Berry,41.1%,,,,,,,,
-Cofagrigus,176,held_item,2,Leftovers,30.4%,,,,,,,,
-Cofagrigus,176,held_item,3,Chesto Berry,21.4%,,,,,,,,
-Cofagrigus,176,held_item,4,Mental Herb,4.2%,,,,,,,,
-Cofagrigus,176,held_item,5,Rocky Helmet,3.0%,,,,,,,,
-Cofagrigus,176,teammate,1,Rillaboom,,,,,,,,,
-Cofagrigus,176,teammate,2,Latios,,,,,,,,,
-Cofagrigus,176,teammate,3,Araquanid,,,,,,,,,
-Cofagrigus,176,teammate,4,Mawile,,,,,,,,,
-Cofagrigus,176,teammate,5,Tyranitar,,,,,,,,,
-Cofagrigus,176,teammate,6,Garchomp,,,,,,,,,
-Cofagrigus,176,teammate,7,Golisopod,,,,,,,,,
-Cofagrigus,176,teammate,8,Glimmora,,,,,,,,,
-Cofagrigus,176,teammate,9,Tatsugiri,,,,,,,,,
-Cofagrigus,176,teammate,10,Aggron,,,,,,,,,
-Cofagrigus,176,stat_alignment,1,Bold,63.7%,Defense,Attack,,,,,,
-Cofagrigus,176,stat_alignment,2,Calm,29.8%,Sp. Def,Attack,,,,,,
-Cofagrigus,176,stat_alignment,3,Relaxed,4.2%,Defense,Speed,,,,,,
-Cofagrigus,176,stat_alignment,4,Sassy,2.4%,Sp. Def,Speed,,,,,,
-Cofagrigus,176,stat_points,1,,43.5%,,,32,0,32,0,2,0
-Cofagrigus,176,stat_points,2,,29.8%,,,32,0,2,0,32,0
-Cofagrigus,176,stat_points,3,,14.3%,,,32,0,32,0,0,2
-Cofagrigus,176,stat_points,4,,8.3%,,,32,0,32,2,0,0
-Cofagrigus,176,stat_points,5,,2.4%,,,31,0,3,0,32,0
-Cofagrigus,176,stat_points,6,,1.8%,,,32,0,31,0,3,0
-Cofagrigus,176,ability,1,Mummy,100.0%,,,,,,,,
+Cofagrigus,171,move,1,Body Press,75.9%,,,,,,,,
+Cofagrigus,171,move,2,Iron Defense,49.0%,,,,,,,,
+Cofagrigus,171,move,3,Hex,41.6%,,,,,,,,
+Cofagrigus,171,move,4,Will-O-Wisp,39.2%,,,,,,,,
+Cofagrigus,171,move,5,Trick Room,39.2%,,,,,,,,
+Cofagrigus,171,move,6,Curse,31.8%,,,,,,,,
+Cofagrigus,171,move,7,Memento,26.5%,,,,,,,,
+Cofagrigus,171,move,8,Shadow Ball,25.7%,,,,,,,,
+Cofagrigus,171,move,9,Night Shade,18.8%,,,,,,,,
+Cofagrigus,171,move,10,Rest,17.1%,,,,,,,,
+Cofagrigus,171,held_item,1,Leftovers,43.3%,,,,,,,,
+Cofagrigus,171,held_item,2,Sitrus Berry,34.7%,,,,,,,,
+Cofagrigus,171,held_item,3,Chesto Berry,17.1%,,,,,,,,
+Cofagrigus,171,held_item,4,Mental Herb,2.9%,,,,,,,,
+Cofagrigus,171,held_item,5,Rocky Helmet,2.0%,,,,,,,,
+Cofagrigus,171,teammate,1,Latios,,,,,,,,,
+Cofagrigus,171,teammate,2,Rillaboom,,,,,,,,,
+Cofagrigus,171,teammate,3,Araquanid,,,,,,,,,
+Cofagrigus,171,teammate,4,Tyranitar,,,,,,,,,
+Cofagrigus,171,teammate,5,Golisopod,,,,,,,,,
+Cofagrigus,171,teammate,6,Mawile,,,,,,,,,
+Cofagrigus,171,teammate,7,Garchomp,,,,,,,,,
+Cofagrigus,171,teammate,8,Heatran,,,,,,,,,
+Cofagrigus,171,teammate,9,Glimmora,,,,,,,,,
+Cofagrigus,171,teammate,10,Tatsugiri,,,,,,,,,
+Cofagrigus,171,stat_alignment,1,Bold,70.2%,Defense,Attack,,,,,,
+Cofagrigus,171,stat_alignment,2,Calm,22.9%,Sp. Def,Attack,,,,,,
+Cofagrigus,171,stat_alignment,3,Sassy,3.7%,Sp. Def,Speed,,,,,,
+Cofagrigus,171,stat_alignment,4,Relaxed,3.3%,Defense,Speed,,,,,,
+Cofagrigus,171,stat_points,1,,47.8%,,,32,0,32,0,2,0
+Cofagrigus,171,stat_points,2,,22.4%,,,32,0,2,0,32,0
+Cofagrigus,171,stat_points,3,,12.2%,,,32,0,32,0,0,2
+Cofagrigus,171,stat_points,4,,12.2%,,,32,0,32,2,0,0
+Cofagrigus,171,stat_points,5,,2.4%,,,19,0,32,0,15,0
+Cofagrigus,171,stat_points,6,,1.6%,,,31,0,3,0,32,0
+Cofagrigus,171,stat_points,7,,1.2%,,,32,0,31,0,3,0
+Cofagrigus,171,ability,1,Mummy,100.0%,,,,,,,,

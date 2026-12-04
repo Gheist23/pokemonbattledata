@@ -1,47 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Malamar,150,move,1,Superpower,88.5%,,,,,,,,
-Malamar,150,move,2,Topsy-Turvy,64.6%,,,,,,,,
-Malamar,150,move,3,Knock Off,63.7%,,,,,,,,
-Malamar,150,move,4,Protect,45.1%,,,,,,,,
-Malamar,150,move,5,Trick Room,31.9%,,,,,,,,
-Malamar,150,move,6,Skill Swap,26.5%,,,,,,,,
-Malamar,150,move,7,Psycho Cut,22.1%,,,,,,,,
-Malamar,150,move,8,Throat Chop,13.3%,,,,,,,,
-Malamar,150,move,9,Destiny Bond,10.6%,,,,,,,,
-Malamar,150,move,10,Poison Jab,7.1%,,,,,,,,
-Malamar,150,held_item,1,Malamarite,38.1%,,,,,,,,
-Malamar,150,held_item,2,Sitrus Berry,15.9%,,,,,,,,
-Malamar,150,held_item,3,Leftovers,15.9%,,,,,,,,
-Malamar,150,held_item,4,Roseli Berry,15.0%,,,,,,,,
-Malamar,150,held_item,5,Focus Sash,9.7%,,,,,,,,
-Malamar,150,held_item,6,Assault Vest,3.5%,,,,,,,,
-Malamar,150,held_item,7,Choice Scarf,0.9%,,,,,,,,
-Malamar,150,held_item,8,Air Balloon,0.9%,,,,,,,,
-Malamar,150,teammate,1,Sneasler,,,,,,,,,
-Malamar,150,teammate,2,Indeedee-F,,,,,,,,,
-Malamar,150,teammate,3,Whimsicott,,,,,,,,,
-Malamar,150,teammate,4,Rillaboom,,,,,,,,,
-Malamar,150,teammate,5,Farigiraf,,,,,,,,,
-Malamar,150,teammate,6,Regidrago,,,,,,,,,
-Malamar,150,teammate,7,Latias,,,,,,,,,
-Malamar,150,teammate,8,Incineroar,,,,,,,,,
-Malamar,150,teammate,9,Heatran,,,,,,,,,
-Malamar,150,teammate,10,Regigigas,,,,,,,,,
-Malamar,150,stat_alignment,1,Adamant,27.4%,Attack,Sp. Atk,,,,,,
-Malamar,150,stat_alignment,2,Impish,24.8%,Defense,Sp. Atk,,,,,,
-Malamar,150,stat_alignment,3,Brave,16.8%,Attack,Speed,,,,,,
-Malamar,150,stat_alignment,4,Relaxed,11.5%,Defense,Speed,,,,,,
-Malamar,150,stat_alignment,5,Jolly,10.6%,Speed,Sp. Atk,,,,,,
-Malamar,150,stat_alignment,6,Careful,7.1%,Sp. Def,Sp. Atk,,,,,,
-Malamar,150,stat_alignment,7,Bold,1.8%,Defense,Attack,,,,,,
-Malamar,150,stat_points,1,,22.1%,,,32,0,32,0,2,0
-Malamar,150,stat_points,2,,18.6%,,,32,32,0,0,2,0
-Malamar,150,stat_points,3,,12.4%,,,0,32,32,0,0,2
-Malamar,150,stat_points,4,,8.0%,,,32,0,5,0,29,0
-Malamar,150,stat_points,5,,7.1%,,,32,23,0,0,11,0
-Malamar,150,stat_points,6,,5.3%,,,2,32,0,0,0,32
-Malamar,150,stat_points,7,,4.4%,,,32,29,1,0,1,3
-Malamar,150,stat_points,8,,3.5%,,,32,0,2,0,32,0
-Malamar,150,stat_points,9,,3.5%,,,32,2,0,0,32,0
-Malamar,150,stat_points,10,,2.7%,,,32,0,2,0,0,32
-Malamar,150,ability,1,Contrary,100.0%,,,,,,,,
+Malamar,147,move,1,Superpower,72.6%,,,,,,,,
+Malamar,147,move,2,Topsy-Turvy,69.4%,,,,,,,,
+Malamar,147,move,3,Knock Off,48.4%,,,,,,,,
+Malamar,147,move,4,Trick Room,43.9%,,,,,,,,
+Malamar,147,move,5,Protect,37.6%,,,,,,,,
+Malamar,147,move,6,Throat Chop,31.2%,,,,,,,,
+Malamar,147,move,7,Psycho Cut,30.6%,,,,,,,,
+Malamar,147,move,8,Skill Swap,27.4%,,,,,,,,
+Malamar,147,move,9,Destiny Bond,7.6%,,,,,,,,
+Malamar,147,move,10,Poison Jab,5.1%,,,,,,,,
+Malamar,147,held_item,1,Sitrus Berry,30.6%,,,,,,,,
+Malamar,147,held_item,2,Malamarite,30.6%,,,,,,,,
+Malamar,147,held_item,3,Leftovers,11.5%,,,,,,,,
+Malamar,147,held_item,4,Roseli Berry,10.8%,,,,,,,,
+Malamar,147,held_item,5,Focus Sash,9.6%,,,,,,,,
+Malamar,147,held_item,6,Assault Vest,2.5%,,,,,,,,
+Malamar,147,held_item,7,Iron Ball,1.9%,,,,,,,,
+Malamar,147,held_item,8,Choice Scarf,1.3%,,,,,,,,
+Malamar,147,held_item,9,Tanga Berry,0.6%,,,,,,,,
+Malamar,147,held_item,10,Air Balloon,0.6%,,,,,,,,
+Malamar,147,teammate,1,Sneasler,,,,,,,,,
+Malamar,147,teammate,2,Heatran,,,,,,,,,
+Malamar,147,teammate,3,Sceptile,,,,,,,,,
+Malamar,147,teammate,4,Primarina,,,,,,,,,
+Malamar,147,teammate,5,Dragapult,,,,,,,,,
+Malamar,147,teammate,6,Whimsicott,,,,,,,,,
+Malamar,147,teammate,7,Rillaboom,,,,,,,,,
+Malamar,147,teammate,8,Indeedee-F,,,,,,,,,
+Malamar,147,teammate,9,Regigigas,,,,,,,,,
+Malamar,147,teammate,10,Farigiraf,,,,,,,,,
+Malamar,147,stat_alignment,1,Relaxed,22.9%,Defense,Speed,,,,,,
+Malamar,147,stat_alignment,2,Impish,21.7%,Defense,Sp. Atk,,,,,,
+Malamar,147,stat_alignment,3,Adamant,19.7%,Attack,Sp. Atk,,,,,,
+Malamar,147,stat_alignment,4,Brave,14.6%,Attack,Speed,,,,,,
+Malamar,147,stat_alignment,5,Jolly,8.9%,Speed,Sp. Atk,,,,,,
+Malamar,147,stat_alignment,6,Careful,7.0%,Sp. Def,Sp. Atk,,,,,,
+Malamar,147,stat_alignment,7,Bold,2.5%,Defense,Attack,,,,,,
+Malamar,147,stat_alignment,8,Sassy,1.9%,Sp. Def,Speed,,,,,,
+Malamar,147,stat_alignment,9,Timid,0.6%,Speed,Attack,,,,,,
+Malamar,147,stat_points,1,,20.4%,,,32,0,5,0,29,0
+Malamar,147,stat_points,2,,16.6%,,,32,0,32,0,2,0
+Malamar,147,stat_points,3,,13.4%,,,32,32,0,0,2,0
+Malamar,147,stat_points,4,,8.9%,,,0,32,32,0,0,2
+Malamar,147,stat_points,5,,7.0%,,,32,0,2,0,32,0
+Malamar,147,stat_points,6,,5.1%,,,32,23,0,0,11,0
+Malamar,147,stat_points,7,,4.5%,,,2,32,0,0,0,32
+Malamar,147,stat_points,8,,3.2%,,,32,29,1,0,1,3
+Malamar,147,stat_points,9,,2.5%,,,30,4,32,0,0,0
+Malamar,147,stat_points,10,,2.5%,,,32,0,22,0,1,11
+Malamar,147,ability,1,Contrary,100.0%,,,,,,,,

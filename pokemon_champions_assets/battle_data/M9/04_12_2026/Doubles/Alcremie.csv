@@ -1,43 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Alcremie,156,move,1,Decorate,99.0%,,,,,,,,
-Alcremie,156,move,2,Dazzling Gleam,93.2%,,,,,,,,
-Alcremie,156,move,3,Protect,68.9%,,,,,,,,
-Alcremie,156,move,4,Mystical Fire,32.0%,,,,,,,,
-Alcremie,156,move,5,Giga Drain,27.2%,,,,,,,,
-Alcremie,156,move,6,Encore,21.4%,,,,,,,,
-Alcremie,156,move,7,Calm Mind,19.4%,,,,,,,,
-Alcremie,156,move,8,Recover,11.7%,,,,,,,,
-Alcremie,156,move,9,Helping Hand,9.7%,,,,,,,,
-Alcremie,156,move,10,Psych Up,5.8%,,,,,,,,
-Alcremie,156,held_item,1,Sitrus Berry,23.3%,,,,,,,,
-Alcremie,156,held_item,2,Kebia Berry,22.3%,,,,,,,,
-Alcremie,156,held_item,3,Choice Scarf,21.4%,,,,,,,,
-Alcremie,156,held_item,4,Babiri Berry,16.5%,,,,,,,,
-Alcremie,156,held_item,5,Rocky Helmet,5.8%,,,,,,,,
-Alcremie,156,held_item,6,Leftovers,5.8%,,,,,,,,
-Alcremie,156,held_item,7,Focus Sash,3.9%,,,,,,,,
-Alcremie,156,held_item,8,Quick Claw,1.0%,,,,,,,,
-Alcremie,156,teammate,1,Regidrago,,,,,,,,,
-Alcremie,156,teammate,2,Whimsicott,,,,,,,,,
-Alcremie,156,teammate,3,Charizard,,,,,,,,,
-Alcremie,156,teammate,4,Weavile,,,,,,,,,
-Alcremie,156,teammate,5,Sinistcha,,,,,,,,,
-Alcremie,156,teammate,6,Rillaboom,,,,,,,,,
-Alcremie,156,teammate,7,Heatran,,,,,,,,,
-Alcremie,156,teammate,8,Indeedee-F,,,,,,,,,
-Alcremie,156,teammate,9,Raichu,,,,,,,,,
-Alcremie,156,teammate,10,Gholdengo,,,,,,,,,
-Alcremie,156,stat_alignment,1,Bold,45.6%,Defense,Attack,,,,,,
-Alcremie,156,stat_alignment,2,Quiet,20.4%,Sp. Atk,Speed,,,,,,
-Alcremie,156,stat_alignment,3,Modest,17.5%,Sp. Atk,Attack,,,,,,
-Alcremie,156,stat_alignment,4,Relaxed,15.5%,Defense,Speed,,,,,,
-Alcremie,156,stat_alignment,5,Sassy,1.0%,Sp. Def,Speed,,,,,,
-Alcremie,156,stat_points,1,,61.2%,,,32,0,32,0,2,0
-Alcremie,156,stat_points,2,,11.7%,,,32,0,0,4,0,30
-Alcremie,156,stat_points,3,,9.7%,,,32,0,0,0,0,32
-Alcremie,156,stat_points,4,,5.8%,,,32,0,32,0,0,2
-Alcremie,156,stat_points,5,,5.8%,,,32,0,25,9,0,0
-Alcremie,156,stat_points,6,,3.9%,,,32,0,2,32,0,0
-Alcremie,156,stat_points,7,,1.9%,,,32,0,0,0,32,0
-Alcremie,156,ability,1,Aroma Veil,80.6%,,,,,,,,
-Alcremie,156,ability,2,Sweet Veil,19.4%,,,,,,,,
+Alcremie,153,move,1,Decorate,99.3%,,,,,,,,
+Alcremie,153,move,2,Dazzling Gleam,94.4%,,,,,,,,
+Alcremie,153,move,3,Protect,62.5%,,,,,,,,
+Alcremie,153,move,4,Mystical Fire,39.6%,,,,,,,,
+Alcremie,153,move,5,Giga Drain,34.0%,,,,,,,,
+Alcremie,153,move,6,Recover,18.8%,,,,,,,,
+Alcremie,153,move,7,Encore,15.3%,,,,,,,,
+Alcremie,153,move,8,Calm Mind,13.9%,,,,,,,,
+Alcremie,153,move,9,Helping Hand,6.9%,,,,,,,,
+Alcremie,153,move,10,Psych Up,4.9%,,,,,,,,
+Alcremie,153,held_item,1,Choice Scarf,30.6%,,,,,,,,
+Alcremie,153,held_item,2,Sitrus Berry,16.7%,,,,,,,,
+Alcremie,153,held_item,3,Kebia Berry,16.0%,,,,,,,,
+Alcremie,153,held_item,4,Babiri Berry,11.8%,,,,,,,,
+Alcremie,153,held_item,5,Iron Ball,10.4%,,,,,,,,
+Alcremie,153,held_item,6,Rocky Helmet,4.9%,,,,,,,,
+Alcremie,153,held_item,7,Leftovers,4.9%,,,,,,,,
+Alcremie,153,held_item,8,Focus Sash,4.2%,,,,,,,,
+Alcremie,153,held_item,9,Quick Claw,0.7%,,,,,,,,
+Alcremie,153,teammate,1,Whimsicott,,,,,,,,,
+Alcremie,153,teammate,2,Charizard,,,,,,,,,
+Alcremie,153,teammate,3,Regidrago,,,,,,,,,
+Alcremie,153,teammate,4,Weavile,,,,,,,,,
+Alcremie,153,teammate,5,Indeedee-F,,,,,,,,,
+Alcremie,153,teammate,6,Dragapult,,,,,,,,,
+Alcremie,153,teammate,7,Mudsdale,,,,,,,,,
+Alcremie,153,teammate,8,Sinistcha,,,,,,,,,
+Alcremie,153,teammate,9,Rillaboom,,,,,,,,,
+Alcremie,153,teammate,10,Armarouge,,,,,,,,,
+Alcremie,153,stat_alignment,1,Bold,45.1%,Defense,Attack,,,,,,
+Alcremie,153,stat_alignment,2,Modest,27.1%,Sp. Atk,Attack,,,,,,
+Alcremie,153,stat_alignment,3,Quiet,14.6%,Sp. Atk,Speed,,,,,,
+Alcremie,153,stat_alignment,4,Relaxed,11.8%,Defense,Speed,,,,,,
+Alcremie,153,stat_alignment,5,Sassy,0.7%,Sp. Def,Speed,,,,,,
+Alcremie,153,stat_alignment,6,Timid,0.7%,Speed,Attack,,,,,,
+Alcremie,153,stat_points,1,,46.5%,,,32,0,32,0,2,0
+Alcremie,153,stat_points,2,,22.9%,,,32,0,0,4,0,30
+Alcremie,153,stat_points,3,,10.4%,,,32,0,32,0,1,0
+Alcremie,153,stat_points,4,,6.9%,,,32,0,0,0,0,32
+Alcremie,153,stat_points,5,,4.2%,,,32,0,32,0,0,2
+Alcremie,153,stat_points,6,,4.2%,,,32,0,25,9,0,0
+Alcremie,153,stat_points,7,,2.8%,,,32,0,2,32,0,0
+Alcremie,153,stat_points,8,,1.4%,,,32,0,0,0,32,0
+Alcremie,153,stat_points,9,,0.7%,,,0,0,32,0,2,32
+Alcremie,153,ability,1,Aroma Veil,85.4%,,,,,,,,
+Alcremie,153,ability,2,Sweet Veil,14.6%,,,,,,,,

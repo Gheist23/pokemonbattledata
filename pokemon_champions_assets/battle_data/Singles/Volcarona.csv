@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Volcarona,61,move,1,Quiver Dance,92.9%,,,,,,,,
-Volcarona,61,move,2,Fiery Dance,79.2%,,,,,,,,
-Volcarona,61,move,3,Giga Drain,79.2%,,,,,,,,
-Volcarona,61,move,4,Morning Sun,57.4%,,,,,,,,
-Volcarona,61,move,5,Bug Buzz,41.9%,,,,,,,,
-Volcarona,61,move,6,Mystical Fire,12.8%,,,,,,,,
-Volcarona,61,move,7,Will-O-Wisp,9.8%,,,,,,,,
-Volcarona,61,move,8,Psychic,8.7%,,,,,,,,
-Volcarona,61,move,9,Flamethrower,7.2%,,,,,,,,
-Volcarona,61,move,10,U-turn,2.9%,,,,,,,,
-Volcarona,61,held_item,1,Sitrus Berry,52.6%,,,,,,,,
-Volcarona,61,held_item,2,Leftovers,16.8%,,,,,,,,
-Volcarona,61,held_item,3,Focus Sash,8.5%,,,,,,,,
-Volcarona,61,held_item,4,Lum Berry,7.7%,,,,,,,,
-Volcarona,61,held_item,5,Choice Specs,2.9%,,,,,,,,
-Volcarona,61,held_item,6,Rocky Helmet,2.6%,,,,,,,,
-Volcarona,61,held_item,7,Life Orb,2.1%,,,,,,,,
-Volcarona,61,held_item,8,Choice Scarf,1.8%,,,,,,,,
-Volcarona,61,held_item,9,Assault Vest,1.3%,,,,,,,,
-Volcarona,61,held_item,10,Silver Powder,1.1%,,,,,,,,
-Volcarona,61,teammate,1,Garchomp,,,,,,,,,
-Volcarona,61,teammate,2,Primarina,,,,,,,,,
-Volcarona,61,teammate,3,Golisopod,,,,,,,,,
-Volcarona,61,teammate,4,Latios,,,,,,,,,
-Volcarona,61,teammate,5,Gyarados,,,,,,,,,
-Volcarona,61,teammate,6,Metagross,,,,,,,,,
-Volcarona,61,teammate,7,Rillaboom,,,,,,,,,
-Volcarona,61,teammate,8,Basculegion,,,,,,,,,
-Volcarona,61,teammate,9,Salamence,,,,,,,,,
-Volcarona,61,teammate,10,Mimikyu,,,,,,,,,
-Volcarona,61,stat_alignment,1,Bold,46.0%,Defense,Attack,,,,,,
-Volcarona,61,stat_alignment,2,Modest,29.7%,Sp. Atk,Attack,,,,,,
-Volcarona,61,stat_alignment,3,Timid,21.4%,Speed,Attack,,,,,,
-Volcarona,61,stat_alignment,4,Calm,2.7%,Sp. Def,Attack,,,,,,
-Volcarona,61,stat_alignment,5,Relaxed,0.1%,Defense,Speed,,,,,,
-Volcarona,61,stat_alignment,6,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Volcarona,61,stat_alignment,7,Quiet,0.1%,Sp. Atk,Speed,,,,,,
-Volcarona,61,stat_alignment,8,Hasty,0.0%,Speed,Defense,,,,,,
-Volcarona,61,stat_points,1,,12.9%,,,32,0,32,0,0,2
-Volcarona,61,stat_points,2,,10.7%,,,32,0,32,0,2,0
-Volcarona,61,stat_points,3,,8.2%,,,2,0,0,32,0,32
-Volcarona,61,stat_points,4,,6.3%,,,1,0,1,32,0,32
-Volcarona,61,stat_points,5,,3.7%,,,32,0,32,2,0,0
-Volcarona,61,stat_points,6,,2.9%,,,31,0,28,0,0,7
-Volcarona,61,stat_points,7,,2.3%,,,1,0,0,32,1,32
-Volcarona,61,stat_points,8,,2.2%,,,31,0,32,0,3,0
-Volcarona,61,stat_points,9,,1.9%,,,32,0,28,0,0,6
-Volcarona,61,stat_points,10,,1.7%,,,0,0,2,32,0,32
-Volcarona,61,ability,1,Flame Body,91.3%,,,,,,,,
-Volcarona,61,ability,2,Swarm,8.7%,,,,,,,,
+Volcarona,60,move,1,Quiver Dance,92.3%,,,,,,,,
+Volcarona,60,move,2,Giga Drain,79.1%,,,,,,,,
+Volcarona,60,move,3,Fiery Dance,77.9%,,,,,,,,
+Volcarona,60,move,4,Morning Sun,56.7%,,,,,,,,
+Volcarona,60,move,5,Bug Buzz,42.0%,,,,,,,,
+Volcarona,60,move,6,Mystical Fire,13.6%,,,,,,,,
+Volcarona,60,move,7,Will-O-Wisp,10.6%,,,,,,,,
+Volcarona,60,move,8,Psychic,8.6%,,,,,,,,
+Volcarona,60,move,9,Flamethrower,7.4%,,,,,,,,
+Volcarona,60,move,10,U-turn,3.6%,,,,,,,,
+Volcarona,60,held_item,1,Sitrus Berry,51.7%,,,,,,,,
+Volcarona,60,held_item,2,Leftovers,18.2%,,,,,,,,
+Volcarona,60,held_item,3,Focus Sash,8.3%,,,,,,,,
+Volcarona,60,held_item,4,Lum Berry,6.9%,,,,,,,,
+Volcarona,60,held_item,5,Rocky Helmet,2.8%,,,,,,,,
+Volcarona,60,held_item,6,Choice Specs,2.6%,,,,,,,,
+Volcarona,60,held_item,7,Choice Scarf,2.1%,,,,,,,,
+Volcarona,60,held_item,8,Life Orb,1.8%,,,,,,,,
+Volcarona,60,held_item,9,Assault Vest,1.6%,,,,,,,,
+Volcarona,60,held_item,10,Big Root,0.8%,,,,,,,,
+Volcarona,60,teammate,1,Garchomp,,,,,,,,,
+Volcarona,60,teammate,2,Primarina,,,,,,,,,
+Volcarona,60,teammate,3,Golisopod,,,,,,,,,
+Volcarona,60,teammate,4,Latios,,,,,,,,,
+Volcarona,60,teammate,5,Basculegion,,,,,,,,,
+Volcarona,60,teammate,6,Gyarados,,,,,,,,,
+Volcarona,60,teammate,7,Metagross,,,,,,,,,
+Volcarona,60,teammate,8,Rillaboom,,,,,,,,,
+Volcarona,60,teammate,9,Salamence,,,,,,,,,
+Volcarona,60,teammate,10,Mimikyu,,,,,,,,,
+Volcarona,60,stat_alignment,1,Bold,46.8%,Defense,Attack,,,,,,
+Volcarona,60,stat_alignment,2,Modest,29.5%,Sp. Atk,Attack,,,,,,
+Volcarona,60,stat_alignment,3,Timid,20.3%,Speed,Attack,,,,,,
+Volcarona,60,stat_alignment,4,Calm,2.9%,Sp. Def,Attack,,,,,,
+Volcarona,60,stat_alignment,5,Relaxed,0.3%,Defense,Speed,,,,,,
+Volcarona,60,stat_alignment,6,Impish,0.1%,Defense,Sp. Atk,,,,,,
+Volcarona,60,stat_alignment,7,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Volcarona,60,stat_alignment,8,Quiet,0.0%,Sp. Atk,Speed,,,,,,
+Volcarona,60,stat_alignment,9,Hasty,0.0%,Speed,Defense,,,,,,
+Volcarona,60,stat_points,1,,13.1%,,,32,0,32,0,0,2
+Volcarona,60,stat_points,2,,9.4%,,,32,0,32,0,2,0
+Volcarona,60,stat_points,3,,8.0%,,,2,0,0,32,0,32
+Volcarona,60,stat_points,4,,6.5%,,,1,0,1,32,0,32
+Volcarona,60,stat_points,5,,4.4%,,,32,0,32,2,0,0
+Volcarona,60,stat_points,6,,3.2%,,,31,0,28,0,0,7
+Volcarona,60,stat_points,7,,2.3%,,,31,0,32,0,3,0
+Volcarona,60,stat_points,8,,2.2%,,,32,0,28,0,0,6
+Volcarona,60,stat_points,9,,2.0%,,,1,0,0,32,1,32
+Volcarona,60,stat_points,10,,1.5%,,,0,0,2,32,0,32
+Volcarona,60,ability,1,Flame Body,91.9%,,,,,,,,
+Volcarona,60,ability,2,Swarm,8.1%,,,,,,,,

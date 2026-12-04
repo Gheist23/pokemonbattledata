@@ -1,41 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Liepard,148,move,1,Fake Out,84.5%,,,,,,,,
-Liepard,148,move,2,Encore,81.2%,,,,,,,,
-Liepard,148,move,3,Screech,71.0%,,,,,,,,
-Liepard,148,move,4,Foul Play,61.4%,,,,,,,,
-Liepard,148,move,5,Charm,30.0%,,,,,,,,
-Liepard,148,move,6,Fake Tears,25.6%,,,,,,,,
-Liepard,148,move,7,Snarl,14.0%,,,,,,,,
-Liepard,148,move,8,Knock Off,10.6%,,,,,,,,
-Liepard,148,move,9,Protect,6.3%,,,,,,,,
-Liepard,148,move,10,Swagger,6.3%,,,,,,,,
-Liepard,148,held_item,1,Focus Sash,96.6%,,,,,,,,
-Liepard,148,held_item,2,Sitrus Berry,2.9%,,,,,,,,
-Liepard,148,held_item,3,Leftovers,0.5%,,,,,,,,
-Liepard,148,teammate,1,Rillaboom,,,,,,,,,
-Liepard,148,teammate,2,Kingambit,,,,,,,,,
-Liepard,148,teammate,3,Regidrago,,,,,,,,,
-Liepard,148,teammate,4,Gholdengo,,,,,,,,,
-Liepard,148,teammate,5,Farigiraf,,,,,,,,,
-Liepard,148,teammate,6,Staraptor,,,,,,,,,
-Liepard,148,teammate,7,Heatran,,,,,,,,,
-Liepard,148,teammate,8,Sinistcha,,,,,,,,,
-Liepard,148,teammate,9,Sylveon,,,,,,,,,
-Liepard,148,teammate,10,Zangoose,,,,,,,,,
-Liepard,148,stat_alignment,1,Timid,62.3%,Speed,Attack,,,,,,
-Liepard,148,stat_alignment,2,Jolly,24.6%,Speed,Sp. Atk,,,,,,
-Liepard,148,stat_alignment,3,Calm,8.7%,Sp. Def,Attack,,,,,,
-Liepard,148,stat_alignment,4,Impish,2.9%,Defense,Sp. Atk,,,,,,
-Liepard,148,stat_alignment,5,Adamant,1.0%,Attack,Sp. Atk,,,,,,
-Liepard,148,stat_alignment,6,Bold,0.5%,Defense,Attack,,,,,,
-Liepard,148,stat_points,1,,51.7%,,,2,0,32,0,0,32
-Liepard,148,stat_points,2,,14.5%,,,2,32,0,0,0,32
-Liepard,148,stat_points,3,,11.6%,,,32,0,0,0,2,32
-Liepard,148,stat_points,4,,8.7%,,,32,0,21,0,13,0
-Liepard,148,stat_points,5,,2.9%,,,2,0,0,32,0,32
-Liepard,148,stat_points,6,,2.9%,,,32,0,15,0,19,0
-Liepard,148,stat_points,7,,2.4%,,,0,0,1,32,1,32
-Liepard,148,stat_points,8,,2.4%,,,21,0,22,0,23,0
-Liepard,148,stat_points,9,,1.0%,,,32,0,2,0,0,32
-Liepard,148,stat_points,10,,1.0%,,,32,32,0,0,0,2
-Liepard,148,ability,1,Prankster,100.0%,,,,,,,,
+Liepard,145,move,1,Fake Out,87.1%,,,,,,,,
+Liepard,145,move,2,Encore,83.7%,,,,,,,,
+Liepard,145,move,3,Screech,76.6%,,,,,,,,
+Liepard,145,move,4,Foul Play,59.7%,,,,,,,,
+Liepard,145,move,5,Fake Tears,28.0%,,,,,,,,
+Liepard,145,move,6,Charm,26.8%,,,,,,,,
+Liepard,145,move,7,Snarl,11.1%,,,,,,,,
+Liepard,145,move,8,Knock Off,8.0%,,,,,,,,
+Liepard,145,move,9,Protect,5.8%,,,,,,,,
+Liepard,145,move,10,U-turn,4.9%,,,,,,,,
+Liepard,145,held_item,1,Focus Sash,96.9%,,,,,,,,
+Liepard,145,held_item,2,Sitrus Berry,2.2%,,,,,,,,
+Liepard,145,held_item,3,Chople Berry,0.6%,,,,,,,,
+Liepard,145,held_item,4,Leftovers,0.3%,,,,,,,,
+Liepard,145,teammate,1,Rillaboom,,,,,,,,,
+Liepard,145,teammate,2,Kingambit,,,,,,,,,
+Liepard,145,teammate,3,Regidrago,,,,,,,,,
+Liepard,145,teammate,4,Farigiraf,,,,,,,,,
+Liepard,145,teammate,5,Gholdengo,,,,,,,,,
+Liepard,145,teammate,6,Staraptor,,,,,,,,,
+Liepard,145,teammate,7,Heatran,,,,,,,,,
+Liepard,145,teammate,8,Sinistcha,,,,,,,,,
+Liepard,145,teammate,9,Sylveon,,,,,,,,,
+Liepard,145,teammate,10,Zangoose,,,,,,,,,
+Liepard,145,stat_alignment,1,Timid,62.2%,Speed,Attack,,,,,,
+Liepard,145,stat_alignment,2,Jolly,27.1%,Speed,Sp. Atk,,,,,,
+Liepard,145,stat_alignment,3,Calm,7.4%,Sp. Def,Attack,,,,,,
+Liepard,145,stat_alignment,4,Impish,2.2%,Defense,Sp. Atk,,,,,,
+Liepard,145,stat_alignment,5,Adamant,0.9%,Attack,Sp. Atk,,,,,,
+Liepard,145,stat_alignment,6,Bold,0.3%,Defense,Attack,,,,,,
+Liepard,145,stat_points,1,,51.7%,,,2,0,32,0,0,32
+Liepard,145,stat_points,2,,13.5%,,,2,32,0,0,0,32
+Liepard,145,stat_points,3,,8.3%,,,32,0,0,0,2,32
+Liepard,145,stat_points,4,,6.8%,,,32,0,21,0,13,0
+Liepard,145,stat_points,5,,4.0%,,,32,0,27,0,0,7
+Liepard,145,stat_points,6,,2.8%,,,21,0,22,0,23,0
+Liepard,145,stat_points,7,,2.5%,,,0,0,1,32,1,32
+Liepard,145,stat_points,8,,2.2%,,,32,0,15,0,19,0
+Liepard,145,stat_points,9,,1.8%,,,2,0,0,32,0,32
+Liepard,145,stat_points,10,,1.5%,,,32,0,1,0,1,32
+Liepard,145,ability,1,Prankster,100.0%,,,,,,,,

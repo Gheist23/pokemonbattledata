@@ -1,32 +1,37 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tyrantrum,254,move,1,Ice Fang,90.9%,,,,,,,,
-Tyrantrum,254,move,2,High Horsepower,72.7%,,,,,,,,
-Tyrantrum,254,move,3,Psychic Fangs,63.6%,,,,,,,,
-Tyrantrum,254,move,4,Thunder Fang,45.5%,,,,,,,,
-Tyrantrum,254,move,5,Outrage,27.3%,,,,,,,,
-Tyrantrum,254,move,6,Close Combat,27.3%,,,,,,,,
-Tyrantrum,254,move,7,Head Smash,27.3%,,,,,,,,
-Tyrantrum,254,move,8,Rock Slide,18.2%,,,,,,,,
-Tyrantrum,254,move,9,Crunch,9.1%,,,,,,,,
-Tyrantrum,254,move,10,Poison Fang,9.1%,,,,,,,,
-Tyrantrum,254,held_item,1,Choice Band,72.7%,,,,,,,,
-Tyrantrum,254,held_item,2,Choice Scarf,18.2%,,,,,,,,
-Tyrantrum,254,held_item,3,Assault Vest,9.1%,,,,,,,,
-Tyrantrum,254,teammate,1,Indeedee-F,,,,,,,,,
-Tyrantrum,254,teammate,2,Gardevoir,,,,,,,,,
-Tyrantrum,254,teammate,3,Torkoal,,,,,,,,,
-Tyrantrum,254,teammate,4,Whimsicott,,,,,,,,,
-Tyrantrum,254,teammate,5,Tsareena,,,,,,,,,
-Tyrantrum,254,teammate,6,Armarouge,,,,,,,,,
-Tyrantrum,254,teammate,7,Raichu,,,,,,,,,
-Tyrantrum,254,teammate,8,Typhlosion,,,,,,,,,
-Tyrantrum,254,teammate,9,Latios,,,,,,,,,
-Tyrantrum,254,teammate,10,Heatran,,,,,,,,,
-Tyrantrum,254,stat_alignment,1,Brave,54.5%,Attack,Speed,,,,,,
-Tyrantrum,254,stat_alignment,2,Adamant,45.5%,Attack,Sp. Atk,,,,,,
-Tyrantrum,254,stat_points,1,,45.5%,,,32,10,16,0,8,0
-Tyrantrum,254,stat_points,2,,27.3%,,,0,32,1,0,0,32
-Tyrantrum,254,stat_points,3,,18.2%,,,0,32,0,0,2,32
-Tyrantrum,254,stat_points,4,,9.1%,,,32,19,0,0,11,0
-Tyrantrum,254,ability,1,Strong Jaw,72.7%,,,,,,,,
-Tyrantrum,254,ability,2,Rock Head,27.3%,,,,,,,,
+Tyrantrum,250,move,1,Psychic Fangs,81.0%,,,,,,,,
+Tyrantrum,250,move,2,Ice Fang,47.6%,,,,,,,,
+Tyrantrum,250,move,3,High Horsepower,47.6%,,,,,,,,
+Tyrantrum,250,move,4,Head Smash,42.9%,,,,,,,,
+Tyrantrum,250,move,5,Outrage,33.3%,,,,,,,,
+Tyrantrum,250,move,6,Close Combat,33.3%,,,,,,,,
+Tyrantrum,250,move,7,Thunder Fang,23.8%,,,,,,,,
+Tyrantrum,250,move,8,Breaking Swipe,23.8%,,,,,,,,
+Tyrantrum,250,move,9,Ancient Power,19.0%,,,,,,,,
+Tyrantrum,250,move,10,Dragon Claw,19.0%,,,,,,,,
+Tyrantrum,250,held_item,1,Choice Band,47.6%,,,,,,,,
+Tyrantrum,250,held_item,2,Choice Scarf,28.6%,,,,,,,,
+Tyrantrum,250,held_item,3,Iron Ball,19.0%,,,,,,,,
+Tyrantrum,250,held_item,4,Assault Vest,4.8%,,,,,,,,
+Tyrantrum,250,teammate,1,Indeedee-F,,,,,,,,,
+Tyrantrum,250,teammate,2,Gardevoir,,,,,,,,,
+Tyrantrum,250,teammate,3,Torkoal,,,,,,,,,
+Tyrantrum,250,teammate,4,Whimsicott,,,,,,,,,
+Tyrantrum,250,teammate,5,Tsareena,,,,,,,,,
+Tyrantrum,250,teammate,6,Armarouge,,,,,,,,,
+Tyrantrum,250,teammate,7,Steelix,,,,,,,,,
+Tyrantrum,250,teammate,8,Tyranitar,,,,,,,,,
+Tyrantrum,250,teammate,9,Staraptor,,,,,,,,,
+Tyrantrum,250,teammate,10,Glaceon,,,,,,,,,
+Tyrantrum,250,stat_alignment,1,Brave,57.1%,Attack,Speed,,,,,,
+Tyrantrum,250,stat_alignment,2,Adamant,23.8%,Attack,Sp. Atk,,,,,,
+Tyrantrum,250,stat_alignment,3,Jolly,19.0%,Speed,Sp. Atk,,,,,,
+Tyrantrum,250,stat_points,1,,23.8%,,,32,10,16,0,8,0
+Tyrantrum,250,stat_points,2,,19.0%,,,2,32,0,0,0,32
+Tyrantrum,250,stat_points,3,,19.0%,,,2,32,0,0,32,0
+Tyrantrum,250,stat_points,4,,14.3%,,,0,32,1,0,0,32
+Tyrantrum,250,stat_points,5,,9.5%,,,0,32,0,0,2,32
+Tyrantrum,250,stat_points,6,,9.5%,,,32,32,0,0,2,0
+Tyrantrum,250,stat_points,7,,4.8%,,,32,19,0,0,11,0
+Tyrantrum,250,ability,1,Strong Jaw,57.1%,,,,,,,,
+Tyrantrum,250,ability,2,Rock Head,42.9%,,,,,,,,

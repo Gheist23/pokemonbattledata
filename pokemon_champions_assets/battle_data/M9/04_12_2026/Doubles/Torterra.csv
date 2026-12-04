@@ -1,47 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Torterra,196,move,1,Wood Hammer,72.9%,,,,,,,,
-Torterra,196,move,2,Headlong Rush,67.1%,,,,,,,,
-Torterra,196,move,3,Wide Guard,52.9%,,,,,,,,
-Torterra,196,move,4,Protect,50.6%,,,,,,,,
-Torterra,196,move,5,Shell Smash,45.9%,,,,,,,,
-Torterra,196,move,6,Rock Slide,17.6%,,,,,,,,
-Torterra,196,move,7,Earthquake,16.5%,,,,,,,,
-Torterra,196,move,8,Earth Power,15.3%,,,,,,,,
-Torterra,196,move,9,Giga Drain,12.9%,,,,,,,,
-Torterra,196,move,10,High Horsepower,12.9%,,,,,,,,
-Torterra,196,held_item,1,White Herb,43.5%,,,,,,,,
-Torterra,196,held_item,2,Rocky Helmet,17.6%,,,,,,,,
-Torterra,196,held_item,3,Assault Vest,15.3%,,,,,,,,
-Torterra,196,held_item,4,Electric Seed,12.9%,,,,,,,,
-Torterra,196,held_item,5,Focus Sash,3.5%,,,,,,,,
-Torterra,196,held_item,6,Psychic Seed,3.5%,,,,,,,,
-Torterra,196,held_item,7,Mirror Herb,1.2%,,,,,,,,
-Torterra,196,held_item,8,Quick Claw,1.2%,,,,,,,,
-Torterra,196,held_item,9,Soft Sand,1.2%,,,,,,,,
-Torterra,196,teammate,1,Raichu,,,,,,,,,
-Torterra,196,teammate,2,Heatran,,,,,,,,,
-Torterra,196,teammate,3,Talonflame,,,,,,,,,
-Torterra,196,teammate,4,Snorlax,,,,,,,,,
-Torterra,196,teammate,5,Regidrago,,,,,,,,,
-Torterra,196,teammate,6,Farigiraf,,,,,,,,,
-Torterra,196,teammate,7,Meganium,,,,,,,,,
-Torterra,196,teammate,8,Pawmot,,,,,,,,,
-Torterra,196,teammate,9,Ninetales-Alola,,,,,,,,,
-Torterra,196,teammate,10,Dragonite,,,,,,,,,
-Torterra,196,stat_alignment,1,Adamant,49.4%,Attack,Sp. Atk,,,,,,
-Torterra,196,stat_alignment,2,Brave,18.8%,Attack,Speed,,,,,,
-Torterra,196,stat_alignment,3,Modest,15.3%,Sp. Atk,Attack,,,,,,
-Torterra,196,stat_alignment,4,Jolly,12.9%,Speed,Sp. Atk,,,,,,
-Torterra,196,stat_alignment,5,Relaxed,3.5%,Defense,Speed,,,,,,
-Torterra,196,stat_points,1,,20.0%,,,32,32,0,0,2,0
-Torterra,196,stat_points,2,,15.3%,,,2,32,0,0,0,32
-Torterra,196,stat_points,3,,14.1%,,,4,32,0,0,0,30
-Torterra,196,stat_points,4,,12.9%,,,8,0,0,32,0,26
-Torterra,196,stat_points,5,,9.4%,,,3,31,0,0,32,0
-Torterra,196,stat_points,6,,9.4%,,,11,32,0,0,0,23
-Torterra,196,stat_points,7,,5.9%,,,31,31,0,0,4,0
-Torterra,196,stat_points,8,,3.5%,,,11,32,0,0,4,19
-Torterra,196,stat_points,9,,3.5%,,,32,19,15,0,0,0
-Torterra,196,stat_points,10,,2.4%,,,15,0,0,32,0,19
-Torterra,196,ability,1,Shell Armor,71.8%,,,,,,,,
-Torterra,196,ability,2,Overgrow,28.2%,,,,,,,,
+Torterra,175,move,1,Wood Hammer,75.9%,,,,,,,,
+Torterra,175,move,2,Wide Guard,73.5%,,,,,,,,
+Torterra,175,move,3,Headlong Rush,56.6%,,,,,,,,
+Torterra,175,move,4,Protect,37.3%,,,,,,,,
+Torterra,175,move,5,Earthquake,30.7%,,,,,,,,
+Torterra,175,move,6,Shell Smash,28.3%,,,,,,,,
+Torterra,175,move,7,Worry Seed,20.5%,,,,,,,,
+Torterra,175,move,8,Heavy Slam,14.5%,,,,,,,,
+Torterra,175,move,9,Trailblaze,13.9%,,,,,,,,
+Torterra,175,move,10,High Horsepower,12.0%,,,,,,,,
+Torterra,175,held_item,1,White Herb,36.1%,,,,,,,,
+Torterra,175,held_item,2,Mirror Herb,20.5%,,,,,,,,
+Torterra,175,held_item,3,Rocky Helmet,19.3%,,,,,,,,
+Torterra,175,held_item,4,Assault Vest,9.0%,,,,,,,,
+Torterra,175,held_item,5,Electric Seed,6.6%,,,,,,,,
+Torterra,175,held_item,6,Focus Sash,3.0%,,,,,,,,
+Torterra,175,held_item,7,Occa Berry,1.8%,,,,,,,,
+Torterra,175,held_item,8,Psychic Seed,1.8%,,,,,,,,
+Torterra,175,held_item,9,Yache Berry,0.6%,,,,,,,,
+Torterra,175,held_item,10,Quick Claw,0.6%,,,,,,,,
+Torterra,175,teammate,1,Heatran,,,,,,,,,
+Torterra,175,teammate,2,Talonflame,,,,,,,,,
+Torterra,175,teammate,3,Dondozo,,,,,,,,,
+Torterra,175,teammate,4,Tatsugiri,,,,,,,,,
+Torterra,175,teammate,5,Latios,,,,,,,,,
+Torterra,175,teammate,6,Regidrago,,,,,,,,,
+Torterra,175,teammate,7,Garchomp,,,,,,,,,
+Torterra,175,teammate,8,Meganium,,,,,,,,,
+Torterra,175,teammate,9,Pawmot,,,,,,,,,
+Torterra,175,teammate,10,Snorlax,,,,,,,,,
+Torterra,175,stat_alignment,1,Adamant,66.3%,Attack,Sp. Atk,,,,,,
+Torterra,175,stat_alignment,2,Jolly,11.4%,Speed,Sp. Atk,,,,,,
+Torterra,175,stat_alignment,3,Brave,11.4%,Attack,Speed,,,,,,
+Torterra,175,stat_alignment,4,Modest,9.0%,Sp. Atk,Attack,,,,,,
+Torterra,175,stat_alignment,5,Relaxed,1.8%,Defense,Speed,,,,,,
+Torterra,175,stat_points,1,,22.3%,,,32,32,0,0,2,0
+Torterra,175,stat_points,2,,20.5%,,,2,32,32,0,0,0
+Torterra,175,stat_points,3,,13.9%,,,11,32,0,0,0,23
+Torterra,175,stat_points,4,,11.4%,,,2,32,0,0,0,32
+Torterra,175,stat_points,5,,7.2%,,,4,32,0,0,0,30
+Torterra,175,stat_points,6,,6.6%,,,8,0,0,32,0,26
+Torterra,175,stat_points,7,,4.8%,,,3,31,0,0,32,0
+Torterra,175,stat_points,8,,3.6%,,,32,19,15,0,0,0
+Torterra,175,stat_points,9,,3.0%,,,31,31,0,0,4,0
+Torterra,175,stat_points,10,,2.4%,,,15,0,0,32,0,19
+Torterra,175,ability,1,Shell Armor,74.7%,,,,,,,,
+Torterra,175,ability,2,Overgrow,25.3%,,,,,,,,

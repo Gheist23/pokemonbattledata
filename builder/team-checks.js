@@ -14,6 +14,7 @@
 import { compact } from "./engine.js";
 import { selfKo } from "./self-cost.js";
 import { megaExclusivityOn } from "./mega-exclusivity.js";
+import { COUNTS as OWN_TAILWIND_COUNTS, GATE as OWN_TAILWIND_GATE, SETTERS_KEY as OWN_TAILWIND_SETTERS_KEY, THRESHOLD as OWN_TAILWIND_THRESHOLD, excusedText as ownTailwindText, ownTailwindOn, tailwindSetters } from "./speed-tiers-own-tailwind.js";
 
 export const ARCHETYPE_CHECK_ID = "archetype_fit";
 
@@ -1520,6 +1521,16 @@ export class TeamChecks {
       const word = countWord(cluster.size);
       const summary = `${word} of your ${countWord(filled.length)} sit between ${speedText(cluster.low)} and ${speedText(cluster.high)}`;
       const named = simpleJoin([...cluster.members], 6);
+      // V580 (builder/speed-tiers-own-tailwind.js). The Fix below tells the team to carry its own
+      // Tailwind, and a team that already does has answered the opposing one: both sides doubled,
+      // the order holds. So, like the Trick Room gate, the row is good -- but it names the cluster.
+      const setters = ownTailwindOn(this.ev) ? tailwindSetters(filled) : [];
+      if (setters.length) {
+        OWN_TAILWIND_COUNTS.excused += 1;
+        const text = ownTailwindText(setters, summary, named);
+        return this.row("speed_tiers", "good", text.summary, withNote(text.why, context), "", 0, OWN_TAILWIND_THRESHOLD,
+          { ...extra, speed_gate_v514: OWN_TAILWIND_GATE, speed_flip_v514: {}, [OWN_TAILWIND_SETTERS_KEY]: setters.map((s) => s.name) });
+      }
       // NO TOP-X POKEMON CAN MAKE THE FLIP, so the row may not say one does. It used to
       // answer "One Tailwind or Icy Wind changes the order for all four at once" -- a positive
       // claim about a reorder the loop above has just established no Top X opponent produces

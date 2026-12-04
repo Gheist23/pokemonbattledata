@@ -606,12 +606,18 @@ Garchomp,1,ability,1,Rough Skin,94%,,,,,,,,`;
    * One small file for the whole site, fetched once per visit while a profile
    * is opening, rather than a line per item baked into each of the ~2,700
    * generated pages. A failure here never fails the profile: the popover then
-   * simply says no effect text is on file. */
+   * simply says no effect text is on file.
+   *
+   * It carries the data version like every CSV does. fetchJson asks for
+   * force-cache, which hands back ANY stored copy without asking the server, so
+   * an unversioned URL kept a returning visitor on the file from their first
+   * visit: every Ability added since (Dragon's Maw, Water Compaction, the whole
+   * M-D roster) said no effect text was on file while the live file had it. */
   async function ensureEffectDescriptions() {
     if (state.effectDescriptions) return state.effectDescriptions;
     let raw = {};
     try {
-      raw = await fetchJson("data/descriptions.json");
+      raw = await fetchJson("data/descriptions.json", { version: state.dataVersion });
     } catch {
       raw = {};
     }

@@ -1,38 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gourgeist-Super,204,move,1,Explosion,100.0%,,,,,,,,
-Gourgeist-Super,204,move,2,Poltergeist,82.6%,,,,,,,,
-Gourgeist-Super,204,move,3,Trick Room,46.4%,,,,,,,,
-Gourgeist-Super,204,move,4,Curse,33.3%,,,,,,,,
-Gourgeist-Super,204,move,5,Foul Play,31.9%,,,,,,,,
-Gourgeist-Super,204,move,6,Pain Split,29.0%,,,,,,,,
-Gourgeist-Super,204,move,7,Power Whip,20.3%,,,,,,,,
-Gourgeist-Super,204,move,8,Self-Destruct,15.9%,,,,,,,,
-Gourgeist-Super,204,move,9,Protect,15.9%,,,,,,,,
-Gourgeist-Super,204,move,10,Destiny Bond,15.9%,,,,,,,,
-Gourgeist-Super,204,held_item,1,Choice Band,39.1%,,,,,,,,
-Gourgeist-Super,204,held_item,2,Life Orb,33.3%,,,,,,,,
-Gourgeist-Super,204,held_item,3,Focus Sash,14.5%,,,,,,,,
-Gourgeist-Super,204,held_item,4,Assault Vest,10.1%,,,,,,,,
-Gourgeist-Super,204,held_item,5,Normal Gem,2.9%,,,,,,,,
-Gourgeist-Super,204,teammate,1,Dondozo,,,,,,,,,
-Gourgeist-Super,204,teammate,2,Tatsugiri,,,,,,,,,
-Gourgeist-Super,204,teammate,3,Froslass,,,,,,,,,
-Gourgeist-Super,204,teammate,4,Sableye,,,,,,,,,
-Gourgeist-Super,204,teammate,5,Chandelure,,,,,,,,,
-Gourgeist-Super,204,teammate,6,Golurk,,,,,,,,,
-Gourgeist-Super,204,teammate,7,Basculegion,,,,,,,,,
-Gourgeist-Super,204,teammate,8,Glimmora,,,,,,,,,
-Gourgeist-Super,204,teammate,9,Gengar,,,,,,,,,
-Gourgeist-Super,204,teammate,10,Metagross,,,,,,,,,
-Gourgeist-Super,204,stat_alignment,1,Brave,50.7%,Attack,Speed,,,,,,
-Gourgeist-Super,204,stat_alignment,2,Adamant,39.1%,Attack,Sp. Atk,,,,,,
-Gourgeist-Super,204,stat_alignment,3,Impish,10.1%,Defense,Sp. Atk,,,,,,
-Gourgeist-Super,204,stat_points,1,,50.7%,,,32,32,0,0,2,0
-Gourgeist-Super,204,stat_points,2,,18.8%,,,2,32,0,0,32,0
-Gourgeist-Super,204,stat_points,3,,11.6%,,,2,32,0,0,0,32
-Gourgeist-Super,204,stat_points,4,,10.1%,,,31,30,0,0,5,0
-Gourgeist-Super,204,stat_points,5,,4.3%,,,0,32,0,0,0,32
-Gourgeist-Super,204,stat_points,6,,2.9%,,,20,32,0,0,7,7
-Gourgeist-Super,204,stat_points,7,,1.4%,,,31,11,0,0,24,0
-Gourgeist-Super,204,ability,1,Frisk,85.5%,,,,,,,,
-Gourgeist-Super,204,ability,2,Insomnia,14.5%,,,,,,,,
+Gourgeist-Super,199,move,1,Explosion,91.9%,,,,,,,,
+Gourgeist-Super,199,move,2,Poltergeist,76.6%,,,,,,,,
+Gourgeist-Super,199,move,3,Trick Room,57.7%,,,,,,,,
+Gourgeist-Super,199,move,4,Curse,39.6%,,,,,,,,
+Gourgeist-Super,199,move,5,Foul Play,25.2%,,,,,,,,
+Gourgeist-Super,199,move,6,Power Whip,23.4%,,,,,,,,
+Gourgeist-Super,199,move,7,Pain Split,18.0%,,,,,,,,
+Gourgeist-Super,199,move,8,Protect,12.6%,,,,,,,,
+Gourgeist-Super,199,move,9,Self-Destruct,9.9%,,,,,,,,
+Gourgeist-Super,199,move,10,Destiny Bond,9.9%,,,,,,,,
+Gourgeist-Super,199,held_item,1,Life Orb,36.9%,,,,,,,,
+Gourgeist-Super,199,held_item,2,Choice Band,27.0%,,,,,,,,
+Gourgeist-Super,199,held_item,3,Focus Sash,12.6%,,,,,,,,
+Gourgeist-Super,199,held_item,4,Assault Vest,11.7%,,,,,,,,
+Gourgeist-Super,199,held_item,5,Wide Lens,5.4%,,,,,,,,
+Gourgeist-Super,199,held_item,6,Occa Berry,2.7%,,,,,,,,
+Gourgeist-Super,199,held_item,7,Choice Scarf,1.8%,,,,,,,,
+Gourgeist-Super,199,held_item,8,Normal Gem,1.8%,,,,,,,,
+Gourgeist-Super,199,teammate,1,Dondozo,,,,,,,,,
+Gourgeist-Super,199,teammate,2,Tatsugiri,,,,,,,,,
+Gourgeist-Super,199,teammate,3,Froslass,,,,,,,,,
+Gourgeist-Super,199,teammate,4,Sableye,,,,,,,,,
+Gourgeist-Super,199,teammate,5,Chandelure,,,,,,,,,
+Gourgeist-Super,199,teammate,6,Golurk,,,,,,,,,
+Gourgeist-Super,199,teammate,7,Basculegion,,,,,,,,,
+Gourgeist-Super,199,teammate,8,Glimmora,,,,,,,,,
+Gourgeist-Super,199,teammate,9,Lopunny,,,,,,,,,
+Gourgeist-Super,199,teammate,10,Gengar,,,,,,,,,
+Gourgeist-Super,199,stat_alignment,1,Brave,47.7%,Attack,Speed,,,,,,
+Gourgeist-Super,199,stat_alignment,2,Adamant,27.0%,Attack,Sp. Atk,,,,,,
+Gourgeist-Super,199,stat_alignment,3,Impish,11.7%,Defense,Sp. Atk,,,,,,
+Gourgeist-Super,199,stat_alignment,4,Jolly,5.4%,Speed,Sp. Atk,,,,,,
+Gourgeist-Super,199,stat_alignment,5,Careful,5.4%,Sp. Def,Sp. Atk,,,,,,
+Gourgeist-Super,199,stat_alignment,6,Sassy,2.7%,Sp. Def,Speed,,,,,,
+Gourgeist-Super,199,stat_points,1,,47.7%,,,32,32,0,0,2,0
+Gourgeist-Super,199,stat_points,2,,12.6%,,,2,32,0,0,0,32
+Gourgeist-Super,199,stat_points,3,,11.7%,,,2,32,0,0,32,0
+Gourgeist-Super,199,stat_points,4,,11.7%,,,31,30,0,0,5,0
+Gourgeist-Super,199,stat_points,5,,5.4%,,,10,20,0,0,30,6
+Gourgeist-Super,199,stat_points,6,,2.7%,,,0,32,0,0,0,32
+Gourgeist-Super,199,stat_points,7,,2.7%,,,13,32,0,0,5,16
+Gourgeist-Super,199,stat_points,8,,2.7%,,,26,0,25,0,15,0
+Gourgeist-Super,199,stat_points,9,,1.8%,,,20,32,0,0,7,7
+Gourgeist-Super,199,stat_points,10,,0.9%,,,31,11,0,0,24,0
+Gourgeist-Super,199,ability,1,Frisk,88.3%,,,,,,,,
+Gourgeist-Super,199,ability,2,Insomnia,11.7%,,,,,,,,

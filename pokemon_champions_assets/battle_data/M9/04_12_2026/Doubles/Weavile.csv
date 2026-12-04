@@ -1,46 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Weavile,90,move,1,Fake Out,90.6%,,,,,,,,
-Weavile,90,move,2,Knock Off,68.6%,,,,,,,,
-Weavile,90,move,3,Triple Axel,68.0%,,,,,,,,
-Weavile,90,move,4,Ice Spinner,31.3%,,,,,,,,
-Weavile,90,move,5,Protect,29.0%,,,,,,,,
-Weavile,90,move,6,Throat Chop,27.6%,,,,,,,,
-Weavile,90,move,7,Ice Shard,19.6%,,,,,,,,
-Weavile,90,move,8,Surf,17.0%,,,,,,,,
-Weavile,90,move,9,Low Kick,14.2%,,,,,,,,
-Weavile,90,move,10,Feint,7.9%,,,,,,,,
-Weavile,90,held_item,1,Focus Sash,53.8%,,,,,,,,
-Weavile,90,held_item,2,Wide Lens,22.1%,,,,,,,,
-Weavile,90,held_item,3,Life Orb,10.8%,,,,,,,,
-Weavile,90,held_item,4,Never-Melt Ice,4.1%,,,,,,,,
-Weavile,90,held_item,5,Assault Vest,3.8%,,,,,,,,
-Weavile,90,held_item,6,White Herb,2.3%,,,,,,,,
-Weavile,90,held_item,7,Roseli Berry,1.4%,,,,,,,,
-Weavile,90,held_item,8,Choice Band,0.8%,,,,,,,,
-Weavile,90,held_item,9,King's Rock,0.6%,,,,,,,,
-Weavile,90,held_item,10,Black Glasses,0.3%,,,,,,,,
-Weavile,90,teammate,1,Rillaboom,,,,,,,,,
-Weavile,90,teammate,2,Heatran,,,,,,,,,
-Weavile,90,teammate,3,Whimsicott,,,,,,,,,
-Weavile,90,teammate,4,Primarina,,,,,,,,,
-Weavile,90,teammate,5,Charizard,,,,,,,,,
-Weavile,90,teammate,6,Regieleki,,,,,,,,,
-Weavile,90,teammate,7,Salamence,,,,,,,,,
-Weavile,90,teammate,8,Sneasler,,,,,,,,,
-Weavile,90,teammate,9,Raichu,,,,,,,,,
-Weavile,90,teammate,10,Garchomp,,,,,,,,,
-Weavile,90,stat_alignment,1,Jolly,86.8%,Speed,Sp. Atk,,,,,,
-Weavile,90,stat_alignment,2,Adamant,11.5%,Attack,Sp. Atk,,,,,,
-Weavile,90,stat_alignment,3,Naive,1.7%,Speed,Sp. Def,,,,,,
-Weavile,90,stat_points,1,,72.1%,,,2,32,0,0,0,32
-Weavile,90,stat_points,2,,7.5%,,,1,32,1,0,0,32
-Weavile,90,stat_points,3,,6.9%,,,0,32,2,0,0,32
-Weavile,90,stat_points,4,,3.0%,,,16,10,0,0,8,32
-Weavile,90,stat_points,5,,2.4%,,,3,32,0,0,0,31
-Weavile,90,stat_points,6,,1.8%,,,1,32,0,0,1,32
-Weavile,90,stat_points,7,,1.1%,,,5,32,1,0,0,28
-Weavile,90,stat_points,8,,0.8%,,,0,31,3,0,1,31
-Weavile,90,stat_points,9,,0.8%,,,0,32,0,0,0,32
-Weavile,90,stat_points,10,,0.7%,,,0,32,0,0,1,32
-Weavile,90,ability,1,Pickpocket,58.9%,,,,,,,,
-Weavile,90,ability,2,Pressure,41.1%,,,,,,,,
+Weavile,87,move,1,Fake Out,88.3%,,,,,,,,
+Weavile,87,move,2,Triple Axel,67.3%,,,,,,,,
+Weavile,87,move,3,Knock Off,66.3%,,,,,,,,
+Weavile,87,move,4,Ice Spinner,29.0%,,,,,,,,
+Weavile,87,move,5,Protect,28.1%,,,,,,,,
+Weavile,87,move,6,Throat Chop,27.3%,,,,,,,,
+Weavile,87,move,7,Ice Shard,19.4%,,,,,,,,
+Weavile,87,move,8,Low Kick,16.3%,,,,,,,,
+Weavile,87,move,9,Surf,15.4%,,,,,,,,
+Weavile,87,move,10,Beat Up,6.5%,,,,,,,,
+Weavile,87,held_item,1,Focus Sash,47.0%,,,,,,,,
+Weavile,87,held_item,2,Wide Lens,24.3%,,,,,,,,
+Weavile,87,held_item,3,Life Orb,12.8%,,,,,,,,
+Weavile,87,held_item,4,Never-Melt Ice,3.5%,,,,,,,,
+Weavile,87,held_item,5,White Herb,3.3%,,,,,,,,
+Weavile,87,held_item,6,Assault Vest,3.3%,,,,,,,,
+Weavile,87,held_item,7,Eject Button,1.5%,,,,,,,,
+Weavile,87,held_item,8,Choice Scarf,1.0%,,,,,,,,
+Weavile,87,held_item,9,Roseli Berry,1.0%,,,,,,,,
+Weavile,87,held_item,10,Choice Band,0.8%,,,,,,,,
+Weavile,87,teammate,1,Heatran,,,,,,,,,
+Weavile,87,teammate,2,Rillaboom,,,,,,,,,
+Weavile,87,teammate,3,Whimsicott,,,,,,,,,
+Weavile,87,teammate,4,Charizard,,,,,,,,,
+Weavile,87,teammate,5,Primarina,,,,,,,,,
+Weavile,87,teammate,6,Regieleki,,,,,,,,,
+Weavile,87,teammate,7,Sneasler,,,,,,,,,
+Weavile,87,teammate,8,Garchomp,,,,,,,,,
+Weavile,87,teammate,9,Salamence,,,,,,,,,
+Weavile,87,teammate,10,Indeedee-F,,,,,,,,,
+Weavile,87,stat_alignment,1,Jolly,85.4%,Speed,Sp. Atk,,,,,,
+Weavile,87,stat_alignment,2,Adamant,12.1%,Attack,Sp. Atk,,,,,,
+Weavile,87,stat_alignment,3,Naive,1.2%,Speed,Sp. Def,,,,,,
+Weavile,87,stat_alignment,4,Hasty,0.9%,Speed,Defense,,,,,,
+Weavile,87,stat_alignment,5,Brave,0.3%,Attack,Speed,,,,,,
+Weavile,87,stat_alignment,6,Timid,0.2%,Speed,Attack,,,,,,
+Weavile,87,stat_points,1,,67.1%,,,2,32,0,0,0,32
+Weavile,87,stat_points,2,,10.1%,,,1,32,1,0,0,32
+Weavile,87,stat_points,3,,5.8%,,,0,32,2,0,0,32
+Weavile,87,stat_points,4,,2.9%,,,0,31,3,0,0,32
+Weavile,87,stat_points,5,,2.7%,,,16,10,0,0,8,32
+Weavile,87,stat_points,6,,2.2%,,,0,32,0,0,0,32
+Weavile,87,stat_points,7,,2.0%,,,1,32,0,0,1,32
+Weavile,87,stat_points,8,,1.6%,,,3,32,0,0,0,31
+Weavile,87,stat_points,9,,1.1%,,,0,32,3,0,0,31
+Weavile,87,stat_points,10,,0.8%,,,5,32,1,0,0,28
+Weavile,87,ability,1,Pickpocket,52.2%,,,,,,,,
+Weavile,87,ability,2,Pressure,47.8%,,,,,,,,

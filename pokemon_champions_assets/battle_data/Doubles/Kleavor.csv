@@ -1,44 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kleavor,107,move,1,Stone Axe,94.5%,,,,,,,,
-Kleavor,107,move,2,X-Scissor,90.3%,,,,,,,,
-Kleavor,107,move,3,Protect,64.7%,,,,,,,,
-Kleavor,107,move,4,Night Slash,50.4%,,,,,,,,
-Kleavor,107,move,5,Tailwind,27.5%,,,,,,,,
-Kleavor,107,move,6,U-turn,17.6%,,,,,,,,
-Kleavor,107,move,7,Close Combat,15.8%,,,,,,,,
-Kleavor,107,move,8,Rock Slide,12.2%,,,,,,,,
-Kleavor,107,move,9,Aerial Ace,8.0%,,,,,,,,
-Kleavor,107,move,10,Feint,5.5%,,,,,,,,
-Kleavor,107,held_item,1,Focus Sash,33.8%,,,,,,,,
-Kleavor,107,held_item,2,Life Orb,22.3%,,,,,,,,
-Kleavor,107,held_item,3,Wide Lens,15.3%,,,,,,,,
-Kleavor,107,held_item,4,Choice Scarf,14.7%,,,,,,,,
-Kleavor,107,held_item,5,White Herb,11.6%,,,,,,,,
-Kleavor,107,held_item,6,Choice Band,1.9%,,,,,,,,
-Kleavor,107,held_item,7,Assault Vest,0.4%,,,,,,,,
-Kleavor,107,teammate,1,Whimsicott,,,,,,,,,
-Kleavor,107,teammate,2,Sneasler,,,,,,,,,
-Kleavor,107,teammate,3,Garchomp,,,,,,,,,
-Kleavor,107,teammate,4,Rillaboom,,,,,,,,,
-Kleavor,107,teammate,5,Basculegion,,,,,,,,,
-Kleavor,107,teammate,6,Indeedee-F,,,,,,,,,
-Kleavor,107,teammate,7,Farigiraf,,,,,,,,,
-Kleavor,107,teammate,8,Dondozo,,,,,,,,,
-Kleavor,107,teammate,9,Tatsugiri,,,,,,,,,
-Kleavor,107,teammate,10,Indeedee,,,,,,,,,
-Kleavor,107,stat_alignment,1,Adamant,71.4%,Attack,Sp. Atk,,,,,,
-Kleavor,107,stat_alignment,2,Jolly,21.8%,Speed,Sp. Atk,,,,,,
-Kleavor,107,stat_alignment,3,Brave,6.7%,Attack,Speed,,,,,,
-Kleavor,107,stat_alignment,4,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
-Kleavor,107,stat_points,1,,40.6%,,,2,32,0,0,0,32
-Kleavor,107,stat_points,2,,22.7%,,,0,32,2,0,0,32
-Kleavor,107,stat_points,3,,8.6%,,,26,27,0,0,10,3
-Kleavor,107,stat_points,4,,8.2%,,,9,32,0,0,25,0
-Kleavor,107,stat_points,5,,5.0%,,,4,32,2,0,0,28
-Kleavor,107,stat_points,6,,3.8%,,,0,32,0,0,2,32
-Kleavor,107,stat_points,7,,2.9%,,,20,31,0,0,0,15
-Kleavor,107,stat_points,8,,2.3%,,,5,32,0,0,0,10
-Kleavor,107,stat_points,9,,2.1%,,,26,32,0,0,0,8
-Kleavor,107,stat_points,10,,1.7%,,,3,32,0,0,0,31
-Kleavor,107,ability,1,Sharpness,94.5%,,,,,,,,
-Kleavor,107,ability,2,Sheer Force,5.5%,,,,,,,,
+Kleavor,110,move,1,Stone Axe,95.9%,,,,,,,,
+Kleavor,110,move,2,X-Scissor,89.5%,,,,,,,,
+Kleavor,110,move,3,Protect,64.5%,,,,,,,,
+Kleavor,110,move,4,Night Slash,46.3%,,,,,,,,
+Kleavor,110,move,5,Close Combat,23.9%,,,,,,,,
+Kleavor,110,move,6,Tailwind,21.8%,,,,,,,,
+Kleavor,110,move,7,U-turn,17.5%,,,,,,,,
+Kleavor,110,move,8,Rock Slide,14.8%,,,,,,,,
+Kleavor,110,move,9,Aerial Ace,7.0%,,,,,,,,
+Kleavor,110,move,10,Feint,5.5%,,,,,,,,
+Kleavor,110,held_item,1,Focus Sash,28.3%,,,,,,,,
+Kleavor,110,held_item,2,Life Orb,25.7%,,,,,,,,
+Kleavor,110,held_item,3,Wide Lens,15.2%,,,,,,,,
+Kleavor,110,held_item,4,Choice Scarf,14.9%,,,,,,,,
+Kleavor,110,held_item,5,White Herb,9.0%,,,,,,,,
+Kleavor,110,held_item,6,Choice Band,3.2%,,,,,,,,
+Kleavor,110,held_item,7,Assault Vest,1.5%,,,,,,,,
+Kleavor,110,held_item,8,Silver Powder,0.7%,,,,,,,,
+Kleavor,110,held_item,9,Hard Stone,0.7%,,,,,,,,
+Kleavor,110,held_item,10,Leftovers,0.4%,,,,,,,,
+Kleavor,110,teammate,1,Whimsicott,,,,,,,,,
+Kleavor,110,teammate,2,Sneasler,,,,,,,,,
+Kleavor,110,teammate,3,Rillaboom,,,,,,,,,
+Kleavor,110,teammate,4,Garchomp,,,,,,,,,
+Kleavor,110,teammate,5,Basculegion,,,,,,,,,
+Kleavor,110,teammate,6,Heatran,,,,,,,,,
+Kleavor,110,teammate,7,Raichu,,,,,,,,,
+Kleavor,110,teammate,8,Indeedee-F,,,,,,,,,
+Kleavor,110,teammate,9,Farigiraf,,,,,,,,,
+Kleavor,110,teammate,10,Staraptor,,,,,,,,,
+Kleavor,110,stat_alignment,1,Adamant,69.3%,Attack,Sp. Atk,,,,,,
+Kleavor,110,stat_alignment,2,Jolly,23.9%,Speed,Sp. Atk,,,,,,
+Kleavor,110,stat_alignment,3,Brave,4.8%,Attack,Speed,,,,,,
+Kleavor,110,stat_alignment,4,Naive,0.7%,Speed,Sp. Def,,,,,,
+Kleavor,110,stat_alignment,5,Sassy,0.6%,Sp. Def,Speed,,,,,,
+Kleavor,110,stat_alignment,6,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
+Kleavor,110,stat_alignment,7,Hasty,0.3%,Speed,Defense,,,,,,
+Kleavor,110,stat_points,1,,43.8%,,,2,32,0,0,0,32
+Kleavor,110,stat_points,2,,21.0%,,,0,32,2,0,0,32
+Kleavor,110,stat_points,3,,7.5%,,,9,32,0,0,25,0
+Kleavor,110,stat_points,4,,6.2%,,,26,27,0,0,10,3
+Kleavor,110,stat_points,5,,4.8%,,,4,32,2,0,0,28
+Kleavor,110,stat_points,6,,4.6%,,,0,32,0,0,2,32
+Kleavor,110,stat_points,7,,2.2%,,,5,32,0,0,0,10
+Kleavor,110,stat_points,8,,2.1%,,,20,31,0,0,0,15
+Kleavor,110,stat_points,9,,1.5%,,,3,32,0,0,0,31
+Kleavor,110,stat_points,10,,1.5%,,,26,32,0,0,0,8
+Kleavor,110,ability,1,Sharpness,95.4%,,,,,,,,
+Kleavor,110,ability,2,Sheer Force,4.1%,,,,,,,,
+Kleavor,110,ability,3,Swarm,0.4%,,,,,,,,

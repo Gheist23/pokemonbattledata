@@ -1,38 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Inteleon,166,move,1,Snipe Shot,85.0%,,,,,,,,
-Inteleon,166,move,2,Ice Beam,62.1%,,,,,,,,
-Inteleon,166,move,3,Protect,52.9%,,,,,,,,
-Inteleon,166,move,4,Flip Turn,30.7%,,,,,,,,
-Inteleon,166,move,5,Dark Pulse,28.6%,,,,,,,,
-Inteleon,166,move,6,Soak,27.9%,,,,,,,,
-Inteleon,166,move,7,Icy Wind,21.4%,,,,,,,,
-Inteleon,166,move,8,Vacuum Wave,14.3%,,,,,,,,
-Inteleon,166,move,9,Focus Energy,10.7%,,,,,,,,
-Inteleon,166,move,10,Blizzard,9.3%,,,,,,,,
-Inteleon,166,held_item,1,Scope Lens,47.9%,,,,,,,,
-Inteleon,166,held_item,2,Choice Scarf,27.1%,,,,,,,,
-Inteleon,166,held_item,3,Focus Sash,20.7%,,,,,,,,
-Inteleon,166,held_item,4,Rindo Berry,2.1%,,,,,,,,
-Inteleon,166,held_item,5,Life Orb,2.1%,,,,,,,,
-Inteleon,166,teammate,1,Armarouge,,,,,,,,,
-Inteleon,166,teammate,2,Indeedee-F,,,,,,,,,
-Inteleon,166,teammate,3,Sneasler,,,,,,,,,
-Inteleon,166,teammate,4,Raichu,,,,,,,,,
-Inteleon,166,teammate,5,Froslass,,,,,,,,,
-Inteleon,166,teammate,6,Talonflame,,,,,,,,,
-Inteleon,166,teammate,7,Regieleki,,,,,,,,,
-Inteleon,166,teammate,8,Absol,,,,,,,,,
-Inteleon,166,teammate,9,Whimsicott,,,,,,,,,
-Inteleon,166,teammate,10,Tsareena,,,,,,,,,
-Inteleon,166,stat_alignment,1,Timid,75.7%,Speed,Attack,,,,,,
-Inteleon,166,stat_alignment,2,Modest,13.6%,Sp. Atk,Attack,,,,,,
-Inteleon,166,stat_alignment,3,Mild,10.7%,Sp. Atk,Defense,,,,,,
-Inteleon,166,stat_points,1,,48.6%,,,2,0,0,32,0,32
-Inteleon,166,stat_points,2,,20.7%,,,0,0,0,32,2,32
-Inteleon,166,stat_points,3,,14.3%,,,0,0,2,32,0,32
-Inteleon,166,stat_points,4,,7.1%,,,1,0,0,32,0,32
-Inteleon,166,stat_points,5,,5.0%,,,0,0,1,32,1,32
-Inteleon,166,stat_points,6,,3.6%,,,0,0,4,32,0,30
-Inteleon,166,stat_points,7,,0.7%,,,3,0,0,32,0,30
-Inteleon,166,ability,1,Sniper,91.4%,,,,,,,,
-Inteleon,166,ability,2,Torrent,8.6%,,,,,,,,
+Inteleon,157,move,1,Snipe Shot,91.8%,,,,,,,,
+Inteleon,157,move,2,Ice Beam,64.2%,,,,,,,,
+Inteleon,157,move,3,Protect,45.1%,,,,,,,,
+Inteleon,157,move,4,Dark Pulse,35.4%,,,,,,,,
+Inteleon,157,move,5,Flip Turn,31.5%,,,,,,,,
+Inteleon,157,move,6,Soak,27.2%,,,,,,,,
+Inteleon,157,move,7,Icy Wind,21.0%,,,,,,,,
+Inteleon,157,move,8,Taunt,13.6%,,,,,,,,
+Inteleon,157,move,9,Aqua Jet,13.6%,,,,,,,,
+Inteleon,157,move,10,Focus Energy,10.9%,,,,,,,,
+Inteleon,157,held_item,1,Scope Lens,42.4%,,,,,,,,
+Inteleon,157,held_item,2,Choice Scarf,33.9%,,,,,,,,
+Inteleon,157,held_item,3,Focus Sash,18.7%,,,,,,,,
+Inteleon,157,held_item,4,Life Orb,2.3%,,,,,,,,
+Inteleon,157,held_item,5,Mystic Water,1.6%,,,,,,,,
+Inteleon,157,held_item,6,Rindo Berry,1.2%,,,,,,,,
+Inteleon,157,teammate,1,Armarouge,,,,,,,,,
+Inteleon,157,teammate,2,Indeedee-F,,,,,,,,,
+Inteleon,157,teammate,3,Sneasler,,,,,,,,,
+Inteleon,157,teammate,4,Regieleki,,,,,,,,,
+Inteleon,157,teammate,5,Raichu,,,,,,,,,
+Inteleon,157,teammate,6,Dragonite,,,,,,,,,
+Inteleon,157,teammate,7,Whimsicott,,,,,,,,,
+Inteleon,157,teammate,8,Regigigas,,,,,,,,,
+Inteleon,157,teammate,9,Regidrago,,,,,,,,,
+Inteleon,157,teammate,10,Golisopod,,,,,,,,,
+Inteleon,157,stat_alignment,1,Timid,84.4%,Speed,Attack,,,,,,
+Inteleon,157,stat_alignment,2,Modest,9.7%,Sp. Atk,Attack,,,,,,
+Inteleon,157,stat_alignment,3,Mild,5.8%,Sp. Atk,Defense,,,,,,
+Inteleon,157,stat_points,1,,55.6%,,,2,0,0,32,0,32
+Inteleon,157,stat_points,2,,18.7%,,,0,0,2,32,0,32
+Inteleon,157,stat_points,3,,11.3%,,,0,0,0,32,2,32
+Inteleon,157,stat_points,4,,6.2%,,,1,0,0,32,0,32
+Inteleon,157,stat_points,5,,2.7%,,,0,0,1,32,1,32
+Inteleon,157,stat_points,6,,1.9%,,,0,0,4,32,0,30
+Inteleon,157,stat_points,7,,1.9%,,,24,0,0,32,0,10
+Inteleon,157,stat_points,8,,0.8%,,,15,0,2,32,0,17
+Inteleon,157,stat_points,9,,0.4%,,,3,0,0,32,0,30
+Inteleon,157,stat_points,10,,0.4%,,,8,0,5,19,2,32
+Inteleon,157,ability,1,Sniper,95.3%,,,,,,,,
+Inteleon,157,ability,2,Torrent,4.7%,,,,,,,,

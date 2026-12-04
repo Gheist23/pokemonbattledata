@@ -1,36 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Houndoom,221,move,1,Dark Pulse,97.3%,,,,,,,,
-Houndoom,221,move,2,Flamethrower,60.7%,,,,,,,,
-Houndoom,221,move,3,Nasty Plot,45.5%,,,,,,,,
-Houndoom,221,move,4,Destiny Bond,42.9%,,,,,,,,
-Houndoom,221,move,5,Fire Blast,32.1%,,,,,,,,
-Houndoom,221,move,6,Scorching Sands,31.3%,,,,,,,,
-Houndoom,221,move,7,Solar Beam,30.4%,,,,,,,,
-Houndoom,221,move,8,Sludge Bomb,20.5%,,,,,,,,
-Houndoom,221,move,9,Sucker Punch,8.0%,,,,,,,,
-Houndoom,221,move,10,Counter,7.1%,,,,,,,,
-Houndoom,221,held_item,1,Houndoominite,84.8%,,,,,,,,
-Houndoom,221,held_item,2,Focus Sash,15.2%,,,,,,,,
-Houndoom,221,teammate,1,Pawmot,,,,,,,,,
-Houndoom,221,teammate,2,Torkoal,,,,,,,,,
-Houndoom,221,teammate,3,Sharpedo,,,,,,,,,
-Houndoom,221,teammate,4,Primarina,,,,,,,,,
-Houndoom,221,teammate,5,Glalie,,,,,,,,,
-Houndoom,221,teammate,6,Toxtricity-Low-Key,,,,,,,,,
-Houndoom,221,teammate,7,Houndstone,,,,,,,,,
-Houndoom,221,teammate,8,Clefable,,,,,,,,,
-Houndoom,221,teammate,9,Zangoose,,,,,,,,,
-Houndoom,221,teammate,10,Latios,,,,,,,,,
-Houndoom,221,stat_alignment,1,Timid,55.4%,Speed,Attack,,,,,,
-Houndoom,221,stat_alignment,2,Modest,37.5%,Sp. Atk,Attack,,,,,,
-Houndoom,221,stat_alignment,3,Naive,7.1%,Speed,Sp. Def,,,,,,
-Houndoom,221,stat_points,1,,32.1%,,,1,0,1,32,0,32
-Houndoom,221,stat_points,2,,22.3%,,,2,0,0,32,0,32
-Houndoom,221,stat_points,3,,20.5%,,,0,0,2,32,0,32
-Houndoom,221,stat_points,4,,8.9%,,,1,0,0,32,1,32
-Houndoom,221,stat_points,5,,7.1%,,,19,0,0,22,0,25
-Houndoom,221,stat_points,6,,5.4%,,,0,0,0,32,2,32
-Houndoom,221,stat_points,7,,2.7%,,,1,0,0,32,23,10
-Houndoom,221,stat_points,8,,0.9%,,,1,0,0,32,12,21
-Houndoom,221,ability,1,Flash Fire,98.2%,,,,,,,,
-Houndoom,221,ability,2,Unnerve,1.8%,,,,,,,,
+Houndoom,222,move,1,Dark Pulse,87.9%,,,,,,,,
+Houndoom,222,move,2,Flamethrower,66.3%,,,,,,,,
+Houndoom,222,move,3,Destiny Bond,57.9%,,,,,,,,
+Houndoom,222,move,4,Nasty Plot,32.1%,,,,,,,,
+Houndoom,222,move,5,Scorching Sands,30.5%,,,,,,,,
+Houndoom,222,move,6,Fire Blast,23.2%,,,,,,,,
+Houndoom,222,move,7,Solar Beam,21.6%,,,,,,,,
+Houndoom,222,move,8,Sludge Bomb,16.3%,,,,,,,,
+Houndoom,222,move,9,Sunny Day,13.2%,,,,,,,,
+Houndoom,222,move,10,Sucker Punch,12.6%,,,,,,,,
+Houndoom,222,held_item,1,Houndoominite,80.0%,,,,,,,,
+Houndoom,222,held_item,2,Focus Sash,18.9%,,,,,,,,
+Houndoom,222,held_item,3,Weakness Policy,1.1%,,,,,,,,
+Houndoom,222,teammate,1,Primarina,,,,,,,,,
+Houndoom,222,teammate,2,Clefable,,,,,,,,,
+Houndoom,222,teammate,3,Pawmot,,,,,,,,,
+Houndoom,222,teammate,4,Scolipede,,,,,,,,,
+Houndoom,222,teammate,5,Torkoal,,,,,,,,,
+Houndoom,222,teammate,6,Sharpedo,,,,,,,,,
+Houndoom,222,teammate,7,Zangoose,,,,,,,,,
+Houndoom,222,teammate,8,Registeel,,,,,,,,,
+Houndoom,222,teammate,9,Aegislash,,,,,,,,,
+Houndoom,222,teammate,10,Gholdengo,,,,,,,,,
+Houndoom,222,stat_alignment,1,Timid,55.8%,Speed,Attack,,,,,,
+Houndoom,222,stat_alignment,2,Modest,32.6%,Sp. Atk,Attack,,,,,,
+Houndoom,222,stat_alignment,3,Naive,11.6%,Speed,Sp. Def,,,,,,
+Houndoom,222,stat_points,1,,22.1%,,,1,0,1,32,0,32
+Houndoom,222,stat_points,2,,18.4%,,,2,0,0,32,0,32
+Houndoom,222,stat_points,3,,12.6%,,,0,0,0,32,2,32
+Houndoom,222,stat_points,4,,12.1%,,,0,0,2,32,0,32
+Houndoom,222,stat_points,5,,12.1%,,,1,0,0,32,23,10
+Houndoom,222,stat_points,6,,10.5%,,,19,0,0,22,0,25
+Houndoom,222,stat_points,7,,5.3%,,,1,0,0,32,1,32
+Houndoom,222,stat_points,8,,3.2%,,,1,2,0,31,0,32
+Houndoom,222,stat_points,9,,1.1%,,,0,2,0,32,0,32
+Houndoom,222,stat_points,10,,0.5%,,,0,0,0,32,0,32
+Houndoom,222,ability,1,Flash Fire,97.9%,,,,,,,,
+Houndoom,222,ability,2,Unnerve,2.1%,,,,,,,,

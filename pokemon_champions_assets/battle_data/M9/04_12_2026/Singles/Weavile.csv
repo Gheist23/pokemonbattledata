@@ -1,39 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Weavile,172,move,1,Knock Off,91.8%,,,,,,,,
-Weavile,172,move,2,Triple Axel,84.2%,,,,,,,,
-Weavile,172,move,3,Ice Shard,79.0%,,,,,,,,
-Weavile,172,move,4,Counter,41.3%,,,,,,,,
-Weavile,172,move,5,Low Kick,25.5%,,,,,,,,
-Weavile,172,move,6,Fake Out,21.0%,,,,,,,,
-Weavile,172,move,7,Swords Dance,16.1%,,,,,,,,
-Weavile,172,move,8,Poison Jab,13.1%,,,,,,,,
-Weavile,172,move,9,Icicle Crash,10.9%,,,,,,,,
-Weavile,172,move,10,Throat Chop,5.8%,,,,,,,,
-Weavile,172,held_item,1,Focus Sash,72.9%,,,,,,,,
-Weavile,172,held_item,2,Choice Band,14.6%,,,,,,,,
-Weavile,172,held_item,3,Life Orb,8.5%,,,,,,,,
-Weavile,172,held_item,4,Choice Scarf,2.1%,,,,,,,,
-Weavile,172,held_item,5,Lum Berry,1.2%,,,,,,,,
-Weavile,172,held_item,6,Expert Belt,0.6%,,,,,,,,
-Weavile,172,teammate,1,Garchomp,,,,,,,,,
-Weavile,172,teammate,2,Heatran,,,,,,,,,
-Weavile,172,teammate,3,Rillaboom,,,,,,,,,
-Weavile,172,teammate,4,Goodra-Hisui,,,,,,,,,
-Weavile,172,teammate,5,Starmie,,,,,,,,,
-Weavile,172,teammate,6,Latios,,,,,,,,,
-Weavile,172,teammate,7,Blaziken,,,,,,,,,
-Weavile,172,teammate,8,Golisopod,,,,,,,,,
-Weavile,172,teammate,9,Gliscor,,,,,,,,,
-Weavile,172,teammate,10,Metagross,,,,,,,,,
-Weavile,172,stat_alignment,1,Jolly,77.8%,Speed,Sp. Atk,,,,,,
-Weavile,172,stat_alignment,2,Adamant,22.2%,Attack,Sp. Atk,,,,,,
-Weavile,172,stat_points,1,,82.1%,,,2,32,0,0,0,32
-Weavile,172,stat_points,2,,6.1%,,,0,32,2,0,0,32
-Weavile,172,stat_points,3,,5.5%,,,0,32,0,0,2,32
-Weavile,172,stat_points,4,,2.1%,,,6,28,0,0,0,32
-Weavile,172,stat_points,5,,2.1%,,,8,32,1,0,0,25
-Weavile,172,stat_points,6,,1.2%,,,2,32,1,0,0,31
-Weavile,172,stat_points,7,,0.6%,,,16,18,0,0,0,32
-Weavile,172,stat_points,8,,0.3%,,,1,32,0,0,1,32
-Weavile,172,ability,1,Pressure,52.9%,,,,,,,,
-Weavile,172,ability,2,Pickpocket,47.1%,,,,,,,,
+Weavile,161,move,1,Knock Off,87.7%,,,,,,,,
+Weavile,161,move,2,Triple Axel,84.4%,,,,,,,,
+Weavile,161,move,3,Ice Shard,66.2%,,,,,,,,
+Weavile,161,move,4,Counter,27.7%,,,,,,,,
+Weavile,161,move,5,Low Kick,26.4%,,,,,,,,
+Weavile,161,move,6,Fake Out,20.4%,,,,,,,,
+Weavile,161,move,7,Poison Jab,15.0%,,,,,,,,
+Weavile,161,move,8,Swords Dance,14.0%,,,,,,,,
+Weavile,161,move,9,Brick Break,11.3%,,,,,,,,
+Weavile,161,move,10,Psycho Cut,10.0%,,,,,,,,
+Weavile,161,held_item,1,Focus Sash,64.2%,,,,,,,,
+Weavile,161,held_item,2,Choice Band,12.7%,,,,,,,,
+Weavile,161,held_item,3,Choice Scarf,10.8%,,,,,,,,
+Weavile,161,held_item,4,Life Orb,10.0%,,,,,,,,
+Weavile,161,held_item,5,Lum Berry,1.0%,,,,,,,,
+Weavile,161,held_item,6,Air Balloon,1.0%,,,,,,,,
+Weavile,161,held_item,7,Expert Belt,0.3%,,,,,,,,
+Weavile,161,teammate,1,Garchomp,,,,,,,,,
+Weavile,161,teammate,2,Heatran,,,,,,,,,
+Weavile,161,teammate,3,Latios,,,,,,,,,
+Weavile,161,teammate,4,Rillaboom,,,,,,,,,
+Weavile,161,teammate,5,Starmie,,,,,,,,,
+Weavile,161,teammate,6,Gengar,,,,,,,,,
+Weavile,161,teammate,7,Golisopod,,,,,,,,,
+Weavile,161,teammate,8,Blaziken,,,,,,,,,
+Weavile,161,teammate,9,Goodra-Hisui,,,,,,,,,
+Weavile,161,teammate,10,Terrakion,,,,,,,,,
+Weavile,161,stat_alignment,1,Jolly,70.9%,Speed,Sp. Atk,,,,,,
+Weavile,161,stat_alignment,2,Adamant,25.2%,Attack,Sp. Atk,,,,,,
+Weavile,161,stat_alignment,3,Hasty,2.5%,Speed,Defense,,,,,,
+Weavile,161,stat_alignment,4,Naive,1.3%,Speed,Sp. Def,,,,,,
+Weavile,161,stat_alignment,5,Lonely,0.2%,Attack,Defense,,,,,,
+Weavile,161,stat_points,1,,74.8%,,,2,32,0,0,0,32
+Weavile,161,stat_points,2,,10.4%,,,16,18,0,0,0,32
+Weavile,161,stat_points,3,,6.2%,,,0,32,2,0,0,32
+Weavile,161,stat_points,4,,5.1%,,,0,32,0,0,2,32
+Weavile,161,stat_points,5,,1.1%,,,2,32,1,0,0,31
+Weavile,161,stat_points,6,,1.1%,,,6,28,0,0,0,32
+Weavile,161,stat_points,7,,1.1%,,,8,32,1,0,0,25
+Weavile,161,stat_points,8,,0.2%,,,1,32,0,0,1,32
+Weavile,161,ability,1,Pickpocket,59.7%,,,,,,,,
+Weavile,161,ability,2,Pressure,40.3%,,,,,,,,

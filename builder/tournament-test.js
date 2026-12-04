@@ -103,6 +103,10 @@ import {
   BLACK_SLUDGE, BLACK_SLUDGE_HEAL, BLACK_SLUDGE_HURT,
   blackSludgeHeals, blackSludgeHurts, blackSludgeOption,
 } from "./black-sludge.js";
+import {
+  QUICK_FEET,
+  ignoresParalysisSpeedDrop, quickFeetOption, speedFedByStatus, speedGain, statusShare,
+} from "./quick-feet.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
  *
@@ -1907,7 +1911,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, magicGuardRule = TOURNAMENT_MAGIC_GUARD, blackSludgeRule = BLACK_SLUDGE, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, magicGuardRule = TOURNAMENT_MAGIC_GUARD, blackSludgeRule = BLACK_SLUDGE, quickFeetRule = QUICK_FEET, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1945,6 +1949,7 @@ export class TournamentTest {
     this.statusProfitRule = statusProfitOption(statusProfitRule);
     this.magicGuardRule = tournamentMagicGuardOption(magicGuardRule);
     this.blackSludgeRule = blackSludgeOption(blackSludgeRule);
+    this.quickFeetRule = quickFeetOption(quickFeetRule);
     this.commanderRule = tournamentCommanderOption(commanderRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
@@ -1986,6 +1991,7 @@ export class TournamentTest {
     this.statusProfitOn = this.statusProfitRule >= 1;
     this.magicGuardOn = this.magicGuardRule >= 1;
     this.blackSludgeOn = this.blackSludgeRule >= 1;
+    this.quickFeetOn = this.quickFeetRule >= 1;
     // Nor does Commander (TOURNAMENT_COMMANDER): the Ability's name and Dondozo's are the rule.
     this.commanderOn = this.commanderRule >= 1;
     /**
@@ -2930,6 +2936,13 @@ export class TournamentTest {
       leftovers: item === "leftovers",
       sludgeHeals: blackSludgeHeals(item, types, this.blackSludgeOn),
       sludgeHurts: blackSludgeHurts(item, types, this.blackSludgeOn),
+      // V582: QUICK FEET NEVER GOT ITS SPEED HERE. Two flags because the game's text is two
+      // sentences -- "+50% Speed while statused" and "being paralyzed does not lower it" -- and
+      // a future Ability may have one without the other. `builder/quick-feet.js` carries the
+      // measurement: every mid-run figure was identical to the same Jolteon without the
+      // Ability, and a mid-run paralysis made it SLOWER.
+      quickFeet: speedFedByStatus(ability, this.quickFeetOn),
+      paraSpeedProof: ignoresParalysisSpeedDrop(ability, this.quickFeetOn),
       // THREE ITEMS THE ENGINE HAD NEVER HEARD OF.
       //
       // Audited 20 Nov 2026 the way the move ops were: every item the meta actually brings, set
@@ -3448,8 +3461,20 @@ export class TournamentTest {
     // Not a paralysis the board arrived with: `speedOf` read it off the prepared unit, which the
     // calculator built with "Paralyzed" on it and already halved (engine.js, the Speed
     // modifiers). `bakedStatus` is how the two representations stay out of each other's way.
-    const par = m.bakedStatus === "par" ? 0 : (m.st?.par || 0);
-    return this.effectsOn && par > 0 ? base * (1 - 0.5 * par) : base;
+    //
+    // V582: and a Quick Feet holder is never slowed by one -- the game's second sentence -- so
+    // the term is dropped for it rather than being cancelled afterwards.
+    const par = m.k?.paraSpeedProof ? 0 : (m.bakedStatus === "par" ? 0 : (m.st?.par || 0));
+    let speed = this.effectsOn && par > 0 ? base * (1 - 0.5 * par) : base;
+    // V582: a status condition is worth half again as much Speed to a Quick Feet holder. Only
+    // the share this engine OWNS: a condition the board arrived with is already in `base`,
+    // because `unitFor` put it on `mon.status` and `engine.js` applied the Ability to it, so
+    // counting it again would hand a board-burned holder 2.25x. `statusShare` excludes it the
+    // same way `par` above does.
+    if (this.effectsOn && m.k?.quickFeet) {
+      speed *= speedGain(statusShare(m.st, m.bakedStatus), this.quickFeetOn);
+    }
+    return speed;
   }
 
   /** The Speed a unit has as it comes in (a Mega Stone holder's base form). */

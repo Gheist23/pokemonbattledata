@@ -1,53 +1,54 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Flamigo,46,move,1,Close Combat,97.9%,,,,,,,,
-Flamigo,46,move,2,Brave Bird,63.0%,,,,,,,,
-Flamigo,46,move,3,Throat Chop,44.3%,,,,,,,,
-Flamigo,46,move,4,U-turn,32.7%,,,,,,,,
-Flamigo,46,move,5,Wide Guard,29.9%,,,,,,,,
-Flamigo,46,move,6,Dual Wingbeat,27.2%,,,,,,,,
-Flamigo,46,move,7,Detect,25.2%,,,,,,,,
-Flamigo,46,move,8,Protect,22.1%,,,,,,,,
-Flamigo,46,move,9,Tailwind,15.7%,,,,,,,,
-Flamigo,46,move,10,Feint,13.2%,,,,,,,,
-Flamigo,46,held_item,1,Focus Sash,33.7%,,,,,,,,
-Flamigo,46,held_item,2,Choice Scarf,33.2%,,,,,,,,
-Flamigo,46,held_item,3,Sitrus Berry,11.3%,,,,,,,,
-Flamigo,46,held_item,4,Life Orb,8.9%,,,,,,,,
-Flamigo,46,held_item,5,White Herb,5.6%,,,,,,,,
-Flamigo,46,held_item,6,Mirror Herb,1.1%,,,,,,,,
-Flamigo,46,held_item,7,Assault Vest,1.1%,,,,,,,,
-Flamigo,46,held_item,8,Choice Band,0.7%,,,,,,,,
-Flamigo,46,held_item,9,Leftovers,0.7%,,,,,,,,
-Flamigo,46,held_item,10,Sharp Beak,0.7%,,,,,,,,
-Flamigo,46,teammate,1,Rillaboom,,,,,,,,,
-Flamigo,46,teammate,2,Heatran,,,,,,,,,
-Flamigo,46,teammate,3,Farigiraf,,,,,,,,,
-Flamigo,46,teammate,4,Primarina,,,,,,,,,
-Flamigo,46,teammate,5,Dondozo,,,,,,,,,
-Flamigo,46,teammate,6,Salamence,,,,,,,,,
-Flamigo,46,teammate,7,Tatsugiri,,,,,,,,,
-Flamigo,46,teammate,8,Raichu,,,,,,,,,
-Flamigo,46,teammate,9,Regieleki,,,,,,,,,
-Flamigo,46,teammate,10,Metagross,,,,,,,,,
-Flamigo,46,stat_alignment,1,Jolly,65.0%,Speed,Sp. Atk,,,,,,
-Flamigo,46,stat_alignment,2,Adamant,33.3%,Attack,Sp. Atk,,,,,,
-Flamigo,46,stat_alignment,3,Impish,0.8%,Defense,Sp. Atk,,,,,,
-Flamigo,46,stat_alignment,4,Hasty,0.4%,Speed,Defense,,,,,,
-Flamigo,46,stat_alignment,5,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Flamigo,46,stat_alignment,6,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
-Flamigo,46,stat_alignment,7,Lax,0.1%,Defense,Sp. Def,,,,,,
-Flamigo,46,stat_alignment,8,Serious,0.0%,,,,,,,,
-Flamigo,46,stat_alignment,9,Quirky,0.0%,,,,,,,,
-Flamigo,46,stat_points,1,,44.8%,,,2,32,0,0,0,32
-Flamigo,46,stat_points,2,,26.7%,,,0,32,2,0,0,32
-Flamigo,46,stat_points,3,,4.9%,,,31,1,2,0,0,32
-Flamigo,46,stat_points,4,,4.7%,,,0,32,0,0,2,32
-Flamigo,46,stat_points,5,,4.2%,,,0,32,1,0,1,32
-Flamigo,46,stat_points,6,,1.2%,,,32,2,0,0,0,32
-Flamigo,46,stat_points,7,,1.0%,,,0,32,0,0,0,32
-Flamigo,46,stat_points,8,,1.0%,,,4,32,0,0,0,30
-Flamigo,46,stat_points,9,,0.7%,,,26,32,1,0,1,6
-Flamigo,46,stat_points,10,,0.6%,,,32,32,0,0,2,0
-Flamigo,46,ability,1,Scrappy,59.8%,,,,,,,,
-Flamigo,46,ability,2,Costar,40.1%,,,,,,,,
-Flamigo,46,ability,3,Tangled Feet,0.1%,,,,,,,,
+Flamigo,45,move,1,Close Combat,98.2%,,,,,,,,
+Flamigo,45,move,2,Brave Bird,61.8%,,,,,,,,
+Flamigo,45,move,3,Throat Chop,41.2%,,,,,,,,
+Flamigo,45,move,4,Wide Guard,32.5%,,,,,,,,
+Flamigo,45,move,5,Detect,29.8%,,,,,,,,
+Flamigo,45,move,6,U-turn,29.4%,,,,,,,,
+Flamigo,45,move,7,Dual Wingbeat,28.5%,,,,,,,,
+Flamigo,45,move,8,Protect,20.5%,,,,,,,,
+Flamigo,45,move,9,Tailwind,15.3%,,,,,,,,
+Flamigo,45,move,10,Feint,13.4%,,,,,,,,
+Flamigo,45,held_item,1,Focus Sash,34.4%,,,,,,,,
+Flamigo,45,held_item,2,Choice Scarf,30.2%,,,,,,,,
+Flamigo,45,held_item,3,Sitrus Berry,11.7%,,,,,,,,
+Flamigo,45,held_item,4,Life Orb,10.2%,,,,,,,,
+Flamigo,45,held_item,5,White Herb,5.4%,,,,,,,,
+Flamigo,45,held_item,6,Assault Vest,1.8%,,,,,,,,
+Flamigo,45,held_item,7,Mirror Herb,0.9%,,,,,,,,
+Flamigo,45,held_item,8,Leftovers,0.9%,,,,,,,,
+Flamigo,45,held_item,9,Sharp Beak,0.5%,,,,,,,,
+Flamigo,45,held_item,10,Choice Band,0.5%,,,,,,,,
+Flamigo,45,teammate,1,Rillaboom,,,,,,,,,
+Flamigo,45,teammate,2,Heatran,,,,,,,,,
+Flamigo,45,teammate,3,Farigiraf,,,,,,,,,
+Flamigo,45,teammate,4,Primarina,,,,,,,,,
+Flamigo,45,teammate,5,Dondozo,,,,,,,,,
+Flamigo,45,teammate,6,Tatsugiri,,,,,,,,,
+Flamigo,45,teammate,7,Salamence,,,,,,,,,
+Flamigo,45,teammate,8,Regieleki,,,,,,,,,
+Flamigo,45,teammate,9,Raichu,,,,,,,,,
+Flamigo,45,teammate,10,Indeedee-F,,,,,,,,,
+Flamigo,45,stat_alignment,1,Jolly,62.4%,Speed,Sp. Atk,,,,,,
+Flamigo,45,stat_alignment,2,Adamant,35.2%,Attack,Sp. Atk,,,,,,
+Flamigo,45,stat_alignment,3,Impish,0.8%,Defense,Sp. Atk,,,,,,
+Flamigo,45,stat_alignment,4,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Flamigo,45,stat_alignment,5,Brave,0.3%,Attack,Speed,,,,,,
+Flamigo,45,stat_alignment,6,Naughty,0.3%,Attack,Sp. Def,,,,,,
+Flamigo,45,stat_alignment,7,Hasty,0.3%,Speed,Defense,,,,,,
+Flamigo,45,stat_alignment,8,Bold,0.1%,Defense,Attack,,,,,,
+Flamigo,45,stat_alignment,9,Lax,0.1%,Defense,Sp. Def,,,,,,
+Flamigo,45,stat_alignment,10,Serious,0.0%,,,,,,,,
+Flamigo,45,stat_points,1,,45.3%,,,2,32,0,0,0,32
+Flamigo,45,stat_points,2,,25.2%,,,0,32,2,0,0,32
+Flamigo,45,stat_points,3,,4.8%,,,0,32,0,0,2,32
+Flamigo,45,stat_points,4,,4.3%,,,31,1,2,0,0,32
+Flamigo,45,stat_points,5,,3.9%,,,0,32,1,0,1,32
+Flamigo,45,stat_points,6,,1.2%,,,32,32,0,0,2,0
+Flamigo,45,stat_points,7,,1.0%,,,0,32,0,0,0,32
+Flamigo,45,stat_points,8,,1.0%,,,32,2,0,0,0,32
+Flamigo,45,stat_points,9,,0.7%,,,4,32,0,0,0,30
+Flamigo,45,stat_points,10,,0.6%,,,19,15,0,0,0,32
+Flamigo,45,ability,1,Scrappy,58.7%,,,,,,,,
+Flamigo,45,ability,2,Costar,41.3%,,,,,,,,
+Flamigo,45,ability,3,Tangled Feet,0.0%,,,,,,,,

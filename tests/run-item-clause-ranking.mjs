@@ -249,7 +249,7 @@ if (quick) {
     // instead of 7, and Decidueye no longer rises. tests/run-ko-odds-items.mjs and
     // tests/run-shared-weakness-once.mjs exercise them, and assert this flag is here.
     const ev = new TeamEvaluator(null, new DamageEngine(appData), "Doubles",
-      normalizeSettings({ ...DEFAULT_SETTINGS }, ranked), { itemClauseRankingRule: rule, threatItemFloorRule: 0, koOddsItemsRule: 0, sharedWeaknessOnceRule: 0, protectedTurnRule: 0 });
+      normalizeSettings({ ...DEFAULT_SETTINGS }, ranked), { itemClauseRankingRule: rule, threatItemFloorRule: 0, koOddsItemsRule: 0, sharedWeaknessOnceRule: 0, protectedTurnRule: 0, ownTailwindRule: 0 });
     ev.setMetaRecords(meta.pokemon || []);
     const mk = () => { const e = new TeamEvaluation(ev); e.knownTeams = known; return e; };
     const payload = mk().evaluate(Array.from({ length: 6 }, (_, i) => makeSet(SAND[i])), { checkSelection: null });

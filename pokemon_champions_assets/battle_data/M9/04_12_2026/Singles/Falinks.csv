@@ -1,25 +1,33 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Falinks,256,move,1,Close Combat,100.0%,,,,,,,,
-Falinks,256,move,2,No Retreat,100.0%,,,,,,,,
-Falinks,256,move,3,Poison Jab,97.6%,,,,,,,,
-Falinks,256,move,4,Throat Chop,87.8%,,,,,,,,
-Falinks,256,move,5,Knock Off,12.2%,,,,,,,,
-Falinks,256,move,6,Iron Head,2.4%,,,,,,,,
-Falinks,256,held_item,1,Falinksite,100.0%,,,,,,,,
-Falinks,256,teammate,1,Latios,,,,,,,,,
-Falinks,256,teammate,2,Cobalion,,,,,,,,,
-Falinks,256,teammate,3,Regieleki,,,,,,,,,
-Falinks,256,teammate,4,Greninja-Bond,,,,,,,,,
-Falinks,256,teammate,5,Dragapult,,,,,,,,,
-Falinks,256,teammate,6,Charizard,,,,,,,,,
-Falinks,256,teammate,7,Altaria,,,,,,,,,
-Falinks,256,teammate,8,Regice,,,,,,,,,
-Falinks,256,teammate,9,Golurk,,,,,,,,,
-Falinks,256,teammate,10,Houndoom,,,,,,,,,
-Falinks,256,stat_alignment,1,Jolly,82.9%,Speed,Sp. Atk,,,,,,
-Falinks,256,stat_alignment,2,Adamant,17.1%,Attack,Sp. Atk,,,,,,
-Falinks,256,stat_points,1,,78.0%,,,2,32,0,0,0,32
-Falinks,256,stat_points,2,,9.8%,,,1,32,0,0,1,32
-Falinks,256,stat_points,3,,9.8%,,,20,30,0,0,1,15
-Falinks,256,stat_points,4,,2.4%,,,0,32,2,0,0,32
-Falinks,256,ability,1,Defiant,100.0%,,,,,,,,
+Falinks,255,move,1,Close Combat,89.2%,,,,,,,,
+Falinks,255,move,2,No Retreat,89.2%,,,,,,,,
+Falinks,255,move,3,Poison Jab,87.7%,,,,,,,,
+Falinks,255,move,4,Throat Chop,61.5%,,,,,,,,
+Falinks,255,move,5,First Impression,21.5%,,,,,,,,
+Falinks,255,move,6,Knock Off,16.9%,,,,,,,,
+Falinks,255,move,7,Rock Slide,10.8%,,,,,,,,
+Falinks,255,move,8,Endure,10.8%,,,,,,,,
+Falinks,255,move,9,Brick Break,10.8%,,,,,,,,
+Falinks,255,move,10,Iron Head,1.5%,,,,,,,,
+Falinks,255,held_item,1,Falinksite,89.2%,,,,,,,,
+Falinks,255,held_item,2,Quick Claw,10.8%,,,,,,,,
+Falinks,255,teammate,1,Latios,,,,,,,,,
+Falinks,255,teammate,2,Cobalion,,,,,,,,,
+Falinks,255,teammate,3,Regieleki,,,,,,,,,
+Falinks,255,teammate,4,Charizard,,,,,,,,,
+Falinks,255,teammate,5,Regice,,,,,,,,,
+Falinks,255,teammate,6,Golurk,,,,,,,,,
+Falinks,255,teammate,7,Greninja-Bond,,,,,,,,,
+Falinks,255,teammate,8,Dragapult,,,,,,,,,
+Falinks,255,teammate,9,Orthworm,,,,,,,,,
+Falinks,255,teammate,10,Rillaboom,,,,,,,,,
+Falinks,255,stat_alignment,1,Jolly,69.2%,Speed,Sp. Atk,,,,,,
+Falinks,255,stat_alignment,2,Adamant,30.8%,Attack,Sp. Atk,,,,,,
+Falinks,255,stat_points,1,,55.4%,,,2,32,0,0,0,32
+Falinks,255,stat_points,2,,16.9%,,,1,32,0,0,1,32
+Falinks,255,stat_points,3,,10.8%,,,32,32,0,0,0,2
+Falinks,255,stat_points,4,,9.2%,,,6,32,0,0,0,28
+Falinks,255,stat_points,5,,6.2%,,,20,30,0,0,1,15
+Falinks,255,stat_points,6,,1.5%,,,0,32,2,0,0,32
+Falinks,255,ability,1,Defiant,89.2%,,,,,,,,
+Falinks,255,ability,2,Battle Armor,10.8%,,,,,,,,

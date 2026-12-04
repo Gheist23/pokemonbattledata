@@ -230,6 +230,48 @@ check("data/descriptions.json carries Abilities", Object.keys(descriptions.abili
 check("a known item has effect text", /1\/16/.test(descriptions.items?.Leftovers || ""), descriptions.items?.Leftovers || "missing");
 check("a known Ability has effect text", /Attack/.test(descriptions.abilities?.Intimidate || ""), descriptions.abilities?.Intimidate || "missing");
 
+// EVERY Ability a profile can put on a button has text, keyed the way app.js's recordKey keys
+// it -- a name without an entry opens "No effect text for this Ability is on file yet." Aura
+// Guard (Mega Lucario Z) did from the day the form arrived. The names come from both places a
+// profile reads them: the metadata CSVs' abilities/hidden_ability (the Forms table) and the
+// current battle data's ability rows (the usage table). Neither file is quoted, so a comma split
+// by column name is exact.
+const { normalizeForSearch } = await import("/builder/search-query.js");
+const recordKey = (value) => normalizeForSearch(String(value || "")).replace(/\s+/g, " ").trim();
+check("app.js still keys descriptions this way",
+  /function recordKey\(value\) \{\s*return normalizeForSearch\(String\(value \|\| ""\)\)\.replace\(\/\\s\+\/g, " "\)\.trim\(\);/
+    .test(read("app.js")));
+const describedAbilities = new Set(Object.keys(descriptions.abilities || {}).map(recordKey));
+const shownAbilities = new Map();
+const showAbility = (name, source) => {
+  const trimmed = String(name || "").trim();
+  if (trimmed && !shownAbilities.has(trimmed)) shownAbilities.set(trimmed, source);
+};
+const csvRows = (...parts) => {
+  const [head, ...rows] = read(...parts).split(/\r?\n/).filter((line) => line.trim()).map((line) => line.split(","));
+  return rows.map((cells) => Object.fromEntries(head.map((column, at) => [column, cells[at] ?? ""])));
+};
+for (const name of metadataFiles) {
+  for (const row of csvRows("pokemon_champions_assets", "metadata", name)) {
+    for (const ability of `${row.abilities}|${row.hidden_ability || ""}`.split("|")) showAbility(ability, `metadata/${name}`);
+  }
+}
+let battleAbilityRows = 0;
+for (const format of ["Doubles", "Singles"]) {
+  for (const name of readdirSync(join(site, "pokemon_champions_assets", "battle_data", format)).filter((file) => file.endsWith(".csv"))) {
+    for (const row of csvRows("pokemon_champions_assets", "battle_data", format, name)) {
+      if (row.category !== "ability") continue;
+      battleAbilityRows += 1;
+      showAbility(row.name, `battle_data/${format}/${name}`);
+    }
+  }
+}
+const undescribed = [...shownAbilities].filter(([name]) => !describedAbilities.has(recordKey(name)));
+check("every Ability a profile shows has effect text", !undescribed.length,
+  undescribed.map(([name, source]) => `${name} (${source})`).join(", "));
+check("the Ability sweep read both sources", shownAbilities.size > 200 && battleAbilityRows > 200,
+  `${shownAbilities.size} name(s), ${battleAbilityRows} battle row(s)`);
+
 /* ------------------------------ the description card, in the CSS and the JS */
 
 const appSource = read("app.js");
@@ -523,6 +565,9 @@ class Fragment extends NodeBase {
   constructor() { super(); this.nodeType = 11; }
 }
 
+/** Every URL the page asked for, query included: the stub serves by path, so this is the only
+ *  place a missing version token is visible. */
+const fetchedUrls = [];
 
 function installDom(siteRoot) {
   const document = new Element("#document");
@@ -563,6 +608,7 @@ function installDom(siteRoot) {
   globalThis.requestAnimationFrame = (fn) => setTimeout(() => fn(0), 0);
   globalThis.CSS = { escape: (s) => String(s).replace(/[^a-zA-Z0-9_-]/g, (c) => `\\${c}`) };
   globalThis.fetch = async (url) => {
+    fetchedUrls.push(String(url));
     const path = String(url).split("?")[0];
     const file = join(siteRoot, path);
     if (!existsSync(file)) return { ok: false, status: 404, json: async () => ({}), text: async () => "" };
@@ -610,6 +656,17 @@ async function openProfile(slug) {
 
 const page = await openProfile("abomasnow");
 check("the profile opened", !!page.querySelector(".moves-table"));
+
+// The page fetches with force-cache, which returns ANY stored copy without asking the server.
+// Unversioned, the description file a visitor first saw was the one they kept: every Ability
+// added after that (Dragon's Maw, Water Compaction) said no effect text was on file while the
+// live file had it. It must ride the same data version as the CSVs.
+const dataVersion = JSON.parse(read("data", "pokemon-index.json")).dataVersion;
+const descriptionFetch = fetchedUrls.find((url) => url.split("?")[0].endsWith("data/descriptions.json")) || "";
+check("the profile fetched the description file", !!descriptionFetch, fetchedUrls.slice(0, 8).join(" "));
+check("the description file is fetched under the data version",
+  !!dataVersion && new URL(descriptionFetch, "http://127.0.0.1/").searchParams.get("v") === dataVersion,
+  `${descriptionFetch} vs v=${dataVersion}`);
 
 const popover = () => page.getElementById("moveInfoPopover");
 const firstButton = (table) => page.querySelector(`.${table} .move-info-button`);

@@ -1,33 +1,35 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pikachu,180,move,1,Fake Out,100.0%,,,,,,,,
-Pikachu,180,move,2,Volt Tackle,89.5%,,,,,,,,
-Pikachu,180,move,3,Feint,84.8%,,,,,,,,
-Pikachu,180,move,4,Upper Hand,81.9%,,,,,,,,
-Pikachu,180,move,5,Protect,16.2%,,,,,,,,
-Pikachu,180,move,6,Volt Switch,8.6%,,,,,,,,
-Pikachu,180,move,7,Alluring Voice,7.6%,,,,,,,,
-Pikachu,180,move,8,Play Rough,4.8%,,,,,,,,
-Pikachu,180,move,9,Endeavor,2.9%,,,,,,,,
-Pikachu,180,move,10,Nuzzle,2.9%,,,,,,,,
-Pikachu,180,held_item,1,Light Ball,97.1%,,,,,,,,
-Pikachu,180,held_item,2,Focus Sash,2.9%,,,,,,,,
-Pikachu,180,teammate,1,Blaziken,,,,,,,,,
-Pikachu,180,teammate,2,Whimsicott,,,,,,,,,
-Pikachu,180,teammate,3,Regidrago,,,,,,,,,
-Pikachu,180,teammate,4,Floette-Eternal,,,,,,,,,
-Pikachu,180,teammate,5,Indeedee-F,,,,,,,,,
-Pikachu,180,teammate,6,Dondozo,,,,,,,,,
-Pikachu,180,teammate,7,Tatsugiri-Droopy,,,,,,,,,
-Pikachu,180,teammate,8,Gardevoir,,,,,,,,,
-Pikachu,180,teammate,9,Latios,,,,,,,,,
-Pikachu,180,teammate,10,Golisopod,,,,,,,,,
-Pikachu,180,stat_alignment,1,Jolly,81.0%,Speed,Sp. Atk,,,,,,
-Pikachu,180,stat_alignment,2,Timid,10.5%,Speed,Attack,,,,,,
-Pikachu,180,stat_alignment,3,Brave,4.8%,Attack,Speed,,,,,,
-Pikachu,180,stat_alignment,4,Adamant,3.8%,Attack,Sp. Atk,,,,,,
-Pikachu,180,stat_points,1,,81.0%,,,1,32,1,0,0,32
-Pikachu,180,stat_points,2,,10.5%,,,0,0,2,32,0,32
-Pikachu,180,stat_points,3,,4.8%,,,32,32,2,0,0,0
-Pikachu,180,stat_points,4,,2.9%,,,2,32,0,0,0,32
-Pikachu,180,stat_points,5,,1.0%,,,0,32,0,0,11,23
-Pikachu,180,ability,1,Lightning Rod,100.0%,,,,,,,,
+Pikachu,186,move,1,Fake Out,100.0%,,,,,,,,
+Pikachu,186,move,2,Volt Tackle,83.6%,,,,,,,,
+Pikachu,186,move,3,Feint,64.3%,,,,,,,,
+Pikachu,186,move,4,Upper Hand,62.1%,,,,,,,,
+Pikachu,186,move,5,Protect,35.7%,,,,,,,,
+Pikachu,186,move,6,Volt Switch,21.4%,,,,,,,,
+Pikachu,186,move,7,Endeavor,10.7%,,,,,,,,
+Pikachu,186,move,8,Nuzzle,10.7%,,,,,,,,
+Pikachu,186,move,9,Alluring Voice,5.7%,,,,,,,,
+Pikachu,186,move,10,Play Rough,3.6%,,,,,,,,
+Pikachu,186,held_item,1,Light Ball,89.3%,,,,,,,,
+Pikachu,186,held_item,2,Focus Sash,10.7%,,,,,,,,
+Pikachu,186,teammate,1,Indeedee-F,,,,,,,,,
+Pikachu,186,teammate,2,Whimsicott,,,,,,,,,
+Pikachu,186,teammate,3,Blaziken,,,,,,,,,
+Pikachu,186,teammate,4,Regidrago,,,,,,,,,
+Pikachu,186,teammate,5,Floette-Eternal,,,,,,,,,
+Pikachu,186,teammate,6,Gardevoir,,,,,,,,,
+Pikachu,186,teammate,7,Dondozo,,,,,,,,,
+Pikachu,186,teammate,8,Charizard,,,,,,,,,
+Pikachu,186,teammate,9,Talonflame,,,,,,,,,
+Pikachu,186,teammate,10,Rillaboom,,,,,,,,,
+Pikachu,186,stat_alignment,1,Jolly,62.1%,Speed,Sp. Atk,,,,,,
+Pikachu,186,stat_alignment,2,Timid,16.4%,Speed,Attack,,,,,,
+Pikachu,186,stat_alignment,3,Naughty,15.0%,Attack,Sp. Def,,,,,,
+Pikachu,186,stat_alignment,4,Brave,3.6%,Attack,Speed,,,,,,
+Pikachu,186,stat_alignment,5,Adamant,2.9%,Attack,Sp. Atk,,,,,,
+Pikachu,186,stat_points,1,,60.7%,,,1,32,1,0,0,32
+Pikachu,186,stat_points,2,,17.9%,,,2,32,0,0,0,32
+Pikachu,186,stat_points,3,,16.4%,,,0,0,2,32,0,32
+Pikachu,186,stat_points,4,,3.6%,,,32,32,2,0,0,0
+Pikachu,186,stat_points,5,,0.7%,,,0,32,0,0,11,23
+Pikachu,186,stat_points,6,,0.7%,,,1,32,1,0,2,30
+Pikachu,186,ability,1,Lightning Rod,100.0%,,,,,,,,

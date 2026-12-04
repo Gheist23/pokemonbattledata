@@ -1,45 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Lucario,80,move,1,Aura Sphere,76.4%,,,,,,,,
-Lucario,80,move,2,Flash Cannon,67.7%,,,,,,,,
-Lucario,80,move,3,Detect,53.5%,,,,,,,,
-Lucario,80,move,4,Protect,22.8%,,,,,,,,
-Lucario,80,move,5,Dark Pulse,22.2%,,,,,,,,
-Lucario,80,move,6,Close Combat,19.2%,,,,,,,,
-Lucario,80,move,7,Nasty Plot,17.9%,,,,,,,,
-Lucario,80,move,8,Meteor Mash,12.8%,,,,,,,,
-Lucario,80,move,9,Calm Mind,11.3%,,,,,,,,
-Lucario,80,move,10,Bullet Punch,10.5%,,,,,,,,
-Lucario,80,held_item,1,Lucarionite Z,76.5%,,,,,,,,
+Lucario,80,move,1,Aura Sphere,76.6%,,,,,,,,
+Lucario,80,move,2,Flash Cannon,64.7%,,,,,,,,
+Lucario,80,move,3,Detect,55.2%,,,,,,,,
+Lucario,80,move,4,Dark Pulse,24.9%,,,,,,,,
+Lucario,80,move,5,Protect,24.1%,,,,,,,,
+Lucario,80,move,6,Close Combat,19.0%,,,,,,,,
+Lucario,80,move,7,Nasty Plot,16.4%,,,,,,,,
+Lucario,80,move,8,Meteor Mash,13.4%,,,,,,,,
+Lucario,80,move,9,Bullet Punch,11.7%,,,,,,,,
+Lucario,80,move,10,Calm Mind,10.9%,,,,,,,,
+Lucario,80,held_item,1,Lucarionite Z,76.8%,,,,,,,,
 Lucario,80,held_item,2,Lucarionite,14.2%,,,,,,,,
-Lucario,80,held_item,3,Focus Sash,5.6%,,,,,,,,
-Lucario,80,held_item,4,Choice Scarf,3.5%,,,,,,,,
-Lucario,80,held_item,5,Muscle Band,0.2%,,,,,,,,
+Lucario,80,held_item,3,Focus Sash,5.2%,,,,,,,,
+Lucario,80,held_item,4,Choice Scarf,2.9%,,,,,,,,
+Lucario,80,held_item,5,Muscle Band,0.9%,,,,,,,,
 Lucario,80,teammate,1,Rillaboom,,,,,,,,,
 Lucario,80,teammate,2,Whimsicott,,,,,,,,,
-Lucario,80,teammate,3,Kingambit,,,,,,,,,
-Lucario,80,teammate,4,Heatran,,,,,,,,,
-Lucario,80,teammate,5,Incineroar,,,,,,,,,
-Lucario,80,teammate,6,Farigiraf,,,,,,,,,
-Lucario,80,teammate,7,Gholdengo,,,,,,,,,
-Lucario,80,teammate,8,Regieleki,,,,,,,,,
-Lucario,80,teammate,9,Archaludon,,,,,,,,,
-Lucario,80,teammate,10,Garchomp,,,,,,,,,
-Lucario,80,stat_alignment,1,Modest,45.5%,Sp. Atk,Attack,,,,,,
-Lucario,80,stat_alignment,2,Timid,30.7%,Speed,Attack,,,,,,
+Lucario,80,teammate,3,Regidrago,,,,,,,,,
+Lucario,80,teammate,4,Incineroar,,,,,,,,,
+Lucario,80,teammate,5,Kingambit,,,,,,,,,
+Lucario,80,teammate,6,Heatran,,,,,,,,,
+Lucario,80,teammate,7,Regieleki,,,,,,,,,
+Lucario,80,teammate,8,Farigiraf,,,,,,,,,
+Lucario,80,teammate,9,Garchomp,,,,,,,,,
+Lucario,80,teammate,10,Gholdengo,,,,,,,,,
+Lucario,80,stat_alignment,1,Modest,40.0%,Sp. Atk,Attack,,,,,,
+Lucario,80,stat_alignment,2,Timid,35.7%,Speed,Attack,,,,,,
 Lucario,80,stat_alignment,3,Adamant,13.6%,Attack,Sp. Atk,,,,,,
-Lucario,80,stat_alignment,4,Jolly,9.7%,Speed,Sp. Atk,,,,,,
-Lucario,80,stat_alignment,5,Calm,0.4%,Sp. Def,Attack,,,,,,
-Lucario,80,stat_alignment,6,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
-Lucario,80,stat_points,1,,19.1%,,,2,0,0,32,0,32
-Lucario,80,stat_points,2,,19.0%,,,4,0,0,32,0,30
-Lucario,80,stat_points,3,,10.6%,,,0,0,0,32,2,32
-Lucario,80,stat_points,4,,9.3%,,,2,32,0,0,0,32
-Lucario,80,stat_points,5,,6.4%,,,0,0,2,32,0,32
-Lucario,80,stat_points,6,,3.8%,,,3,32,0,0,0,31
-Lucario,80,stat_points,7,,3.5%,,,2,31,0,0,0,32
-Lucario,80,stat_points,8,,3.1%,,,32,2,0,0,0,32
-Lucario,80,stat_points,9,,2.8%,,,0,0,0,32,0,32
-Lucario,80,stat_points,10,,1.9%,,,0,32,0,0,0,32
-Lucario,80,ability,1,Inner Focus,91.7%,,,,,,,,
-Lucario,80,ability,2,Steadfast,6.1%,,,,,,,,
-Lucario,80,ability,3,Justified,2.2%,,,,,,,,
+Lucario,80,stat_alignment,4,Jolly,9.4%,Speed,Sp. Atk,,,,,,
+Lucario,80,stat_alignment,5,Bold,0.6%,Defense,Attack,,,,,,
+Lucario,80,stat_alignment,6,Naive,0.3%,Speed,Sp. Def,,,,,,
+Lucario,80,stat_alignment,7,Calm,0.3%,Sp. Def,Attack,,,,,,
+Lucario,80,stat_alignment,8,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
+Lucario,80,stat_alignment,9,Naughty,0.1%,Attack,Sp. Def,,,,,,
+Lucario,80,stat_points,1,,17.9%,,,2,0,0,32,0,32
+Lucario,80,stat_points,2,,14.5%,,,4,0,0,32,0,30
+Lucario,80,stat_points,3,,9.7%,,,0,0,0,32,2,32
+Lucario,80,stat_points,4,,8.5%,,,2,32,0,0,0,32
+Lucario,80,stat_points,5,,4.6%,,,0,0,2,32,0,32
+Lucario,80,stat_points,6,,3.9%,,,2,31,0,0,0,32
+Lucario,80,stat_points,7,,2.8%,,,3,32,0,0,0,31
+Lucario,80,stat_points,8,,2.6%,,,1,0,0,32,1,32
+Lucario,80,stat_points,9,,2.4%,,,32,2,0,0,0,32
+Lucario,80,stat_points,10,,2.1%,,,0,32,0,0,0,32
+Lucario,80,ability,1,Inner Focus,91.0%,,,,,,,,
+Lucario,80,ability,2,Steadfast,6.3%,,,,,,,,
+Lucario,80,ability,3,Justified,2.7%,,,,,,,,

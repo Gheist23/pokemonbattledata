@@ -1,44 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Glaceon,141,move,1,Freeze-Dry,99.1%,,,,,,,,
-Glaceon,141,move,2,Blizzard,97.7%,,,,,,,,
-Glaceon,141,move,3,Detect,35.9%,,,,,,,,
-Glaceon,141,move,4,Weather Ball,33.6%,,,,,,,,
-Glaceon,141,move,5,Haze,31.8%,,,,,,,,
-Glaceon,141,move,6,Shadow Ball,25.0%,,,,,,,,
-Glaceon,141,move,7,Ice Shard,17.3%,,,,,,,,
-Glaceon,141,move,8,Ice Beam,15.9%,,,,,,,,
-Glaceon,141,move,9,Mud Shot,14.5%,,,,,,,,
-Glaceon,141,move,10,Icy Wind,13.6%,,,,,,,,
-Glaceon,141,held_item,1,Choice Specs,42.3%,,,,,,,,
-Glaceon,141,held_item,2,Bright Powder,37.7%,,,,,,,,
-Glaceon,141,held_item,3,Never-Melt Ice,9.1%,,,,,,,,
-Glaceon,141,held_item,4,Assault Vest,7.7%,,,,,,,,
-Glaceon,141,held_item,5,Focus Sash,2.3%,,,,,,,,
-Glaceon,141,held_item,6,Chople Berry,0.5%,,,,,,,,
-Glaceon,141,held_item,7,Babiri Berry,0.5%,,,,,,,,
-Glaceon,141,teammate,1,Froslass,,,,,,,,,
-Glaceon,141,teammate,2,Sneasler,,,,,,,,,
-Glaceon,141,teammate,3,Rillaboom,,,,,,,,,
-Glaceon,141,teammate,4,Heatran,,,,,,,,,
-Glaceon,141,teammate,5,Dondozo,,,,,,,,,
-Glaceon,141,teammate,6,Salamence,,,,,,,,,
-Glaceon,141,teammate,7,Tatsugiri,,,,,,,,,
-Glaceon,141,teammate,8,Raichu,,,,,,,,,
-Glaceon,141,teammate,9,Ninetales-Alola,,,,,,,,,
-Glaceon,141,teammate,10,Glimmora,,,,,,,,,
-Glaceon,141,stat_alignment,1,Modest,83.6%,Sp. Atk,Attack,,,,,,
-Glaceon,141,stat_alignment,2,Quiet,8.6%,Sp. Atk,Speed,,,,,,
-Glaceon,141,stat_alignment,3,Relaxed,6.8%,Defense,Speed,,,,,,
-Glaceon,141,stat_alignment,4,Timid,0.9%,Speed,Attack,,,,,,
-Glaceon,141,stat_points,1,,18.6%,,,24,0,2,30,0,10
-Glaceon,141,stat_points,2,,13.6%,,,32,0,2,32,0,0
-Glaceon,141,stat_points,3,,11.4%,,,32,0,9,10,15,0
-Glaceon,141,stat_points,4,,8.6%,,,32,0,5,10,19,0
-Glaceon,141,stat_points,5,,7.3%,,,30,0,2,32,2,0
-Glaceon,141,stat_points,6,,6.8%,,,25,0,15,8,18,0
-Glaceon,141,stat_points,7,,5.9%,,,31,0,0,32,0,3
-Glaceon,141,stat_points,8,,5.0%,,,24,0,2,25,3,12
-Glaceon,141,stat_points,9,,5.0%,,,30,0,4,32,0,0
-Glaceon,141,stat_points,10,,5.0%,,,32,0,0,32,2,0
-Glaceon,141,ability,1,Snow Cloak,98.6%,,,,,,,,
-Glaceon,141,ability,2,Ice Body,1.4%,,,,,,,,
+Glaceon,148,move,1,Freeze-Dry,98.0%,,,,,,,,
+Glaceon,148,move,2,Blizzard,93.4%,,,,,,,,
+Glaceon,148,move,3,Detect,32.8%,,,,,,,,
+Glaceon,148,move,4,Haze,28.2%,,,,,,,,
+Glaceon,148,move,5,Weather Ball,27.2%,,,,,,,,
+Glaceon,148,move,6,Shadow Ball,23.9%,,,,,,,,
+Glaceon,148,move,7,Ice Shard,20.3%,,,,,,,,
+Glaceon,148,move,8,Icy Wind,17.4%,,,,,,,,
+Glaceon,148,move,9,Protect,15.4%,,,,,,,,
+Glaceon,148,move,10,Ice Beam,14.8%,,,,,,,,
+Glaceon,148,held_item,1,Bright Powder,41.0%,,,,,,,,
+Glaceon,148,held_item,2,Choice Specs,33.4%,,,,,,,,
+Glaceon,148,held_item,3,Never-Melt Ice,10.8%,,,,,,,,
+Glaceon,148,held_item,4,Focus Sash,5.6%,,,,,,,,
+Glaceon,148,held_item,5,Assault Vest,5.6%,,,,,,,,
+Glaceon,148,held_item,6,Quick Claw,1.6%,,,,,,,,
+Glaceon,148,held_item,7,Chople Berry,0.3%,,,,,,,,
+Glaceon,148,held_item,8,Babiri Berry,0.3%,,,,,,,,
+Glaceon,148,teammate,1,Froslass,,,,,,,,,
+Glaceon,148,teammate,2,Sneasler,,,,,,,,,
+Glaceon,148,teammate,3,Heatran,,,,,,,,,
+Glaceon,148,teammate,4,Rillaboom,,,,,,,,,
+Glaceon,148,teammate,5,Dondozo,,,,,,,,,
+Glaceon,148,teammate,6,Tatsugiri,,,,,,,,,
+Glaceon,148,teammate,7,Salamence,,,,,,,,,
+Glaceon,148,teammate,8,Raichu,,,,,,,,,
+Glaceon,148,teammate,9,Ninetales-Alola,,,,,,,,,
+Glaceon,148,teammate,10,Glimmora,,,,,,,,,
+Glaceon,148,stat_alignment,1,Modest,81.0%,Sp. Atk,Attack,,,,,,
+Glaceon,148,stat_alignment,2,Quiet,11.8%,Sp. Atk,Speed,,,,,,
+Glaceon,148,stat_alignment,3,Relaxed,4.9%,Defense,Speed,,,,,,
+Glaceon,148,stat_alignment,4,Timid,2.3%,Speed,Attack,,,,,,
+Glaceon,148,stat_points,1,,20.3%,,,24,0,2,30,0,10
+Glaceon,148,stat_points,2,,11.5%,,,32,0,2,32,0,0
+Glaceon,148,stat_points,3,,8.2%,,,32,0,9,10,15,0
+Glaceon,148,stat_points,4,,7.5%,,,32,0,0,32,2,0
+Glaceon,148,stat_points,5,,6.2%,,,32,0,5,10,19,0
+Glaceon,148,stat_points,6,,5.6%,,,32,0,0,32,0,2
+Glaceon,148,stat_points,7,,5.2%,,,30,0,2,32,2,0
+Glaceon,148,stat_points,8,,4.9%,,,25,0,15,8,18,0
+Glaceon,148,stat_points,9,,4.3%,,,31,0,0,32,0,3
+Glaceon,148,stat_points,10,,3.6%,,,2,0,32,32,0,0
+Glaceon,148,ability,1,Snow Cloak,99.0%,,,,,,,,
+Glaceon,148,ability,2,Ice Body,1.0%,,,,,,,,

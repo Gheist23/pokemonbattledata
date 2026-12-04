@@ -631,6 +631,24 @@ function toggleBring(index) {
   render();
 }
 
+/**
+ * Custom only: leave the team preview and go back to the team.
+ *
+ * The DEAL is dropped with it -- the brought list, their six and the preview id the worker
+ * remembers it by -- so pressing Battle again deals a fresh one rather than playing a preview
+ * that was built for a team no longer on screen. That is the same reset moving between the Play
+ * and Custom tabs does, for the same reason.
+ */
+function backToSetup() {
+  state.screen = "setup";
+  state.bring = [];
+  state.foe = [];
+  state.foeName = "";
+  state.previewId = "";
+  state.error = "";
+  render();
+}
+
 function renderPreview() {
   if (state.thinking && !state.foe.length) {
     return h("div", { class: "bd-card" },
@@ -656,8 +674,21 @@ function renderPreview() {
         h("h3", {}, "The Solver"),
         h("div", { class: "bd-play-preview-list" }, state.foe.map((mon) => renderPreviewFoe(mon))))),
     h("div", { class: "bd-play-start" },
-      // No way back to the team here on purpose: the teams are already dealt and the opponent has
-      // been shown this one, so a team changed now would not be the team the game is played with.
+      // NO WAY BACK ON THE RATED TAB, on purpose: the teams are already dealt and the opponent
+      // has been shown this one, so a team changed now would not be the team the game is played
+      // with -- and that game goes on the leaderboard.
+      //
+      // CUSTOM IS THE EXCEPTION, and it is sound for the same reason the rest of that tab is: a
+      // Custom game is an exhibition, it is not rated and it does not reach the board, so there
+      // is nothing to cheat by going back. Read from `customGame` rather than `state.tab`,
+      // because what matters is the tab this preview was DEALT from -- the same distinction
+      // `deal` captures it for.
+      state.customGame
+        ? h("button", {
+          type: "button", class: "ghost-button bd-play-back",
+          onclick: () => backToSetup(),
+        }, "Back")
+        : null,
       h("button", {
         type: "button", class: "primary-button bd-play-go",
         disabled: !ready || undefined,

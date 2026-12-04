@@ -1491,6 +1491,9 @@
 .bd-play-start { display: flex; align-items: center; gap: 0.6rem; }
 .bd-play-start .bd-play-go { flex: 1 1 auto; }
 .bd-play-start .bd-play-calc { flex: none; }
+/* Custom only (see renderPreview): it sits beside Battle without stretching, so Battle stays
+   the wide one and the row reads as one primary action with a way out next to it. */
+.bd-play-start .bd-play-back { flex: none; }
 
 /* The dice that rolls a tournament team, beside the team dropdown (play-page.js).
    Square and the same height as the select it sits next to, so the pair reads as

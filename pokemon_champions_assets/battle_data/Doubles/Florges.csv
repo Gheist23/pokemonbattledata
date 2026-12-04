@@ -1,40 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Florges,223,move,1,Protect,100.0%,,,,,,,,
-Florges,223,move,2,Moonblast,71.1%,,,,,,,,
-Florges,223,move,3,Pollen Puff,48.9%,,,,,,,,
-Florges,223,move,4,Skill Swap,28.9%,,,,,,,,
-Florges,223,move,5,Dazzling Gleam,26.7%,,,,,,,,
-Florges,223,move,6,Psychic,22.2%,,,,,,,,
-Florges,223,move,7,Energy Ball,22.2%,,,,,,,,
-Florges,223,move,8,Wish,20.0%,,,,,,,,
-Florges,223,move,9,Calm Mind,13.3%,,,,,,,,
-Florges,223,move,10,Chilling Water,13.3%,,,,,,,,
-Florges,223,held_item,1,Mirror Herb,28.9%,,,,,,,,
-Florges,223,held_item,2,Leftovers,20.0%,,,,,,,,
-Florges,223,held_item,3,Kebia Berry,15.6%,,,,,,,,
-Florges,223,held_item,4,Grassy Seed,13.3%,,,,,,,,
-Florges,223,held_item,5,Sitrus Berry,11.1%,,,,,,,,
-Florges,223,held_item,6,Life Orb,4.4%,,,,,,,,
-Florges,223,held_item,7,Assault Vest,4.4%,,,,,,,,
-Florges,223,held_item,8,Mental Herb,2.2%,,,,,,,,
-Florges,223,teammate,1,Heatran,,,,,,,,,
-Florges,223,teammate,2,Sableye,,,,,,,,,
-Florges,223,teammate,3,Venusaur,,,,,,,,,
-Florges,223,teammate,4,Regidrago,,,,,,,,,
-Florges,223,teammate,5,Talonflame,,,,,,,,,
-Florges,223,teammate,6,Rillaboom,,,,,,,,,
-Florges,223,teammate,7,Torkoal,,,,,,,,,
-Florges,223,teammate,8,Goodra,,,,,,,,,
-Florges,223,teammate,9,Regice,,,,,,,,,
-Florges,223,teammate,10,Froslass,,,,,,,,,
-Florges,223,stat_alignment,1,Modest,64.4%,Sp. Atk,Attack,,,,,,
-Florges,223,stat_alignment,2,Bold,26.7%,Defense,Attack,,,,,,
-Florges,223,stat_alignment,3,Timid,8.9%,Speed,Attack,,,,,,
-Florges,223,stat_points,1,,28.9%,,,32,0,32,2,0,0
-Florges,223,stat_points,2,,22.2%,,,24,0,10,32,0,0
-Florges,223,stat_points,3,,20.0%,,,32,0,32,0,2,0
-Florges,223,stat_points,4,,13.3%,,,32,0,12,22,0,0
-Florges,223,stat_points,5,,8.9%,,,2,0,0,32,0,32
-Florges,223,stat_points,6,,6.7%,,,32,0,16,0,18,0
-Florges,223,ability,1,Flower Veil,84.4%,,,,,,,,
-Florges,223,ability,2,Symbiosis,15.6%,,,,,,,,
+Florges,229,move,1,Protect,100.0%,,,,,,,,
+Florges,229,move,2,Moonblast,70.9%,,,,,,,,
+Florges,229,move,3,Pollen Puff,40.0%,,,,,,,,
+Florges,229,move,4,Dazzling Gleam,27.3%,,,,,,,,
+Florges,229,move,5,Skill Swap,27.3%,,,,,,,,
+Florges,229,move,6,Calm Mind,25.5%,,,,,,,,
+Florges,229,move,7,Energy Ball,21.8%,,,,,,,,
+Florges,229,move,8,Psychic,18.2%,,,,,,,,
+Florges,229,move,9,Wish,16.4%,,,,,,,,
+Florges,229,move,10,Chilling Water,10.9%,,,,,,,,
+Florges,229,held_item,1,Mirror Herb,27.3%,,,,,,,,
+Florges,229,held_item,2,Grassy Seed,20.0%,,,,,,,,
+Florges,229,held_item,3,Leftovers,16.4%,,,,,,,,
+Florges,229,held_item,4,Kebia Berry,12.7%,,,,,,,,
+Florges,229,held_item,5,Sitrus Berry,9.1%,,,,,,,,
+Florges,229,held_item,6,Fairy Feather,5.5%,,,,,,,,
+Florges,229,held_item,7,Life Orb,3.6%,,,,,,,,
+Florges,229,held_item,8,Assault Vest,3.6%,,,,,,,,
+Florges,229,held_item,9,Mental Herb,1.8%,,,,,,,,
+Florges,229,teammate,1,Heatran,,,,,,,,,
+Florges,229,teammate,2,Rillaboom,,,,,,,,,
+Florges,229,teammate,3,Sableye,,,,,,,,,
+Florges,229,teammate,4,Regidrago,,,,,,,,,
+Florges,229,teammate,5,Talonflame,,,,,,,,,
+Florges,229,teammate,6,Venusaur,,,,,,,,,
+Florges,229,teammate,7,Regice,,,,,,,,,
+Florges,229,teammate,8,Froslass,,,,,,,,,
+Florges,229,teammate,9,Torkoal,,,,,,,,,
+Florges,229,teammate,10,Goodra,,,,,,,,,
+Florges,229,stat_alignment,1,Modest,61.8%,Sp. Atk,Attack,,,,,,
+Florges,229,stat_alignment,2,Bold,30.9%,Defense,Attack,,,,,,
+Florges,229,stat_alignment,3,Timid,7.3%,Speed,Attack,,,,,,
+Florges,229,stat_points,1,,23.6%,,,32,0,32,2,0,0
+Florges,229,stat_points,2,,21.8%,,,24,0,10,32,0,0
+Florges,229,stat_points,3,,16.4%,,,32,0,32,0,2,0
+Florges,229,stat_points,4,,10.9%,,,32,0,12,22,0,0
+Florges,229,stat_points,5,,9.1%,,,32,0,12,3,0,19
+Florges,229,stat_points,6,,7.3%,,,2,0,0,32,0,32
+Florges,229,stat_points,7,,5.5%,,,32,0,0,32,2,0
+Florges,229,stat_points,8,,5.5%,,,32,0,16,0,18,0
+Florges,229,ability,1,Flower Veil,87.3%,,,,,,,,
+Florges,229,ability,2,Symbiosis,12.7%,,,,,,,,

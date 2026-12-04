@@ -1,42 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Banette,86,move,1,Destiny Bond,99.5%,,,,,,,,
-Banette,86,move,2,Poltergeist,98.1%,,,,,,,,
-Banette,86,move,3,Shadow Sneak,65.4%,,,,,,,,
-Banette,86,move,4,Encore,61.8%,,,,,,,,
-Banette,86,move,5,Taunt,30.2%,,,,,,,,
-Banette,86,move,6,Will-O-Wisp,11.9%,,,,,,,,
-Banette,86,move,7,Gunk Shot,10.0%,,,,,,,,
-Banette,86,move,8,Swords Dance,6.5%,,,,,,,,
-Banette,86,move,9,Trick Room,3.1%,,,,,,,,
-Banette,86,move,10,Curse,2.3%,,,,,,,,
-Banette,86,held_item,1,Banettite,99.8%,,,,,,,,
-Banette,86,teammate,1,Basculegion,,,,,,,,,
-Banette,86,teammate,2,Pawmot,,,,,,,,,
-Banette,86,teammate,3,Primarina,,,,,,,,,
-Banette,86,teammate,4,Garchomp,,,,,,,,,
-Banette,86,teammate,5,Golisopod,,,,,,,,,
-Banette,86,teammate,6,Heatran,,,,,,,,,
-Banette,86,teammate,7,Kingambit,,,,,,,,,
-Banette,86,teammate,8,Mimikyu,,,,,,,,,
-Banette,86,teammate,9,Latios,,,,,,,,,
-Banette,86,teammate,10,Victreebel,,,,,,,,,
-Banette,86,stat_alignment,1,Adamant,79.4%,Attack,Sp. Atk,,,,,,
-Banette,86,stat_alignment,2,Brave,15.9%,Attack,Speed,,,,,,
-Banette,86,stat_alignment,3,Sassy,1.7%,Sp. Def,Speed,,,,,,
-Banette,86,stat_alignment,4,Jolly,1.4%,Speed,Sp. Atk,,,,,,
-Banette,86,stat_alignment,5,Naughty,1.3%,Attack,Sp. Def,,,,,,
-Banette,86,stat_alignment,6,Quiet,0.2%,Sp. Atk,Speed,,,,,,
-Banette,86,stat_alignment,7,Lonely,0.0%,Attack,Defense,,,,,,
-Banette,86,stat_points,1,,25.6%,,,32,32,2,0,0,0
-Banette,86,stat_points,2,,12.8%,,,32,32,0,0,2,0
-Banette,86,stat_points,3,,12.3%,,,32,32,0,0,0,2
-Banette,86,stat_points,4,,6.6%,,,2,32,0,0,0,32
-Banette,86,stat_points,5,,4.2%,,,32,25,2,0,7,0
-Banette,86,stat_points,6,,3.7%,,,32,32,1,0,1,0
-Banette,86,stat_points,7,,3.6%,,,26,30,0,0,0,10
-Banette,86,stat_points,8,,2.9%,,,31,32,0,0,0,3
-Banette,86,stat_points,9,,2.6%,,,32,31,0,0,0,3
-Banette,86,stat_points,10,,2.2%,,,32,32,0,0,0,0
-Banette,86,ability,1,Frisk,91.3%,,,,,,,,
-Banette,86,ability,2,Cursed Body,5.5%,,,,,,,,
-Banette,86,ability,3,Insomnia,3.2%,,,,,,,,
+Banette,85,move,1,Destiny Bond,99.3%,,,,,,,,
+Banette,85,move,2,Poltergeist,97.4%,,,,,,,,
+Banette,85,move,3,Shadow Sneak,64.7%,,,,,,,,
+Banette,85,move,4,Encore,61.7%,,,,,,,,
+Banette,85,move,5,Taunt,30.4%,,,,,,,,
+Banette,85,move,6,Will-O-Wisp,12.9%,,,,,,,,
+Banette,85,move,7,Gunk Shot,11.1%,,,,,,,,
+Banette,85,move,8,Swords Dance,6.0%,,,,,,,,
+Banette,85,move,9,Trick Room,2.7%,,,,,,,,
+Banette,85,move,10,Protect,2.4%,,,,,,,,
+Banette,85,held_item,1,Banettite,99.8%,,,,,,,,
+Banette,85,teammate,1,Basculegion,,,,,,,,,
+Banette,85,teammate,2,Pawmot,,,,,,,,,
+Banette,85,teammate,3,Primarina,,,,,,,,,
+Banette,85,teammate,4,Garchomp,,,,,,,,,
+Banette,85,teammate,5,Golisopod,,,,,,,,,
+Banette,85,teammate,6,Kingambit,,,,,,,,,
+Banette,85,teammate,7,Heatran,,,,,,,,,
+Banette,85,teammate,8,Mimikyu,,,,,,,,,
+Banette,85,teammate,9,Latios,,,,,,,,,
+Banette,85,teammate,10,Victreebel,,,,,,,,,
+Banette,85,stat_alignment,1,Adamant,79.8%,Attack,Sp. Atk,,,,,,
+Banette,85,stat_alignment,2,Brave,15.1%,Attack,Speed,,,,,,
+Banette,85,stat_alignment,3,Jolly,1.9%,Speed,Sp. Atk,,,,,,
+Banette,85,stat_alignment,4,Sassy,1.3%,Sp. Def,Speed,,,,,,
+Banette,85,stat_alignment,5,Naughty,0.9%,Attack,Sp. Def,,,,,,
+Banette,85,stat_alignment,6,Lonely,0.4%,Attack,Defense,,,,,,
+Banette,85,stat_alignment,7,Quiet,0.3%,Sp. Atk,Speed,,,,,,
+Banette,85,stat_alignment,8,Relaxed,0.2%,Defense,Speed,,,,,,
+Banette,85,stat_alignment,9,Impish,0.1%,Defense,Sp. Atk,,,,,,
+Banette,85,stat_alignment,10,Lax,0.0%,Defense,Sp. Def,,,,,,
+Banette,85,stat_points,1,,25.6%,,,32,32,2,0,0,0
+Banette,85,stat_points,2,,13.1%,,,32,32,0,0,2,0
+Banette,85,stat_points,3,,12.3%,,,32,32,0,0,0,2
+Banette,85,stat_points,4,,5.6%,,,2,32,0,0,0,32
+Banette,85,stat_points,5,,5.0%,,,32,32,1,0,1,0
+Banette,85,stat_points,6,,4.5%,,,26,30,0,0,0,10
+Banette,85,stat_points,7,,3.5%,,,32,25,2,0,7,0
+Banette,85,stat_points,8,,2.8%,,,32,32,0,0,0,0
+Banette,85,stat_points,9,,2.1%,,,31,32,0,0,0,3
+Banette,85,stat_points,10,,1.7%,,,32,31,0,0,0,3
+Banette,85,ability,1,Frisk,91.8%,,,,,,,,
+Banette,85,ability,2,Cursed Body,4.5%,,,,,,,,
+Banette,85,ability,3,Insomnia,3.7%,,,,,,,,

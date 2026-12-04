@@ -1,45 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Golurk,126,move,1,Poltergeist,95.7%,,,,,,,,
-Golurk,126,move,2,Headlong Rush,85.2%,,,,,,,,
-Golurk,126,move,3,Protect,68.0%,,,,,,,,
-Golurk,126,move,4,Ice Punch,30.8%,,,,,,,,
-Golurk,126,move,5,Rock Slide,24.9%,,,,,,,,
-Golurk,126,move,6,Stone Edge,21.8%,,,,,,,,
-Golurk,126,move,7,Earthquake,17.2%,,,,,,,,
-Golurk,126,move,8,Phantom Force,9.5%,,,,,,,,
-Golurk,126,move,9,Dynamic Punch,9.2%,,,,,,,,
-Golurk,126,move,10,Hammer Arm,6.5%,,,,,,,,
-Golurk,126,held_item,1,Golurkite,61.5%,,,,,,,,
-Golurk,126,held_item,2,Choice Band,16.0%,,,,,,,,
-Golurk,126,held_item,3,Focus Sash,11.1%,,,,,,,,
-Golurk,126,held_item,4,Life Orb,5.2%,,,,,,,,
-Golurk,126,held_item,5,Choice Scarf,2.8%,,,,,,,,
-Golurk,126,held_item,6,Assault Vest,1.8%,,,,,,,,
-Golurk,126,held_item,7,Adrenaline Orb,1.5%,,,,,,,,
-Golurk,126,teammate,1,Farigiraf,,,,,,,,,
-Golurk,126,teammate,2,Heatran,,,,,,,,,
-Golurk,126,teammate,3,Rillaboom,,,,,,,,,
-Golurk,126,teammate,4,Primarina,,,,,,,,,
-Golurk,126,teammate,5,Indeedee-F,,,,,,,,,
-Golurk,126,teammate,6,Froslass,,,,,,,,,
-Golurk,126,teammate,7,Regidrago,,,,,,,,,
-Golurk,126,teammate,8,Gardevoir,,,,,,,,,
-Golurk,126,teammate,9,Whimsicott,,,,,,,,,
-Golurk,126,teammate,10,Armarouge,,,,,,,,,
-Golurk,126,stat_alignment,1,Brave,56.0%,Attack,Speed,,,,,,
-Golurk,126,stat_alignment,2,Adamant,39.4%,Attack,Sp. Atk,,,,,,
-Golurk,126,stat_alignment,3,Jolly,4.3%,Speed,Sp. Atk,,,,,,
-Golurk,126,stat_alignment,4,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
-Golurk,126,stat_points,1,,30.8%,,,32,32,0,0,2,0
-Golurk,126,stat_points,2,,21.2%,,,32,32,2,0,0,0
-Golurk,126,stat_points,3,,7.4%,,,32,32,1,0,1,0
-Golurk,126,stat_points,4,,7.1%,,,0,32,2,0,0,32
-Golurk,126,stat_points,5,,6.8%,,,14,32,20,0,0,0
-Golurk,126,stat_points,6,,6.5%,,,32,32,0,0,0,2
-Golurk,126,stat_points,7,,6.2%,,,4,32,15,0,15,0
-Golurk,126,stat_points,8,,4.6%,,,2,32,0,0,0,32
-Golurk,126,stat_points,9,,3.4%,,,32,4,15,0,15,0
-Golurk,126,stat_points,10,,2.5%,,,31,32,0,0,3,0
-Golurk,126,ability,1,Iron Fist,64.3%,,,,,,,,
-Golurk,126,ability,2,No Guard,35.4%,,,,,,,,
-Golurk,126,ability,3,Klutz,0.3%,,,,,,,,
+Golurk,121,move,1,Poltergeist,91.4%,,,,,,,,
+Golurk,121,move,2,Headlong Rush,85.1%,,,,,,,,
+Golurk,121,move,3,Protect,69.4%,,,,,,,,
+Golurk,121,move,4,Ice Punch,25.7%,,,,,,,,
+Golurk,121,move,5,Rock Slide,22.8%,,,,,,,,
+Golurk,121,move,6,Stone Edge,16.2%,,,,,,,,
+Golurk,121,move,7,Earthquake,14.8%,,,,,,,,
+Golurk,121,move,8,Dynamic Punch,14.0%,,,,,,,,
+Golurk,121,move,9,Phantom Force,13.5%,,,,,,,,
+Golurk,121,move,10,Drain Punch,9.8%,,,,,,,,
+Golurk,121,held_item,1,Golurkite,55.2%,,,,,,,,
+Golurk,121,held_item,2,Focus Sash,18.9%,,,,,,,,
+Golurk,121,held_item,3,Choice Band,14.4%,,,,,,,,
+Golurk,121,held_item,4,Life Orb,5.5%,,,,,,,,
+Golurk,121,held_item,5,Assault Vest,3.1%,,,,,,,,
+Golurk,121,held_item,6,Choice Scarf,1.6%,,,,,,,,
+Golurk,121,held_item,7,Adrenaline Orb,0.9%,,,,,,,,
+Golurk,121,held_item,8,Sitrus Berry,0.2%,,,,,,,,
+Golurk,121,held_item,9,Rindo Berry,0.2%,,,,,,,,
+Golurk,121,teammate,1,Farigiraf,,,,,,,,,
+Golurk,121,teammate,2,Heatran,,,,,,,,,
+Golurk,121,teammate,3,Primarina,,,,,,,,,
+Golurk,121,teammate,4,Rillaboom,,,,,,,,,
+Golurk,121,teammate,5,Indeedee-F,,,,,,,,,
+Golurk,121,teammate,6,Kingambit,,,,,,,,,
+Golurk,121,teammate,7,Froslass,,,,,,,,,
+Golurk,121,teammate,8,Basculegion,,,,,,,,,
+Golurk,121,teammate,9,Regidrago,,,,,,,,,
+Golurk,121,teammate,10,Whimsicott,,,,,,,,,
+Golurk,121,stat_alignment,1,Brave,66.5%,Attack,Speed,,,,,,
+Golurk,121,stat_alignment,2,Adamant,30.1%,Attack,Sp. Atk,,,,,,
+Golurk,121,stat_alignment,3,Jolly,2.6%,Speed,Sp. Atk,,,,,,
+Golurk,121,stat_alignment,4,Naughty,0.7%,Attack,Sp. Def,,,,,,
+Golurk,121,stat_alignment,5,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
+Golurk,121,stat_points,1,,23.7%,,,32,32,2,0,0,0
+Golurk,121,stat_points,2,,20.6%,,,32,32,0,0,2,0
+Golurk,121,stat_points,3,,9.1%,,,32,32,0,0,0,0
+Golurk,121,stat_points,4,,7.3%,,,14,32,20,0,0,0
+Golurk,121,stat_points,5,,6.7%,,,2,32,0,0,0,32
+Golurk,121,stat_points,6,,5.1%,,,32,32,0,0,0,2
+Golurk,121,stat_points,7,,5.1%,,,32,32,1,0,1,0
+Golurk,121,stat_points,8,,4.9%,,,4,32,15,0,15,0
+Golurk,121,stat_points,9,,4.7%,,,31,32,0,0,3,0
+Golurk,121,stat_points,10,,4.2%,,,0,32,2,0,0,32
+Golurk,121,ability,1,Iron Fist,55.7%,,,,,,,,
+Golurk,121,ability,2,No Guard,41.7%,,,,,,,,
+Golurk,121,ability,3,Klutz,2.6%,,,,,,,,

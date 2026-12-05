@@ -1,49 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Toxicroak,269,move,1,Sucker Punch,61.7%,,,,,,,,
-Toxicroak,269,move,2,Close Combat,59.6%,,,,,,,,
-Toxicroak,269,move,3,Gunk Shot,54.3%,,,,,,,,
-Toxicroak,269,move,4,Swords Dance,28.7%,,,,,,,,
-Toxicroak,269,move,5,Drain Punch,25.5%,,,,,,,,
-Toxicroak,269,move,6,Ice Punch,24.5%,,,,,,,,
-Toxicroak,269,move,7,Poison Jab,19.1%,,,,,,,,
-Toxicroak,269,move,8,Bulk Up,16.0%,,,,,,,,
-Toxicroak,269,move,9,Baton Pass,13.8%,,,,,,,,
-Toxicroak,269,move,10,Sludge Wave,13.8%,,,,,,,,
-Toxicroak,269,held_item,1,Focus Sash,40.4%,,,,,,,,
-Toxicroak,269,held_item,2,Life Orb,16.0%,,,,,,,,
-Toxicroak,269,held_item,3,Air Balloon,12.8%,,,,,,,,
-Toxicroak,269,held_item,4,Leftovers,11.7%,,,,,,,,
-Toxicroak,269,held_item,5,Choice Scarf,7.4%,,,,,,,,
-Toxicroak,269,held_item,6,Assault Vest,7.4%,,,,,,,,
-Toxicroak,269,held_item,7,Sitrus Berry,3.2%,,,,,,,,
-Toxicroak,269,held_item,8,Choice Band,1.1%,,,,,,,,
-Toxicroak,269,teammate,1,Heatran,,,,,,,,,
-Toxicroak,269,teammate,2,Garchomp,,,,,,,,,
-Toxicroak,269,teammate,3,Meganium,,,,,,,,,
-Toxicroak,269,teammate,4,Primarina,,,,,,,,,
-Toxicroak,269,teammate,5,Latios,,,,,,,,,
-Toxicroak,269,teammate,6,Dragapult,,,,,,,,,
-Toxicroak,269,teammate,7,Kingambit,,,,,,,,,
-Toxicroak,269,teammate,8,Swampert,,,,,,,,,
-Toxicroak,269,teammate,9,Archaludon,,,,,,,,,
-Toxicroak,269,teammate,10,Latias,,,,,,,,,
-Toxicroak,269,stat_alignment,1,Jolly,36.2%,Speed,Sp. Atk,,,,,,
-Toxicroak,269,stat_alignment,2,Adamant,29.8%,Attack,Sp. Atk,,,,,,
-Toxicroak,269,stat_alignment,3,Bold,10.6%,Defense,Attack,,,,,,
-Toxicroak,269,stat_alignment,4,Impish,10.6%,Defense,Sp. Atk,,,,,,
-Toxicroak,269,stat_alignment,5,Naive,5.3%,Speed,Sp. Def,,,,,,
-Toxicroak,269,stat_alignment,6,Hasty,3.2%,Speed,Defense,,,,,,
-Toxicroak,269,stat_alignment,7,Careful,3.2%,Sp. Def,Sp. Atk,,,,,,
-Toxicroak,269,stat_alignment,8,Lonely,1.1%,Attack,Defense,,,,,,
-Toxicroak,269,stat_points,1,,25.5%,,,2,32,0,0,0,32
-Toxicroak,269,stat_points,2,,17.0%,,,0,31,3,0,0,32
-Toxicroak,269,stat_points,3,,10.6%,,,32,0,32,0,2,0
-Toxicroak,269,stat_points,4,,9.6%,,,0,32,2,0,0,32
-Toxicroak,269,stat_points,5,,8.5%,,,32,32,2,0,0,0
-Toxicroak,269,stat_points,6,,7.4%,,,32,2,32,0,0,0
-Toxicroak,269,stat_points,7,,4.3%,,,18,32,0,0,16,0
-Toxicroak,269,stat_points,8,,3.2%,,,1,0,0,32,1,32
-Toxicroak,269,stat_points,9,,3.2%,,,32,0,20,0,9,5
-Toxicroak,269,stat_points,10,,2.1%,,,1,32,1,0,0,32
-Toxicroak,269,ability,1,Dry Skin,95.7%,,,,,,,,
-Toxicroak,269,ability,2,Poison Touch,4.3%,,,,,,,,
+Toxicroak,265,move,1,Sucker Punch,71.7%,,,,,,,,
+Toxicroak,265,move,2,Close Combat,57.5%,,,,,,,,
+Toxicroak,265,move,3,Gunk Shot,41.7%,,,,,,,,
+Toxicroak,265,move,4,Poison Jab,33.9%,,,,,,,,
+Toxicroak,265,move,5,Ice Punch,24.4%,,,,,,,,
+Toxicroak,265,move,6,Drain Punch,23.6%,,,,,,,,
+Toxicroak,265,move,7,Swords Dance,22.8%,,,,,,,,
+Toxicroak,265,move,8,Fake Out,20.5%,,,,,,,,
+Toxicroak,265,move,9,Bulk Up,16.5%,,,,,,,,
+Toxicroak,265,move,10,Baton Pass,10.2%,,,,,,,,
+Toxicroak,265,held_item,1,Focus Sash,49.6%,,,,,,,,
+Toxicroak,265,held_item,2,Life Orb,11.8%,,,,,,,,
+Toxicroak,265,held_item,3,Air Balloon,9.4%,,,,,,,,
+Toxicroak,265,held_item,4,Leftovers,8.7%,,,,,,,,
+Toxicroak,265,held_item,5,Sitrus Berry,7.1%,,,,,,,,
+Toxicroak,265,held_item,6,Assault Vest,7.1%,,,,,,,,
+Toxicroak,265,held_item,7,Choice Scarf,5.5%,,,,,,,,
+Toxicroak,265,held_item,8,Choice Band,0.8%,,,,,,,,
+Toxicroak,265,teammate,1,Heatran,,,,,,,,,
+Toxicroak,265,teammate,2,Gliscor,,,,,,,,,
+Toxicroak,265,teammate,3,Meganium,,,,,,,,,
+Toxicroak,265,teammate,4,Garchomp,,,,,,,,,
+Toxicroak,265,teammate,5,Dragapult,,,,,,,,,
+Toxicroak,265,teammate,6,Primarina,,,,,,,,,
+Toxicroak,265,teammate,7,Empoleon,,,,,,,,,
+Toxicroak,265,teammate,8,Swampert,,,,,,,,,
+Toxicroak,265,teammate,9,Archaludon,,,,,,,,,
+Toxicroak,265,teammate,10,Latios,,,,,,,,,
+Toxicroak,265,stat_alignment,1,Adamant,41.7%,Attack,Sp. Atk,,,,,,
+Toxicroak,265,stat_alignment,2,Jolly,31.5%,Speed,Sp. Atk,,,,,,
+Toxicroak,265,stat_alignment,3,Bold,7.9%,Defense,Attack,,,,,,
+Toxicroak,265,stat_alignment,4,Impish,7.9%,Defense,Sp. Atk,,,,,,
+Toxicroak,265,stat_alignment,5,Naive,5.5%,Speed,Sp. Def,,,,,,
+Toxicroak,265,stat_alignment,6,Hasty,2.4%,Speed,Defense,,,,,,
+Toxicroak,265,stat_alignment,7,Careful,2.4%,Sp. Def,Sp. Atk,,,,,,
+Toxicroak,265,stat_alignment,8,Lonely,0.8%,Attack,Defense,,,,,,
+Toxicroak,265,stat_points,1,,40.2%,,,2,32,0,0,0,32
+Toxicroak,265,stat_points,2,,12.6%,,,0,31,3,0,0,32
+Toxicroak,265,stat_points,3,,7.9%,,,32,0,32,0,2,0
+Toxicroak,265,stat_points,4,,7.1%,,,0,32,2,0,0,32
+Toxicroak,265,stat_points,5,,6.3%,,,32,32,2,0,0,0
+Toxicroak,265,stat_points,6,,5.5%,,,9,0,0,0,25,32
+Toxicroak,265,stat_points,7,,5.5%,,,32,2,32,0,0,0
+Toxicroak,265,stat_points,8,,3.1%,,,18,32,0,0,16,0
+Toxicroak,265,stat_points,9,,2.4%,,,1,0,0,32,1,32
+Toxicroak,265,stat_points,10,,2.4%,,,32,0,20,0,9,5
+Toxicroak,265,ability,1,Dry Skin,78.7%,,,,,,,,
+Toxicroak,265,ability,2,Poison Touch,21.3%,,,,,,,,

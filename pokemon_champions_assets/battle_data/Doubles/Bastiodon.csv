@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Bastiodon,256,move,1,Body Press,80.0%,,,,,,,,
-Bastiodon,256,move,2,Wide Guard,72.7%,,,,,,,,
-Bastiodon,256,move,3,Iron Defense,60.0%,,,,,,,,
-Bastiodon,256,move,4,Metal Burst,50.9%,,,,,,,,
-Bastiodon,256,move,5,Foul Play,47.3%,,,,,,,,
-Bastiodon,256,move,6,Protect,34.5%,,,,,,,,
-Bastiodon,256,move,7,Steel Roller,21.8%,,,,,,,,
-Bastiodon,256,move,8,Rock Tomb,12.7%,,,,,,,,
-Bastiodon,256,move,9,Heavy Slam,12.7%,,,,,,,,
-Bastiodon,256,move,10,Guard Split,3.6%,,,,,,,,
-Bastiodon,256,held_item,1,Leftovers,25.5%,,,,,,,,
-Bastiodon,256,held_item,2,Focus Sash,21.8%,,,,,,,,
-Bastiodon,256,held_item,3,Rocky Helmet,20.0%,,,,,,,,
-Bastiodon,256,held_item,4,Air Balloon,14.5%,,,,,,,,
-Bastiodon,256,held_item,5,Sitrus Berry,12.7%,,,,,,,,
-Bastiodon,256,held_item,6,Shuca Berry,3.6%,,,,,,,,
-Bastiodon,256,held_item,7,Assault Vest,1.8%,,,,,,,,
-Bastiodon,256,teammate,1,Virizion,,,,,,,,,
-Bastiodon,256,teammate,2,Golisopod,,,,,,,,,
-Bastiodon,256,teammate,3,Mawile,,,,,,,,,
-Bastiodon,256,teammate,4,Liepard,,,,,,,,,
-Bastiodon,256,teammate,5,Musharna,,,,,,,,,
-Bastiodon,256,teammate,6,Toxtricity,,,,,,,,,
-Bastiodon,256,teammate,7,Aromatisse,,,,,,,,,
-Bastiodon,256,teammate,8,Gliscor,,,,,,,,,
-Bastiodon,256,teammate,9,Clawitzer,,,,,,,,,
-Bastiodon,256,teammate,10,Araquanid,,,,,,,,,
-Bastiodon,256,stat_alignment,1,Impish,34.5%,Defense,Sp. Atk,,,,,,
-Bastiodon,256,stat_alignment,2,Relaxed,29.1%,Defense,Speed,,,,,,
-Bastiodon,256,stat_alignment,3,Calm,20.0%,Sp. Def,Attack,,,,,,
-Bastiodon,256,stat_alignment,4,Careful,12.7%,Sp. Def,Sp. Atk,,,,,,
-Bastiodon,256,stat_alignment,5,Sassy,3.6%,Sp. Def,Speed,,,,,,
-Bastiodon,256,stat_points,1,,52.7%,,,32,0,32,0,2,0
-Bastiodon,256,stat_points,2,,21.8%,,,2,0,32,0,32,0
-Bastiodon,256,stat_points,3,,12.7%,,,21,0,23,0,22,0
-Bastiodon,256,stat_points,4,,9.1%,,,0,32,32,0,0,2
-Bastiodon,256,stat_points,5,,1.8%,,,0,2,32,0,32,0
-Bastiodon,256,stat_points,6,,1.8%,,,32,0,32,0,0,0
-Bastiodon,256,ability,1,Soundproof,63.6%,,,,,,,,
-Bastiodon,256,ability,2,Sturdy,36.4%,,,,,,,,
+Bastiodon,248,move,1,Wide Guard,81.9%,,,,,,,,
+Bastiodon,248,move,2,Body Press,80.7%,,,,,,,,
+Bastiodon,248,move,3,Iron Defense,67.5%,,,,,,,,
+Bastiodon,248,move,4,Metal Burst,39.8%,,,,,,,,
+Bastiodon,248,move,5,Foul Play,38.6%,,,,,,,,
+Bastiodon,248,move,6,Heavy Slam,34.9%,,,,,,,,
+Bastiodon,248,move,7,Protect,22.9%,,,,,,,,
+Bastiodon,248,move,8,Steel Roller,20.5%,,,,,,,,
+Bastiodon,248,move,9,Rock Tomb,8.4%,,,,,,,,
+Bastiodon,248,move,10,Guard Split,2.4%,,,,,,,,
+Bastiodon,248,held_item,1,Focus Sash,39.8%,,,,,,,,
+Bastiodon,248,held_item,2,Rocky Helmet,19.3%,,,,,,,,
+Bastiodon,248,held_item,3,Leftovers,18.1%,,,,,,,,
+Bastiodon,248,held_item,4,Sitrus Berry,9.6%,,,,,,,,
+Bastiodon,248,held_item,5,Air Balloon,9.6%,,,,,,,,
+Bastiodon,248,held_item,6,Shuca Berry,2.4%,,,,,,,,
+Bastiodon,248,held_item,7,Assault Vest,1.2%,,,,,,,,
+Bastiodon,248,teammate,1,Incineroar,,,,,,,,,
+Bastiodon,248,teammate,2,Golisopod,,,,,,,,,
+Bastiodon,248,teammate,3,Virizion,,,,,,,,,
+Bastiodon,248,teammate,4,Gengar,,,,,,,,,
+Bastiodon,248,teammate,5,Kommo-o,,,,,,,,,
+Bastiodon,248,teammate,6,Dondozo,,,,,,,,,
+Bastiodon,248,teammate,7,Tatsugiri,,,,,,,,,
+Bastiodon,248,teammate,8,Mawile,,,,,,,,,
+Bastiodon,248,teammate,9,Liepard,,,,,,,,,
+Bastiodon,248,teammate,10,Musharna,,,,,,,,,
+Bastiodon,248,stat_alignment,1,Careful,33.7%,Sp. Def,Sp. Atk,,,,,,
+Bastiodon,248,stat_alignment,2,Impish,22.9%,Defense,Sp. Atk,,,,,,
+Bastiodon,248,stat_alignment,3,Calm,19.3%,Sp. Def,Attack,,,,,,
+Bastiodon,248,stat_alignment,4,Relaxed,19.3%,Defense,Speed,,,,,,
+Bastiodon,248,stat_alignment,5,Sassy,4.8%,Sp. Def,Speed,,,,,,
+Bastiodon,248,stat_points,1,,34.9%,,,32,0,32,0,2,0
+Bastiodon,248,stat_points,2,,25.3%,,,32,0,11,0,23,0
+Bastiodon,248,stat_points,3,,20.5%,,,2,0,32,0,32,0
+Bastiodon,248,stat_points,4,,8.4%,,,21,0,23,0,22,0
+Bastiodon,248,stat_points,5,,6.0%,,,0,32,32,0,0,2
+Bastiodon,248,stat_points,6,,2.4%,,,32,0,2,0,32,0
+Bastiodon,248,stat_points,7,,1.2%,,,0,2,32,0,32,0
+Bastiodon,248,stat_points,8,,1.2%,,,32,0,32,0,0,0
+Bastiodon,248,ability,1,Soundproof,69.9%,,,,,,,,
+Bastiodon,248,ability,2,Sturdy,30.1%,,,,,,,,

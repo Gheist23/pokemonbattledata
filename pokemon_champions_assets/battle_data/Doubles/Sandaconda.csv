@@ -1,38 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sandaconda,258,move,1,Rock Slide,75.5%,,,,,,,,
-Sandaconda,258,move,2,Earthquake,71.7%,,,,,,,,
-Sandaconda,258,move,3,Protect,54.7%,,,,,,,,
-Sandaconda,258,move,4,Glare,39.6%,,,,,,,,
-Sandaconda,258,move,5,Coil,35.8%,,,,,,,,
-Sandaconda,258,move,6,Minimize,28.3%,,,,,,,,
-Sandaconda,258,move,7,Iron Defense,24.5%,,,,,,,,
-Sandaconda,258,move,8,Body Press,24.5%,,,,,,,,
-Sandaconda,258,move,9,Stone Edge,22.6%,,,,,,,,
-Sandaconda,258,move,10,High Horsepower,22.6%,,,,,,,,
-Sandaconda,258,held_item,1,Soft Sand,32.1%,,,,,,,,
-Sandaconda,258,held_item,2,Bright Powder,26.4%,,,,,,,,
-Sandaconda,258,held_item,3,Rocky Helmet,22.6%,,,,,,,,
-Sandaconda,258,held_item,4,Sitrus Berry,17.0%,,,,,,,,
-Sandaconda,258,held_item,5,Leftovers,1.9%,,,,,,,,
-Sandaconda,258,teammate,1,Eelektross,,,,,,,,,
-Sandaconda,258,teammate,2,Aromatisse,,,,,,,,,
-Sandaconda,258,teammate,3,Oranguru,,,,,,,,,
-Sandaconda,258,teammate,4,Hatterene,,,,,,,,,
-Sandaconda,258,teammate,5,Indeedee-F,,,,,,,,,
-Sandaconda,258,teammate,6,Flamigo,,,,,,,,,
-Sandaconda,258,teammate,7,Tyranitar,,,,,,,,,
-Sandaconda,258,teammate,8,Swampert,,,,,,,,,
-Sandaconda,258,teammate,9,Toxapex,,,,,,,,,
-Sandaconda,258,teammate,10,Rillaboom,,,,,,,,,
-Sandaconda,258,stat_alignment,1,Adamant,43.4%,Attack,Sp. Atk,,,,,,
-Sandaconda,258,stat_alignment,2,Brave,32.1%,Attack,Speed,,,,,,
-Sandaconda,258,stat_alignment,3,Impish,22.6%,Defense,Sp. Atk,,,,,,
-Sandaconda,258,stat_alignment,4,Bold,1.9%,Defense,Attack,,,,,,
-Sandaconda,258,stat_points,1,,32.1%,,,32,32,0,0,2,0
-Sandaconda,258,stat_points,2,,22.6%,,,0,32,2,0,32,0
-Sandaconda,258,stat_points,3,,22.6%,,,14,0,32,0,20,0
-Sandaconda,258,stat_points,4,,17.0%,,,2,32,0,0,0,32
-Sandaconda,258,stat_points,5,,3.8%,,,11,30,2,0,21,2
-Sandaconda,258,stat_points,6,,1.9%,,,32,0,15,0,17,2
-Sandaconda,258,ability,1,Sand Spit,75.5%,,,,,,,,
-Sandaconda,258,ability,2,Sand Veil,24.5%,,,,,,,,
+Sandaconda,255,move,1,Rock Slide,81.4%,,,,,,,,
+Sandaconda,255,move,2,Earthquake,74.3%,,,,,,,,
+Sandaconda,255,move,3,Protect,61.4%,,,,,,,,
+Sandaconda,255,move,4,Coil,42.9%,,,,,,,,
+Sandaconda,255,move,5,Glare,34.3%,,,,,,,,
+Sandaconda,255,move,6,Minimize,25.7%,,,,,,,,
+Sandaconda,255,move,7,Iron Defense,18.6%,,,,,,,,
+Sandaconda,255,move,8,Body Press,18.6%,,,,,,,,
+Sandaconda,255,move,9,Stone Edge,17.1%,,,,,,,,
+Sandaconda,255,move,10,High Horsepower,17.1%,,,,,,,,
+Sandaconda,255,held_item,1,Soft Sand,40.0%,,,,,,,,
+Sandaconda,255,held_item,2,Bright Powder,24.3%,,,,,,,,
+Sandaconda,255,held_item,3,Rocky Helmet,21.4%,,,,,,,,
+Sandaconda,255,held_item,4,Sitrus Berry,12.9%,,,,,,,,
+Sandaconda,255,held_item,5,Leftovers,1.4%,,,,,,,,
+Sandaconda,255,teammate,1,Oranguru,,,,,,,,,
+Sandaconda,255,teammate,2,Eelektross,,,,,,,,,
+Sandaconda,255,teammate,3,Hatterene,,,,,,,,,
+Sandaconda,255,teammate,4,Indeedee-F,,,,,,,,,
+Sandaconda,255,teammate,5,Aromatisse,,,,,,,,,
+Sandaconda,255,teammate,6,Glimmora,,,,,,,,,
+Sandaconda,255,teammate,7,Tyranitar,,,,,,,,,
+Sandaconda,255,teammate,8,Swampert,,,,,,,,,
+Sandaconda,255,teammate,9,Rillaboom,,,,,,,,,
+Sandaconda,255,teammate,10,Kleavor,,,,,,,,,
+Sandaconda,255,stat_alignment,1,Adamant,41.4%,Attack,Sp. Atk,,,,,,
+Sandaconda,255,stat_alignment,2,Brave,40.0%,Attack,Speed,,,,,,
+Sandaconda,255,stat_alignment,3,Impish,17.1%,Defense,Sp. Atk,,,,,,
+Sandaconda,255,stat_alignment,4,Bold,1.4%,Defense,Attack,,,,,,
+Sandaconda,255,stat_points,1,,40.0%,,,32,32,0,0,2,0
+Sandaconda,255,stat_points,2,,21.4%,,,0,32,2,0,32,0
+Sandaconda,255,stat_points,3,,17.1%,,,14,0,32,0,20,0
+Sandaconda,255,stat_points,4,,12.9%,,,2,32,0,0,0,32
+Sandaconda,255,stat_points,5,,4.3%,,,32,4,0,0,30,0
+Sandaconda,255,stat_points,6,,2.9%,,,11,30,2,0,21,2
+Sandaconda,255,stat_points,7,,1.4%,,,32,0,15,0,17,2
+Sandaconda,255,ability,1,Sand Spit,77.1%,,,,,,,,
+Sandaconda,255,ability,2,Sand Veil,22.9%,,,,,,,,

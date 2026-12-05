@@ -1,44 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Vaporeon,220,move,1,Calm Mind,61.0%,,,,,,,,
-Vaporeon,220,move,2,Scald,52.3%,,,,,,,,
-Vaporeon,220,move,3,Icy Wind,48.7%,,,,,,,,
-Vaporeon,220,move,4,Acid Armor,47.7%,,,,,,,,
-Vaporeon,220,move,5,Muddy Water,39.5%,,,,,,,,
-Vaporeon,220,move,6,Flip Turn,21.0%,,,,,,,,
-Vaporeon,220,move,7,Blizzard,20.5%,,,,,,,,
-Vaporeon,220,move,8,Ice Beam,16.4%,,,,,,,,
-Vaporeon,220,move,9,Haze,15.9%,,,,,,,,
-Vaporeon,220,move,10,Surf,15.4%,,,,,,,,
-Vaporeon,220,held_item,1,Leftovers,70.3%,,,,,,,,
-Vaporeon,220,held_item,2,Choice Specs,14.9%,,,,,,,,
-Vaporeon,220,held_item,3,Sitrus Berry,8.7%,,,,,,,,
-Vaporeon,220,held_item,4,Weakness Policy,3.6%,,,,,,,,
-Vaporeon,220,held_item,5,Assault Vest,1.5%,,,,,,,,
-Vaporeon,220,held_item,6,Life Orb,1.0%,,,,,,,,
-Vaporeon,220,teammate,1,Politoed,,,,,,,,,
-Vaporeon,220,teammate,2,Sylveon,,,,,,,,,
-Vaporeon,220,teammate,3,Oranguru,,,,,,,,,
-Vaporeon,220,teammate,4,Golisopod,,,,,,,,,
-Vaporeon,220,teammate,5,Garchomp,,,,,,,,,
-Vaporeon,220,teammate,6,Tatsugiri,,,,,,,,,
-Vaporeon,220,teammate,7,Dondozo,,,,,,,,,
-Vaporeon,220,teammate,8,Rillaboom,,,,,,,,,
-Vaporeon,220,teammate,9,Salamence,,,,,,,,,
-Vaporeon,220,teammate,10,Slowking,,,,,,,,,
-Vaporeon,220,stat_alignment,1,Quiet,48.2%,Sp. Atk,Speed,,,,,,
-Vaporeon,220,stat_alignment,2,Modest,21.5%,Sp. Atk,Attack,,,,,,
-Vaporeon,220,stat_alignment,3,Bold,11.3%,Defense,Attack,,,,,,
-Vaporeon,220,stat_alignment,4,Relaxed,10.3%,Defense,Speed,,,,,,
-Vaporeon,220,stat_alignment,5,Calm,7.7%,Sp. Def,Attack,,,,,,
-Vaporeon,220,stat_alignment,6,Sassy,1.0%,Sp. Def,Speed,,,,,,
-Vaporeon,220,stat_points,1,,36.9%,,,32,0,32,1,1,0
-Vaporeon,220,stat_points,2,,14.4%,,,32,0,2,32,0,0
-Vaporeon,220,stat_points,3,,9.2%,,,32,0,30,0,4,0
-Vaporeon,220,stat_points,4,,7.7%,,,0,0,32,2,32,0
-Vaporeon,220,stat_points,5,,6.7%,,,32,0,23,0,0,11
-Vaporeon,220,stat_points,6,,4.6%,,,32,0,0,32,2,0
-Vaporeon,220,stat_points,7,,4.1%,,,19,0,26,10,11,0
-Vaporeon,220,stat_points,8,,3.6%,,,19,0,17,20,10,0
-Vaporeon,220,stat_points,9,,2.1%,,,16,0,17,32,0,1
-Vaporeon,220,stat_points,10,,2.1%,,,32,0,32,0,2,0
-Vaporeon,220,ability,1,Water Absorb,100.0%,,,,,,,,
+Vaporeon,213,move,1,Calm Mind,53.3%,,,,,,,,
+Vaporeon,213,move,2,Muddy Water,45.9%,,,,,,,,
+Vaporeon,213,move,3,Scald,45.0%,,,,,,,,
+Vaporeon,213,move,4,Icy Wind,39.3%,,,,,,,,
+Vaporeon,213,move,5,Acid Armor,38.8%,,,,,,,,
+Vaporeon,213,move,6,Flip Turn,29.3%,,,,,,,,
+Vaporeon,213,move,7,Blizzard,28.9%,,,,,,,,
+Vaporeon,213,move,8,Alluring Voice,21.9%,,,,,,,,
+Vaporeon,213,move,9,Ice Beam,16.9%,,,,,,,,
+Vaporeon,213,move,10,Haze,16.1%,,,,,,,,
+Vaporeon,213,held_item,1,Leftovers,64.0%,,,,,,,,
+Vaporeon,213,held_item,2,Choice Specs,22.3%,,,,,,,,
+Vaporeon,213,held_item,3,Sitrus Berry,8.7%,,,,,,,,
+Vaporeon,213,held_item,4,Weakness Policy,2.9%,,,,,,,,
+Vaporeon,213,held_item,5,Assault Vest,1.2%,,,,,,,,
+Vaporeon,213,held_item,6,Life Orb,0.8%,,,,,,,,
+Vaporeon,213,teammate,1,Politoed,,,,,,,,,
+Vaporeon,213,teammate,2,Sylveon,,,,,,,,,
+Vaporeon,213,teammate,3,Oranguru,,,,,,,,,
+Vaporeon,213,teammate,4,Golisopod,,,,,,,,,
+Vaporeon,213,teammate,5,Garchomp,,,,,,,,,
+Vaporeon,213,teammate,6,Tatsugiri,,,,,,,,,
+Vaporeon,213,teammate,7,Dondozo,,,,,,,,,
+Vaporeon,213,teammate,8,Slowking,,,,,,,,,
+Vaporeon,213,teammate,9,Milotic,,,,,,,,,
+Vaporeon,213,teammate,10,Rillaboom,,,,,,,,,
+Vaporeon,213,stat_alignment,1,Quiet,49.2%,Sp. Atk,Speed,,,,,,
+Vaporeon,213,stat_alignment,2,Modest,21.1%,Sp. Atk,Attack,,,,,,
+Vaporeon,213,stat_alignment,3,Bold,12.0%,Defense,Attack,,,,,,
+Vaporeon,213,stat_alignment,4,Calm,8.7%,Sp. Def,Attack,,,,,,
+Vaporeon,213,stat_alignment,5,Relaxed,8.3%,Defense,Speed,,,,,,
+Vaporeon,213,stat_alignment,6,Sassy,0.8%,Sp. Def,Speed,,,,,,
+Vaporeon,213,stat_points,1,,29.8%,,,32,0,32,1,1,0
+Vaporeon,213,stat_points,2,,21.9%,,,32,0,2,32,0,0
+Vaporeon,213,stat_points,3,,7.4%,,,32,0,30,0,4,0
+Vaporeon,213,stat_points,4,,6.2%,,,0,0,32,2,32,0
+Vaporeon,213,stat_points,5,,5.8%,,,32,0,23,0,0,11
+Vaporeon,213,stat_points,6,,5.4%,,,19,0,26,10,11,0
+Vaporeon,213,stat_points,7,,5.4%,,,32,0,0,32,2,0
+Vaporeon,213,stat_points,8,,2.9%,,,19,0,17,20,10,0
+Vaporeon,213,stat_points,9,,2.5%,,,32,0,0,2,32,0
+Vaporeon,213,stat_points,10,,2.1%,,,32,0,20,0,14,0
+Vaporeon,213,ability,1,Water Absorb,100.0%,,,,,,,,

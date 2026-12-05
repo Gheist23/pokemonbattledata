@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rotom,271,move,1,Volt Switch,68.1%,,,,,,,,
-Rotom,271,move,2,Shadow Ball,62.6%,,,,,,,,
-Rotom,271,move,3,Will-O-Wisp,58.2%,,,,,,,,
-Rotom,271,move,4,Pain Split,51.6%,,,,,,,,
-Rotom,271,move,5,Trick,38.5%,,,,,,,,
-Rotom,271,move,6,Thunderbolt,33.0%,,,,,,,,
-Rotom,271,move,7,Discharge,26.4%,,,,,,,,
-Rotom,271,move,8,Hex,25.3%,,,,,,,,
-Rotom,271,move,9,Thunder,16.5%,,,,,,,,
-Rotom,271,move,10,Foul Play,8.8%,,,,,,,,
-Rotom,271,held_item,1,Rocky Helmet,37.4%,,,,,,,,
-Rotom,271,held_item,2,Choice Specs,22.0%,,,,,,,,
-Rotom,271,held_item,3,Choice Scarf,17.6%,,,,,,,,
-Rotom,271,held_item,4,Bright Powder,11.0%,,,,,,,,
-Rotom,271,held_item,5,Leftovers,6.6%,,,,,,,,
-Rotom,271,held_item,6,Spell Tag,3.3%,,,,,,,,
-Rotom,271,held_item,7,Sitrus Berry,2.2%,,,,,,,,
+Rotom,271,move,1,Volt Switch,66.7%,,,,,,,,
+Rotom,271,move,2,Will-O-Wisp,61.6%,,,,,,,,
+Rotom,271,move,3,Shadow Ball,57.6%,,,,,,,,
+Rotom,271,move,4,Pain Split,51.5%,,,,,,,,
+Rotom,271,move,5,Trick,35.4%,,,,,,,,
+Rotom,271,move,6,Thunderbolt,34.3%,,,,,,,,
+Rotom,271,move,7,Hex,31.3%,,,,,,,,
+Rotom,271,move,8,Discharge,24.2%,,,,,,,,
+Rotom,271,move,9,Thunder,15.2%,,,,,,,,
+Rotom,271,move,10,Foul Play,8.1%,,,,,,,,
+Rotom,271,held_item,1,Rocky Helmet,38.4%,,,,,,,,
+Rotom,271,held_item,2,Choice Specs,20.2%,,,,,,,,
+Rotom,271,held_item,3,Choice Scarf,16.2%,,,,,,,,
+Rotom,271,held_item,4,Bright Powder,10.1%,,,,,,,,
+Rotom,271,held_item,5,Leftovers,6.1%,,,,,,,,
+Rotom,271,held_item,6,Focus Sash,4.0%,,,,,,,,
+Rotom,271,held_item,7,Spell Tag,3.0%,,,,,,,,
+Rotom,271,held_item,8,Sitrus Berry,2.0%,,,,,,,,
 Rotom,271,teammate,1,Primarina,,,,,,,,,
 Rotom,271,teammate,2,Latias,,,,,,,,,
-Rotom,271,teammate,3,Golisopod,,,,,,,,,
-Rotom,271,teammate,4,Registeel,,,,,,,,,
+Rotom,271,teammate,3,Registeel,,,,,,,,,
+Rotom,271,teammate,4,Golisopod,,,,,,,,,
 Rotom,271,teammate,5,Heatran,,,,,,,,,
-Rotom,271,teammate,6,Regirock,,,,,,,,,
-Rotom,271,teammate,7,Tatsugiri-Droopy,,,,,,,,,
-Rotom,271,teammate,8,Porygon-Z,,,,,,,,,
-Rotom,271,teammate,9,Mr. Mime,,,,,,,,,
-Rotom,271,teammate,10,Pangoro,,,,,,,,,
-Rotom,271,stat_alignment,1,Modest,46.2%,Sp. Atk,Attack,,,,,,
-Rotom,271,stat_alignment,2,Bold,37.4%,Defense,Attack,,,,,,
-Rotom,271,stat_alignment,3,Calm,13.2%,Sp. Def,Attack,,,,,,
-Rotom,271,stat_alignment,4,Timid,3.3%,Speed,Attack,,,,,,
-Rotom,271,stat_points,1,,27.5%,,,32,0,32,0,2,0
-Rotom,271,stat_points,2,,22.0%,,,32,0,0,32,0,2
-Rotom,271,stat_points,3,,17.6%,,,2,0,0,32,0,32
-Rotom,271,stat_points,4,,13.2%,,,32,0,32,0,0,2
-Rotom,271,stat_points,5,,11.0%,,,30,0,0,0,13,23
-Rotom,271,stat_points,6,,3.3%,,,0,0,0,32,0,32
-Rotom,271,stat_points,7,,3.3%,,,32,0,32,2,0,0
-Rotom,271,stat_points,8,,1.1%,,,32,0,0,0,32,2
-Rotom,271,stat_points,9,,1.1%,,,32,0,11,0,23,0
+Rotom,271,teammate,6,Tatsugiri-Droopy,,,,,,,,,
+Rotom,271,teammate,7,Mr. Mime,,,,,,,,,
+Rotom,271,teammate,8,Regirock,,,,,,,,,
+Rotom,271,teammate,9,Pangoro,,,,,,,,,
+Rotom,271,teammate,10,Porygon-Z,,,,,,,,,
+Rotom,271,stat_alignment,1,Modest,42.4%,Sp. Atk,Attack,,,,,,
+Rotom,271,stat_alignment,2,Bold,38.4%,Defense,Attack,,,,,,
+Rotom,271,stat_alignment,3,Calm,12.1%,Sp. Def,Attack,,,,,,
+Rotom,271,stat_alignment,4,Timid,7.1%,Speed,Attack,,,,,,
+Rotom,271,stat_points,1,,29.3%,,,32,0,32,0,2,0
+Rotom,271,stat_points,2,,20.2%,,,2,0,0,32,0,32
+Rotom,271,stat_points,3,,20.2%,,,32,0,0,32,0,2
+Rotom,271,stat_points,4,,12.1%,,,32,0,32,0,0,2
+Rotom,271,stat_points,5,,10.1%,,,30,0,0,0,13,23
+Rotom,271,stat_points,6,,3.0%,,,0,0,0,32,0,32
+Rotom,271,stat_points,7,,3.0%,,,32,0,32,2,0,0
+Rotom,271,stat_points,8,,1.0%,,,32,0,0,0,32,2
+Rotom,271,stat_points,9,,1.0%,,,32,0,11,0,23,0
 Rotom,271,ability,1,Levitate,100.0%,,,,,,,,

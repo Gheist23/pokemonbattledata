@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Klefki,167,move,1,Reflect,89.9%,,,,,,,,
-Klefki,167,move,2,Light Screen,88.2%,,,,,,,,
-Klefki,167,move,3,Steel Beam,53.1%,,,,,,,,
-Klefki,167,move,4,Thunder Wave,33.4%,,,,,,,,
-Klefki,167,move,5,Spikes,31.3%,,,,,,,,
-Klefki,167,move,6,Foul Play,23.6%,,,,,,,,
-Klefki,167,move,7,Trick Room,19.1%,,,,,,,,
-Klefki,167,move,8,Draining Kiss,18.6%,,,,,,,,
-Klefki,167,move,9,Calm Mind,10.7%,,,,,,,,
-Klefki,167,move,10,Magnet Rise,7.1%,,,,,,,,
-Klefki,167,held_item,1,Light Clay,84.0%,,,,,,,,
-Klefki,167,held_item,2,Leftovers,9.7%,,,,,,,,
-Klefki,167,held_item,3,Focus Sash,1.5%,,,,,,,,
+Klefki,167,move,1,Reflect,90.4%,,,,,,,,
+Klefki,167,move,2,Light Screen,88.7%,,,,,,,,
+Klefki,167,move,3,Steel Beam,53.0%,,,,,,,,
+Klefki,167,move,4,Thunder Wave,33.3%,,,,,,,,
+Klefki,167,move,5,Spikes,32.4%,,,,,,,,
+Klefki,167,move,6,Foul Play,23.5%,,,,,,,,
+Klefki,167,move,7,Draining Kiss,18.8%,,,,,,,,
+Klefki,167,move,8,Trick Room,18.0%,,,,,,,,
+Klefki,167,move,9,Calm Mind,10.1%,,,,,,,,
+Klefki,167,move,10,Metal Sound,7.3%,,,,,,,,
+Klefki,167,held_item,1,Light Clay,84.8%,,,,,,,,
+Klefki,167,held_item,2,Leftovers,9.2%,,,,,,,,
+Klefki,167,held_item,3,Focus Sash,1.4%,,,,,,,,
 Klefki,167,held_item,4,Eject Button,1.0%,,,,,,,,
-Klefki,167,held_item,5,Air Balloon,0.9%,,,,,,,,
+Klefki,167,held_item,5,Air Balloon,0.8%,,,,,,,,
 Klefki,167,held_item,6,Lum Berry,0.7%,,,,,,,,
-Klefki,167,held_item,7,Flame Orb,0.6%,,,,,,,,
+Klefki,167,held_item,7,Flame Orb,0.5%,,,,,,,,
 Klefki,167,held_item,8,Damp Rock,0.5%,,,,,,,,
 Klefki,167,held_item,9,Red Card,0.5%,,,,,,,,
 Klefki,167,held_item,10,Big Root,0.1%,,,,,,,,
@@ -26,27 +26,28 @@ Klefki,167,teammate,4,Gyarados,,,,,,,,,
 Klefki,167,teammate,5,Primarina,,,,,,,,,
 Klefki,167,teammate,6,Golisopod,,,,,,,,,
 Klefki,167,teammate,7,Blaziken,,,,,,,,,
-Klefki,167,teammate,8,Clefable,,,,,,,,,
-Klefki,167,teammate,9,Dondozo,,,,,,,,,
-Klefki,167,teammate,10,Archaludon,,,,,,,,,
-Klefki,167,stat_alignment,1,Bold,49.9%,Defense,Attack,,,,,,
-Klefki,167,stat_alignment,2,Calm,21.2%,Sp. Def,Attack,,,,,,
-Klefki,167,stat_alignment,3,Relaxed,20.4%,Defense,Speed,,,,,,
-Klefki,167,stat_alignment,4,Modest,3.9%,Sp. Atk,Attack,,,,,,
+Klefki,167,teammate,8,Indeedee,,,,,,,,,
+Klefki,167,teammate,9,Clefable,,,,,,,,,
+Klefki,167,teammate,10,Corviknight,,,,,,,,,
+Klefki,167,stat_alignment,1,Bold,49.6%,Defense,Attack,,,,,,
+Klefki,167,stat_alignment,2,Calm,22.7%,Sp. Def,Attack,,,,,,
+Klefki,167,stat_alignment,3,Relaxed,19.5%,Defense,Speed,,,,,,
+Klefki,167,stat_alignment,4,Modest,3.8%,Sp. Atk,Attack,,,,,,
 Klefki,167,stat_alignment,5,Careful,1.6%,Sp. Def,Sp. Atk,,,,,,
 Klefki,167,stat_alignment,6,Quiet,1.0%,Sp. Atk,Speed,,,,,,
 Klefki,167,stat_alignment,7,Impish,0.7%,Defense,Sp. Atk,,,,,,
 Klefki,167,stat_alignment,8,Timid,0.4%,Speed,Attack,,,,,,
 Klefki,167,stat_alignment,9,Sassy,0.4%,Sp. Def,Speed,,,,,,
 Klefki,167,stat_alignment,10,Mild,0.2%,Sp. Atk,Defense,,,,,,
-Klefki,167,stat_points,1,,39.5%,,,32,0,32,0,2,0
-Klefki,167,stat_points,2,,7.9%,,,32,0,21,0,13,0
-Klefki,167,stat_points,3,,6.5%,,,12,0,26,3,25,0
-Klefki,167,stat_points,4,,4.7%,,,2,0,32,0,32,0
-Klefki,167,stat_points,5,,3.3%,,,32,0,0,2,32,0
-Klefki,167,stat_points,6,,2.9%,,,32,0,20,0,13,1
-Klefki,167,stat_points,7,,2.5%,,,32,0,18,0,16,0
-Klefki,167,stat_points,8,,2.5%,,,32,0,2,0,32,0
-Klefki,167,stat_points,9,,2.1%,,,29,0,9,0,28,0
-Klefki,167,stat_points,10,,2.1%,,,31,0,32,0,3,0
-Klefki,167,ability,1,Prankster,100.0%,,,,,,,,
+Klefki,167,stat_points,1,,37.7%,,,32,0,32,0,2,0
+Klefki,167,stat_points,2,,7.5%,,,32,0,21,0,13,0
+Klefki,167,stat_points,3,,6.9%,,,12,0,26,3,25,0
+Klefki,167,stat_points,4,,4.4%,,,2,0,32,0,32,0
+Klefki,167,stat_points,5,,3.2%,,,31,0,11,0,24,0
+Klefki,167,stat_points,6,,3.1%,,,32,0,0,2,32,0
+Klefki,167,stat_points,7,,2.7%,,,32,0,20,0,13,1
+Klefki,167,stat_points,8,,2.4%,,,32,0,18,0,16,0
+Klefki,167,stat_points,9,,2.4%,,,32,0,19,0,15,0
+Klefki,167,stat_points,10,,2.3%,,,32,0,2,0,32,0
+Klefki,167,ability,1,Prankster,99.9%,,,,,,,,
+Klefki,167,ability,2,Magician,0.1%,,,,,,,,

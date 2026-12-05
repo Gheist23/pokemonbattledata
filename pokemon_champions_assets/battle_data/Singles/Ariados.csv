@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ariados,216,move,1,Sticky Web,99.6%,,,,,,,,
-Ariados,216,move,2,Toxic Thread,89.4%,,,,,,,,
-Ariados,216,move,3,First Impression,46.1%,,,,,,,,
-Ariados,216,move,4,Sucker Punch,45.9%,,,,,,,,
-Ariados,216,move,5,Toxic Spikes,40.0%,,,,,,,,
-Ariados,216,move,6,Knock Off,30.6%,,,,,,,,
-Ariados,216,move,7,Poison Jab,16.5%,,,,,,,,
-Ariados,216,move,8,Night Shade,4.7%,,,,,,,,
-Ariados,216,move,9,Protect,4.4%,,,,,,,,
-Ariados,216,move,10,Megahorn,4.0%,,,,,,,,
-Ariados,216,held_item,1,Focus Sash,91.3%,,,,,,,,
-Ariados,216,held_item,2,Life Orb,6.3%,,,,,,,,
-Ariados,216,held_item,3,Red Card,1.5%,,,,,,,,
-Ariados,216,held_item,4,Mental Herb,0.4%,,,,,,,,
-Ariados,216,held_item,5,Quick Claw,0.2%,,,,,,,,
-Ariados,216,held_item,6,Choice Scarf,0.2%,,,,,,,,
-Ariados,216,teammate,1,Zangoose,,,,,,,,,
-Ariados,216,teammate,2,Latios,,,,,,,,,
-Ariados,216,teammate,3,Heatran,,,,,,,,,
-Ariados,216,teammate,4,Golisopod,,,,,,,,,
-Ariados,216,teammate,5,Greninja-Bond,,,,,,,,,
-Ariados,216,teammate,6,Garchomp,,,,,,,,,
-Ariados,216,teammate,7,Primarina,,,,,,,,,
-Ariados,216,teammate,8,Meganium,,,,,,,,,
-Ariados,216,teammate,9,Regieleki,,,,,,,,,
-Ariados,216,teammate,10,Vanilluxe,,,,,,,,,
-Ariados,216,stat_alignment,1,Jolly,55.2%,Speed,Sp. Atk,,,,,,
-Ariados,216,stat_alignment,2,Adamant,36.2%,Attack,Sp. Atk,,,,,,
-Ariados,216,stat_alignment,3,Careful,3.0%,Sp. Def,Sp. Atk,,,,,,
-Ariados,216,stat_alignment,4,Timid,2.8%,Speed,Attack,,,,,,
-Ariados,216,stat_alignment,5,Impish,2.3%,Defense,Sp. Atk,,,,,,
-Ariados,216,stat_alignment,6,Lonely,0.4%,Attack,Defense,,,,,,
-Ariados,216,stat_points,1,,29.6%,,,2,32,0,0,0,32
-Ariados,216,stat_points,2,,16.7%,,,0,32,2,0,0,32
-Ariados,216,stat_points,3,,7.6%,,,0,32,0,0,0,32
-Ariados,216,stat_points,4,,5.9%,,,32,0,0,0,0,32
-Ariados,216,stat_points,5,,5.7%,,,13,32,0,0,0,21
-Ariados,216,stat_points,6,,5.5%,,,14,27,0,0,0,25
-Ariados,216,stat_points,7,,5.1%,,,32,2,0,0,0,32
-Ariados,216,stat_points,8,,4.7%,,,32,0,1,0,1,32
-Ariados,216,stat_points,9,,3.6%,,,32,0,2,0,0,32
-Ariados,216,stat_points,10,,2.5%,,,0,0,2,32,0,32
-Ariados,216,ability,1,Insomnia,75.1%,,,,,,,,
-Ariados,216,ability,2,Swarm,12.7%,,,,,,,,
-Ariados,216,ability,3,Sniper,12.1%,,,,,,,,
+Ariados,213,move,1,Sticky Web,99.7%,,,,,,,,
+Ariados,213,move,2,Toxic Thread,90.5%,,,,,,,,
+Ariados,213,move,3,First Impression,46.9%,,,,,,,,
+Ariados,213,move,4,Sucker Punch,42.0%,,,,,,,,
+Ariados,213,move,5,Toxic Spikes,38.9%,,,,,,,,
+Ariados,213,move,6,Knock Off,32.1%,,,,,,,,
+Ariados,213,move,7,Poison Jab,14.8%,,,,,,,,
+Ariados,213,move,8,Protect,7.5%,,,,,,,,
+Ariados,213,move,9,Night Shade,4.9%,,,,,,,,
+Ariados,213,move,10,Megahorn,3.6%,,,,,,,,
+Ariados,213,held_item,1,Focus Sash,92.2%,,,,,,,,
+Ariados,213,held_item,2,Life Orb,5.6%,,,,,,,,
+Ariados,213,held_item,3,Red Card,1.4%,,,,,,,,
+Ariados,213,held_item,4,Mental Herb,0.3%,,,,,,,,
+Ariados,213,held_item,5,Quick Claw,0.2%,,,,,,,,
+Ariados,213,held_item,6,Choice Scarf,0.2%,,,,,,,,
+Ariados,213,teammate,1,Zangoose,,,,,,,,,
+Ariados,213,teammate,2,Heatran,,,,,,,,,
+Ariados,213,teammate,3,Latios,,,,,,,,,
+Ariados,213,teammate,4,Golisopod,,,,,,,,,
+Ariados,213,teammate,5,Primarina,,,,,,,,,
+Ariados,213,teammate,6,Greninja-Bond,,,,,,,,,
+Ariados,213,teammate,7,Garchomp,,,,,,,,,
+Ariados,213,teammate,8,Meganium,,,,,,,,,
+Ariados,213,teammate,9,Regieleki,,,,,,,,,
+Ariados,213,teammate,10,Vanilluxe,,,,,,,,,
+Ariados,213,stat_alignment,1,Jolly,54.6%,Speed,Sp. Atk,,,,,,
+Ariados,213,stat_alignment,2,Adamant,37.2%,Attack,Sp. Atk,,,,,,
+Ariados,213,stat_alignment,3,Careful,2.7%,Sp. Def,Sp. Atk,,,,,,
+Ariados,213,stat_alignment,4,Timid,2.6%,Speed,Attack,,,,,,
+Ariados,213,stat_alignment,5,Impish,2.0%,Defense,Sp. Atk,,,,,,
+Ariados,213,stat_alignment,6,Relaxed,0.5%,Defense,Speed,,,,,,
+Ariados,213,stat_alignment,7,Lonely,0.3%,Attack,Defense,,,,,,
+Ariados,213,stat_points,1,,26.7%,,,2,32,0,0,0,32
+Ariados,213,stat_points,2,,15.0%,,,0,32,2,0,0,32
+Ariados,213,stat_points,3,,7.7%,,,0,32,0,0,0,32
+Ariados,213,stat_points,4,,6.0%,,,32,0,0,0,0,32
+Ariados,213,stat_points,5,,5.1%,,,13,32,0,0,0,21
+Ariados,213,stat_points,6,,5.1%,,,32,0,0,0,2,32
+Ariados,213,stat_points,7,,4.9%,,,14,27,0,0,0,25
+Ariados,213,stat_points,8,,4.8%,,,24,10,0,0,0,32
+Ariados,213,stat_points,9,,4.6%,,,32,2,0,0,0,32
+Ariados,213,stat_points,10,,4.3%,,,32,0,1,0,1,32
+Ariados,213,ability,1,Insomnia,77.6%,,,,,,,,
+Ariados,213,ability,2,Swarm,11.6%,,,,,,,,
+Ariados,213,ability,3,Sniper,10.9%,,,,,,,,

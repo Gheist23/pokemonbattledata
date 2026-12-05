@@ -1,44 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Avalugg-Hisui,213,move,1,Rock Slide,98.6%,,,,,,,,
-Avalugg-Hisui,213,move,2,Body Press,57.8%,,,,,,,,
-Avalugg-Hisui,213,move,3,Mountain Gale,45.4%,,,,,,,,
-Avalugg-Hisui,213,move,4,Wide Guard,43.6%,,,,,,,,
-Avalugg-Hisui,213,move,5,Protect,42.7%,,,,,,,,
-Avalugg-Hisui,213,move,6,Ice Fang,41.7%,,,,,,,,
-Avalugg-Hisui,213,move,7,High Horsepower,27.5%,,,,,,,,
-Avalugg-Hisui,213,move,8,Mirror Coat,15.1%,,,,,,,,
-Avalugg-Hisui,213,move,9,Ice Spinner,7.8%,,,,,,,,
-Avalugg-Hisui,213,move,10,Curse,7.3%,,,,,,,,
-Avalugg-Hisui,213,held_item,1,Grassy Seed,41.7%,,,,,,,,
-Avalugg-Hisui,213,held_item,2,Wide Lens,26.1%,,,,,,,,
-Avalugg-Hisui,213,held_item,3,Quick Claw,11.5%,,,,,,,,
-Avalugg-Hisui,213,held_item,4,Expert Belt,7.8%,,,,,,,,
-Avalugg-Hisui,213,held_item,5,Choice Band,4.1%,,,,,,,,
-Avalugg-Hisui,213,held_item,6,Weakness Policy,3.7%,,,,,,,,
-Avalugg-Hisui,213,held_item,7,Rocky Helmet,3.2%,,,,,,,,
-Avalugg-Hisui,213,held_item,8,Sitrus Berry,1.8%,,,,,,,,
-Avalugg-Hisui,213,teammate,1,Farigiraf,,,,,,,,,
-Avalugg-Hisui,213,teammate,2,Heatran,,,,,,,,,
-Avalugg-Hisui,213,teammate,3,Rillaboom,,,,,,,,,
-Avalugg-Hisui,213,teammate,4,Staraptor,,,,,,,,,
-Avalugg-Hisui,213,teammate,5,Kangaskhan,,,,,,,,,
-Avalugg-Hisui,213,teammate,6,Torkoal,,,,,,,,,
-Avalugg-Hisui,213,teammate,7,Sylveon,,,,,,,,,
-Avalugg-Hisui,213,teammate,8,Mawile,,,,,,,,,
-Avalugg-Hisui,213,teammate,9,Primarina,,,,,,,,,
-Avalugg-Hisui,213,teammate,10,Tatsugiri,,,,,,,,,
-Avalugg-Hisui,213,stat_alignment,1,Brave,53.2%,Attack,Speed,,,,,,
-Avalugg-Hisui,213,stat_alignment,2,Relaxed,41.7%,Defense,Speed,,,,,,
-Avalugg-Hisui,213,stat_alignment,3,Adamant,3.7%,Attack,Sp. Atk,,,,,,
-Avalugg-Hisui,213,stat_alignment,4,Jolly,0.9%,Speed,Sp. Atk,,,,,,
-Avalugg-Hisui,213,stat_alignment,5,Sassy,0.5%,Sp. Def,Speed,,,,,,
-Avalugg-Hisui,213,stat_points,1,,65.1%,,,2,32,32,0,0,0
-Avalugg-Hisui,213,stat_points,2,,24.3%,,,32,32,2,0,0,0
-Avalugg-Hisui,213,stat_points,3,,4.1%,,,1,32,32,0,1,0
-Avalugg-Hisui,213,stat_points,4,,3.7%,,,30,32,4,0,0,0
-Avalugg-Hisui,213,stat_points,5,,1.4%,,,32,0,32,0,2,0
-Avalugg-Hisui,213,stat_points,6,,0.9%,,,0,32,0,0,2,32
-Avalugg-Hisui,213,stat_points,7,,0.5%,,,30,4,0,0,32,0
-Avalugg-Hisui,213,ability,1,Sturdy,58.3%,,,,,,,,
-Avalugg-Hisui,213,ability,2,Strong Jaw,40.4%,,,,,,,,
-Avalugg-Hisui,213,ability,3,Ice Body,1.4%,,,,,,,,
+Avalugg-Hisui,211,move,1,Rock Slide,98.8%,,,,,,,,
+Avalugg-Hisui,211,move,2,Body Press,54.4%,,,,,,,,
+Avalugg-Hisui,211,move,3,Wide Guard,47.5%,,,,,,,,
+Avalugg-Hisui,211,move,4,Mountain Gale,45.9%,,,,,,,,
+Avalugg-Hisui,211,move,5,Protect,39.4%,,,,,,,,
+Avalugg-Hisui,211,move,6,Ice Fang,38.2%,,,,,,,,
+Avalugg-Hisui,211,move,7,High Horsepower,28.2%,,,,,,,,
+Avalugg-Hisui,211,move,8,Crunch,15.4%,,,,,,,,
+Avalugg-Hisui,211,move,9,Mirror Coat,14.3%,,,,,,,,
+Avalugg-Hisui,211,move,10,Curse,6.6%,,,,,,,,
+Avalugg-Hisui,211,held_item,1,Grassy Seed,37.1%,,,,,,,,
+Avalugg-Hisui,211,held_item,2,Wide Lens,27.4%,,,,,,,,
+Avalugg-Hisui,211,held_item,3,Expert Belt,11.2%,,,,,,,,
+Avalugg-Hisui,211,held_item,4,Quick Claw,10.0%,,,,,,,,
+Avalugg-Hisui,211,held_item,5,Rocky Helmet,4.2%,,,,,,,,
+Avalugg-Hisui,211,held_item,6,Weakness Policy,4.2%,,,,,,,,
+Avalugg-Hisui,211,held_item,7,Choice Band,3.5%,,,,,,,,
+Avalugg-Hisui,211,held_item,8,Sitrus Berry,1.5%,,,,,,,,
+Avalugg-Hisui,211,held_item,9,Hard Stone,0.4%,,,,,,,,
+Avalugg-Hisui,211,held_item,10,Focus Sash,0.4%,,,,,,,,
+Avalugg-Hisui,211,teammate,1,Farigiraf,,,,,,,,,
+Avalugg-Hisui,211,teammate,2,Heatran,,,,,,,,,
+Avalugg-Hisui,211,teammate,3,Rillaboom,,,,,,,,,
+Avalugg-Hisui,211,teammate,4,Staraptor,,,,,,,,,
+Avalugg-Hisui,211,teammate,5,Kangaskhan,,,,,,,,,
+Avalugg-Hisui,211,teammate,6,Sylveon,,,,,,,,,
+Avalugg-Hisui,211,teammate,7,Torkoal,,,,,,,,,
+Avalugg-Hisui,211,teammate,8,Mawile,,,,,,,,,
+Avalugg-Hisui,211,teammate,9,Tatsugiri,,,,,,,,,
+Avalugg-Hisui,211,teammate,10,Primarina,,,,,,,,,
+Avalugg-Hisui,211,stat_alignment,1,Brave,51.7%,Attack,Speed,,,,,,
+Avalugg-Hisui,211,stat_alignment,2,Relaxed,38.6%,Defense,Speed,,,,,,
+Avalugg-Hisui,211,stat_alignment,3,Adamant,8.5%,Attack,Sp. Atk,,,,,,
+Avalugg-Hisui,211,stat_alignment,4,Jolly,0.8%,Speed,Sp. Atk,,,,,,
+Avalugg-Hisui,211,stat_alignment,5,Sassy,0.4%,Sp. Def,Speed,,,,,,
+Avalugg-Hisui,211,stat_points,1,,58.7%,,,2,32,32,0,0,0
+Avalugg-Hisui,211,stat_points,2,,22.4%,,,32,32,2,0,0,0
+Avalugg-Hisui,211,stat_points,3,,5.0%,,,18,32,16,0,0,0
+Avalugg-Hisui,211,stat_points,4,,4.6%,,,32,32,0,0,2,0
+Avalugg-Hisui,211,stat_points,5,,3.5%,,,1,32,32,0,1,0
+Avalugg-Hisui,211,stat_points,6,,3.5%,,,30,32,4,0,0,0
+Avalugg-Hisui,211,stat_points,7,,1.2%,,,32,0,32,0,2,0
+Avalugg-Hisui,211,stat_points,8,,0.8%,,,0,32,0,0,2,32
+Avalugg-Hisui,211,stat_points,9,,0.4%,,,30,4,0,0,32,0
+Avalugg-Hisui,211,ability,1,Sturdy,62.5%,,,,,,,,
+Avalugg-Hisui,211,ability,2,Strong Jaw,36.3%,,,,,,,,
+Avalugg-Hisui,211,ability,3,Ice Body,1.2%,,,,,,,,

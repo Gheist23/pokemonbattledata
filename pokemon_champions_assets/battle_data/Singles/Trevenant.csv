@@ -1,49 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Trevenant,240,move,1,Protect,68.8%,,,,,,,,
-Trevenant,240,move,2,Leech Seed,67.3%,,,,,,,,
-Trevenant,240,move,3,Will-O-Wisp,59.9%,,,,,,,,
-Trevenant,240,move,4,Horn Leech,52.5%,,,,,,,,
-Trevenant,240,move,5,Poltergeist,24.3%,,,,,,,,
-Trevenant,240,move,6,Destiny Bond,18.3%,,,,,,,,
-Trevenant,240,move,7,Knock Off,18.3%,,,,,,,,
-Trevenant,240,move,8,Curse,16.8%,,,,,,,,
-Trevenant,240,move,9,Skill Swap,13.4%,,,,,,,,
-Trevenant,240,move,10,Phantom Force,13.4%,,,,,,,,
-Trevenant,240,held_item,1,Sitrus Berry,76.7%,,,,,,,,
-Trevenant,240,held_item,2,Focus Sash,17.3%,,,,,,,,
-Trevenant,240,held_item,3,Assault Vest,2.0%,,,,,,,,
-Trevenant,240,held_item,4,Choice Band,1.0%,,,,,,,,
-Trevenant,240,held_item,5,Choice Scarf,1.0%,,,,,,,,
-Trevenant,240,held_item,6,Weakness Policy,1.0%,,,,,,,,
-Trevenant,240,held_item,7,Lum Berry,0.5%,,,,,,,,
-Trevenant,240,held_item,8,Leftovers,0.5%,,,,,,,,
-Trevenant,240,teammate,1,Heatran,,,,,,,,,
-Trevenant,240,teammate,2,Garchomp,,,,,,,,,
-Trevenant,240,teammate,3,Hatterene,,,,,,,,,
-Trevenant,240,teammate,4,Salamence,,,,,,,,,
-Trevenant,240,teammate,5,Dragonite,,,,,,,,,
-Trevenant,240,teammate,6,Lopunny,,,,,,,,,
-Trevenant,240,teammate,7,Aegislash,,,,,,,,,
-Trevenant,240,teammate,8,Rotom-Wash,,,,,,,,,
-Trevenant,240,teammate,9,Empoleon,,,,,,,,,
-Trevenant,240,teammate,10,Grimmsnarl,,,,,,,,,
-Trevenant,240,stat_alignment,1,Impish,49.5%,Defense,Sp. Atk,,,,,,
-Trevenant,240,stat_alignment,2,Jolly,12.9%,Speed,Sp. Atk,,,,,,
-Trevenant,240,stat_alignment,3,Careful,11.4%,Sp. Def,Sp. Atk,,,,,,
-Trevenant,240,stat_alignment,4,Adamant,11.4%,Attack,Sp. Atk,,,,,,
-Trevenant,240,stat_alignment,5,Bold,6.4%,Defense,Attack,,,,,,
-Trevenant,240,stat_alignment,6,Brave,5.0%,Attack,Speed,,,,,,
-Trevenant,240,stat_alignment,7,Calm,3.5%,Sp. Def,Attack,,,,,,
-Trevenant,240,stat_points,1,,17.8%,,,32,0,2,0,32,0
-Trevenant,240,stat_points,2,,15.3%,,,31,0,32,0,3,0
-Trevenant,240,stat_points,3,,13.4%,,,32,0,27,0,0,7
-Trevenant,240,stat_points,4,,12.4%,,,1,32,0,0,1,32
-Trevenant,240,stat_points,5,,7.9%,,,32,2,32,0,0,0
-Trevenant,240,stat_points,6,,6.4%,,,32,0,28,0,6,0
-Trevenant,240,stat_points,7,,5.9%,,,31,32,3,0,0,0
-Trevenant,240,stat_points,8,,5.0%,,,32,32,2,0,0,0
-Trevenant,240,stat_points,9,,3.5%,,,31,0,2,0,32,1
-Trevenant,240,stat_points,10,,3.5%,,,32,0,16,0,18,0
-Trevenant,240,ability,1,Harvest,75.7%,,,,,,,,
-Trevenant,240,ability,2,Natural Cure,19.3%,,,,,,,,
-Trevenant,240,ability,3,Frisk,5.0%,,,,,,,,
+Trevenant,236,move,1,Protect,64.5%,,,,,,,,
+Trevenant,236,move,2,Leech Seed,64.5%,,,,,,,,
+Trevenant,236,move,3,Will-O-Wisp,60.4%,,,,,,,,
+Trevenant,236,move,4,Horn Leech,48.4%,,,,,,,,
+Trevenant,236,move,5,Poltergeist,27.1%,,,,,,,,
+Trevenant,236,move,6,Destiny Bond,20.9%,,,,,,,,
+Trevenant,236,move,7,Trick Room,17.6%,,,,,,,,
+Trevenant,236,move,8,Phantom Force,16.5%,,,,,,,,
+Trevenant,236,move,9,Knock Off,15.4%,,,,,,,,
+Trevenant,236,move,10,Curse,14.7%,,,,,,,,
+Trevenant,236,held_item,1,Sitrus Berry,75.5%,,,,,,,,
+Trevenant,236,held_item,2,Focus Sash,16.8%,,,,,,,,
+Trevenant,236,held_item,3,Kasib Berry,1.8%,,,,,,,,
+Trevenant,236,held_item,4,Bright Powder,1.5%,,,,,,,,
+Trevenant,236,held_item,5,Assault Vest,1.5%,,,,,,,,
+Trevenant,236,held_item,6,Choice Band,0.7%,,,,,,,,
+Trevenant,236,held_item,7,Choice Scarf,0.7%,,,,,,,,
+Trevenant,236,held_item,8,Weakness Policy,0.7%,,,,,,,,
+Trevenant,236,held_item,9,Lum Berry,0.4%,,,,,,,,
+Trevenant,236,held_item,10,Leftovers,0.4%,,,,,,,,
+Trevenant,236,teammate,1,Garchomp,,,,,,,,,
+Trevenant,236,teammate,2,Meowscarada,,,,,,,,,
+Trevenant,236,teammate,3,Heatran,,,,,,,,,
+Trevenant,236,teammate,4,Empoleon,,,,,,,,,
+Trevenant,236,teammate,5,Rotom-Wash,,,,,,,,,
+Trevenant,236,teammate,6,Hatterene,,,,,,,,,
+Trevenant,236,teammate,7,Primarina,,,,,,,,,
+Trevenant,236,teammate,8,Dragonite,,,,,,,,,
+Trevenant,236,teammate,9,Gengar,,,,,,,,,
+Trevenant,236,teammate,10,Lopunny,,,,,,,,,
+Trevenant,236,stat_alignment,1,Impish,50.2%,Defense,Sp. Atk,,,,,,
+Trevenant,236,stat_alignment,2,Adamant,13.2%,Attack,Sp. Atk,,,,,,
+Trevenant,236,stat_alignment,3,Jolly,9.5%,Speed,Sp. Atk,,,,,,
+Trevenant,236,stat_alignment,4,Careful,9.2%,Sp. Def,Sp. Atk,,,,,,
+Trevenant,236,stat_alignment,5,Brave,7.7%,Attack,Speed,,,,,,
+Trevenant,236,stat_alignment,6,Bold,5.1%,Defense,Attack,,,,,,
+Trevenant,236,stat_alignment,7,Calm,3.3%,Sp. Def,Attack,,,,,,
+Trevenant,236,stat_alignment,8,Relaxed,1.8%,Defense,Speed,,,,,,
+Trevenant,236,stat_points,1,,16.5%,,,32,0,27,0,0,7
+Trevenant,236,stat_points,2,,14.7%,,,31,0,32,0,3,0
+Trevenant,236,stat_points,3,,13.6%,,,32,0,2,0,32,0
+Trevenant,236,stat_points,4,,9.2%,,,1,32,0,0,1,32
+Trevenant,236,stat_points,5,,8.4%,,,31,32,3,0,0,0
+Trevenant,236,stat_points,6,,8.4%,,,32,2,32,0,0,0
+Trevenant,236,stat_points,7,,4.8%,,,32,0,28,0,6,0
+Trevenant,236,stat_points,8,,4.4%,,,32,32,2,0,0,0
+Trevenant,236,stat_points,9,,3.3%,,,31,0,2,0,32,1
+Trevenant,236,stat_points,10,,2.9%,,,21,10,12,0,23,0
+Trevenant,236,ability,1,Harvest,74.7%,,,,,,,,
+Trevenant,236,ability,2,Natural Cure,16.1%,,,,,,,,
+Trevenant,236,ability,3,Frisk,9.2%,,,,,,,,

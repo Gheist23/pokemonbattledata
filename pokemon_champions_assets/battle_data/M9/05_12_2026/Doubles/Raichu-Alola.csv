@@ -1,37 +1,39 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Raichu-Alola,242,move,1,Rising Voltage,95.9%,,,,,,,,
-Raichu-Alola,242,move,2,Expanding Force,74.0%,,,,,,,,
-Raichu-Alola,242,move,3,Fake Out,68.5%,,,,,,,,
-Raichu-Alola,242,move,4,Protect,63.0%,,,,,,,,
-Raichu-Alola,242,move,5,Psychic,26.0%,,,,,,,,
-Raichu-Alola,242,move,6,Knock Off,20.5%,,,,,,,,
-Raichu-Alola,242,move,7,Discharge,12.3%,,,,,,,,
-Raichu-Alola,242,move,8,Volt Switch,12.3%,,,,,,,,
-Raichu-Alola,242,move,9,Dazzling Gleam,11.0%,,,,,,,,
-Raichu-Alola,242,move,10,Grass Knot,9.6%,,,,,,,,
-Raichu-Alola,242,held_item,1,Life Orb,39.7%,,,,,,,,
-Raichu-Alola,242,held_item,2,Focus Sash,32.9%,,,,,,,,
-Raichu-Alola,242,held_item,3,Choice Specs,13.7%,,,,,,,,
-Raichu-Alola,242,held_item,4,Shuca Berry,8.2%,,,,,,,,
-Raichu-Alola,242,held_item,5,Lum Berry,2.7%,,,,,,,,
-Raichu-Alola,242,held_item,6,Choice Scarf,1.4%,,,,,,,,
-Raichu-Alola,242,held_item,7,Air Balloon,1.4%,,,,,,,,
-Raichu-Alola,242,teammate,1,Indeedee-F,,,,,,,,,
-Raichu-Alola,242,teammate,2,Pincurchin,,,,,,,,,
-Raichu-Alola,242,teammate,3,Regieleki,,,,,,,,,
-Raichu-Alola,242,teammate,4,Meganium,,,,,,,,,
-Raichu-Alola,242,teammate,5,Milotic,,,,,,,,,
-Raichu-Alola,242,teammate,6,Volcarona,,,,,,,,,
-Raichu-Alola,242,teammate,7,Latios,,,,,,,,,
-Raichu-Alola,242,teammate,8,Gardevoir,,,,,,,,,
-Raichu-Alola,242,teammate,9,Metagross,,,,,,,,,
-Raichu-Alola,242,teammate,10,Armarouge,,,,,,,,,
-Raichu-Alola,242,stat_alignment,1,Modest,56.2%,Sp. Atk,Attack,,,,,,
-Raichu-Alola,242,stat_alignment,2,Timid,43.8%,Speed,Attack,,,,,,
-Raichu-Alola,242,stat_points,1,,32.9%,,,0,0,0,29,5,32
-Raichu-Alola,242,stat_points,2,,20.5%,,,2,32,0,0,0,32
-Raichu-Alola,242,stat_points,3,,17.8%,,,0,0,2,32,0,32
-Raichu-Alola,242,stat_points,4,,12.3%,,,0,0,0,32,2,32
-Raichu-Alola,242,stat_points,5,,11.0%,,,14,0,0,32,0,20
-Raichu-Alola,242,stat_points,6,,5.5%,,,2,0,0,32,0,32
-Raichu-Alola,242,ability,1,Surge Surfer,100.0%,,,,,,,,
+Raichu-Alola,233,move,1,Expanding Force,82.9%,,,,,,,,
+Raichu-Alola,233,move,2,Rising Voltage,81.1%,,,,,,,,
+Raichu-Alola,233,move,3,Protect,59.5%,,,,,,,,
+Raichu-Alola,233,move,4,Fake Out,59.5%,,,,,,,,
+Raichu-Alola,233,move,5,Discharge,24.3%,,,,,,,,
+Raichu-Alola,233,move,6,Volt Switch,24.3%,,,,,,,,
+Raichu-Alola,233,move,7,Electroweb,17.1%,,,,,,,,
+Raichu-Alola,233,move,8,Psychic,17.1%,,,,,,,,
+Raichu-Alola,233,move,9,Knock Off,13.5%,,,,,,,,
+Raichu-Alola,233,move,10,Grass Knot,8.1%,,,,,,,,
+Raichu-Alola,233,held_item,1,Life Orb,42.3%,,,,,,,,
+Raichu-Alola,233,held_item,2,Focus Sash,23.4%,,,,,,,,
+Raichu-Alola,233,held_item,3,Choice Scarf,17.1%,,,,,,,,
+Raichu-Alola,233,held_item,4,Choice Specs,9.0%,,,,,,,,
+Raichu-Alola,233,held_item,5,Shuca Berry,5.4%,,,,,,,,
+Raichu-Alola,233,held_item,6,Lum Berry,1.8%,,,,,,,,
+Raichu-Alola,233,held_item,7,Air Balloon,0.9%,,,,,,,,
+Raichu-Alola,233,teammate,1,Indeedee-F,,,,,,,,,
+Raichu-Alola,233,teammate,2,Regieleki,,,,,,,,,
+Raichu-Alola,233,teammate,3,Meganium,,,,,,,,,
+Raichu-Alola,233,teammate,4,Milotic,,,,,,,,,
+Raichu-Alola,233,teammate,5,Volcarona,,,,,,,,,
+Raichu-Alola,233,teammate,6,Pincurchin,,,,,,,,,
+Raichu-Alola,233,teammate,7,Sceptile,,,,,,,,,
+Raichu-Alola,233,teammate,8,Weavile,,,,,,,,,
+Raichu-Alola,233,teammate,9,Gliscor,,,,,,,,,
+Raichu-Alola,233,teammate,10,Metagross,,,,,,,,,
+Raichu-Alola,233,stat_alignment,1,Modest,67.6%,Sp. Atk,Attack,,,,,,
+Raichu-Alola,233,stat_alignment,2,Timid,32.4%,Speed,Attack,,,,,,
+Raichu-Alola,233,stat_points,1,,34.2%,,,0,0,0,29,5,32
+Raichu-Alola,233,stat_points,2,,29.7%,,,0,0,2,32,0,32
+Raichu-Alola,233,stat_points,3,,13.5%,,,2,32,0,0,0,32
+Raichu-Alola,233,stat_points,4,,8.1%,,,0,0,0,32,2,32
+Raichu-Alola,233,stat_points,5,,7.2%,,,14,0,0,32,0,20
+Raichu-Alola,233,stat_points,6,,3.6%,,,2,0,0,32,0,32
+Raichu-Alola,233,stat_points,7,,1.8%,,,0,0,4,32,0,30
+Raichu-Alola,233,stat_points,8,,1.8%,,,4,0,0,30,0,32
+Raichu-Alola,233,ability,1,Surge Surfer,100.0%,,,,,,,,

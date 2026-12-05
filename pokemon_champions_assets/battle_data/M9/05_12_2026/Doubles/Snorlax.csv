@@ -1,53 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Snorlax,106,move,1,Protect,54.6%,,,,,,,,
-Snorlax,106,move,2,High Horsepower,31.7%,,,,,,,,
-Snorlax,106,move,3,Fissure,30.2%,,,,,,,,
-Snorlax,106,move,4,Self-Destruct,29.4%,,,,,,,,
-Snorlax,106,move,5,Rock Slide,27.1%,,,,,,,,
-Snorlax,106,move,6,Belly Drum,22.1%,,,,,,,,
-Snorlax,106,move,7,Yawn,20.6%,,,,,,,,
-Snorlax,106,move,8,Double-Edge,19.5%,,,,,,,,
-Snorlax,106,move,9,Earthquake,18.2%,,,,,,,,
-Snorlax,106,move,10,Stockpile,17.5%,,,,,,,,
-Snorlax,106,held_item,1,Leftovers,33.7%,,,,,,,,
-Snorlax,106,held_item,2,Sitrus Berry,23.0%,,,,,,,,
-Snorlax,106,held_item,3,Choice Band,15.4%,,,,,,,,
-Snorlax,106,held_item,4,Expert Belt,6.0%,,,,,,,,
-Snorlax,106,held_item,5,Normal Gem,5.7%,,,,,,,,
-Snorlax,106,held_item,6,Life Orb,4.8%,,,,,,,,
-Snorlax,106,held_item,7,Assault Vest,4.0%,,,,,,,,
-Snorlax,106,held_item,8,Chople Berry,3.8%,,,,,,,,
-Snorlax,106,held_item,9,Lum Berry,1.0%,,,,,,,,
-Snorlax,106,held_item,10,Iron Ball,1.0%,,,,,,,,
-Snorlax,106,teammate,1,Incineroar,,,,,,,,,
-Snorlax,106,teammate,2,Rillaboom,,,,,,,,,
-Snorlax,106,teammate,3,Farigiraf,,,,,,,,,
-Snorlax,106,teammate,4,Torkoal,,,,,,,,,
-Snorlax,106,teammate,5,Dondozo,,,,,,,,,
-Snorlax,106,teammate,6,Gengar,,,,,,,,,
-Snorlax,106,teammate,7,Flamigo,,,,,,,,,
-Snorlax,106,teammate,8,Garchomp,,,,,,,,,
-Snorlax,106,teammate,9,Sableye,,,,,,,,,
-Snorlax,106,teammate,10,Aromatisse,,,,,,,,,
-Snorlax,106,stat_alignment,1,Relaxed,32.7%,Defense,Speed,,,,,,
-Snorlax,106,stat_alignment,2,Adamant,22.9%,Attack,Sp. Atk,,,,,,
-Snorlax,106,stat_alignment,3,Brave,21.6%,Attack,Speed,,,,,,
-Snorlax,106,stat_alignment,4,Impish,11.5%,Defense,Sp. Atk,,,,,,
-Snorlax,106,stat_alignment,5,Careful,3.9%,Sp. Def,Sp. Atk,,,,,,
-Snorlax,106,stat_alignment,6,Bold,3.9%,Defense,Attack,,,,,,
-Snorlax,106,stat_alignment,7,Sassy,1.9%,Sp. Def,Speed,,,,,,
-Snorlax,106,stat_alignment,8,Serious,1.2%,,,,,,,,
-Snorlax,106,stat_alignment,9,Jolly,0.4%,Speed,Sp. Atk,,,,,,
-Snorlax,106,stat_points,1,,14.1%,,,15,21,25,0,5,0
-Snorlax,106,stat_points,2,,12.3%,,,32,32,2,0,0,0
-Snorlax,106,stat_points,3,,11.5%,,,2,32,32,0,0,0
-Snorlax,106,stat_points,4,,9.1%,,,32,0,32,0,2,0
-Snorlax,106,stat_points,5,,8.9%,,,21,0,30,0,15,0
-Snorlax,106,stat_points,6,,5.8%,,,21,0,31,0,0,14
-Snorlax,106,stat_points,7,,5.6%,,,0,32,20,0,14,0
-Snorlax,106,stat_points,8,,4.3%,,,0,32,32,0,2,0
-Snorlax,106,stat_points,9,,2.8%,,,32,20,0,0,10,0
-Snorlax,106,stat_points,10,,2.0%,,,32,0,25,0,9,0
-Snorlax,106,ability,1,Thick Fat,96.8%,,,,,,,,
-Snorlax,106,ability,2,Immunity,2.3%,,,,,,,,
-Snorlax,106,ability,3,Gluttony,0.9%,,,,,,,,
+Snorlax,105,move,1,Protect,57.1%,,,,,,,,
+Snorlax,105,move,2,High Horsepower,33.6%,,,,,,,,
+Snorlax,105,move,3,Fissure,31.7%,,,,,,,,
+Snorlax,105,move,4,Self-Destruct,28.3%,,,,,,,,
+Snorlax,105,move,5,Rock Slide,25.2%,,,,,,,,
+Snorlax,105,move,6,Yawn,21.4%,,,,,,,,
+Snorlax,105,move,7,Belly Drum,20.1%,,,,,,,,
+Snorlax,105,move,8,Double-Edge,19.0%,,,,,,,,
+Snorlax,105,move,9,Heavy Slam,18.2%,,,,,,,,
+Snorlax,105,move,10,Stockpile,18.1%,,,,,,,,
+Snorlax,105,held_item,1,Leftovers,36.9%,,,,,,,,
+Snorlax,105,held_item,2,Sitrus Berry,20.9%,,,,,,,,
+Snorlax,105,held_item,3,Choice Band,16.0%,,,,,,,,
+Snorlax,105,held_item,4,Expert Belt,5.8%,,,,,,,,
+Snorlax,105,held_item,5,Normal Gem,5.0%,,,,,,,,
+Snorlax,105,held_item,6,Life Orb,4.6%,,,,,,,,
+Snorlax,105,held_item,7,Chople Berry,3.9%,,,,,,,,
+Snorlax,105,held_item,8,Assault Vest,3.5%,,,,,,,,
+Snorlax,105,held_item,9,Lum Berry,0.9%,,,,,,,,
+Snorlax,105,held_item,10,Iron Ball,0.9%,,,,,,,,
+Snorlax,105,teammate,1,Incineroar,,,,,,,,,
+Snorlax,105,teammate,2,Rillaboom,,,,,,,,,
+Snorlax,105,teammate,3,Gengar,,,,,,,,,
+Snorlax,105,teammate,4,Farigiraf,,,,,,,,,
+Snorlax,105,teammate,5,Dondozo,,,,,,,,,
+Snorlax,105,teammate,6,Torkoal,,,,,,,,,
+Snorlax,105,teammate,7,Garchomp,,,,,,,,,
+Snorlax,105,teammate,8,Sableye,,,,,,,,,
+Snorlax,105,teammate,9,Flamigo,,,,,,,,,
+Snorlax,105,teammate,10,Aromatisse,,,,,,,,,
+Snorlax,105,stat_alignment,1,Relaxed,31.3%,Defense,Speed,,,,,,
+Snorlax,105,stat_alignment,2,Brave,23.2%,Attack,Speed,,,,,,
+Snorlax,105,stat_alignment,3,Adamant,20.8%,Attack,Sp. Atk,,,,,,
+Snorlax,105,stat_alignment,4,Impish,13.8%,Defense,Sp. Atk,,,,,,
+Snorlax,105,stat_alignment,5,Bold,4.0%,Defense,Attack,,,,,,
+Snorlax,105,stat_alignment,6,Careful,3.5%,Sp. Def,Sp. Atk,,,,,,
+Snorlax,105,stat_alignment,7,Serious,1.6%,,,,,,,,
+Snorlax,105,stat_alignment,8,Sassy,1.6%,Sp. Def,Speed,,,,,,
+Snorlax,105,stat_alignment,9,Jolly,0.3%,Speed,Sp. Atk,,,,,,
+Snorlax,105,stat_points,1,,13.3%,,,2,32,32,0,0,0
+Snorlax,105,stat_points,2,,12.1%,,,15,21,25,0,5,0
+Snorlax,105,stat_points,3,,11.1%,,,32,32,2,0,0,0
+Snorlax,105,stat_points,4,,9.7%,,,21,0,30,0,15,0
+Snorlax,105,stat_points,5,,9.0%,,,32,0,32,0,2,0
+Snorlax,105,stat_points,6,,6.6%,,,21,0,31,0,0,14
+Snorlax,105,stat_points,7,,5.5%,,,0,32,20,0,14,0
+Snorlax,105,stat_points,8,,3.7%,,,0,32,32,0,2,0
+Snorlax,105,stat_points,9,,2.9%,,,32,20,0,0,10,0
+Snorlax,105,stat_points,10,,1.9%,,,22,0,32,0,12,0
+Snorlax,105,ability,1,Thick Fat,97.3%,,,,,,,,
+Snorlax,105,ability,2,Immunity,2.0%,,,,,,,,
+Snorlax,105,ability,3,Gluttony,0.7%,,,,,,,,

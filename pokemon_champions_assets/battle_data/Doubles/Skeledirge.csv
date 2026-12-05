@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Skeledirge,196,move,1,Torch Song,100.0%,,,,,,,,
-Skeledirge,196,move,2,Shadow Ball,90.8%,,,,,,,,
-Skeledirge,196,move,3,Protect,58.8%,,,,,,,,
-Skeledirge,196,move,4,Heat Wave,46.1%,,,,,,,,
-Skeledirge,196,move,5,Alluring Voice,31.6%,,,,,,,,
-Skeledirge,196,move,6,Earth Power,31.1%,,,,,,,,
-Skeledirge,196,move,7,Slack Off,21.9%,,,,,,,,
-Skeledirge,196,move,8,Yawn,6.1%,,,,,,,,
-Skeledirge,196,move,9,Snarl,5.7%,,,,,,,,
-Skeledirge,196,move,10,Will-O-Wisp,4.8%,,,,,,,,
-Skeledirge,196,held_item,1,Leftovers,32.5%,,,,,,,,
-Skeledirge,196,held_item,2,Charcoal,22.8%,,,,,,,,
-Skeledirge,196,held_item,3,Sitrus Berry,17.5%,,,,,,,,
-Skeledirge,196,held_item,4,Metronome,8.3%,,,,,,,,
-Skeledirge,196,held_item,5,Assault Vest,7.0%,,,,,,,,
-Skeledirge,196,held_item,6,Choice Specs,5.3%,,,,,,,,
-Skeledirge,196,held_item,7,Focus Sash,2.2%,,,,,,,,
-Skeledirge,196,held_item,8,Colbur Berry,1.8%,,,,,,,,
-Skeledirge,196,held_item,9,Kasib Berry,1.3%,,,,,,,,
-Skeledirge,196,held_item,10,Life Orb,0.9%,,,,,,,,
+Skeledirge,196,move,1,Torch Song,98.8%,,,,,,,,
+Skeledirge,196,move,2,Shadow Ball,88.5%,,,,,,,,
+Skeledirge,196,move,3,Protect,56.9%,,,,,,,,
+Skeledirge,196,move,4,Heat Wave,45.1%,,,,,,,,
+Skeledirge,196,move,5,Alluring Voice,34.0%,,,,,,,,
+Skeledirge,196,move,6,Earth Power,33.2%,,,,,,,,
+Skeledirge,196,move,7,Slack Off,22.1%,,,,,,,,
+Skeledirge,196,move,8,Will-O-Wisp,5.9%,,,,,,,,
+Skeledirge,196,move,9,Yawn,5.9%,,,,,,,,
+Skeledirge,196,move,10,Snarl,5.5%,,,,,,,,
+Skeledirge,196,held_item,1,Leftovers,30.4%,,,,,,,,
+Skeledirge,196,held_item,2,Charcoal,23.7%,,,,,,,,
+Skeledirge,196,held_item,3,Sitrus Berry,17.8%,,,,,,,,
+Skeledirge,196,held_item,4,Metronome,7.5%,,,,,,,,
+Skeledirge,196,held_item,5,Assault Vest,6.7%,,,,,,,,
+Skeledirge,196,held_item,6,Choice Specs,4.7%,,,,,,,,
+Skeledirge,196,held_item,7,Focus Sash,2.0%,,,,,,,,
+Skeledirge,196,held_item,8,Colbur Berry,1.6%,,,,,,,,
+Skeledirge,196,held_item,9,Quick Claw,1.6%,,,,,,,,
+Skeledirge,196,held_item,10,Rocky Helmet,1.6%,,,,,,,,
 Skeledirge,196,teammate,1,Rillaboom,,,,,,,,,
 Skeledirge,196,teammate,2,Floette-Eternal,,,,,,,,,
 Skeledirge,196,teammate,3,Basculegion,,,,,,,,,
@@ -28,21 +28,22 @@ Skeledirge,196,teammate,6,Araquanid,,,,,,,,,
 Skeledirge,196,teammate,7,Kingambit,,,,,,,,,
 Skeledirge,196,teammate,8,Froslass,,,,,,,,,
 Skeledirge,196,teammate,9,Sneasler,,,,,,,,,
-Skeledirge,196,teammate,10,Tyranitar,,,,,,,,,
-Skeledirge,196,stat_alignment,1,Modest,58.8%,Sp. Atk,Attack,,,,,,
-Skeledirge,196,stat_alignment,2,Bold,13.2%,Defense,Attack,,,,,,
-Skeledirge,196,stat_alignment,3,Quiet,10.5%,Sp. Atk,Speed,,,,,,
-Skeledirge,196,stat_alignment,4,Timid,8.8%,Speed,Attack,,,,,,
-Skeledirge,196,stat_alignment,5,Calm,7.9%,Sp. Def,Attack,,,,,,
-Skeledirge,196,stat_alignment,6,Sassy,0.9%,Sp. Def,Speed,,,,,,
-Skeledirge,196,stat_points,1,,30.7%,,,32,0,0,32,2,0
-Skeledirge,196,stat_points,2,,8.8%,,,32,0,0,0,20,14
-Skeledirge,196,stat_points,3,,8.3%,,,27,0,0,7,0,32
-Skeledirge,196,stat_points,4,,5.7%,,,29,0,0,0,32,0
-Skeledirge,196,stat_points,5,,5.7%,,,31,0,20,0,15,0
-Skeledirge,196,stat_points,6,,5.7%,,,32,0,24,0,10,0
-Skeledirge,196,stat_points,7,,4.8%,,,1,0,17,16,32,0
-Skeledirge,196,stat_points,8,,3.9%,,,29,0,8,20,9,0
-Skeledirge,196,stat_points,9,,3.9%,,,32,0,2,5,27,0
-Skeledirge,196,stat_points,10,,3.5%,,,6,0,28,32,0,0
-Skeledirge,196,ability,1,Unaware,100.0%,,,,,,,,
+Skeledirge,196,teammate,10,Farigiraf,,,,,,,,,
+Skeledirge,196,stat_alignment,1,Modest,59.3%,Sp. Atk,Attack,,,,,,
+Skeledirge,196,stat_alignment,2,Bold,14.2%,Defense,Attack,,,,,,
+Skeledirge,196,stat_alignment,3,Quiet,10.7%,Sp. Atk,Speed,,,,,,
+Skeledirge,196,stat_alignment,4,Timid,7.9%,Speed,Attack,,,,,,
+Skeledirge,196,stat_alignment,5,Calm,7.1%,Sp. Def,Attack,,,,,,
+Skeledirge,196,stat_alignment,6,Sassy,0.8%,Sp. Def,Speed,,,,,,
+Skeledirge,196,stat_points,1,,31.6%,,,32,0,0,32,2,0
+Skeledirge,196,stat_points,2,,7.9%,,,32,0,0,0,20,14
+Skeledirge,196,stat_points,3,,7.5%,,,27,0,0,7,0,32
+Skeledirge,196,stat_points,4,,5.1%,,,29,0,0,0,32,0
+Skeledirge,196,stat_points,5,,5.1%,,,31,0,20,0,15,0
+Skeledirge,196,stat_points,6,,5.1%,,,32,0,24,0,10,0
+Skeledirge,196,stat_points,7,,4.3%,,,1,0,17,16,32,0
+Skeledirge,196,stat_points,8,,4.3%,,,29,0,8,20,9,0
+Skeledirge,196,stat_points,9,,3.6%,,,32,0,2,5,27,0
+Skeledirge,196,stat_points,10,,3.2%,,,6,0,28,32,0,0
+Skeledirge,196,ability,1,Unaware,98.8%,,,,,,,,
+Skeledirge,196,ability,2,Blaze,1.2%,,,,,,,,

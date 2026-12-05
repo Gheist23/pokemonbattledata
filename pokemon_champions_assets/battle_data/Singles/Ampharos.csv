@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ampharos,201,move,1,Dragon Pulse,97.5%,,,,,,,,
-Ampharos,201,move,2,Thunderbolt,64.2%,,,,,,,,
-Ampharos,201,move,3,Focus Blast,61.9%,,,,,,,,
-Ampharos,201,move,4,Power Gem,58.6%,,,,,,,,
-Ampharos,201,move,5,Parabolic Charge,37.7%,,,,,,,,
-Ampharos,201,move,6,Cotton Guard,31.3%,,,,,,,,
-Ampharos,201,move,7,Charge,22.4%,,,,,,,,
-Ampharos,201,move,8,Volt Switch,7.7%,,,,,,,,
-Ampharos,201,move,9,Roar,4.8%,,,,,,,,
-Ampharos,201,move,10,Magnetic Flux,3.3%,,,,,,,,
-Ampharos,201,held_item,1,Ampharosite,88.8%,,,,,,,,
-Ampharos,201,held_item,2,Choice Specs,7.5%,,,,,,,,
-Ampharos,201,held_item,3,Red Card,2.1%,,,,,,,,
-Ampharos,201,held_item,4,Chesto Berry,1.0%,,,,,,,,
-Ampharos,201,held_item,5,Air Balloon,0.4%,,,,,,,,
-Ampharos,201,held_item,6,Weakness Policy,0.2%,,,,,,,,
-Ampharos,201,teammate,1,Mimikyu,,,,,,,,,
-Ampharos,201,teammate,2,Rotom-Wash,,,,,,,,,
-Ampharos,201,teammate,3,Meganium,,,,,,,,,
-Ampharos,201,teammate,4,Mamoswine,,,,,,,,,
-Ampharos,201,teammate,5,Heatran,,,,,,,,,
-Ampharos,201,teammate,6,Garchomp,,,,,,,,,
-Ampharos,201,teammate,7,Hatterene,,,,,,,,,
-Ampharos,201,teammate,8,Latios,,,,,,,,,
-Ampharos,201,teammate,9,Dragapult,,,,,,,,,
-Ampharos,201,teammate,10,Hydreigon,,,,,,,,,
-Ampharos,201,stat_alignment,1,Quiet,49.9%,Sp. Atk,Speed,,,,,,
-Ampharos,201,stat_alignment,2,Modest,44.9%,Sp. Atk,Attack,,,,,,
-Ampharos,201,stat_alignment,3,Calm,2.7%,Sp. Def,Attack,,,,,,
-Ampharos,201,stat_alignment,4,Bold,2.1%,Defense,Attack,,,,,,
-Ampharos,201,stat_alignment,5,Timid,0.4%,Speed,Attack,,,,,,
-Ampharos,201,stat_points,1,,57.3%,,,32,0,2,32,0,0
-Ampharos,201,stat_points,2,,14.5%,,,32,0,0,32,2,0
-Ampharos,201,stat_points,3,,7.0%,,,11,0,0,32,0,23
-Ampharos,201,stat_points,4,,3.5%,,,32,0,2,0,32,0
-Ampharos,201,stat_points,5,,3.3%,,,9,0,15,32,10,0
-Ampharos,201,stat_points,6,,2.7%,,,32,0,21,5,8,0
-Ampharos,201,stat_points,7,,2.1%,,,32,0,18,0,0,16
-Ampharos,201,stat_points,8,,1.7%,,,26,0,0,8,0,32
-Ampharos,201,stat_points,9,,1.7%,,,28,0,1,31,0,6
-Ampharos,201,stat_points,10,,1.4%,,,2,0,0,32,32,0
-Ampharos,201,ability,1,Static,94.6%,,,,,,,,
-Ampharos,201,ability,2,Plus,5.4%,,,,,,,,
+Ampharos,200,move,1,Dragon Pulse,96.7%,,,,,,,,
+Ampharos,200,move,2,Thunderbolt,58.3%,,,,,,,,
+Ampharos,200,move,3,Focus Blast,57.1%,,,,,,,,
+Ampharos,200,move,4,Power Gem,51.1%,,,,,,,,
+Ampharos,200,move,5,Parabolic Charge,42.9%,,,,,,,,
+Ampharos,200,move,6,Cotton Guard,39.1%,,,,,,,,
+Ampharos,200,move,7,Charge,26.2%,,,,,,,,
+Ampharos,200,move,8,Volt Switch,7.5%,,,,,,,,
+Ampharos,200,move,9,Roar,5.0%,,,,,,,,
+Ampharos,200,move,10,Dazzling Gleam,4.3%,,,,,,,,
+Ampharos,200,held_item,1,Ampharosite,90.2%,,,,,,,,
+Ampharos,200,held_item,2,Choice Specs,6.3%,,,,,,,,
+Ampharos,200,held_item,3,Red Card,1.7%,,,,,,,,
+Ampharos,200,held_item,4,Chesto Berry,0.9%,,,,,,,,
+Ampharos,200,held_item,5,Air Balloon,0.3%,,,,,,,,
+Ampharos,200,held_item,6,Sitrus Berry,0.2%,,,,,,,,
+Ampharos,200,held_item,7,Magnet,0.2%,,,,,,,,
+Ampharos,200,held_item,8,Weakness Policy,0.2%,,,,,,,,
+Ampharos,200,teammate,1,Mimikyu,,,,,,,,,
+Ampharos,200,teammate,2,Rotom-Wash,,,,,,,,,
+Ampharos,200,teammate,3,Meganium,,,,,,,,,
+Ampharos,200,teammate,4,Mamoswine,,,,,,,,,
+Ampharos,200,teammate,5,Heatran,,,,,,,,,
+Ampharos,200,teammate,6,Garchomp,,,,,,,,,
+Ampharos,200,teammate,7,Hatterene,,,,,,,,,
+Ampharos,200,teammate,8,Latios,,,,,,,,,
+Ampharos,200,teammate,9,Dragapult,,,,,,,,,
+Ampharos,200,teammate,10,Hydreigon,,,,,,,,,
+Ampharos,200,stat_alignment,1,Modest,49.6%,Sp. Atk,Attack,,,,,,
+Ampharos,200,stat_alignment,2,Quiet,44.9%,Sp. Atk,Speed,,,,,,
+Ampharos,200,stat_alignment,3,Calm,3.1%,Sp. Def,Attack,,,,,,
+Ampharos,200,stat_alignment,4,Bold,2.1%,Defense,Attack,,,,,,
+Ampharos,200,stat_alignment,5,Timid,0.3%,Speed,Attack,,,,,,
+Ampharos,200,stat_points,1,,54.0%,,,32,0,2,32,0,0
+Ampharos,200,stat_points,2,,15.1%,,,32,0,0,32,2,0
+Ampharos,200,stat_points,3,,6.5%,,,11,0,0,32,0,23
+Ampharos,200,stat_points,4,,3.9%,,,32,0,2,0,32,0
+Ampharos,200,stat_points,5,,3.4%,,,32,0,21,5,8,0
+Ampharos,200,stat_points,6,,2.9%,,,26,0,0,8,0,32
+Ampharos,200,stat_points,7,,2.9%,,,32,0,17,0,17,0
+Ampharos,200,stat_points,8,,2.7%,,,9,0,15,32,10,0
+Ampharos,200,stat_points,9,,1.7%,,,32,0,18,0,0,16
+Ampharos,200,stat_points,10,,1.4%,,,28,0,1,31,0,6
+Ampharos,200,ability,1,Static,94.7%,,,,,,,,
+Ampharos,200,ability,2,Plus,5.3%,,,,,,,,

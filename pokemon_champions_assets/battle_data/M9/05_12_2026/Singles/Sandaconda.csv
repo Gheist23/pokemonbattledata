@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sandaconda,253,move,1,Earthquake,77.9%,,,,,,,,
-Sandaconda,253,move,2,Glare,76.6%,,,,,,,,
-Sandaconda,253,move,3,Stealth Rock,69.0%,,,,,,,,
-Sandaconda,253,move,4,Endeavor,40.0%,,,,,,,,
-Sandaconda,253,move,5,Rock Tomb,35.9%,,,,,,,,
-Sandaconda,253,move,6,Fire Fang,17.9%,,,,,,,,
-Sandaconda,253,move,7,Rest,17.2%,,,,,,,,
-Sandaconda,253,move,8,Coil,15.2%,,,,,,,,
-Sandaconda,253,move,9,Rock Blast,9.7%,,,,,,,,
-Sandaconda,253,move,10,Minimize,8.3%,,,,,,,,
-Sandaconda,253,held_item,1,Leftovers,22.1%,,,,,,,,
-Sandaconda,253,held_item,2,Sitrus Berry,21.4%,,,,,,,,
-Sandaconda,253,held_item,3,Smooth Rock,20.0%,,,,,,,,
-Sandaconda,253,held_item,4,Focus Sash,13.8%,,,,,,,,
-Sandaconda,253,held_item,5,Rocky Helmet,11.0%,,,,,,,,
-Sandaconda,253,held_item,6,Assault Vest,5.5%,,,,,,,,
-Sandaconda,253,held_item,7,Scope Lens,2.8%,,,,,,,,
-Sandaconda,253,held_item,8,Chesto Berry,1.4%,,,,,,,,
-Sandaconda,253,held_item,9,Quick Claw,0.7%,,,,,,,,
-Sandaconda,253,held_item,10,Mental Herb,0.7%,,,,,,,,
-Sandaconda,253,teammate,1,Garchomp,,,,,,,,,
-Sandaconda,253,teammate,2,Latios,,,,,,,,,
-Sandaconda,253,teammate,3,Golisopod,,,,,,,,,
-Sandaconda,253,teammate,4,Heatran,,,,,,,,,
-Sandaconda,253,teammate,5,Milotic,,,,,,,,,
-Sandaconda,253,teammate,6,Aegislash,,,,,,,,,
-Sandaconda,253,teammate,7,Raichu,,,,,,,,,
-Sandaconda,253,teammate,8,Clefable,,,,,,,,,
-Sandaconda,253,teammate,9,Sceptile,,,,,,,,,
-Sandaconda,253,teammate,10,Goodra,,,,,,,,,
-Sandaconda,253,stat_alignment,1,Careful,45.5%,Sp. Def,Sp. Atk,,,,,,
-Sandaconda,253,stat_alignment,2,Impish,29.7%,Defense,Sp. Atk,,,,,,
-Sandaconda,253,stat_alignment,3,Adamant,15.2%,Attack,Sp. Atk,,,,,,
-Sandaconda,253,stat_alignment,4,Relaxed,4.1%,Defense,Speed,,,,,,
-Sandaconda,253,stat_alignment,5,Jolly,3.4%,Speed,Sp. Atk,,,,,,
-Sandaconda,253,stat_alignment,6,Naughty,2.1%,Attack,Sp. Def,,,,,,
-Sandaconda,253,stat_points,1,,37.9%,,,32,0,2,0,32,0
-Sandaconda,253,stat_points,2,,10.3%,,,0,32,2,0,0,32
-Sandaconda,253,stat_points,3,,9.7%,,,32,0,32,0,0,2
-Sandaconda,253,stat_points,4,,7.6%,,,32,0,25,0,0,9
-Sandaconda,253,stat_points,5,,6.2%,,,22,0,0,0,20,24
-Sandaconda,253,stat_points,6,,5.5%,,,23,28,5,0,10,0
-Sandaconda,253,stat_points,7,,4.8%,,,32,32,2,0,0,0
-Sandaconda,253,stat_points,8,,4.1%,,,32,2,32,0,0,0
-Sandaconda,253,stat_points,9,,3.4%,,,30,0,20,0,16,0
-Sandaconda,253,stat_points,10,,2.8%,,,28,6,0,0,32,0
-Sandaconda,253,ability,1,Sand Spit,82.1%,,,,,,,,
-Sandaconda,253,ability,2,Shed Skin,17.2%,,,,,,,,
-Sandaconda,253,ability,3,Sand Veil,0.7%,,,,,,,,
+Sandaconda,249,move,1,Earthquake,79.9%,,,,,,,,
+Sandaconda,249,move,2,Glare,72.3%,,,,,,,,
+Sandaconda,249,move,3,Stealth Rock,69.0%,,,,,,,,
+Sandaconda,249,move,4,Endeavor,40.2%,,,,,,,,
+Sandaconda,249,move,5,Rock Tomb,28.8%,,,,,,,,
+Sandaconda,249,move,6,Fire Fang,24.5%,,,,,,,,
+Sandaconda,249,move,7,Rest,13.6%,,,,,,,,
+Sandaconda,249,move,8,Coil,13.6%,,,,,,,,
+Sandaconda,249,move,9,Scale Shot,10.9%,,,,,,,,
+Sandaconda,249,move,10,Thunder Fang,10.3%,,,,,,,,
+Sandaconda,249,held_item,1,Leftovers,20.1%,,,,,,,,
+Sandaconda,249,held_item,2,Sitrus Berry,19.0%,,,,,,,,
+Sandaconda,249,held_item,3,Smooth Rock,18.5%,,,,,,,,
+Sandaconda,249,held_item,4,Focus Sash,16.8%,,,,,,,,
+Sandaconda,249,held_item,5,Assault Vest,9.8%,,,,,,,,
+Sandaconda,249,held_item,6,Rocky Helmet,8.7%,,,,,,,,
+Sandaconda,249,held_item,7,Scope Lens,2.2%,,,,,,,,
+Sandaconda,249,held_item,8,Red Card,1.6%,,,,,,,,
+Sandaconda,249,held_item,9,Chesto Berry,1.1%,,,,,,,,
+Sandaconda,249,held_item,10,Mental Herb,1.1%,,,,,,,,
+Sandaconda,249,teammate,1,Garchomp,,,,,,,,,
+Sandaconda,249,teammate,2,Golisopod,,,,,,,,,
+Sandaconda,249,teammate,3,Latios,,,,,,,,,
+Sandaconda,249,teammate,4,Gallade,,,,,,,,,
+Sandaconda,249,teammate,5,Heatran,,,,,,,,,
+Sandaconda,249,teammate,6,Raichu,,,,,,,,,
+Sandaconda,249,teammate,7,Milotic,,,,,,,,,
+Sandaconda,249,teammate,8,Baxcalibur,,,,,,,,,
+Sandaconda,249,teammate,9,Aegislash,,,,,,,,,
+Sandaconda,249,teammate,10,Ninetales-Alola,,,,,,,,,
+Sandaconda,249,stat_alignment,1,Careful,41.3%,Sp. Def,Sp. Atk,,,,,,
+Sandaconda,249,stat_alignment,2,Impish,26.1%,Defense,Sp. Atk,,,,,,
+Sandaconda,249,stat_alignment,3,Adamant,20.1%,Attack,Sp. Atk,,,,,,
+Sandaconda,249,stat_alignment,4,Jolly,6.0%,Speed,Sp. Atk,,,,,,
+Sandaconda,249,stat_alignment,5,Relaxed,3.3%,Defense,Speed,,,,,,
+Sandaconda,249,stat_alignment,6,Brave,1.6%,Attack,Speed,,,,,,
+Sandaconda,249,stat_alignment,7,Naughty,1.6%,Attack,Sp. Def,,,,,,
+Sandaconda,249,stat_points,1,,32.6%,,,32,0,2,0,32,0
+Sandaconda,249,stat_points,2,,13.6%,,,0,32,2,0,0,32
+Sandaconda,249,stat_points,3,,9.8%,,,23,28,5,0,10,0
+Sandaconda,249,stat_points,4,,7.6%,,,32,0,32,0,0,2
+Sandaconda,249,stat_points,5,,6.0%,,,32,0,25,0,0,9
+Sandaconda,249,stat_points,6,,6.0%,,,32,2,32,0,0,0
+Sandaconda,249,stat_points,7,,4.9%,,,22,0,0,0,20,24
+Sandaconda,249,stat_points,8,,4.3%,,,32,23,0,0,11,0
+Sandaconda,249,stat_points,9,,3.8%,,,32,32,2,0,0,0
+Sandaconda,249,stat_points,10,,2.7%,,,30,0,20,0,16,0
+Sandaconda,249,ability,1,Sand Spit,83.7%,,,,,,,,
+Sandaconda,249,ability,2,Shed Skin,15.8%,,,,,,,,
+Sandaconda,249,ability,3,Sand Veil,0.5%,,,,,,,,

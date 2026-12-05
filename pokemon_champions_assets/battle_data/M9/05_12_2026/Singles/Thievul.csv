@@ -1,36 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Thievul,283,move,1,Taunt,75.0%,,,,,,,,
-Thievul,283,move,2,Foul Play,75.0%,,,,,,,,
-Thievul,283,move,3,Sucker Punch,70.0%,,,,,,,,
-Thievul,283,move,4,Dark Pulse,55.0%,,,,,,,,
-Thievul,283,move,5,Burning Jealousy,40.0%,,,,,,,,
-Thievul,283,move,6,Parting Shot,30.0%,,,,,,,,
-Thievul,283,move,7,Beat Up,20.0%,,,,,,,,
-Thievul,283,move,8,Mud Shot,10.0%,,,,,,,,
-Thievul,283,move,9,Grass Knot,10.0%,,,,,,,,
-Thievul,283,move,10,Assurance,5.0%,,,,,,,,
-Thievul,283,held_item,1,Red Card,55.0%,,,,,,,,
-Thievul,283,held_item,2,Focus Sash,40.0%,,,,,,,,
-Thievul,283,teammate,1,Heatran,,,,,,,,,
-Thievul,283,teammate,2,Aegislash,,,,,,,,,
-Thievul,283,teammate,3,Tatsugiri-Droopy,,,,,,,,,
-Thievul,283,teammate,4,Kingambit,,,,,,,,,
-Thievul,283,teammate,5,Garchomp,,,,,,,,,
-Thievul,283,teammate,6,Zangoose,,,,,,,,,
-Thievul,283,teammate,7,Latios,,,,,,,,,
-Thievul,283,teammate,8,Floette-Eternal,,,,,,,,,
-Thievul,283,teammate,9,Orthworm,,,,,,,,,
-Thievul,283,teammate,10,Wigglytuff,,,,,,,,,
-Thievul,283,stat_alignment,1,Serious,55.0%,,,,,,,,
-Thievul,283,stat_alignment,2,Bold,20.0%,Defense,Attack,,,,,,
-Thievul,283,stat_alignment,3,Rash,15.0%,Sp. Atk,Sp. Def,,,,,,
-Thievul,283,stat_alignment,4,Timid,10.0%,Speed,Attack,,,,,,
-Thievul,283,stat_points,1,,40.0%,,,32,0,0,2,32,0
-Thievul,283,stat_points,2,,20.0%,,,32,0,32,0,1,1
-Thievul,283,stat_points,3,,15.0%,,,32,0,0,2,0,32
-Thievul,283,stat_points,4,,10.0%,,,2,0,0,32,0,32
-Thievul,283,stat_points,5,,10.0%,,,32,2,0,32,0,0
-Thievul,283,stat_points,6,,5.0%,,,0,0,0,0,0,0
-Thievul,283,ability,1,Stakeout,75.0%,,,,,,,,
-Thievul,283,ability,2,Unburden,20.0%,,,,,,,,
-Thievul,283,ability,3,Run Away,5.0%,,,,,,,,
+Thievul,281,move,1,Foul Play,83.9%,,,,,,,,
+Thievul,281,move,2,Taunt,74.2%,,,,,,,,
+Thievul,281,move,3,Sucker Punch,71.0%,,,,,,,,
+Thievul,281,move,4,Dark Pulse,48.4%,,,,,,,,
+Thievul,281,move,5,Parting Shot,29.0%,,,,,,,,
+Thievul,281,move,6,Snarl,25.8%,,,,,,,,
+Thievul,281,move,7,Burning Jealousy,25.8%,,,,,,,,
+Thievul,281,move,8,Beat Up,12.9%,,,,,,,,
+Thievul,281,move,9,Nasty Plot,12.9%,,,,,,,,
+Thievul,281,move,10,Mud Shot,6.5%,,,,,,,,
+Thievul,281,held_item,1,Red Card,71.0%,,,,,,,,
+Thievul,281,held_item,2,Focus Sash,25.8%,,,,,,,,
+Thievul,281,teammate,1,Heatran,,,,,,,,,
+Thievul,281,teammate,2,Aegislash,,,,,,,,,
+Thievul,281,teammate,3,Tatsugiri-Droopy,,,,,,,,,
+Thievul,281,teammate,4,Kingambit,,,,,,,,,
+Thievul,281,teammate,5,Garchomp,,,,,,,,,
+Thievul,281,teammate,6,Zangoose,,,,,,,,,
+Thievul,281,teammate,7,Charizard,,,,,,,,,
+Thievul,281,teammate,8,Staraptor,,,,,,,,,
+Thievul,281,teammate,9,Basculegion,,,,,,,,,
+Thievul,281,teammate,10,Meowscarada,,,,,,,,,
+Thievul,281,stat_alignment,1,Serious,38.7%,,,,,,,,
+Thievul,281,stat_alignment,2,Calm,32.3%,Sp. Def,Attack,,,,,,
+Thievul,281,stat_alignment,3,Bold,12.9%,Defense,Attack,,,,,,
+Thievul,281,stat_alignment,4,Rash,9.7%,Sp. Atk,Sp. Def,,,,,,
+Thievul,281,stat_alignment,5,Timid,6.5%,Speed,Attack,,,,,,
+Thievul,281,stat_points,1,,38.7%,,,32,0,0,2,32,0
+Thievul,281,stat_points,2,,22.6%,,,30,0,14,0,22,0
+Thievul,281,stat_points,3,,12.9%,,,32,0,32,0,1,1
+Thievul,281,stat_points,4,,9.7%,,,32,0,0,2,0,32
+Thievul,281,stat_points,5,,6.5%,,,2,0,0,32,0,32
+Thievul,281,stat_points,6,,6.5%,,,32,2,0,32,0,0
+Thievul,281,stat_points,7,,3.2%,,,0,0,0,0,0,0
+Thievul,281,ability,1,Stakeout,83.9%,,,,,,,,
+Thievul,281,ability,2,Unburden,12.9%,,,,,,,,
+Thievul,281,ability,3,Run Away,3.2%,,,,,,,,

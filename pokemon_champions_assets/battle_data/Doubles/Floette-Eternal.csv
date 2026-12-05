@@ -1,22 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Floette-Eternal,20,move,1,Protect,98.9%,,,,,,,,
-Floette-Eternal,20,move,2,Dazzling Gleam,85.8%,,,,,,,,
+Floette-Eternal,20,move,1,Protect,98.8%,,,,,,,,
+Floette-Eternal,20,move,2,Dazzling Gleam,85.3%,,,,,,,,
 Floette-Eternal,20,move,3,Moonblast,78.8%,,,,,,,,
 Floette-Eternal,20,move,4,Calm Mind,62.5%,,,,,,,,
-Floette-Eternal,20,move,5,Light of Ruin,36.9%,,,,,,,,
-Floette-Eternal,20,move,6,Draining Kiss,32.6%,,,,,,,,
+Floette-Eternal,20,move,5,Light of Ruin,36.6%,,,,,,,,
+Floette-Eternal,20,move,6,Draining Kiss,33.3%,,,,,,,,
 Floette-Eternal,20,move,7,Psychic,2.0%,,,,,,,,
 Floette-Eternal,20,move,8,Energy Ball,0.5%,,,,,,,,
-Floette-Eternal,20,move,9,Giga Drain,0.4%,,,,,,,,
+Floette-Eternal,20,move,9,Giga Drain,0.3%,,,,,,,,
 Floette-Eternal,20,move,10,Pollen Puff,0.3%,,,,,,,,
 Floette-Eternal,20,held_item,1,Floettite,99.0%,,,,,,,,
 Floette-Eternal,20,held_item,2,Choice Scarf,0.6%,,,,,,,,
 Floette-Eternal,20,held_item,3,Choice Specs,0.1%,,,,,,,,
-Floette-Eternal,20,held_item,4,Sitrus Berry,0.0%,,,,,,,,
-Floette-Eternal,20,held_item,5,Shuca Berry,0.0%,,,,,,,,
-Floette-Eternal,20,held_item,6,Fairy Feather,0.0%,,,,,,,,
+Floette-Eternal,20,held_item,4,Fairy Feather,0.0%,,,,,,,,
+Floette-Eternal,20,held_item,5,Sitrus Berry,0.0%,,,,,,,,
+Floette-Eternal,20,held_item,6,Shuca Berry,0.0%,,,,,,,,
 Floette-Eternal,20,held_item,7,Grassy Seed,0.0%,,,,,,,,
-Floette-Eternal,20,held_item,8,Choice Band,0.0%,,,,,,,,
+Floette-Eternal,20,held_item,8,Life Orb,0.0%,,,,,,,,
+Floette-Eternal,20,held_item,9,Choice Band,0.0%,,,,,,,,
 Floette-Eternal,20,teammate,1,Rillaboom,,,,,,,,,
 Floette-Eternal,20,teammate,2,Heatran,,,,,,,,,
 Floette-Eternal,20,teammate,3,Basculegion,,,,,,,,,
@@ -27,21 +28,22 @@ Floette-Eternal,20,teammate,7,Regidrago,,,,,,,,,
 Floette-Eternal,20,teammate,8,Kingambit,,,,,,,,,
 Floette-Eternal,20,teammate,9,Regieleki,,,,,,,,,
 Floette-Eternal,20,teammate,10,Garchomp,,,,,,,,,
-Floette-Eternal,20,stat_alignment,1,Modest,81.4%,Sp. Atk,Attack,,,,,,
-Floette-Eternal,20,stat_alignment,2,Timid,16.2%,Speed,Attack,,,,,,
-Floette-Eternal,20,stat_alignment,3,Bold,2.1%,Defense,Attack,,,,,,
+Floette-Eternal,20,stat_alignment,1,Modest,81.5%,Sp. Atk,Attack,,,,,,
+Floette-Eternal,20,stat_alignment,2,Timid,16.0%,Speed,Attack,,,,,,
+Floette-Eternal,20,stat_alignment,3,Bold,2.2%,Defense,Attack,,,,,,
 Floette-Eternal,20,stat_alignment,4,Quiet,0.2%,Sp. Atk,Speed,,,,,,
-Floette-Eternal,20,stat_alignment,5,Calm,0.1%,Sp. Def,Attack,,,,,,
-Floette-Eternal,20,stat_alignment,6,Relaxed,0.0%,Defense,Speed,,,,,,
-Floette-Eternal,20,stat_points,1,,15.5%,,,2,0,0,32,0,32
-Floette-Eternal,20,stat_points,2,,7.6%,,,16,0,13,15,0,22
-Floette-Eternal,20,stat_points,3,,5.3%,,,28,0,14,15,0,9
+Floette-Eternal,20,stat_alignment,5,Naive,0.1%,Speed,Sp. Def,,,,,,
+Floette-Eternal,20,stat_alignment,6,Calm,0.1%,Sp. Def,Attack,,,,,,
+Floette-Eternal,20,stat_alignment,7,Relaxed,0.0%,Defense,Speed,,,,,,
+Floette-Eternal,20,stat_points,1,,15.1%,,,2,0,0,32,0,32
+Floette-Eternal,20,stat_points,2,,7.7%,,,16,0,13,15,0,22
+Floette-Eternal,20,stat_points,3,,5.7%,,,28,0,14,15,0,9
 Floette-Eternal,20,stat_points,4,,3.9%,,,27,0,22,15,0,2
-Floette-Eternal,20,stat_points,5,,2.0%,,,10,0,25,16,0,15
-Floette-Eternal,20,stat_points,6,,1.8%,,,24,0,3,15,0,24
-Floette-Eternal,20,stat_points,7,,1.2%,,,0,0,2,32,0,32
-Floette-Eternal,20,stat_points,8,,1.0%,,,1,0,1,32,0,32
+Floette-Eternal,20,stat_points,5,,1.9%,,,10,0,25,16,0,15
+Floette-Eternal,20,stat_points,6,,1.7%,,,24,0,3,15,0,24
+Floette-Eternal,20,stat_points,7,,1.3%,,,0,0,2,32,0,32
+Floette-Eternal,20,stat_points,8,,1.0%,,,8,0,1,25,0,32
 Floette-Eternal,20,stat_points,9,,1.0%,,,27,0,13,10,0,16
-Floette-Eternal,20,stat_points,10,,1.0%,,,8,0,1,25,0,32
+Floette-Eternal,20,stat_points,10,,0.9%,,,1,0,1,32,0,32
 Floette-Eternal,20,ability,1,Flower Veil,98.5%,,,,,,,,
 Floette-Eternal,20,ability,2,Symbiosis,1.5%,,,,,,,,

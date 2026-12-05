@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gourgeist,255,move,1,Poltergeist,84.7%,,,,,,,,
-Gourgeist,255,move,2,Trick,74.6%,,,,,,,,
-Gourgeist,255,move,3,Power Whip,74.6%,,,,,,,,
-Gourgeist,255,move,4,Shadow Sneak,71.2%,,,,,,,,
-Gourgeist,255,move,5,Will-O-Wisp,28.0%,,,,,,,,
+Gourgeist,255,move,1,Poltergeist,86.1%,,,,,,,,
+Gourgeist,255,move,2,Trick,75.0%,,,,,,,,
+Gourgeist,255,move,3,Power Whip,75.0%,,,,,,,,
+Gourgeist,255,move,4,Shadow Sneak,63.9%,,,,,,,,
+Gourgeist,255,move,5,Will-O-Wisp,35.4%,,,,,,,,
 Gourgeist,255,move,6,Leech Seed,22.9%,,,,,,,,
-Gourgeist,255,move,7,Seed Bomb,13.6%,,,,,,,,
-Gourgeist,255,move,8,Foul Play,12.7%,,,,,,,,
-Gourgeist,255,move,9,Trick Room,10.2%,,,,,,,,
-Gourgeist,255,move,10,Protect,1.7%,,,,,,,,
-Gourgeist,255,held_item,1,Choice Scarf,74.6%,,,,,,,,
-Gourgeist,255,held_item,2,Rocky Helmet,13.6%,,,,,,,,
-Gourgeist,255,held_item,3,Leftovers,9.3%,,,,,,,,
-Gourgeist,255,held_item,4,Sitrus Berry,2.5%,,,,,,,,
+Gourgeist,255,move,7,Trick Room,12.5%,,,,,,,,
+Gourgeist,255,move,8,Seed Bomb,11.1%,,,,,,,,
+Gourgeist,255,move,9,Foul Play,10.4%,,,,,,,,
+Gourgeist,255,move,10,Explosion,1.4%,,,,,,,,
+Gourgeist,255,held_item,1,Choice Scarf,75.0%,,,,,,,,
+Gourgeist,255,held_item,2,Leftovers,11.8%,,,,,,,,
+Gourgeist,255,held_item,3,Rocky Helmet,11.1%,,,,,,,,
+Gourgeist,255,held_item,4,Sitrus Berry,2.1%,,,,,,,,
 Gourgeist,255,teammate,1,Skeledirge,,,,,,,,,
 Gourgeist,255,teammate,2,Dragapult,,,,,,,,,
 Gourgeist,255,teammate,3,Annihilape,,,,,,,,,
 Gourgeist,255,teammate,4,Gengar,,,,,,,,,
 Gourgeist,255,teammate,5,Aegislash,,,,,,,,,
-Gourgeist,255,teammate,6,Manectric,,,,,,,,,
-Gourgeist,255,teammate,7,Sableye,,,,,,,,,
-Gourgeist,255,teammate,8,Basculegion-F,,,,,,,,,
-Gourgeist,255,teammate,9,Politoed,,,,,,,,,
-Gourgeist,255,teammate,10,Cinderace,,,,,,,,,
-Gourgeist,255,stat_alignment,1,Jolly,74.6%,Speed,Sp. Atk,,,,,,
-Gourgeist,255,stat_alignment,2,Impish,22.9%,Defense,Sp. Atk,,,,,,
-Gourgeist,255,stat_alignment,3,Bold,1.7%,Defense,Attack,,,,,,
-Gourgeist,255,stat_alignment,4,Relaxed,0.8%,Defense,Speed,,,,,,
-Gourgeist,255,stat_points,1,,70.3%,,,5,32,0,0,0,29
-Gourgeist,255,stat_points,2,,12.7%,,,32,0,32,0,0,0
-Gourgeist,255,stat_points,3,,9.3%,,,32,0,31,0,3,0
-Gourgeist,255,stat_points,4,,4.2%,,,4,32,0,0,0,30
-Gourgeist,255,stat_points,5,,1.7%,,,21,0,32,13,0,0
-Gourgeist,255,stat_points,6,,0.8%,,,2,32,32,0,0,0
-Gourgeist,255,stat_points,7,,0.8%,,,31,3,32,0,0,0
-Gourgeist,255,ability,1,Insomnia,87.3%,,,,,,,,
-Gourgeist,255,ability,2,Frisk,12.7%,,,,,,,,
+Gourgeist,255,teammate,6,Sharpedo,,,,,,,,,
+Gourgeist,255,teammate,7,Manectric,,,,,,,,,
+Gourgeist,255,teammate,8,Sableye,,,,,,,,,
+Gourgeist,255,teammate,9,Basculegion-F,,,,,,,,,
+Gourgeist,255,teammate,10,Slowbro,,,,,,,,,
+Gourgeist,255,stat_alignment,1,Jolly,75.0%,Speed,Sp. Atk,,,,,,
+Gourgeist,255,stat_alignment,2,Impish,21.5%,Defense,Sp. Atk,,,,,,
+Gourgeist,255,stat_alignment,3,Calm,1.4%,Sp. Def,Attack,,,,,,
+Gourgeist,255,stat_alignment,4,Bold,1.4%,Defense,Attack,,,,,,
+Gourgeist,255,stat_alignment,5,Relaxed,0.7%,Defense,Speed,,,,,,
+Gourgeist,255,stat_points,1,,63.2%,,,5,32,0,0,0,29
+Gourgeist,255,stat_points,2,,11.8%,,,4,32,0,0,0,30
+Gourgeist,255,stat_points,3,,10.4%,,,32,0,31,0,3,0
+Gourgeist,255,stat_points,4,,10.4%,,,32,0,32,0,0,0
+Gourgeist,255,stat_points,5,,1.4%,,,2,0,32,0,32,0
+Gourgeist,255,stat_points,6,,1.4%,,,21,0,32,13,0,0
+Gourgeist,255,stat_points,7,,0.7%,,,2,32,32,0,0,0
+Gourgeist,255,stat_points,8,,0.7%,,,31,3,32,0,0,0
+Gourgeist,255,ability,1,Insomnia,81.3%,,,,,,,,
+Gourgeist,255,ability,2,Frisk,18.8%,,,,,,,,

@@ -1,39 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beartic,238,move,1,Close Combat,65.4%,,,,,,,,
-Beartic,238,move,2,Icicle Crash,59.3%,,,,,,,,
-Beartic,238,move,3,Rock Slide,51.9%,,,,,,,,
-Beartic,238,move,4,Protect,46.9%,,,,,,,,
-Beartic,238,move,5,Icicle Spear,24.7%,,,,,,,,
-Beartic,238,move,6,Liquidation,21.0%,,,,,,,,
-Beartic,238,move,7,Reversal,19.8%,,,,,,,,
-Beartic,238,move,8,Play Rough,17.3%,,,,,,,,
-Beartic,238,move,9,Swords Dance,16.0%,,,,,,,,
-Beartic,238,move,10,Roar,16.0%,,,,,,,,
-Beartic,238,held_item,1,Life Orb,35.8%,,,,,,,,
-Beartic,238,held_item,2,Focus Sash,28.4%,,,,,,,,
-Beartic,238,held_item,3,Choice Band,12.3%,,,,,,,,
-Beartic,238,held_item,4,White Herb,9.9%,,,,,,,,
-Beartic,238,held_item,5,Expert Belt,9.9%,,,,,,,,
-Beartic,238,held_item,6,Shell Bell,3.7%,,,,,,,,
-Beartic,238,teammate,1,Ninetales-Alola,,,,,,,,,
-Beartic,238,teammate,2,Swampert,,,,,,,,,
-Beartic,238,teammate,3,Basculegion-F,,,,,,,,,
-Beartic,238,teammate,4,Overqwil,,,,,,,,,
-Beartic,238,teammate,5,Regieleki,,,,,,,,,
-Beartic,238,teammate,6,Qwilfish,,,,,,,,,
-Beartic,238,teammate,7,Milotic,,,,,,,,,
-Beartic,238,teammate,8,Froslass,,,,,,,,,
-Beartic,238,teammate,9,Heatran,,,,,,,,,
-Beartic,238,teammate,10,Pelipper,,,,,,,,,
-Beartic,238,stat_alignment,1,Jolly,65.4%,Speed,Sp. Atk,,,,,,
-Beartic,238,stat_alignment,2,Adamant,18.5%,Attack,Sp. Atk,,,,,,
-Beartic,238,stat_alignment,3,Brave,16.0%,Attack,Speed,,,,,,
-Beartic,238,stat_points,1,,37.0%,,,0,32,1,0,1,32
-Beartic,238,stat_points,2,,28.4%,,,1,32,1,0,0,32
-Beartic,238,stat_points,3,,16.0%,,,0,32,32,0,2,0
-Beartic,238,stat_points,4,,12.3%,,,0,32,0,0,0,32
-Beartic,238,stat_points,5,,3.7%,,,2,32,0,0,0,32
-Beartic,238,stat_points,6,,2.5%,,,2,32,2,0,0,30
-Beartic,238,ability,1,Slush Rush,50.6%,,,,,,,,
-Beartic,238,ability,2,Swift Swim,33.3%,,,,,,,,
-Beartic,238,ability,3,Snow Cloak,16.0%,,,,,,,,
+Beartic,235,move,1,Close Combat,61.9%,,,,,,,,
+Beartic,235,move,2,Protect,58.1%,,,,,,,,
+Beartic,235,move,3,Icicle Crash,58.1%,,,,,,,,
+Beartic,235,move,4,Rock Slide,51.4%,,,,,,,,
+Beartic,235,move,5,Heavy Slam,20.0%,,,,,,,,
+Beartic,235,move,6,Ice Punch,20.0%,,,,,,,,
+Beartic,235,move,7,Icicle Spear,19.0%,,,,,,,,
+Beartic,235,move,8,Reversal,16.2%,,,,,,,,
+Beartic,235,move,9,Liquidation,16.2%,,,,,,,,
+Beartic,235,move,10,Swords Dance,13.3%,,,,,,,,
+Beartic,235,held_item,1,Life Orb,39.0%,,,,,,,,
+Beartic,235,held_item,2,Focus Sash,33.3%,,,,,,,,
+Beartic,235,held_item,3,Choice Band,9.5%,,,,,,,,
+Beartic,235,held_item,4,White Herb,7.6%,,,,,,,,
+Beartic,235,held_item,5,Expert Belt,7.6%,,,,,,,,
+Beartic,235,held_item,6,Shell Bell,2.9%,,,,,,,,
+Beartic,235,teammate,1,Ninetales-Alola,,,,,,,,,
+Beartic,235,teammate,2,Swampert,,,,,,,,,
+Beartic,235,teammate,3,Regieleki,,,,,,,,,
+Beartic,235,teammate,4,Sneasler,,,,,,,,,
+Beartic,235,teammate,5,Raichu,,,,,,,,,
+Beartic,235,teammate,6,Basculegion-F,,,,,,,,,
+Beartic,235,teammate,7,Overqwil,,,,,,,,,
+Beartic,235,teammate,8,Pelipper,,,,,,,,,
+Beartic,235,teammate,9,Blaziken,,,,,,,,,
+Beartic,235,teammate,10,Qwilfish,,,,,,,,,
+Beartic,235,stat_alignment,1,Jolly,50.5%,Speed,Sp. Atk,,,,,,
+Beartic,235,stat_alignment,2,Adamant,36.2%,Attack,Sp. Atk,,,,,,
+Beartic,235,stat_alignment,3,Brave,13.3%,Attack,Speed,,,,,,
+Beartic,235,stat_points,1,,28.6%,,,0,32,1,0,1,32
+Beartic,235,stat_points,2,,21.9%,,,1,32,1,0,0,32
+Beartic,235,stat_points,3,,20.0%,,,0,32,0,0,0,32
+Beartic,235,stat_points,4,,13.3%,,,0,32,32,0,2,0
+Beartic,235,stat_points,5,,10.5%,,,5,30,0,0,0,31
+Beartic,235,stat_points,6,,2.9%,,,2,32,0,0,0,32
+Beartic,235,stat_points,7,,1.9%,,,2,32,2,0,0,30
+Beartic,235,stat_points,8,,1.0%,,,0,32,2,0,0,32
+Beartic,235,ability,1,Slush Rush,50.5%,,,,,,,,
+Beartic,235,ability,2,Swift Swim,36.2%,,,,,,,,
+Beartic,235,ability,3,Snow Cloak,13.3%,,,,,,,,

@@ -1,37 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beedrill,203,move,1,Poison Jab,100.0%,,,,,,,,
-Beedrill,203,move,2,Protect,95.7%,,,,,,,,
-Beedrill,203,move,3,U-turn,91.8%,,,,,,,,
-Beedrill,203,move,4,Drill Run,68.3%,,,,,,,,
-Beedrill,203,move,5,String Shot,17.3%,,,,,,,,
-Beedrill,203,move,6,Fell Stinger,10.6%,,,,,,,,
-Beedrill,203,move,7,Lunge,6.7%,,,,,,,,
-Beedrill,203,move,8,Knock Off,2.9%,,,,,,,,
-Beedrill,203,move,9,Pollen Puff,2.4%,,,,,,,,
-Beedrill,203,move,10,X-Scissor,1.9%,,,,,,,,
-Beedrill,203,held_item,1,Beedrillite,99.0%,,,,,,,,
-Beedrill,203,teammate,1,Indeedee-F,,,,,,,,,
-Beedrill,203,teammate,2,Primarina,,,,,,,,,
-Beedrill,203,teammate,3,Rillaboom,,,,,,,,,
-Beedrill,203,teammate,4,Incineroar,,,,,,,,,
-Beedrill,203,teammate,5,Armarouge,,,,,,,,,
-Beedrill,203,teammate,6,Raichu,,,,,,,,,
-Beedrill,203,teammate,7,Whimsicott,,,,,,,,,
-Beedrill,203,teammate,8,Regieleki,,,,,,,,,
-Beedrill,203,teammate,9,Regidrago,,,,,,,,,
-Beedrill,203,teammate,10,Tatsugiri,,,,,,,,,
-Beedrill,203,stat_alignment,1,Jolly,73.1%,Speed,Sp. Atk,,,,,,
-Beedrill,203,stat_alignment,2,Adamant,26.0%,Attack,Sp. Atk,,,,,,
-Beedrill,203,stat_alignment,3,Timid,1.0%,Speed,Attack,,,,,,
-Beedrill,203,stat_points,1,,48.1%,,,2,32,0,0,0,32
-Beedrill,203,stat_points,2,,11.1%,,,0,32,12,0,0,22
-Beedrill,203,stat_points,3,,8.2%,,,0,29,12,0,0,25
-Beedrill,203,stat_points,4,,8.2%,,,1,12,24,0,9,20
-Beedrill,203,stat_points,5,,4.3%,,,0,32,0,0,2,32
-Beedrill,203,stat_points,6,,3.8%,,,0,32,0,0,16,18
-Beedrill,203,stat_points,7,,2.9%,,,0,32,2,0,0,32
-Beedrill,203,stat_points,8,,2.4%,,,0,30,12,0,0,24
-Beedrill,203,stat_points,9,,2.4%,,,0,32,9,0,0,25
-Beedrill,203,stat_points,10,,2.4%,,,11,32,0,0,0,23
-Beedrill,203,ability,1,Sniper,55.8%,,,,,,,,
-Beedrill,203,ability,2,Swarm,44.2%,,,,,,,,
+Beedrill,200,move,1,Poison Jab,100.0%,,,,,,,,
+Beedrill,200,move,2,Protect,95.5%,,,,,,,,
+Beedrill,200,move,3,U-turn,93.1%,,,,,,,,
+Beedrill,200,move,4,Drill Run,67.5%,,,,,,,,
+Beedrill,200,move,5,String Shot,19.9%,,,,,,,,
+Beedrill,200,move,6,Fell Stinger,8.9%,,,,,,,,
+Beedrill,200,move,7,Lunge,5.7%,,,,,,,,
+Beedrill,200,move,8,Knock Off,2.4%,,,,,,,,
+Beedrill,200,move,9,Pollen Puff,2.0%,,,,,,,,
+Beedrill,200,move,10,X-Scissor,1.6%,,,,,,,,
+Beedrill,200,held_item,1,Beedrillite,99.2%,,,,,,,,
+Beedrill,200,teammate,1,Indeedee-F,,,,,,,,,
+Beedrill,200,teammate,2,Primarina,,,,,,,,,
+Beedrill,200,teammate,3,Incineroar,,,,,,,,,
+Beedrill,200,teammate,4,Armarouge,,,,,,,,,
+Beedrill,200,teammate,5,Rillaboom,,,,,,,,,
+Beedrill,200,teammate,6,Tatsugiri,,,,,,,,,
+Beedrill,200,teammate,7,Dondozo,,,,,,,,,
+Beedrill,200,teammate,8,Raichu,,,,,,,,,
+Beedrill,200,teammate,9,Whimsicott,,,,,,,,,
+Beedrill,200,teammate,10,Tyranitar,,,,,,,,,
+Beedrill,200,stat_alignment,1,Jolly,67.1%,Speed,Sp. Atk,,,,,,
+Beedrill,200,stat_alignment,2,Adamant,31.7%,Attack,Sp. Atk,,,,,,
+Beedrill,200,stat_alignment,3,Timid,0.8%,Speed,Attack,,,,,,
+Beedrill,200,stat_alignment,4,Hasty,0.4%,Speed,Defense,,,,,,
+Beedrill,200,stat_points,1,,55.3%,,,2,32,0,0,0,32
+Beedrill,200,stat_points,2,,9.3%,,,0,32,12,0,0,22
+Beedrill,200,stat_points,3,,6.9%,,,0,29,12,0,0,25
+Beedrill,200,stat_points,4,,6.9%,,,1,12,24,0,9,20
+Beedrill,200,stat_points,5,,4.1%,,,0,32,0,0,2,32
+Beedrill,200,stat_points,6,,3.3%,,,0,32,0,0,16,18
+Beedrill,200,stat_points,7,,2.4%,,,0,32,2,0,0,32
+Beedrill,200,stat_points,8,,2.0%,,,0,30,12,0,0,24
+Beedrill,200,stat_points,9,,2.0%,,,0,32,9,0,0,25
+Beedrill,200,stat_points,10,,2.0%,,,11,32,0,0,0,23
+Beedrill,200,ability,1,Sniper,61.8%,,,,,,,,
+Beedrill,200,ability,2,Swarm,38.2%,,,,,,,,

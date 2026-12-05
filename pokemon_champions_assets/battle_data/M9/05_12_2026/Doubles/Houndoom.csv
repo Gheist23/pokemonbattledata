@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Houndoom,190,move,1,Protect,99.6%,,,,,,,,
-Houndoom,190,move,2,Heat Wave,84.9%,,,,,,,,
-Houndoom,190,move,3,Dark Pulse,82.4%,,,,,,,,
-Houndoom,190,move,4,Scorching Sands,40.0%,,,,,,,,
-Houndoom,190,move,5,Overheat,38.0%,,,,,,,,
-Houndoom,190,move,6,Snarl,26.9%,,,,,,,,
-Houndoom,190,move,7,Beat Up,7.8%,,,,,,,,
-Houndoom,190,move,8,Flamethrower,6.5%,,,,,,,,
-Houndoom,190,move,9,Toxic,6.1%,,,,,,,,
-Houndoom,190,move,10,Solar Beam,5.3%,,,,,,,,
-Houndoom,190,held_item,1,Houndoominite,96.3%,,,,,,,,
-Houndoom,190,held_item,2,Focus Sash,3.7%,,,,,,,,
-Houndoom,190,teammate,1,Whimsicott,,,,,,,,,
-Houndoom,190,teammate,2,Torkoal,,,,,,,,,
-Houndoom,190,teammate,3,Indeedee-F,,,,,,,,,
-Houndoom,190,teammate,4,Venusaur,,,,,,,,,
-Houndoom,190,teammate,5,Annihilape,,,,,,,,,
-Houndoom,190,teammate,6,Alakazam,,,,,,,,,
-Houndoom,190,teammate,7,Primarina,,,,,,,,,
-Houndoom,190,teammate,8,Tsareena,,,,,,,,,
-Houndoom,190,teammate,9,Salamence,,,,,,,,,
-Houndoom,190,teammate,10,Latios,,,,,,,,,
-Houndoom,190,stat_alignment,1,Timid,88.2%,Speed,Attack,,,,,,
-Houndoom,190,stat_alignment,2,Calm,6.5%,Sp. Def,Attack,,,,,,
-Houndoom,190,stat_alignment,3,Modest,5.3%,Sp. Atk,Attack,,,,,,
-Houndoom,190,stat_points,1,,46.5%,,,1,0,1,32,0,32
-Houndoom,190,stat_points,2,,13.5%,,,19,0,0,25,0,22
-Houndoom,190,stat_points,3,,11.8%,,,2,0,0,32,0,32
-Houndoom,190,stat_points,4,,6.1%,,,2,0,0,30,0,32
-Houndoom,190,stat_points,5,,5.3%,,,2,0,2,32,2,28
-Houndoom,190,stat_points,6,,4.5%,,,0,0,22,30,10,4
-Houndoom,190,stat_points,7,,3.7%,,,1,0,0,32,1,32
-Houndoom,190,stat_points,8,,2.9%,,,1,0,5,32,0,28
-Houndoom,190,stat_points,9,,2.9%,,,6,0,0,28,0,32
-Houndoom,190,stat_points,10,,1.2%,,,0,0,0,32,2,32
-Houndoom,190,ability,1,Flash Fire,98.8%,,,,,,,,
-Houndoom,190,ability,2,Unnerve,1.2%,,,,,,,,
+Houndoom,192,move,1,Protect,97.5%,,,,,,,,
+Houndoom,192,move,2,Heat Wave,84.0%,,,,,,,,
+Houndoom,192,move,3,Dark Pulse,78.5%,,,,,,,,
+Houndoom,192,move,4,Scorching Sands,42.9%,,,,,,,,
+Houndoom,192,move,5,Overheat,36.7%,,,,,,,,
+Houndoom,192,move,6,Snarl,29.8%,,,,,,,,
+Houndoom,192,move,7,Beat Up,9.1%,,,,,,,,
+Houndoom,192,move,8,Flamethrower,5.8%,,,,,,,,
+Houndoom,192,move,9,Toxic,5.5%,,,,,,,,
+Houndoom,192,move,10,Solar Beam,5.1%,,,,,,,,
+Houndoom,192,held_item,1,Houndoominite,96.4%,,,,,,,,
+Houndoom,192,held_item,2,Focus Sash,3.3%,,,,,,,,
+Houndoom,192,held_item,3,Sitrus Berry,0.4%,,,,,,,,
+Houndoom,192,teammate,1,Whimsicott,,,,,,,,,
+Houndoom,192,teammate,2,Torkoal,,,,,,,,,
+Houndoom,192,teammate,3,Indeedee-F,,,,,,,,,
+Houndoom,192,teammate,4,Annihilape,,,,,,,,,
+Houndoom,192,teammate,5,Venusaur,,,,,,,,,
+Houndoom,192,teammate,6,Primarina,,,,,,,,,
+Houndoom,192,teammate,7,Alakazam,,,,,,,,,
+Houndoom,192,teammate,8,Tsareena,,,,,,,,,
+Houndoom,192,teammate,9,Latios,,,,,,,,,
+Houndoom,192,teammate,10,Rillaboom,,,,,,,,,
+Houndoom,192,stat_alignment,1,Timid,86.9%,Speed,Attack,,,,,,
+Houndoom,192,stat_alignment,2,Modest,6.9%,Sp. Atk,Attack,,,,,,
+Houndoom,192,stat_alignment,3,Calm,5.8%,Sp. Def,Attack,,,,,,
+Houndoom,192,stat_alignment,4,Sassy,0.4%,Sp. Def,Speed,,,,,,
+Houndoom,192,stat_points,1,,43.6%,,,1,0,1,32,0,32
+Houndoom,192,stat_points,2,,12.0%,,,19,0,0,25,0,22
+Houndoom,192,stat_points,3,,10.9%,,,2,0,0,32,0,32
+Houndoom,192,stat_points,4,,5.5%,,,2,0,0,30,0,32
+Houndoom,192,stat_points,5,,4.7%,,,2,0,2,32,2,28
+Houndoom,192,stat_points,6,,4.4%,,,1,0,0,30,7,28
+Houndoom,192,stat_points,7,,4.0%,,,0,0,22,30,10,4
+Houndoom,192,stat_points,8,,3.3%,,,1,0,0,32,1,32
+Houndoom,192,stat_points,9,,2.5%,,,1,0,5,32,0,28
+Houndoom,192,stat_points,10,,2.5%,,,6,0,0,28,0,32
+Houndoom,192,ability,1,Flash Fire,98.9%,,,,,,,,
+Houndoom,192,ability,2,Unnerve,1.1%,,,,,,,,

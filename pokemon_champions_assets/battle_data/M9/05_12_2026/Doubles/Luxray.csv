@@ -1,45 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Luxray,236,move,1,Psychic Fangs,81.9%,,,,,,,,
-Luxray,236,move,2,Volt Switch,77.1%,,,,,,,,
-Luxray,236,move,3,Helping Hand,72.3%,,,,,,,,
-Luxray,236,move,4,Light Screen,44.6%,,,,,,,,
-Luxray,236,move,5,Superpower,37.3%,,,,,,,,
-Luxray,236,move,6,Protect,15.7%,,,,,,,,
-Luxray,236,move,7,Facade,14.5%,,,,,,,,
-Luxray,236,move,8,Wild Charge,12.0%,,,,,,,,
-Luxray,236,move,9,Supercell Slam,10.8%,,,,,,,,
-Luxray,236,move,10,Snarl,8.4%,,,,,,,,
-Luxray,236,held_item,1,Sitrus Berry,60.2%,,,,,,,,
-Luxray,236,held_item,2,Flame Orb,19.3%,,,,,,,,
-Luxray,236,held_item,3,Red Card,10.8%,,,,,,,,
-Luxray,236,held_item,4,Mirror Herb,6.0%,,,,,,,,
-Luxray,236,held_item,5,Quick Claw,2.4%,,,,,,,,
-Luxray,236,held_item,6,Adrenaline Orb,1.2%,,,,,,,,
-Luxray,236,teammate,1,Tyranitar,,,,,,,,,
-Luxray,236,teammate,2,Infernape,,,,,,,,,
-Luxray,236,teammate,3,Lucario,,,,,,,,,
-Luxray,236,teammate,4,Sinistcha,,,,,,,,,
-Luxray,236,teammate,5,Rillaboom,,,,,,,,,
-Luxray,236,teammate,6,Zoroark-Hisui,,,,,,,,,
-Luxray,236,teammate,7,Altaria,,,,,,,,,
-Luxray,236,teammate,8,Gallade,,,,,,,,,
-Luxray,236,teammate,9,Talonflame,,,,,,,,,
-Luxray,236,teammate,10,Zangoose,,,,,,,,,
-Luxray,236,stat_alignment,1,Calm,44.6%,Sp. Def,Attack,,,,,,
-Luxray,236,stat_alignment,2,Relaxed,26.5%,Defense,Speed,,,,,,
-Luxray,236,stat_alignment,3,Adamant,20.5%,Attack,Sp. Atk,,,,,,
-Luxray,236,stat_alignment,4,Modest,6.0%,Sp. Atk,Attack,,,,,,
-Luxray,236,stat_alignment,5,Jolly,1.2%,Speed,Sp. Atk,,,,,,
-Luxray,236,stat_alignment,6,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
-Luxray,236,stat_points,1,,44.6%,,,32,0,2,0,32,0
-Luxray,236,stat_points,2,,26.5%,,,32,0,32,0,2,0
-Luxray,236,stat_points,3,,10.8%,,,32,26,1,0,1,6
-Luxray,236,stat_points,4,,6.0%,,,32,0,1,17,1,15
-Luxray,236,stat_points,5,,3.6%,,,0,32,1,0,1,32
-Luxray,236,stat_points,6,,3.6%,,,16,32,0,0,16,2
-Luxray,236,stat_points,7,,2.4%,,,25,32,6,0,1,0
-Luxray,236,stat_points,8,,1.2%,,,2,32,0,0,0,32
-Luxray,236,stat_points,9,,1.2%,,,27,12,7,0,20,0
-Luxray,236,ability,1,Intimidate,78.3%,,,,,,,,
-Luxray,236,ability,2,Guts,19.3%,,,,,,,,
-Luxray,236,ability,3,Rivalry,2.4%,,,,,,,,
+Luxray,238,move,1,Psychic Fangs,72.6%,,,,,,,,
+Luxray,238,move,2,Volt Switch,67.4%,,,,,,,,
+Luxray,238,move,3,Helping Hand,63.2%,,,,,,,,
+Luxray,238,move,4,Light Screen,38.9%,,,,,,,,
+Luxray,238,move,5,Superpower,33.7%,,,,,,,,
+Luxray,238,move,6,Protect,26.3%,,,,,,,,
+Luxray,238,move,7,Facade,22.1%,,,,,,,,
+Luxray,238,move,8,Wild Charge,20.0%,,,,,,,,
+Luxray,238,move,9,Supercell Slam,10.5%,,,,,,,,
+Luxray,238,move,10,Snarl,7.4%,,,,,,,,
+Luxray,238,held_item,1,Sitrus Berry,52.6%,,,,,,,,
+Luxray,238,held_item,2,Flame Orb,29.5%,,,,,,,,
+Luxray,238,held_item,3,Red Card,9.5%,,,,,,,,
+Luxray,238,held_item,4,Mirror Herb,5.3%,,,,,,,,
+Luxray,238,held_item,5,Quick Claw,2.1%,,,,,,,,
+Luxray,238,held_item,6,Adrenaline Orb,1.1%,,,,,,,,
+Luxray,238,teammate,1,Sinistcha,,,,,,,,,
+Luxray,238,teammate,2,Tyranitar,,,,,,,,,
+Luxray,238,teammate,3,Infernape,,,,,,,,,
+Luxray,238,teammate,4,Lucario,,,,,,,,,
+Luxray,238,teammate,5,Rillaboom,,,,,,,,,
+Luxray,238,teammate,6,Zoroark-Hisui,,,,,,,,,
+Luxray,238,teammate,7,Altaria,,,,,,,,,
+Luxray,238,teammate,8,Gallade,,,,,,,,,
+Luxray,238,teammate,9,Talonflame,,,,,,,,,
+Luxray,238,teammate,10,Zangoose,,,,,,,,,
+Luxray,238,stat_alignment,1,Calm,38.9%,Sp. Def,Attack,,,,,,
+Luxray,238,stat_alignment,2,Adamant,28.4%,Attack,Sp. Atk,,,,,,
+Luxray,238,stat_alignment,3,Relaxed,23.2%,Defense,Speed,,,,,,
+Luxray,238,stat_alignment,4,Modest,5.3%,Sp. Atk,Attack,,,,,,
+Luxray,238,stat_alignment,5,Jolly,2.1%,Speed,Sp. Atk,,,,,,
+Luxray,238,stat_alignment,6,Brave,1.1%,Attack,Speed,,,,,,
+Luxray,238,stat_alignment,7,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
+Luxray,238,stat_points,1,,38.9%,,,32,0,2,0,32,0
+Luxray,238,stat_points,2,,23.2%,,,32,0,32,0,2,0
+Luxray,238,stat_points,3,,9.5%,,,32,26,1,0,1,6
+Luxray,238,stat_points,4,,7.4%,,,32,32,1,0,1,0
+Luxray,238,stat_points,5,,5.3%,,,32,0,1,17,1,15
+Luxray,238,stat_points,6,,3.2%,,,0,32,1,0,1,32
+Luxray,238,stat_points,7,,3.2%,,,2,32,0,0,0,32
+Luxray,238,stat_points,8,,3.2%,,,16,32,0,0,16,2
+Luxray,238,stat_points,9,,2.1%,,,0,24,21,0,21,0
+Luxray,238,stat_points,10,,2.1%,,,25,32,6,0,1,0
+Luxray,238,ability,1,Intimidate,68.4%,,,,,,,,
+Luxray,238,ability,2,Guts,29.5%,,,,,,,,
+Luxray,238,ability,3,Rivalry,2.1%,,,,,,,,

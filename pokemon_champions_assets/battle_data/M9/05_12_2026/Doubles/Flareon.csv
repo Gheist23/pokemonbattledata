@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Flareon,245,move,1,Flare Blitz,92.5%,,,,,,,,
-Flareon,245,move,2,Facade,56.7%,,,,,,,,
-Flareon,245,move,3,Superpower,49.3%,,,,,,,,
-Flareon,245,move,4,Play Rough,43.3%,,,,,,,,
-Flareon,245,move,5,Quick Attack,40.3%,,,,,,,,
-Flareon,245,move,6,Endeavor,32.8%,,,,,,,,
-Flareon,245,move,7,Trailblaze,32.8%,,,,,,,,
-Flareon,245,move,8,Detect,29.9%,,,,,,,,
-Flareon,245,move,9,Protect,13.4%,,,,,,,,
-Flareon,245,move,10,Temper Flare,7.5%,,,,,,,,
-Flareon,245,held_item,1,Toxic Orb,40.3%,,,,,,,,
-Flareon,245,held_item,2,Assault Vest,23.9%,,,,,,,,
-Flareon,245,held_item,3,Air Balloon,20.9%,,,,,,,,
-Flareon,245,held_item,4,Life Orb,11.9%,,,,,,,,
-Flareon,245,held_item,5,Shuca Berry,3.0%,,,,,,,,
-Flareon,245,teammate,1,Regidrago,,,,,,,,,
-Flareon,245,teammate,2,Latios,,,,,,,,,
-Flareon,245,teammate,3,Whimsicott,,,,,,,,,
-Flareon,245,teammate,4,Terrakion,,,,,,,,,
-Flareon,245,teammate,5,Indeedee-F,,,,,,,,,
-Flareon,245,teammate,6,Slowking,,,,,,,,,
-Flareon,245,teammate,7,Mawile,,,,,,,,,
-Flareon,245,teammate,8,Chandelure,,,,,,,,,
-Flareon,245,teammate,9,Decidueye-Hisui,,,,,,,,,
-Flareon,245,teammate,10,Latias,,,,,,,,,
-Flareon,245,stat_alignment,1,Adamant,50.7%,Attack,Sp. Atk,,,,,,
-Flareon,245,stat_alignment,2,Brave,49.3%,Attack,Speed,,,,,,
-Flareon,245,stat_points,1,,32.8%,,,32,32,0,0,0,2
-Flareon,245,stat_points,2,,23.9%,,,32,32,1,0,1,0
-Flareon,245,stat_points,3,,17.9%,,,32,32,2,0,0,0
-Flareon,245,stat_points,4,,9.0%,,,18,32,0,0,0,16
-Flareon,245,stat_points,5,,4.5%,,,32,32,0,0,2,0
-Flareon,245,stat_points,6,,3.0%,,,0,32,0,0,2,32
-Flareon,245,stat_points,7,,3.0%,,,2,32,0,0,32,0
-Flareon,245,stat_points,8,,3.0%,,,26,30,10,0,0,0
-Flareon,245,stat_points,9,,1.5%,,,16,32,18,0,0,0
-Flareon,245,stat_points,10,,1.5%,,,22,10,32,0,2,0
-Flareon,245,ability,1,Flash Fire,59.7%,,,,,,,,
-Flareon,245,ability,2,Guts,40.3%,,,,,,,,
+Flareon,249,move,1,Flare Blitz,92.8%,,,,,,,,
+Flareon,249,move,2,Facade,55.1%,,,,,,,,
+Flareon,249,move,3,Superpower,47.8%,,,,,,,,
+Flareon,249,move,4,Play Rough,43.5%,,,,,,,,
+Flareon,249,move,5,Quick Attack,42.0%,,,,,,,,
+Flareon,249,move,6,Endeavor,33.3%,,,,,,,,
+Flareon,249,move,7,Trailblaze,33.3%,,,,,,,,
+Flareon,249,move,8,Detect,29.0%,,,,,,,,
+Flareon,249,move,9,Protect,13.0%,,,,,,,,
+Flareon,249,move,10,Temper Flare,7.2%,,,,,,,,
+Flareon,249,held_item,1,Toxic Orb,39.1%,,,,,,,,
+Flareon,249,held_item,2,Assault Vest,23.2%,,,,,,,,
+Flareon,249,held_item,3,Air Balloon,21.7%,,,,,,,,
+Flareon,249,held_item,4,Life Orb,11.6%,,,,,,,,
+Flareon,249,held_item,5,Shuca Berry,2.9%,,,,,,,,
+Flareon,249,held_item,6,Weakness Policy,1.4%,,,,,,,,
+Flareon,249,teammate,1,Regidrago,,,,,,,,,
+Flareon,249,teammate,2,Latios,,,,,,,,,
+Flareon,249,teammate,3,Whimsicott,,,,,,,,,
+Flareon,249,teammate,4,Terrakion,,,,,,,,,
+Flareon,249,teammate,5,Indeedee-F,,,,,,,,,
+Flareon,249,teammate,6,Slowking,,,,,,,,,
+Flareon,249,teammate,7,Mawile,,,,,,,,,
+Flareon,249,teammate,8,Chandelure,,,,,,,,,
+Flareon,249,teammate,9,Decidueye-Hisui,,,,,,,,,
+Flareon,249,teammate,10,Latias,,,,,,,,,
+Flareon,249,stat_alignment,1,Adamant,50.7%,Attack,Sp. Atk,,,,,,
+Flareon,249,stat_alignment,2,Brave,47.8%,Attack,Speed,,,,,,
+Flareon,249,stat_alignment,3,Sassy,1.4%,Sp. Def,Speed,,,,,,
+Flareon,249,stat_points,1,,33.3%,,,32,32,0,0,0,2
+Flareon,249,stat_points,2,,23.2%,,,32,32,1,0,1,0
+Flareon,249,stat_points,3,,17.4%,,,32,32,2,0,0,0
+Flareon,249,stat_points,4,,8.7%,,,18,32,0,0,0,16
+Flareon,249,stat_points,5,,4.3%,,,32,32,0,0,2,0
+Flareon,249,stat_points,6,,2.9%,,,0,32,0,0,2,32
+Flareon,249,stat_points,7,,2.9%,,,2,32,0,0,32,0
+Flareon,249,stat_points,8,,2.9%,,,26,30,10,0,0,0
+Flareon,249,stat_points,9,,1.4%,,,16,32,18,0,0,0
+Flareon,249,stat_points,10,,1.4%,,,22,10,32,0,2,0
+Flareon,249,ability,1,Flash Fire,60.9%,,,,,,,,
+Flareon,249,ability,2,Guts,39.1%,,,,,,,,

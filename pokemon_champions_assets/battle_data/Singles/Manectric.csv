@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Manectric,233,move,1,Volt Switch,92.2%,,,,,,,,
-Manectric,233,move,2,Thunderbolt,88.1%,,,,,,,,
-Manectric,233,move,3,Overheat,78.1%,,,,,,,,
-Manectric,233,move,4,Snarl,32.9%,,,,,,,,
-Manectric,233,move,5,Thunder Wave,24.2%,,,,,,,,
-Manectric,233,move,6,Flamethrower,16.9%,,,,,,,,
-Manectric,233,move,7,Protect,16.0%,,,,,,,,
-Manectric,233,move,8,Thunder,8.7%,,,,,,,,
-Manectric,233,move,9,Eerie Impulse,7.3%,,,,,,,,
-Manectric,233,move,10,Substitute,6.8%,,,,,,,,
-Manectric,233,held_item,1,Manectite,83.1%,,,,,,,,
-Manectric,233,held_item,2,White Herb,8.7%,,,,,,,,
-Manectric,233,held_item,3,Choice Scarf,6.4%,,,,,,,,
-Manectric,233,held_item,4,Choice Specs,1.4%,,,,,,,,
-Manectric,233,held_item,5,Focus Sash,0.5%,,,,,,,,
-Manectric,233,teammate,1,Cinderace,,,,,,,,,
-Manectric,233,teammate,2,Gyarados,,,,,,,,,
-Manectric,233,teammate,3,Mimikyu,,,,,,,,,
-Manectric,233,teammate,4,Corviknight,,,,,,,,,
-Manectric,233,teammate,5,Primarina,,,,,,,,,
-Manectric,233,teammate,6,Garchomp,,,,,,,,,
-Manectric,233,teammate,7,Registeel,,,,,,,,,
-Manectric,233,teammate,8,Greninja-Bond,,,,,,,,,
-Manectric,233,teammate,9,Baxcalibur,,,,,,,,,
-Manectric,233,teammate,10,Lucario,,,,,,,,,
-Manectric,233,stat_alignment,1,Timid,81.7%,Speed,Attack,,,,,,
-Manectric,233,stat_alignment,2,Modest,14.6%,Sp. Atk,Attack,,,,,,
-Manectric,233,stat_alignment,3,Naive,2.7%,Speed,Sp. Def,,,,,,
-Manectric,233,stat_alignment,4,Rash,0.9%,Sp. Atk,Sp. Def,,,,,,
-Manectric,233,stat_points,1,,80.8%,,,2,0,0,32,0,32
-Manectric,233,stat_points,2,,5.0%,,,6,0,0,32,0,28
-Manectric,233,stat_points,3,,4.1%,,,0,0,0,32,2,32
-Manectric,233,stat_points,4,,3.2%,,,9,0,0,32,0,25
-Manectric,233,stat_points,5,,2.3%,,,2,0,9,0,23,32
-Manectric,233,stat_points,6,,1.4%,,,0,0,1,32,1,32
-Manectric,233,stat_points,7,,0.9%,,,0,0,2,32,0,32
-Manectric,233,stat_points,8,,0.9%,,,4,0,0,14,23,25
-Manectric,233,stat_points,9,,0.9%,,,29,0,32,5,0,0
-Manectric,233,stat_points,10,,0.5%,,,6,0,0,22,10,28
-Manectric,233,ability,1,Lightning Rod,98.2%,,,,,,,,
-Manectric,233,ability,2,Static,1.8%,,,,,,,,
+Manectric,225,move,1,Volt Switch,91.4%,,,,,,,,
+Manectric,225,move,2,Thunderbolt,91.4%,,,,,,,,
+Manectric,225,move,3,Overheat,75.2%,,,,,,,,
+Manectric,225,move,4,Snarl,32.7%,,,,,,,,
+Manectric,225,move,5,Thunder Wave,17.5%,,,,,,,,
+Manectric,225,move,6,Protect,16.5%,,,,,,,,
+Manectric,225,move,7,Flamethrower,15.5%,,,,,,,,
+Manectric,225,move,8,Switcheroo,9.2%,,,,,,,,
+Manectric,225,move,9,Light Screen,6.9%,,,,,,,,
+Manectric,225,move,10,Substitute,6.9%,,,,,,,,
+Manectric,225,held_item,1,Manectite,76.9%,,,,,,,,
+Manectric,225,held_item,2,Choice Scarf,15.2%,,,,,,,,
+Manectric,225,held_item,3,White Herb,6.6%,,,,,,,,
+Manectric,225,held_item,4,Choice Specs,1.0%,,,,,,,,
+Manectric,225,held_item,5,Focus Sash,0.3%,,,,,,,,
+Manectric,225,teammate,1,Corviknight,,,,,,,,,
+Manectric,225,teammate,2,Garchomp,,,,,,,,,
+Manectric,225,teammate,3,Cinderace,,,,,,,,,
+Manectric,225,teammate,4,Mimikyu,,,,,,,,,
+Manectric,225,teammate,5,Gyarados,,,,,,,,,
+Manectric,225,teammate,6,Primarina,,,,,,,,,
+Manectric,225,teammate,7,Charizard,,,,,,,,,
+Manectric,225,teammate,8,Milotic,,,,,,,,,
+Manectric,225,teammate,9,Registeel,,,,,,,,,
+Manectric,225,teammate,10,Absol,,,,,,,,,
+Manectric,225,stat_alignment,1,Timid,72.6%,Speed,Attack,,,,,,
+Manectric,225,stat_alignment,2,Modest,23.4%,Sp. Atk,Attack,,,,,,
+Manectric,225,stat_alignment,3,Naive,2.0%,Speed,Sp. Def,,,,,,
+Manectric,225,stat_alignment,4,Mild,1.3%,Sp. Atk,Defense,,,,,,
+Manectric,225,stat_alignment,5,Rash,0.7%,Sp. Atk,Sp. Def,,,,,,
+Manectric,225,stat_points,1,,71.9%,,,2,0,0,32,0,32
+Manectric,225,stat_points,2,,8.3%,,,0,0,2,32,0,32
+Manectric,225,stat_points,3,,3.6%,,,6,0,0,32,0,28
+Manectric,225,stat_points,4,,3.0%,,,0,0,0,32,2,32
+Manectric,225,stat_points,5,,2.6%,,,4,0,0,14,23,25
+Manectric,225,stat_points,6,,2.3%,,,9,0,0,32,0,25
+Manectric,225,stat_points,7,,1.7%,,,2,0,9,0,23,32
+Manectric,225,stat_points,8,,1.7%,,,6,0,1,30,1,28
+Manectric,225,stat_points,9,,1.3%,,,4,0,12,25,0,25
+Manectric,225,stat_points,10,,1.0%,,,0,0,1,32,1,32
+Manectric,225,ability,1,Lightning Rod,97.7%,,,,,,,,
+Manectric,225,ability,2,Static,2.3%,,,,,,,,

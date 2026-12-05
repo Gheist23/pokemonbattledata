@@ -1,41 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slurpuff,246,move,1,Draining Kiss,61.8%,,,,,,,,
-Slurpuff,246,move,2,Flamethrower,58.2%,,,,,,,,
-Slurpuff,246,move,3,Dazzling Gleam,47.3%,,,,,,,,
-Slurpuff,246,move,4,Protect,45.5%,,,,,,,,
-Slurpuff,246,move,5,Calm Mind,41.8%,,,,,,,,
-Slurpuff,246,move,6,String Shot,34.5%,,,,,,,,
-Slurpuff,246,move,7,After You,29.1%,,,,,,,,
-Slurpuff,246,move,8,Fake Tears,27.3%,,,,,,,,
-Slurpuff,246,move,9,Amnesia,10.9%,,,,,,,,
-Slurpuff,246,move,10,Cotton Guard,10.9%,,,,,,,,
-Slurpuff,246,held_item,1,Psychic Seed,43.6%,,,,,,,,
-Slurpuff,246,held_item,2,Grassy Seed,43.6%,,,,,,,,
-Slurpuff,246,held_item,3,Sitrus Berry,9.1%,,,,,,,,
-Slurpuff,246,held_item,4,Rocky Helmet,1.8%,,,,,,,,
-Slurpuff,246,held_item,5,Electric Seed,1.8%,,,,,,,,
-Slurpuff,246,teammate,1,Regieleki,,,,,,,,,
-Slurpuff,246,teammate,2,Sneasler,,,,,,,,,
-Slurpuff,246,teammate,3,Tatsugiri,,,,,,,,,
-Slurpuff,246,teammate,4,Weavile,,,,,,,,,
-Slurpuff,246,teammate,5,Florges,,,,,,,,,
-Slurpuff,246,teammate,6,Indeedee-F,,,,,,,,,
-Slurpuff,246,teammate,7,Torkoal,,,,,,,,,
-Slurpuff,246,teammate,8,Indeedee,,,,,,,,,
-Slurpuff,246,teammate,9,Delphox,,,,,,,,,
-Slurpuff,246,teammate,10,Regidrago,,,,,,,,,
-Slurpuff,246,stat_alignment,1,Modest,69.1%,Sp. Atk,Attack,,,,,,
-Slurpuff,246,stat_alignment,2,Timid,18.2%,Speed,Attack,,,,,,
-Slurpuff,246,stat_alignment,3,Calm,10.9%,Sp. Def,Attack,,,,,,
-Slurpuff,246,stat_alignment,4,Adamant,1.8%,Attack,Sp. Atk,,,,,,
-Slurpuff,246,stat_points,1,,41.8%,,,29,0,0,32,5,0
-Slurpuff,246,stat_points,2,,12.7%,,,28,0,6,0,0,32
-Slurpuff,246,stat_points,3,,10.9%,,,0,0,0,32,2,32
-Slurpuff,246,stat_points,4,,10.9%,,,32,0,0,32,0,2
-Slurpuff,246,stat_points,5,,9.1%,,,32,0,6,0,7,21
-Slurpuff,246,stat_points,6,,5.5%,,,32,0,0,2,0,32
-Slurpuff,246,stat_points,7,,3.6%,,,32,0,0,0,2,32
-Slurpuff,246,stat_points,8,,1.8%,,,2,0,0,32,0,32
-Slurpuff,246,stat_points,9,,1.8%,,,2,32,0,0,0,32
-Slurpuff,246,stat_points,10,,1.8%,,,23,0,12,0,31,0
-Slurpuff,246,ability,1,Unburden,100.0%,,,,,,,,
+Slurpuff,235,move,1,Flamethrower,60.7%,,,,,,,,
+Slurpuff,235,move,2,Draining Kiss,55.1%,,,,,,,,
+Slurpuff,235,move,3,Protect,52.8%,,,,,,,,
+Slurpuff,235,move,4,Calm Mind,50.6%,,,,,,,,
+Slurpuff,235,move,5,Dazzling Gleam,42.7%,,,,,,,,
+Slurpuff,235,move,6,String Shot,33.7%,,,,,,,,
+Slurpuff,235,move,7,Fake Tears,29.2%,,,,,,,,
+Slurpuff,235,move,8,After You,20.2%,,,,,,,,
+Slurpuff,235,move,9,Sunny Day,15.7%,,,,,,,,
+Slurpuff,235,move,10,Helping Hand,9.0%,,,,,,,,
+Slurpuff,235,held_item,1,Grassy Seed,41.6%,,,,,,,,
+Slurpuff,235,held_item,2,Psychic Seed,39.3%,,,,,,,,
+Slurpuff,235,held_item,3,Persim Berry,10.1%,,,,,,,,
+Slurpuff,235,held_item,4,Sitrus Berry,5.6%,,,,,,,,
+Slurpuff,235,held_item,5,Rocky Helmet,2.2%,,,,,,,,
+Slurpuff,235,held_item,6,Electric Seed,1.1%,,,,,,,,
+Slurpuff,235,teammate,1,Regieleki,,,,,,,,,
+Slurpuff,235,teammate,2,Sneasler,,,,,,,,,
+Slurpuff,235,teammate,3,Weavile,,,,,,,,,
+Slurpuff,235,teammate,4,Tatsugiri,,,,,,,,,
+Slurpuff,235,teammate,5,Florges,,,,,,,,,
+Slurpuff,235,teammate,6,Raichu,,,,,,,,,
+Slurpuff,235,teammate,7,Indeedee,,,,,,,,,
+Slurpuff,235,teammate,8,Delphox,,,,,,,,,
+Slurpuff,235,teammate,9,Indeedee-F,,,,,,,,,
+Slurpuff,235,teammate,10,Torkoal,,,,,,,,,
+Slurpuff,235,stat_alignment,1,Modest,68.5%,Sp. Atk,Attack,,,,,,
+Slurpuff,235,stat_alignment,2,Calm,16.9%,Sp. Def,Attack,,,,,,
+Slurpuff,235,stat_alignment,3,Timid,13.5%,Speed,Attack,,,,,,
+Slurpuff,235,stat_alignment,4,Adamant,1.1%,Attack,Sp. Atk,,,,,,
+Slurpuff,235,stat_points,1,,40.4%,,,29,0,0,32,5,0
+Slurpuff,235,stat_points,2,,15.7%,,,32,0,6,0,7,21
+Slurpuff,235,stat_points,3,,10.1%,,,4,0,0,32,10,20
+Slurpuff,235,stat_points,4,,10.1%,,,28,0,6,0,0,32
+Slurpuff,235,stat_points,5,,6.7%,,,0,0,0,32,2,32
+Slurpuff,235,stat_points,6,,6.7%,,,32,0,0,32,0,2
+Slurpuff,235,stat_points,7,,3.4%,,,32,0,0,2,0,32
+Slurpuff,235,stat_points,8,,2.2%,,,32,0,0,0,2,32
+Slurpuff,235,stat_points,9,,1.1%,,,2,0,0,32,0,32
+Slurpuff,235,stat_points,10,,1.1%,,,2,32,0,0,0,32
+Slurpuff,235,ability,1,Unburden,100.0%,,,,,,,,

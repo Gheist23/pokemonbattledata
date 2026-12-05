@@ -1,20 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Swalot,266,move,1,Encore,64.9%,,,,,,,,
-Swalot,266,move,2,Toxic Spikes,63.2%,,,,,,,,
-Swalot,266,move,3,Ice Beam,43.9%,,,,,,,,
-Swalot,266,move,4,Sludge Bomb,36.8%,,,,,,,,
-Swalot,266,move,5,Pain Split,35.1%,,,,,,,,
-Swalot,266,move,6,Destiny Bond,19.3%,,,,,,,,
-Swalot,266,move,7,Gunk Shot,17.5%,,,,,,,,
-Swalot,266,move,8,Earthquake,17.5%,,,,,,,,
-Swalot,266,move,9,Mud Shot,15.8%,,,,,,,,
-Swalot,266,move,10,Fire Punch,15.8%,,,,,,,,
-Swalot,266,held_item,1,Air Balloon,33.3%,,,,,,,,
-Swalot,266,held_item,2,Leftovers,26.3%,,,,,,,,
-Swalot,266,held_item,3,Sitrus Berry,15.8%,,,,,,,,
-Swalot,266,held_item,4,Rocky Helmet,15.8%,,,,,,,,
-Swalot,266,held_item,5,Light Ball,5.3%,,,,,,,,
-Swalot,266,held_item,6,Quick Claw,3.5%,,,,,,,,
+Swalot,266,move,1,Encore,60.0%,,,,,,,,
+Swalot,266,move,2,Toxic Spikes,60.0%,,,,,,,,
+Swalot,266,move,3,Ice Beam,38.7%,,,,,,,,
+Swalot,266,move,4,Sludge Bomb,29.3%,,,,,,,,
+Swalot,266,move,5,Pain Split,28.0%,,,,,,,,
+Swalot,266,move,6,Fire Punch,21.3%,,,,,,,,
+Swalot,266,move,7,Destiny Bond,14.7%,,,,,,,,
+Swalot,266,move,8,Knock Off,13.3%,,,,,,,,
+Swalot,266,move,9,Gunk Shot,13.3%,,,,,,,,
+Swalot,266,move,10,Sludge Wave,13.3%,,,,,,,,
+Swalot,266,held_item,1,Air Balloon,28.0%,,,,,,,,
+Swalot,266,held_item,2,Sitrus Berry,24.0%,,,,,,,,
+Swalot,266,held_item,3,Leftovers,20.0%,,,,,,,,
+Swalot,266,held_item,4,Rocky Helmet,12.0%,,,,,,,,
+Swalot,266,held_item,5,Chesto Berry,9.3%,,,,,,,,
+Swalot,266,held_item,6,Light Ball,4.0%,,,,,,,,
+Swalot,266,held_item,7,Quick Claw,2.7%,,,,,,,,
 Swalot,266,teammate,1,Rillaboom,,,,,,,,,
 Swalot,266,teammate,2,Blastoise,,,,,,,,,
 Swalot,266,teammate,3,Absol,,,,,,,,,
@@ -22,23 +23,25 @@ Swalot,266,teammate,4,Stunfisk,,,,,,,,,
 Swalot,266,teammate,5,Scovillain,,,,,,,,,
 Swalot,266,teammate,6,Skarmory,,,,,,,,,
 Swalot,266,teammate,7,Mimikyu,,,,,,,,,
-Swalot,266,teammate,8,Heatran,,,,,,,,,
-Swalot,266,teammate,9,Tatsugiri-Stretchy,,,,,,,,,
-Swalot,266,teammate,10,Latios,,,,,,,,,
-Swalot,266,stat_alignment,1,Modest,36.8%,Sp. Atk,Attack,,,,,,
-Swalot,266,stat_alignment,2,Impish,21.1%,Defense,Sp. Atk,,,,,,
-Swalot,266,stat_alignment,3,Calm,19.3%,Sp. Def,Attack,,,,,,
-Swalot,266,stat_alignment,4,Careful,14.0%,Sp. Def,Sp. Atk,,,,,,
-Swalot,266,stat_alignment,5,Jolly,5.3%,Speed,Sp. Atk,,,,,,
-Swalot,266,stat_alignment,6,Brave,3.5%,Attack,Speed,,,,,,
-Swalot,266,stat_points,1,,31.6%,,,32,0,17,16,0,1
-Swalot,266,stat_points,2,,21.1%,,,32,0,32,0,2,0
-Swalot,266,stat_points,3,,14.0%,,,2,32,0,0,32,0
-Swalot,266,stat_points,4,,10.5%,,,2,0,0,32,32,0
-Swalot,266,stat_points,5,,8.8%,,,32,0,2,0,32,0
-Swalot,266,stat_points,6,,5.3%,,,26,0,0,0,32,8
-Swalot,266,stat_points,7,,3.5%,,,0,0,2,32,32,0
-Swalot,266,stat_points,8,,3.5%,,,0,32,0,0,32,2
-Swalot,266,stat_points,9,,1.8%,,,32,0,0,32,2,0
-Swalot,266,ability,1,Liquid Ooze,80.7%,,,,,,,,
-Swalot,266,ability,2,Sticky Hold,19.3%,,,,,,,,
+Swalot,266,teammate,8,Latios,,,,,,,,,
+Swalot,266,teammate,9,Heatran,,,,,,,,,
+Swalot,266,teammate,10,Tatsugiri-Stretchy,,,,,,,,,
+Swalot,266,stat_alignment,1,Modest,32.0%,Sp. Atk,Attack,,,,,,
+Swalot,266,stat_alignment,2,Careful,29.3%,Sp. Def,Sp. Atk,,,,,,
+Swalot,266,stat_alignment,3,Impish,16.0%,Defense,Sp. Atk,,,,,,
+Swalot,266,stat_alignment,4,Calm,14.7%,Sp. Def,Attack,,,,,,
+Swalot,266,stat_alignment,5,Jolly,4.0%,Speed,Sp. Atk,,,,,,
+Swalot,266,stat_alignment,6,Brave,2.7%,Attack,Speed,,,,,,
+Swalot,266,stat_alignment,7,Bold,1.3%,Defense,Attack,,,,,,
+Swalot,266,stat_points,1,,25.3%,,,32,0,17,16,0,1
+Swalot,266,stat_points,2,,17.3%,,,32,0,32,0,2,0
+Swalot,266,stat_points,3,,10.7%,,,2,32,0,0,32,0
+Swalot,266,stat_points,4,,9.3%,,,26,1,12,0,27,0
+Swalot,266,stat_points,5,,9.3%,,,30,0,18,0,18,0
+Swalot,266,stat_points,6,,8.0%,,,2,0,0,32,32,0
+Swalot,266,stat_points,7,,6.7%,,,32,0,2,0,32,0
+Swalot,266,stat_points,8,,4.0%,,,26,0,0,0,32,8
+Swalot,266,stat_points,9,,2.7%,,,0,0,2,32,32,0
+Swalot,266,stat_points,10,,2.7%,,,0,32,0,0,32,2
+Swalot,266,ability,1,Liquid Ooze,74.7%,,,,,,,,
+Swalot,266,ability,2,Sticky Hold,25.3%,,,,,,,,

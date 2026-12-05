@@ -1,50 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arcanine,157,move,1,Extreme Speed,79.7%,,,,,,,,
-Arcanine,157,move,2,Flare Blitz,72.5%,,,,,,,,
-Arcanine,157,move,3,Protect,53.6%,,,,,,,,
-Arcanine,157,move,4,Snarl,36.9%,,,,,,,,
-Arcanine,157,move,5,Close Combat,32.7%,,,,,,,,
-Arcanine,157,move,6,Will-O-Wisp,30.6%,,,,,,,,
-Arcanine,157,move,7,Wild Charge,23.0%,,,,,,,,
-Arcanine,157,move,8,Heat Wave,11.0%,,,,,,,,
-Arcanine,157,move,9,Play Rough,9.0%,,,,,,,,
-Arcanine,157,move,10,Scorching Sands,9.0%,,,,,,,,
-Arcanine,157,held_item,1,Sitrus Berry,28.4%,,,,,,,,
-Arcanine,157,held_item,2,Assault Vest,25.2%,,,,,,,,
-Arcanine,157,held_item,3,Leftovers,14.0%,,,,,,,,
-Arcanine,157,held_item,4,Mirror Herb,11.5%,,,,,,,,
-Arcanine,157,held_item,5,Expert Belt,6.3%,,,,,,,,
-Arcanine,157,held_item,6,Life Orb,4.7%,,,,,,,,
-Arcanine,157,held_item,7,Grassy Seed,3.6%,,,,,,,,
-Arcanine,157,held_item,8,White Herb,2.5%,,,,,,,,
-Arcanine,157,held_item,9,Choice Band,1.8%,,,,,,,,
-Arcanine,157,held_item,10,Shell Bell,1.1%,,,,,,,,
-Arcanine,157,teammate,1,Sneasler,,,,,,,,,
-Arcanine,157,teammate,2,Rillaboom,,,,,,,,,
-Arcanine,157,teammate,3,Sinistcha,,,,,,,,,
-Arcanine,157,teammate,4,Garchomp,,,,,,,,,
-Arcanine,157,teammate,5,Regieleki,,,,,,,,,
-Arcanine,157,teammate,6,Raichu,,,,,,,,,
-Arcanine,157,teammate,7,Whimsicott,,,,,,,,,
-Arcanine,157,teammate,8,Dragonite,,,,,,,,,
-Arcanine,157,teammate,9,Floette-Eternal,,,,,,,,,
-Arcanine,157,teammate,10,Tyranitar,,,,,,,,,
-Arcanine,157,stat_alignment,1,Adamant,59.5%,Attack,Sp. Atk,,,,,,
-Arcanine,157,stat_alignment,2,Modest,13.5%,Sp. Atk,Attack,,,,,,
-Arcanine,157,stat_alignment,3,Jolly,11.5%,Speed,Sp. Atk,,,,,,
-Arcanine,157,stat_alignment,4,Timid,5.6%,Speed,Attack,,,,,,
-Arcanine,157,stat_alignment,5,Careful,4.3%,Sp. Def,Sp. Atk,,,,,,
-Arcanine,157,stat_alignment,6,Calm,2.9%,Sp. Def,Attack,,,,,,
-Arcanine,157,stat_alignment,7,Impish,2.7%,Defense,Sp. Atk,,,,,,
-Arcanine,157,stat_points,1,,12.8%,,,32,32,0,0,0,2
-Arcanine,157,stat_points,2,,9.9%,,,2,32,0,0,0,32
-Arcanine,157,stat_points,3,,7.4%,,,32,32,1,0,1,0
-Arcanine,157,stat_points,4,,5.9%,,,7,32,0,0,0,27
-Arcanine,157,stat_points,5,,5.9%,,,32,1,0,1,0,32
-Arcanine,157,stat_points,6,,4.7%,,,31,31,1,0,0,3
-Arcanine,157,stat_points,7,,4.5%,,,17,20,0,0,0,29
-Arcanine,157,stat_points,8,,4.5%,,,21,29,0,0,10,6
-Arcanine,157,stat_points,9,,4.1%,,,19,0,0,32,0,15
-Arcanine,157,stat_points,10,,4.1%,,,21,0,10,11,10,14
-Arcanine,157,ability,1,Intimidate,88.3%,,,,,,,,
-Arcanine,157,ability,2,Flash Fire,11.7%,,,,,,,,
+Arcanine,158,move,1,Extreme Speed,79.9%,,,,,,,,
+Arcanine,158,move,2,Flare Blitz,72.3%,,,,,,,,
+Arcanine,158,move,3,Protect,49.6%,,,,,,,,
+Arcanine,158,move,4,Close Combat,36.1%,,,,,,,,
+Arcanine,158,move,5,Snarl,35.0%,,,,,,,,
+Arcanine,158,move,6,Will-O-Wisp,28.9%,,,,,,,,
+Arcanine,158,move,7,Wild Charge,28.5%,,,,,,,,
+Arcanine,158,move,8,Heat Wave,10.0%,,,,,,,,
+Arcanine,158,move,9,Scorching Sands,8.0%,,,,,,,,
+Arcanine,158,move,10,Play Rough,7.8%,,,,,,,,
+Arcanine,158,held_item,1,Assault Vest,28.9%,,,,,,,,
+Arcanine,158,held_item,2,Sitrus Berry,27.7%,,,,,,,,
+Arcanine,158,held_item,3,Leftovers,12.7%,,,,,,,,
+Arcanine,158,held_item,4,Mirror Herb,10.0%,,,,,,,,
+Arcanine,158,held_item,5,Expert Belt,5.5%,,,,,,,,
+Arcanine,158,held_item,6,Life Orb,4.5%,,,,,,,,
+Arcanine,158,held_item,7,Grassy Seed,3.1%,,,,,,,,
+Arcanine,158,held_item,8,Choice Band,2.5%,,,,,,,,
+Arcanine,158,held_item,9,White Herb,2.1%,,,,,,,,
+Arcanine,158,held_item,10,Shuca Berry,1.2%,,,,,,,,
+Arcanine,158,teammate,1,Sneasler,,,,,,,,,
+Arcanine,158,teammate,2,Rillaboom,,,,,,,,,
+Arcanine,158,teammate,3,Garchomp,,,,,,,,,
+Arcanine,158,teammate,4,Regieleki,,,,,,,,,
+Arcanine,158,teammate,5,Sinistcha,,,,,,,,,
+Arcanine,158,teammate,6,Whimsicott,,,,,,,,,
+Arcanine,158,teammate,7,Raichu,,,,,,,,,
+Arcanine,158,teammate,8,Dragonite,,,,,,,,,
+Arcanine,158,teammate,9,Floette-Eternal,,,,,,,,,
+Arcanine,158,teammate,10,Tyranitar,,,,,,,,,
+Arcanine,158,stat_alignment,1,Adamant,62.7%,Attack,Sp. Atk,,,,,,
+Arcanine,158,stat_alignment,2,Modest,12.1%,Sp. Atk,Attack,,,,,,
+Arcanine,158,stat_alignment,3,Jolly,10.5%,Speed,Sp. Atk,,,,,,
+Arcanine,158,stat_alignment,4,Timid,4.9%,Speed,Attack,,,,,,
+Arcanine,158,stat_alignment,5,Careful,3.7%,Sp. Def,Sp. Atk,,,,,,
+Arcanine,158,stat_alignment,6,Calm,2.5%,Sp. Def,Attack,,,,,,
+Arcanine,158,stat_alignment,7,Impish,2.3%,Defense,Sp. Atk,,,,,,
+Arcanine,158,stat_alignment,8,Bold,1.2%,Defense,Attack,,,,,,
+Arcanine,158,stat_points,1,,11.5%,,,2,32,0,0,0,32
+Arcanine,158,stat_points,2,,11.1%,,,32,32,0,0,0,2
+Arcanine,158,stat_points,3,,6.6%,,,32,32,1,0,1,0
+Arcanine,158,stat_points,4,,6.3%,,,32,1,0,1,0,32
+Arcanine,158,stat_points,5,,5.1%,,,7,32,0,0,0,27
+Arcanine,158,stat_points,6,,4.1%,,,31,31,1,0,0,3
+Arcanine,158,stat_points,7,,3.9%,,,17,20,0,0,0,29
+Arcanine,158,stat_points,8,,3.9%,,,21,29,0,0,10,6
+Arcanine,158,stat_points,9,,3.9%,,,32,10,1,0,1,22
+Arcanine,158,stat_points,10,,3.7%,,,21,0,10,11,10,14
+Arcanine,158,ability,1,Intimidate,87.1%,,,,,,,,
+Arcanine,158,ability,2,Flash Fire,10.2%,,,,,,,,
+Arcanine,158,ability,3,Justified,2.7%,,,,,,,,

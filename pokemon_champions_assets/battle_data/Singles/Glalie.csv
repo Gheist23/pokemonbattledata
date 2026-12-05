@@ -1,46 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Glalie,177,move,1,Protect,88.4%,,,,,,,,
-Glalie,177,move,2,Substitute,82.7%,,,,,,,,
-Glalie,177,move,3,Sheer Cold,73.7%,,,,,,,,
-Glalie,177,move,4,Freeze-Dry,71.5%,,,,,,,,
-Glalie,177,move,5,Earthquake,17.2%,,,,,,,,
-Glalie,177,move,6,Explosion,16.9%,,,,,,,,
-Glalie,177,move,7,Ice Shard,12.1%,,,,,,,,
-Glalie,177,move,8,Body Slam,9.4%,,,,,,,,
-Glalie,177,move,9,Frost Breath,8.8%,,,,,,,,
-Glalie,177,move,10,Taunt,4.7%,,,,,,,,
-Glalie,177,held_item,1,Leftovers,79.0%,,,,,,,,
-Glalie,177,held_item,2,Glalitite,16.5%,,,,,,,,
-Glalie,177,held_item,3,Bright Powder,0.3%,,,,,,,,
-Glalie,177,teammate,1,Gengar,,,,,,,,,
-Glalie,177,teammate,2,Starmie,,,,,,,,,
-Glalie,177,teammate,3,Garchomp,,,,,,,,,
-Glalie,177,teammate,4,Gyarados,,,,,,,,,
-Glalie,177,teammate,5,Overqwil,,,,,,,,,
-Glalie,177,teammate,6,Scovillain,,,,,,,,,
-Glalie,177,teammate,7,Meowscarada,,,,,,,,,
-Glalie,177,teammate,8,Cinderace,,,,,,,,,
-Glalie,177,teammate,9,Clefable,,,,,,,,,
-Glalie,177,teammate,10,Pawmot,,,,,,,,,
-Glalie,177,stat_alignment,1,Timid,60.2%,Speed,Attack,,,,,,
-Glalie,177,stat_alignment,2,Bold,16.1%,Defense,Attack,,,,,,
-Glalie,177,stat_alignment,3,Adamant,9.6%,Attack,Sp. Atk,,,,,,
-Glalie,177,stat_alignment,4,Jolly,5.6%,Speed,Sp. Atk,,,,,,
-Glalie,177,stat_alignment,5,Serious,3.9%,,,,,,,,
-Glalie,177,stat_alignment,6,Naive,2.5%,Speed,Sp. Def,,,,,,
-Glalie,177,stat_alignment,7,Careful,1.4%,Sp. Def,Sp. Atk,,,,,,
-Glalie,177,stat_alignment,8,Modest,0.4%,Sp. Atk,Attack,,,,,,
-Glalie,177,stat_alignment,9,Calm,0.3%,Sp. Def,Attack,,,,,,
-Glalie,177,stat_points,1,,13.1%,,,24,0,10,0,0,32
-Glalie,177,stat_points,2,,11.0%,,,22,0,6,0,6,32
-Glalie,177,stat_points,3,,10.3%,,,22,0,12,0,0,32
-Glalie,177,stat_points,4,,9.4%,,,22,0,15,0,0,29
-Glalie,177,stat_points,5,,7.7%,,,2,32,0,0,0,32
-Glalie,177,stat_points,6,,5.5%,,,22,0,0,0,12,32
-Glalie,177,stat_points,7,,5.4%,,,22,0,0,12,0,32
-Glalie,177,stat_points,8,,4.8%,,,22,0,26,0,0,18
-Glalie,177,stat_points,9,,4.5%,,,24,0,5,0,5,32
-Glalie,177,stat_points,10,,3.9%,,,0,32,0,32,0,2
-Glalie,177,ability,1,Moody,89.0%,,,,,,,,
-Glalie,177,ability,2,Inner Focus,10.9%,,,,,,,,
-Glalie,177,ability,3,Ice Body,0.1%,,,,,,,,
+Glalie,176,move,1,Protect,89.7%,,,,,,,,
+Glalie,176,move,2,Substitute,83.9%,,,,,,,,
+Glalie,176,move,3,Sheer Cold,73.9%,,,,,,,,
+Glalie,176,move,4,Freeze-Dry,70.7%,,,,,,,,
+Glalie,176,move,5,Explosion,18.1%,,,,,,,,
+Glalie,176,move,6,Earthquake,15.4%,,,,,,,,
+Glalie,176,move,7,Ice Shard,11.7%,,,,,,,,
+Glalie,176,move,8,Body Slam,9.6%,,,,,,,,
+Glalie,176,move,9,Frost Breath,8.2%,,,,,,,,
+Glalie,176,move,10,Taunt,4.4%,,,,,,,,
+Glalie,176,held_item,1,Leftovers,78.1%,,,,,,,,
+Glalie,176,held_item,2,Glalitite,16.6%,,,,,,,,
+Glalie,176,held_item,3,Choice Scarf,1.2%,,,,,,,,
+Glalie,176,held_item,4,Bright Powder,0.2%,,,,,,,,
+Glalie,176,teammate,1,Gengar,,,,,,,,,
+Glalie,176,teammate,2,Starmie,,,,,,,,,
+Glalie,176,teammate,3,Garchomp,,,,,,,,,
+Glalie,176,teammate,4,Gyarados,,,,,,,,,
+Glalie,176,teammate,5,Clefable,,,,,,,,,
+Glalie,176,teammate,6,Overqwil,,,,,,,,,
+Glalie,176,teammate,7,Scovillain,,,,,,,,,
+Glalie,176,teammate,8,Pawmot,,,,,,,,,
+Glalie,176,teammate,9,Meowscarada,,,,,,,,,
+Glalie,176,teammate,10,Cinderace,,,,,,,,,
+Glalie,176,stat_alignment,1,Timid,59.9%,Speed,Attack,,,,,,
+Glalie,176,stat_alignment,2,Bold,15.2%,Defense,Attack,,,,,,
+Glalie,176,stat_alignment,3,Adamant,9.3%,Attack,Sp. Atk,,,,,,
+Glalie,176,stat_alignment,4,Jolly,7.2%,Speed,Sp. Atk,,,,,,
+Glalie,176,stat_alignment,5,Serious,3.6%,,,,,,,,
+Glalie,176,stat_alignment,6,Naive,2.2%,Speed,Sp. Def,,,,,,
+Glalie,176,stat_alignment,7,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
+Glalie,176,stat_alignment,8,Modest,1.1%,Sp. Atk,Attack,,,,,,
+Glalie,176,stat_alignment,9,Calm,0.2%,Sp. Def,Attack,,,,,,
+Glalie,176,stat_alignment,10,Impish,0.1%,Defense,Sp. Atk,,,,,,
+Glalie,176,stat_points,1,,13.8%,,,24,0,10,0,0,32
+Glalie,176,stat_points,2,,10.3%,,,22,0,12,0,0,32
+Glalie,176,stat_points,3,,9.3%,,,22,0,6,0,6,32
+Glalie,176,stat_points,4,,8.3%,,,2,32,0,0,0,32
+Glalie,176,stat_points,5,,8.3%,,,22,0,15,0,0,29
+Glalie,176,stat_points,6,,5.0%,,,22,0,0,12,0,32
+Glalie,176,stat_points,7,,4.9%,,,22,0,0,0,12,32
+Glalie,176,stat_points,8,,4.9%,,,24,0,5,0,5,32
+Glalie,176,stat_points,9,,4.3%,,,22,0,26,0,0,18
+Glalie,176,stat_points,10,,3.7%,,,32,0,0,2,0,32
+Glalie,176,ability,1,Moody,89.7%,,,,,,,,
+Glalie,176,ability,2,Inner Focus,9.9%,,,,,,,,
+Glalie,176,ability,3,Ice Body,0.4%,,,,,,,,

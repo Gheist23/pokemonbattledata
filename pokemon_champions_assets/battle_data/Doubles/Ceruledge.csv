@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ceruledge,96,move,1,Bitter Blade,99.8%,,,,,,,,
-Ceruledge,96,move,2,Shadow Sneak,76.1%,,,,,,,,
-Ceruledge,96,move,3,Protect,75.4%,,,,,,,,
-Ceruledge,96,move,4,Bulk Up,34.3%,,,,,,,,
-Ceruledge,96,move,5,Poltergeist,34.1%,,,,,,,,
-Ceruledge,96,move,6,Swords Dance,28.5%,,,,,,,,
-Ceruledge,96,move,7,Close Combat,13.0%,,,,,,,,
-Ceruledge,96,move,8,Ally Switch,7.6%,,,,,,,,
-Ceruledge,96,move,9,Phantom Force,7.2%,,,,,,,,
-Ceruledge,96,move,10,Clear Smog,2.5%,,,,,,,,
-Ceruledge,96,held_item,1,Grassy Seed,19.7%,,,,,,,,
-Ceruledge,96,held_item,2,Life Orb,15.8%,,,,,,,,
-Ceruledge,96,held_item,3,Colbur Berry,15.4%,,,,,,,,
-Ceruledge,96,held_item,4,Focus Sash,9.5%,,,,,,,,
-Ceruledge,96,held_item,5,Weakness Policy,7.2%,,,,,,,,
-Ceruledge,96,held_item,6,Shuca Berry,4.2%,,,,,,,,
-Ceruledge,96,held_item,7,Leftovers,3.8%,,,,,,,,
-Ceruledge,96,held_item,8,Assault Vest,3.4%,,,,,,,,
-Ceruledge,96,held_item,9,Choice Band,3.2%,,,,,,,,
-Ceruledge,96,held_item,10,Sitrus Berry,2.8%,,,,,,,,
-Ceruledge,96,teammate,1,Rillaboom,,,,,,,,,
-Ceruledge,96,teammate,2,Raichu,,,,,,,,,
-Ceruledge,96,teammate,3,Whimsicott,,,,,,,,,
-Ceruledge,96,teammate,4,Milotic,,,,,,,,,
-Ceruledge,96,teammate,5,Garchomp,,,,,,,,,
-Ceruledge,96,teammate,6,Sneasler,,,,,,,,,
-Ceruledge,96,teammate,7,Sylveon,,,,,,,,,
-Ceruledge,96,teammate,8,Regieleki,,,,,,,,,
-Ceruledge,96,teammate,9,Ninetales-Alola,,,,,,,,,
-Ceruledge,96,teammate,10,Staraptor,,,,,,,,,
-Ceruledge,96,stat_alignment,1,Adamant,74.1%,Attack,Sp. Atk,,,,,,
-Ceruledge,96,stat_alignment,2,Jolly,20.5%,Speed,Sp. Atk,,,,,,
-Ceruledge,96,stat_alignment,3,Careful,2.1%,Sp. Def,Sp. Atk,,,,,,
-Ceruledge,96,stat_alignment,4,Lonely,1.4%,Attack,Defense,,,,,,
-Ceruledge,96,stat_alignment,5,Brave,1.0%,Attack,Speed,,,,,,
-Ceruledge,96,stat_alignment,6,Impish,0.8%,Defense,Sp. Atk,,,,,,
-Ceruledge,96,stat_alignment,7,Timid,0.1%,Speed,Attack,,,,,,
-Ceruledge,96,stat_points,1,,12.8%,,,2,32,0,0,0,32
-Ceruledge,96,stat_points,2,,4.6%,,,32,32,2,0,0,0
-Ceruledge,96,stat_points,3,,4.4%,,,27,20,18,0,1,0
-Ceruledge,96,stat_points,4,,4.2%,,,32,25,9,0,0,0
-Ceruledge,96,stat_points,5,,3.7%,,,0,32,2,0,0,32
-Ceruledge,96,stat_points,6,,3.5%,,,31,7,24,0,3,1
-Ceruledge,96,stat_points,7,,3.3%,,,18,5,11,0,0,32
-Ceruledge,96,stat_points,8,,2.9%,,,0,32,0,0,2,32
-Ceruledge,96,stat_points,9,,2.5%,,,9,25,0,0,0,32
-Ceruledge,96,stat_points,10,,2.1%,,,26,5,0,0,3,32
-Ceruledge,96,ability,1,Flash Fire,84.5%,,,,,,,,
-Ceruledge,96,ability,2,Weak Armor,15.5%,,,,,,,,
+Ceruledge,95,move,1,Bitter Blade,99.8%,,,,,,,,
+Ceruledge,95,move,2,Shadow Sneak,74.7%,,,,,,,,
+Ceruledge,95,move,3,Protect,74.2%,,,,,,,,
+Ceruledge,95,move,4,Poltergeist,34.6%,,,,,,,,
+Ceruledge,95,move,5,Bulk Up,32.3%,,,,,,,,
+Ceruledge,95,move,6,Swords Dance,27.1%,,,,,,,,
+Ceruledge,95,move,7,Close Combat,14.6%,,,,,,,,
+Ceruledge,95,move,8,Ally Switch,9.3%,,,,,,,,
+Ceruledge,95,move,9,Phantom Force,7.8%,,,,,,,,
+Ceruledge,95,move,10,Shadow Claw,2.7%,,,,,,,,
+Ceruledge,95,held_item,1,Grassy Seed,17.9%,,,,,,,,
+Ceruledge,95,held_item,2,Life Orb,16.8%,,,,,,,,
+Ceruledge,95,held_item,3,Colbur Berry,14.0%,,,,,,,,
+Ceruledge,95,held_item,4,Focus Sash,9.1%,,,,,,,,
+Ceruledge,95,held_item,5,Weakness Policy,8.4%,,,,,,,,
+Ceruledge,95,held_item,6,Choice Band,4.8%,,,,,,,,
+Ceruledge,95,held_item,7,Charcoal,4.4%,,,,,,,,
+Ceruledge,95,held_item,8,Shuca Berry,3.9%,,,,,,,,
+Ceruledge,95,held_item,9,Leftovers,3.6%,,,,,,,,
+Ceruledge,95,held_item,10,Assault Vest,3.2%,,,,,,,,
+Ceruledge,95,teammate,1,Rillaboom,,,,,,,,,
+Ceruledge,95,teammate,2,Raichu,,,,,,,,,
+Ceruledge,95,teammate,3,Whimsicott,,,,,,,,,
+Ceruledge,95,teammate,4,Milotic,,,,,,,,,
+Ceruledge,95,teammate,5,Garchomp,,,,,,,,,
+Ceruledge,95,teammate,6,Regieleki,,,,,,,,,
+Ceruledge,95,teammate,7,Sneasler,,,,,,,,,
+Ceruledge,95,teammate,8,Staraptor,,,,,,,,,
+Ceruledge,95,teammate,9,Ninetales-Alola,,,,,,,,,
+Ceruledge,95,teammate,10,Sylveon,,,,,,,,,
+Ceruledge,95,stat_alignment,1,Adamant,70.3%,Attack,Sp. Atk,,,,,,
+Ceruledge,95,stat_alignment,2,Jolly,22.9%,Speed,Sp. Atk,,,,,,
+Ceruledge,95,stat_alignment,3,Brave,2.2%,Attack,Speed,,,,,,
+Ceruledge,95,stat_alignment,4,Lonely,1.9%,Attack,Defense,,,,,,
+Ceruledge,95,stat_alignment,5,Careful,1.8%,Sp. Def,Sp. Atk,,,,,,
+Ceruledge,95,stat_alignment,6,Impish,0.6%,Defense,Sp. Atk,,,,,,
+Ceruledge,95,stat_alignment,7,Timid,0.1%,Speed,Attack,,,,,,
+Ceruledge,95,stat_alignment,8,Quiet,0.1%,Sp. Atk,Speed,,,,,,
+Ceruledge,95,stat_points,1,,13.6%,,,2,32,0,0,0,32
+Ceruledge,95,stat_points,2,,4.4%,,,32,32,2,0,0,0
+Ceruledge,95,stat_points,3,,4.0%,,,0,32,2,0,0,32
+Ceruledge,95,stat_points,4,,4.0%,,,27,20,18,0,1,0
+Ceruledge,95,stat_points,5,,3.6%,,,32,25,9,0,0,0
+Ceruledge,95,stat_points,6,,3.2%,,,26,5,0,0,3,32
+Ceruledge,95,stat_points,7,,3.0%,,,31,7,24,0,3,1
+Ceruledge,95,stat_points,8,,2.9%,,,0,32,0,0,2,32
+Ceruledge,95,stat_points,9,,2.9%,,,18,5,11,0,0,32
+Ceruledge,95,stat_points,10,,2.7%,,,9,25,0,0,0,32
+Ceruledge,95,ability,1,Flash Fire,82.9%,,,,,,,,
+Ceruledge,95,ability,2,Weak Armor,17.1%,,,,,,,,

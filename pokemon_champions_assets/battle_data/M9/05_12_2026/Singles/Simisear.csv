@@ -1,17 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simisear,276,move,1,Nasty Plot,55.2%,,,,,,,,
-Simisear,276,move,2,Grass Knot,55.2%,,,,,,,,
-Simisear,276,move,3,Flamethrower,55.2%,,,,,,,,
-Simisear,276,move,4,Scorching Sands,55.2%,,,,,,,,
-Simisear,276,move,5,Gunk Shot,44.8%,,,,,,,,
-Simisear,276,move,6,Flare Blitz,31.0%,,,,,,,,
-Simisear,276,move,7,Rock Tomb,17.2%,,,,,,,,
-Simisear,276,move,8,Rock Slide,13.8%,,,,,,,,
-Simisear,276,move,9,Overheat,13.8%,,,,,,,,
-Simisear,276,move,10,Focus Blast,13.8%,,,,,,,,
-Simisear,276,held_item,1,Focus Sash,69.0%,,,,,,,,
-Simisear,276,held_item,2,Assault Vest,17.2%,,,,,,,,
-Simisear,276,held_item,3,Life Orb,13.8%,,,,,,,,
+Simisear,276,move,1,Scorching Sands,53.1%,,,,,,,,
+Simisear,276,move,2,Nasty Plot,50.0%,,,,,,,,
+Simisear,276,move,3,Grass Knot,50.0%,,,,,,,,
+Simisear,276,move,4,Flamethrower,50.0%,,,,,,,,
+Simisear,276,move,5,Gunk Shot,46.9%,,,,,,,,
+Simisear,276,move,6,Flare Blitz,34.4%,,,,,,,,
+Simisear,276,move,7,Rock Tomb,21.9%,,,,,,,,
+Simisear,276,move,8,Dig,18.8%,,,,,,,,
+Simisear,276,move,9,Overheat,15.6%,,,,,,,,
+Simisear,276,move,10,Rock Slide,12.5%,,,,,,,,
+Simisear,276,held_item,1,Focus Sash,62.5%,,,,,,,,
+Simisear,276,held_item,2,Assault Vest,21.9%,,,,,,,,
+Simisear,276,held_item,3,Life Orb,12.5%,,,,,,,,
+Simisear,276,held_item,4,Sitrus Berry,3.1%,,,,,,,,
 Simisear,276,teammate,1,Skarmory,,,,,,,,,
 Simisear,276,teammate,2,Hippowdon,,,,,,,,,
 Simisear,276,teammate,3,Gliscor,,,,,,,,,
@@ -22,12 +23,14 @@ Simisear,276,teammate,7,Rotom-Mow,,,,,,,,,
 Simisear,276,teammate,8,Scrafty,,,,,,,,,
 Simisear,276,teammate,9,Hawlucha,,,,,,,,,
 Simisear,276,teammate,10,Tinkaton,,,,,,,,,
-Simisear,276,stat_alignment,1,Timid,55.2%,Speed,Attack,,,,,,
-Simisear,276,stat_alignment,2,Careful,17.2%,Sp. Def,Sp. Atk,,,,,,
-Simisear,276,stat_alignment,3,Naive,13.8%,Speed,Sp. Def,,,,,,
-Simisear,276,stat_alignment,4,Adamant,13.8%,Attack,Sp. Atk,,,,,,
-Simisear,276,stat_points,1,,55.2%,,,2,0,0,32,0,32
-Simisear,276,stat_points,2,,17.2%,,,32,12,14,0,8,0
-Simisear,276,stat_points,3,,13.8%,,,0,2,0,32,0,32
-Simisear,276,stat_points,4,,13.8%,,,0,32,2,0,0,32
+Simisear,276,stat_alignment,1,Timid,50.0%,Speed,Attack,,,,,,
+Simisear,276,stat_alignment,2,Careful,21.9%,Sp. Def,Sp. Atk,,,,,,
+Simisear,276,stat_alignment,3,Naive,12.5%,Speed,Sp. Def,,,,,,
+Simisear,276,stat_alignment,4,Adamant,12.5%,Attack,Sp. Atk,,,,,,
+Simisear,276,stat_alignment,5,Modest,3.1%,Sp. Atk,Attack,,,,,,
+Simisear,276,stat_points,1,,50.0%,,,2,0,0,32,0,32
+Simisear,276,stat_points,2,,21.9%,,,32,12,14,0,8,0
+Simisear,276,stat_points,3,,12.5%,,,0,2,0,32,0,32
+Simisear,276,stat_points,4,,12.5%,,,0,32,2,0,0,32
+Simisear,276,stat_points,5,,3.1%,,,32,0,12,12,10,0
 Simisear,276,ability,1,Blaze,100.0%,,,,,,,,

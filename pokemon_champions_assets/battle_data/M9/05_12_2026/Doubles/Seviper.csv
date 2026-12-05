@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Seviper,258,move,1,Protect,56.7%,,,,,,,,
-Seviper,258,move,2,Poison Fang,50.0%,,,,,,,,
-Seviper,258,move,3,Poison Jab,33.3%,,,,,,,,
-Seviper,258,move,4,X-Scissor,33.3%,,,,,,,,
-Seviper,258,move,5,Toxic,33.3%,,,,,,,,
-Seviper,258,move,6,Ice Fang,30.0%,,,,,,,,
-Seviper,258,move,7,Final Gambit,26.7%,,,,,,,,
-Seviper,258,move,8,Gunk Shot,23.3%,,,,,,,,
-Seviper,258,move,9,Glare,20.0%,,,,,,,,
-Seviper,258,move,10,Sludge Bomb,20.0%,,,,,,,,
-Seviper,258,held_item,1,Choice Band,33.3%,,,,,,,,
-Seviper,258,held_item,2,Choice Scarf,20.0%,,,,,,,,
-Seviper,258,held_item,3,Psychic Seed,13.3%,,,,,,,,
-Seviper,258,held_item,4,Poison Barb,10.0%,,,,,,,,
-Seviper,258,held_item,5,Expert Belt,10.0%,,,,,,,,
-Seviper,258,held_item,6,Life Orb,6.7%,,,,,,,,
-Seviper,258,held_item,7,Adrenaline Orb,6.7%,,,,,,,,
-Seviper,258,teammate,1,Basculegion,,,,,,,,,
-Seviper,258,teammate,2,Salamence,,,,,,,,,
-Seviper,258,teammate,3,Golisopod,,,,,,,,,
-Seviper,258,teammate,4,Dondozo,,,,,,,,,
-Seviper,258,teammate,5,Tatsugiri-Stretchy,,,,,,,,,
-Seviper,258,teammate,6,Latios,,,,,,,,,
-Seviper,258,teammate,7,Talonflame,,,,,,,,,
-Seviper,258,teammate,8,Zangoose,,,,,,,,,
-Seviper,258,teammate,9,Indeedee-F,,,,,,,,,
-Seviper,258,teammate,10,Floette-Eternal,,,,,,,,,
-Seviper,258,stat_alignment,1,Adamant,46.7%,Attack,Sp. Atk,,,,,,
-Seviper,258,stat_alignment,2,Jolly,26.7%,Speed,Sp. Atk,,,,,,
-Seviper,258,stat_alignment,3,Quiet,20.0%,Sp. Atk,Speed,,,,,,
-Seviper,258,stat_alignment,4,Brave,6.7%,Attack,Speed,,,,,,
-Seviper,258,stat_points,1,,33.3%,,,1,32,1,0,0,32
-Seviper,258,stat_points,2,,20.0%,,,32,0,0,0,0,32
-Seviper,258,stat_points,3,,13.3%,,,32,30,4,0,0,0
-Seviper,258,stat_points,4,,10.0%,,,2,32,0,32,0,0
-Seviper,258,stat_points,5,,10.0%,,,32,0,2,32,0,0
-Seviper,258,stat_points,6,,6.7%,,,32,0,2,0,0,32
-Seviper,258,stat_points,7,,6.7%,,,32,32,2,0,0,0
-Seviper,258,ability,1,Infiltrator,70.0%,,,,,,,,
-Seviper,258,ability,2,Shed Skin,30.0%,,,,,,,,
+Seviper,250,move,1,Poison Fang,73.7%,,,,,,,,
+Seviper,250,move,2,Poison Jab,63.2%,,,,,,,,
+Seviper,250,move,3,X-Scissor,63.2%,,,,,,,,
+Seviper,250,move,4,Toxic,63.2%,,,,,,,,
+Seviper,250,move,5,Protect,29.8%,,,,,,,,
+Seviper,250,move,6,Ice Fang,15.8%,,,,,,,,
+Seviper,250,move,7,Final Gambit,14.0%,,,,,,,,
+Seviper,250,move,8,Glare,12.3%,,,,,,,,
+Seviper,250,move,9,Gunk Shot,12.3%,,,,,,,,
+Seviper,250,move,10,Sludge Bomb,10.5%,,,,,,,,
+Seviper,250,held_item,1,Choice Band,63.2%,,,,,,,,
+Seviper,250,held_item,2,Choice Scarf,10.5%,,,,,,,,
+Seviper,250,held_item,3,Psychic Seed,7.0%,,,,,,,,
+Seviper,250,held_item,4,Poison Barb,5.3%,,,,,,,,
+Seviper,250,held_item,5,Expert Belt,5.3%,,,,,,,,
+Seviper,250,held_item,6,Life Orb,3.5%,,,,,,,,
+Seviper,250,held_item,7,Adrenaline Orb,3.5%,,,,,,,,
+Seviper,250,held_item,8,Mirror Herb,1.8%,,,,,,,,
+Seviper,250,teammate,1,Basculegion,,,,,,,,,
+Seviper,250,teammate,2,Salamence,,,,,,,,,
+Seviper,250,teammate,3,Golisopod,,,,,,,,,
+Seviper,250,teammate,4,Dondozo,,,,,,,,,
+Seviper,250,teammate,5,Tatsugiri-Stretchy,,,,,,,,,
+Seviper,250,teammate,6,Zangoose,,,,,,,,,
+Seviper,250,teammate,7,Latios,,,,,,,,,
+Seviper,250,teammate,8,Talonflame,,,,,,,,,
+Seviper,250,teammate,9,Indeedee-F,,,,,,,,,
+Seviper,250,teammate,10,Floette-Eternal,,,,,,,,,
+Seviper,250,stat_alignment,1,Adamant,71.9%,Attack,Sp. Atk,,,,,,
+Seviper,250,stat_alignment,2,Jolly,14.0%,Speed,Sp. Atk,,,,,,
+Seviper,250,stat_alignment,3,Quiet,10.5%,Sp. Atk,Speed,,,,,,
+Seviper,250,stat_alignment,4,Brave,3.5%,Attack,Speed,,,,,,
+Seviper,250,stat_points,1,,63.2%,,,1,32,1,0,0,32
+Seviper,250,stat_points,2,,10.5%,,,32,0,0,0,0,32
+Seviper,250,stat_points,3,,7.0%,,,32,30,4,0,0,0
+Seviper,250,stat_points,4,,5.3%,,,2,32,0,32,0,0
+Seviper,250,stat_points,5,,5.3%,,,32,0,2,32,0,0
+Seviper,250,stat_points,6,,3.5%,,,32,0,2,0,0,32
+Seviper,250,stat_points,7,,3.5%,,,32,32,2,0,0,0
+Seviper,250,stat_points,8,,1.8%,,,0,32,0,0,0,32
+Seviper,250,ability,1,Infiltrator,82.5%,,,,,,,,
+Seviper,250,ability,2,Shed Skin,17.5%,,,,,,,,

@@ -1,19 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Liepard,140,move,1,Fake Out,86.8%,,,,,,,,
-Liepard,140,move,2,Encore,85.2%,,,,,,,,
-Liepard,140,move,3,Screech,72.4%,,,,,,,,
-Liepard,140,move,4,Foul Play,57.8%,,,,,,,,
-Liepard,140,move,5,Fake Tears,25.8%,,,,,,,,
-Liepard,140,move,6,Charm,23.0%,,,,,,,,
-Liepard,140,move,7,Snarl,13.2%,,,,,,,,
-Liepard,140,move,8,Knock Off,11.4%,,,,,,,,
-Liepard,140,move,9,Yawn,7.0%,,,,,,,,
-Liepard,140,move,10,Protect,4.6%,,,,,,,,
-Liepard,140,held_item,1,Focus Sash,97.5%,,,,,,,,
-Liepard,140,held_item,2,Sitrus Berry,1.2%,,,,,,,,
-Liepard,140,held_item,3,Chople Berry,0.5%,,,,,,,,
-Liepard,140,held_item,4,Black Glasses,0.5%,,,,,,,,
-Liepard,140,held_item,5,Leftovers,0.2%,,,,,,,,
+Liepard,140,move,1,Fake Out,86.6%,,,,,,,,
+Liepard,140,move,2,Encore,85.4%,,,,,,,,
+Liepard,140,move,3,Screech,71.6%,,,,,,,,
+Liepard,140,move,4,Foul Play,55.2%,,,,,,,,
+Liepard,140,move,5,Charm,27.5%,,,,,,,,
+Liepard,140,move,6,Fake Tears,25.6%,,,,,,,,
+Liepard,140,move,7,Knock Off,13.1%,,,,,,,,
+Liepard,140,move,8,Snarl,11.8%,,,,,,,,
+Liepard,140,move,9,Yawn,6.6%,,,,,,,,
+Liepard,140,move,10,Protect,4.1%,,,,,,,,
+Liepard,140,held_item,1,Focus Sash,96.4%,,,,,,,,
+Liepard,140,held_item,2,Sitrus Berry,1.1%,,,,,,,,
+Liepard,140,held_item,3,Chople Berry,0.9%,,,,,,,,
+Liepard,140,held_item,4,Black Glasses,0.8%,,,,,,,,
+Liepard,140,held_item,5,Focus Band,0.6%,,,,,,,,
+Liepard,140,held_item,6,Leftovers,0.2%,,,,,,,,
+Liepard,140,held_item,7,Roseli Berry,0.2%,,,,,,,,
 Liepard,140,teammate,1,Rillaboom,,,,,,,,,
 Liepard,140,teammate,2,Farigiraf,,,,,,,,,
 Liepard,140,teammate,3,Regidrago,,,,,,,,,
@@ -23,25 +25,25 @@ Liepard,140,teammate,6,Staraptor,,,,,,,,,
 Liepard,140,teammate,7,Heatran,,,,,,,,,
 Liepard,140,teammate,8,Sinistcha,,,,,,,,,
 Liepard,140,teammate,9,Garchomp,,,,,,,,,
-Liepard,140,teammate,10,Zangoose,,,,,,,,,
-Liepard,140,stat_alignment,1,Timid,60.6%,Speed,Attack,,,,,,
-Liepard,140,stat_alignment,2,Jolly,27.9%,Speed,Sp. Atk,,,,,,
-Liepard,140,stat_alignment,3,Calm,5.3%,Sp. Def,Attack,,,,,,
-Liepard,140,stat_alignment,4,Hasty,3.3%,Speed,Defense,,,,,,
-Liepard,140,stat_alignment,5,Impish,1.2%,Defense,Sp. Atk,,,,,,
-Liepard,140,stat_alignment,6,Careful,0.7%,Sp. Def,Sp. Atk,,,,,,
-Liepard,140,stat_alignment,7,Adamant,0.5%,Attack,Sp. Atk,,,,,,
-Liepard,140,stat_alignment,8,Modest,0.2%,Sp. Atk,Attack,,,,,,
-Liepard,140,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
-Liepard,140,stat_points,1,,46.4%,,,2,0,32,0,0,32
-Liepard,140,stat_points,2,,16.0%,,,2,32,0,0,0,32
-Liepard,140,stat_points,3,,7.7%,,,32,0,0,0,2,32
-Liepard,140,stat_points,4,,4.9%,,,32,0,21,0,13,0
-Liepard,140,stat_points,5,,4.0%,,,2,0,0,32,0,32
-Liepard,140,stat_points,6,,3.2%,,,20,0,11,0,3,32
-Liepard,140,stat_points,7,,3.0%,,,18,0,8,0,8,32
-Liepard,140,stat_points,8,,2.6%,,,32,0,0,5,0,29
-Liepard,140,stat_points,9,,2.5%,,,0,0,1,32,1,32
-Liepard,140,stat_points,10,,2.3%,,,32,0,27,0,0,7
-Liepard,140,ability,1,Prankster,97.9%,,,,,,,,
-Liepard,140,ability,2,Unburden,2.1%,,,,,,,,
+Liepard,140,teammate,10,Sylveon,,,,,,,,,
+Liepard,140,stat_alignment,1,Timid,58.4%,Speed,Attack,,,,,,
+Liepard,140,stat_alignment,2,Jolly,30.5%,Speed,Sp. Atk,,,,,,
+Liepard,140,stat_alignment,3,Calm,4.7%,Sp. Def,Attack,,,,,,
+Liepard,140,stat_alignment,4,Hasty,2.9%,Speed,Defense,,,,,,
+Liepard,140,stat_alignment,5,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
+Liepard,140,stat_alignment,6,Impish,1.1%,Defense,Sp. Atk,,,,,,
+Liepard,140,stat_alignment,7,Adamant,0.6%,Attack,Sp. Atk,,,,,,
+Liepard,140,stat_alignment,8,Bold,0.6%,Defense,Attack,,,,,,
+Liepard,140,stat_alignment,9,Modest,0.2%,Sp. Atk,Attack,,,,,,
+Liepard,140,stat_points,1,,44.0%,,,2,0,32,0,0,32
+Liepard,140,stat_points,2,,16.9%,,,2,32,0,0,0,32
+Liepard,140,stat_points,3,,8.6%,,,32,0,0,0,2,32
+Liepard,140,stat_points,4,,4.2%,,,32,0,21,0,13,0
+Liepard,140,stat_points,5,,4.1%,,,18,0,8,0,8,32
+Liepard,140,stat_points,6,,3.5%,,,2,0,0,32,0,32
+Liepard,140,stat_points,7,,2.7%,,,20,0,11,0,3,32
+Liepard,140,stat_points,8,,2.6%,,,0,0,1,32,1,32
+Liepard,140,stat_points,9,,2.3%,,,32,0,0,5,0,29
+Liepard,140,stat_points,10,,2.0%,,,32,0,2,0,0,32
+Liepard,140,ability,1,Prankster,98.0%,,,,,,,,
+Liepard,140,ability,2,Unburden,2.0%,,,,,,,,

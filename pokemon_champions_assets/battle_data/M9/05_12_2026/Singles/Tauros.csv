@@ -1,41 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tauros,272,move,1,Earthquake,54.3%,,,,,,,,
-Tauros,272,move,2,Close Combat,51.4%,,,,,,,,
-Tauros,272,move,3,Fire Blast,37.1%,,,,,,,,
-Tauros,272,move,4,Body Slam,37.1%,,,,,,,,
-Tauros,272,move,5,Blizzard,37.1%,,,,,,,,
-Tauros,272,move,6,Throat Chop,31.4%,,,,,,,,
-Tauros,272,move,7,Ice Beam,28.6%,,,,,,,,
-Tauros,272,move,8,Double-Edge,22.9%,,,,,,,,
-Tauros,272,move,9,Rock Slide,20.0%,,,,,,,,
-Tauros,272,move,10,Wild Charge,14.3%,,,,,,,,
-Tauros,272,held_item,1,Life Orb,48.6%,,,,,,,,
-Tauros,272,held_item,2,Choice Band,20.0%,,,,,,,,
-Tauros,272,held_item,3,Assault Vest,11.4%,,,,,,,,
-Tauros,272,held_item,4,Mirror Herb,8.6%,,,,,,,,
-Tauros,272,held_item,5,Focus Sash,8.6%,,,,,,,,
-Tauros,272,teammate,1,Cobalion,,,,,,,,,
-Tauros,272,teammate,2,Medicham,,,,,,,,,
-Tauros,272,teammate,3,Araquanid,,,,,,,,,
-Tauros,272,teammate,4,Appletun,,,,,,,,,
-Tauros,272,teammate,5,Morpeko,,,,,,,,,
-Tauros,272,teammate,6,Heatran,,,,,,,,,
-Tauros,272,teammate,7,Flygon,,,,,,,,,
-Tauros,272,teammate,8,Seviper,,,,,,,,,
-Tauros,272,teammate,9,Conkeldurr,,,,,,,,,
-Tauros,272,teammate,10,Alcremie,,,,,,,,,
-Tauros,272,stat_alignment,1,Naive,57.1%,Speed,Sp. Def,,,,,,
-Tauros,272,stat_alignment,2,Jolly,22.9%,Speed,Sp. Atk,,,,,,
-Tauros,272,stat_alignment,3,Hasty,8.6%,Speed,Defense,,,,,,
-Tauros,272,stat_alignment,4,Modest,8.6%,Sp. Atk,Attack,,,,,,
-Tauros,272,stat_alignment,5,Lonely,2.9%,Attack,Defense,,,,,,
-Tauros,272,stat_points,1,,37.1%,,,1,23,0,10,0,32
-Tauros,272,stat_points,2,,20.0%,,,1,32,0,1,0,32
-Tauros,272,stat_points,3,,11.4%,,,1,32,1,0,0,32
-Tauros,272,stat_points,4,,8.6%,,,0,0,0,32,0,32
-Tauros,272,stat_points,5,,8.6%,,,0,32,0,0,0,32
-Tauros,272,stat_points,6,,8.6%,,,1,0,25,0,8,32
-Tauros,272,stat_points,7,,2.9%,,,0,32,0,0,2,32
-Tauros,272,stat_points,8,,2.9%,,,2,32,0,0,0,32
-Tauros,272,ability,1,Sheer Force,80.0%,,,,,,,,
-Tauros,272,ability,2,Intimidate,20.0%,,,,,,,,
+Tauros,263,move,1,Earthquake,60.8%,,,,,,,,
+Tauros,263,move,2,Close Combat,41.8%,,,,,,,,
+Tauros,263,move,3,Ice Beam,40.5%,,,,,,,,
+Tauros,263,move,4,Fire Blast,36.7%,,,,,,,,
+Tauros,263,move,5,Body Slam,36.7%,,,,,,,,
+Tauros,263,move,6,Raging Bull,34.2%,,,,,,,,
+Tauros,263,move,7,Throat Chop,21.5%,,,,,,,,
+Tauros,263,move,8,Iron Head,20.3%,,,,,,,,
+Tauros,263,move,9,Double-Edge,17.7%,,,,,,,,
+Tauros,263,move,10,Whirlpool,16.5%,,,,,,,,
+Tauros,263,held_item,1,Life Orb,41.8%,,,,,,,,
+Tauros,263,held_item,2,Assault Vest,21.5%,,,,,,,,
+Tauros,263,held_item,3,Choice Band,16.5%,,,,,,,,
+Tauros,263,held_item,4,Rocky Helmet,11.4%,,,,,,,,
+Tauros,263,held_item,5,Mirror Herb,3.8%,,,,,,,,
+Tauros,263,held_item,6,Focus Sash,3.8%,,,,,,,,
+Tauros,263,teammate,1,Indeedee,,,,,,,,,
+Tauros,263,teammate,2,Zoroark-Hisui,,,,,,,,,
+Tauros,263,teammate,3,Diggersby,,,,,,,,,
+Tauros,263,teammate,4,Wyrdeer,,,,,,,,,
+Tauros,263,teammate,5,Cobalion,,,,,,,,,
+Tauros,263,teammate,6,Meganium,,,,,,,,,
+Tauros,263,teammate,7,Skarmory,,,,,,,,,
+Tauros,263,teammate,8,Pelipper,,,,,,,,,
+Tauros,263,teammate,9,Medicham,,,,,,,,,
+Tauros,263,teammate,10,Flygon,,,,,,,,,
+Tauros,263,stat_alignment,1,Naive,53.2%,Speed,Sp. Def,,,,,,
+Tauros,263,stat_alignment,2,Jolly,38.0%,Speed,Sp. Atk,,,,,,
+Tauros,263,stat_alignment,3,Hasty,3.8%,Speed,Defense,,,,,,
+Tauros,263,stat_alignment,4,Modest,3.8%,Sp. Atk,Attack,,,,,,
+Tauros,263,stat_alignment,5,Lonely,1.3%,Attack,Defense,,,,,,
+Tauros,263,stat_points,1,,36.7%,,,1,23,0,10,0,32
+Tauros,263,stat_points,2,,16.5%,,,1,32,0,1,0,32
+Tauros,263,stat_points,3,,16.5%,,,32,2,0,0,0,32
+Tauros,263,stat_points,4,,11.4%,,,1,32,0,0,1,32
+Tauros,263,stat_points,5,,5.1%,,,1,32,1,0,0,32
+Tauros,263,stat_points,6,,3.8%,,,0,0,0,32,0,32
+Tauros,263,stat_points,7,,3.8%,,,0,32,0,0,0,32
+Tauros,263,stat_points,8,,3.8%,,,1,0,25,0,8,32
+Tauros,263,stat_points,9,,1.3%,,,0,32,0,0,2,32
+Tauros,263,stat_points,10,,1.3%,,,2,32,0,0,0,32
+Tauros,263,ability,1,Sheer Force,63.3%,,,,,,,,
+Tauros,263,ability,2,Intimidate,36.7%,,,,,,,,

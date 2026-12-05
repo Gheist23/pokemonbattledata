@@ -1,43 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Emolga,185,move,1,Tailwind,100.0%,,,,,,,,
-Emolga,185,move,2,Encore,61.6%,,,,,,,,
-Emolga,185,move,3,Protect,43.5%,,,,,,,,
-Emolga,185,move,4,Nuzzle,40.5%,,,,,,,,
-Emolga,185,move,5,Air Slash,35.3%,,,,,,,,
-Emolga,185,move,6,Thunderbolt,31.0%,,,,,,,,
-Emolga,185,move,7,Discharge,22.4%,,,,,,,,
-Emolga,185,move,8,Charm,12.5%,,,,,,,,
-Emolga,185,move,9,Rain Dance,11.6%,,,,,,,,
-Emolga,185,move,10,Electroweb,9.5%,,,,,,,,
-Emolga,185,held_item,1,Focus Sash,62.5%,,,,,,,,
-Emolga,185,held_item,2,Sitrus Berry,22.0%,,,,,,,,
-Emolga,185,held_item,3,Bright Powder,10.8%,,,,,,,,
-Emolga,185,held_item,4,Rocky Helmet,2.6%,,,,,,,,
-Emolga,185,held_item,5,Adrenaline Orb,1.3%,,,,,,,,
-Emolga,185,held_item,6,King's Rock,0.9%,,,,,,,,
-Emolga,185,teammate,1,Kingambit,,,,,,,,,
-Emolga,185,teammate,2,Gholdengo,,,,,,,,,
-Emolga,185,teammate,3,Primarina,,,,,,,,,
-Emolga,185,teammate,4,Dondozo,,,,,,,,,
-Emolga,185,teammate,5,Baxcalibur,,,,,,,,,
-Emolga,185,teammate,6,Rillaboom,,,,,,,,,
-Emolga,185,teammate,7,Sneasler,,,,,,,,,
-Emolga,185,teammate,8,Heatran,,,,,,,,,
-Emolga,185,teammate,9,Zangoose,,,,,,,,,
-Emolga,185,teammate,10,Tatsugiri-Stretchy,,,,,,,,,
-Emolga,185,stat_alignment,1,Timid,93.5%,Speed,Attack,,,,,,
-Emolga,185,stat_alignment,2,Jolly,3.0%,Speed,Sp. Atk,,,,,,
-Emolga,185,stat_alignment,3,Careful,2.6%,Sp. Def,Sp. Atk,,,,,,
-Emolga,185,stat_alignment,4,Hasty,0.9%,Speed,Defense,,,,,,
-Emolga,185,stat_points,1,,30.6%,,,2,0,0,32,0,32
-Emolga,185,stat_points,2,,22.0%,,,32,0,1,0,1,32
-Emolga,185,stat_points,3,,16.4%,,,1,0,1,32,0,32
-Emolga,185,stat_points,4,,9.5%,,,8,0,0,32,0,26
-Emolga,185,stat_points,5,,6.9%,,,29,0,0,5,0,32
-Emolga,185,stat_points,6,,2.6%,,,0,2,32,0,0,32
-Emolga,185,stat_points,7,,2.6%,,,31,1,1,0,1,32
-Emolga,185,stat_points,8,,2.6%,,,32,0,0,2,0,32
-Emolga,185,stat_points,9,,1.7%,,,30,0,0,4,0,32
-Emolga,185,stat_points,10,,0.9%,,,0,0,0,32,0,32
-Emolga,185,ability,1,Motor Drive,98.3%,,,,,,,,
-Emolga,185,ability,2,Static,1.7%,,,,,,,,
+Emolga,182,move,1,Tailwind,100.0%,,,,,,,,
+Emolga,182,move,2,Encore,57.5%,,,,,,,,
+Emolga,182,move,3,Nuzzle,42.9%,,,,,,,,
+Emolga,182,move,4,Protect,41.0%,,,,,,,,
+Emolga,182,move,5,Air Slash,36.6%,,,,,,,,
+Emolga,182,move,6,Thunderbolt,26.9%,,,,,,,,
+Emolga,182,move,7,Discharge,25.0%,,,,,,,,
+Emolga,182,move,8,Charm,13.4%,,,,,,,,
+Emolga,182,move,9,Taunt,11.9%,,,,,,,,
+Emolga,182,move,10,Rain Dance,10.1%,,,,,,,,
+Emolga,182,held_item,1,Focus Sash,63.1%,,,,,,,,
+Emolga,182,held_item,2,Sitrus Berry,21.6%,,,,,,,,
+Emolga,182,held_item,3,Bright Powder,10.8%,,,,,,,,
+Emolga,182,held_item,4,Rocky Helmet,2.2%,,,,,,,,
+Emolga,182,held_item,5,Adrenaline Orb,1.1%,,,,,,,,
+Emolga,182,held_item,6,King's Rock,0.7%,,,,,,,,
+Emolga,182,held_item,7,Yache Berry,0.4%,,,,,,,,
+Emolga,182,teammate,1,Kingambit,,,,,,,,,
+Emolga,182,teammate,2,Gholdengo,,,,,,,,,
+Emolga,182,teammate,3,Primarina,,,,,,,,,
+Emolga,182,teammate,4,Dondozo,,,,,,,,,
+Emolga,182,teammate,5,Baxcalibur,,,,,,,,,
+Emolga,182,teammate,6,Heatran,,,,,,,,,
+Emolga,182,teammate,7,Rillaboom,,,,,,,,,
+Emolga,182,teammate,8,Raichu,,,,,,,,,
+Emolga,182,teammate,9,Scizor,,,,,,,,,
+Emolga,182,teammate,10,Sneasler,,,,,,,,,
+Emolga,182,stat_alignment,1,Timid,91.4%,Speed,Attack,,,,,,
+Emolga,182,stat_alignment,2,Jolly,5.6%,Speed,Sp. Atk,,,,,,
+Emolga,182,stat_alignment,3,Careful,2.2%,Sp. Def,Sp. Atk,,,,,,
+Emolga,182,stat_alignment,4,Hasty,0.7%,Speed,Defense,,,,,,
+Emolga,182,stat_points,1,,26.5%,,,2,0,0,32,0,32
+Emolga,182,stat_points,2,,19.4%,,,32,0,1,0,1,32
+Emolga,182,stat_points,3,,14.2%,,,1,0,1,32,0,32
+Emolga,182,stat_points,4,,13.8%,,,8,0,0,32,0,26
+Emolga,182,stat_points,5,,6.0%,,,29,0,0,5,0,32
+Emolga,182,stat_points,6,,4.1%,,,31,0,0,0,3,32
+Emolga,182,stat_points,7,,3.4%,,,29,0,5,0,0,32
+Emolga,182,stat_points,8,,2.2%,,,0,2,32,0,0,32
+Emolga,182,stat_points,9,,2.2%,,,31,1,1,0,1,32
+Emolga,182,stat_points,10,,2.2%,,,32,0,0,2,0,32
+Emolga,182,ability,1,Motor Drive,98.1%,,,,,,,,
+Emolga,182,ability,2,Static,1.9%,,,,,,,,

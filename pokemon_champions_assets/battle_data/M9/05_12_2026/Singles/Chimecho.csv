@@ -1,41 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Chimecho,146,move,1,Recover,97.2%,,,,,,,,
-Chimecho,146,move,2,Psychic Noise,56.0%,,,,,,,,
-Chimecho,146,move,3,Calm Mind,54.8%,,,,,,,,
-Chimecho,146,move,4,Boomburst,31.5%,,,,,,,,
-Chimecho,146,move,5,Cosmic Power,25.9%,,,,,,,,
-Chimecho,146,move,6,Stored Power,24.6%,,,,,,,,
-Chimecho,146,move,7,Dazzling Gleam,21.3%,,,,,,,,
-Chimecho,146,move,8,Baton Pass,10.4%,,,,,,,,
-Chimecho,146,move,9,Future Sight,8.2%,,,,,,,,
-Chimecho,146,move,10,Metal Sound,7.7%,,,,,,,,
-Chimecho,146,held_item,1,Chimechite,95.1%,,,,,,,,
-Chimecho,146,held_item,2,Sitrus Berry,2.8%,,,,,,,,
-Chimecho,146,held_item,3,Lum Berry,1.0%,,,,,,,,
-Chimecho,146,held_item,4,Rocky Helmet,1.0%,,,,,,,,
-Chimecho,146,held_item,5,Weakness Policy,0.2%,,,,,,,,
-Chimecho,146,teammate,1,Garchomp,,,,,,,,,
-Chimecho,146,teammate,2,Heatran,,,,,,,,,
-Chimecho,146,teammate,3,Dondozo,,,,,,,,,
-Chimecho,146,teammate,4,Gliscor,,,,,,,,,
-Chimecho,146,teammate,5,Primarina,,,,,,,,,
-Chimecho,146,teammate,6,Toxapex,,,,,,,,,
-Chimecho,146,teammate,7,Grimmsnarl,,,,,,,,,
-Chimecho,146,teammate,8,Tyranitar,,,,,,,,,
-Chimecho,146,teammate,9,Regieleki,,,,,,,,,
-Chimecho,146,teammate,10,Emboar,,,,,,,,,
-Chimecho,146,stat_alignment,1,Bold,50.0%,Defense,Attack,,,,,,
-Chimecho,146,stat_alignment,2,Calm,26.1%,Sp. Def,Attack,,,,,,
-Chimecho,146,stat_alignment,3,Modest,23.8%,Sp. Atk,Attack,,,,,,
-Chimecho,146,stat_alignment,4,Quiet,0.1%,Sp. Atk,Speed,,,,,,
-Chimecho,146,stat_points,1,,7.6%,,,25,0,20,8,5,8
-Chimecho,146,stat_points,2,,6.3%,,,32,0,2,0,32,0
-Chimecho,146,stat_points,3,,5.4%,,,32,0,21,5,0,8
-Chimecho,146,stat_points,4,,5.3%,,,32,0,32,0,2,0
-Chimecho,146,stat_points,5,,5.2%,,,31,0,20,0,12,3
-Chimecho,146,stat_points,6,,5.0%,,,32,0,30,0,4,0
-Chimecho,146,stat_points,7,,4.6%,,,32,0,4,0,30,0
-Chimecho,146,stat_points,8,,4.4%,,,32,0,20,0,14,0
-Chimecho,146,stat_points,9,,4.0%,,,32,0,0,8,21,5
-Chimecho,146,stat_points,10,,3.3%,,,32,0,5,0,29,0
-Chimecho,146,ability,1,Levitate,100.0%,,,,,,,,
+Chimecho,149,move,1,Recover,96.0%,,,,,,,,
+Chimecho,149,move,2,Calm Mind,55.7%,,,,,,,,
+Chimecho,149,move,3,Psychic Noise,54.6%,,,,,,,,
+Chimecho,149,move,4,Boomburst,31.9%,,,,,,,,
+Chimecho,149,move,5,Cosmic Power,25.1%,,,,,,,,
+Chimecho,149,move,6,Stored Power,24.9%,,,,,,,,
+Chimecho,149,move,7,Dazzling Gleam,21.5%,,,,,,,,
+Chimecho,149,move,8,Baton Pass,9.8%,,,,,,,,
+Chimecho,149,move,9,Future Sight,8.5%,,,,,,,,
+Chimecho,149,move,10,Metal Sound,7.2%,,,,,,,,
+Chimecho,149,held_item,1,Chimechite,94.4%,,,,,,,,
+Chimecho,149,held_item,2,Sitrus Berry,2.4%,,,,,,,,
+Chimecho,149,held_item,3,Lum Berry,1.5%,,,,,,,,
+Chimecho,149,held_item,4,Rocky Helmet,0.8%,,,,,,,,
+Chimecho,149,held_item,5,Leftovers,0.4%,,,,,,,,
+Chimecho,149,held_item,6,Colbur Berry,0.3%,,,,,,,,
+Chimecho,149,held_item,7,Weakness Policy,0.1%,,,,,,,,
+Chimecho,149,held_item,8,Focus Sash,0.1%,,,,,,,,
+Chimecho,149,teammate,1,Garchomp,,,,,,,,,
+Chimecho,149,teammate,2,Heatran,,,,,,,,,
+Chimecho,149,teammate,3,Dondozo,,,,,,,,,
+Chimecho,149,teammate,4,Gliscor,,,,,,,,,
+Chimecho,149,teammate,5,Primarina,,,,,,,,,
+Chimecho,149,teammate,6,Toxapex,,,,,,,,,
+Chimecho,149,teammate,7,Tyranitar,,,,,,,,,
+Chimecho,149,teammate,8,Grimmsnarl,,,,,,,,,
+Chimecho,149,teammate,9,Emboar,,,,,,,,,
+Chimecho,149,teammate,10,Dragonite,,,,,,,,,
+Chimecho,149,stat_alignment,1,Bold,49.5%,Defense,Attack,,,,,,
+Chimecho,149,stat_alignment,2,Calm,25.5%,Sp. Def,Attack,,,,,,
+Chimecho,149,stat_alignment,3,Modest,24.4%,Sp. Atk,Attack,,,,,,
+Chimecho,149,stat_alignment,4,Impish,0.5%,Defense,Sp. Atk,,,,,,
+Chimecho,149,stat_alignment,5,Quiet,0.1%,Sp. Atk,Speed,,,,,,
+Chimecho,149,stat_alignment,6,Relaxed,0.1%,Defense,Speed,,,,,,
+Chimecho,149,stat_points,1,,8.2%,,,25,0,20,8,5,8
+Chimecho,149,stat_points,2,,5.7%,,,32,0,2,0,32,0
+Chimecho,149,stat_points,3,,4.9%,,,31,0,20,0,12,3
+Chimecho,149,stat_points,4,,4.8%,,,32,0,4,0,30,0
+Chimecho,149,stat_points,5,,4.8%,,,32,0,30,0,4,0
+Chimecho,149,stat_points,6,,4.8%,,,32,0,32,0,2,0
+Chimecho,149,stat_points,7,,4.7%,,,32,0,21,5,0,8
+Chimecho,149,stat_points,8,,3.9%,,,32,0,0,8,21,5
+Chimecho,149,stat_points,9,,3.8%,,,32,0,20,0,14,0
+Chimecho,149,stat_points,10,,3.0%,,,32,0,5,0,29,0
+Chimecho,149,ability,1,Levitate,100.0%,,,,,,,,

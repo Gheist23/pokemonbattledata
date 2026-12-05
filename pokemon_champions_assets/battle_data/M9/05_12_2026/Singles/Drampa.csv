@@ -1,43 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Drampa,244,move,1,Flamethrower,99.2%,,,,,,,,
-Drampa,244,move,2,Draco Meteor,63.0%,,,,,,,,
-Drampa,244,move,3,Hyper Voice,55.1%,,,,,,,,
-Drampa,244,move,4,Thunderbolt,54.3%,,,,,,,,
-Drampa,244,move,5,Earth Power,38.6%,,,,,,,,
-Drampa,244,move,6,Dragon Pulse,34.6%,,,,,,,,
-Drampa,244,move,7,Glare,30.7%,,,,,,,,
-Drampa,244,move,8,Ice Beam,15.0%,,,,,,,,
-Drampa,244,move,9,Amnesia,3.9%,,,,,,,,
-Drampa,244,move,10,Roost,3.9%,,,,,,,,
-Drampa,244,held_item,1,Leftovers,32.3%,,,,,,,,
-Drampa,244,held_item,2,Focus Sash,30.7%,,,,,,,,
-Drampa,244,held_item,3,Drampanite,11.0%,,,,,,,,
-Drampa,244,held_item,4,Assault Vest,11.0%,,,,,,,,
-Drampa,244,held_item,5,Sitrus Berry,3.1%,,,,,,,,
-Drampa,244,held_item,6,Choice Specs,2.4%,,,,,,,,
-Drampa,244,held_item,7,Weakness Policy,0.8%,,,,,,,,
+Drampa,244,move,1,Flamethrower,99.4%,,,,,,,,
+Drampa,244,move,2,Draco Meteor,58.7%,,,,,,,,
+Drampa,244,move,3,Thunderbolt,54.2%,,,,,,,,
+Drampa,244,move,4,Hyper Voice,52.3%,,,,,,,,
+Drampa,244,move,5,Earth Power,43.2%,,,,,,,,
+Drampa,244,move,6,Dragon Pulse,35.5%,,,,,,,,
+Drampa,244,move,7,Glare,32.3%,,,,,,,,
+Drampa,244,move,8,Ice Beam,16.1%,,,,,,,,
+Drampa,244,move,9,Roost,3.9%,,,,,,,,
+Drampa,244,move,10,Amnesia,3.2%,,,,,,,,
+Drampa,244,held_item,1,Focus Sash,32.3%,,,,,,,,
+Drampa,244,held_item,2,Leftovers,31.0%,,,,,,,,
+Drampa,244,held_item,3,Drampanite,14.2%,,,,,,,,
+Drampa,244,held_item,4,Assault Vest,9.0%,,,,,,,,
+Drampa,244,held_item,5,Choice Specs,3.2%,,,,,,,,
+Drampa,244,held_item,6,Sitrus Berry,2.6%,,,,,,,,
+Drampa,244,held_item,7,Weakness Policy,0.6%,,,,,,,,
 Drampa,244,teammate,1,Gengar,,,,,,,,,
 Drampa,244,teammate,2,Archaludon,,,,,,,,,
 Drampa,244,teammate,3,Garchomp,,,,,,,,,
 Drampa,244,teammate,4,Swampert,,,,,,,,,
-Drampa,244,teammate,5,Cinderace,,,,,,,,,
-Drampa,244,teammate,6,Pelipper,,,,,,,,,
-Drampa,244,teammate,7,Mr. Rime,,,,,,,,,
+Drampa,244,teammate,5,Pelipper,,,,,,,,,
+Drampa,244,teammate,6,Mr. Rime,,,,,,,,,
+Drampa,244,teammate,7,Cinderace,,,,,,,,,
 Drampa,244,teammate,8,Sylveon,,,,,,,,,
 Drampa,244,teammate,9,Sharpedo,,,,,,,,,
-Drampa,244,teammate,10,Lucario,,,,,,,,,
-Drampa,244,stat_alignment,1,Modest,80.3%,Sp. Atk,Attack,,,,,,
-Drampa,244,stat_alignment,2,Quiet,11.0%,Sp. Atk,Speed,,,,,,
-Drampa,244,stat_alignment,3,Relaxed,4.7%,Defense,Speed,,,,,,
-Drampa,244,stat_alignment,4,Bold,3.9%,Defense,Attack,,,,,,
-Drampa,244,stat_points,1,,32.3%,,,32,0,4,27,3,0
-Drampa,244,stat_points,2,,30.7%,,,2,0,0,32,0,32
-Drampa,244,stat_points,3,,15.0%,,,32,0,0,32,0,2
-Drampa,244,stat_points,4,,8.7%,,,32,0,2,32,0,0
-Drampa,244,stat_points,5,,4.7%,,,10,0,32,0,24,0
-Drampa,244,stat_points,6,,3.9%,,,32,0,32,0,2,0
-Drampa,244,stat_points,7,,2.4%,,,31,0,0,27,0,8
-Drampa,244,stat_points,8,,2.4%,,,32,0,1,32,1,0
-Drampa,244,ability,1,Berserk,62.2%,,,,,,,,
-Drampa,244,ability,2,Sap Sipper,35.4%,,,,,,,,
-Drampa,244,ability,3,Cloud Nine,2.4%,,,,,,,,
+Drampa,244,teammate,10,Basculegion,,,,,,,,,
+Drampa,244,stat_alignment,1,Modest,79.4%,Sp. Atk,Attack,,,,,,
+Drampa,244,stat_alignment,2,Quiet,13.5%,Sp. Atk,Speed,,,,,,
+Drampa,244,stat_alignment,3,Relaxed,3.9%,Defense,Speed,,,,,,
+Drampa,244,stat_alignment,4,Bold,3.2%,Defense,Attack,,,,,,
+Drampa,244,stat_points,1,,32.3%,,,2,0,0,32,0,32
+Drampa,244,stat_points,2,,31.0%,,,32,0,4,27,3,0
+Drampa,244,stat_points,3,,12.3%,,,32,0,0,32,0,2
+Drampa,244,stat_points,4,,11.0%,,,32,0,2,32,0,0
+Drampa,244,stat_points,5,,3.9%,,,10,0,32,0,24,0
+Drampa,244,stat_points,6,,3.2%,,,31,0,0,27,0,8
+Drampa,244,stat_points,7,,3.2%,,,32,0,32,0,2,0
+Drampa,244,stat_points,8,,1.9%,,,32,0,1,32,1,0
+Drampa,244,stat_points,9,,0.6%,,,32,0,0,32,2,0
+Drampa,244,stat_points,10,,0.6%,,,32,0,10,6,18,0
+Drampa,244,ability,1,Berserk,67.1%,,,,,,,,
+Drampa,244,ability,2,Sap Sipper,29.7%,,,,,,,,
+Drampa,244,ability,3,Cloud Nine,3.2%,,,,,,,,

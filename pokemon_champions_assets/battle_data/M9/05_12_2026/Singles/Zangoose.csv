@@ -1,52 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Zangoose,24,move,1,Facade,96.5%,,,,,,,,
-Zangoose,24,move,2,Fake Out,93.2%,,,,,,,,
-Zangoose,24,move,3,Quick Attack,72.1%,,,,,,,,
-Zangoose,24,move,4,Fire Punch,65.8%,,,,,,,,
-Zangoose,24,move,5,Close Combat,30.6%,,,,,,,,
-Zangoose,24,move,6,Knock Off,20.7%,,,,,,,,
-Zangoose,24,move,7,Throat Chop,4.0%,,,,,,,,
-Zangoose,24,move,8,Shadow Claw,3.9%,,,,,,,,
-Zangoose,24,move,9,Agility,1.8%,,,,,,,,
-Zangoose,24,move,10,Swords Dance,1.6%,,,,,,,,
-Zangoose,24,held_item,1,Toxic Orb,99.2%,,,,,,,,
-Zangoose,24,held_item,2,Life Orb,0.2%,,,,,,,,
-Zangoose,24,held_item,3,Choice Scarf,0.2%,,,,,,,,
-Zangoose,24,held_item,4,Sitrus Berry,0.1%,,,,,,,,
-Zangoose,24,held_item,5,Silk Scarf,0.1%,,,,,,,,
-Zangoose,24,held_item,6,Choice Band,0.1%,,,,,,,,
-Zangoose,24,held_item,7,Flame Orb,0.0%,,,,,,,,
-Zangoose,24,held_item,8,Focus Sash,0.0%,,,,,,,,
-Zangoose,24,held_item,9,Normal Gem,0.0%,,,,,,,,
-Zangoose,24,teammate,1,Primarina,,,,,,,,,
-Zangoose,24,teammate,2,Golisopod,,,,,,,,,
-Zangoose,24,teammate,3,Heatran,,,,,,,,,
-Zangoose,24,teammate,4,Garchomp,,,,,,,,,
-Zangoose,24,teammate,5,Latios,,,,,,,,,
-Zangoose,24,teammate,6,Latias,,,,,,,,,
-Zangoose,24,teammate,7,Salamence,,,,,,,,,
-Zangoose,24,teammate,8,Regieleki,,,,,,,,,
-Zangoose,24,teammate,9,Greninja-Bond,,,,,,,,,
-Zangoose,24,teammate,10,Hippowdon,,,,,,,,,
-Zangoose,24,stat_alignment,1,Adamant,67.5%,Attack,Sp. Atk,,,,,,
-Zangoose,24,stat_alignment,2,Jolly,30.2%,Speed,Sp. Atk,,,,,,
-Zangoose,24,stat_alignment,3,Lonely,0.6%,Attack,Defense,,,,,,
-Zangoose,24,stat_alignment,4,Brave,0.5%,Attack,Speed,,,,,,
-Zangoose,24,stat_alignment,5,Naughty,0.5%,Attack,Sp. Def,,,,,,
-Zangoose,24,stat_alignment,6,Hasty,0.2%,Speed,Defense,,,,,,
-Zangoose,24,stat_alignment,7,Impish,0.2%,Defense,Sp. Atk,,,,,,
-Zangoose,24,stat_alignment,8,Timid,0.2%,Speed,Attack,,,,,,
-Zangoose,24,stat_alignment,9,Naive,0.1%,Speed,Sp. Def,,,,,,
-Zangoose,24,stat_alignment,10,Rash,0.0%,Sp. Atk,Sp. Def,,,,,,
-Zangoose,24,stat_points,1,,34.5%,,,2,32,0,0,0,32
-Zangoose,24,stat_points,2,,18.4%,,,1,32,1,0,0,32
-Zangoose,24,stat_points,3,,12.0%,,,31,32,0,0,0,3
-Zangoose,24,stat_points,4,,5.1%,,,1,32,0,0,1,32
-Zangoose,24,stat_points,5,,4.5%,,,32,32,0,0,0,2
-Zangoose,24,stat_points,6,,3.2%,,,0,32,2,0,0,32
-Zangoose,24,stat_points,7,,1.7%,,,27,32,0,0,0,7
-Zangoose,24,stat_points,8,,1.5%,,,0,32,0,0,2,32
-Zangoose,24,stat_points,9,,1.4%,,,0,32,0,0,0,32
-Zangoose,24,stat_points,10,,1.2%,,,32,32,2,0,0,0
-Zangoose,24,ability,1,Toxic Boost,99.4%,,,,,,,,
-Zangoose,24,ability,2,Immunity,0.6%,,,,,,,,
+Zangoose,23,move,1,Facade,96.3%,,,,,,,,
+Zangoose,23,move,2,Fake Out,92.9%,,,,,,,,
+Zangoose,23,move,3,Quick Attack,72.1%,,,,,,,,
+Zangoose,23,move,4,Fire Punch,65.5%,,,,,,,,
+Zangoose,23,move,5,Close Combat,30.2%,,,,,,,,
+Zangoose,23,move,6,Knock Off,21.1%,,,,,,,,
+Zangoose,23,move,7,Throat Chop,4.0%,,,,,,,,
+Zangoose,23,move,8,Shadow Claw,3.9%,,,,,,,,
+Zangoose,23,move,9,Agility,2.0%,,,,,,,,
+Zangoose,23,move,10,Swords Dance,1.7%,,,,,,,,
+Zangoose,23,held_item,1,Toxic Orb,99.1%,,,,,,,,
+Zangoose,23,held_item,2,Choice Scarf,0.3%,,,,,,,,
+Zangoose,23,held_item,3,Life Orb,0.2%,,,,,,,,
+Zangoose,23,held_item,4,Sitrus Berry,0.1%,,,,,,,,
+Zangoose,23,held_item,5,Silk Scarf,0.1%,,,,,,,,
+Zangoose,23,held_item,6,Choice Band,0.0%,,,,,,,,
+Zangoose,23,held_item,7,Flame Orb,0.0%,,,,,,,,
+Zangoose,23,held_item,8,Focus Sash,0.0%,,,,,,,,
+Zangoose,23,held_item,9,Grassy Seed,0.0%,,,,,,,,
+Zangoose,23,held_item,10,Normal Gem,0.0%,,,,,,,,
+Zangoose,23,teammate,1,Primarina,,,,,,,,,
+Zangoose,23,teammate,2,Golisopod,,,,,,,,,
+Zangoose,23,teammate,3,Heatran,,,,,,,,,
+Zangoose,23,teammate,4,Garchomp,,,,,,,,,
+Zangoose,23,teammate,5,Latios,,,,,,,,,
+Zangoose,23,teammate,6,Latias,,,,,,,,,
+Zangoose,23,teammate,7,Salamence,,,,,,,,,
+Zangoose,23,teammate,8,Regieleki,,,,,,,,,
+Zangoose,23,teammate,9,Hippowdon,,,,,,,,,
+Zangoose,23,teammate,10,Greninja-Bond,,,,,,,,,
+Zangoose,23,stat_alignment,1,Adamant,66.9%,Attack,Sp. Atk,,,,,,
+Zangoose,23,stat_alignment,2,Jolly,30.8%,Speed,Sp. Atk,,,,,,
+Zangoose,23,stat_alignment,3,Lonely,0.6%,Attack,Defense,,,,,,
+Zangoose,23,stat_alignment,4,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Zangoose,23,stat_alignment,5,Brave,0.4%,Attack,Speed,,,,,,
+Zangoose,23,stat_alignment,6,Hasty,0.3%,Speed,Defense,,,,,,
+Zangoose,23,stat_alignment,7,Timid,0.2%,Speed,Attack,,,,,,
+Zangoose,23,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
+Zangoose,23,stat_alignment,9,Naive,0.1%,Speed,Sp. Def,,,,,,
+Zangoose,23,stat_alignment,10,Rash,0.0%,Sp. Atk,Sp. Def,,,,,,
+Zangoose,23,stat_points,1,,34.9%,,,2,32,0,0,0,32
+Zangoose,23,stat_points,2,,18.3%,,,1,32,1,0,0,32
+Zangoose,23,stat_points,3,,11.6%,,,31,32,0,0,0,3
+Zangoose,23,stat_points,4,,5.2%,,,1,32,0,0,1,32
+Zangoose,23,stat_points,5,,4.5%,,,32,32,0,0,0,2
+Zangoose,23,stat_points,6,,3.3%,,,0,32,2,0,0,32
+Zangoose,23,stat_points,7,,1.6%,,,27,32,0,0,0,7
+Zangoose,23,stat_points,8,,1.6%,,,0,32,0,0,2,32
+Zangoose,23,stat_points,9,,1.5%,,,0,32,0,0,0,32
+Zangoose,23,stat_points,10,,1.2%,,,32,32,2,0,0,0
+Zangoose,23,ability,1,Toxic Boost,99.3%,,,,,,,,
+Zangoose,23,ability,2,Immunity,0.7%,,,,,,,,

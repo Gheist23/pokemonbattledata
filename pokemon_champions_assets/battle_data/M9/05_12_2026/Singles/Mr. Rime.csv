@@ -1,42 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mr. Rime,240,move,1,Freeze-Dry,96.5%,,,,,,,,
-Mr. Rime,240,move,2,Psychic,73.2%,,,,,,,,
-Mr. Rime,240,move,3,Encore,48.6%,,,,,,,,
-Mr. Rime,240,move,4,Mirror Coat,45.1%,,,,,,,,
-Mr. Rime,240,move,5,Focus Blast,34.5%,,,,,,,,
-Mr. Rime,240,move,6,Future Sight,27.5%,,,,,,,,
-Mr. Rime,240,move,7,Slack Off,27.5%,,,,,,,,
-Mr. Rime,240,move,8,Thunderbolt,8.5%,,,,,,,,
-Mr. Rime,240,move,9,Nasty Plot,7.7%,,,,,,,,
-Mr. Rime,240,move,10,Fake Out,5.6%,,,,,,,,
-Mr. Rime,240,held_item,1,Focus Sash,48.6%,,,,,,,,
-Mr. Rime,240,held_item,2,Rocky Helmet,27.5%,,,,,,,,
-Mr. Rime,240,held_item,3,Sitrus Berry,8.5%,,,,,,,,
-Mr. Rime,240,held_item,4,Never-Melt Ice,7.7%,,,,,,,,
-Mr. Rime,240,held_item,5,Lum Berry,2.1%,,,,,,,,
-Mr. Rime,240,held_item,6,Life Orb,2.1%,,,,,,,,
-Mr. Rime,240,held_item,7,Assault Vest,2.1%,,,,,,,,
-Mr. Rime,240,held_item,8,Quick Claw,0.7%,,,,,,,,
-Mr. Rime,240,held_item,9,Choice Scarf,0.7%,,,,,,,,
-Mr. Rime,240,teammate,1,Archaludon,,,,,,,,,
-Mr. Rime,240,teammate,2,Swampert,,,,,,,,,
-Mr. Rime,240,teammate,3,Drampa,,,,,,,,,
-Mr. Rime,240,teammate,4,Pelipper,,,,,,,,,
-Mr. Rime,240,teammate,5,Sharpedo,,,,,,,,,
-Mr. Rime,240,teammate,6,Kecleon,,,,,,,,,
-Mr. Rime,240,teammate,7,Emboar,,,,,,,,,
-Mr. Rime,240,teammate,8,Heatran,,,,,,,,,
-Mr. Rime,240,teammate,9,Grimmsnarl,,,,,,,,,
-Mr. Rime,240,teammate,10,Slowbro-Galar,,,,,,,,,
-Mr. Rime,240,stat_alignment,1,Modest,66.9%,Sp. Atk,Attack,,,,,,
-Mr. Rime,240,stat_alignment,2,Calm,27.5%,Sp. Def,Attack,,,,,,
-Mr. Rime,240,stat_alignment,3,Timid,3.5%,Speed,Attack,,,,,,
-Mr. Rime,240,stat_alignment,4,Quiet,2.1%,Sp. Atk,Speed,,,,,,
-Mr. Rime,240,stat_points,1,,52.1%,,,32,0,2,32,0,0
-Mr. Rime,240,stat_points,2,,28.2%,,,2,0,0,32,0,32
-Mr. Rime,240,stat_points,3,,8.5%,,,0,0,2,32,0,32
-Mr. Rime,240,stat_points,4,,7.7%,,,14,0,0,32,20,0
-Mr. Rime,240,stat_points,5,,2.1%,,,0,0,32,32,2,0
-Mr. Rime,240,stat_points,6,,0.7%,,,30,0,4,0,0,32
-Mr. Rime,240,stat_points,7,,0.7%,,,32,0,0,32,2,0
-Mr. Rime,240,ability,1,Screen Cleaner,100.0%,,,,,,,,
+Mr. Rime,238,move,1,Freeze-Dry,96.1%,,,,,,,,
+Mr. Rime,238,move,2,Psychic,68.0%,,,,,,,,
+Mr. Rime,238,move,3,Encore,53.6%,,,,,,,,
+Mr. Rime,238,move,4,Mirror Coat,50.8%,,,,,,,,
+Mr. Rime,238,move,5,Future Sight,27.6%,,,,,,,,
+Mr. Rime,238,move,6,Slack Off,27.6%,,,,,,,,
+Mr. Rime,238,move,7,Focus Blast,27.1%,,,,,,,,
+Mr. Rime,238,move,8,Sheer Cold,10.5%,,,,,,,,
+Mr. Rime,238,move,9,Trick Room,7.7%,,,,,,,,
+Mr. Rime,238,move,10,Thunderbolt,6.6%,,,,,,,,
+Mr. Rime,238,held_item,1,Focus Sash,52.5%,,,,,,,,
+Mr. Rime,238,held_item,2,Rocky Helmet,27.6%,,,,,,,,
+Mr. Rime,238,held_item,3,Sitrus Berry,7.7%,,,,,,,,
+Mr. Rime,238,held_item,4,Never-Melt Ice,6.1%,,,,,,,,
+Mr. Rime,238,held_item,5,Lum Berry,1.7%,,,,,,,,
+Mr. Rime,238,held_item,6,Life Orb,1.7%,,,,,,,,
+Mr. Rime,238,held_item,7,Assault Vest,1.7%,,,,,,,,
+Mr. Rime,238,held_item,8,Quick Claw,0.6%,,,,,,,,
+Mr. Rime,238,held_item,9,Choice Scarf,0.6%,,,,,,,,
+Mr. Rime,238,teammate,1,Archaludon,,,,,,,,,
+Mr. Rime,238,teammate,2,Kecleon,,,,,,,,,
+Mr. Rime,238,teammate,3,Emboar,,,,,,,,,
+Mr. Rime,238,teammate,4,Swampert,,,,,,,,,
+Mr. Rime,238,teammate,5,Drampa,,,,,,,,,
+Mr. Rime,238,teammate,6,Slowbro-Galar,,,,,,,,,
+Mr. Rime,238,teammate,7,Pelipper,,,,,,,,,
+Mr. Rime,238,teammate,8,Primarina,,,,,,,,,
+Mr. Rime,238,teammate,9,Sharpedo,,,,,,,,,
+Mr. Rime,238,teammate,10,Heatran,,,,,,,,,
+Mr. Rime,238,stat_alignment,1,Modest,66.9%,Sp. Atk,Attack,,,,,,
+Mr. Rime,238,stat_alignment,2,Calm,27.6%,Sp. Def,Attack,,,,,,
+Mr. Rime,238,stat_alignment,3,Timid,2.8%,Speed,Attack,,,,,,
+Mr. Rime,238,stat_alignment,4,Quiet,1.7%,Sp. Atk,Speed,,,,,,
+Mr. Rime,238,stat_alignment,5,Bold,1.1%,Defense,Attack,,,,,,
+Mr. Rime,238,stat_points,1,,51.9%,,,32,0,2,32,0,0
+Mr. Rime,238,stat_points,2,,31.5%,,,2,0,0,32,0,32
+Mr. Rime,238,stat_points,3,,6.6%,,,0,0,2,32,0,32
+Mr. Rime,238,stat_points,4,,6.1%,,,14,0,0,32,20,0
+Mr. Rime,238,stat_points,5,,1.7%,,,0,0,32,32,2,0
+Mr. Rime,238,stat_points,6,,1.1%,,,32,0,0,2,32,0
+Mr. Rime,238,stat_points,7,,0.6%,,,30,0,4,0,0,32
+Mr. Rime,238,stat_points,8,,0.6%,,,32,0,0,32,2,0
+Mr. Rime,238,ability,1,Screen Cleaner,100.0%,,,,,,,,

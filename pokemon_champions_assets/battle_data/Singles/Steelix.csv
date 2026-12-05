@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Steelix,231,move,1,Earthquake,62.5%,,,,,,,,
-Steelix,231,move,2,Body Press,59.2%,,,,,,,,
-Steelix,231,move,3,Heavy Slam,50.5%,,,,,,,,
-Steelix,231,move,4,Iron Defense,39.1%,,,,,,,,
-Steelix,231,move,5,Head Smash,31.0%,,,,,,,,
-Steelix,231,move,6,Stealth Rock,27.2%,,,,,,,,
-Steelix,231,move,7,Rest,24.5%,,,,,,,,
-Steelix,231,move,8,Ice Fang,24.5%,,,,,,,,
-Steelix,231,move,9,Iron Tail,13.6%,,,,,,,,
-Steelix,231,move,10,Dragon Tail,12.0%,,,,,,,,
-Steelix,231,held_item,1,Steelixite,39.1%,,,,,,,,
-Steelix,231,held_item,2,Choice Band,23.4%,,,,,,,,
-Steelix,231,held_item,3,Sitrus Berry,12.0%,,,,,,,,
-Steelix,231,held_item,4,Leftovers,9.2%,,,,,,,,
-Steelix,231,held_item,5,Rocky Helmet,8.7%,,,,,,,,
-Steelix,231,held_item,6,Life Orb,4.3%,,,,,,,,
-Steelix,231,held_item,7,Assault Vest,1.6%,,,,,,,,
-Steelix,231,held_item,8,Lum Berry,1.1%,,,,,,,,
-Steelix,231,held_item,9,Weakness Policy,0.5%,,,,,,,,
-Steelix,231,teammate,1,Gyarados,,,,,,,,,
-Steelix,231,teammate,2,Tyranitar,,,,,,,,,
-Steelix,231,teammate,3,Starmie,,,,,,,,,
-Steelix,231,teammate,4,Meganium,,,,,,,,,
-Steelix,231,teammate,5,Sneasler,,,,,,,,,
-Steelix,231,teammate,6,Rillaboom,,,,,,,,,
-Steelix,231,teammate,7,Slowking-Galar,,,,,,,,,
-Steelix,231,teammate,8,Tauros-Paldea-Blaze,,,,,,,,,
-Steelix,231,teammate,9,Volcarona,,,,,,,,,
-Steelix,231,teammate,10,Gholdengo,,,,,,,,,
-Steelix,231,stat_alignment,1,Impish,41.3%,Defense,Sp. Atk,,,,,,
-Steelix,231,stat_alignment,2,Adamant,34.8%,Attack,Sp. Atk,,,,,,
-Steelix,231,stat_alignment,3,Careful,13.0%,Sp. Def,Sp. Atk,,,,,,
-Steelix,231,stat_alignment,4,Brave,7.6%,Attack,Speed,,,,,,
-Steelix,231,stat_alignment,5,Relaxed,3.3%,Defense,Speed,,,,,,
-Steelix,231,stat_points,1,,34.8%,,,32,0,32,0,2,0
-Steelix,231,stat_points,2,,15.2%,,,32,32,2,0,0,0
-Steelix,231,stat_points,3,,10.9%,,,32,0,2,0,32,0
-Steelix,231,stat_points,4,,10.3%,,,31,32,0,0,3,0
-Steelix,231,stat_points,5,,7.1%,,,32,32,0,0,0,2
-Steelix,231,stat_points,6,,3.8%,,,29,16,0,0,0,21
-Steelix,231,stat_points,7,,2.7%,,,27,7,32,0,0,0
-Steelix,231,stat_points,8,,2.7%,,,32,2,32,0,0,0
-Steelix,231,stat_points,9,,2.7%,,,32,32,0,0,2,0
-Steelix,231,stat_points,10,,2.2%,,,2,32,0,0,32,0
-Steelix,231,ability,1,Sturdy,59.2%,,,,,,,,
-Steelix,231,ability,2,Rock Head,23.9%,,,,,,,,
-Steelix,231,ability,3,Sheer Force,16.8%,,,,,,,,
+Steelix,222,move,1,Earthquake,62.2%,,,,,,,,
+Steelix,222,move,2,Body Press,54.1%,,,,,,,,
+Steelix,222,move,3,Heavy Slam,38.5%,,,,,,,,
+Steelix,222,move,4,Iron Defense,35.9%,,,,,,,,
+Steelix,222,move,5,Stealth Rock,31.5%,,,,,,,,
+Steelix,222,move,6,Ice Fang,28.5%,,,,,,,,
+Steelix,222,move,7,Head Smash,22.2%,,,,,,,,
+Steelix,222,move,8,Rest,17.4%,,,,,,,,
+Steelix,222,move,9,Dragon Tail,13.3%,,,,,,,,
+Steelix,222,move,10,Iron Tail,11.9%,,,,,,,,
+Steelix,222,held_item,1,Steelixite,31.1%,,,,,,,,
+Steelix,222,held_item,2,Choice Band,16.3%,,,,,,,,
+Steelix,222,held_item,3,Life Orb,16.3%,,,,,,,,
+Steelix,222,held_item,4,Sitrus Berry,13.3%,,,,,,,,
+Steelix,222,held_item,5,Rocky Helmet,10.7%,,,,,,,,
+Steelix,222,held_item,6,Leftovers,9.6%,,,,,,,,
+Steelix,222,held_item,7,Assault Vest,1.5%,,,,,,,,
+Steelix,222,held_item,8,Lum Berry,0.7%,,,,,,,,
+Steelix,222,held_item,9,Weakness Policy,0.4%,,,,,,,,
+Steelix,222,teammate,1,Gyarados,,,,,,,,,
+Steelix,222,teammate,2,Tyranitar,,,,,,,,,
+Steelix,222,teammate,3,Starmie,,,,,,,,,
+Steelix,222,teammate,4,Sneasler,,,,,,,,,
+Steelix,222,teammate,5,Meganium,,,,,,,,,
+Steelix,222,teammate,6,Dragapult,,,,,,,,,
+Steelix,222,teammate,7,Tatsugiri,,,,,,,,,
+Steelix,222,teammate,8,Tauros-Paldea-Blaze,,,,,,,,,
+Steelix,222,teammate,9,Charizard,,,,,,,,,
+Steelix,222,teammate,10,Rillaboom,,,,,,,,,
+Steelix,222,stat_alignment,1,Impish,40.7%,Defense,Sp. Atk,,,,,,
+Steelix,222,stat_alignment,2,Adamant,28.5%,Attack,Sp. Atk,,,,,,
+Steelix,222,stat_alignment,3,Brave,14.4%,Attack,Speed,,,,,,
+Steelix,222,stat_alignment,4,Careful,10.4%,Sp. Def,Sp. Atk,,,,,,
+Steelix,222,stat_alignment,5,Relaxed,2.2%,Defense,Speed,,,,,,
+Steelix,222,stat_alignment,6,Quiet,1.9%,Sp. Atk,Speed,,,,,,
+Steelix,222,stat_alignment,7,Sassy,1.9%,Sp. Def,Speed,,,,,,
+Steelix,222,stat_points,1,,30.4%,,,32,0,32,0,2,0
+Steelix,222,stat_points,2,,13.7%,,,32,32,2,0,0,0
+Steelix,222,stat_points,3,,9.3%,,,29,32,0,0,5,0
+Steelix,222,stat_points,4,,8.9%,,,32,0,2,0,32,0
+Steelix,222,stat_points,5,,7.0%,,,31,32,0,0,3,0
+Steelix,222,stat_points,6,,5.6%,,,29,16,0,0,0,21
+Steelix,222,stat_points,7,,4.8%,,,27,7,32,0,0,0
+Steelix,222,stat_points,8,,4.8%,,,32,32,0,0,0,2
+Steelix,222,stat_points,9,,1.9%,,,31,32,3,0,0,0
+Steelix,222,stat_points,10,,1.9%,,,32,0,0,0,32,0
+Steelix,222,ability,1,Sturdy,56.3%,,,,,,,,
+Steelix,222,ability,2,Sheer Force,27.0%,,,,,,,,
+Steelix,222,ability,3,Rock Head,16.7%,,,,,,,,

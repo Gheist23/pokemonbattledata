@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mr. Mime,220,move,1,Wide Guard,85.4%,,,,,,,,
-Mr. Mime,220,move,2,Fake Out,82.5%,,,,,,,,
-Mr. Mime,220,move,3,Ally Switch,70.9%,,,,,,,,
-Mr. Mime,220,move,4,Icy Wind,37.9%,,,,,,,,
-Mr. Mime,220,move,5,Dazzling Gleam,29.1%,,,,,,,,
-Mr. Mime,220,move,6,Psychic Terrain,14.6%,,,,,,,,
-Mr. Mime,220,move,7,Expanding Force,14.6%,,,,,,,,
-Mr. Mime,220,move,8,Baton Pass,11.7%,,,,,,,,
-Mr. Mime,220,move,9,Calm Mind,11.7%,,,,,,,,
-Mr. Mime,220,move,10,Trick Room,11.7%,,,,,,,,
-Mr. Mime,220,held_item,1,Focus Sash,43.7%,,,,,,,,
-Mr. Mime,220,held_item,2,Wide Lens,12.6%,,,,,,,,
-Mr. Mime,220,held_item,3,Sitrus Berry,11.7%,,,,,,,,
-Mr. Mime,220,held_item,4,Leftovers,8.7%,,,,,,,,
-Mr. Mime,220,held_item,5,Kebia Berry,6.8%,,,,,,,,
-Mr. Mime,220,held_item,6,Shell Bell,4.9%,,,,,,,,
-Mr. Mime,220,held_item,7,Kasib Berry,3.9%,,,,,,,,
-Mr. Mime,220,held_item,8,Rocky Helmet,2.9%,,,,,,,,
-Mr. Mime,220,held_item,9,Bright Powder,1.9%,,,,,,,,
-Mr. Mime,220,held_item,10,Mirror Herb,1.0%,,,,,,,,
-Mr. Mime,220,teammate,1,Garchomp,,,,,,,,,
-Mr. Mime,220,teammate,2,Incineroar,,,,,,,,,
-Mr. Mime,220,teammate,3,Heatran,,,,,,,,,
-Mr. Mime,220,teammate,4,Latias,,,,,,,,,
-Mr. Mime,220,teammate,5,Staraptor,,,,,,,,,
-Mr. Mime,220,teammate,6,Raichu,,,,,,,,,
-Mr. Mime,220,teammate,7,Gengar,,,,,,,,,
-Mr. Mime,220,teammate,8,Kommo-o,,,,,,,,,
-Mr. Mime,220,teammate,9,Rillaboom,,,,,,,,,
-Mr. Mime,220,teammate,10,Altaria,,,,,,,,,
-Mr. Mime,220,stat_alignment,1,Timid,30.1%,Speed,Attack,,,,,,
-Mr. Mime,220,stat_alignment,2,Bold,28.2%,Defense,Attack,,,,,,
-Mr. Mime,220,stat_alignment,3,Jolly,20.4%,Speed,Sp. Atk,,,,,,
-Mr. Mime,220,stat_alignment,4,Calm,16.5%,Sp. Def,Attack,,,,,,
-Mr. Mime,220,stat_alignment,5,Gentle,3.9%,Sp. Def,Defense,,,,,,
-Mr. Mime,220,stat_alignment,6,Modest,1.0%,Sp. Atk,Attack,,,,,,
-Mr. Mime,220,stat_points,1,,27.2%,,,2,0,0,32,0,32
-Mr. Mime,220,stat_points,2,,11.7%,,,30,0,31,0,0,5
-Mr. Mime,220,stat_points,3,,11.7%,,,32,0,2,0,32,0
-Mr. Mime,220,stat_points,4,,10.7%,,,32,0,2,0,0,32
-Mr. Mime,220,stat_points,5,,10.7%,,,32,0,32,0,0,2
-Mr. Mime,220,stat_points,6,,9.7%,,,32,0,0,0,2,32
-Mr. Mime,220,stat_points,7,,7.8%,,,32,0,32,0,2,0
-Mr. Mime,220,stat_points,8,,4.9%,,,0,0,0,32,32,2
-Mr. Mime,220,stat_points,9,,3.9%,,,0,0,0,32,2,32
-Mr. Mime,220,stat_points,10,,1.0%,,,16,0,0,32,18,0
-Mr. Mime,220,ability,1,Soundproof,55.3%,,,,,,,,
-Mr. Mime,220,ability,2,Filter,26.2%,,,,,,,,
-Mr. Mime,220,ability,3,Technician,18.4%,,,,,,,,
+Mr. Mime,217,move,1,Wide Guard,84.7%,,,,,,,,
+Mr. Mime,217,move,2,Fake Out,71.5%,,,,,,,,
+Mr. Mime,217,move,3,Ally Switch,65.0%,,,,,,,,
+Mr. Mime,217,move,4,Icy Wind,28.5%,,,,,,,,
+Mr. Mime,217,move,5,Expanding Force,24.1%,,,,,,,,
+Mr. Mime,217,move,6,Dazzling Gleam,23.4%,,,,,,,,
+Mr. Mime,217,move,7,Trick Room,17.5%,,,,,,,,
+Mr. Mime,217,move,8,Psychic Terrain,14.6%,,,,,,,,
+Mr. Mime,217,move,9,Taunt,11.7%,,,,,,,,
+Mr. Mime,217,move,10,Focus Blast,10.2%,,,,,,,,
+Mr. Mime,217,held_item,1,Focus Sash,41.6%,,,,,,,,
+Mr. Mime,217,held_item,2,Rocky Helmet,12.4%,,,,,,,,
+Mr. Mime,217,held_item,3,Wide Lens,10.2%,,,,,,,,
+Mr. Mime,217,held_item,4,Sitrus Berry,8.8%,,,,,,,,
+Mr. Mime,217,held_item,5,Leftovers,8.8%,,,,,,,,
+Mr. Mime,217,held_item,6,Kebia Berry,5.1%,,,,,,,,
+Mr. Mime,217,held_item,7,Shell Bell,3.6%,,,,,,,,
+Mr. Mime,217,held_item,8,Kasib Berry,2.9%,,,,,,,,
+Mr. Mime,217,held_item,9,Assault Vest,2.2%,,,,,,,,
+Mr. Mime,217,held_item,10,Bright Powder,1.5%,,,,,,,,
+Mr. Mime,217,teammate,1,Incineroar,,,,,,,,,
+Mr. Mime,217,teammate,2,Charizard,,,,,,,,,
+Mr. Mime,217,teammate,3,Garchomp,,,,,,,,,
+Mr. Mime,217,teammate,4,Whimsicott,,,,,,,,,
+Mr. Mime,217,teammate,5,Raichu,,,,,,,,,
+Mr. Mime,217,teammate,6,Latias,,,,,,,,,
+Mr. Mime,217,teammate,7,Heatran,,,,,,,,,
+Mr. Mime,217,teammate,8,Staraptor,,,,,,,,,
+Mr. Mime,217,teammate,9,Indeedee,,,,,,,,,
+Mr. Mime,217,teammate,10,Sneasler,,,,,,,,,
+Mr. Mime,217,stat_alignment,1,Timid,33.6%,Speed,Attack,,,,,,
+Mr. Mime,217,stat_alignment,2,Bold,28.5%,Defense,Attack,,,,,,
+Mr. Mime,217,stat_alignment,3,Jolly,19.0%,Speed,Sp. Atk,,,,,,
+Mr. Mime,217,stat_alignment,4,Calm,12.4%,Sp. Def,Attack,,,,,,
+Mr. Mime,217,stat_alignment,5,Gentle,2.9%,Sp. Def,Defense,,,,,,
+Mr. Mime,217,stat_alignment,6,Modest,2.2%,Sp. Atk,Attack,,,,,,
+Mr. Mime,217,stat_alignment,7,Naive,1.5%,Speed,Sp. Def,,,,,,
+Mr. Mime,217,stat_points,1,,22.6%,,,2,0,0,32,0,32
+Mr. Mime,217,stat_points,2,,15.3%,,,32,0,32,0,0,2
+Mr. Mime,217,stat_points,3,,13.1%,,,0,0,0,32,2,32
+Mr. Mime,217,stat_points,4,,10.9%,,,32,0,0,0,2,32
+Mr. Mime,217,stat_points,5,,8.8%,,,30,0,31,0,0,5
+Mr. Mime,217,stat_points,6,,8.8%,,,32,0,2,0,32,0
+Mr. Mime,217,stat_points,7,,8.0%,,,32,0,2,0,0,32
+Mr. Mime,217,stat_points,8,,5.8%,,,32,0,32,0,2,0
+Mr. Mime,217,stat_points,9,,4.4%,,,0,0,0,32,32,2
+Mr. Mime,217,stat_points,10,,1.5%,,,16,0,0,32,18,0
+Mr. Mime,217,ability,1,Soundproof,59.1%,,,,,,,,
+Mr. Mime,217,ability,2,Filter,27.0%,,,,,,,,
+Mr. Mime,217,ability,3,Technician,13.9%,,,,,,,,

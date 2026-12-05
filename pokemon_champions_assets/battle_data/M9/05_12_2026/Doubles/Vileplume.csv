@@ -1,46 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Vileplume,237,move,1,Sludge Bomb,90.6%,,,,,,,,
-Vileplume,237,move,2,Sleep Powder,87.5%,,,,,,,,
-Vileplume,237,move,3,After You,85.4%,,,,,,,,
-Vileplume,237,move,4,Solar Beam,37.5%,,,,,,,,
-Vileplume,237,move,5,Leaf Storm,28.1%,,,,,,,,
-Vileplume,237,move,6,Energy Ball,19.8%,,,,,,,,
-Vileplume,237,move,7,Protect,18.8%,,,,,,,,
-Vileplume,237,move,8,Strength Sap,10.4%,,,,,,,,
-Vileplume,237,move,9,Giga Drain,5.2%,,,,,,,,
-Vileplume,237,move,10,Acid Spray,4.2%,,,,,,,,
-Vileplume,237,held_item,1,Focus Sash,62.5%,,,,,,,,
-Vileplume,237,held_item,2,Wide Lens,18.8%,,,,,,,,
-Vileplume,237,held_item,3,Life Orb,10.4%,,,,,,,,
-Vileplume,237,held_item,4,Occa Berry,4.2%,,,,,,,,
-Vileplume,237,held_item,5,Rocky Helmet,2.1%,,,,,,,,
-Vileplume,237,held_item,6,Sitrus Berry,1.0%,,,,,,,,
-Vileplume,237,held_item,7,Leftovers,1.0%,,,,,,,,
-Vileplume,237,teammate,1,Torkoal,,,,,,,,,
-Vileplume,237,teammate,2,Farigiraf,,,,,,,,,
-Vileplume,237,teammate,3,Sylveon,,,,,,,,,
-Vileplume,237,teammate,4,Mawile,,,,,,,,,
-Vileplume,237,teammate,5,Regieleki,,,,,,,,,
-Vileplume,237,teammate,6,Garchomp,,,,,,,,,
-Vileplume,237,teammate,7,Incineroar,,,,,,,,,
-Vileplume,237,teammate,8,Indeedee-F,,,,,,,,,
-Vileplume,237,teammate,9,Latios,,,,,,,,,
-Vileplume,237,teammate,10,Scrafty,,,,,,,,,
-Vileplume,237,stat_alignment,1,Timid,75.0%,Speed,Attack,,,,,,
-Vileplume,237,stat_alignment,2,Modest,15.6%,Sp. Atk,Attack,,,,,,
-Vileplume,237,stat_alignment,3,Bold,6.3%,Defense,Attack,,,,,,
-Vileplume,237,stat_alignment,4,Hasty,1.0%,Speed,Defense,,,,,,
-Vileplume,237,stat_alignment,5,Calm,1.0%,Sp. Def,Attack,,,,,,
-Vileplume,237,stat_alignment,6,Relaxed,1.0%,Defense,Speed,,,,,,
-Vileplume,237,stat_points,1,,75.0%,,,2,0,0,32,0,32
-Vileplume,237,stat_points,2,,9.4%,,,0,0,2,32,0,32
-Vileplume,237,stat_points,3,,4.2%,,,32,0,18,0,16,0
-Vileplume,237,stat_points,4,,3.1%,,,29,0,5,0,0,32
-Vileplume,237,stat_points,5,,2.1%,,,31,0,22,0,10,3
-Vileplume,237,stat_points,6,,1.0%,,,1,0,0,32,1,32
-Vileplume,237,stat_points,7,,1.0%,,,32,0,0,0,0,32
-Vileplume,237,stat_points,8,,1.0%,,,32,0,0,2,0,32
-Vileplume,237,stat_points,9,,1.0%,,,32,0,0,10,0,24
-Vileplume,237,stat_points,10,,1.0%,,,32,0,2,0,32,0
-Vileplume,237,ability,1,Chlorophyll,91.7%,,,,,,,,
-Vileplume,237,ability,2,Effect Spore,8.3%,,,,,,,,
+Vileplume,238,move,1,Sludge Bomb,91.8%,,,,,,,,
+Vileplume,238,move,2,After You,85.5%,,,,,,,,
+Vileplume,238,move,3,Sleep Powder,83.6%,,,,,,,,
+Vileplume,238,move,4,Solar Beam,38.2%,,,,,,,,
+Vileplume,238,move,5,Leaf Storm,30.0%,,,,,,,,
+Vileplume,238,move,6,Protect,21.8%,,,,,,,,
+Vileplume,238,move,7,Energy Ball,17.3%,,,,,,,,
+Vileplume,238,move,8,Strength Sap,10.9%,,,,,,,,
+Vileplume,238,move,9,Giga Drain,6.4%,,,,,,,,
+Vileplume,238,move,10,Acid Spray,3.6%,,,,,,,,
+Vileplume,238,held_item,1,Focus Sash,60.0%,,,,,,,,
+Vileplume,238,held_item,2,Wide Lens,16.4%,,,,,,,,
+Vileplume,238,held_item,3,Life Orb,9.1%,,,,,,,,
+Vileplume,238,held_item,4,Poison Barb,5.5%,,,,,,,,
+Vileplume,238,held_item,5,Occa Berry,3.6%,,,,,,,,
+Vileplume,238,held_item,6,Zoom Lens,1.8%,,,,,,,,
+Vileplume,238,held_item,7,Rocky Helmet,1.8%,,,,,,,,
+Vileplume,238,held_item,8,Sitrus Berry,0.9%,,,,,,,,
+Vileplume,238,held_item,9,Leftovers,0.9%,,,,,,,,
+Vileplume,238,teammate,1,Torkoal,,,,,,,,,
+Vileplume,238,teammate,2,Farigiraf,,,,,,,,,
+Vileplume,238,teammate,3,Garchomp,,,,,,,,,
+Vileplume,238,teammate,4,Sylveon,,,,,,,,,
+Vileplume,238,teammate,5,Regieleki,,,,,,,,,
+Vileplume,238,teammate,6,Incineroar,,,,,,,,,
+Vileplume,238,teammate,7,Mawile,,,,,,,,,
+Vileplume,238,teammate,8,Latios,,,,,,,,,
+Vileplume,238,teammate,9,Gardevoir,,,,,,,,,
+Vileplume,238,teammate,10,Indeedee,,,,,,,,,
+Vileplume,238,stat_alignment,1,Timid,76.4%,Speed,Attack,,,,,,
+Vileplume,238,stat_alignment,2,Modest,13.6%,Sp. Atk,Attack,,,,,,
+Vileplume,238,stat_alignment,3,Bold,5.5%,Defense,Attack,,,,,,
+Vileplume,238,stat_alignment,4,Sassy,1.8%,Sp. Def,Speed,,,,,,
+Vileplume,238,stat_alignment,5,Hasty,0.9%,Speed,Defense,,,,,,
+Vileplume,238,stat_alignment,6,Calm,0.9%,Sp. Def,Attack,,,,,,
+Vileplume,238,stat_alignment,7,Relaxed,0.9%,Defense,Speed,,,,,,
+Vileplume,238,stat_points,1,,76.4%,,,2,0,0,32,0,32
+Vileplume,238,stat_points,2,,8.2%,,,0,0,2,32,0,32
+Vileplume,238,stat_points,3,,3.6%,,,32,0,18,0,16,0
+Vileplume,238,stat_points,4,,2.7%,,,29,0,5,0,0,32
+Vileplume,238,stat_points,5,,1.8%,,,31,0,22,0,10,3
+Vileplume,238,stat_points,6,,1.8%,,,31,0,25,0,10,0
+Vileplume,238,stat_points,7,,0.9%,,,1,0,0,32,1,32
+Vileplume,238,stat_points,8,,0.9%,,,32,0,0,0,0,32
+Vileplume,238,stat_points,9,,0.9%,,,32,0,0,2,0,32
+Vileplume,238,stat_points,10,,0.9%,,,32,0,0,10,0,24
+Vileplume,238,ability,1,Chlorophyll,92.7%,,,,,,,,
+Vileplume,238,ability,2,Effect Spore,7.3%,,,,,,,,

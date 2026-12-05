@@ -1,52 +1,54 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Overqwil,126,move,1,Throat Chop,75.5%,,,,,,,,
-Overqwil,126,move,2,Minimize,48.4%,,,,,,,,
-Overqwil,126,move,3,Barb Barrage,47.9%,,,,,,,,
-Overqwil,126,move,4,Substitute,38.4%,,,,,,,,
-Overqwil,126,move,5,Swords Dance,27.8%,,,,,,,,
-Overqwil,126,move,6,Toxic Spikes,21.6%,,,,,,,,
-Overqwil,126,move,7,Toxic,17.6%,,,,,,,,
-Overqwil,126,move,8,Crunch,16.5%,,,,,,,,
-Overqwil,126,move,9,Taunt,12.9%,,,,,,,,
-Overqwil,126,move,10,Protect,11.7%,,,,,,,,
-Overqwil,126,held_item,1,Leftovers,59.0%,,,,,,,,
-Overqwil,126,held_item,2,Sitrus Berry,15.5%,,,,,,,,
-Overqwil,126,held_item,3,Air Balloon,5.2%,,,,,,,,
-Overqwil,126,held_item,4,Assault Vest,5.2%,,,,,,,,
-Overqwil,126,held_item,5,Life Orb,4.2%,,,,,,,,
-Overqwil,126,held_item,6,Rocky Helmet,4.1%,,,,,,,,
-Overqwil,126,held_item,7,Focus Sash,2.2%,,,,,,,,
-Overqwil,126,held_item,8,Bright Powder,1.8%,,,,,,,,
-Overqwil,126,held_item,9,Shuca Berry,0.5%,,,,,,,,
-Overqwil,126,held_item,10,Quick Claw,0.5%,,,,,,,,
-Overqwil,126,teammate,1,Garchomp,,,,,,,,,
-Overqwil,126,teammate,2,Primarina,,,,,,,,,
-Overqwil,126,teammate,3,Golisopod,,,,,,,,,
-Overqwil,126,teammate,4,Starmie,,,,,,,,,
-Overqwil,126,teammate,5,Heatran,,,,,,,,,
-Overqwil,126,teammate,6,Archaludon,,,,,,,,,
-Overqwil,126,teammate,7,Gengar,,,,,,,,,
-Overqwil,126,teammate,8,Latias,,,,,,,,,
-Overqwil,126,teammate,9,Latios,,,,,,,,,
-Overqwil,126,teammate,10,Gliscor,,,,,,,,,
-Overqwil,126,stat_alignment,1,Jolly,37.0%,Speed,Sp. Atk,,,,,,
-Overqwil,126,stat_alignment,2,Adamant,23.1%,Attack,Sp. Atk,,,,,,
-Overqwil,126,stat_alignment,3,Careful,18.9%,Sp. Def,Sp. Atk,,,,,,
-Overqwil,126,stat_alignment,4,Impish,17.0%,Defense,Sp. Atk,,,,,,
-Overqwil,126,stat_alignment,5,Timid,3.4%,Speed,Attack,,,,,,
-Overqwil,126,stat_alignment,6,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Overqwil,126,stat_alignment,7,Relaxed,0.1%,Defense,Speed,,,,,,
-Overqwil,126,stat_alignment,8,Calm,0.1%,Sp. Def,Attack,,,,,,
-Overqwil,126,stat_points,1,,13.6%,,,17,0,17,0,0,32
-Overqwil,126,stat_points,2,,6.4%,,,32,0,2,0,32,0
-Overqwil,126,stat_points,3,,4.3%,,,2,32,0,0,0,32
-Overqwil,126,stat_points,4,,3.3%,,,11,0,0,0,23,32
-Overqwil,126,stat_points,5,,3.2%,,,32,0,0,0,32,2
-Overqwil,126,stat_points,6,,2.7%,,,19,32,0,0,0,15
-Overqwil,126,stat_points,7,,2.6%,,,17,3,4,0,10,32
-Overqwil,126,stat_points,8,,2.4%,,,32,0,0,0,29,5
-Overqwil,126,stat_points,9,,2.2%,,,1,32,0,0,1,32
-Overqwil,126,stat_points,10,,2.2%,,,32,0,3,0,31,0
-Overqwil,126,ability,1,Intimidate,90.2%,,,,,,,,
-Overqwil,126,ability,2,Swift Swim,8.5%,,,,,,,,
-Overqwil,126,ability,3,Poison Point,1.3%,,,,,,,,
+Overqwil,125,move,1,Throat Chop,74.8%,,,,,,,,
+Overqwil,125,move,2,Barb Barrage,48.0%,,,,,,,,
+Overqwil,125,move,3,Minimize,47.9%,,,,,,,,
+Overqwil,125,move,4,Substitute,38.1%,,,,,,,,
+Overqwil,125,move,5,Swords Dance,28.4%,,,,,,,,
+Overqwil,125,move,6,Toxic Spikes,20.9%,,,,,,,,
+Overqwil,125,move,7,Toxic,17.5%,,,,,,,,
+Overqwil,125,move,8,Crunch,17.1%,,,,,,,,
+Overqwil,125,move,9,Taunt,13.0%,,,,,,,,
+Overqwil,125,move,10,Aqua Jet,11.8%,,,,,,,,
+Overqwil,125,held_item,1,Leftovers,58.1%,,,,,,,,
+Overqwil,125,held_item,2,Sitrus Berry,15.3%,,,,,,,,
+Overqwil,125,held_item,3,Air Balloon,5.1%,,,,,,,,
+Overqwil,125,held_item,4,Assault Vest,4.8%,,,,,,,,
+Overqwil,125,held_item,5,Life Orb,4.6%,,,,,,,,
+Overqwil,125,held_item,6,Rocky Helmet,4.5%,,,,,,,,
+Overqwil,125,held_item,7,Focus Sash,2.5%,,,,,,,,
+Overqwil,125,held_item,8,Bright Powder,2.2%,,,,,,,,
+Overqwil,125,held_item,9,Quick Claw,0.6%,,,,,,,,
+Overqwil,125,held_item,10,Choice Band,0.6%,,,,,,,,
+Overqwil,125,teammate,1,Garchomp,,,,,,,,,
+Overqwil,125,teammate,2,Primarina,,,,,,,,,
+Overqwil,125,teammate,3,Golisopod,,,,,,,,,
+Overqwil,125,teammate,4,Heatran,,,,,,,,,
+Overqwil,125,teammate,5,Starmie,,,,,,,,,
+Overqwil,125,teammate,6,Gengar,,,,,,,,,
+Overqwil,125,teammate,7,Archaludon,,,,,,,,,
+Overqwil,125,teammate,8,Latias,,,,,,,,,
+Overqwil,125,teammate,9,Latios,,,,,,,,,
+Overqwil,125,teammate,10,Pelipper,,,,,,,,,
+Overqwil,125,stat_alignment,1,Jolly,37.2%,Speed,Sp. Atk,,,,,,
+Overqwil,125,stat_alignment,2,Adamant,23.8%,Attack,Sp. Atk,,,,,,
+Overqwil,125,stat_alignment,3,Careful,18.0%,Sp. Def,Sp. Atk,,,,,,
+Overqwil,125,stat_alignment,4,Impish,16.4%,Defense,Sp. Atk,,,,,,
+Overqwil,125,stat_alignment,5,Timid,3.2%,Speed,Attack,,,,,,
+Overqwil,125,stat_alignment,6,Sassy,0.7%,Sp. Def,Speed,,,,,,
+Overqwil,125,stat_alignment,7,Calm,0.5%,Sp. Def,Attack,,,,,,
+Overqwil,125,stat_alignment,8,Brave,0.2%,Attack,Speed,,,,,,
+Overqwil,125,stat_alignment,9,Relaxed,0.1%,Defense,Speed,,,,,,
+Overqwil,125,stat_alignment,10,Naughty,0.0%,Attack,Sp. Def,,,,,,
+Overqwil,125,stat_points,1,,12.3%,,,17,0,17,0,0,32
+Overqwil,125,stat_points,2,,6.7%,,,32,0,2,0,32,0
+Overqwil,125,stat_points,3,,3.9%,,,2,32,0,0,0,32
+Overqwil,125,stat_points,4,,3.1%,,,17,3,4,0,10,32
+Overqwil,125,stat_points,5,,3.1%,,,11,0,0,0,23,32
+Overqwil,125,stat_points,6,,3.1%,,,32,0,0,0,32,2
+Overqwil,125,stat_points,7,,2.3%,,,19,32,0,0,0,15
+Overqwil,125,stat_points,8,,2.3%,,,31,0,32,0,3,0
+Overqwil,125,stat_points,9,,2.2%,,,32,0,0,0,2,32
+Overqwil,125,stat_points,10,,2.2%,,,32,0,0,0,29,5
+Overqwil,125,ability,1,Intimidate,89.6%,,,,,,,,
+Overqwil,125,ability,2,Swift Swim,8.8%,,,,,,,,
+Overqwil,125,ability,3,Poison Point,1.6%,,,,,,,,

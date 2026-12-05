@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Heliolisk,180,move,1,Thunderbolt,54.3%,,,,,,,,
-Heliolisk,180,move,2,Electroweb,43.8%,,,,,,,,
-Heliolisk,180,move,3,Protect,41.9%,,,,,,,,
-Heliolisk,180,move,4,Hyper Voice,36.6%,,,,,,,,
-Heliolisk,180,move,5,Volt Switch,36.3%,,,,,,,,
-Heliolisk,180,move,6,Weather Ball,32.3%,,,,,,,,
-Heliolisk,180,move,7,Ally Switch,25.8%,,,,,,,,
-Heliolisk,180,move,8,Grass Knot,19.6%,,,,,,,,
-Heliolisk,180,move,9,Rain Dance,18.9%,,,,,,,,
-Heliolisk,180,move,10,Shed Tail,18.3%,,,,,,,,
-Heliolisk,180,held_item,1,Focus Sash,34.2%,,,,,,,,
-Heliolisk,180,held_item,2,Choice Scarf,23.6%,,,,,,,,
-Heliolisk,180,held_item,3,Choice Specs,14.0%,,,,,,,,
-Heliolisk,180,held_item,4,Wise Glasses,9.9%,,,,,,,,
-Heliolisk,180,held_item,5,Life Orb,5.6%,,,,,,,,
-Heliolisk,180,held_item,6,Silk Scarf,3.4%,,,,,,,,
-Heliolisk,180,held_item,7,Magnet,1.6%,,,,,,,,
-Heliolisk,180,held_item,8,Chople Berry,0.6%,,,,,,,,
-Heliolisk,180,held_item,9,Air Balloon,0.3%,,,,,,,,
-Heliolisk,180,teammate,1,Feraligatr,,,,,,,,,
+Heliolisk,180,move,1,Thunderbolt,48.8%,,,,,,,,
+Heliolisk,180,move,2,Electroweb,46.8%,,,,,,,,
+Heliolisk,180,move,3,Volt Switch,44.0%,,,,,,,,
+Heliolisk,180,move,4,Protect,36.6%,,,,,,,,
+Heliolisk,180,move,5,Hyper Voice,34.0%,,,,,,,,
+Heliolisk,180,move,6,Grass Knot,30.4%,,,,,,,,
+Heliolisk,180,move,7,Weather Ball,27.6%,,,,,,,,
+Heliolisk,180,move,8,Ally Switch,24.8%,,,,,,,,
+Heliolisk,180,move,9,Shed Tail,23.0%,,,,,,,,
+Heliolisk,180,move,10,Discharge,18.2%,,,,,,,,
+Heliolisk,180,held_item,1,Choice Scarf,32.0%,,,,,,,,
+Heliolisk,180,held_item,2,Focus Sash,29.2%,,,,,,,,
+Heliolisk,180,held_item,3,Choice Specs,11.8%,,,,,,,,
+Heliolisk,180,held_item,4,Wise Glasses,9.0%,,,,,,,,
+Heliolisk,180,held_item,5,Life Orb,4.6%,,,,,,,,
+Heliolisk,180,held_item,6,Magnet,3.1%,,,,,,,,
+Heliolisk,180,held_item,7,Silk Scarf,2.8%,,,,,,,,
+Heliolisk,180,held_item,8,Chople Berry,0.8%,,,,,,,,
+Heliolisk,180,held_item,9,Bright Powder,0.5%,,,,,,,,
+Heliolisk,180,held_item,10,Sitrus Berry,0.3%,,,,,,,,
+Heliolisk,180,teammate,1,Sneasler,,,,,,,,,
 Heliolisk,180,teammate,2,Whimsicott,,,,,,,,,
-Heliolisk,180,teammate,3,Metagross,,,,,,,,,
-Heliolisk,180,teammate,4,Torterra,,,,,,,,,
+Heliolisk,180,teammate,3,Feraligatr,,,,,,,,,
+Heliolisk,180,teammate,4,Metagross,,,,,,,,,
 Heliolisk,180,teammate,5,Talonflame,,,,,,,,,
-Heliolisk,180,teammate,6,Charizard,,,,,,,,,
-Heliolisk,180,teammate,7,Sneasler,,,,,,,,,
-Heliolisk,180,teammate,8,Machamp,,,,,,,,,
-Heliolisk,180,teammate,9,Heatran,,,,,,,,,
-Heliolisk,180,teammate,10,Dondozo,,,,,,,,,
-Heliolisk,180,stat_alignment,1,Timid,73.3%,Speed,Attack,,,,,,
-Heliolisk,180,stat_alignment,2,Modest,26.4%,Sp. Atk,Attack,,,,,,
+Heliolisk,180,teammate,6,Heatran,,,,,,,,,
+Heliolisk,180,teammate,7,Torterra,,,,,,,,,
+Heliolisk,180,teammate,8,Sceptile,,,,,,,,,
+Heliolisk,180,teammate,9,Dondozo,,,,,,,,,
+Heliolisk,180,teammate,10,Charizard,,,,,,,,,
+Heliolisk,180,stat_alignment,1,Timid,75.7%,Speed,Attack,,,,,,
+Heliolisk,180,stat_alignment,2,Modest,24.0%,Sp. Atk,Attack,,,,,,
 Heliolisk,180,stat_alignment,3,Quiet,0.3%,Sp. Atk,Speed,,,,,,
-Heliolisk,180,stat_points,1,,60.2%,,,2,0,0,32,0,32
-Heliolisk,180,stat_points,2,,9.3%,,,0,0,0,32,0,32
-Heliolisk,180,stat_points,3,,8.7%,,,9,0,14,11,0,32
-Heliolisk,180,stat_points,4,,6.8%,,,0,0,32,32,0,2
-Heliolisk,180,stat_points,5,,5.0%,,,0,0,0,32,2,32
-Heliolisk,180,stat_points,6,,3.7%,,,32,0,2,0,0,32
-Heliolisk,180,stat_points,7,,1.9%,,,0,0,2,32,0,32
-Heliolisk,180,stat_points,8,,1.6%,,,16,0,0,22,0,28
-Heliolisk,180,stat_points,9,,0.6%,,,1,0,0,32,1,32
-Heliolisk,180,stat_points,10,,0.6%,,,3,0,0,31,0,32
-Heliolisk,180,ability,1,Dry Skin,62.1%,,,,,,,,
-Heliolisk,180,ability,2,Solar Power,36.6%,,,,,,,,
-Heliolisk,180,ability,3,Sand Veil,1.2%,,,,,,,,
+Heliolisk,180,stat_points,1,,58.6%,,,2,0,0,32,0,32
+Heliolisk,180,stat_points,2,,8.4%,,,0,0,0,32,0,32
+Heliolisk,180,stat_points,3,,7.2%,,,9,0,14,11,0,32
+Heliolisk,180,stat_points,4,,6.6%,,,16,0,0,22,0,28
+Heliolisk,180,stat_points,5,,5.6%,,,0,0,32,32,0,2
+Heliolisk,180,stat_points,6,,4.1%,,,0,0,0,32,2,32
+Heliolisk,180,stat_points,7,,3.3%,,,0,0,2,32,0,32
+Heliolisk,180,stat_points,8,,3.1%,,,32,0,2,0,0,32
+Heliolisk,180,stat_points,9,,0.8%,,,20,0,2,10,2,32
+Heliolisk,180,stat_points,10,,0.5%,,,1,0,0,32,1,32
+Heliolisk,180,ability,1,Dry Skin,67.8%,,,,,,,,
+Heliolisk,180,ability,2,Solar Power,31.2%,,,,,,,,
+Heliolisk,180,ability,3,Sand Veil,1.0%,,,,,,,,

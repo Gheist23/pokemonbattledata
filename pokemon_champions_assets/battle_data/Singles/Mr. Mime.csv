@@ -1,41 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mr. Mime,261,move,1,Dazzling Gleam,74.1%,,,,,,,,
-Mr. Mime,261,move,2,Psychic,71.4%,,,,,,,,
-Mr. Mime,261,move,3,Thunderbolt,60.7%,,,,,,,,
-Mr. Mime,261,move,4,Energy Ball,57.1%,,,,,,,,
-Mr. Mime,261,move,5,Mystical Fire,23.2%,,,,,,,,
-Mr. Mime,261,move,6,Icy Wind,20.5%,,,,,,,,
-Mr. Mime,261,move,7,Protect,14.3%,,,,,,,,
-Mr. Mime,261,move,8,Psyshock,14.3%,,,,,,,,
-Mr. Mime,261,move,9,Iron Defense,11.6%,,,,,,,,
-Mr. Mime,261,move,10,Stored Power,11.6%,,,,,,,,
-Mr. Mime,261,held_item,1,Choice Scarf,60.7%,,,,,,,,
-Mr. Mime,261,held_item,2,Life Orb,17.0%,,,,,,,,
-Mr. Mime,261,held_item,3,Focus Sash,6.3%,,,,,,,,
-Mr. Mime,261,held_item,4,Weakness Policy,6.3%,,,,,,,,
-Mr. Mime,261,held_item,5,Leftovers,5.4%,,,,,,,,
-Mr. Mime,261,held_item,6,Light Clay,3.6%,,,,,,,,
-Mr. Mime,261,held_item,7,Fairy Feather,0.9%,,,,,,,,
+Mr. Mime,261,move,1,Dazzling Gleam,71.7%,,,,,,,,
+Mr. Mime,261,move,2,Psychic,69.3%,,,,,,,,
+Mr. Mime,261,move,3,Thunderbolt,59.8%,,,,,,,,
+Mr. Mime,261,move,4,Energy Ball,53.5%,,,,,,,,
+Mr. Mime,261,move,5,Mystical Fire,26.0%,,,,,,,,
+Mr. Mime,261,move,6,Icy Wind,18.1%,,,,,,,,
+Mr. Mime,261,move,7,Protect,12.6%,,,,,,,,
+Mr. Mime,261,move,8,Psyshock,12.6%,,,,,,,,
+Mr. Mime,261,move,9,Iron Defense,10.2%,,,,,,,,
+Mr. Mime,261,move,10,Calm Mind,10.2%,,,,,,,,
+Mr. Mime,261,held_item,1,Choice Scarf,59.8%,,,,,,,,
+Mr. Mime,261,held_item,2,Life Orb,15.0%,,,,,,,,
+Mr. Mime,261,held_item,3,Sitrus Berry,5.5%,,,,,,,,
+Mr. Mime,261,held_item,4,Focus Sash,5.5%,,,,,,,,
+Mr. Mime,261,held_item,5,Weakness Policy,5.5%,,,,,,,,
+Mr. Mime,261,held_item,6,Leftovers,4.7%,,,,,,,,
+Mr. Mime,261,held_item,7,Light Clay,3.1%,,,,,,,,
+Mr. Mime,261,held_item,8,Fairy Feather,0.8%,,,,,,,,
 Mr. Mime,261,teammate,1,Venusaur,,,,,,,,,
 Mr. Mime,261,teammate,2,Charizard,,,,,,,,,
 Mr. Mime,261,teammate,3,Blastoise,,,,,,,,,
 Mr. Mime,261,teammate,4,Clefable,,,,,,,,,
 Mr. Mime,261,teammate,5,Kangaskhan,,,,,,,,,
 Mr. Mime,261,teammate,6,Registeel,,,,,,,,,
-Mr. Mime,261,teammate,7,Porygon-Z,,,,,,,,,
-Mr. Mime,261,teammate,8,Rotom,,,,,,,,,
-Mr. Mime,261,teammate,9,Pangoro,,,,,,,,,
-Mr. Mime,261,teammate,10,Tatsugiri-Droopy,,,,,,,,,
-Mr. Mime,261,stat_alignment,1,Modest,82.1%,Sp. Atk,Attack,,,,,,
-Mr. Mime,261,stat_alignment,2,Bold,11.6%,Defense,Attack,,,,,,
-Mr. Mime,261,stat_alignment,3,Timid,6.3%,Speed,Attack,,,,,,
-Mr. Mime,261,stat_points,1,,67.0%,,,2,0,0,32,0,32
-Mr. Mime,261,stat_points,2,,12.5%,,,8,0,22,32,0,4
-Mr. Mime,261,stat_points,3,,6.3%,,,32,0,7,0,0,27
-Mr. Mime,261,stat_points,4,,5.4%,,,32,0,32,0,2,0
-Mr. Mime,261,stat_points,5,,4.5%,,,0,0,2,32,32,0
-Mr. Mime,261,stat_points,6,,2.7%,,,2,0,32,32,0,0
-Mr. Mime,261,stat_points,7,,1.8%,,,12,0,28,22,0,4
-Mr. Mime,261,ability,1,Filter,74.1%,,,,,,,,
-Mr. Mime,261,ability,2,Technician,20.5%,,,,,,,,
-Mr. Mime,261,ability,3,Soundproof,5.4%,,,,,,,,
+Mr. Mime,261,teammate,7,Golisopod,,,,,,,,,
+Mr. Mime,261,teammate,8,Porygon-Z,,,,,,,,,
+Mr. Mime,261,teammate,9,Rotom,,,,,,,,,
+Mr. Mime,261,teammate,10,Pangoro,,,,,,,,,
+Mr. Mime,261,stat_alignment,1,Modest,84.3%,Sp. Atk,Attack,,,,,,
+Mr. Mime,261,stat_alignment,2,Bold,10.2%,Defense,Attack,,,,,,
+Mr. Mime,261,stat_alignment,3,Timid,5.5%,Speed,Attack,,,,,,
+Mr. Mime,261,stat_points,1,,65.4%,,,2,0,0,32,0,32
+Mr. Mime,261,stat_points,2,,11.0%,,,8,0,22,32,0,4
+Mr. Mime,261,stat_points,3,,5.5%,,,32,0,0,32,0,2
+Mr. Mime,261,stat_points,4,,5.5%,,,32,0,7,0,0,27
+Mr. Mime,261,stat_points,5,,4.7%,,,32,0,32,0,2,0
+Mr. Mime,261,stat_points,6,,3.9%,,,0,0,2,32,32,0
+Mr. Mime,261,stat_points,7,,2.4%,,,2,0,32,32,0,0
+Mr. Mime,261,stat_points,8,,1.6%,,,12,0,28,22,0,4
+Mr. Mime,261,ability,1,Filter,71.7%,,,,,,,,
+Mr. Mime,261,ability,2,Technician,18.1%,,,,,,,,
+Mr. Mime,261,ability,3,Soundproof,10.2%,,,,,,,,

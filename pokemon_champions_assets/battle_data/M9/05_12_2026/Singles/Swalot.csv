@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Swalot,264,move,1,Encore,60.4%,,,,,,,,
-Swalot,264,move,2,Toxic Spikes,60.4%,,,,,,,,
-Swalot,264,move,3,Ice Beam,40.6%,,,,,,,,
-Swalot,264,move,4,Sludge Bomb,22.9%,,,,,,,,
-Swalot,264,move,5,Pain Split,21.9%,,,,,,,,
-Swalot,264,move,6,Knock Off,18.8%,,,,,,,,
-Swalot,264,move,7,Fire Punch,16.7%,,,,,,,,
-Swalot,264,move,8,Sludge Wave,15.6%,,,,,,,,
-Swalot,264,move,9,Thunder Wave,15.6%,,,,,,,,
-Swalot,264,move,10,Destiny Bond,14.6%,,,,,,,,
-Swalot,264,held_item,1,Sitrus Berry,32.3%,,,,,,,,
-Swalot,264,held_item,2,Air Balloon,27.1%,,,,,,,,
-Swalot,264,held_item,3,Leftovers,15.6%,,,,,,,,
-Swalot,264,held_item,4,Rocky Helmet,9.4%,,,,,,,,
-Swalot,264,held_item,5,Chesto Berry,7.3%,,,,,,,,
-Swalot,264,held_item,6,Light Ball,3.1%,,,,,,,,
-Swalot,264,held_item,7,Focus Sash,3.1%,,,,,,,,
-Swalot,264,held_item,8,Quick Claw,2.1%,,,,,,,,
-Swalot,264,teammate,1,Rillaboom,,,,,,,,,
-Swalot,264,teammate,2,Latios,,,,,,,,,
-Swalot,264,teammate,3,Salamence,,,,,,,,,
-Swalot,264,teammate,4,Blastoise,,,,,,,,,
-Swalot,264,teammate,5,Absol,,,,,,,,,
-Swalot,264,teammate,6,Stunfisk,,,,,,,,,
-Swalot,264,teammate,7,Scovillain,,,,,,,,,
-Swalot,264,teammate,8,Skarmory,,,,,,,,,
-Swalot,264,teammate,9,Mimikyu,,,,,,,,,
-Swalot,264,teammate,10,Chimecho,,,,,,,,,
-Swalot,264,stat_alignment,1,Careful,31.3%,Sp. Def,Sp. Atk,,,,,,
-Swalot,264,stat_alignment,2,Modest,30.2%,Sp. Atk,Attack,,,,,,
-Swalot,264,stat_alignment,3,Impish,15.6%,Defense,Sp. Atk,,,,,,
-Swalot,264,stat_alignment,4,Calm,11.5%,Sp. Def,Attack,,,,,,
-Swalot,264,stat_alignment,5,Bold,6.3%,Defense,Attack,,,,,,
-Swalot,264,stat_alignment,6,Jolly,3.1%,Speed,Sp. Atk,,,,,,
-Swalot,264,stat_alignment,7,Brave,2.1%,Attack,Speed,,,,,,
-Swalot,264,stat_points,1,,19.8%,,,32,0,17,16,0,1
-Swalot,264,stat_points,2,,18.8%,,,32,0,32,0,2,0
-Swalot,264,stat_points,3,,15.6%,,,26,1,12,0,27,0
-Swalot,264,stat_points,4,,8.3%,,,2,32,0,0,32,0
-Swalot,264,stat_points,5,,7.3%,,,30,0,18,0,18,0
-Swalot,264,stat_points,6,,7.3%,,,32,0,7,27,0,0
-Swalot,264,stat_points,7,,6.3%,,,2,0,0,32,32,0
-Swalot,264,stat_points,8,,5.2%,,,32,0,2,0,32,0
-Swalot,264,stat_points,9,,3.1%,,,26,0,0,0,32,8
-Swalot,264,stat_points,10,,3.1%,,,32,0,32,0,0,2
-Swalot,264,ability,1,Liquid Ooze,75.0%,,,,,,,,
-Swalot,264,ability,2,Sticky Hold,25.0%,,,,,,,,
+Swalot,265,move,1,Toxic Spikes,58.0%,,,,,,,,
+Swalot,265,move,2,Encore,56.3%,,,,,,,,
+Swalot,265,move,3,Ice Beam,37.0%,,,,,,,,
+Swalot,265,move,4,Sludge Bomb,22.7%,,,,,,,,
+Swalot,265,move,5,Fire Punch,21.0%,,,,,,,,
+Swalot,265,move,6,Knock Off,20.2%,,,,,,,,
+Swalot,265,move,7,Earthquake,18.5%,,,,,,,,
+Swalot,265,move,8,Pain Split,17.6%,,,,,,,,
+Swalot,265,move,9,Thunder Wave,17.6%,,,,,,,,
+Swalot,265,move,10,Yawn,16.0%,,,,,,,,
+Swalot,265,held_item,1,Sitrus Berry,31.1%,,,,,,,,
+Swalot,265,held_item,2,Air Balloon,26.1%,,,,,,,,
+Swalot,265,held_item,3,Leftovers,13.4%,,,,,,,,
+Swalot,265,held_item,4,Expert Belt,9.2%,,,,,,,,
+Swalot,265,held_item,5,Rocky Helmet,7.6%,,,,,,,,
+Swalot,265,held_item,6,Chesto Berry,5.9%,,,,,,,,
+Swalot,265,held_item,7,Light Ball,2.5%,,,,,,,,
+Swalot,265,held_item,8,Focus Sash,2.5%,,,,,,,,
+Swalot,265,held_item,9,Quick Claw,1.7%,,,,,,,,
+Swalot,265,teammate,1,Salamence,,,,,,,,,
+Swalot,265,teammate,2,Rillaboom,,,,,,,,,
+Swalot,265,teammate,3,Latios,,,,,,,,,
+Swalot,265,teammate,4,Stunfisk,,,,,,,,,
+Swalot,265,teammate,5,Chimecho,,,,,,,,,
+Swalot,265,teammate,6,Mimikyu,,,,,,,,,
+Swalot,265,teammate,7,Blaziken,,,,,,,,,
+Swalot,265,teammate,8,Glalie,,,,,,,,,
+Swalot,265,teammate,9,Golisopod,,,,,,,,,
+Swalot,265,teammate,10,Blastoise,,,,,,,,,
+Swalot,265,stat_alignment,1,Careful,30.3%,Sp. Def,Sp. Atk,,,,,,
+Swalot,265,stat_alignment,2,Modest,28.6%,Sp. Atk,Attack,,,,,,
+Swalot,265,stat_alignment,3,Impish,12.6%,Defense,Sp. Atk,,,,,,
+Swalot,265,stat_alignment,4,Calm,9.2%,Sp. Def,Attack,,,,,,
+Swalot,265,stat_alignment,5,Adamant,7.6%,Attack,Sp. Atk,,,,,,
+Swalot,265,stat_alignment,6,Jolly,5.0%,Speed,Sp. Atk,,,,,,
+Swalot,265,stat_alignment,7,Bold,5.0%,Defense,Attack,,,,,,
+Swalot,265,stat_alignment,8,Brave,1.7%,Attack,Speed,,,,,,
+Swalot,265,stat_points,1,,20.2%,,,32,0,17,16,0,1
+Swalot,265,stat_points,2,,15.1%,,,32,0,32,0,2,0
+Swalot,265,stat_points,3,,13.4%,,,26,1,12,0,27,0
+Swalot,265,stat_points,4,,7.6%,,,16,32,0,0,5,13
+Swalot,265,stat_points,5,,6.7%,,,2,32,0,0,32,0
+Swalot,265,stat_points,6,,5.9%,,,30,0,18,0,18,0
+Swalot,265,stat_points,7,,5.9%,,,32,0,7,27,0,0
+Swalot,265,stat_points,8,,5.0%,,,2,0,0,32,32,0
+Swalot,265,stat_points,9,,4.2%,,,26,0,11,0,27,2
+Swalot,265,stat_points,10,,4.2%,,,32,0,2,0,32,0
+Swalot,265,ability,1,Liquid Ooze,72.3%,,,,,,,,
+Swalot,265,ability,2,Sticky Hold,27.7%,,,,,,,,

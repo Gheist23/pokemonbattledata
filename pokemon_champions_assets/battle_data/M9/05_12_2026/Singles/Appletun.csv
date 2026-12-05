@@ -1,21 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Appletun,273,move,1,Apple Acid,85.5%,,,,,,,,
-Appletun,273,move,2,Leech Seed,69.4%,,,,,,,,
-Appletun,273,move,3,Recover,64.5%,,,,,,,,
-Appletun,273,move,4,Draco Meteor,33.9%,,,,,,,,
-Appletun,273,move,5,Gyro Ball,30.6%,,,,,,,,
-Appletun,273,move,6,Iron Defense,24.2%,,,,,,,,
-Appletun,273,move,7,Dragon Tail,22.6%,,,,,,,,
-Appletun,273,move,8,Earthquake,22.6%,,,,,,,,
-Appletun,273,move,9,Body Press,14.5%,,,,,,,,
-Appletun,273,move,10,Recycle,12.9%,,,,,,,,
-Appletun,273,held_item,1,Sitrus Berry,45.2%,,,,,,,,
-Appletun,273,held_item,2,Haban Berry,22.6%,,,,,,,,
-Appletun,273,held_item,3,Leftovers,21.0%,,,,,,,,
-Appletun,273,held_item,4,Chesto Berry,11.3%,,,,,,,,
+Appletun,273,move,1,Apple Acid,87.5%,,,,,,,,
+Appletun,273,move,2,Recover,69.4%,,,,,,,,
+Appletun,273,move,3,Leech Seed,68.1%,,,,,,,,
+Appletun,273,move,4,Gyro Ball,34.7%,,,,,,,,
+Appletun,273,move,5,Draco Meteor,33.3%,,,,,,,,
+Appletun,273,move,6,Iron Defense,22.2%,,,,,,,,
+Appletun,273,move,7,Dragon Tail,19.4%,,,,,,,,
+Appletun,273,move,8,Earthquake,19.4%,,,,,,,,
+Appletun,273,move,9,Body Press,13.9%,,,,,,,,
+Appletun,273,move,10,Recycle,11.1%,,,,,,,,
+Appletun,273,held_item,1,Sitrus Berry,47.2%,,,,,,,,
+Appletun,273,held_item,2,Haban Berry,19.4%,,,,,,,,
+Appletun,273,held_item,3,Leftovers,19.4%,,,,,,,,
+Appletun,273,held_item,4,Chesto Berry,9.7%,,,,,,,,
+Appletun,273,held_item,5,Yache Berry,4.2%,,,,,,,,
 Appletun,273,teammate,1,Regieleki,,,,,,,,,
-Appletun,273,teammate,2,Basculegion,,,,,,,,,
-Appletun,273,teammate,3,Baxcalibur,,,,,,,,,
+Appletun,273,teammate,2,Baxcalibur,,,,,,,,,
+Appletun,273,teammate,3,Basculegion,,,,,,,,,
 Appletun,273,teammate,4,Clefable,,,,,,,,,
 Appletun,273,teammate,5,Hippowdon,,,,,,,,,
 Appletun,273,teammate,6,Volcarona,,,,,,,,,
@@ -23,15 +24,17 @@ Appletun,273,teammate,7,Cobalion,,,,,,,,,
 Appletun,273,teammate,8,Meganium,,,,,,,,,
 Appletun,273,teammate,9,Umbreon,,,,,,,,,
 Appletun,273,teammate,10,Tauros,,,,,,,,,
-Appletun,273,stat_alignment,1,Relaxed,40.3%,Defense,Speed,,,,,,
-Appletun,273,stat_alignment,2,Quiet,22.6%,Sp. Atk,Speed,,,,,,
-Appletun,273,stat_alignment,3,Bold,22.6%,Defense,Attack,,,,,,
-Appletun,273,stat_alignment,4,Calm,14.5%,Sp. Def,Attack,,,,,,
-Appletun,273,stat_points,1,,43.5%,,,32,0,11,0,23,0
-Appletun,273,stat_points,2,,22.6%,,,16,0,18,32,0,0
-Appletun,273,stat_points,3,,12.9%,,,32,0,2,0,32,0
-Appletun,273,stat_points,4,,9.7%,,,32,0,21,0,13,0
-Appletun,273,stat_points,5,,8.1%,,,32,0,18,0,16,0
-Appletun,273,stat_points,6,,3.2%,,,32,0,32,0,2,0
-Appletun,273,ability,1,Thick Fat,98.4%,,,,,,,,
-Appletun,273,ability,2,Ripen,1.6%,,,,,,,,
+Appletun,273,stat_alignment,1,Relaxed,43.1%,Defense,Speed,,,,,,
+Appletun,273,stat_alignment,2,Bold,25.0%,Defense,Attack,,,,,,
+Appletun,273,stat_alignment,3,Quiet,19.4%,Sp. Atk,Speed,,,,,,
+Appletun,273,stat_alignment,4,Calm,12.5%,Sp. Def,Attack,,,,,,
+Appletun,273,stat_points,1,,45.8%,,,32,0,11,0,23,0
+Appletun,273,stat_points,2,,19.4%,,,16,0,18,32,0,0
+Appletun,273,stat_points,3,,11.1%,,,32,0,2,0,32,0
+Appletun,273,stat_points,4,,8.3%,,,32,0,21,0,13,0
+Appletun,273,stat_points,5,,6.9%,,,32,0,18,0,16,0
+Appletun,273,stat_points,6,,4.2%,,,32,0,22,0,12,0
+Appletun,273,stat_points,7,,2.8%,,,32,0,32,0,2,0
+Appletun,273,stat_points,8,,1.4%,,,32,0,32,0,1,1
+Appletun,273,ability,1,Thick Fat,98.6%,,,,,,,,
+Appletun,273,ability,2,Ripen,1.4%,,,,,,,,

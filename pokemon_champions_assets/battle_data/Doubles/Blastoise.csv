@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Blastoise,77,move,1,Water Spout,86.8%,,,,,,,,
-Blastoise,77,move,2,Dark Pulse,69.0%,,,,,,,,
-Blastoise,77,move,3,Aura Sphere,53.5%,,,,,,,,
-Blastoise,77,move,4,Protect,51.8%,,,,,,,,
-Blastoise,77,move,5,Shell Smash,37.7%,,,,,,,,
-Blastoise,77,move,6,Fake Out,32.0%,,,,,,,,
-Blastoise,77,move,7,Ice Beam,23.5%,,,,,,,,
-Blastoise,77,move,8,Terrain Pulse,11.0%,,,,,,,,
-Blastoise,77,move,9,Water Pulse,9.7%,,,,,,,,
-Blastoise,77,move,10,Dragon Pulse,6.3%,,,,,,,,
-Blastoise,77,held_item,1,Blastoisinite,94.6%,,,,,,,,
-Blastoise,77,held_item,2,Sitrus Berry,1.4%,,,,,,,,
+Blastoise,77,move,2,Dark Pulse,66.9%,,,,,,,,
+Blastoise,77,move,3,Protect,53.4%,,,,,,,,
+Blastoise,77,move,4,Aura Sphere,53.1%,,,,,,,,
+Blastoise,77,move,5,Shell Smash,38.3%,,,,,,,,
+Blastoise,77,move,6,Fake Out,30.9%,,,,,,,,
+Blastoise,77,move,7,Ice Beam,22.2%,,,,,,,,
+Blastoise,77,move,8,Terrain Pulse,12.2%,,,,,,,,
+Blastoise,77,move,9,Water Pulse,10.7%,,,,,,,,
+Blastoise,77,move,10,Dragon Pulse,6.7%,,,,,,,,
+Blastoise,77,held_item,1,Blastoisinite,94.1%,,,,,,,,
+Blastoise,77,held_item,2,Sitrus Berry,1.2%,,,,,,,,
 Blastoise,77,held_item,3,Choice Scarf,1.1%,,,,,,,,
 Blastoise,77,held_item,4,Leftovers,1.0%,,,,,,,,
-Blastoise,77,held_item,5,White Herb,0.6%,,,,,,,,
-Blastoise,77,held_item,6,Mystic Water,0.5%,,,,,,,,
-Blastoise,77,held_item,7,Assault Vest,0.2%,,,,,,,,
+Blastoise,77,held_item,5,Mystic Water,0.9%,,,,,,,,
+Blastoise,77,held_item,6,White Herb,0.6%,,,,,,,,
+Blastoise,77,held_item,7,Assault Vest,0.5%,,,,,,,,
 Blastoise,77,held_item,8,Psychic Seed,0.2%,,,,,,,,
-Blastoise,77,held_item,9,Focus Sash,0.2%,,,,,,,,
-Blastoise,77,held_item,10,Wacan Berry,0.1%,,,,,,,,
+Blastoise,77,held_item,9,Life Orb,0.1%,,,,,,,,
+Blastoise,77,held_item,10,Focus Sash,0.1%,,,,,,,,
 Blastoise,77,teammate,1,Farigiraf,,,,,,,,,
 Blastoise,77,teammate,2,Indeedee-F,,,,,,,,,
 Blastoise,77,teammate,3,Sneasler,,,,,,,,,
@@ -29,24 +29,25 @@ Blastoise,77,teammate,7,Sylveon,,,,,,,,,
 Blastoise,77,teammate,8,Heatran,,,,,,,,,
 Blastoise,77,teammate,9,Kingambit,,,,,,,,,
 Blastoise,77,teammate,10,Incineroar,,,,,,,,,
-Blastoise,77,stat_alignment,1,Modest,45.3%,Sp. Atk,Attack,,,,,,
-Blastoise,77,stat_alignment,2,Quiet,30.4%,Sp. Atk,Speed,,,,,,
-Blastoise,77,stat_alignment,3,Timid,20.9%,Speed,Attack,,,,,,
-Blastoise,77,stat_alignment,4,Bold,1.2%,Defense,Attack,,,,,,
-Blastoise,77,stat_alignment,5,Sassy,1.1%,Sp. Def,Speed,,,,,,
-Blastoise,77,stat_alignment,6,Brave,0.7%,Attack,Speed,,,,,,
-Blastoise,77,stat_alignment,7,Impish,0.3%,Defense,Sp. Atk,,,,,,
-Blastoise,77,stat_alignment,8,Calm,0.2%,Sp. Def,Attack,,,,,,
-Blastoise,77,stat_alignment,9,Adamant,0.0%,Attack,Sp. Atk,,,,,,
-Blastoise,77,stat_points,1,,23.0%,,,2,0,0,32,0,32
-Blastoise,77,stat_points,2,,17.4%,,,32,0,2,32,0,0
+Blastoise,77,stat_alignment,1,Modest,46.0%,Sp. Atk,Attack,,,,,,
+Blastoise,77,stat_alignment,2,Quiet,29.8%,Sp. Atk,Speed,,,,,,
+Blastoise,77,stat_alignment,3,Timid,20.8%,Speed,Attack,,,,,,
+Blastoise,77,stat_alignment,4,Bold,1.1%,Defense,Attack,,,,,,
+Blastoise,77,stat_alignment,5,Sassy,0.9%,Sp. Def,Speed,,,,,,
+Blastoise,77,stat_alignment,6,Brave,0.6%,Attack,Speed,,,,,,
+Blastoise,77,stat_alignment,7,Calm,0.3%,Sp. Def,Attack,,,,,,
+Blastoise,77,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
+Blastoise,77,stat_alignment,9,Adamant,0.1%,Attack,Sp. Atk,,,,,,
+Blastoise,77,stat_alignment,10,Jolly,0.0%,Speed,Sp. Atk,,,,,,
+Blastoise,77,stat_points,1,,23.5%,,,2,0,0,32,0,32
+Blastoise,77,stat_points,2,,17.8%,,,32,0,2,32,0,0
 Blastoise,77,stat_points,3,,8.8%,,,32,0,0,32,2,0
-Blastoise,77,stat_points,4,,4.2%,,,0,0,2,32,0,32
-Blastoise,77,stat_points,5,,3.8%,,,6,0,0,32,0,28
-Blastoise,77,stat_points,6,,3.4%,,,18,0,0,32,0,16
-Blastoise,77,stat_points,7,,1.9%,,,1,0,1,32,0,32
-Blastoise,77,stat_points,8,,1.7%,,,12,0,0,32,0,22
+Blastoise,77,stat_points,4,,4.0%,,,0,0,2,32,0,32
+Blastoise,77,stat_points,5,,3.3%,,,6,0,0,32,0,28
+Blastoise,77,stat_points,6,,3.0%,,,18,0,0,32,0,16
+Blastoise,77,stat_points,7,,2.0%,,,20,0,0,32,0,14
+Blastoise,77,stat_points,8,,1.8%,,,1,0,1,32,0,32
 Blastoise,77,stat_points,9,,1.7%,,,22,0,0,25,0,19
-Blastoise,77,stat_points,10,,1.7%,,,4,0,0,32,0,30
-Blastoise,77,ability,1,Rain Dish,65.7%,,,,,,,,
-Blastoise,77,ability,2,Torrent,34.3%,,,,,,,,
+Blastoise,77,stat_points,10,,1.5%,,,12,0,0,32,0,22
+Blastoise,77,ability,1,Rain Dish,65.4%,,,,,,,,
+Blastoise,77,ability,2,Torrent,34.6%,,,,,,,,

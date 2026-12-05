@@ -1,38 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Qwilfish,259,move,1,Liquidation,84.6%,,,,,,,,
-Qwilfish,259,move,2,Gunk Shot,61.5%,,,,,,,,
-Qwilfish,259,move,3,Fell Stinger,46.2%,,,,,,,,
-Qwilfish,259,move,4,Destiny Bond,38.5%,,,,,,,,
-Qwilfish,259,move,5,Aqua Jet,38.5%,,,,,,,,
-Qwilfish,259,move,6,Protect,30.8%,,,,,,,,
-Qwilfish,259,move,7,Poison Jab,30.8%,,,,,,,,
-Qwilfish,259,move,8,Haze,20.5%,,,,,,,,
-Qwilfish,259,move,9,Flip Turn,12.8%,,,,,,,,
-Qwilfish,259,move,10,Waterfall,10.3%,,,,,,,,
-Qwilfish,259,held_item,1,Life Orb,51.3%,,,,,,,,
-Qwilfish,259,held_item,2,Focus Sash,33.3%,,,,,,,,
-Qwilfish,259,held_item,3,Sitrus Berry,10.3%,,,,,,,,
-Qwilfish,259,held_item,4,Leftovers,5.1%,,,,,,,,
-Qwilfish,259,teammate,1,Swampert,,,,,,,,,
-Qwilfish,259,teammate,2,Beartic,,,,,,,,,
-Qwilfish,259,teammate,3,Basculegion-F,,,,,,,,,
-Qwilfish,259,teammate,4,Overqwil,,,,,,,,,
-Qwilfish,259,teammate,5,Politoed,,,,,,,,,
-Qwilfish,259,teammate,6,Pelipper,,,,,,,,,
-Qwilfish,259,teammate,7,Golisopod,,,,,,,,,
-Qwilfish,259,teammate,8,Archaludon,,,,,,,,,
-Qwilfish,259,teammate,9,Latias,,,,,,,,,
-Qwilfish,259,teammate,10,Aromatisse,,,,,,,,,
-Qwilfish,259,stat_alignment,1,Adamant,69.2%,Attack,Sp. Atk,,,,,,
-Qwilfish,259,stat_alignment,2,Jolly,20.5%,Speed,Sp. Atk,,,,,,
-Qwilfish,259,stat_alignment,3,Brave,7.7%,Attack,Speed,,,,,,
-Qwilfish,259,stat_alignment,4,Careful,2.6%,Sp. Def,Sp. Atk,,,,,,
-Qwilfish,259,stat_points,1,,38.5%,,,0,32,0,0,17,17
-Qwilfish,259,stat_points,2,,23.1%,,,29,32,0,0,0,5
-Qwilfish,259,stat_points,3,,15.4%,,,0,32,0,0,2,32
-Qwilfish,259,stat_points,4,,7.7%,,,0,32,15,0,19,0
-Qwilfish,259,stat_points,5,,7.7%,,,17,32,0,0,0,17
-Qwilfish,259,stat_points,6,,5.1%,,,32,2,0,0,0,32
-Qwilfish,259,stat_points,7,,2.6%,,,31,5,5,0,25,0
-Qwilfish,259,ability,1,Swift Swim,74.4%,,,,,,,,
-Qwilfish,259,ability,2,Intimidate,25.6%,,,,,,,,
+Qwilfish,260,move,1,Liquidation,85.7%,,,,,,,,
+Qwilfish,260,move,2,Gunk Shot,61.2%,,,,,,,,
+Qwilfish,260,move,3,Aqua Jet,46.9%,,,,,,,,
+Qwilfish,260,move,4,Fell Stinger,36.7%,,,,,,,,
+Qwilfish,260,move,5,Destiny Bond,32.7%,,,,,,,,
+Qwilfish,260,move,6,Haze,30.6%,,,,,,,,
+Qwilfish,260,move,7,Protect,30.6%,,,,,,,,
+Qwilfish,260,move,8,Poison Jab,28.6%,,,,,,,,
+Qwilfish,260,move,9,Flip Turn,14.3%,,,,,,,,
+Qwilfish,260,move,10,Waterfall,8.2%,,,,,,,,
+Qwilfish,260,held_item,1,Life Orb,44.9%,,,,,,,,
+Qwilfish,260,held_item,2,Focus Sash,38.8%,,,,,,,,
+Qwilfish,260,held_item,3,Sitrus Berry,8.2%,,,,,,,,
+Qwilfish,260,held_item,4,Leftovers,4.1%,,,,,,,,
+Qwilfish,260,held_item,5,Shuca Berry,2.0%,,,,,,,,
+Qwilfish,260,held_item,6,Choice Scarf,2.0%,,,,,,,,
+Qwilfish,260,teammate,1,Politoed,,,,,,,,,
+Qwilfish,260,teammate,2,Swampert,,,,,,,,,
+Qwilfish,260,teammate,3,Beartic,,,,,,,,,
+Qwilfish,260,teammate,4,Basculegion-F,,,,,,,,,
+Qwilfish,260,teammate,5,Overqwil,,,,,,,,,
+Qwilfish,260,teammate,6,Pelipper,,,,,,,,,
+Qwilfish,260,teammate,7,Latias,,,,,,,,,
+Qwilfish,260,teammate,8,Golisopod,,,,,,,,,
+Qwilfish,260,teammate,9,Rillaboom,,,,,,,,,
+Qwilfish,260,teammate,10,Sylveon,,,,,,,,,
+Qwilfish,260,stat_alignment,1,Adamant,59.2%,Attack,Sp. Atk,,,,,,
+Qwilfish,260,stat_alignment,2,Jolly,28.6%,Speed,Sp. Atk,,,,,,
+Qwilfish,260,stat_alignment,3,Brave,6.1%,Attack,Speed,,,,,,
+Qwilfish,260,stat_alignment,4,Timid,2.0%,Speed,Attack,,,,,,
+Qwilfish,260,stat_alignment,5,Careful,2.0%,Sp. Def,Sp. Atk,,,,,,
+Qwilfish,260,stat_alignment,6,Impish,2.0%,Defense,Sp. Atk,,,,,,
+Qwilfish,260,stat_points,1,,30.6%,,,0,32,0,0,17,17
+Qwilfish,260,stat_points,2,,24.5%,,,0,32,0,0,2,32
+Qwilfish,260,stat_points,3,,22.4%,,,29,32,0,0,0,5
+Qwilfish,260,stat_points,4,,6.1%,,,0,32,15,0,19,0
+Qwilfish,260,stat_points,5,,6.1%,,,17,32,0,0,0,17
+Qwilfish,260,stat_points,6,,4.1%,,,32,2,0,0,0,32
+Qwilfish,260,stat_points,7,,2.0%,,,0,32,0,2,0,32
+Qwilfish,260,stat_points,8,,2.0%,,,31,0,25,0,0,10
+Qwilfish,260,stat_points,9,,2.0%,,,31,5,5,0,25,0
+Qwilfish,260,ability,1,Swift Swim,65.3%,,,,,,,,
+Qwilfish,260,ability,2,Intimidate,34.7%,,,,,,,,

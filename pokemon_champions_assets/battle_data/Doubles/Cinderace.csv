@@ -1,49 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cinderace,131,move,1,Pyro Ball,93.2%,,,,,,,,
-Cinderace,131,move,2,High Jump Kick,64.5%,,,,,,,,
-Cinderace,131,move,3,Sucker Punch,57.4%,,,,,,,,
-Cinderace,131,move,4,Gunk Shot,44.3%,,,,,,,,
-Cinderace,131,move,5,U-turn,43.2%,,,,,,,,
-Cinderace,131,move,6,Protect,21.8%,,,,,,,,
-Cinderace,131,move,7,Low Kick,15.3%,,,,,,,,
-Cinderace,131,move,8,Iron Head,13.4%,,,,,,,,
-Cinderace,131,move,9,Coaching,8.5%,,,,,,,,
-Cinderace,131,move,10,Smack Down,8.0%,,,,,,,,
-Cinderace,131,held_item,1,Life Orb,27.1%,,,,,,,,
-Cinderace,131,held_item,2,Choice Band,19.7%,,,,,,,,
-Cinderace,131,held_item,3,Choice Scarf,18.7%,,,,,,,,
-Cinderace,131,held_item,4,Wide Lens,11.3%,,,,,,,,
-Cinderace,131,held_item,5,Focus Sash,10.9%,,,,,,,,
-Cinderace,131,held_item,6,Expert Belt,4.5%,,,,,,,,
-Cinderace,131,held_item,7,Muscle Band,3.4%,,,,,,,,
-Cinderace,131,held_item,8,Charcoal,1.1%,,,,,,,,
-Cinderace,131,held_item,9,Psychic Seed,1.1%,,,,,,,,
-Cinderace,131,held_item,10,Assault Vest,0.9%,,,,,,,,
-Cinderace,131,teammate,1,Whimsicott,,,,,,,,,
-Cinderace,131,teammate,2,Rillaboom,,,,,,,,,
-Cinderace,131,teammate,3,Raichu,,,,,,,,,
-Cinderace,131,teammate,4,Sylveon,,,,,,,,,
-Cinderace,131,teammate,5,Primarina,,,,,,,,,
-Cinderace,131,teammate,6,Regieleki,,,,,,,,,
-Cinderace,131,teammate,7,Tsareena,,,,,,,,,
-Cinderace,131,teammate,8,Garchomp,,,,,,,,,
-Cinderace,131,teammate,9,Salamence,,,,,,,,,
-Cinderace,131,teammate,10,Staraptor,,,,,,,,,
-Cinderace,131,stat_alignment,1,Jolly,72.0%,Speed,Sp. Atk,,,,,,
-Cinderace,131,stat_alignment,2,Adamant,25.3%,Attack,Sp. Atk,,,,,,
-Cinderace,131,stat_alignment,3,Lonely,1.5%,Attack,Defense,,,,,,
-Cinderace,131,stat_alignment,4,Serious,0.5%,,,,,,,,
-Cinderace,131,stat_alignment,5,Naive,0.4%,Speed,Sp. Def,,,,,,
-Cinderace,131,stat_alignment,6,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
-Cinderace,131,stat_points,1,,68.7%,,,2,32,0,0,0,32
-Cinderace,131,stat_points,2,,6.5%,,,1,32,1,0,0,32
-Cinderace,131,stat_points,3,,4.3%,,,0,32,3,0,0,31
-Cinderace,131,stat_points,4,,4.0%,,,0,32,0,0,0,32
-Cinderace,131,stat_points,5,,3.6%,,,32,0,1,0,1,32
-Cinderace,131,stat_points,6,,3.4%,,,0,32,2,0,0,32
-Cinderace,131,stat_points,7,,3.1%,,,10,32,0,0,0,24
-Cinderace,131,stat_points,8,,2.3%,,,0,32,0,0,2,32
-Cinderace,131,stat_points,9,,1.1%,,,6,32,0,0,0,28
-Cinderace,131,stat_points,10,,1.0%,,,8,32,1,0,1,24
-Cinderace,131,ability,1,Libero,96.4%,,,,,,,,
-Cinderace,131,ability,2,Blaze,3.6%,,,,,,,,
+Cinderace,130,move,1,Pyro Ball,93.5%,,,,,,,,
+Cinderace,130,move,2,High Jump Kick,63.3%,,,,,,,,
+Cinderace,130,move,3,Sucker Punch,57.6%,,,,,,,,
+Cinderace,130,move,4,U-turn,42.4%,,,,,,,,
+Cinderace,130,move,5,Gunk Shot,42.4%,,,,,,,,
+Cinderace,130,move,6,Protect,23.3%,,,,,,,,
+Cinderace,130,move,7,Low Kick,16.4%,,,,,,,,
+Cinderace,130,move,8,Iron Head,14.7%,,,,,,,,
+Cinderace,130,move,9,Coaching,8.6%,,,,,,,,
+Cinderace,130,move,10,Smack Down,7.4%,,,,,,,,
+Cinderace,130,held_item,1,Life Orb,26.4%,,,,,,,,
+Cinderace,130,held_item,2,Choice Band,20.4%,,,,,,,,
+Cinderace,130,held_item,3,Choice Scarf,17.4%,,,,,,,,
+Cinderace,130,held_item,4,Wide Lens,10.9%,,,,,,,,
+Cinderace,130,held_item,5,Focus Sash,10.9%,,,,,,,,
+Cinderace,130,held_item,6,Expert Belt,6.4%,,,,,,,,
+Cinderace,130,held_item,7,Muscle Band,3.4%,,,,,,,,
+Cinderace,130,held_item,8,Charcoal,0.9%,,,,,,,,
+Cinderace,130,held_item,9,Psychic Seed,0.9%,,,,,,,,
+Cinderace,130,held_item,10,Assault Vest,0.7%,,,,,,,,
+Cinderace,130,teammate,1,Rillaboom,,,,,,,,,
+Cinderace,130,teammate,2,Whimsicott,,,,,,,,,
+Cinderace,130,teammate,3,Sylveon,,,,,,,,,
+Cinderace,130,teammate,4,Raichu,,,,,,,,,
+Cinderace,130,teammate,5,Regieleki,,,,,,,,,
+Cinderace,130,teammate,6,Primarina,,,,,,,,,
+Cinderace,130,teammate,7,Regidrago,,,,,,,,,
+Cinderace,130,teammate,8,Staraptor,,,,,,,,,
+Cinderace,130,teammate,9,Salamence,,,,,,,,,
+Cinderace,130,teammate,10,Garchomp,,,,,,,,,
+Cinderace,130,stat_alignment,1,Jolly,72.6%,Speed,Sp. Atk,,,,,,
+Cinderace,130,stat_alignment,2,Adamant,24.8%,Attack,Sp. Atk,,,,,,
+Cinderace,130,stat_alignment,3,Lonely,1.3%,Attack,Defense,,,,,,
+Cinderace,130,stat_alignment,4,Serious,0.5%,,,,,,,,
+Cinderace,130,stat_alignment,5,Naive,0.4%,Speed,Sp. Def,,,,,,
+Cinderace,130,stat_alignment,6,Brave,0.3%,Attack,Speed,,,,,,
+Cinderace,130,stat_alignment,7,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
+Cinderace,130,stat_points,1,,68.2%,,,2,32,0,0,0,32
+Cinderace,130,stat_points,2,,5.6%,,,1,32,1,0,0,32
+Cinderace,130,stat_points,3,,3.9%,,,10,32,0,0,0,24
+Cinderace,130,stat_points,4,,3.7%,,,0,32,3,0,0,31
+Cinderace,130,stat_points,5,,3.6%,,,0,32,0,0,0,32
+Cinderace,130,stat_points,6,,3.4%,,,0,32,2,0,0,32
+Cinderace,130,stat_points,7,,3.1%,,,0,32,0,0,2,32
+Cinderace,130,stat_points,8,,3.1%,,,32,0,1,0,1,32
+Cinderace,130,stat_points,9,,1.2%,,,4,32,0,0,0,30
+Cinderace,130,stat_points,10,,0.9%,,,6,32,0,0,0,28
+Cinderace,130,ability,1,Libero,95.7%,,,,,,,,
+Cinderace,130,ability,2,Blaze,4.3%,,,,,,,,

@@ -1,52 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Seviper,184,move,1,Gunk Shot,60.8%,,,,,,,,
-Seviper,184,move,2,Final Gambit,60.7%,,,,,,,,
-Seviper,184,move,3,Glare,38.3%,,,,,,,,
-Seviper,184,move,4,Power Whip,34.0%,,,,,,,,
-Seviper,184,move,5,Flamethrower,32.6%,,,,,,,,
-Seviper,184,move,6,Iron Head,30.3%,,,,,,,,
-Seviper,184,move,7,Earthquake,26.7%,,,,,,,,
-Seviper,184,move,8,Switcheroo,20.8%,,,,,,,,
-Seviper,184,move,9,Toxic,15.5%,,,,,,,,
-Seviper,184,move,10,Sludge Bomb,11.7%,,,,,,,,
-Seviper,184,held_item,1,Choice Scarf,55.4%,,,,,,,,
-Seviper,184,held_item,2,Life Orb,15.0%,,,,,,,,
-Seviper,184,held_item,3,Focus Sash,15.0%,,,,,,,,
-Seviper,184,held_item,4,Air Balloon,5.9%,,,,,,,,
-Seviper,184,held_item,5,Leftovers,3.6%,,,,,,,,
-Seviper,184,held_item,6,Shuca Berry,0.6%,,,,,,,,
-Seviper,184,held_item,7,Choice Specs,0.5%,,,,,,,,
-Seviper,184,held_item,8,Choice Band,0.2%,,,,,,,,
-Seviper,184,held_item,9,Sitrus Berry,0.1%,,,,,,,,
-Seviper,184,teammate,1,Latios,,,,,,,,,
-Seviper,184,teammate,2,Flamigo,,,,,,,,,
-Seviper,184,teammate,3,Cobalion,,,,,,,,,
-Seviper,184,teammate,4,Tatsugiri,,,,,,,,,
-Seviper,184,teammate,5,Kingambit,,,,,,,,,
-Seviper,184,teammate,6,Zangoose,,,,,,,,,
-Seviper,184,teammate,7,Latias,,,,,,,,,
-Seviper,184,teammate,8,Dragonite,,,,,,,,,
-Seviper,184,teammate,9,Regidrago,,,,,,,,,
-Seviper,184,teammate,10,Primarina,,,,,,,,,
-Seviper,184,stat_alignment,1,Jolly,51.9%,Speed,Sp. Atk,,,,,,
-Seviper,184,stat_alignment,2,Adamant,11.5%,Attack,Sp. Atk,,,,,,
-Seviper,184,stat_alignment,3,Timid,9.2%,Speed,Attack,,,,,,
-Seviper,184,stat_alignment,4,Naughty,4.5%,Attack,Sp. Def,,,,,,
-Seviper,184,stat_alignment,5,Serious,4.0%,,,,,,,,
-Seviper,184,stat_alignment,6,Modest,3.7%,Sp. Atk,Attack,,,,,,
-Seviper,184,stat_alignment,7,Impish,3.6%,Defense,Sp. Atk,,,,,,
-Seviper,184,stat_alignment,8,Brave,3.5%,Attack,Speed,,,,,,
-Seviper,184,stat_alignment,9,Mild,3.1%,Sp. Atk,Defense,,,,,,
-Seviper,184,stat_alignment,10,Rash,2.7%,Sp. Atk,Sp. Def,,,,,,
-Seviper,184,stat_points,1,,35.5%,,,32,0,2,0,0,32
-Seviper,184,stat_points,2,,12.1%,,,32,2,0,0,0,32
-Seviper,184,stat_points,3,,5.5%,,,2,32,0,0,0,32
-Seviper,184,stat_points,4,,5.2%,,,32,0,0,2,0,32
-Seviper,184,stat_points,5,,4.2%,,,1,32,1,6,0,26
-Seviper,184,stat_points,6,,4.0%,,,1,9,0,24,0,32
-Seviper,184,stat_points,7,,3.6%,,,32,2,32,0,0,0
-Seviper,184,stat_points,8,,3.4%,,,0,24,0,10,0,32
-Seviper,184,stat_points,9,,2.6%,,,31,10,1,15,1,8
-Seviper,184,stat_points,10,,2.0%,,,0,32,0,0,2,32
-Seviper,184,ability,1,Infiltrator,93.0%,,,,,,,,
-Seviper,184,ability,2,Shed Skin,7.0%,,,,,,,,
+Seviper,185,move,1,Gunk Shot,57.2%,,,,,,,,
+Seviper,185,move,2,Final Gambit,56.6%,,,,,,,,
+Seviper,185,move,3,Glare,41.9%,,,,,,,,
+Seviper,185,move,4,Flamethrower,38.6%,,,,,,,,
+Seviper,185,move,5,Power Whip,28.9%,,,,,,,,
+Seviper,185,move,6,Iron Head,25.6%,,,,,,,,
+Seviper,185,move,7,Earthquake,24.5%,,,,,,,,
+Seviper,185,move,8,Switcheroo,21.5%,,,,,,,,
+Seviper,185,move,9,Toxic,15.4%,,,,,,,,
+Seviper,185,move,10,Sludge Bomb,10.8%,,,,,,,,
+Seviper,185,held_item,1,Choice Scarf,52.0%,,,,,,,,
+Seviper,185,held_item,2,Focus Sash,16.2%,,,,,,,,
+Seviper,185,held_item,3,Life Orb,14.5%,,,,,,,,
+Seviper,185,held_item,4,Air Balloon,5.0%,,,,,,,,
+Seviper,185,held_item,5,Choice Specs,4.2%,,,,,,,,
+Seviper,185,held_item,6,Leftovers,3.1%,,,,,,,,
+Seviper,185,held_item,7,Expert Belt,0.7%,,,,,,,,
+Seviper,185,held_item,8,Shuca Berry,0.5%,,,,,,,,
+Seviper,185,held_item,9,Binding Band,0.4%,,,,,,,,
+Seviper,185,held_item,10,Choice Band,0.2%,,,,,,,,
+Seviper,185,teammate,1,Latios,,,,,,,,,
+Seviper,185,teammate,2,Cobalion,,,,,,,,,
+Seviper,185,teammate,3,Tatsugiri,,,,,,,,,
+Seviper,185,teammate,4,Flamigo,,,,,,,,,
+Seviper,185,teammate,5,Kingambit,,,,,,,,,
+Seviper,185,teammate,6,Zangoose,,,,,,,,,
+Seviper,185,teammate,7,Latias,,,,,,,,,
+Seviper,185,teammate,8,Primarina,,,,,,,,,
+Seviper,185,teammate,9,Golisopod,,,,,,,,,
+Seviper,185,teammate,10,Dragonite,,,,,,,,,
+Seviper,185,stat_alignment,1,Jolly,47.2%,Speed,Sp. Atk,,,,,,
+Seviper,185,stat_alignment,2,Adamant,10.4%,Attack,Sp. Atk,,,,,,
+Seviper,185,stat_alignment,3,Modest,10.2%,Sp. Atk,Attack,,,,,,
+Seviper,185,stat_alignment,4,Timid,10.0%,Speed,Attack,,,,,,
+Seviper,185,stat_alignment,5,Serious,4.9%,,,,,,,,
+Seviper,185,stat_alignment,6,Naughty,4.4%,Attack,Sp. Def,,,,,,
+Seviper,185,stat_alignment,7,Brave,3.1%,Attack,Speed,,,,,,
+Seviper,185,stat_alignment,8,Impish,3.1%,Defense,Sp. Atk,,,,,,
+Seviper,185,stat_alignment,9,Mild,2.6%,Sp. Atk,Defense,,,,,,
+Seviper,185,stat_alignment,10,Rash,2.3%,Sp. Atk,Sp. Def,,,,,,
+Seviper,185,stat_points,1,,30.2%,,,32,0,2,0,0,32
+Seviper,185,stat_points,2,,13.3%,,,32,2,0,0,0,32
+Seviper,185,stat_points,3,,6.3%,,,32,0,0,2,0,32
+Seviper,185,stat_points,4,,4.6%,,,2,32,0,0,0,32
+Seviper,185,stat_points,5,,4.4%,,,1,9,0,24,0,32
+Seviper,185,stat_points,6,,4.0%,,,32,0,0,32,2,0
+Seviper,185,stat_points,7,,3.6%,,,1,32,1,6,0,26
+Seviper,185,stat_points,8,,3.1%,,,32,2,32,0,0,0
+Seviper,185,stat_points,9,,2.8%,,,0,24,0,10,0,32
+Seviper,185,stat_points,10,,2.7%,,,31,0,0,32,0,3
+Seviper,185,ability,1,Infiltrator,92.3%,,,,,,,,
+Seviper,185,ability,2,Shed Skin,7.7%,,,,,,,,

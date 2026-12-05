@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Furfrou,268,move,1,Cotton Guard,85.7%,,,,,,,,
-Furfrou,268,move,2,Rest,69.0%,,,,,,,,
-Furfrou,268,move,3,U-turn,60.7%,,,,,,,,
-Furfrou,268,move,4,Snarl,58.3%,,,,,,,,
-Furfrou,268,move,5,Fire Fang,16.7%,,,,,,,,
-Furfrou,268,move,6,Bite,16.7%,,,,,,,,
-Furfrou,268,move,7,Roar,16.7%,,,,,,,,
-Furfrou,268,move,8,Endeavor,13.1%,,,,,,,,
-Furfrou,268,move,9,Charm,8.3%,,,,,,,,
-Furfrou,268,move,10,Thunder Wave,8.3%,,,,,,,,
-Furfrou,268,held_item,1,Rocky Helmet,66.7%,,,,,,,,
-Furfrou,268,held_item,2,Leftovers,8.3%,,,,,,,,
-Furfrou,268,held_item,3,Mental Herb,4.8%,,,,,,,,
-Furfrou,268,held_item,4,Lum Berry,3.6%,,,,,,,,
-Furfrou,268,held_item,5,Chesto Berry,2.4%,,,,,,,,
-Furfrou,268,teammate,1,Greninja,,,,,,,,,
-Furfrou,268,teammate,2,Volcarona,,,,,,,,,
-Furfrou,268,teammate,3,Runerigus,,,,,,,,,
-Furfrou,268,teammate,4,Orthworm,,,,,,,,,
-Furfrou,268,teammate,5,Sceptile,,,,,,,,,
-Furfrou,268,teammate,6,Garchomp,,,,,,,,,
-Furfrou,268,teammate,7,Primarina,,,,,,,,,
-Furfrou,268,teammate,8,Altaria,,,,,,,,,
-Furfrou,268,teammate,9,Heatran,,,,,,,,,
-Furfrou,268,teammate,10,Golisopod,,,,,,,,,
-Furfrou,268,stat_alignment,1,Relaxed,48.8%,Defense,Speed,,,,,,
-Furfrou,268,stat_alignment,2,Impish,25.0%,Defense,Sp. Atk,,,,,,
-Furfrou,268,stat_alignment,3,Lonely,14.3%,Attack,Defense,,,,,,
-Furfrou,268,stat_alignment,4,Jolly,8.3%,Speed,Sp. Atk,,,,,,
-Furfrou,268,stat_alignment,5,Careful,2.4%,Sp. Def,Sp. Atk,,,,,,
-Furfrou,268,stat_alignment,6,Timid,1.2%,Speed,Attack,,,,,,
-Furfrou,268,stat_points,1,,48.8%,,,25,0,32,4,5,0
-Furfrou,268,stat_points,2,,16.7%,,,32,0,32,0,2,0
-Furfrou,268,stat_points,3,,14.3%,,,32,32,0,0,2,0
-Furfrou,268,stat_points,4,,8.3%,,,31,0,32,0,3,0
-Furfrou,268,stat_points,5,,8.3%,,,32,0,0,0,2,32
-Furfrou,268,stat_points,6,,2.4%,,,32,0,2,0,32,0
-Furfrou,268,stat_points,7,,1.2%,,,32,0,2,0,0,32
-Furfrou,268,ability,1,Fur Coat,100.0%,,,,,,,,
+Furfrou,266,move,1,Cotton Guard,89.4%,,,,,,,,
+Furfrou,266,move,2,Rest,56.6%,,,,,,,,
+Furfrou,266,move,3,U-turn,48.7%,,,,,,,,
+Furfrou,266,move,4,Snarl,43.4%,,,,,,,,
+Furfrou,266,move,5,Charm,25.7%,,,,,,,,
+Furfrou,266,move,6,Roar,22.1%,,,,,,,,
+Furfrou,266,move,7,Bite,18.6%,,,,,,,,
+Furfrou,266,move,8,Crunch,13.3%,,,,,,,,
+Furfrou,266,move,9,Psychic Fangs,13.3%,,,,,,,,
+Furfrou,266,move,10,Fire Fang,12.4%,,,,,,,,
+Furfrou,266,held_item,1,Rocky Helmet,52.2%,,,,,,,,
+Furfrou,266,held_item,2,Leftovers,25.7%,,,,,,,,
+Furfrou,266,held_item,3,Lum Berry,6.2%,,,,,,,,
+Furfrou,266,held_item,4,Mental Herb,3.5%,,,,,,,,
+Furfrou,266,held_item,5,Chesto Berry,1.8%,,,,,,,,
+Furfrou,266,teammate,1,Greninja,,,,,,,,,
+Furfrou,266,teammate,2,Volcarona,,,,,,,,,
+Furfrou,266,teammate,3,Garchomp,,,,,,,,,
+Furfrou,266,teammate,4,Runerigus,,,,,,,,,
+Furfrou,266,teammate,5,Orthworm,,,,,,,,,
+Furfrou,266,teammate,6,Gliscor,,,,,,,,,
+Furfrou,266,teammate,7,Sneasler,,,,,,,,,
+Furfrou,266,teammate,8,Regieleki,,,,,,,,,
+Furfrou,266,teammate,9,Primarina,,,,,,,,,
+Furfrou,266,teammate,10,Sceptile,,,,,,,,,
+Furfrou,266,stat_alignment,1,Relaxed,36.3%,Defense,Speed,,,,,,
+Furfrou,266,stat_alignment,2,Jolly,25.7%,Speed,Sp. Atk,,,,,,
+Furfrou,266,stat_alignment,3,Impish,23.9%,Defense,Sp. Atk,,,,,,
+Furfrou,266,stat_alignment,4,Lonely,10.6%,Attack,Defense,,,,,,
+Furfrou,266,stat_alignment,5,Careful,1.8%,Sp. Def,Sp. Atk,,,,,,
+Furfrou,266,stat_alignment,6,Timid,0.9%,Speed,Attack,,,,,,
+Furfrou,266,stat_alignment,7,Naughty,0.9%,Attack,Sp. Def,,,,,,
+Furfrou,266,stat_points,1,,36.3%,,,25,0,32,4,5,0
+Furfrou,266,stat_points,2,,25.7%,,,32,0,0,0,2,32
+Furfrou,266,stat_points,3,,17.7%,,,32,0,32,0,2,0
+Furfrou,266,stat_points,4,,10.6%,,,32,32,0,0,2,0
+Furfrou,266,stat_points,5,,6.2%,,,31,0,32,0,3,0
+Furfrou,266,stat_points,6,,1.8%,,,32,0,2,0,32,0
+Furfrou,266,stat_points,7,,0.9%,,,0,32,2,0,0,32
+Furfrou,266,stat_points,8,,0.9%,,,32,0,2,0,0,32
+Furfrou,266,ability,1,Fur Coat,100.0%,,,,,,,,

@@ -1,49 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Flareon,210,move,1,Flare Blitz,90.6%,,,,,,,,
-Flareon,210,move,2,Superpower,77.7%,,,,,,,,
-Flareon,210,move,3,Play Rough,71.8%,,,,,,,,
-Flareon,210,move,4,Quick Attack,32.2%,,,,,,,,
-Flareon,210,move,5,Facade,29.2%,,,,,,,,
-Flareon,210,move,6,Flame Charge,17.5%,,,,,,,,
-Flareon,210,move,7,Will-O-Wisp,15.9%,,,,,,,,
-Flareon,210,move,8,Trailblaze,15.7%,,,,,,,,
-Flareon,210,move,9,Protect,11.9%,,,,,,,,
-Flareon,210,move,10,Detect,9.0%,,,,,,,,
-Flareon,210,held_item,1,Toxic Orb,58.7%,,,,,,,,
-Flareon,210,held_item,2,Choice Band,11.7%,,,,,,,,
-Flareon,210,held_item,3,Assault Vest,7.3%,,,,,,,,
-Flareon,210,held_item,4,Scope Lens,6.5%,,,,,,,,
-Flareon,210,held_item,5,Air Balloon,3.5%,,,,,,,,
-Flareon,210,held_item,6,Choice Scarf,2.5%,,,,,,,,
-Flareon,210,held_item,7,Focus Sash,2.1%,,,,,,,,
-Flareon,210,held_item,8,Charcoal,1.7%,,,,,,,,
-Flareon,210,held_item,9,Sitrus Berry,1.5%,,,,,,,,
-Flareon,210,held_item,10,Flame Orb,1.3%,,,,,,,,
-Flareon,210,teammate,1,Sylveon,,,,,,,,,
-Flareon,210,teammate,2,Umbreon,,,,,,,,,
-Flareon,210,teammate,3,Vaporeon,,,,,,,,,
-Flareon,210,teammate,4,Espeon,,,,,,,,,
-Flareon,210,teammate,5,Glaceon,,,,,,,,,
-Flareon,210,teammate,6,Primarina,,,,,,,,,
-Flareon,210,teammate,7,Latias,,,,,,,,,
-Flareon,210,teammate,8,Meowscarada,,,,,,,,,
-Flareon,210,teammate,9,Greninja-Bond,,,,,,,,,
-Flareon,210,teammate,10,Corviknight,,,,,,,,,
-Flareon,210,stat_alignment,1,Adamant,59.3%,Attack,Sp. Atk,,,,,,
-Flareon,210,stat_alignment,2,Jolly,25.0%,Speed,Sp. Atk,,,,,,
-Flareon,210,stat_alignment,3,Impish,9.6%,Defense,Sp. Atk,,,,,,
-Flareon,210,stat_alignment,4,Brave,5.6%,Attack,Speed,,,,,,
-Flareon,210,stat_alignment,5,Timid,0.4%,Speed,Attack,,,,,,
-Flareon,210,stat_alignment,6,Gentle,0.2%,Sp. Def,Defense,,,,,,
-Flareon,210,stat_points,1,,12.9%,,,2,32,0,0,0,32
-Flareon,210,stat_points,2,,10.6%,,,32,32,0,0,0,2
-Flareon,210,stat_points,3,,9.2%,,,1,32,1,0,0,32
-Flareon,210,stat_points,4,,8.3%,,,1,32,0,0,1,32
-Flareon,210,stat_points,5,,6.5%,,,3,32,0,0,1,30
-Flareon,210,stat_points,6,,5.4%,,,32,32,0,0,2,0
-Flareon,210,stat_points,7,,4.6%,,,3,32,0,0,0,31
-Flareon,210,stat_points,8,,4.6%,,,29,0,32,0,0,5
-Flareon,210,stat_points,9,,3.8%,,,0,32,0,0,2,32
-Flareon,210,stat_points,10,,2.7%,,,32,32,2,0,0,0
-Flareon,210,ability,1,Guts,61.6%,,,,,,,,
-Flareon,210,ability,2,Flash Fire,38.4%,,,,,,,,
+Flareon,205,move,1,Flare Blitz,88.8%,,,,,,,,
+Flareon,205,move,2,Superpower,77.5%,,,,,,,,
+Flareon,205,move,3,Play Rough,65.4%,,,,,,,,
+Flareon,205,move,4,Quick Attack,34.6%,,,,,,,,
+Flareon,205,move,5,Facade,31.3%,,,,,,,,
+Flareon,205,move,6,Will-O-Wisp,17.1%,,,,,,,,
+Flareon,205,move,7,Flame Charge,15.3%,,,,,,,,
+Flareon,205,move,8,Trailblaze,13.4%,,,,,,,,
+Flareon,205,move,9,Protect,12.6%,,,,,,,,
+Flareon,205,move,10,Detect,10.2%,,,,,,,,
+Flareon,205,held_item,1,Toxic Orb,58.9%,,,,,,,,
+Flareon,205,held_item,2,Choice Band,9.9%,,,,,,,,
+Flareon,205,held_item,3,Scope Lens,6.7%,,,,,,,,
+Flareon,205,held_item,4,Assault Vest,6.2%,,,,,,,,
+Flareon,205,held_item,5,Sitrus Berry,2.9%,,,,,,,,
+Flareon,205,held_item,6,Air Balloon,2.9%,,,,,,,,
+Flareon,205,held_item,7,Focus Sash,2.6%,,,,,,,,
+Flareon,205,held_item,8,Choice Scarf,2.1%,,,,,,,,
+Flareon,205,held_item,9,Shuca Berry,1.8%,,,,,,,,
+Flareon,205,held_item,10,Charcoal,1.4%,,,,,,,,
+Flareon,205,teammate,1,Sylveon,,,,,,,,,
+Flareon,205,teammate,2,Umbreon,,,,,,,,,
+Flareon,205,teammate,3,Vaporeon,,,,,,,,,
+Flareon,205,teammate,4,Glaceon,,,,,,,,,
+Flareon,205,teammate,5,Espeon,,,,,,,,,
+Flareon,205,teammate,6,Primarina,,,,,,,,,
+Flareon,205,teammate,7,Latias,,,,,,,,,
+Flareon,205,teammate,8,Jolteon,,,,,,,,,
+Flareon,205,teammate,9,Garchomp,,,,,,,,,
+Flareon,205,teammate,10,Meowscarada,,,,,,,,,
+Flareon,205,stat_alignment,1,Adamant,63.6%,Attack,Sp. Atk,,,,,,
+Flareon,205,stat_alignment,2,Jolly,21.9%,Speed,Sp. Atk,,,,,,
+Flareon,205,stat_alignment,3,Impish,8.3%,Defense,Sp. Atk,,,,,,
+Flareon,205,stat_alignment,4,Brave,4.6%,Attack,Speed,,,,,,
+Flareon,205,stat_alignment,5,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
+Flareon,205,stat_alignment,6,Timid,0.3%,Speed,Attack,,,,,,
+Flareon,205,stat_alignment,7,Gentle,0.2%,Sp. Def,Defense,,,,,,
+Flareon,205,stat_points,1,,13.9%,,,2,32,0,0,0,32
+Flareon,205,stat_points,2,,8.9%,,,32,32,0,0,0,2
+Flareon,205,stat_points,3,,7.7%,,,1,32,1,0,0,32
+Flareon,205,stat_points,4,,6.9%,,,1,32,0,0,1,32
+Flareon,205,stat_points,5,,6.7%,,,3,32,0,0,1,30
+Flareon,205,stat_points,6,,4.8%,,,3,32,0,0,0,31
+Flareon,205,stat_points,7,,4.5%,,,0,32,0,0,2,32
+Flareon,205,stat_points,8,,4.5%,,,32,32,0,0,2,0
+Flareon,205,stat_points,9,,4.3%,,,32,32,2,0,0,0
+Flareon,205,stat_points,10,,4.0%,,,29,0,32,0,0,5
+Flareon,205,ability,1,Guts,63.2%,,,,,,,,
+Flareon,205,ability,2,Flash Fire,36.8%,,,,,,,,

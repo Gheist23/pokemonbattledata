@@ -1,38 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Diggersby,256,move,1,Rock Slide,95.8%,,,,,,,,
-Diggersby,256,move,2,Earthquake,75.0%,,,,,,,,
-Diggersby,256,move,3,Ice Punch,47.9%,,,,,,,,
-Diggersby,256,move,4,High Horsepower,43.8%,,,,,,,,
-Diggersby,256,move,5,Protect,31.3%,,,,,,,,
-Diggersby,256,move,6,Fire Punch,25.0%,,,,,,,,
-Diggersby,256,move,7,U-turn,20.8%,,,,,,,,
-Diggersby,256,move,8,Giga Impact,20.8%,,,,,,,,
-Diggersby,256,move,9,Low Kick,16.7%,,,,,,,,
-Diggersby,256,move,10,Agility,8.3%,,,,,,,,
-Diggersby,256,held_item,1,Choice Scarf,37.5%,,,,,,,,
-Diggersby,256,held_item,2,Choice Band,27.1%,,,,,,,,
-Diggersby,256,held_item,3,Focus Sash,18.8%,,,,,,,,
-Diggersby,256,held_item,4,Life Orb,14.6%,,,,,,,,
-Diggersby,256,held_item,5,Assault Vest,2.1%,,,,,,,,
-Diggersby,256,teammate,1,Regieleki,,,,,,,,,
-Diggersby,256,teammate,2,Rillaboom,,,,,,,,,
-Diggersby,256,teammate,3,Blaziken,,,,,,,,,
-Diggersby,256,teammate,4,Heatran,,,,,,,,,
-Diggersby,256,teammate,5,Sylveon,,,,,,,,,
-Diggersby,256,teammate,6,Raichu,,,,,,,,,
-Diggersby,256,teammate,7,Torkoal,,,,,,,,,
-Diggersby,256,teammate,8,Salamence,,,,,,,,,
-Diggersby,256,teammate,9,Hawlucha,,,,,,,,,
-Diggersby,256,teammate,10,Primarina,,,,,,,,,
-Diggersby,256,stat_alignment,1,Jolly,39.6%,Speed,Sp. Atk,,,,,,
-Diggersby,256,stat_alignment,2,Adamant,39.6%,Attack,Sp. Atk,,,,,,
-Diggersby,256,stat_alignment,3,Brave,18.8%,Attack,Speed,,,,,,
-Diggersby,256,stat_alignment,4,Lonely,2.1%,Attack,Defense,,,,,,
-Diggersby,256,stat_points,1,,50.0%,,,2,32,0,0,0,32
-Diggersby,256,stat_points,2,,18.8%,,,2,32,32,0,0,0
-Diggersby,256,stat_points,3,,16.7%,,,0,32,1,0,1,32
-Diggersby,256,stat_points,4,,8.3%,,,24,30,0,0,0,12
-Diggersby,256,stat_points,5,,2.1%,,,0,32,8,0,6,20
-Diggersby,256,stat_points,6,,2.1%,,,7,31,0,0,0,28
-Diggersby,256,stat_points,7,,2.1%,,,32,32,0,0,2,0
-Diggersby,256,ability,1,Huge Power,100.0%,,,,,,,,
+Diggersby,257,move,1,Rock Slide,87.3%,,,,,,,,
+Diggersby,257,move,2,Earthquake,67.3%,,,,,,,,
+Diggersby,257,move,3,Ice Punch,52.7%,,,,,,,,
+Diggersby,257,move,4,High Horsepower,49.1%,,,,,,,,
+Diggersby,257,move,5,Protect,32.7%,,,,,,,,
+Diggersby,257,move,6,Fire Punch,21.8%,,,,,,,,
+Diggersby,257,move,7,Giga Impact,20.0%,,,,,,,,
+Diggersby,257,move,8,U-turn,18.2%,,,,,,,,
+Diggersby,257,move,9,Low Kick,14.5%,,,,,,,,
+Diggersby,257,move,10,Agility,7.3%,,,,,,,,
+Diggersby,257,held_item,1,Choice Scarf,34.5%,,,,,,,,
+Diggersby,257,held_item,2,Choice Band,23.6%,,,,,,,,
+Diggersby,257,held_item,3,Life Orb,18.2%,,,,,,,,
+Diggersby,257,held_item,4,Focus Sash,16.4%,,,,,,,,
+Diggersby,257,held_item,5,Assault Vest,7.3%,,,,,,,,
+Diggersby,257,teammate,1,Regieleki,,,,,,,,,
+Diggersby,257,teammate,2,Rillaboom,,,,,,,,,
+Diggersby,257,teammate,3,Heatran,,,,,,,,,
+Diggersby,257,teammate,4,Blaziken,,,,,,,,,
+Diggersby,257,teammate,5,Whimsicott,,,,,,,,,
+Diggersby,257,teammate,6,Sylveon,,,,,,,,,
+Diggersby,257,teammate,7,Primarina,,,,,,,,,
+Diggersby,257,teammate,8,Raichu,,,,,,,,,
+Diggersby,257,teammate,9,Torkoal,,,,,,,,,
+Diggersby,257,teammate,10,Salamence,,,,,,,,,
+Diggersby,257,stat_alignment,1,Jolly,41.8%,Speed,Sp. Atk,,,,,,
+Diggersby,257,stat_alignment,2,Adamant,36.4%,Attack,Sp. Atk,,,,,,
+Diggersby,257,stat_alignment,3,Brave,16.4%,Attack,Speed,,,,,,
+Diggersby,257,stat_alignment,4,Careful,3.6%,Sp. Def,Sp. Atk,,,,,,
+Diggersby,257,stat_alignment,5,Lonely,1.8%,Attack,Defense,,,,,,
+Diggersby,257,stat_points,1,,49.1%,,,2,32,0,0,0,32
+Diggersby,257,stat_points,2,,18.2%,,,2,32,32,0,0,0
+Diggersby,257,stat_points,3,,14.5%,,,0,32,1,0,1,32
+Diggersby,257,stat_points,4,,7.3%,,,24,30,0,0,0,12
+Diggersby,257,stat_points,5,,3.6%,,,2,32,0,0,32,0
+Diggersby,257,stat_points,6,,1.8%,,,0,32,8,0,6,20
+Diggersby,257,stat_points,7,,1.8%,,,7,31,0,0,0,28
+Diggersby,257,stat_points,8,,1.8%,,,9,24,0,0,1,32
+Diggersby,257,stat_points,9,,1.8%,,,32,32,0,0,2,0
+Diggersby,257,ability,1,Huge Power,100.0%,,,,,,,,

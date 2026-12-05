@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Greninja,102,move,1,Dark Pulse,55.9%,,,,,,,,
-Greninja,102,move,2,Protect,51.4%,,,,,,,,
-Greninja,102,move,3,Water Shuriken,47.3%,,,,,,,,
-Greninja,102,move,4,Ice Beam,43.3%,,,,,,,,
-Greninja,102,move,5,Icy Wind,25.6%,,,,,,,,
-Greninja,102,move,6,Haze,19.0%,,,,,,,,
-Greninja,102,move,7,Flip Turn,17.6%,,,,,,,,
-Greninja,102,move,8,Hydro Pump,14.9%,,,,,,,,
-Greninja,102,move,9,Extrasensory,11.3%,,,,,,,,
-Greninja,102,move,10,Gunk Shot,10.6%,,,,,,,,
-Greninja,102,held_item,1,Focus Sash,42.4%,,,,,,,,
-Greninja,102,held_item,2,Greninjite,30.5%,,,,,,,,
-Greninja,102,held_item,3,Choice Scarf,8.2%,,,,,,,,
-Greninja,102,held_item,4,Life Orb,7.7%,,,,,,,,
-Greninja,102,held_item,5,Choice Specs,2.9%,,,,,,,,
-Greninja,102,held_item,6,Black Glasses,0.9%,,,,,,,,
-Greninja,102,held_item,7,Eject Button,0.9%,,,,,,,,
-Greninja,102,held_item,8,Sitrus Berry,0.7%,,,,,,,,
-Greninja,102,held_item,9,Mental Herb,0.6%,,,,,,,,
-Greninja,102,held_item,10,Assault Vest,0.6%,,,,,,,,
-Greninja,102,teammate,1,Heatran,,,,,,,,,
-Greninja,102,teammate,2,Rillaboom,,,,,,,,,
-Greninja,102,teammate,3,Sneasler,,,,,,,,,
-Greninja,102,teammate,4,Ninetales-Alola,,,,,,,,,
-Greninja,102,teammate,5,Farigiraf,,,,,,,,,
-Greninja,102,teammate,6,Latias,,,,,,,,,
-Greninja,102,teammate,7,Sinistcha,,,,,,,,,
-Greninja,102,teammate,8,Regieleki,,,,,,,,,
-Greninja,102,teammate,9,Indeedee-F,,,,,,,,,
-Greninja,102,teammate,10,Garchomp,,,,,,,,,
-Greninja,102,stat_alignment,1,Timid,50.9%,Speed,Attack,,,,,,
-Greninja,102,stat_alignment,2,Modest,19.3%,Sp. Atk,Attack,,,,,,
-Greninja,102,stat_alignment,3,Jolly,15.9%,Speed,Sp. Atk,,,,,,
-Greninja,102,stat_alignment,4,Adamant,5.3%,Attack,Sp. Atk,,,,,,
-Greninja,102,stat_alignment,5,Hasty,4.6%,Speed,Defense,,,,,,
-Greninja,102,stat_alignment,6,Naive,2.9%,Speed,Sp. Def,,,,,,
-Greninja,102,stat_alignment,7,Mild,0.9%,Sp. Atk,Defense,,,,,,
-Greninja,102,stat_alignment,8,Naughty,0.3%,Attack,Sp. Def,,,,,,
-Greninja,102,stat_points,1,,49.7%,,,2,0,0,32,0,32
-Greninja,102,stat_points,2,,14.5%,,,2,32,0,0,0,32
-Greninja,102,stat_points,3,,4.9%,,,0,0,0,32,0,32
-Greninja,102,stat_points,4,,4.1%,,,0,2,0,32,0,32
-Greninja,102,stat_points,5,,2.7%,,,0,32,2,0,0,32
-Greninja,102,stat_points,6,,2.1%,,,0,0,2,32,0,32
-Greninja,102,stat_points,7,,2.0%,,,0,0,0,32,2,32
-Greninja,102,stat_points,8,,1.7%,,,26,0,0,32,0,8
-Greninja,102,stat_points,9,,1.5%,,,32,0,0,2,0,32
-Greninja,102,stat_points,10,,1.4%,,,1,0,0,32,0,32
-Greninja,102,ability,1,Protean,83.2%,,,,,,,,
-Greninja,102,ability,2,Torrent,16.8%,,,,,,,,
+Greninja,101,move,1,Dark Pulse,56.6%,,,,,,,,
+Greninja,101,move,2,Protect,50.4%,,,,,,,,
+Greninja,101,move,3,Water Shuriken,47.4%,,,,,,,,
+Greninja,101,move,4,Ice Beam,44.1%,,,,,,,,
+Greninja,101,move,5,Icy Wind,25.6%,,,,,,,,
+Greninja,101,move,6,Haze,19.0%,,,,,,,,
+Greninja,101,move,7,Flip Turn,16.8%,,,,,,,,
+Greninja,101,move,8,Hydro Pump,14.3%,,,,,,,,
+Greninja,101,move,9,Extrasensory,11.2%,,,,,,,,
+Greninja,101,move,10,Gunk Shot,11.0%,,,,,,,,
+Greninja,101,held_item,1,Focus Sash,42.0%,,,,,,,,
+Greninja,101,held_item,2,Greninjite,32.2%,,,,,,,,
+Greninja,101,held_item,3,Choice Scarf,7.9%,,,,,,,,
+Greninja,101,held_item,4,Life Orb,7.3%,,,,,,,,
+Greninja,101,held_item,5,Choice Specs,2.7%,,,,,,,,
+Greninja,101,held_item,6,Black Glasses,0.8%,,,,,,,,
+Greninja,101,held_item,7,Eject Button,0.8%,,,,,,,,
+Greninja,101,held_item,8,King's Rock,0.7%,,,,,,,,
+Greninja,101,held_item,9,Mental Herb,0.7%,,,,,,,,
+Greninja,101,held_item,10,Sitrus Berry,0.6%,,,,,,,,
+Greninja,101,teammate,1,Heatran,,,,,,,,,
+Greninja,101,teammate,2,Rillaboom,,,,,,,,,
+Greninja,101,teammate,3,Sneasler,,,,,,,,,
+Greninja,101,teammate,4,Ninetales-Alola,,,,,,,,,
+Greninja,101,teammate,5,Farigiraf,,,,,,,,,
+Greninja,101,teammate,6,Latias,,,,,,,,,
+Greninja,101,teammate,7,Regieleki,,,,,,,,,
+Greninja,101,teammate,8,Sinistcha,,,,,,,,,
+Greninja,101,teammate,9,Garchomp,,,,,,,,,
+Greninja,101,teammate,10,Indeedee-F,,,,,,,,,
+Greninja,101,stat_alignment,1,Timid,52.0%,Speed,Attack,,,,,,
+Greninja,101,stat_alignment,2,Modest,18.5%,Sp. Atk,Attack,,,,,,
+Greninja,101,stat_alignment,3,Jolly,14.6%,Speed,Sp. Atk,,,,,,
+Greninja,101,stat_alignment,4,Hasty,5.8%,Speed,Defense,,,,,,
+Greninja,101,stat_alignment,5,Adamant,5.4%,Attack,Sp. Atk,,,,,,
+Greninja,101,stat_alignment,6,Naive,2.6%,Speed,Sp. Def,,,,,,
+Greninja,101,stat_alignment,7,Mild,0.8%,Sp. Atk,Defense,,,,,,
+Greninja,101,stat_alignment,8,Naughty,0.3%,Attack,Sp. Def,,,,,,
+Greninja,101,stat_alignment,9,Brave,0.1%,Attack,Speed,,,,,,
+Greninja,101,stat_points,1,,50.4%,,,2,0,0,32,0,32
+Greninja,101,stat_points,2,,13.4%,,,2,32,0,0,0,32
+Greninja,101,stat_points,3,,4.8%,,,0,0,0,32,0,32
+Greninja,101,stat_points,4,,3.7%,,,0,2,0,32,0,32
+Greninja,101,stat_points,5,,2.9%,,,0,32,2,0,0,32
+Greninja,101,stat_points,6,,2.1%,,,0,0,0,32,2,32
+Greninja,101,stat_points,7,,2.1%,,,0,0,2,32,0,32
+Greninja,101,stat_points,8,,1.6%,,,0,6,0,32,0,28
+Greninja,101,stat_points,9,,1.5%,,,26,0,0,32,0,8
+Greninja,101,stat_points,10,,1.4%,,,32,0,0,2,0,32
+Greninja,101,ability,1,Protean,83.8%,,,,,,,,
+Greninja,101,ability,2,Torrent,16.2%,,,,,,,,

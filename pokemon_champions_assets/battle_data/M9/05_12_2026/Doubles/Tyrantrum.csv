@@ -1,40 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tyrantrum,251,move,1,Head Smash,79.7%,,,,,,,,
-Tyrantrum,251,move,2,High Horsepower,78.1%,,,,,,,,
-Tyrantrum,251,move,3,Dragon Claw,60.9%,,,,,,,,
-Tyrantrum,251,move,4,Protect,53.1%,,,,,,,,
-Tyrantrum,251,move,5,Psychic Fangs,31.3%,,,,,,,,
-Tyrantrum,251,move,6,Outrage,23.4%,,,,,,,,
-Tyrantrum,251,move,7,Close Combat,15.6%,,,,,,,,
-Tyrantrum,251,move,8,Ice Fang,15.6%,,,,,,,,
-Tyrantrum,251,move,9,Thunder Fang,7.8%,,,,,,,,
-Tyrantrum,251,move,10,Fire Fang,7.8%,,,,,,,,
-Tyrantrum,251,held_item,1,Life Orb,42.2%,,,,,,,,
-Tyrantrum,251,held_item,2,Choice Band,26.6%,,,,,,,,
-Tyrantrum,251,held_item,3,Choice Scarf,21.9%,,,,,,,,
-Tyrantrum,251,held_item,4,Iron Ball,6.3%,,,,,,,,
-Tyrantrum,251,held_item,5,Focus Sash,1.6%,,,,,,,,
-Tyrantrum,251,held_item,6,Assault Vest,1.6%,,,,,,,,
+Tyrantrum,251,move,1,High Horsepower,78.6%,,,,,,,,
+Tyrantrum,251,move,2,Head Smash,72.9%,,,,,,,,
+Tyrantrum,251,move,3,Dragon Claw,55.7%,,,,,,,,
+Tyrantrum,251,move,4,Protect,48.6%,,,,,,,,
+Tyrantrum,251,move,5,Psychic Fangs,37.1%,,,,,,,,
+Tyrantrum,251,move,6,Ice Fang,22.9%,,,,,,,,
+Tyrantrum,251,move,7,Outrage,21.4%,,,,,,,,
+Tyrantrum,251,move,8,Close Combat,14.3%,,,,,,,,
+Tyrantrum,251,move,9,Rock Slide,12.9%,,,,,,,,
+Tyrantrum,251,move,10,Thunder Fang,8.6%,,,,,,,,
+Tyrantrum,251,held_item,1,Life Orb,45.7%,,,,,,,,
+Tyrantrum,251,held_item,2,Choice Band,24.3%,,,,,,,,
+Tyrantrum,251,held_item,3,Choice Scarf,21.4%,,,,,,,,
+Tyrantrum,251,held_item,4,Iron Ball,5.7%,,,,,,,,
+Tyrantrum,251,held_item,5,Focus Sash,1.4%,,,,,,,,
+Tyrantrum,251,held_item,6,Assault Vest,1.4%,,,,,,,,
 Tyrantrum,251,teammate,1,Golisopod,,,,,,,,,
 Tyrantrum,251,teammate,2,Kingambit,,,,,,,,,
 Tyrantrum,251,teammate,3,Sinistcha,,,,,,,,,
 Tyrantrum,251,teammate,4,Pelipper,,,,,,,,,
 Tyrantrum,251,teammate,5,Archaludon,,,,,,,,,
 Tyrantrum,251,teammate,6,Indeedee-F,,,,,,,,,
-Tyrantrum,251,teammate,7,Tyranitar,,,,,,,,,
-Tyrantrum,251,teammate,8,Staraptor,,,,,,,,,
-Tyrantrum,251,teammate,9,Zoroark-Hisui,,,,,,,,,
-Tyrantrum,251,teammate,10,Talonflame,,,,,,,,,
-Tyrantrum,251,stat_alignment,1,Brave,73.4%,Attack,Speed,,,,,,
-Tyrantrum,251,stat_alignment,2,Jolly,18.8%,Speed,Sp. Atk,,,,,,
-Tyrantrum,251,stat_alignment,3,Adamant,7.8%,Attack,Sp. Atk,,,,,,
-Tyrantrum,251,stat_points,1,,56.3%,,,32,32,0,0,2,0
-Tyrantrum,251,stat_points,2,,18.8%,,,2,32,0,0,0,32
-Tyrantrum,251,stat_points,3,,7.8%,,,32,10,16,0,8,0
-Tyrantrum,251,stat_points,4,,6.3%,,,2,32,0,0,32,0
-Tyrantrum,251,stat_points,5,,4.7%,,,0,32,1,0,0,32
-Tyrantrum,251,stat_points,6,,3.1%,,,0,32,0,0,2,32
-Tyrantrum,251,stat_points,7,,1.6%,,,0,32,2,0,32,0
-Tyrantrum,251,stat_points,8,,1.6%,,,32,19,0,0,11,0
-Tyrantrum,251,ability,1,Rock Head,71.9%,,,,,,,,
-Tyrantrum,251,ability,2,Strong Jaw,28.1%,,,,,,,,
+Tyrantrum,251,teammate,7,Gardevoir,,,,,,,,,
+Tyrantrum,251,teammate,8,Tyranitar,,,,,,,,,
+Tyrantrum,251,teammate,9,Latios,,,,,,,,,
+Tyrantrum,251,teammate,10,Staraptor,,,,,,,,,
+Tyrantrum,251,stat_alignment,1,Brave,67.1%,Attack,Speed,,,,,,
+Tyrantrum,251,stat_alignment,2,Jolly,18.6%,Speed,Sp. Atk,,,,,,
+Tyrantrum,251,stat_alignment,3,Adamant,14.3%,Attack,Sp. Atk,,,,,,
+Tyrantrum,251,stat_points,1,,51.4%,,,32,32,0,0,2,0
+Tyrantrum,251,stat_points,2,,18.6%,,,2,32,0,0,0,32
+Tyrantrum,251,stat_points,3,,7.1%,,,2,32,2,0,1,29
+Tyrantrum,251,stat_points,4,,7.1%,,,32,10,16,0,8,0
+Tyrantrum,251,stat_points,5,,5.7%,,,2,32,0,0,32,0
+Tyrantrum,251,stat_points,6,,4.3%,,,0,32,1,0,0,32
+Tyrantrum,251,stat_points,7,,2.9%,,,0,32,0,0,2,32
+Tyrantrum,251,stat_points,8,,1.4%,,,0,32,2,0,32,0
+Tyrantrum,251,stat_points,9,,1.4%,,,32,19,0,0,11,0
+Tyrantrum,251,ability,1,Rock Head,65.7%,,,,,,,,
+Tyrantrum,251,ability,2,Strong Jaw,34.3%,,,,,,,,

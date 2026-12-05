@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aurorus,218,move,1,Freeze-Dry,82.6%,,,,,,,,
-Aurorus,218,move,2,Protect,71.3%,,,,,,,,
-Aurorus,218,move,3,Ancient Power,69.7%,,,,,,,,
-Aurorus,218,move,4,Blizzard,65.7%,,,,,,,,
-Aurorus,218,move,5,Earth Power,44.4%,,,,,,,,
-Aurorus,218,move,6,Hyper Voice,20.2%,,,,,,,,
-Aurorus,218,move,7,Aurora Veil,12.4%,,,,,,,,
-Aurorus,218,move,8,Psychic,9.0%,,,,,,,,
-Aurorus,218,move,9,Haze,8.4%,,,,,,,,
-Aurorus,218,move,10,Round,8.4%,,,,,,,,
-Aurorus,218,held_item,1,Chople Berry,47.2%,,,,,,,,
-Aurorus,218,held_item,2,Choice Specs,12.9%,,,,,,,,
-Aurorus,218,held_item,3,Never-Melt Ice,12.4%,,,,,,,,
-Aurorus,218,held_item,4,Focus Sash,7.9%,,,,,,,,
-Aurorus,218,held_item,5,Life Orb,7.3%,,,,,,,,
-Aurorus,218,held_item,6,Choice Scarf,5.1%,,,,,,,,
-Aurorus,218,held_item,7,Light Clay,3.4%,,,,,,,,
-Aurorus,218,held_item,8,Leftovers,2.2%,,,,,,,,
-Aurorus,218,held_item,9,Sitrus Berry,1.7%,,,,,,,,
-Aurorus,218,teammate,1,Farigiraf,,,,,,,,,
-Aurorus,218,teammate,2,Heatran,,,,,,,,,
-Aurorus,218,teammate,3,Glimmora,,,,,,,,,
-Aurorus,218,teammate,4,Incineroar,,,,,,,,,
-Aurorus,218,teammate,5,Machamp,,,,,,,,,
-Aurorus,218,teammate,6,Rillaboom,,,,,,,,,
-Aurorus,218,teammate,7,Regieleki,,,,,,,,,
-Aurorus,218,teammate,8,Sableye,,,,,,,,,
-Aurorus,218,teammate,9,Mawile,,,,,,,,,
-Aurorus,218,teammate,10,Blastoise,,,,,,,,,
-Aurorus,218,stat_alignment,1,Modest,51.1%,Sp. Atk,Attack,,,,,,
-Aurorus,218,stat_alignment,2,Quiet,34.8%,Sp. Atk,Speed,,,,,,
-Aurorus,218,stat_alignment,3,Relaxed,6.7%,Defense,Speed,,,,,,
-Aurorus,218,stat_alignment,4,Timid,5.1%,Speed,Attack,,,,,,
-Aurorus,218,stat_alignment,5,Bold,1.7%,Defense,Attack,,,,,,
-Aurorus,218,stat_alignment,6,Hasty,0.6%,Speed,Defense,,,,,,
-Aurorus,218,stat_points,1,,36.5%,,,32,0,0,32,0,0
-Aurorus,218,stat_points,2,,19.1%,,,32,0,2,32,0,0
-Aurorus,218,stat_points,3,,6.2%,,,31,0,3,32,0,0
-Aurorus,218,stat_points,4,,6.2%,,,32,0,0,28,6,0
-Aurorus,218,stat_points,5,,5.6%,,,1,0,0,32,1,32
-Aurorus,218,stat_points,6,,5.6%,,,2,0,32,32,0,0
-Aurorus,218,stat_points,7,,4.5%,,,14,0,20,32,0,0
-Aurorus,218,stat_points,8,,3.4%,,,32,0,0,32,2,0
-Aurorus,218,stat_points,9,,2.2%,,,1,0,3,32,30,0
-Aurorus,218,stat_points,10,,2.2%,,,20,0,14,32,0,0
-Aurorus,218,ability,1,Snow Warning,73.6%,,,,,,,,
-Aurorus,218,ability,2,Refrigerate,26.4%,,,,,,,,
+Aurorus,216,move,1,Freeze-Dry,84.1%,,,,,,,,
+Aurorus,216,move,2,Protect,69.7%,,,,,,,,
+Aurorus,216,move,3,Ancient Power,68.3%,,,,,,,,
+Aurorus,216,move,4,Blizzard,62.0%,,,,,,,,
+Aurorus,216,move,5,Earth Power,41.3%,,,,,,,,
+Aurorus,216,move,6,Hyper Voice,26.0%,,,,,,,,
+Aurorus,216,move,7,Aurora Veil,12.5%,,,,,,,,
+Aurorus,216,move,8,Psychic,8.2%,,,,,,,,
+Aurorus,216,move,9,Haze,7.2%,,,,,,,,
+Aurorus,216,move,10,Round,7.2%,,,,,,,,
+Aurorus,216,held_item,1,Chople Berry,45.7%,,,,,,,,
+Aurorus,216,held_item,2,Choice Specs,11.1%,,,,,,,,
+Aurorus,216,held_item,3,Never-Melt Ice,10.6%,,,,,,,,
+Aurorus,216,held_item,4,Life Orb,8.2%,,,,,,,,
+Aurorus,216,held_item,5,Focus Sash,7.2%,,,,,,,,
+Aurorus,216,held_item,6,Choice Scarf,4.3%,,,,,,,,
+Aurorus,216,held_item,7,Sitrus Berry,2.9%,,,,,,,,
+Aurorus,216,held_item,8,Light Clay,2.9%,,,,,,,,
+Aurorus,216,held_item,9,Assault Vest,2.9%,,,,,,,,
+Aurorus,216,held_item,10,Weakness Policy,2.4%,,,,,,,,
+Aurorus,216,teammate,1,Farigiraf,,,,,,,,,
+Aurorus,216,teammate,2,Heatran,,,,,,,,,
+Aurorus,216,teammate,3,Glimmora,,,,,,,,,
+Aurorus,216,teammate,4,Incineroar,,,,,,,,,
+Aurorus,216,teammate,5,Rillaboom,,,,,,,,,
+Aurorus,216,teammate,6,Machamp,,,,,,,,,
+Aurorus,216,teammate,7,Regieleki,,,,,,,,,
+Aurorus,216,teammate,8,Sableye,,,,,,,,,
+Aurorus,216,teammate,9,Mawile,,,,,,,,,
+Aurorus,216,teammate,10,Primarina,,,,,,,,,
+Aurorus,216,stat_alignment,1,Modest,49.5%,Sp. Atk,Attack,,,,,,
+Aurorus,216,stat_alignment,2,Quiet,33.2%,Sp. Atk,Speed,,,,,,
+Aurorus,216,stat_alignment,3,Relaxed,9.6%,Defense,Speed,,,,,,
+Aurorus,216,stat_alignment,4,Timid,4.3%,Speed,Attack,,,,,,
+Aurorus,216,stat_alignment,5,Sassy,1.4%,Sp. Def,Speed,,,,,,
+Aurorus,216,stat_alignment,6,Bold,1.4%,Defense,Attack,,,,,,
+Aurorus,216,stat_alignment,7,Hasty,0.5%,Speed,Defense,,,,,,
+Aurorus,216,stat_points,1,,34.1%,,,32,0,0,32,0,0
+Aurorus,216,stat_points,2,,17.3%,,,32,0,2,32,0,0
+Aurorus,216,stat_points,3,,6.3%,,,14,0,20,32,0,0
+Aurorus,216,stat_points,4,,5.3%,,,31,0,3,32,0,0
+Aurorus,216,stat_points,5,,5.3%,,,32,0,0,28,6,0
+Aurorus,216,stat_points,6,,4.8%,,,1,0,0,32,1,32
+Aurorus,216,stat_points,7,,4.8%,,,2,0,32,32,0,0
+Aurorus,216,stat_points,8,,3.8%,,,32,0,32,0,2,0
+Aurorus,216,stat_points,9,,2.9%,,,32,0,0,32,2,0
+Aurorus,216,stat_points,10,,2.4%,,,2,0,8,32,18,6
+Aurorus,216,ability,1,Snow Warning,68.8%,,,,,,,,
+Aurorus,216,ability,2,Refrigerate,31.3%,,,,,,,,

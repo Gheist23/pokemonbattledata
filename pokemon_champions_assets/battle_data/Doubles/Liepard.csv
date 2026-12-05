@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Liepard,144,move,1,Fake Out,86.5%,,,,,,,,
-Liepard,144,move,2,Encore,83.2%,,,,,,,,
-Liepard,144,move,3,Screech,77.9%,,,,,,,,
-Liepard,144,move,4,Foul Play,62.3%,,,,,,,,
-Liepard,144,move,5,Charm,27.2%,,,,,,,,
-Liepard,144,move,6,Fake Tears,27.2%,,,,,,,,
-Liepard,144,move,7,Snarl,11.5%,,,,,,,,
-Liepard,144,move,8,Knock Off,6.6%,,,,,,,,
-Liepard,144,move,9,Protect,4.8%,,,,,,,,
-Liepard,144,move,10,U-turn,4.1%,,,,,,,,
-Liepard,144,held_item,1,Focus Sash,96.7%,,,,,,,,
-Liepard,144,held_item,2,Sitrus Berry,1.8%,,,,,,,,
-Liepard,144,held_item,3,Black Glasses,0.8%,,,,,,,,
-Liepard,144,held_item,4,Chople Berry,0.5%,,,,,,,,
-Liepard,144,held_item,5,Leftovers,0.3%,,,,,,,,
-Liepard,144,teammate,1,Rillaboom,,,,,,,,,
-Liepard,144,teammate,2,Kingambit,,,,,,,,,
-Liepard,144,teammate,3,Regidrago,,,,,,,,,
-Liepard,144,teammate,4,Farigiraf,,,,,,,,,
-Liepard,144,teammate,5,Gholdengo,,,,,,,,,
-Liepard,144,teammate,6,Staraptor,,,,,,,,,
-Liepard,144,teammate,7,Heatran,,,,,,,,,
-Liepard,144,teammate,8,Sinistcha,,,,,,,,,
-Liepard,144,teammate,9,Zangoose,,,,,,,,,
-Liepard,144,teammate,10,Sylveon,,,,,,,,,
-Liepard,144,stat_alignment,1,Timid,64.6%,Speed,Attack,,,,,,
-Liepard,144,stat_alignment,2,Jolly,23.9%,Speed,Sp. Atk,,,,,,
-Liepard,144,stat_alignment,3,Calm,7.6%,Sp. Def,Attack,,,,,,
-Liepard,144,stat_alignment,4,Impish,1.8%,Defense,Sp. Atk,,,,,,
-Liepard,144,stat_alignment,5,Careful,1.0%,Sp. Def,Sp. Atk,,,,,,
-Liepard,144,stat_alignment,6,Adamant,0.8%,Attack,Sp. Atk,,,,,,
-Liepard,144,stat_alignment,7,Bold,0.3%,Defense,Attack,,,,,,
-Liepard,144,stat_points,1,,53.2%,,,2,0,32,0,0,32
-Liepard,144,stat_points,2,,11.5%,,,2,32,0,0,0,32
-Liepard,144,stat_points,3,,7.9%,,,32,0,0,0,2,32
-Liepard,144,stat_points,4,,7.1%,,,32,0,21,0,13,0
-Liepard,144,stat_points,5,,3.3%,,,32,0,27,0,0,7
-Liepard,144,stat_points,6,,3.1%,,,0,0,1,32,1,32
-Liepard,144,stat_points,7,,2.3%,,,21,0,22,0,23,0
-Liepard,144,stat_points,8,,2.0%,,,32,0,0,5,0,29
-Liepard,144,stat_points,9,,1.8%,,,32,0,15,0,19,0
-Liepard,144,stat_points,10,,1.5%,,,2,0,0,32,0,32
-Liepard,144,ability,1,Prankster,100.0%,,,,,,,,
+Liepard,152,move,1,Fake Out,87.3%,,,,,,,,
+Liepard,152,move,2,Encore,82.5%,,,,,,,,
+Liepard,152,move,3,Screech,78.1%,,,,,,,,
+Liepard,152,move,4,Foul Play,60.8%,,,,,,,,
+Liepard,152,move,5,Charm,26.0%,,,,,,,,
+Liepard,152,move,6,Fake Tears,26.0%,,,,,,,,
+Liepard,152,move,7,Snarl,14.4%,,,,,,,,
+Liepard,152,move,8,Knock Off,6.3%,,,,,,,,
+Liepard,152,move,9,Protect,4.6%,,,,,,,,
+Liepard,152,move,10,U-turn,3.8%,,,,,,,,
+Liepard,152,held_item,1,Focus Sash,96.9%,,,,,,,,
+Liepard,152,held_item,2,Sitrus Berry,1.7%,,,,,,,,
+Liepard,152,held_item,3,Black Glasses,0.7%,,,,,,,,
+Liepard,152,held_item,4,Chople Berry,0.5%,,,,,,,,
+Liepard,152,held_item,5,Leftovers,0.2%,,,,,,,,
+Liepard,152,teammate,1,Rillaboom,,,,,,,,,
+Liepard,152,teammate,2,Kingambit,,,,,,,,,
+Liepard,152,teammate,3,Regidrago,,,,,,,,,
+Liepard,152,teammate,4,Farigiraf,,,,,,,,,
+Liepard,152,teammate,5,Gholdengo,,,,,,,,,
+Liepard,152,teammate,6,Staraptor,,,,,,,,,
+Liepard,152,teammate,7,Heatran,,,,,,,,,
+Liepard,152,teammate,8,Sinistcha,,,,,,,,,
+Liepard,152,teammate,9,Zangoose,,,,,,,,,
+Liepard,152,teammate,10,Garchomp,,,,,,,,,
+Liepard,152,stat_alignment,1,Timid,63.2%,Speed,Attack,,,,,,
+Liepard,152,stat_alignment,2,Jolly,22.6%,Speed,Sp. Atk,,,,,,
+Liepard,152,stat_alignment,3,Calm,7.2%,Sp. Def,Attack,,,,,,
+Liepard,152,stat_alignment,4,Hasty,3.1%,Speed,Defense,,,,,,
+Liepard,152,stat_alignment,5,Impish,1.7%,Defense,Sp. Atk,,,,,,
+Liepard,152,stat_alignment,6,Careful,1.0%,Sp. Def,Sp. Atk,,,,,,
+Liepard,152,stat_alignment,7,Adamant,0.7%,Attack,Sp. Atk,,,,,,
+Liepard,152,stat_alignment,8,Modest,0.2%,Sp. Atk,Attack,,,,,,
+Liepard,152,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
+Liepard,152,stat_points,1,,52.2%,,,2,0,32,0,0,32
+Liepard,152,stat_points,2,,10.8%,,,2,32,0,0,0,32
+Liepard,152,stat_points,3,,7.5%,,,32,0,0,0,2,32
+Liepard,152,stat_points,4,,6.7%,,,32,0,21,0,13,0
+Liepard,152,stat_points,5,,3.8%,,,2,0,0,32,0,32
+Liepard,152,stat_points,6,,3.4%,,,0,0,1,32,1,32
+Liepard,152,stat_points,7,,3.1%,,,32,0,27,0,0,7
+Liepard,152,stat_points,8,,2.2%,,,21,0,22,0,23,0
+Liepard,152,stat_points,9,,1.9%,,,32,0,0,5,0,29
+Liepard,152,stat_points,10,,1.7%,,,32,0,15,0,19,0
+Liepard,152,ability,1,Prankster,100.0%,,,,,,,,

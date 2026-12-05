@@ -1,32 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Falinks,210,move,1,Close Combat,98.1%,,,,,,,,
-Falinks,210,move,2,No Retreat,77.6%,,,,,,,,
-Falinks,210,move,3,Protect,61.7%,,,,,,,,
-Falinks,210,move,4,Upper Hand,58.9%,,,,,,,,
-Falinks,210,move,5,Knock Off,39.3%,,,,,,,,
-Falinks,210,move,6,Rock Slide,31.8%,,,,,,,,
-Falinks,210,move,7,Throat Chop,22.4%,,,,,,,,
-Falinks,210,move,8,Iron Head,8.4%,,,,,,,,
-Falinks,210,move,9,Body Press,1.9%,,,,,,,,
-Falinks,210,held_item,1,Falinksite,100.0%,,,,,,,,
-Falinks,210,teammate,1,Zangoose,,,,,,,,,
-Falinks,210,teammate,2,Talonflame,,,,,,,,,
-Falinks,210,teammate,3,Dragapult,,,,,,,,,
-Falinks,210,teammate,4,Rillaboom,,,,,,,,,
-Falinks,210,teammate,5,Grimmsnarl,,,,,,,,,
-Falinks,210,teammate,6,Incineroar,,,,,,,,,
-Falinks,210,teammate,7,Latios,,,,,,,,,
-Falinks,210,teammate,8,Kingambit,,,,,,,,,
-Falinks,210,teammate,9,Regieleki,,,,,,,,,
-Falinks,210,teammate,10,Aegislash,,,,,,,,,
-Falinks,210,stat_alignment,1,Jolly,77.6%,Speed,Sp. Atk,,,,,,
-Falinks,210,stat_alignment,2,Adamant,14.0%,Attack,Sp. Atk,,,,,,
-Falinks,210,stat_alignment,3,Careful,6.5%,Sp. Def,Sp. Atk,,,,,,
-Falinks,210,stat_alignment,4,Impish,1.9%,Defense,Sp. Atk,,,,,,
-Falinks,210,stat_points,1,,65.4%,,,2,32,0,0,0,32
-Falinks,210,stat_points,2,,18.7%,,,19,15,0,0,0,32
-Falinks,210,stat_points,3,,11.2%,,,32,12,0,0,0,22
-Falinks,210,stat_points,4,,1.9%,,,17,32,0,0,0,17
-Falinks,210,stat_points,5,,1.9%,,,32,0,32,0,2,0
-Falinks,210,stat_points,6,,0.9%,,,20,32,0,0,0,14
-Falinks,210,ability,1,Defiant,100.0%,,,,,,,,
+Falinks,213,move,1,Close Combat,97.6%,,,,,,,,
+Falinks,213,move,2,Protect,67.5%,,,,,,,,
+Falinks,213,move,3,No Retreat,66.7%,,,,,,,,
+Falinks,213,move,4,Upper Hand,59.5%,,,,,,,,
+Falinks,213,move,5,Knock Off,33.3%,,,,,,,,
+Falinks,213,move,6,Rock Slide,28.6%,,,,,,,,
+Falinks,213,move,7,Throat Chop,28.6%,,,,,,,,
+Falinks,213,move,8,Iron Head,11.9%,,,,,,,,
+Falinks,213,move,9,Body Press,4.8%,,,,,,,,
+Falinks,213,move,10,Brick Break,0.8%,,,,,,,,
+Falinks,213,held_item,1,Falinksite,98.4%,,,,,,,,
+Falinks,213,teammate,1,Dragapult,,,,,,,,,
+Falinks,213,teammate,2,Zangoose,,,,,,,,,
+Falinks,213,teammate,3,Talonflame,,,,,,,,,
+Falinks,213,teammate,4,Rillaboom,,,,,,,,,
+Falinks,213,teammate,5,Grimmsnarl,,,,,,,,,
+Falinks,213,teammate,6,Incineroar,,,,,,,,,
+Falinks,213,teammate,7,Latios,,,,,,,,,
+Falinks,213,teammate,8,Kingambit,,,,,,,,,
+Falinks,213,teammate,9,Regieleki,,,,,,,,,
+Falinks,213,teammate,10,Aegislash,,,,,,,,,
+Falinks,213,stat_alignment,1,Jolly,76.2%,Speed,Sp. Atk,,,,,,
+Falinks,213,stat_alignment,2,Adamant,13.5%,Attack,Sp. Atk,,,,,,
+Falinks,213,stat_alignment,3,Careful,8.7%,Sp. Def,Sp. Atk,,,,,,
+Falinks,213,stat_alignment,4,Impish,1.6%,Defense,Sp. Atk,,,,,,
+Falinks,213,stat_points,1,,65.9%,,,2,32,0,0,0,32
+Falinks,213,stat_points,2,,15.9%,,,19,15,0,0,0,32
+Falinks,213,stat_points,3,,9.5%,,,32,12,0,0,0,22
+Falinks,213,stat_points,4,,3.2%,,,0,32,2,0,32,0
+Falinks,213,stat_points,5,,1.6%,,,0,32,0,0,0,32
+Falinks,213,stat_points,6,,1.6%,,,17,32,0,0,0,17
+Falinks,213,stat_points,7,,1.6%,,,32,0,32,0,2,0
+Falinks,213,stat_points,8,,0.8%,,,20,32,0,0,0,14
+Falinks,213,ability,1,Defiant,99.2%,,,,,,,,
+Falinks,213,ability,2,Battle Armor,0.8%,,,,,,,,

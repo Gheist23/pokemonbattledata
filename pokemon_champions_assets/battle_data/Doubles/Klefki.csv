@@ -1,48 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Klefki,146,move,1,Metal Sound,41.5%,,,,,,,,
-Klefki,146,move,2,Rain Dance,41.3%,,,,,,,,
-Klefki,146,move,3,Light Screen,39.2%,,,,,,,,
-Klefki,146,move,4,Trick Room,37.0%,,,,,,,,
-Klefki,146,move,5,Reflect,36.0%,,,,,,,,
-Klefki,146,move,6,Dazzling Gleam,35.4%,,,,,,,,
-Klefki,146,move,7,Psych Up,20.4%,,,,,,,,
-Klefki,146,move,8,Thunder Wave,20.1%,,,,,,,,
-Klefki,146,move,9,Stored Power,16.9%,,,,,,,,
-Klefki,146,move,10,Protect,16.7%,,,,,,,,
-Klefki,146,held_item,1,Light Clay,33.3%,,,,,,,,
-Klefki,146,held_item,2,Iron Ball,13.2%,,,,,,,,
-Klefki,146,held_item,3,Sitrus Berry,11.9%,,,,,,,,
-Klefki,146,held_item,4,Shuca Berry,11.1%,,,,,,,,
-Klefki,146,held_item,5,Mental Herb,11.1%,,,,,,,,
-Klefki,146,held_item,6,Leftovers,5.3%,,,,,,,,
-Klefki,146,held_item,7,Big Root,3.2%,,,,,,,,
-Klefki,146,held_item,8,Fairy Feather,2.6%,,,,,,,,
-Klefki,146,held_item,9,Occa Berry,2.4%,,,,,,,,
-Klefki,146,held_item,10,Air Balloon,2.4%,,,,,,,,
-Klefki,146,teammate,1,Pelipper,,,,,,,,,
-Klefki,146,teammate,2,Archaludon,,,,,,,,,
-Klefki,146,teammate,3,Glimmora,,,,,,,,,
-Klefki,146,teammate,4,Dragonite,,,,,,,,,
-Klefki,146,teammate,5,Gallade,,,,,,,,,
-Klefki,146,teammate,6,Rillaboom,,,,,,,,,
-Klefki,146,teammate,7,Meganium,,,,,,,,,
-Klefki,146,teammate,8,Whimsicott,,,,,,,,,
-Klefki,146,teammate,9,Incineroar,,,,,,,,,
-Klefki,146,teammate,10,Dondozo,,,,,,,,,
-Klefki,146,stat_alignment,1,Bold,51.3%,Defense,Attack,,,,,,
-Klefki,146,stat_alignment,2,Calm,29.4%,Sp. Def,Attack,,,,,,
-Klefki,146,stat_alignment,3,Sassy,10.1%,Sp. Def,Speed,,,,,,
-Klefki,146,stat_alignment,4,Modest,7.9%,Sp. Atk,Attack,,,,,,
-Klefki,146,stat_alignment,5,Relaxed,0.8%,Defense,Speed,,,,,,
-Klefki,146,stat_alignment,6,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
-Klefki,146,stat_points,1,,22.2%,,,32,0,2,0,32,0
-Klefki,146,stat_points,2,,15.9%,,,32,0,21,0,13,0
-Klefki,146,stat_points,3,,10.3%,,,32,0,19,0,15,0
-Klefki,146,stat_points,4,,8.2%,,,15,0,26,0,25,0
-Klefki,146,stat_points,5,,7.9%,,,25,0,32,0,9,0
-Klefki,146,stat_points,6,,4.0%,,,32,0,9,0,25,0
-Klefki,146,stat_points,7,,3.7%,,,32,0,16,0,18,0
-Klefki,146,stat_points,8,,2.6%,,,28,0,15,0,23,0
-Klefki,146,stat_points,9,,2.6%,,,32,0,2,32,0,0
-Klefki,146,stat_points,10,,2.4%,,,32,0,17,0,17,0
-Klefki,146,ability,1,Prankster,100.0%,,,,,,,,
+Klefki,150,move,1,Metal Sound,42.3%,,,,,,,,
+Klefki,150,move,2,Light Screen,40.4%,,,,,,,,
+Klefki,150,move,3,Rain Dance,39.0%,,,,,,,,
+Klefki,150,move,4,Reflect,38.3%,,,,,,,,
+Klefki,150,move,5,Trick Room,36.4%,,,,,,,,
+Klefki,150,move,6,Dazzling Gleam,34.7%,,,,,,,,
+Klefki,150,move,7,Thunder Wave,22.1%,,,,,,,,
+Klefki,150,move,8,Psych Up,20.2%,,,,,,,,
+Klefki,150,move,9,Draining Kiss,17.6%,,,,,,,,
+Klefki,150,move,10,Stored Power,16.2%,,,,,,,,
+Klefki,150,held_item,1,Light Clay,33.6%,,,,,,,,
+Klefki,150,held_item,2,Sitrus Berry,14.1%,,,,,,,,
+Klefki,150,held_item,3,Iron Ball,11.7%,,,,,,,,
+Klefki,150,held_item,4,Shuca Berry,10.6%,,,,,,,,
+Klefki,150,held_item,5,Mental Herb,9.9%,,,,,,,,
+Klefki,150,held_item,6,Leftovers,6.6%,,,,,,,,
+Klefki,150,held_item,7,Big Root,4.0%,,,,,,,,
+Klefki,150,held_item,8,Fairy Feather,2.3%,,,,,,,,
+Klefki,150,held_item,9,Occa Berry,2.1%,,,,,,,,
+Klefki,150,held_item,10,Air Balloon,2.1%,,,,,,,,
+Klefki,150,teammate,1,Pelipper,,,,,,,,,
+Klefki,150,teammate,2,Archaludon,,,,,,,,,
+Klefki,150,teammate,3,Rillaboom,,,,,,,,,
+Klefki,150,teammate,4,Whimsicott,,,,,,,,,
+Klefki,150,teammate,5,Glimmora,,,,,,,,,
+Klefki,150,teammate,6,Dragonite,,,,,,,,,
+Klefki,150,teammate,7,Dondozo,,,,,,,,,
+Klefki,150,teammate,8,Gallade,,,,,,,,,
+Klefki,150,teammate,9,Meganium,,,,,,,,,
+Klefki,150,teammate,10,Incineroar,,,,,,,,,
+Klefki,150,stat_alignment,1,Bold,48.8%,Defense,Attack,,,,,,
+Klefki,150,stat_alignment,2,Calm,30.3%,Sp. Def,Attack,,,,,,
+Klefki,150,stat_alignment,3,Sassy,9.4%,Sp. Def,Speed,,,,,,
+Klefki,150,stat_alignment,4,Modest,8.0%,Sp. Atk,Attack,,,,,,
+Klefki,150,stat_alignment,5,Quiet,0.9%,Sp. Atk,Speed,,,,,,
+Klefki,150,stat_alignment,6,Mild,0.7%,Sp. Atk,Defense,,,,,,
+Klefki,150,stat_alignment,7,Relaxed,0.7%,Defense,Speed,,,,,,
+Klefki,150,stat_alignment,8,Timid,0.5%,Speed,Attack,,,,,,
+Klefki,150,stat_alignment,9,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Klefki,150,stat_alignment,10,Impish,0.2%,Defense,Sp. Atk,,,,,,
+Klefki,150,stat_points,1,,20.2%,,,32,0,2,0,32,0
+Klefki,150,stat_points,2,,14.1%,,,32,0,21,0,13,0
+Klefki,150,stat_points,3,,9.2%,,,32,0,19,0,15,0
+Klefki,150,stat_points,4,,7.3%,,,15,0,26,0,25,0
+Klefki,150,stat_points,5,,7.0%,,,25,0,32,0,9,0
+Klefki,150,stat_points,6,,4.0%,,,32,0,16,0,18,0
+Klefki,150,stat_points,7,,3.8%,,,32,0,9,0,25,0
+Klefki,150,stat_points,8,,3.5%,,,32,0,17,0,17,0
+Klefki,150,stat_points,9,,3.1%,,,32,0,0,32,2,0
+Klefki,150,stat_points,10,,2.8%,,,2,0,32,0,32,0
+Klefki,150,ability,1,Prankster,100.0%,,,,,,,,

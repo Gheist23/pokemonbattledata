@@ -1,40 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hydrapple,223,move,1,Fickle Beam,97.6%,,,,,,,,
-Hydrapple,223,move,2,Earth Power,85.7%,,,,,,,,
-Hydrapple,223,move,3,Protect,39.3%,,,,,,,,
-Hydrapple,223,move,4,Energy Ball,39.3%,,,,,,,,
-Hydrapple,223,move,5,Leaf Storm,39.3%,,,,,,,,
-Hydrapple,223,move,6,Pollen Puff,39.3%,,,,,,,,
-Hydrapple,223,move,7,Giga Drain,13.1%,,,,,,,,
-Hydrapple,223,move,8,Sucker Punch,13.1%,,,,,,,,
-Hydrapple,223,move,9,Yawn,10.7%,,,,,,,,
-Hydrapple,223,move,10,Recover,8.3%,,,,,,,,
-Hydrapple,223,held_item,1,Assault Vest,46.4%,,,,,,,,
-Hydrapple,223,held_item,2,Life Orb,33.3%,,,,,,,,
-Hydrapple,223,held_item,3,Sitrus Berry,8.3%,,,,,,,,
-Hydrapple,223,held_item,4,Choice Specs,6.0%,,,,,,,,
-Hydrapple,223,held_item,5,Psychic Seed,3.6%,,,,,,,,
-Hydrapple,223,held_item,6,Leftovers,2.4%,,,,,,,,
-Hydrapple,223,teammate,1,Heatran,,,,,,,,,
-Hydrapple,223,teammate,2,Indeedee-F,,,,,,,,,
-Hydrapple,223,teammate,3,Torkoal,,,,,,,,,
-Hydrapple,223,teammate,4,Lucario,,,,,,,,,
-Hydrapple,223,teammate,5,Gallade,,,,,,,,,
-Hydrapple,223,teammate,6,Aromatisse,,,,,,,,,
-Hydrapple,223,teammate,7,Hatterene,,,,,,,,,
-Hydrapple,223,teammate,8,Dragonite,,,,,,,,,
-Hydrapple,223,teammate,9,Incineroar,,,,,,,,,
-Hydrapple,223,teammate,10,Conkeldurr,,,,,,,,,
-Hydrapple,223,stat_alignment,1,Quiet,88.1%,Sp. Atk,Speed,,,,,,
-Hydrapple,223,stat_alignment,2,Modest,11.9%,Sp. Atk,Attack,,,,,,
-Hydrapple,223,stat_points,1,,38.1%,,,32,0,0,32,2,0
-Hydrapple,223,stat_points,2,,26.2%,,,32,0,0,20,14,0
-Hydrapple,223,stat_points,3,,13.1%,,,32,0,2,32,0,0
-Hydrapple,223,stat_points,4,,8.3%,,,32,0,1,32,0,0
-Hydrapple,223,stat_points,5,,3.6%,,,27,0,0,31,8,0
-Hydrapple,223,stat_points,6,,3.6%,,,29,0,3,32,2,0
-Hydrapple,223,stat_points,7,,2.4%,,,19,0,0,30,17,0
-Hydrapple,223,stat_points,8,,2.4%,,,30,0,0,32,4,0
-Hydrapple,223,stat_points,9,,2.4%,,,32,0,0,24,9,0
-Hydrapple,223,ability,1,Regenerator,60.7%,,,,,,,,
-Hydrapple,223,ability,2,Supersweet Syrup,39.3%,,,,,,,,
+Hydrapple,222,move,1,Fickle Beam,98.1%,,,,,,,,
+Hydrapple,222,move,2,Earth Power,88.3%,,,,,,,,
+Hydrapple,222,move,3,Pollen Puff,45.6%,,,,,,,,
+Hydrapple,222,move,4,Leaf Storm,36.9%,,,,,,,,
+Hydrapple,222,move,5,Energy Ball,34.0%,,,,,,,,
+Hydrapple,222,move,6,Protect,33.0%,,,,,,,,
+Hydrapple,222,move,7,Giga Drain,20.4%,,,,,,,,
+Hydrapple,222,move,8,Sucker Punch,12.6%,,,,,,,,
+Hydrapple,222,move,9,Recover,8.7%,,,,,,,,
+Hydrapple,222,move,10,Yawn,8.7%,,,,,,,,
+Hydrapple,222,held_item,1,Assault Vest,51.5%,,,,,,,,
+Hydrapple,222,held_item,2,Life Orb,28.2%,,,,,,,,
+Hydrapple,222,held_item,3,Sitrus Berry,6.8%,,,,,,,,
+Hydrapple,222,held_item,4,Choice Specs,4.9%,,,,,,,,
+Hydrapple,222,held_item,5,Expert Belt,3.9%,,,,,,,,
+Hydrapple,222,held_item,6,Psychic Seed,2.9%,,,,,,,,
+Hydrapple,222,held_item,7,Leftovers,1.9%,,,,,,,,
+Hydrapple,222,teammate,1,Indeedee-F,,,,,,,,,
+Hydrapple,222,teammate,2,Heatran,,,,,,,,,
+Hydrapple,222,teammate,3,Torkoal,,,,,,,,,
+Hydrapple,222,teammate,4,Hatterene,,,,,,,,,
+Hydrapple,222,teammate,5,Lucario,,,,,,,,,
+Hydrapple,222,teammate,6,Gallade,,,,,,,,,
+Hydrapple,222,teammate,7,Aromatisse,,,,,,,,,
+Hydrapple,222,teammate,8,Incineroar,,,,,,,,,
+Hydrapple,222,teammate,9,Dragonite,,,,,,,,,
+Hydrapple,222,teammate,10,Primarina,,,,,,,,,
+Hydrapple,222,stat_alignment,1,Quiet,84.5%,Sp. Atk,Speed,,,,,,
+Hydrapple,222,stat_alignment,2,Modest,9.7%,Sp. Atk,Attack,,,,,,
+Hydrapple,222,stat_alignment,3,Relaxed,3.9%,Defense,Speed,,,,,,
+Hydrapple,222,stat_alignment,4,Timid,1.9%,Speed,Attack,,,,,,
+Hydrapple,222,stat_points,1,,33.0%,,,32,0,0,32,2,0
+Hydrapple,222,stat_points,2,,22.3%,,,32,0,0,20,14,0
+Hydrapple,222,stat_points,3,,19.4%,,,32,0,2,32,0,0
+Hydrapple,222,stat_points,4,,6.8%,,,32,0,1,32,0,0
+Hydrapple,222,stat_points,5,,3.9%,,,32,0,10,10,14,0
+Hydrapple,222,stat_points,6,,2.9%,,,27,0,0,31,8,0
+Hydrapple,222,stat_points,7,,2.9%,,,29,0,3,32,2,0
+Hydrapple,222,stat_points,8,,1.9%,,,2,0,0,32,0,32
+Hydrapple,222,stat_points,9,,1.9%,,,19,0,0,30,17,0
+Hydrapple,222,stat_points,10,,1.9%,,,30,0,0,32,4,0
+Hydrapple,222,ability,1,Regenerator,67.0%,,,,,,,,
+Hydrapple,222,ability,2,Supersweet Syrup,32.0%,,,,,,,,
+Hydrapple,222,ability,3,Sticky Hold,1.0%,,,,,,,,

@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Regirock,107,move,1,Body Press,56.0%,,,,,,,,
-Regirock,107,move,2,Ice Punch,53.5%,,,,,,,,
-Regirock,107,move,3,Stealth Rock,42.9%,,,,,,,,
-Regirock,107,move,4,Stone Edge,34.6%,,,,,,,,
-Regirock,107,move,5,Earthquake,34.5%,,,,,,,,
-Regirock,107,move,6,Fire Punch,23.2%,,,,,,,,
-Regirock,107,move,7,Counter,22.7%,,,,,,,,
-Regirock,107,move,8,Iron Defense,21.5%,,,,,,,,
-Regirock,107,move,9,Explosion,20.1%,,,,,,,,
-Regirock,107,move,10,Rock Tomb,18.7%,,,,,,,,
-Regirock,107,held_item,1,Weakness Policy,25.4%,,,,,,,,
-Regirock,107,held_item,2,Assault Vest,13.3%,,,,,,,,
-Regirock,107,held_item,3,Sitrus Berry,12.8%,,,,,,,,
-Regirock,107,held_item,4,Leftovers,12.3%,,,,,,,,
-Regirock,107,held_item,5,Light Ball,11.6%,,,,,,,,
-Regirock,107,held_item,6,Rocky Helmet,5.1%,,,,,,,,
-Regirock,107,held_item,7,Chesto Berry,4.3%,,,,,,,,
-Regirock,107,held_item,8,Chople Berry,2.9%,,,,,,,,
-Regirock,107,held_item,9,Choice Band,2.8%,,,,,,,,
-Regirock,107,held_item,10,Red Card,1.7%,,,,,,,,
+Regirock,107,move,1,Body Press,56.6%,,,,,,,,
+Regirock,107,move,2,Ice Punch,53.0%,,,,,,,,
+Regirock,107,move,3,Stealth Rock,42.5%,,,,,,,,
+Regirock,107,move,4,Stone Edge,34.9%,,,,,,,,
+Regirock,107,move,5,Earthquake,34.3%,,,,,,,,
+Regirock,107,move,6,Counter,23.7%,,,,,,,,
+Regirock,107,move,7,Fire Punch,22.7%,,,,,,,,
+Regirock,107,move,8,Iron Defense,21.7%,,,,,,,,
+Regirock,107,move,9,Explosion,19.8%,,,,,,,,
+Regirock,107,move,10,Rock Tomb,18.8%,,,,,,,,
+Regirock,107,held_item,1,Weakness Policy,25.5%,,,,,,,,
+Regirock,107,held_item,2,Assault Vest,13.7%,,,,,,,,
+Regirock,107,held_item,3,Sitrus Berry,13.2%,,,,,,,,
+Regirock,107,held_item,4,Leftovers,11.9%,,,,,,,,
+Regirock,107,held_item,5,Light Ball,11.9%,,,,,,,,
+Regirock,107,held_item,6,Rocky Helmet,4.9%,,,,,,,,
+Regirock,107,held_item,7,Chesto Berry,4.0%,,,,,,,,
+Regirock,107,held_item,8,Choice Band,2.8%,,,,,,,,
+Regirock,107,held_item,9,Chople Berry,2.8%,,,,,,,,
+Regirock,107,held_item,10,Normal Gem,1.7%,,,,,,,,
 Regirock,107,teammate,1,Regieleki,,,,,,,,,
 Regirock,107,teammate,2,Golisopod,,,,,,,,,
 Regirock,107,teammate,3,Heatran,,,,,,,,,
@@ -29,25 +29,25 @@ Regirock,107,teammate,7,Latios,,,,,,,,,
 Regirock,107,teammate,8,Registeel,,,,,,,,,
 Regirock,107,teammate,9,Primarina,,,,,,,,,
 Regirock,107,teammate,10,Greninja-Bond,,,,,,,,,
-Regirock,107,stat_alignment,1,Adamant,41.6%,Attack,Sp. Atk,,,,,,
-Regirock,107,stat_alignment,2,Impish,39.7%,Defense,Sp. Atk,,,,,,
-Regirock,107,stat_alignment,3,Jolly,9.4%,Speed,Sp. Atk,,,,,,
-Regirock,107,stat_alignment,4,Careful,4.9%,Sp. Def,Sp. Atk,,,,,,
-Regirock,107,stat_alignment,5,Brave,2.8%,Attack,Speed,,,,,,
-Regirock,107,stat_alignment,6,Bold,0.7%,Defense,Attack,,,,,,
+Regirock,107,stat_alignment,1,Adamant,41.7%,Attack,Sp. Atk,,,,,,
+Regirock,107,stat_alignment,2,Impish,39.5%,Defense,Sp. Atk,,,,,,
+Regirock,107,stat_alignment,3,Jolly,9.8%,Speed,Sp. Atk,,,,,,
+Regirock,107,stat_alignment,4,Careful,4.8%,Sp. Def,Sp. Atk,,,,,,
+Regirock,107,stat_alignment,5,Brave,2.7%,Attack,Speed,,,,,,
+Regirock,107,stat_alignment,6,Bold,0.6%,Defense,Attack,,,,,,
 Regirock,107,stat_alignment,7,Calm,0.5%,Sp. Def,Attack,,,,,,
 Regirock,107,stat_alignment,8,Timid,0.3%,Speed,Attack,,,,,,
 Regirock,107,stat_alignment,9,Relaxed,0.2%,Defense,Speed,,,,,,
 Regirock,107,stat_alignment,10,Quiet,0.0%,Sp. Atk,Speed,,,,,,
 Regirock,107,stat_points,1,,14.3%,,,32,32,0,0,2,0
-Regirock,107,stat_points,2,,13.7%,,,32,0,32,0,2,0
-Regirock,107,stat_points,3,,13.5%,,,32,32,0,0,0,2
+Regirock,107,stat_points,2,,13.8%,,,32,0,32,0,2,0
+Regirock,107,stat_points,3,,13.1%,,,32,32,0,0,0,2
 Regirock,107,stat_points,4,,5.4%,,,2,32,0,0,0,32
-Regirock,107,stat_points,5,,5.2%,,,32,32,2,0,0,0
-Regirock,107,stat_points,6,,5.0%,,,32,0,32,0,0,2
-Regirock,107,stat_points,7,,4.9%,,,32,0,2,0,32,0
-Regirock,107,stat_points,8,,4.5%,,,32,2,32,0,0,0
-Regirock,107,stat_points,9,,2.9%,,,18,0,32,0,16,0
-Regirock,107,stat_points,10,,2.8%,,,8,25,0,0,1,32
-Regirock,107,ability,1,Sturdy,51.5%,,,,,,,,
-Regirock,107,ability,2,Clear Body,48.5%,,,,,,,,
+Regirock,107,stat_points,5,,5.1%,,,32,32,2,0,0,0
+Regirock,107,stat_points,6,,4.9%,,,32,0,32,0,0,2
+Regirock,107,stat_points,7,,4.8%,,,32,0,2,0,32,0
+Regirock,107,stat_points,8,,4.6%,,,32,2,32,0,0,0
+Regirock,107,stat_points,9,,3.1%,,,18,0,32,0,16,0
+Regirock,107,stat_points,10,,2.7%,,,8,25,0,0,1,32
+Regirock,107,ability,1,Sturdy,52.2%,,,,,,,,
+Regirock,107,ability,2,Clear Body,47.8%,,,,,,,,

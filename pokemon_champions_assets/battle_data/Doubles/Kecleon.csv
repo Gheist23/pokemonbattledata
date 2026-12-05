@@ -1,47 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kecleon,177,move,1,Fake Out,63.6%,,,,,,,,
-Kecleon,177,move,2,Sucker Punch,61.6%,,,,,,,,
-Kecleon,177,move,3,Trick Room,54.0%,,,,,,,,
-Kecleon,177,move,4,First Impression,51.0%,,,,,,,,
-Kecleon,177,move,5,Shadow Sneak,30.3%,,,,,,,,
-Kecleon,177,move,6,Knock Off,22.7%,,,,,,,,
-Kecleon,177,move,7,Power Whip,18.7%,,,,,,,,
-Kecleon,177,move,8,Rock Slide,13.6%,,,,,,,,
-Kecleon,177,move,9,Low Kick,13.6%,,,,,,,,
-Kecleon,177,move,10,Feint,11.1%,,,,,,,,
-Kecleon,177,held_item,1,Choice Band,21.7%,,,,,,,,
-Kecleon,177,held_item,2,Focus Sash,21.7%,,,,,,,,
-Kecleon,177,held_item,3,Assault Vest,19.7%,,,,,,,,
-Kecleon,177,held_item,4,Life Orb,14.6%,,,,,,,,
-Kecleon,177,held_item,5,Sitrus Berry,11.1%,,,,,,,,
-Kecleon,177,held_item,6,Chople Berry,7.1%,,,,,,,,
-Kecleon,177,held_item,7,Weakness Policy,2.5%,,,,,,,,
-Kecleon,177,held_item,8,Quick Claw,1.5%,,,,,,,,
-Kecleon,177,teammate,1,Farigiraf,,,,,,,,,
-Kecleon,177,teammate,2,Zangoose,,,,,,,,,
-Kecleon,177,teammate,3,Regidrago,,,,,,,,,
-Kecleon,177,teammate,4,Camerupt,,,,,,,,,
-Kecleon,177,teammate,5,Bellibolt,,,,,,,,,
-Kecleon,177,teammate,6,Heatran,,,,,,,,,
-Kecleon,177,teammate,7,Cinderace,,,,,,,,,
-Kecleon,177,teammate,8,Meowscarada,,,,,,,,,
-Kecleon,177,teammate,9,Greninja,,,,,,,,,
-Kecleon,177,teammate,10,Maushold-Four,,,,,,,,,
-Kecleon,177,stat_alignment,1,Brave,36.4%,Attack,Speed,,,,,,
-Kecleon,177,stat_alignment,2,Sassy,26.3%,Sp. Def,Speed,,,,,,
-Kecleon,177,stat_alignment,3,Impish,13.1%,Defense,Sp. Atk,,,,,,
-Kecleon,177,stat_alignment,4,Adamant,11.1%,Attack,Sp. Atk,,,,,,
-Kecleon,177,stat_alignment,5,Relaxed,7.1%,Defense,Speed,,,,,,
-Kecleon,177,stat_alignment,6,Careful,6.1%,Sp. Def,Sp. Atk,,,,,,
-Kecleon,177,stat_points,1,,22.2%,,,2,32,0,0,32,0
-Kecleon,177,stat_points,2,,21.2%,,,32,32,2,0,0,0
-Kecleon,177,stat_points,3,,10.6%,,,2,32,32,0,0,0
-Kecleon,177,stat_points,4,,10.6%,,,17,32,17,0,0,0
-Kecleon,177,stat_points,5,,7.6%,,,0,32,2,0,32,0
-Kecleon,177,stat_points,6,,6.6%,,,32,0,32,0,2,0
-Kecleon,177,stat_points,7,,5.6%,,,32,0,30,0,4,0
-Kecleon,177,stat_points,8,,3.5%,,,6,0,30,0,30,0
-Kecleon,177,stat_points,9,,3.0%,,,32,0,20,0,14,0
-Kecleon,177,stat_points,10,,2.5%,,,31,12,0,23,0,0
-Kecleon,177,ability,1,Protean,93.9%,,,,,,,,
-Kecleon,177,ability,2,Color Change,6.1%,,,,,,,,
+Kecleon,169,move,1,Fake Out,65.6%,,,,,,,,
+Kecleon,169,move,2,Trick Room,54.0%,,,,,,,,
+Kecleon,169,move,3,Sucker Punch,52.2%,,,,,,,,
+Kecleon,169,move,4,First Impression,47.8%,,,,,,,,
+Kecleon,169,move,5,Shadow Sneak,28.3%,,,,,,,,
+Kecleon,169,move,6,Knock Off,25.7%,,,,,,,,
+Kecleon,169,move,7,Power Whip,17.4%,,,,,,,,
+Kecleon,169,move,8,Rock Slide,14.9%,,,,,,,,
+Kecleon,169,move,9,Low Kick,13.8%,,,,,,,,
+Kecleon,169,move,10,Feint,13.4%,,,,,,,,
+Kecleon,169,held_item,1,Assault Vest,25.4%,,,,,,,,
+Kecleon,169,held_item,2,Focus Sash,21.4%,,,,,,,,
+Kecleon,169,held_item,3,Choice Band,15.9%,,,,,,,,
+Kecleon,169,held_item,4,Life Orb,10.5%,,,,,,,,
+Kecleon,169,held_item,5,Sitrus Berry,10.1%,,,,,,,,
+Kecleon,169,held_item,6,Weakness Policy,7.2%,,,,,,,,
+Kecleon,169,held_item,7,Chople Berry,5.1%,,,,,,,,
+Kecleon,169,held_item,8,Black Glasses,1.8%,,,,,,,,
+Kecleon,169,held_item,9,Quick Claw,1.1%,,,,,,,,
+Kecleon,169,held_item,10,Leftovers,1.1%,,,,,,,,
+Kecleon,169,teammate,1,Farigiraf,,,,,,,,,
+Kecleon,169,teammate,2,Zangoose,,,,,,,,,
+Kecleon,169,teammate,3,Camerupt,,,,,,,,,
+Kecleon,169,teammate,4,Regidrago,,,,,,,,,
+Kecleon,169,teammate,5,Bellibolt,,,,,,,,,
+Kecleon,169,teammate,6,Cinderace,,,,,,,,,
+Kecleon,169,teammate,7,Meowscarada,,,,,,,,,
+Kecleon,169,teammate,8,Greninja,,,,,,,,,
+Kecleon,169,teammate,9,Rillaboom,,,,,,,,,
+Kecleon,169,teammate,10,Heatran,,,,,,,,,
+Kecleon,169,stat_alignment,1,Brave,42.0%,Attack,Speed,,,,,,
+Kecleon,169,stat_alignment,2,Sassy,25.7%,Sp. Def,Speed,,,,,,
+Kecleon,169,stat_alignment,3,Impish,13.0%,Defense,Sp. Atk,,,,,,
+Kecleon,169,stat_alignment,4,Adamant,8.7%,Attack,Sp. Atk,,,,,,
+Kecleon,169,stat_alignment,5,Relaxed,6.2%,Defense,Speed,,,,,,
+Kecleon,169,stat_alignment,6,Careful,4.3%,Sp. Def,Sp. Atk,,,,,,
+Kecleon,169,stat_points,1,,23.2%,,,32,32,2,0,0,0
+Kecleon,169,stat_points,2,,20.7%,,,2,32,0,0,32,0
+Kecleon,169,stat_points,3,,14.5%,,,2,32,32,0,0,0
+Kecleon,169,stat_points,4,,7.6%,,,17,32,17,0,0,0
+Kecleon,169,stat_points,5,,6.9%,,,32,0,32,0,2,0
+Kecleon,169,stat_points,6,,5.4%,,,0,32,2,0,32,0
+Kecleon,169,stat_points,7,,5.1%,,,31,12,0,23,0,0
+Kecleon,169,stat_points,8,,5.1%,,,32,0,30,0,4,0
+Kecleon,169,stat_points,9,,2.5%,,,6,0,30,0,30,0
+Kecleon,169,stat_points,10,,2.2%,,,32,0,20,0,14,0
+Kecleon,169,ability,1,Protean,92.0%,,,,,,,,
+Kecleon,169,ability,2,Color Change,8.0%,,,,,,,,

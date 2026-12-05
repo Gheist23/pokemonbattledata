@@ -1,34 +1,38 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arbok,229,move,1,Gunk Shot,100.0%,,,,,,,,
-Arbok,229,move,2,Sucker Punch,84.2%,,,,,,,,
-Arbok,229,move,3,Haze,76.3%,,,,,,,,
-Arbok,229,move,4,Rain Dance,56.6%,,,,,,,,
-Arbok,229,move,5,Glare,19.7%,,,,,,,,
-Arbok,229,move,6,Protect,13.2%,,,,,,,,
-Arbok,229,move,7,Coil,13.2%,,,,,,,,
-Arbok,229,move,8,Stomping Tantrum,13.2%,,,,,,,,
-Arbok,229,move,9,Beat Up,10.5%,,,,,,,,
-Arbok,229,move,10,Rock Tomb,10.5%,,,,,,,,
-Arbok,229,held_item,1,Focus Sash,76.3%,,,,,,,,
-Arbok,229,held_item,2,Sitrus Berry,10.5%,,,,,,,,
-Arbok,229,held_item,3,Mirror Herb,7.9%,,,,,,,,
-Arbok,229,held_item,4,White Herb,5.3%,,,,,,,,
-Arbok,229,teammate,1,Swampert,,,,,,,,,
-Arbok,229,teammate,2,Sableye,,,,,,,,,
-Arbok,229,teammate,3,Archaludon,,,,,,,,,
-Arbok,229,teammate,4,Pelipper,,,,,,,,,
-Arbok,229,teammate,5,Regieleki,,,,,,,,,
-Arbok,229,teammate,6,Basculegion-F,,,,,,,,,
-Arbok,229,teammate,7,Zangoose,,,,,,,,,
-Arbok,229,teammate,8,Milotic,,,,,,,,,
-Arbok,229,teammate,9,Chimecho,,,,,,,,,
-Arbok,229,teammate,10,Absol,,,,,,,,,
-Arbok,229,stat_alignment,1,Jolly,76.3%,Speed,Sp. Atk,,,,,,
-Arbok,229,stat_alignment,2,Adamant,13.2%,Attack,Sp. Atk,,,,,,
-Arbok,229,stat_alignment,3,Careful,10.5%,Sp. Def,Sp. Atk,,,,,,
-Arbok,229,stat_points,1,,73.7%,,,2,32,0,0,0,32
-Arbok,229,stat_points,2,,13.2%,,,18,28,1,0,5,14
-Arbok,229,stat_points,3,,5.3%,,,28,0,3,0,31,4
-Arbok,229,stat_points,4,,5.3%,,,32,0,3,0,31,0
-Arbok,229,stat_points,5,,2.6%,,,2,32,0,0,2,30
-Arbok,229,ability,1,Intimidate,100.0%,,,,,,,,
+Arbok,219,move,1,Gunk Shot,100.0%,,,,,,,,
+Arbok,219,move,2,Sucker Punch,63.8%,,,,,,,,
+Arbok,219,move,3,Haze,55.2%,,,,,,,,
+Arbok,219,move,4,Rain Dance,41.0%,,,,,,,,
+Arbok,219,move,5,Protect,34.3%,,,,,,,,
+Arbok,219,move,6,Coil,34.3%,,,,,,,,
+Arbok,219,move,7,Stomping Tantrum,26.7%,,,,,,,,
+Arbok,219,move,8,Glare,14.3%,,,,,,,,
+Arbok,219,move,9,Beat Up,10.5%,,,,,,,,
+Arbok,219,move,10,Rock Tomb,10.5%,,,,,,,,
+Arbok,219,held_item,1,Focus Sash,55.2%,,,,,,,,
+Arbok,219,held_item,2,Mirror Herb,22.9%,,,,,,,,
+Arbok,219,held_item,3,Sitrus Berry,10.5%,,,,,,,,
+Arbok,219,held_item,4,Leftovers,7.6%,,,,,,,,
+Arbok,219,held_item,5,White Herb,3.8%,,,,,,,,
+Arbok,219,teammate,1,Swampert,,,,,,,,,
+Arbok,219,teammate,2,Sableye,,,,,,,,,
+Arbok,219,teammate,3,Archaludon,,,,,,,,,
+Arbok,219,teammate,4,Pelipper,,,,,,,,,
+Arbok,219,teammate,5,Regieleki,,,,,,,,,
+Arbok,219,teammate,6,Zangoose,,,,,,,,,
+Arbok,219,teammate,7,Milotic,,,,,,,,,
+Arbok,219,teammate,8,Chimecho,,,,,,,,,
+Arbok,219,teammate,9,Absol,,,,,,,,,
+Arbok,219,teammate,10,Whimsicott,,,,,,,,,
+Arbok,219,stat_alignment,1,Jolly,55.2%,Speed,Sp. Atk,,,,,,
+Arbok,219,stat_alignment,2,Adamant,26.7%,Attack,Sp. Atk,,,,,,
+Arbok,219,stat_alignment,3,Careful,10.5%,Sp. Def,Sp. Atk,,,,,,
+Arbok,219,stat_alignment,4,Impish,7.6%,Defense,Sp. Atk,,,,,,
+Arbok,219,stat_points,1,,53.3%,,,2,32,0,0,0,32
+Arbok,219,stat_points,2,,20.0%,,,18,28,1,0,5,14
+Arbok,219,stat_points,3,,7.6%,,,32,0,17,0,17,0
+Arbok,219,stat_points,4,,6.7%,,,14,25,0,0,0,27
+Arbok,219,stat_points,5,,6.7%,,,28,0,3,0,31,4
+Arbok,219,stat_points,6,,3.8%,,,32,0,3,0,31,0
+Arbok,219,stat_points,7,,1.9%,,,2,32,0,0,2,30
+Arbok,219,ability,1,Intimidate,100.0%,,,,,,,,

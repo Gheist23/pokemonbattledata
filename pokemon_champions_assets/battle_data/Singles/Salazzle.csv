@@ -1,46 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Salazzle,159,move,1,Toxic,89.1%,,,,,,,,
-Salazzle,159,move,2,Encore,63.2%,,,,,,,,
-Salazzle,159,move,3,Flamethrower,60.0%,,,,,,,,
-Salazzle,159,move,4,Endeavor,42.2%,,,,,,,,
-Salazzle,159,move,5,Toxic Spikes,34.7%,,,,,,,,
-Salazzle,159,move,6,Overheat,22.3%,,,,,,,,
-Salazzle,159,move,7,Protect,18.8%,,,,,,,,
-Salazzle,159,move,8,Sludge Wave,14.7%,,,,,,,,
-Salazzle,159,move,9,Sludge Bomb,14.3%,,,,,,,,
-Salazzle,159,move,10,Substitute,7.4%,,,,,,,,
-Salazzle,159,held_item,1,Focus Sash,80.6%,,,,,,,,
-Salazzle,159,held_item,2,Air Balloon,9.9%,,,,,,,,
-Salazzle,159,held_item,3,Leftovers,4.5%,,,,,,,,
-Salazzle,159,held_item,4,Choice Scarf,3.1%,,,,,,,,
-Salazzle,159,held_item,5,Life Orb,1.2%,,,,,,,,
-Salazzle,159,held_item,6,Red Card,0.4%,,,,,,,,
-Salazzle,159,held_item,7,Sitrus Berry,0.1%,,,,,,,,
-Salazzle,159,held_item,8,Shuca Berry,0.1%,,,,,,,,
-Salazzle,159,teammate,1,Golisopod,,,,,,,,,
-Salazzle,159,teammate,2,Garchomp,,,,,,,,,
-Salazzle,159,teammate,3,Primarina,,,,,,,,,
-Salazzle,159,teammate,4,Greninja-Bond,,,,,,,,,
-Salazzle,159,teammate,5,Gliscor,,,,,,,,,
-Salazzle,159,teammate,6,Latias,,,,,,,,,
-Salazzle,159,teammate,7,Umbreon,,,,,,,,,
-Salazzle,159,teammate,8,Toxapex,,,,,,,,,
-Salazzle,159,teammate,9,Tyranitar,,,,,,,,,
-Salazzle,159,teammate,10,Meowscarada,,,,,,,,,
-Salazzle,159,stat_alignment,1,Timid,91.9%,Speed,Attack,,,,,,
-Salazzle,159,stat_alignment,2,Modest,6.0%,Sp. Atk,Attack,,,,,,
-Salazzle,159,stat_alignment,3,Bold,1.0%,Defense,Attack,,,,,,
-Salazzle,159,stat_alignment,4,Jolly,0.9%,Speed,Sp. Atk,,,,,,
-Salazzle,159,stat_alignment,5,Hasty,0.1%,Speed,Defense,,,,,,
-Salazzle,159,stat_points,1,,53.8%,,,2,0,0,32,0,32
-Salazzle,159,stat_points,2,,11.6%,,,0,0,1,32,1,32
-Salazzle,159,stat_points,3,,6.5%,,,0,0,2,32,0,32
-Salazzle,159,stat_points,4,,4.2%,,,32,0,1,0,1,32
-Salazzle,159,stat_points,5,,4.0%,,,17,0,4,24,8,13
-Salazzle,159,stat_points,6,,3.4%,,,18,0,0,0,25,23
-Salazzle,159,stat_points,7,,3.4%,,,32,0,0,0,4,30
-Salazzle,159,stat_points,8,,2.7%,,,0,0,0,32,2,32
-Salazzle,159,stat_points,9,,2.5%,,,32,0,1,32,1,0
-Salazzle,159,stat_points,10,,2.3%,,,32,0,2,0,0,32
-Salazzle,159,ability,1,Corrosion,93.0%,,,,,,,,
-Salazzle,159,ability,2,Oblivious,7.0%,,,,,,,,
+Salazzle,160,move,1,Toxic,84.8%,,,,,,,,
+Salazzle,160,move,2,Flamethrower,59.7%,,,,,,,,
+Salazzle,160,move,3,Encore,59.3%,,,,,,,,
+Salazzle,160,move,4,Endeavor,41.1%,,,,,,,,
+Salazzle,160,move,5,Toxic Spikes,33.6%,,,,,,,,
+Salazzle,160,move,6,Overheat,23.8%,,,,,,,,
+Salazzle,160,move,7,Protect,17.5%,,,,,,,,
+Salazzle,160,move,8,Sludge Bomb,15.6%,,,,,,,,
+Salazzle,160,move,9,Sludge Wave,14.0%,,,,,,,,
+Salazzle,160,move,10,Thunder Wave,8.4%,,,,,,,,
+Salazzle,160,held_item,1,Focus Sash,76.3%,,,,,,,,
+Salazzle,160,held_item,2,Air Balloon,9.1%,,,,,,,,
+Salazzle,160,held_item,3,Leftovers,4.4%,,,,,,,,
+Salazzle,160,held_item,4,Choice Scarf,4.0%,,,,,,,,
+Salazzle,160,held_item,5,Life Orb,3.0%,,,,,,,,
+Salazzle,160,held_item,6,White Herb,2.6%,,,,,,,,
+Salazzle,160,held_item,7,Red Card,0.4%,,,,,,,,
+Salazzle,160,held_item,8,Sitrus Berry,0.1%,,,,,,,,
+Salazzle,160,held_item,9,Shuca Berry,0.1%,,,,,,,,
+Salazzle,160,held_item,10,Choice Band,0.1%,,,,,,,,
+Salazzle,160,teammate,1,Golisopod,,,,,,,,,
+Salazzle,160,teammate,2,Garchomp,,,,,,,,,
+Salazzle,160,teammate,3,Primarina,,,,,,,,,
+Salazzle,160,teammate,4,Gliscor,,,,,,,,,
+Salazzle,160,teammate,5,Greninja-Bond,,,,,,,,,
+Salazzle,160,teammate,6,Latias,,,,,,,,,
+Salazzle,160,teammate,7,Umbreon,,,,,,,,,
+Salazzle,160,teammate,8,Tyranitar,,,,,,,,,
+Salazzle,160,teammate,9,Toxapex,,,,,,,,,
+Salazzle,160,teammate,10,Heatran,,,,,,,,,
+Salazzle,160,stat_alignment,1,Timid,92.2%,Speed,Attack,,,,,,
+Salazzle,160,stat_alignment,2,Modest,5.7%,Sp. Atk,Attack,,,,,,
+Salazzle,160,stat_alignment,3,Jolly,0.9%,Speed,Sp. Atk,,,,,,
+Salazzle,160,stat_alignment,4,Bold,0.9%,Defense,Attack,,,,,,
+Salazzle,160,stat_alignment,5,Hasty,0.1%,Speed,Defense,,,,,,
+Salazzle,160,stat_alignment,6,Adamant,0.1%,Attack,Sp. Atk,,,,,,
+Salazzle,160,stat_points,1,,56.7%,,,2,0,0,32,0,32
+Salazzle,160,stat_points,2,,10.6%,,,0,0,1,32,1,32
+Salazzle,160,stat_points,3,,5.9%,,,0,0,2,32,0,32
+Salazzle,160,stat_points,4,,3.8%,,,17,0,4,24,8,13
+Salazzle,160,stat_points,5,,3.8%,,,32,0,1,0,1,32
+Salazzle,160,stat_points,6,,3.1%,,,18,0,0,0,25,23
+Salazzle,160,stat_points,7,,3.1%,,,32,0,0,0,4,30
+Salazzle,160,stat_points,8,,2.7%,,,32,0,1,32,1,0
+Salazzle,160,stat_points,9,,2.5%,,,0,0,0,32,2,32
+Salazzle,160,stat_points,10,,2.2%,,,32,0,2,0,0,32
+Salazzle,160,ability,1,Corrosion,90.1%,,,,,,,,
+Salazzle,160,ability,2,Oblivious,9.9%,,,,,,,,

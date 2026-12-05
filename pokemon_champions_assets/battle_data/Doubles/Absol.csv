@@ -1,40 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Absol,82,move,1,Night Slash,97.4%,,,,,,,,
-Absol,82,move,2,Close Combat,65.5%,,,,,,,,
-Absol,82,move,3,Shadow Claw,58.6%,,,,,,,,
-Absol,82,move,4,Detect,46.5%,,,,,,,,
-Absol,82,move,5,Protect,40.4%,,,,,,,,
-Absol,82,move,6,Psycho Cut,31.5%,,,,,,,,
-Absol,82,move,7,Sucker Punch,20.4%,,,,,,,,
-Absol,82,move,8,Rock Slide,7.4%,,,,,,,,
-Absol,82,move,9,Icy Wind,6.7%,,,,,,,,
-Absol,82,move,10,X-Scissor,6.3%,,,,,,,,
-Absol,82,held_item,1,Absolite Z,99.7%,,,,,,,,
-Absol,82,held_item,2,Absolite,0.3%,,,,,,,,
+Absol,82,move,2,Close Combat,64.8%,,,,,,,,
+Absol,82,move,3,Shadow Claw,61.0%,,,,,,,,
+Absol,82,move,4,Detect,48.9%,,,,,,,,
+Absol,82,move,5,Protect,38.2%,,,,,,,,
+Absol,82,move,6,Psycho Cut,29.7%,,,,,,,,
+Absol,82,move,7,Sucker Punch,21.1%,,,,,,,,
+Absol,82,move,8,Rock Slide,7.9%,,,,,,,,
+Absol,82,move,9,Icy Wind,6.4%,,,,,,,,
+Absol,82,move,10,X-Scissor,5.5%,,,,,,,,
+Absol,82,held_item,1,Absolite Z,99.8%,,,,,,,,
+Absol,82,held_item,2,Absolite,0.2%,,,,,,,,
 Absol,82,teammate,1,Sneasler,,,,,,,,,
 Absol,82,teammate,2,Indeedee-F,,,,,,,,,
 Absol,82,teammate,3,Whimsicott,,,,,,,,,
 Absol,82,teammate,4,Armarouge,,,,,,,,,
-Absol,82,teammate,5,Gardevoir,,,,,,,,,
-Absol,82,teammate,6,Rillaboom,,,,,,,,,
+Absol,82,teammate,5,Rillaboom,,,,,,,,,
+Absol,82,teammate,6,Gardevoir,,,,,,,,,
 Absol,82,teammate,7,Regieleki,,,,,,,,,
 Absol,82,teammate,8,Regidrago,,,,,,,,,
 Absol,82,teammate,9,Heatran,,,,,,,,,
 Absol,82,teammate,10,Primarina,,,,,,,,,
-Absol,82,stat_alignment,1,Jolly,59.3%,Speed,Sp. Atk,,,,,,
-Absol,82,stat_alignment,2,Adamant,40.5%,Attack,Sp. Atk,,,,,,
-Absol,82,stat_alignment,3,Timid,0.1%,Speed,Attack,,,,,,
-Absol,82,stat_alignment,4,Hasty,0.1%,Speed,Defense,,,,,,
-Absol,82,stat_points,1,,66.8%,,,2,32,0,0,0,32
-Absol,82,stat_points,2,,6.4%,,,0,32,0,0,2,32
-Absol,82,stat_points,3,,5.3%,,,0,32,2,0,0,32
-Absol,82,stat_points,4,,4.1%,,,0,32,0,0,0,32
-Absol,82,stat_points,5,,4.1%,,,1,32,1,0,0,32
-Absol,82,stat_points,6,,2.2%,,,5,32,4,0,0,25
-Absol,82,stat_points,7,,1.5%,,,32,12,0,0,3,19
-Absol,82,stat_points,8,,1.1%,,,24,30,0,0,0,12
-Absol,82,stat_points,9,,0.9%,,,19,26,2,0,0,19
-Absol,82,stat_points,10,,0.7%,,,7,25,0,0,2,32
-Absol,82,ability,1,Justified,64.0%,,,,,,,,
-Absol,82,ability,2,Super Luck,25.5%,,,,,,,,
-Absol,82,ability,3,Pressure,10.5%,,,,,,,,
+Absol,82,stat_alignment,1,Jolly,58.1%,Speed,Sp. Atk,,,,,,
+Absol,82,stat_alignment,2,Adamant,41.1%,Attack,Sp. Atk,,,,,,
+Absol,82,stat_alignment,3,Brave,0.4%,Attack,Speed,,,,,,
+Absol,82,stat_alignment,4,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
+Absol,82,stat_alignment,5,Timid,0.1%,Speed,Attack,,,,,,
+Absol,82,stat_alignment,6,Hasty,0.1%,Speed,Defense,,,,,,
+Absol,82,stat_alignment,7,Naive,0.1%,Speed,Sp. Def,,,,,,
+Absol,82,stat_points,1,,66.5%,,,2,32,0,0,0,32
+Absol,82,stat_points,2,,6.1%,,,0,32,0,0,2,32
+Absol,82,stat_points,3,,5.2%,,,0,32,2,0,0,32
+Absol,82,stat_points,4,,4.4%,,,0,32,0,0,0,32
+Absol,82,stat_points,5,,3.8%,,,1,32,1,0,0,32
+Absol,82,stat_points,6,,1.8%,,,5,32,4,0,0,25
+Absol,82,stat_points,7,,1.8%,,,18,23,0,0,0,25
+Absol,82,stat_points,8,,1.8%,,,32,12,0,0,3,19
+Absol,82,stat_points,9,,1.0%,,,24,30,0,0,0,12
+Absol,82,stat_points,10,,0.8%,,,19,26,2,0,0,19
+Absol,82,ability,1,Justified,65.0%,,,,,,,,
+Absol,82,ability,2,Super Luck,24.7%,,,,,,,,
+Absol,82,ability,3,Pressure,10.3%,,,,,,,,

@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Bellibolt,162,move,1,Protect,95.5%,,,,,,,,
-Bellibolt,162,move,2,Parabolic Charge,93.3%,,,,,,,,
-Bellibolt,162,move,3,Soak,62.1%,,,,,,,,
-Bellibolt,162,move,4,Thunderbolt,47.2%,,,,,,,,
-Bellibolt,162,move,5,Volt Switch,27.9%,,,,,,,,
-Bellibolt,162,move,6,Muddy Water,24.5%,,,,,,,,
-Bellibolt,162,move,7,Toxic,11.2%,,,,,,,,
-Bellibolt,162,move,8,Slack Off,6.7%,,,,,,,,
-Bellibolt,162,move,9,Light Screen,6.3%,,,,,,,,
-Bellibolt,162,move,10,Reflect,6.3%,,,,,,,,
-Bellibolt,162,held_item,1,Magnet,36.4%,,,,,,,,
-Bellibolt,162,held_item,2,Leftovers,25.3%,,,,,,,,
-Bellibolt,162,held_item,3,Weakness Policy,14.9%,,,,,,,,
-Bellibolt,162,held_item,4,Sitrus Berry,7.4%,,,,,,,,
-Bellibolt,162,held_item,5,Air Balloon,6.3%,,,,,,,,
-Bellibolt,162,held_item,6,Big Root,4.8%,,,,,,,,
-Bellibolt,162,held_item,7,Shuca Berry,1.5%,,,,,,,,
-Bellibolt,162,held_item,8,Life Orb,1.5%,,,,,,,,
-Bellibolt,162,held_item,9,Shell Bell,1.1%,,,,,,,,
-Bellibolt,162,held_item,10,Assault Vest,0.4%,,,,,,,,
-Bellibolt,162,teammate,1,Grimmsnarl,,,,,,,,,
-Bellibolt,162,teammate,2,Farigiraf,,,,,,,,,
-Bellibolt,162,teammate,3,Camerupt,,,,,,,,,
-Bellibolt,162,teammate,4,Annihilape,,,,,,,,,
-Bellibolt,162,teammate,5,Zangoose,,,,,,,,,
-Bellibolt,162,teammate,6,Garchomp,,,,,,,,,
-Bellibolt,162,teammate,7,Scovillain,,,,,,,,,
-Bellibolt,162,teammate,8,Indeedee,,,,,,,,,
-Bellibolt,162,teammate,9,Rillaboom,,,,,,,,,
-Bellibolt,162,teammate,10,Kecleon,,,,,,,,,
-Bellibolt,162,stat_alignment,1,Quiet,50.9%,Sp. Atk,Speed,,,,,,
-Bellibolt,162,stat_alignment,2,Modest,20.1%,Sp. Atk,Attack,,,,,,
-Bellibolt,162,stat_alignment,3,Bold,16.4%,Defense,Attack,,,,,,
-Bellibolt,162,stat_alignment,4,Calm,4.8%,Sp. Def,Attack,,,,,,
-Bellibolt,162,stat_alignment,5,Relaxed,4.5%,Defense,Speed,,,,,,
-Bellibolt,162,stat_alignment,6,Sassy,3.3%,Sp. Def,Speed,,,,,,
-Bellibolt,162,stat_points,1,,16.4%,,,20,0,9,24,13,0
-Bellibolt,162,stat_points,2,,16.0%,,,13,0,21,17,15,0
-Bellibolt,162,stat_points,3,,13.8%,,,32,0,2,32,0,0
-Bellibolt,162,stat_points,4,,9.3%,,,32,0,0,32,2,0
-Bellibolt,162,stat_points,5,,6.3%,,,24,0,8,17,17,0
-Bellibolt,162,stat_points,6,,4.8%,,,6,0,29,0,31,0
-Bellibolt,162,stat_points,7,,4.1%,,,31,0,0,27,0,8
-Bellibolt,162,stat_points,8,,4.1%,,,32,0,0,32,0,2
-Bellibolt,162,stat_points,9,,4.1%,,,32,0,32,0,2,0
-Bellibolt,162,stat_points,10,,3.3%,,,32,0,2,15,17,0
-Bellibolt,162,ability,1,Electromorphosis,100.0%,,,,,,,,
+Bellibolt,159,move,1,Protect,94.3%,,,,,,,,
+Bellibolt,159,move,2,Parabolic Charge,85.8%,,,,,,,,
+Bellibolt,159,move,3,Soak,64.5%,,,,,,,,
+Bellibolt,159,move,4,Thunderbolt,54.8%,,,,,,,,
+Bellibolt,159,move,5,Volt Switch,31.3%,,,,,,,,
+Bellibolt,159,move,6,Muddy Water,25.3%,,,,,,,,
+Bellibolt,159,move,7,Toxic,9.9%,,,,,,,,
+Bellibolt,159,move,8,Slack Off,7.1%,,,,,,,,
+Bellibolt,159,move,9,Acid Spray,5.4%,,,,,,,,
+Bellibolt,159,move,10,Light Screen,4.8%,,,,,,,,
+Bellibolt,159,held_item,1,Magnet,34.4%,,,,,,,,
+Bellibolt,159,held_item,2,Leftovers,25.9%,,,,,,,,
+Bellibolt,159,held_item,3,Air Balloon,12.2%,,,,,,,,
+Bellibolt,159,held_item,4,Weakness Policy,11.4%,,,,,,,,
+Bellibolt,159,held_item,5,Sitrus Berry,7.4%,,,,,,,,
+Bellibolt,159,held_item,6,Big Root,3.7%,,,,,,,,
+Bellibolt,159,held_item,7,Assault Vest,1.7%,,,,,,,,
+Bellibolt,159,held_item,8,Shuca Berry,1.1%,,,,,,,,
+Bellibolt,159,held_item,9,Life Orb,1.1%,,,,,,,,
+Bellibolt,159,held_item,10,Shell Bell,0.9%,,,,,,,,
+Bellibolt,159,teammate,1,Grimmsnarl,,,,,,,,,
+Bellibolt,159,teammate,2,Sinistcha,,,,,,,,,
+Bellibolt,159,teammate,3,Camerupt,,,,,,,,,
+Bellibolt,159,teammate,4,Farigiraf,,,,,,,,,
+Bellibolt,159,teammate,5,Zangoose,,,,,,,,,
+Bellibolt,159,teammate,6,Annihilape,,,,,,,,,
+Bellibolt,159,teammate,7,Heatran,,,,,,,,,
+Bellibolt,159,teammate,8,Kecleon,,,,,,,,,
+Bellibolt,159,teammate,9,Rillaboom,,,,,,,,,
+Bellibolt,159,teammate,10,Azumarill,,,,,,,,,
+Bellibolt,159,stat_alignment,1,Quiet,44.6%,Sp. Atk,Speed,,,,,,
+Bellibolt,159,stat_alignment,2,Modest,21.9%,Sp. Atk,Attack,,,,,,
+Bellibolt,159,stat_alignment,3,Bold,20.2%,Defense,Attack,,,,,,
+Bellibolt,159,stat_alignment,4,Calm,6.5%,Sp. Def,Attack,,,,,,
+Bellibolt,159,stat_alignment,5,Relaxed,4.3%,Defense,Speed,,,,,,
+Bellibolt,159,stat_alignment,6,Sassy,2.6%,Sp. Def,Speed,,,,,,
+Bellibolt,159,stat_points,1,,19.3%,,,32,0,2,32,0,0
+Bellibolt,159,stat_points,2,,16.2%,,,13,0,21,17,15,0
+Bellibolt,159,stat_points,3,,13.6%,,,20,0,9,24,13,0
+Bellibolt,159,stat_points,4,,7.4%,,,32,0,0,32,2,0
+Bellibolt,159,stat_points,5,,5.1%,,,32,0,32,0,2,0
+Bellibolt,159,stat_points,6,,4.8%,,,24,0,8,17,17,0
+Bellibolt,159,stat_points,7,,4.5%,,,31,0,6,23,5,1
+Bellibolt,159,stat_points,8,,3.7%,,,6,0,29,0,31,0
+Bellibolt,159,stat_points,9,,3.1%,,,31,0,0,27,0,8
+Bellibolt,159,stat_points,10,,3.1%,,,32,0,0,32,0,2
+Bellibolt,159,ability,1,Electromorphosis,99.1%,,,,,,,,
+Bellibolt,159,ability,2,Static,0.9%,,,,,,,,

@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Infernape,208,move,1,Fake Out,54.0%,,,,,,,,
-Infernape,208,move,2,Close Combat,52.2%,,,,,,,,
-Infernape,208,move,3,Protect,46.9%,,,,,,,,
-Infernape,208,move,4,Overheat,38.9%,,,,,,,,
-Infernape,208,move,5,Aura Sphere,31.0%,,,,,,,,
-Infernape,208,move,6,Heat Wave,29.2%,,,,,,,,
-Infernape,208,move,7,Taunt,28.3%,,,,,,,,
-Infernape,208,move,8,Thunder Punch,27.4%,,,,,,,,
-Infernape,208,move,9,Fire Punch,16.8%,,,,,,,,
-Infernape,208,move,10,Rock Slide,14.2%,,,,,,,,
-Infernape,208,held_item,1,Life Orb,42.5%,,,,,,,,
-Infernape,208,held_item,2,Expert Belt,27.4%,,,,,,,,
-Infernape,208,held_item,3,Focus Sash,21.2%,,,,,,,,
-Infernape,208,held_item,4,Mirror Herb,2.7%,,,,,,,,
-Infernape,208,held_item,5,Choice Band,2.7%,,,,,,,,
-Infernape,208,held_item,6,Assault Vest,2.7%,,,,,,,,
-Infernape,208,held_item,7,Wide Lens,0.9%,,,,,,,,
-Infernape,208,teammate,1,Froslass,,,,,,,,,
-Infernape,208,teammate,2,Kingambit,,,,,,,,,
-Infernape,208,teammate,3,Whimsicott,,,,,,,,,
-Infernape,208,teammate,4,Regieleki,,,,,,,,,
-Infernape,208,teammate,5,Garchomp,,,,,,,,,
-Infernape,208,teammate,6,Rillaboom,,,,,,,,,
-Infernape,208,teammate,7,Primarina,,,,,,,,,
-Infernape,208,teammate,8,Farigiraf,,,,,,,,,
-Infernape,208,teammate,9,Swampert,,,,,,,,,
-Infernape,208,teammate,10,Latias,,,,,,,,,
-Infernape,208,stat_alignment,1,Hasty,25.7%,Speed,Defense,,,,,,
-Infernape,208,stat_alignment,2,Jolly,23.9%,Speed,Sp. Atk,,,,,,
-Infernape,208,stat_alignment,3,Mild,19.5%,Sp. Atk,Defense,,,,,,
-Infernape,208,stat_alignment,4,Timid,14.2%,Speed,Attack,,,,,,
-Infernape,208,stat_alignment,5,Naive,12.4%,Speed,Sp. Def,,,,,,
-Infernape,208,stat_alignment,6,Adamant,3.5%,Attack,Sp. Atk,,,,,,
-Infernape,208,stat_alignment,7,Modest,0.9%,Sp. Atk,Attack,,,,,,
-Infernape,208,stat_points,1,,33.6%,,,2,0,0,32,0,32
-Infernape,208,stat_points,2,,23.9%,,,2,32,0,0,0,32
-Infernape,208,stat_points,3,,22.1%,,,0,32,0,2,0,32
-Infernape,208,stat_points,4,,9.7%,,,0,30,0,4,0,32
-Infernape,208,stat_points,5,,3.5%,,,0,30,0,6,0,30
-Infernape,208,stat_points,6,,2.7%,,,0,21,0,13,0,32
-Infernape,208,stat_points,7,,2.7%,,,1,32,0,0,1,32
-Infernape,208,stat_points,8,,0.9%,,,0,2,0,32,0,32
-Infernape,208,stat_points,9,,0.9%,,,0,32,3,0,8,23
-Infernape,208,ability,1,Blaze,63.7%,,,,,,,,
-Infernape,208,ability,2,Iron Fist,36.3%,,,,,,,,
+Infernape,201,move,1,Fake Out,57.8%,,,,,,,,
+Infernape,201,move,2,Close Combat,48.3%,,,,,,,,
+Infernape,201,move,3,Protect,44.2%,,,,,,,,
+Infernape,201,move,4,Heat Wave,40.8%,,,,,,,,
+Infernape,201,move,5,Aura Sphere,38.1%,,,,,,,,
+Infernape,201,move,6,Taunt,34.0%,,,,,,,,
+Infernape,201,move,7,Overheat,32.7%,,,,,,,,
+Infernape,201,move,8,Thunder Punch,23.1%,,,,,,,,
+Infernape,201,move,9,Fire Punch,13.6%,,,,,,,,
+Infernape,201,move,10,Flare Blitz,12.2%,,,,,,,,
+Infernape,201,held_item,1,Focus Sash,35.4%,,,,,,,,
+Infernape,201,held_item,2,Life Orb,34.7%,,,,,,,,
+Infernape,201,held_item,3,Expert Belt,21.8%,,,,,,,,
+Infernape,201,held_item,4,Choice Band,3.4%,,,,,,,,
+Infernape,201,held_item,5,Mirror Herb,2.0%,,,,,,,,
+Infernape,201,held_item,6,Assault Vest,2.0%,,,,,,,,
+Infernape,201,held_item,7,Wide Lens,0.7%,,,,,,,,
+Infernape,201,teammate,1,Froslass,,,,,,,,,
+Infernape,201,teammate,2,Regieleki,,,,,,,,,
+Infernape,201,teammate,3,Rillaboom,,,,,,,,,
+Infernape,201,teammate,4,Whimsicott,,,,,,,,,
+Infernape,201,teammate,5,Kingambit,,,,,,,,,
+Infernape,201,teammate,6,Garchomp,,,,,,,,,
+Infernape,201,teammate,7,Primarina,,,,,,,,,
+Infernape,201,teammate,8,Farigiraf,,,,,,,,,
+Infernape,201,teammate,9,Indeedee-F,,,,,,,,,
+Infernape,201,teammate,10,Dragapult,,,,,,,,,
+Infernape,201,stat_alignment,1,Timid,23.1%,Speed,Attack,,,,,,
+Infernape,201,stat_alignment,2,Hasty,20.4%,Speed,Defense,,,,,,
+Infernape,201,stat_alignment,3,Jolly,20.4%,Speed,Sp. Atk,,,,,,
+Infernape,201,stat_alignment,4,Mild,17.0%,Sp. Atk,Defense,,,,,,
+Infernape,201,stat_alignment,5,Naive,15.6%,Speed,Sp. Def,,,,,,
+Infernape,201,stat_alignment,6,Adamant,2.7%,Attack,Sp. Atk,,,,,,
+Infernape,201,stat_alignment,7,Modest,0.7%,Sp. Atk,Attack,,,,,,
+Infernape,201,stat_points,1,,40.8%,,,2,0,0,32,0,32
+Infernape,201,stat_points,2,,19.7%,,,2,32,0,0,0,32
+Infernape,201,stat_points,3,,17.0%,,,0,32,0,2,0,32
+Infernape,201,stat_points,4,,10.2%,,,0,30,0,4,0,32
+Infernape,201,stat_points,5,,5.4%,,,0,21,0,13,0,32
+Infernape,201,stat_points,6,,2.7%,,,0,30,0,6,0,30
+Infernape,201,stat_points,7,,2.0%,,,1,32,0,0,1,32
+Infernape,201,stat_points,8,,0.7%,,,0,2,0,32,0,32
+Infernape,201,stat_points,9,,0.7%,,,0,32,3,0,8,23
+Infernape,201,stat_points,10,,0.7%,,,4,26,1,0,1,32
+Infernape,201,ability,1,Blaze,69.4%,,,,,,,,
+Infernape,201,ability,2,Iron Fist,30.6%,,,,,,,,

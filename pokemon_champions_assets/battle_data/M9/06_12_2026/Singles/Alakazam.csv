@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Alakazam,201,move,1,Focus Blast,68.7%,,,,,,,,
-Alakazam,201,move,2,Shadow Ball,64.5%,,,,,,,,
-Alakazam,201,move,3,Psychic,57.6%,,,,,,,,
-Alakazam,201,move,4,Nasty Plot,52.9%,,,,,,,,
-Alakazam,201,move,5,Expanding Force,36.7%,,,,,,,,
-Alakazam,201,move,6,Dazzling Gleam,36.2%,,,,,,,,
-Alakazam,201,move,7,Energy Ball,25.8%,,,,,,,,
-Alakazam,201,move,8,Encore,11.7%,,,,,,,,
-Alakazam,201,move,9,Grass Knot,6.2%,,,,,,,,
-Alakazam,201,move,10,Psyshock,5.6%,,,,,,,,
-Alakazam,201,held_item,1,Alakazite,59.9%,,,,,,,,
-Alakazam,201,held_item,2,Focus Sash,28.2%,,,,,,,,
-Alakazam,201,held_item,3,Choice Scarf,4.3%,,,,,,,,
-Alakazam,201,held_item,4,Choice Specs,4.1%,,,,,,,,
-Alakazam,201,held_item,5,Life Orb,2.4%,,,,,,,,
-Alakazam,201,held_item,6,Light Clay,0.5%,,,,,,,,
-Alakazam,201,held_item,7,Air Balloon,0.4%,,,,,,,,
-Alakazam,201,held_item,8,Sitrus Berry,0.1%,,,,,,,,
-Alakazam,201,held_item,9,Mental Herb,0.1%,,,,,,,,
-Alakazam,201,teammate,1,Indeedee,,,,,,,,,
-Alakazam,201,teammate,2,Blastoise,,,,,,,,,
-Alakazam,201,teammate,3,Sableye,,,,,,,,,
-Alakazam,201,teammate,4,Kecleon,,,,,,,,,
-Alakazam,201,teammate,5,Sneasler,,,,,,,,,
-Alakazam,201,teammate,6,Flygon,,,,,,,,,
-Alakazam,201,teammate,7,Garchomp,,,,,,,,,
-Alakazam,201,teammate,8,Sirfetch’d,,,,,,,,,
-Alakazam,201,teammate,9,Golisopod,,,,,,,,,
-Alakazam,201,teammate,10,Primarina,,,,,,,,,
-Alakazam,201,stat_alignment,1,Timid,84.8%,Speed,Attack,,,,,,
-Alakazam,201,stat_alignment,2,Modest,15.1%,Sp. Atk,Attack,,,,,,
-Alakazam,201,stat_alignment,3,Hasty,0.1%,Speed,Defense,,,,,,
-Alakazam,201,stat_points,1,,58.5%,,,2,0,0,32,0,32
-Alakazam,201,stat_points,2,,10.2%,,,1,0,1,32,0,32
-Alakazam,201,stat_points,3,,8.2%,,,0,0,2,32,0,32
-Alakazam,201,stat_points,4,,7.5%,,,1,0,0,32,1,32
-Alakazam,201,stat_points,5,,2.8%,,,0,0,0,32,2,32
-Alakazam,201,stat_points,6,,2.7%,,,31,0,10,0,0,25
-Alakazam,201,stat_points,7,,2.0%,,,1,0,0,32,0,30
-Alakazam,201,stat_points,8,,1.5%,,,5,0,0,25,4,32
-Alakazam,201,stat_points,9,,1.0%,,,1,0,0,32,3,30
-Alakazam,201,stat_points,10,,0.9%,,,0,0,0,32,0,32
-Alakazam,201,ability,1,Magic Guard,94.9%,,,,,,,,
-Alakazam,201,ability,2,Synchronize,3.4%,,,,,,,,
-Alakazam,201,ability,3,Inner Focus,1.6%,,,,,,,,
+Alakazam,204,move,1,Focus Blast,67.0%,,,,,,,,
+Alakazam,204,move,2,Shadow Ball,65.4%,,,,,,,,
+Alakazam,204,move,3,Psychic,59.1%,,,,,,,,
+Alakazam,204,move,4,Nasty Plot,49.7%,,,,,,,,
+Alakazam,204,move,5,Dazzling Gleam,39.1%,,,,,,,,
+Alakazam,204,move,6,Expanding Force,34.7%,,,,,,,,
+Alakazam,204,move,7,Energy Ball,24.9%,,,,,,,,
+Alakazam,204,move,8,Encore,11.9%,,,,,,,,
+Alakazam,204,move,9,Grass Knot,5.6%,,,,,,,,
+Alakazam,204,move,10,Protect,5.5%,,,,,,,,
+Alakazam,204,held_item,1,Alakazite,58.1%,,,,,,,,
+Alakazam,204,held_item,2,Focus Sash,26.8%,,,,,,,,
+Alakazam,204,held_item,3,Choice Specs,5.2%,,,,,,,,
+Alakazam,204,held_item,4,Choice Scarf,4.6%,,,,,,,,
+Alakazam,204,held_item,5,Life Orb,2.2%,,,,,,,,
+Alakazam,204,held_item,6,Light Ball,2.1%,,,,,,,,
+Alakazam,204,held_item,7,Light Clay,0.5%,,,,,,,,
+Alakazam,204,held_item,8,Air Balloon,0.3%,,,,,,,,
+Alakazam,204,held_item,9,Sitrus Berry,0.1%,,,,,,,,
+Alakazam,204,held_item,10,Mental Herb,0.1%,,,,,,,,
+Alakazam,204,teammate,1,Indeedee,,,,,,,,,
+Alakazam,204,teammate,2,Sableye,,,,,,,,,
+Alakazam,204,teammate,3,Blastoise,,,,,,,,,
+Alakazam,204,teammate,4,Sneasler,,,,,,,,,
+Alakazam,204,teammate,5,Kecleon,,,,,,,,,
+Alakazam,204,teammate,6,Garchomp,,,,,,,,,
+Alakazam,204,teammate,7,Primarina,,,,,,,,,
+Alakazam,204,teammate,8,Flygon,,,,,,,,,
+Alakazam,204,teammate,9,Sirfetch’d,,,,,,,,,
+Alakazam,204,teammate,10,Golisopod,,,,,,,,,
+Alakazam,204,stat_alignment,1,Timid,85.2%,Speed,Attack,,,,,,
+Alakazam,204,stat_alignment,2,Modest,14.7%,Sp. Atk,Attack,,,,,,
+Alakazam,204,stat_alignment,3,Hasty,0.1%,Speed,Defense,,,,,,
+Alakazam,204,stat_points,1,,58.3%,,,2,0,0,32,0,32
+Alakazam,204,stat_points,2,,9.6%,,,1,0,1,32,0,32
+Alakazam,204,stat_points,3,,8.0%,,,0,0,2,32,0,32
+Alakazam,204,stat_points,4,,7.8%,,,1,0,0,32,1,32
+Alakazam,204,stat_points,5,,3.1%,,,31,0,10,0,0,25
+Alakazam,204,stat_points,6,,2.5%,,,0,0,0,32,2,32
+Alakazam,204,stat_points,7,,1.8%,,,1,0,0,32,0,30
+Alakazam,204,stat_points,8,,1.4%,,,5,0,0,25,4,32
+Alakazam,204,stat_points,9,,1.0%,,,0,0,0,32,0,32
+Alakazam,204,stat_points,10,,1.0%,,,7,0,0,32,0,27
+Alakazam,204,ability,1,Magic Guard,93.0%,,,,,,,,
+Alakazam,204,ability,2,Inner Focus,3.7%,,,,,,,,
+Alakazam,204,ability,3,Synchronize,3.3%,,,,,,,,

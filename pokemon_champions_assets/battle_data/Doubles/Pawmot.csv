@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pawmot,95,move,1,Double Shock,97.3%,,,,,,,,
-Pawmot,95,move,2,Close Combat,94.5%,,,,,,,,
-Pawmot,95,move,3,Revival Blessing,70.3%,,,,,,,,
-Pawmot,95,move,4,Fake Out,68.3%,,,,,,,,
-Pawmot,95,move,5,Protect,28.2%,,,,,,,,
-Pawmot,95,move,6,Ice Punch,13.6%,,,,,,,,
-Pawmot,95,move,7,Mach Punch,12.1%,,,,,,,,
-Pawmot,95,move,8,Coaching,4.1%,,,,,,,,
+Pawmot,95,move,2,Close Combat,94.3%,,,,,,,,
+Pawmot,95,move,3,Revival Blessing,69.8%,,,,,,,,
+Pawmot,95,move,4,Fake Out,67.4%,,,,,,,,
+Pawmot,95,move,5,Protect,29.2%,,,,,,,,
+Pawmot,95,move,6,Ice Punch,13.0%,,,,,,,,
+Pawmot,95,move,7,Mach Punch,12.2%,,,,,,,,
+Pawmot,95,move,8,Coaching,4.0%,,,,,,,,
 Pawmot,95,move,9,Thunder Punch,2.3%,,,,,,,,
-Pawmot,95,move,10,Entrainment,1.5%,,,,,,,,
-Pawmot,95,held_item,1,Focus Sash,64.3%,,,,,,,,
-Pawmot,95,held_item,2,Life Orb,19.5%,,,,,,,,
-Pawmot,95,held_item,3,Leppa Berry,5.7%,,,,,,,,
-Pawmot,95,held_item,4,Iron Ball,2.1%,,,,,,,,
-Pawmot,95,held_item,5,White Herb,1.8%,,,,,,,,
-Pawmot,95,held_item,6,Choice Scarf,1.2%,,,,,,,,
-Pawmot,95,held_item,7,Quick Claw,1.0%,,,,,,,,
-Pawmot,95,held_item,8,Expert Belt,0.8%,,,,,,,,
-Pawmot,95,held_item,9,Assault Vest,0.8%,,,,,,,,
+Pawmot,95,move,10,Entrainment,1.4%,,,,,,,,
+Pawmot,95,held_item,1,Focus Sash,65.2%,,,,,,,,
+Pawmot,95,held_item,2,Life Orb,18.7%,,,,,,,,
+Pawmot,95,held_item,3,Leppa Berry,5.5%,,,,,,,,
+Pawmot,95,held_item,4,Iron Ball,2.0%,,,,,,,,
+Pawmot,95,held_item,5,White Herb,1.7%,,,,,,,,
+Pawmot,95,held_item,6,Quick Claw,1.4%,,,,,,,,
+Pawmot,95,held_item,7,Choice Scarf,1.1%,,,,,,,,
+Pawmot,95,held_item,8,Expert Belt,0.7%,,,,,,,,
+Pawmot,95,held_item,9,Assault Vest,0.7%,,,,,,,,
 Pawmot,95,held_item,10,Bright Powder,0.6%,,,,,,,,
 Pawmot,95,teammate,1,Rillaboom,,,,,,,,,
 Pawmot,95,teammate,2,Dondozo,,,,,,,,,
@@ -28,25 +28,26 @@ Pawmot,95,teammate,6,Incineroar,,,,,,,,,
 Pawmot,95,teammate,7,Talonflame,,,,,,,,,
 Pawmot,95,teammate,8,Basculegion,,,,,,,,,
 Pawmot,95,teammate,9,Latias,,,,,,,,,
-Pawmot,95,teammate,10,Regidrago,,,,,,,,,
-Pawmot,95,stat_alignment,1,Jolly,79.1%,Speed,Sp. Atk,,,,,,
+Pawmot,95,teammate,10,Glimmora,,,,,,,,,
+Pawmot,95,stat_alignment,1,Jolly,78.6%,Speed,Sp. Atk,,,,,,
 Pawmot,95,stat_alignment,2,Adamant,16.6%,Attack,Sp. Atk,,,,,,
-Pawmot,95,stat_alignment,3,Brave,3.3%,Attack,Speed,,,,,,
-Pawmot,95,stat_alignment,4,Hasty,0.5%,Speed,Defense,,,,,,
-Pawmot,95,stat_alignment,5,Lonely,0.1%,Attack,Defense,,,,,,
+Pawmot,95,stat_alignment,3,Brave,3.5%,Attack,Speed,,,,,,
+Pawmot,95,stat_alignment,4,Hasty,0.8%,Speed,Defense,,,,,,
+Pawmot,95,stat_alignment,5,Lonely,0.2%,Attack,Defense,,,,,,
 Pawmot,95,stat_alignment,6,Naive,0.1%,Speed,Sp. Def,,,,,,
 Pawmot,95,stat_alignment,7,Timid,0.1%,Speed,Attack,,,,,,
 Pawmot,95,stat_alignment,8,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Pawmot,95,stat_points,1,,74.5%,,,2,32,0,0,0,32
-Pawmot,95,stat_points,2,,9.1%,,,0,32,2,0,0,32
-Pawmot,95,stat_points,3,,5.1%,,,0,32,0,0,2,32
-Pawmot,95,stat_points,4,,2.7%,,,0,32,0,0,0,32
-Pawmot,95,stat_points,5,,2.2%,,,32,32,0,0,2,0
-Pawmot,95,stat_points,6,,1.6%,,,0,32,32,0,0,0
-Pawmot,95,stat_points,7,,0.9%,,,32,0,2,0,0,32
-Pawmot,95,stat_points,8,,0.5%,,,32,32,1,0,1,0
-Pawmot,95,stat_points,9,,0.4%,,,32,12,20,0,2,0
-Pawmot,95,stat_points,10,,0.4%,,,32,32,2,0,0,0
-Pawmot,95,ability,1,Iron Fist,79.8%,,,,,,,,
-Pawmot,95,ability,2,Volt Absorb,19.9%,,,,,,,,
-Pawmot,95,ability,3,Natural Cure,0.4%,,,,,,,,
+Pawmot,95,stat_alignment,9,Naughty,0.1%,Attack,Sp. Def,,,,,,
+Pawmot,95,stat_points,1,,73.8%,,,2,32,0,0,0,32
+Pawmot,95,stat_points,2,,8.8%,,,0,32,2,0,0,32
+Pawmot,95,stat_points,3,,5.5%,,,0,32,0,0,2,32
+Pawmot,95,stat_points,4,,2.5%,,,32,32,0,0,2,0
+Pawmot,95,stat_points,5,,2.5%,,,0,32,0,0,0,32
+Pawmot,95,stat_points,6,,1.9%,,,0,32,32,0,0,0
+Pawmot,95,stat_points,7,,0.8%,,,32,0,2,0,0,32
+Pawmot,95,stat_points,8,,0.5%,,,1,32,0,0,1,32
+Pawmot,95,stat_points,9,,0.5%,,,32,32,1,0,1,0
+Pawmot,95,stat_points,10,,0.5%,,,32,32,2,0,0,0
+Pawmot,95,ability,1,Iron Fist,79.7%,,,,,,,,
+Pawmot,95,ability,2,Volt Absorb,19.5%,,,,,,,,
+Pawmot,95,ability,3,Natural Cure,0.8%,,,,,,,,

@@ -1,50 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Furfrou,271,move,1,Cotton Guard,88.4%,,,,,,,,
-Furfrou,271,move,2,Rest,39.8%,,,,,,,,
-Furfrou,271,move,3,Charm,36.5%,,,,,,,,
-Furfrou,271,move,4,Snarl,35.4%,,,,,,,,
-Furfrou,271,move,5,U-turn,34.8%,,,,,,,,
-Furfrou,271,move,6,Roar,28.2%,,,,,,,,
-Furfrou,271,move,7,Crunch,26.0%,,,,,,,,
-Furfrou,271,move,8,Psychic Fangs,26.0%,,,,,,,,
-Furfrou,271,move,9,Thunder Wave,16.0%,,,,,,,,
-Furfrou,271,move,10,Fire Fang,13.3%,,,,,,,,
-Furfrou,271,held_item,1,Rocky Helmet,45.3%,,,,,,,,
-Furfrou,271,held_item,2,Leftovers,35.4%,,,,,,,,
-Furfrou,271,held_item,3,Lum Berry,3.9%,,,,,,,,
-Furfrou,271,held_item,4,Sitrus Berry,2.2%,,,,,,,,
-Furfrou,271,held_item,5,Mental Herb,2.2%,,,,,,,,
-Furfrou,271,held_item,6,Assault Vest,1.7%,,,,,,,,
-Furfrou,271,held_item,7,Mirror Herb,1.7%,,,,,,,,
-Furfrou,271,held_item,8,Chesto Berry,1.1%,,,,,,,,
-Furfrou,271,teammate,1,Greninja,,,,,,,,,
-Furfrou,271,teammate,2,Garchomp,,,,,,,,,
-Furfrou,271,teammate,3,Gliscor,,,,,,,,,
-Furfrou,271,teammate,4,Sneasler,,,,,,,,,
-Furfrou,271,teammate,5,Regieleki,,,,,,,,,
-Furfrou,271,teammate,6,Volcarona,,,,,,,,,
-Furfrou,271,teammate,7,Orthworm,,,,,,,,,
-Furfrou,271,teammate,8,Runerigus,,,,,,,,,
-Furfrou,271,teammate,9,Primarina,,,,,,,,,
-Furfrou,271,teammate,10,Sceptile,,,,,,,,,
-Furfrou,271,stat_alignment,1,Jolly,34.8%,Speed,Sp. Atk,,,,,,
-Furfrou,271,stat_alignment,2,Impish,23.8%,Defense,Sp. Atk,,,,,,
-Furfrou,271,stat_alignment,3,Relaxed,22.7%,Defense,Speed,,,,,,
-Furfrou,271,stat_alignment,4,Modest,8.3%,Sp. Atk,Attack,,,,,,
-Furfrou,271,stat_alignment,5,Lonely,6.6%,Attack,Defense,,,,,,
-Furfrou,271,stat_alignment,6,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
-Furfrou,271,stat_alignment,7,Adamant,1.1%,Attack,Sp. Atk,,,,,,
-Furfrou,271,stat_alignment,8,Bold,0.6%,Defense,Attack,,,,,,
-Furfrou,271,stat_alignment,9,Timid,0.6%,Speed,Attack,,,,,,
-Furfrou,271,stat_alignment,10,Naughty,0.6%,Attack,Sp. Def,,,,,,
-Furfrou,271,stat_points,1,,33.7%,,,32,0,0,0,2,32
-Furfrou,271,stat_points,2,,22.7%,,,25,0,32,4,5,0
-Furfrou,271,stat_points,3,,14.4%,,,32,0,32,0,2,0
-Furfrou,271,stat_points,4,,8.3%,,,0,0,32,2,32,0
-Furfrou,271,stat_points,5,,6.6%,,,32,32,0,0,2,0
-Furfrou,271,stat_points,6,,3.9%,,,31,0,32,0,3,0
-Furfrou,271,stat_points,7,,1.7%,,,11,0,32,0,23,0
-Furfrou,271,stat_points,8,,1.7%,,,31,0,30,0,0,5
-Furfrou,271,stat_points,9,,1.7%,,,32,0,32,0,0,2
-Furfrou,271,stat_points,10,,1.1%,,,32,0,2,0,32,0
-Furfrou,271,ability,1,Fur Coat,100.0%,,,,,,,,
+Furfrou,264,move,1,Cotton Guard,73.6%,,,,,,,,
+Furfrou,264,move,2,Crunch,42.4%,,,,,,,,
+Furfrou,264,move,3,Rest,37.2%,,,,,,,,
+Furfrou,264,move,4,Psychic Fangs,36.4%,,,,,,,,
+Furfrou,264,move,5,U-turn,29.2%,,,,,,,,
+Furfrou,264,move,6,Charm,27.6%,,,,,,,,
+Furfrou,264,move,7,Snarl,27.6%,,,,,,,,
+Furfrou,264,move,8,Ice Fang,24.4%,,,,,,,,
+Furfrou,264,move,9,Roar,20.8%,,,,,,,,
+Furfrou,264,move,10,Double-Edge,19.6%,,,,,,,,
+Furfrou,264,held_item,1,Leftovers,45.2%,,,,,,,,
+Furfrou,264,held_item,2,Rocky Helmet,39.2%,,,,,,,,
+Furfrou,264,held_item,3,Lum Berry,3.2%,,,,,,,,
+Furfrou,264,held_item,4,Sitrus Berry,1.6%,,,,,,,,
+Furfrou,264,held_item,5,Mental Herb,1.6%,,,,,,,,
+Furfrou,264,held_item,6,Assault Vest,1.2%,,,,,,,,
+Furfrou,264,held_item,7,Mirror Herb,1.2%,,,,,,,,
+Furfrou,264,held_item,8,Normal Gem,0.8%,,,,,,,,
+Furfrou,264,held_item,9,Chesto Berry,0.8%,,,,,,,,
+Furfrou,264,held_item,10,Muscle Band,0.4%,,,,,,,,
+Furfrou,264,teammate,1,Greninja,,,,,,,,,
+Furfrou,264,teammate,2,Garchomp,,,,,,,,,
+Furfrou,264,teammate,3,Gliscor,,,,,,,,,
+Furfrou,264,teammate,4,Sneasler,,,,,,,,,
+Furfrou,264,teammate,5,Golisopod,,,,,,,,,
+Furfrou,264,teammate,6,Regieleki,,,,,,,,,
+Furfrou,264,teammate,7,Heatran,,,,,,,,,
+Furfrou,264,teammate,8,Volcarona,,,,,,,,,
+Furfrou,264,teammate,9,Quaquaval,,,,,,,,,
+Furfrou,264,teammate,10,Orthworm,,,,,,,,,
+Furfrou,264,stat_alignment,1,Impish,42.4%,Defense,Sp. Atk,,,,,,
+Furfrou,264,stat_alignment,2,Jolly,25.2%,Speed,Sp. Atk,,,,,,
+Furfrou,264,stat_alignment,3,Relaxed,16.4%,Defense,Speed,,,,,,
+Furfrou,264,stat_alignment,4,Modest,6.0%,Sp. Atk,Attack,,,,,,
+Furfrou,264,stat_alignment,5,Lonely,4.8%,Attack,Defense,,,,,,
+Furfrou,264,stat_alignment,6,Adamant,1.6%,Attack,Sp. Atk,,,,,,
+Furfrou,264,stat_alignment,7,Sassy,1.2%,Sp. Def,Speed,,,,,,
+Furfrou,264,stat_alignment,8,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
+Furfrou,264,stat_alignment,9,Bold,0.4%,Defense,Attack,,,,,,
+Furfrou,264,stat_alignment,10,Timid,0.4%,Speed,Attack,,,,,,
+Furfrou,264,stat_points,1,,34.0%,,,32,0,32,0,2,0
+Furfrou,264,stat_points,2,,24.4%,,,32,0,0,0,2,32
+Furfrou,264,stat_points,3,,16.4%,,,25,0,32,4,5,0
+Furfrou,264,stat_points,4,,6.0%,,,0,0,32,2,32,0
+Furfrou,264,stat_points,5,,4.8%,,,32,32,0,0,2,0
+Furfrou,264,stat_points,6,,2.8%,,,31,0,32,0,3,0
+Furfrou,264,stat_points,7,,2.8%,,,32,0,32,0,0,2
+Furfrou,264,stat_points,8,,1.6%,,,0,32,2,0,0,32
+Furfrou,264,stat_points,9,,1.2%,,,11,0,32,0,23,0
+Furfrou,264,stat_points,10,,1.2%,,,29,0,5,0,32,0
+Furfrou,264,ability,1,Fur Coat,100.0%,,,,,,,,

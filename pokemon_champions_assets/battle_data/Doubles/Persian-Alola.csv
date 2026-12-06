@@ -1,47 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Persian-Alola,199,move,1,Fake Out,75.6%,,,,,,,,
-Persian-Alola,199,move,2,Snarl,64.1%,,,,,,,,
-Persian-Alola,199,move,3,Icy Wind,49.4%,,,,,,,,
-Persian-Alola,199,move,4,Parting Shot,41.9%,,,,,,,,
-Persian-Alola,199,move,5,Foul Play,41.6%,,,,,,,,
-Persian-Alola,199,move,6,Charm,29.1%,,,,,,,,
-Persian-Alola,199,move,7,Protect,26.6%,,,,,,,,
-Persian-Alola,199,move,8,Fake Tears,25.6%,,,,,,,,
-Persian-Alola,199,move,9,Beat Up,8.8%,,,,,,,,
-Persian-Alola,199,move,10,Power Gem,8.1%,,,,,,,,
-Persian-Alola,199,held_item,1,Sitrus Berry,44.7%,,,,,,,,
-Persian-Alola,199,held_item,2,Black Glasses,16.9%,,,,,,,,
-Persian-Alola,199,held_item,3,Assault Vest,10.6%,,,,,,,,
-Persian-Alola,199,held_item,4,Chople Berry,8.8%,,,,,,,,
-Persian-Alola,199,held_item,5,Rocky Helmet,8.1%,,,,,,,,
-Persian-Alola,199,held_item,6,Focus Sash,5.9%,,,,,,,,
-Persian-Alola,199,held_item,7,Leftovers,2.2%,,,,,,,,
-Persian-Alola,199,held_item,8,Weakness Policy,1.6%,,,,,,,,
-Persian-Alola,199,held_item,9,Roseli Berry,0.9%,,,,,,,,
-Persian-Alola,199,held_item,10,Choice Scarf,0.3%,,,,,,,,
-Persian-Alola,199,teammate,1,Garchomp,,,,,,,,,
-Persian-Alola,199,teammate,2,Ninetales-Alola,,,,,,,,,
-Persian-Alola,199,teammate,3,Sableye,,,,,,,,,
-Persian-Alola,199,teammate,4,Staraptor,,,,,,,,,
-Persian-Alola,199,teammate,5,Latias,,,,,,,,,
-Persian-Alola,199,teammate,6,Dondozo,,,,,,,,,
-Persian-Alola,199,teammate,7,Vivillon-Fancy,,,,,,,,,
-Persian-Alola,199,teammate,8,Heatran,,,,,,,,,
-Persian-Alola,199,teammate,9,Gholdengo,,,,,,,,,
-Persian-Alola,199,teammate,10,Sneasler,,,,,,,,,
-Persian-Alola,199,stat_alignment,1,Timid,84.7%,Speed,Attack,,,,,,
-Persian-Alola,199,stat_alignment,2,Jolly,8.8%,Speed,Sp. Atk,,,,,,
-Persian-Alola,199,stat_alignment,3,Bold,5.9%,Defense,Attack,,,,,,
-Persian-Alola,199,stat_alignment,4,Calm,0.6%,Sp. Def,Attack,,,,,,
-Persian-Alola,199,stat_points,1,,19.7%,,,32,0,0,0,32,2
-Persian-Alola,199,stat_points,2,,14.1%,,,26,0,10,0,0,30
-Persian-Alola,199,stat_points,3,,12.5%,,,21,0,1,0,15,29
-Persian-Alola,199,stat_points,4,,10.0%,,,32,0,2,0,0,32
-Persian-Alola,199,stat_points,5,,7.8%,,,31,0,0,0,3,32
-Persian-Alola,199,stat_points,6,,5.9%,,,32,0,32,0,0,2
-Persian-Alola,199,stat_points,7,,4.4%,,,32,0,0,2,0,32
-Persian-Alola,199,stat_points,8,,3.8%,,,32,0,2,0,32,0
-Persian-Alola,199,stat_points,9,,3.1%,,,31,0,0,0,14,21
-Persian-Alola,199,stat_points,10,,2.8%,,,20,0,10,0,7,29
-Persian-Alola,199,ability,1,Fur Coat,98.4%,,,,,,,,
-Persian-Alola,199,ability,2,Rattled,1.6%,,,,,,,,
+Persian-Alola,197,move,1,Fake Out,75.7%,,,,,,,,
+Persian-Alola,197,move,2,Snarl,65.2%,,,,,,,,
+Persian-Alola,197,move,3,Icy Wind,53.6%,,,,,,,,
+Persian-Alola,197,move,4,Foul Play,40.3%,,,,,,,,
+Persian-Alola,197,move,5,Parting Shot,37.6%,,,,,,,,
+Persian-Alola,197,move,6,Protect,26.2%,,,,,,,,
+Persian-Alola,197,move,7,Charm,25.7%,,,,,,,,
+Persian-Alola,197,move,8,Fake Tears,22.7%,,,,,,,,
+Persian-Alola,197,move,9,Power Gem,10.2%,,,,,,,,
+Persian-Alola,197,move,10,Beat Up,7.7%,,,,,,,,
+Persian-Alola,197,held_item,1,Sitrus Berry,39.5%,,,,,,,,
+Persian-Alola,197,held_item,2,Black Glasses,15.2%,,,,,,,,
+Persian-Alola,197,held_item,3,Focus Sash,13.0%,,,,,,,,
+Persian-Alola,197,held_item,4,Assault Vest,12.4%,,,,,,,,
+Persian-Alola,197,held_item,5,Chople Berry,7.7%,,,,,,,,
+Persian-Alola,197,held_item,6,Rocky Helmet,7.5%,,,,,,,,
+Persian-Alola,197,held_item,7,Leftovers,1.9%,,,,,,,,
+Persian-Alola,197,held_item,8,Weakness Policy,1.4%,,,,,,,,
+Persian-Alola,197,held_item,9,Roseli Berry,1.1%,,,,,,,,
+Persian-Alola,197,held_item,10,Choice Scarf,0.3%,,,,,,,,
+Persian-Alola,197,teammate,1,Garchomp,,,,,,,,,
+Persian-Alola,197,teammate,2,Ninetales-Alola,,,,,,,,,
+Persian-Alola,197,teammate,3,Staraptor,,,,,,,,,
+Persian-Alola,197,teammate,4,Sableye,,,,,,,,,
+Persian-Alola,197,teammate,5,Latias,,,,,,,,,
+Persian-Alola,197,teammate,6,Dondozo,,,,,,,,,
+Persian-Alola,197,teammate,7,Heatran,,,,,,,,,
+Persian-Alola,197,teammate,8,Vivillon-Fancy,,,,,,,,,
+Persian-Alola,197,teammate,9,Gholdengo,,,,,,,,,
+Persian-Alola,197,teammate,10,Rillaboom,,,,,,,,,
+Persian-Alola,197,stat_alignment,1,Timid,83.7%,Speed,Attack,,,,,,
+Persian-Alola,197,stat_alignment,2,Jolly,7.7%,Speed,Sp. Atk,,,,,,
+Persian-Alola,197,stat_alignment,3,Bold,5.2%,Defense,Attack,,,,,,
+Persian-Alola,197,stat_alignment,4,Modest,2.8%,Sp. Atk,Attack,,,,,,
+Persian-Alola,197,stat_alignment,5,Calm,0.6%,Sp. Def,Attack,,,,,,
+Persian-Alola,197,stat_points,1,,17.4%,,,32,0,0,0,32,2
+Persian-Alola,197,stat_points,2,,12.4%,,,26,0,10,0,0,30
+Persian-Alola,197,stat_points,3,,11.0%,,,21,0,1,0,15,29
+Persian-Alola,197,stat_points,4,,8.8%,,,32,0,2,0,0,32
+Persian-Alola,197,stat_points,5,,8.6%,,,2,0,0,32,0,32
+Persian-Alola,197,stat_points,6,,7.2%,,,31,0,0,0,3,32
+Persian-Alola,197,stat_points,7,,5.2%,,,32,0,32,0,0,2
+Persian-Alola,197,stat_points,8,,4.1%,,,31,0,0,0,14,21
+Persian-Alola,197,stat_points,9,,3.9%,,,32,0,0,2,0,32
+Persian-Alola,197,stat_points,10,,3.3%,,,32,0,2,0,32,0
+Persian-Alola,197,ability,1,Fur Coat,90.9%,,,,,,,,
+Persian-Alola,197,ability,2,Technician,7.7%,,,,,,,,
+Persian-Alola,197,ability,3,Rattled,1.4%,,,,,,,,

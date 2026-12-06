@@ -1,43 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Musharna,252,move,1,Trick Room,83.5%,,,,,,,,
-Musharna,252,move,2,Helping Hand,68.4%,,,,,,,,
-Musharna,252,move,3,Moonblast,51.9%,,,,,,,,
-Musharna,252,move,4,Expanding Force,49.4%,,,,,,,,
-Musharna,252,move,5,Yawn,46.8%,,,,,,,,
-Musharna,252,move,6,Protect,41.8%,,,,,,,,
-Musharna,252,move,7,Psychic,24.1%,,,,,,,,
-Musharna,252,move,8,Round,13.9%,,,,,,,,
-Musharna,252,move,9,Light Screen,3.8%,,,,,,,,
-Musharna,252,move,10,Ally Switch,3.8%,,,,,,,,
-Musharna,252,held_item,1,Rocky Helmet,31.6%,,,,,,,,
-Musharna,252,held_item,2,Twisted Spoon,26.6%,,,,,,,,
-Musharna,252,held_item,3,Sitrus Berry,19.0%,,,,,,,,
-Musharna,252,held_item,4,Kasib Berry,16.5%,,,,,,,,
-Musharna,252,held_item,5,Leftovers,5.1%,,,,,,,,
-Musharna,252,held_item,6,Mental Herb,1.3%,,,,,,,,
-Musharna,252,teammate,1,Garchomp,,,,,,,,,
-Musharna,252,teammate,2,Mawile,,,,,,,,,
-Musharna,252,teammate,3,Liepard,,,,,,,,,
-Musharna,252,teammate,4,Bastiodon,,,,,,,,,
-Musharna,252,teammate,5,Virizion,,,,,,,,,
-Musharna,252,teammate,6,Toxtricity,,,,,,,,,
-Musharna,252,teammate,7,Ampharos,,,,,,,,,
-Musharna,252,teammate,8,Gliscor,,,,,,,,,
-Musharna,252,teammate,9,Golisopod,,,,,,,,,
-Musharna,252,teammate,10,Bellibolt,,,,,,,,,
-Musharna,252,stat_alignment,1,Relaxed,59.5%,Defense,Speed,,,,,,
-Musharna,252,stat_alignment,2,Quiet,31.6%,Sp. Atk,Speed,,,,,,
-Musharna,252,stat_alignment,3,Sassy,6.3%,Sp. Def,Speed,,,,,,
-Musharna,252,stat_alignment,4,Modest,2.5%,Sp. Atk,Attack,,,,,,
-Musharna,252,stat_points,1,,24.1%,,,32,0,20,0,14,0
-Musharna,252,stat_points,2,,20.3%,,,32,0,32,0,2,0
-Musharna,252,stat_points,3,,15.2%,,,22,0,25,0,19,0
-Musharna,252,stat_points,4,,13.9%,,,2,0,0,32,32,0
-Musharna,252,stat_points,5,,12.7%,,,32,0,1,32,1,0
-Musharna,252,stat_points,6,,5.1%,,,32,0,25,0,9,0
-Musharna,252,stat_points,7,,3.8%,,,30,0,25,3,8,0
-Musharna,252,stat_points,8,,2.5%,,,0,0,32,23,11,0
-Musharna,252,stat_points,9,,1.3%,,,32,0,14,0,20,0
-Musharna,252,stat_points,10,,1.3%,,,32,0,16,3,15,0
-Musharna,252,ability,1,Telepathy,79.7%,,,,,,,,
-Musharna,252,ability,2,Synchronize,20.3%,,,,,,,,
+Musharna,242,move,1,Trick Room,88.8%,,,,,,,,
+Musharna,242,move,2,Helping Hand,61.2%,,,,,,,,
+Musharna,242,move,3,Expanding Force,46.6%,,,,,,,,
+Musharna,242,move,4,Protect,40.5%,,,,,,,,
+Musharna,242,move,5,Moonblast,39.7%,,,,,,,,
+Musharna,242,move,6,Yawn,31.9%,,,,,,,,
+Musharna,242,move,7,Psychic,28.4%,,,,,,,,
+Musharna,242,move,8,Moonlight,12.9%,,,,,,,,
+Musharna,242,move,9,Calm Mind,11.2%,,,,,,,,
+Musharna,242,move,10,Round,9.5%,,,,,,,,
+Musharna,242,held_item,1,Rocky Helmet,25.9%,,,,,,,,
+Musharna,242,held_item,2,Sitrus Berry,25.0%,,,,,,,,
+Musharna,242,held_item,3,Leftovers,18.1%,,,,,,,,
+Musharna,242,held_item,4,Twisted Spoon,18.1%,,,,,,,,
+Musharna,242,held_item,5,Kasib Berry,11.2%,,,,,,,,
+Musharna,242,held_item,6,Mental Herb,0.9%,,,,,,,,
+Musharna,242,held_item,7,Zoom Lens,0.9%,,,,,,,,
+Musharna,242,teammate,1,Garchomp,,,,,,,,,
+Musharna,242,teammate,2,Mawile,,,,,,,,,
+Musharna,242,teammate,3,Incineroar,,,,,,,,,
+Musharna,242,teammate,4,Typhlosion-Hisui,,,,,,,,,
+Musharna,242,teammate,5,Mudsdale,,,,,,,,,
+Musharna,242,teammate,6,Abomasnow,,,,,,,,,
+Musharna,242,teammate,7,Liepard,,,,,,,,,
+Musharna,242,teammate,8,Bastiodon,,,,,,,,,
+Musharna,242,teammate,9,Virizion,,,,,,,,,
+Musharna,242,teammate,10,Toxtricity,,,,,,,,,
+Musharna,242,stat_alignment,1,Relaxed,52.6%,Defense,Speed,,,,,,
+Musharna,242,stat_alignment,2,Quiet,23.3%,Sp. Atk,Speed,,,,,,
+Musharna,242,stat_alignment,3,Modest,16.4%,Sp. Atk,Attack,,,,,,
+Musharna,242,stat_alignment,4,Sassy,6.9%,Sp. Def,Speed,,,,,,
+Musharna,242,stat_alignment,5,Calm,0.9%,Sp. Def,Attack,,,,,,
+Musharna,242,stat_points,1,,22.4%,,,22,0,25,0,19,0
+Musharna,242,stat_points,2,,16.4%,,,32,0,20,0,14,0
+Musharna,242,stat_points,3,,16.4%,,,32,0,32,0,2,0
+Musharna,242,stat_points,4,,10.3%,,,19,0,32,0,15,0
+Musharna,242,stat_points,5,,9.5%,,,2,0,0,32,32,0
+Musharna,242,stat_points,6,,8.6%,,,32,0,1,32,1,0
+Musharna,242,stat_points,7,,4.3%,,,32,0,2,32,0,0
+Musharna,242,stat_points,8,,3.4%,,,32,0,25,0,9,0
+Musharna,242,stat_points,9,,2.6%,,,30,0,25,3,8,0
+Musharna,242,stat_points,10,,1.7%,,,0,0,12,32,22,0
+Musharna,242,ability,1,Telepathy,69.0%,,,,,,,,
+Musharna,242,ability,2,Synchronize,25.9%,,,,,,,,
+Musharna,242,ability,3,Forewarn,5.2%,,,,,,,,

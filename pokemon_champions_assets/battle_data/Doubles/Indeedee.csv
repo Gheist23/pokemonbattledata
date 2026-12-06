@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Indeedee,45,move,1,Expanding Force,99.5%,,,,,,,,
-Indeedee,45,move,2,Trick Room,43.9%,,,,,,,,
-Indeedee,45,move,3,Mystical Fire,38.6%,,,,,,,,
-Indeedee,45,move,4,Hyper Voice,35.6%,,,,,,,,
-Indeedee,45,move,5,Imprison,34.5%,,,,,,,,
-Indeedee,45,move,6,Trick,32.3%,,,,,,,,
-Indeedee,45,move,7,Protect,29.7%,,,,,,,,
-Indeedee,45,move,8,Dazzling Gleam,26.6%,,,,,,,,
+Indeedee,45,move,1,Expanding Force,99.4%,,,,,,,,
+Indeedee,45,move,2,Trick Room,43.7%,,,,,,,,
+Indeedee,45,move,3,Mystical Fire,38.9%,,,,,,,,
+Indeedee,45,move,4,Hyper Voice,35.3%,,,,,,,,
+Indeedee,45,move,5,Imprison,34.2%,,,,,,,,
+Indeedee,45,move,6,Trick,31.8%,,,,,,,,
+Indeedee,45,move,7,Protect,29.9%,,,,,,,,
+Indeedee,45,move,8,Dazzling Gleam,26.3%,,,,,,,,
 Indeedee,45,move,9,Shadow Ball,11.8%,,,,,,,,
-Indeedee,45,move,10,Helping Hand,10.0%,,,,,,,,
-Indeedee,45,held_item,1,Choice Scarf,38.9%,,,,,,,,
-Indeedee,45,held_item,2,Focus Sash,25.7%,,,,,,,,
-Indeedee,45,held_item,3,Choice Specs,16.8%,,,,,,,,
-Indeedee,45,held_item,4,Psychic Seed,6.8%,,,,,,,,
+Indeedee,45,move,10,Helping Hand,10.1%,,,,,,,,
+Indeedee,45,held_item,1,Choice Scarf,38.8%,,,,,,,,
+Indeedee,45,held_item,2,Focus Sash,25.5%,,,,,,,,
+Indeedee,45,held_item,3,Choice Specs,16.3%,,,,,,,,
+Indeedee,45,held_item,4,Psychic Seed,7.0%,,,,,,,,
 Indeedee,45,held_item,5,Twisted Spoon,2.8%,,,,,,,,
-Indeedee,45,held_item,6,Colbur Berry,2.1%,,,,,,,,
-Indeedee,45,held_item,7,Life Orb,2.0%,,,,,,,,
+Indeedee,45,held_item,6,Life Orb,2.2%,,,,,,,,
+Indeedee,45,held_item,7,Colbur Berry,2.2%,,,,,,,,
 Indeedee,45,held_item,8,Sitrus Berry,1.1%,,,,,,,,
-Indeedee,45,held_item,9,Mirror Herb,1.1%,,,,,,,,
+Indeedee,45,held_item,9,Mirror Herb,1.0%,,,,,,,,
 Indeedee,45,held_item,10,Terrain Extender,0.8%,,,,,,,,
 Indeedee,45,teammate,1,Whimsicott,,,,,,,,,
 Indeedee,45,teammate,2,Sneasler,,,,,,,,,
@@ -29,26 +29,26 @@ Indeedee,45,teammate,7,Heatran,,,,,,,,,
 Indeedee,45,teammate,8,Raichu,,,,,,,,,
 Indeedee,45,teammate,9,Regieleki,,,,,,,,,
 Indeedee,45,teammate,10,Gardevoir,,,,,,,,,
-Indeedee,45,stat_alignment,1,Timid,47.6%,Speed,Attack,,,,,,
-Indeedee,45,stat_alignment,2,Modest,43.2%,Sp. Atk,Attack,,,,,,
-Indeedee,45,stat_alignment,3,Quiet,2.8%,Sp. Atk,Speed,,,,,,
+Indeedee,45,stat_alignment,1,Timid,47.1%,Speed,Attack,,,,,,
+Indeedee,45,stat_alignment,2,Modest,43.3%,Sp. Atk,Attack,,,,,,
+Indeedee,45,stat_alignment,3,Quiet,3.1%,Sp. Atk,Speed,,,,,,
 Indeedee,45,stat_alignment,4,Bold,2.0%,Defense,Attack,,,,,,
-Indeedee,45,stat_alignment,5,Relaxed,1.5%,Defense,Speed,,,,,,
+Indeedee,45,stat_alignment,5,Relaxed,1.4%,Defense,Speed,,,,,,
 Indeedee,45,stat_alignment,6,Sassy,1.2%,Sp. Def,Speed,,,,,,
-Indeedee,45,stat_alignment,7,Calm,0.8%,Sp. Def,Attack,,,,,,
+Indeedee,45,stat_alignment,7,Calm,0.9%,Sp. Def,Attack,,,,,,
 Indeedee,45,stat_alignment,8,Mild,0.4%,Sp. Atk,Defense,,,,,,
 Indeedee,45,stat_alignment,9,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
 Indeedee,45,stat_alignment,10,Naive,0.2%,Speed,Sp. Def,,,,,,
-Indeedee,45,stat_points,1,,59.0%,,,2,0,0,32,0,32
-Indeedee,45,stat_points,2,,7.2%,,,0,0,0,32,2,32
+Indeedee,45,stat_points,1,,57.9%,,,2,0,0,32,0,32
+Indeedee,45,stat_points,2,,7.3%,,,0,0,0,32,2,32
 Indeedee,45,stat_points,3,,7.0%,,,0,0,2,32,0,32
-Indeedee,45,stat_points,4,,2.1%,,,32,0,2,32,0,0
-Indeedee,45,stat_points,5,,1.8%,,,0,0,0,32,0,32
+Indeedee,45,stat_points,4,,2.2%,,,32,0,2,32,0,0
+Indeedee,45,stat_points,5,,2.0%,,,0,0,0,32,0,32
 Indeedee,45,stat_points,6,,1.1%,,,32,0,0,32,0,2
 Indeedee,45,stat_points,7,,1.1%,,,6,0,0,28,0,32
-Indeedee,45,stat_points,8,,1.0%,,,0,0,1,32,1,32
-Indeedee,45,stat_points,9,,0.9%,,,1,0,1,32,0,32
-Indeedee,45,stat_points,10,,0.9%,,,2,0,32,32,0,0
+Indeedee,45,stat_points,8,,1.1%,,,2,0,32,32,0,0
+Indeedee,45,stat_points,9,,1.0%,,,0,0,1,32,1,32
+Indeedee,45,stat_points,10,,0.9%,,,1,0,1,32,0,32
 Indeedee,45,ability,1,Psychic Surge,99.7%,,,,,,,,
 Indeedee,45,ability,2,Inner Focus,0.2%,,,,,,,,
 Indeedee,45,ability,3,Synchronize,0.1%,,,,,,,,

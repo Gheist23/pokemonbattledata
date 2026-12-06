@@ -1,19 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Raichu,49,move,1,Zap Cannon,96.1%,,,,,,,,
-Raichu,49,move,2,Focus Blast,96.0%,,,,,,,,
-Raichu,49,move,3,Grass Knot,50.4%,,,,,,,,
-Raichu,49,move,4,Volt Switch,37.7%,,,,,,,,
-Raichu,49,move,5,Fake Out,36.9%,,,,,,,,
-Raichu,49,move,6,Substitute,24.3%,,,,,,,,
-Raichu,49,move,7,Encore,14.0%,,,,,,,,
+Raichu,49,move,1,Zap Cannon,95.9%,,,,,,,,
+Raichu,49,move,2,Focus Blast,95.7%,,,,,,,,
+Raichu,49,move,3,Grass Knot,50.2%,,,,,,,,
+Raichu,49,move,4,Volt Switch,37.4%,,,,,,,,
+Raichu,49,move,5,Fake Out,37.1%,,,,,,,,
+Raichu,49,move,6,Substitute,24.5%,,,,,,,,
+Raichu,49,move,7,Encore,14.1%,,,,,,,,
 Raichu,49,move,8,Nasty Plot,10.5%,,,,,,,,
 Raichu,49,move,9,Alluring Voice,9.4%,,,,,,,,
 Raichu,49,move,10,Surf,4.8%,,,,,,,,
-Raichu,49,held_item,1,Raichunite Y,96.2%,,,,,,,,
-Raichu,49,held_item,2,Raichunite X,3.5%,,,,,,,,
+Raichu,49,held_item,1,Raichunite Y,95.9%,,,,,,,,
+Raichu,49,held_item,2,Raichunite X,3.6%,,,,,,,,
 Raichu,49,held_item,3,Focus Sash,0.1%,,,,,,,,
 Raichu,49,held_item,4,Light Clay,0.0%,,,,,,,,
-Raichu,49,held_item,5,Expert Belt,0.0%,,,,,,,,
+Raichu,49,held_item,5,Air Balloon,0.0%,,,,,,,,
+Raichu,49,held_item,6,Expert Belt,0.0%,,,,,,,,
 Raichu,49,teammate,1,Primarina,,,,,,,,,
 Raichu,49,teammate,2,Garchomp,,,,,,,,,
 Raichu,49,teammate,3,Golisopod,,,,,,,,,
@@ -24,25 +25,25 @@ Raichu,49,teammate,7,Rillaboom,,,,,,,,,
 Raichu,49,teammate,8,Gliscor,,,,,,,,,
 Raichu,49,teammate,9,Meowscarada,,,,,,,,,
 Raichu,49,teammate,10,Dragonite,,,,,,,,,
-Raichu,49,stat_alignment,1,Timid,77.8%,Speed,Attack,,,,,,
-Raichu,49,stat_alignment,2,Modest,17.5%,Sp. Atk,Attack,,,,,,
-Raichu,49,stat_alignment,3,Jolly,1.9%,Speed,Sp. Atk,,,,,,
+Raichu,49,stat_alignment,1,Timid,78.0%,Speed,Attack,,,,,,
+Raichu,49,stat_alignment,2,Modest,17.2%,Sp. Atk,Attack,,,,,,
+Raichu,49,stat_alignment,3,Jolly,1.8%,Speed,Sp. Atk,,,,,,
 Raichu,49,stat_alignment,4,Hasty,0.7%,Speed,Defense,,,,,,
 Raichu,49,stat_alignment,5,Bold,0.6%,Defense,Attack,,,,,,
 Raichu,49,stat_alignment,6,Adamant,0.5%,Attack,Sp. Atk,,,,,,
-Raichu,49,stat_alignment,7,Mild,0.3%,Sp. Atk,Defense,,,,,,
-Raichu,49,stat_alignment,8,Calm,0.2%,Sp. Def,Attack,,,,,,
-Raichu,49,stat_alignment,9,Naive,0.1%,Speed,Sp. Def,,,,,,
+Raichu,49,stat_alignment,7,Mild,0.4%,Sp. Atk,Defense,,,,,,
+Raichu,49,stat_alignment,8,Naive,0.1%,Speed,Sp. Def,,,,,,
+Raichu,49,stat_alignment,9,Calm,0.1%,Sp. Def,Attack,,,,,,
 Raichu,49,stat_alignment,10,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
-Raichu,49,stat_points,1,,60.2%,,,2,0,0,32,0,32
-Raichu,49,stat_points,2,,4.2%,,,0,0,2,32,0,32
+Raichu,49,stat_points,1,,60.3%,,,2,0,0,32,0,32
+Raichu,49,stat_points,2,,4.1%,,,0,0,2,32,0,32
 Raichu,49,stat_points,3,,3.1%,,,0,0,0,32,2,32
-Raichu,49,stat_points,4,,1.8%,,,2,32,0,0,0,32
-Raichu,49,stat_points,5,,1.3%,,,0,0,0,32,0,32
-Raichu,49,stat_points,6,,1.2%,,,6,0,0,32,0,28
+Raichu,49,stat_points,4,,1.7%,,,2,32,0,0,0,32
+Raichu,49,stat_points,5,,1.3%,,,6,0,0,32,0,28
+Raichu,49,stat_points,6,,1.3%,,,0,0,0,32,0,32
 Raichu,49,stat_points,7,,1.0%,,,32,0,0,2,0,32
 Raichu,49,stat_points,8,,1.0%,,,30,0,31,0,0,5
-Raichu,49,stat_points,9,,0.9%,,,8,0,0,32,0,26
+Raichu,49,stat_points,9,,0.8%,,,8,0,0,32,0,26
 Raichu,49,stat_points,10,,0.5%,,,2,0,5,27,0,32
 Raichu,49,ability,1,Lightning Rod,89.2%,,,,,,,,
 Raichu,49,ability,2,Static,10.8%,,,,,,,,

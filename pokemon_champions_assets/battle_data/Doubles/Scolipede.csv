@@ -1,46 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Scolipede,224,move,1,Protect,93.6%,,,,,,,,
-Scolipede,224,move,2,Leech Life,70.0%,,,,,,,,
-Scolipede,224,move,3,Swords Dance,67.0%,,,,,,,,
-Scolipede,224,move,4,Gunk Shot,44.3%,,,,,,,,
-Scolipede,224,move,5,Poison Jab,32.5%,,,,,,,,
-Scolipede,224,move,6,Rock Slide,25.1%,,,,,,,,
-Scolipede,224,move,7,Baton Pass,19.2%,,,,,,,,
-Scolipede,224,move,8,Megahorn,9.4%,,,,,,,,
-Scolipede,224,move,9,Stomping Tantrum,9.4%,,,,,,,,
-Scolipede,224,move,10,Toxic Spikes,7.9%,,,,,,,,
-Scolipede,224,held_item,1,Scolipite,40.4%,,,,,,,,
-Scolipede,224,held_item,2,Focus Sash,37.4%,,,,,,,,
-Scolipede,224,held_item,3,Wide Lens,8.4%,,,,,,,,
-Scolipede,224,held_item,4,Electric Seed,4.9%,,,,,,,,
-Scolipede,224,held_item,5,Assault Vest,3.4%,,,,,,,,
-Scolipede,224,held_item,6,Sitrus Berry,2.5%,,,,,,,,
-Scolipede,224,held_item,7,Occa Berry,2.0%,,,,,,,,
-Scolipede,224,held_item,8,White Herb,1.0%,,,,,,,,
-Scolipede,224,teammate,1,Raichu,,,,,,,,,
-Scolipede,224,teammate,2,Froslass,,,,,,,,,
-Scolipede,224,teammate,3,Flamigo,,,,,,,,,
-Scolipede,224,teammate,4,Volcarona,,,,,,,,,
-Scolipede,224,teammate,5,Indeedee,,,,,,,,,
-Scolipede,224,teammate,6,Rillaboom,,,,,,,,,
-Scolipede,224,teammate,7,Indeedee-F,,,,,,,,,
-Scolipede,224,teammate,8,Incineroar,,,,,,,,,
-Scolipede,224,teammate,9,Farigiraf,,,,,,,,,
-Scolipede,224,teammate,10,Regidrago,,,,,,,,,
-Scolipede,224,stat_alignment,1,Adamant,52.7%,Attack,Sp. Atk,,,,,,
-Scolipede,224,stat_alignment,2,Careful,22.2%,Sp. Def,Sp. Atk,,,,,,
-Scolipede,224,stat_alignment,3,Impish,21.2%,Defense,Sp. Atk,,,,,,
-Scolipede,224,stat_alignment,4,Jolly,2.0%,Speed,Sp. Atk,,,,,,
-Scolipede,224,stat_alignment,5,Relaxed,2.0%,Defense,Speed,,,,,,
-Scolipede,224,stat_points,1,,24.6%,,,32,32,0,0,2,0
-Scolipede,224,stat_points,2,,13.3%,,,15,0,32,0,19,0
-Scolipede,224,stat_points,3,,7.9%,,,19,10,22,0,15,0
-Scolipede,224,stat_points,4,,6.9%,,,32,0,10,0,24,0
-Scolipede,224,stat_points,5,,5.9%,,,4,30,0,0,0,32
-Scolipede,224,stat_points,6,,4.9%,,,32,0,0,0,26,8
-Scolipede,224,stat_points,7,,4.9%,,,32,0,1,0,31,2
-Scolipede,224,stat_points,8,,4.4%,,,32,32,0,0,0,2
-Scolipede,224,stat_points,9,,3.0%,,,24,32,0,0,10,0
-Scolipede,224,stat_points,10,,2.5%,,,0,30,26,0,10,0
-Scolipede,224,ability,1,Speed Boost,94.6%,,,,,,,,
-Scolipede,224,ability,2,Poison Point,5.4%,,,,,,,,
+Scolipede,216,move,1,Protect,91.7%,,,,,,,,
+Scolipede,216,move,2,Swords Dance,60.9%,,,,,,,,
+Scolipede,216,move,3,Leech Life,60.5%,,,,,,,,
+Scolipede,216,move,4,Gunk Shot,49.2%,,,,,,,,
+Scolipede,216,move,5,Poison Jab,32.7%,,,,,,,,
+Scolipede,216,move,6,Rock Slide,30.5%,,,,,,,,
+Scolipede,216,move,7,Megahorn,17.7%,,,,,,,,
+Scolipede,216,move,8,Baton Pass,14.7%,,,,,,,,
+Scolipede,216,move,9,Stomping Tantrum,11.3%,,,,,,,,
+Scolipede,216,move,10,Earthquake,9.0%,,,,,,,,
+Scolipede,216,held_item,1,Scolipite,35.7%,,,,,,,,
+Scolipede,216,held_item,2,Focus Sash,33.1%,,,,,,,,
+Scolipede,216,held_item,3,Wide Lens,12.4%,,,,,,,,
+Scolipede,216,held_item,4,Psychic Seed,4.1%,,,,,,,,
+Scolipede,216,held_item,5,Electric Seed,3.8%,,,,,,,,
+Scolipede,216,held_item,6,Choice Scarf,3.0%,,,,,,,,
+Scolipede,216,held_item,7,Assault Vest,2.6%,,,,,,,,
+Scolipede,216,held_item,8,Sitrus Berry,1.9%,,,,,,,,
+Scolipede,216,held_item,9,Occa Berry,1.5%,,,,,,,,
+Scolipede,216,held_item,10,White Herb,0.8%,,,,,,,,
+Scolipede,216,teammate,1,Raichu,,,,,,,,,
+Scolipede,216,teammate,2,Indeedee-F,,,,,,,,,
+Scolipede,216,teammate,3,Flamigo,,,,,,,,,
+Scolipede,216,teammate,4,Incineroar,,,,,,,,,
+Scolipede,216,teammate,5,Rillaboom,,,,,,,,,
+Scolipede,216,teammate,6,Froslass,,,,,,,,,
+Scolipede,216,teammate,7,Heatran,,,,,,,,,
+Scolipede,216,teammate,8,Regidrago,,,,,,,,,
+Scolipede,216,teammate,9,Volcarona,,,,,,,,,
+Scolipede,216,teammate,10,Indeedee,,,,,,,,,
+Scolipede,216,stat_alignment,1,Adamant,56.8%,Attack,Sp. Atk,,,,,,
+Scolipede,216,stat_alignment,2,Careful,16.9%,Sp. Def,Sp. Atk,,,,,,
+Scolipede,216,stat_alignment,3,Impish,16.2%,Defense,Sp. Atk,,,,,,
+Scolipede,216,stat_alignment,4,Jolly,8.6%,Speed,Sp. Atk,,,,,,
+Scolipede,216,stat_alignment,5,Relaxed,1.5%,Defense,Speed,,,,,,
+Scolipede,216,stat_points,1,,26.7%,,,32,32,0,0,2,0
+Scolipede,216,stat_points,2,,10.2%,,,15,0,32,0,19,0
+Scolipede,216,stat_points,3,,9.0%,,,4,30,0,0,0,32
+Scolipede,216,stat_points,4,,6.4%,,,2,32,0,0,0,32
+Scolipede,216,stat_points,5,,6.0%,,,19,10,22,0,15,0
+Scolipede,216,stat_points,6,,5.3%,,,32,0,10,0,24,0
+Scolipede,216,stat_points,7,,4.1%,,,26,10,2,0,0,28
+Scolipede,216,stat_points,8,,3.8%,,,32,0,0,0,26,8
+Scolipede,216,stat_points,9,,3.8%,,,32,0,1,0,31,2
+Scolipede,216,stat_points,10,,3.4%,,,32,32,0,0,0,2
+Scolipede,216,ability,1,Speed Boost,94.7%,,,,,,,,
+Scolipede,216,ability,2,Poison Point,5.3%,,,,,,,,

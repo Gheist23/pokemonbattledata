@@ -1,46 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Swalot,251,move,1,Toxic,87.0%,,,,,,,,
-Swalot,251,move,2,Fire Punch,71.3%,,,,,,,,
-Swalot,251,move,3,Bullet Seed,63.5%,,,,,,,,
-Swalot,251,move,4,Sludge Wave,63.5%,,,,,,,,
-Swalot,251,move,5,Protect,17.4%,,,,,,,,
-Swalot,251,move,6,Knock Off,17.4%,,,,,,,,
-Swalot,251,move,7,Poison Jab,16.5%,,,,,,,,
-Swalot,251,move,8,Body Press,11.3%,,,,,,,,
-Swalot,251,move,9,Stockpile,9.6%,,,,,,,,
-Swalot,251,move,10,Swords Dance,8.7%,,,,,,,,
-Swalot,251,held_item,1,Choice Scarf,63.5%,,,,,,,,
-Swalot,251,held_item,2,Sitrus Berry,15.7%,,,,,,,,
-Swalot,251,held_item,3,Leftovers,12.2%,,,,,,,,
-Swalot,251,held_item,4,Mental Herb,8.7%,,,,,,,,
-Swalot,251,teammate,1,Regidrago,,,,,,,,,
-Swalot,251,teammate,2,Metagross,,,,,,,,,
-Swalot,251,teammate,3,Registeel,,,,,,,,,
-Swalot,251,teammate,4,Furfrou,,,,,,,,,
-Swalot,251,teammate,5,Wyrdeer,,,,,,,,,
-Swalot,251,teammate,6,Rillaboom,,,,,,,,,
-Swalot,251,teammate,7,Dondozo,,,,,,,,,
-Swalot,251,teammate,8,Tatsugiri,,,,,,,,,
-Swalot,251,teammate,9,Tyranitar,,,,,,,,,
-Swalot,251,teammate,10,Persian-Alola,,,,,,,,,
-Swalot,251,stat_alignment,1,Modest,63.5%,Sp. Atk,Attack,,,,,,
-Swalot,251,stat_alignment,2,Adamant,8.7%,Attack,Sp. Atk,,,,,,
-Swalot,251,stat_alignment,3,Impish,8.7%,Defense,Sp. Atk,,,,,,
-Swalot,251,stat_alignment,4,Careful,7.0%,Sp. Def,Sp. Atk,,,,,,
-Swalot,251,stat_alignment,5,Bold,7.0%,Defense,Attack,,,,,,
-Swalot,251,stat_alignment,6,Sassy,2.6%,Sp. Def,Speed,,,,,,
-Swalot,251,stat_alignment,7,Calm,1.7%,Sp. Def,Attack,,,,,,
-Swalot,251,stat_alignment,8,Hasty,0.9%,Speed,Defense,,,,,,
-Swalot,251,stat_points,1,,63.5%,,,2,0,0,32,0,32
-Swalot,251,stat_points,2,,8.7%,,,32,0,32,0,2,0
-Swalot,251,stat_points,3,,7.8%,,,0,32,0,0,32,0
-Swalot,251,stat_points,4,,7.0%,,,2,0,32,0,32,0
-Swalot,251,stat_points,5,,6.1%,,,32,0,27,0,7,0
-Swalot,251,stat_points,6,,2.6%,,,25,0,22,0,19,0
-Swalot,251,stat_points,7,,1.7%,,,2,0,22,15,27,0
-Swalot,251,stat_points,8,,0.9%,,,0,32,0,0,2,32
-Swalot,251,stat_points,9,,0.9%,,,19,0,23,0,24,0
-Swalot,251,stat_points,10,,0.9%,,,32,32,0,0,2,0
-Swalot,251,ability,1,Liquid Ooze,70.4%,,,,,,,,
-Swalot,251,ability,2,Gluttony,18.3%,,,,,,,,
-Swalot,251,ability,3,Sticky Hold,11.3%,,,,,,,,
+Swalot,249,move,1,Toxic,89.1%,,,,,,,,
+Swalot,249,move,2,Fire Punch,72.1%,,,,,,,,
+Swalot,249,move,3,Bullet Seed,66.0%,,,,,,,,
+Swalot,249,move,4,Sludge Wave,66.0%,,,,,,,,
+Swalot,249,move,5,Body Press,14.3%,,,,,,,,
+Swalot,249,move,6,Protect,13.6%,,,,,,,,
+Swalot,249,move,7,Knock Off,13.6%,,,,,,,,
+Swalot,249,move,8,Poison Jab,12.9%,,,,,,,,
+Swalot,249,move,9,Stockpile,7.5%,,,,,,,,
+Swalot,249,move,10,Yawn,7.5%,,,,,,,,
+Swalot,249,held_item,1,Choice Scarf,66.0%,,,,,,,,
+Swalot,249,held_item,2,Sitrus Berry,12.2%,,,,,,,,
+Swalot,249,held_item,3,Leftovers,9.5%,,,,,,,,
+Swalot,249,held_item,4,Mental Herb,6.8%,,,,,,,,
+Swalot,249,held_item,5,Quick Claw,4.8%,,,,,,,,
+Swalot,249,held_item,6,Payapa Berry,0.7%,,,,,,,,
+Swalot,249,teammate,1,Regidrago,,,,,,,,,
+Swalot,249,teammate,2,Metagross,,,,,,,,,
+Swalot,249,teammate,3,Registeel,,,,,,,,,
+Swalot,249,teammate,4,Furfrou,,,,,,,,,
+Swalot,249,teammate,5,Wyrdeer,,,,,,,,,
+Swalot,249,teammate,6,Rillaboom,,,,,,,,,
+Swalot,249,teammate,7,Dondozo,,,,,,,,,
+Swalot,249,teammate,8,Tatsugiri,,,,,,,,,
+Swalot,249,teammate,9,Tyranitar,,,,,,,,,
+Swalot,249,teammate,10,Persian-Alola,,,,,,,,,
+Swalot,249,stat_alignment,1,Modest,66.0%,Sp. Atk,Attack,,,,,,
+Swalot,249,stat_alignment,2,Impish,11.6%,Defense,Sp. Atk,,,,,,
+Swalot,249,stat_alignment,3,Adamant,6.8%,Attack,Sp. Atk,,,,,,
+Swalot,249,stat_alignment,4,Careful,5.4%,Sp. Def,Sp. Atk,,,,,,
+Swalot,249,stat_alignment,5,Bold,5.4%,Defense,Attack,,,,,,
+Swalot,249,stat_alignment,6,Sassy,2.0%,Sp. Def,Speed,,,,,,
+Swalot,249,stat_alignment,7,Calm,1.4%,Sp. Def,Attack,,,,,,
+Swalot,249,stat_alignment,8,Hasty,0.7%,Speed,Defense,,,,,,
+Swalot,249,stat_alignment,9,Relaxed,0.7%,Defense,Speed,,,,,,
+Swalot,249,stat_points,1,,66.0%,,,2,0,0,32,0,32
+Swalot,249,stat_points,2,,7.5%,,,32,0,32,0,2,0
+Swalot,249,stat_points,3,,6.1%,,,0,32,0,0,32,0
+Swalot,249,stat_points,4,,5.4%,,,2,0,32,0,32,0
+Swalot,249,stat_points,5,,4.8%,,,0,7,27,0,32,0
+Swalot,249,stat_points,6,,4.8%,,,32,0,27,0,7,0
+Swalot,249,stat_points,7,,2.0%,,,25,0,22,0,19,0
+Swalot,249,stat_points,8,,1.4%,,,2,0,22,15,27,0
+Swalot,249,stat_points,9,,0.7%,,,0,32,0,0,2,32
+Swalot,249,stat_points,10,,0.7%,,,19,0,23,0,24,0
+Swalot,249,ability,1,Liquid Ooze,76.2%,,,,,,,,
+Swalot,249,ability,2,Gluttony,14.3%,,,,,,,,
+Swalot,249,ability,3,Sticky Hold,9.5%,,,,,,,,

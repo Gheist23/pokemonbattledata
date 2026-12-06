@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pangoro,238,move,1,Detect,57.8%,,,,,,,,
-Pangoro,238,move,2,Knock Off,56.8%,,,,,,,,
-Pangoro,238,move,3,Close Combat,46.5%,,,,,,,,
-Pangoro,238,move,4,Storm Throw,46.5%,,,,,,,,
-Pangoro,238,move,5,Darkest Lariat,35.7%,,,,,,,,
-Pangoro,238,move,6,Headlong Rush,30.3%,,,,,,,,
-Pangoro,238,move,7,Protect,27.0%,,,,,,,,
-Pangoro,238,move,8,Poison Jab,23.8%,,,,,,,,
-Pangoro,238,move,9,Bullet Punch,20.0%,,,,,,,,
-Pangoro,238,move,10,Thunder Punch,17.8%,,,,,,,,
-Pangoro,238,held_item,1,Life Orb,64.3%,,,,,,,,
-Pangoro,238,held_item,2,Choice Band,20.0%,,,,,,,,
-Pangoro,238,held_item,3,Sitrus Berry,7.0%,,,,,,,,
-Pangoro,238,held_item,4,Assault Vest,3.2%,,,,,,,,
-Pangoro,238,held_item,5,Expert Belt,1.6%,,,,,,,,
-Pangoro,238,held_item,6,Focus Sash,1.6%,,,,,,,,
-Pangoro,238,held_item,7,Psychic Seed,1.6%,,,,,,,,
-Pangoro,238,held_item,8,Roseli Berry,0.5%,,,,,,,,
-Pangoro,238,teammate,1,Farigiraf,,,,,,,,,
-Pangoro,238,teammate,2,Sylveon,,,,,,,,,
-Pangoro,238,teammate,3,Zangoose,,,,,,,,,
-Pangoro,238,teammate,4,Lucario,,,,,,,,,
-Pangoro,238,teammate,5,Latias,,,,,,,,,
-Pangoro,238,teammate,6,Clefable,,,,,,,,,
-Pangoro,238,teammate,7,Dragalge,,,,,,,,,
-Pangoro,238,teammate,8,Incineroar,,,,,,,,,
-Pangoro,238,teammate,9,Camerupt,,,,,,,,,
-Pangoro,238,teammate,10,Golurk,,,,,,,,,
-Pangoro,238,stat_alignment,1,Brave,57.8%,Attack,Speed,,,,,,
-Pangoro,238,stat_alignment,2,Adamant,41.1%,Attack,Sp. Atk,,,,,,
-Pangoro,238,stat_alignment,3,Jolly,0.5%,Speed,Sp. Atk,,,,,,
-Pangoro,238,stat_alignment,4,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
-Pangoro,238,stat_points,1,,25.9%,,,28,26,0,0,12,0
-Pangoro,238,stat_points,2,,21.1%,,,29,32,5,0,0,0
-Pangoro,238,stat_points,3,,14.1%,,,10,32,2,0,0,22
-Pangoro,238,stat_points,4,,6.5%,,,32,32,0,0,2,0
-Pangoro,238,stat_points,5,,5.9%,,,0,32,5,0,10,19
-Pangoro,238,stat_points,6,,3.8%,,,0,32,10,0,0,24
-Pangoro,238,stat_points,7,,2.7%,,,0,29,0,0,32,5
-Pangoro,238,stat_points,8,,2.7%,,,17,32,2,0,0,15
-Pangoro,238,stat_points,9,,2.7%,,,19,26,7,0,14,0
-Pangoro,238,stat_points,10,,2.7%,,,32,32,1,0,1,0
-Pangoro,238,ability,1,Scrappy,96.8%,,,,,,,,
-Pangoro,238,ability,2,Iron Fist,2.2%,,,,,,,,
-Pangoro,238,ability,3,Mold Breaker,1.1%,,,,,,,,
+Pangoro,237,move,1,Knock Off,56.8%,,,,,,,,
+Pangoro,237,move,2,Detect,56.4%,,,,,,,,
+Pangoro,237,move,3,Storm Throw,46.7%,,,,,,,,
+Pangoro,237,move,4,Close Combat,39.6%,,,,,,,,
+Pangoro,237,move,5,Darkest Lariat,35.2%,,,,,,,,
+Pangoro,237,move,6,Headlong Rush,30.0%,,,,,,,,
+Pangoro,237,move,7,Protect,27.3%,,,,,,,,
+Pangoro,237,move,8,Poison Jab,21.6%,,,,,,,,
+Pangoro,237,move,9,Bullet Punch,18.9%,,,,,,,,
+Pangoro,237,move,10,Thunder Punch,15.9%,,,,,,,,
+Pangoro,237,held_item,1,Life Orb,58.6%,,,,,,,,
+Pangoro,237,held_item,2,Choice Band,17.6%,,,,,,,,
+Pangoro,237,held_item,3,Sitrus Berry,10.1%,,,,,,,,
+Pangoro,237,held_item,4,Expert Belt,3.1%,,,,,,,,
+Pangoro,237,held_item,5,Assault Vest,2.6%,,,,,,,,
+Pangoro,237,held_item,6,Roseli Berry,2.6%,,,,,,,,
+Pangoro,237,held_item,7,Black Belt,2.2%,,,,,,,,
+Pangoro,237,held_item,8,Psychic Seed,1.8%,,,,,,,,
+Pangoro,237,held_item,9,Focus Sash,1.3%,,,,,,,,
+Pangoro,237,teammate,1,Farigiraf,,,,,,,,,
+Pangoro,237,teammate,2,Zangoose,,,,,,,,,
+Pangoro,237,teammate,3,Lucario,,,,,,,,,
+Pangoro,237,teammate,4,Sylveon,,,,,,,,,
+Pangoro,237,teammate,5,Latias,,,,,,,,,
+Pangoro,237,teammate,6,Clefable,,,,,,,,,
+Pangoro,237,teammate,7,Dragalge,,,,,,,,,
+Pangoro,237,teammate,8,Incineroar,,,,,,,,,
+Pangoro,237,teammate,9,Golurk,,,,,,,,,
+Pangoro,237,teammate,10,Camerupt,,,,,,,,,
+Pangoro,237,stat_alignment,1,Brave,53.3%,Attack,Speed,,,,,,
+Pangoro,237,stat_alignment,2,Adamant,40.5%,Attack,Sp. Atk,,,,,,
+Pangoro,237,stat_alignment,3,Careful,5.7%,Sp. Def,Sp. Atk,,,,,,
+Pangoro,237,stat_alignment,4,Jolly,0.4%,Speed,Sp. Atk,,,,,,
+Pangoro,237,stat_points,1,,26.4%,,,28,26,0,0,12,0
+Pangoro,237,stat_points,2,,17.2%,,,29,32,5,0,0,0
+Pangoro,237,stat_points,3,,12.8%,,,10,32,2,0,0,22
+Pangoro,237,stat_points,4,,5.7%,,,32,32,0,0,2,0
+Pangoro,237,stat_points,5,,4.8%,,,0,32,5,0,10,19
+Pangoro,237,stat_points,6,,3.5%,,,0,29,0,0,32,5
+Pangoro,237,stat_points,7,,3.1%,,,0,32,10,0,0,24
+Pangoro,237,stat_points,8,,3.1%,,,29,1,0,0,30,6
+Pangoro,237,stat_points,9,,3.1%,,,30,32,2,0,2,0
+Pangoro,237,stat_points,10,,2.2%,,,0,6,32,0,28,0
+Pangoro,237,ability,1,Scrappy,96.9%,,,,,,,,
+Pangoro,237,ability,2,Iron Fist,2.2%,,,,,,,,
+Pangoro,237,ability,3,Mold Breaker,0.9%,,,,,,,,

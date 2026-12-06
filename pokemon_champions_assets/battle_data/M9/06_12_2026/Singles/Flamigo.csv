@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Flamigo,139,move,1,Close Combat,99.2%,,,,,,,,
-Flamigo,139,move,2,Brave Bird,76.2%,,,,,,,,
-Flamigo,139,move,3,U-turn,60.8%,,,,,,,,
-Flamigo,139,move,4,Feint,32.1%,,,,,,,,
-Flamigo,139,move,5,Throat Chop,23.5%,,,,,,,,
-Flamigo,139,move,6,Upper Hand,17.9%,,,,,,,,
-Flamigo,139,move,7,Endeavor,14.9%,,,,,,,,
-Flamigo,139,move,8,Tailwind,11.5%,,,,,,,,
-Flamigo,139,move,9,Taunt,11.0%,,,,,,,,
-Flamigo,139,move,10,Acrobatics,10.7%,,,,,,,,
-Flamigo,139,held_item,1,Focus Sash,43.7%,,,,,,,,
-Flamigo,139,held_item,2,Choice Scarf,30.0%,,,,,,,,
-Flamigo,139,held_item,3,Choice Band,14.2%,,,,,,,,
-Flamigo,139,held_item,4,Life Orb,3.0%,,,,,,,,
-Flamigo,139,held_item,5,White Herb,1.4%,,,,,,,,
-Flamigo,139,held_item,6,Expert Belt,1.0%,,,,,,,,
-Flamigo,139,held_item,7,Light Ball,0.5%,,,,,,,,
-Flamigo,139,held_item,8,Psychic Seed,0.3%,,,,,,,,
-Flamigo,139,held_item,9,Sharp Beak,0.2%,,,,,,,,
-Flamigo,139,held_item,10,Assault Vest,0.2%,,,,,,,,
-Flamigo,139,teammate,1,Heatran,,,,,,,,,
-Flamigo,139,teammate,2,Golisopod,,,,,,,,,
-Flamigo,139,teammate,3,Latios,,,,,,,,,
-Flamigo,139,teammate,4,Porygon-Z,,,,,,,,,
-Flamigo,139,teammate,5,Primarina,,,,,,,,,
-Flamigo,139,teammate,6,Tatsugiri,,,,,,,,,
-Flamigo,139,teammate,7,Latias,,,,,,,,,
-Flamigo,139,teammate,8,Garchomp,,,,,,,,,
-Flamigo,139,teammate,9,Zangoose,,,,,,,,,
-Flamigo,139,teammate,10,Greninja-Bond,,,,,,,,,
-Flamigo,139,stat_alignment,1,Adamant,53.1%,Attack,Sp. Atk,,,,,,
-Flamigo,139,stat_alignment,2,Jolly,42.9%,Speed,Sp. Atk,,,,,,
-Flamigo,139,stat_alignment,3,Lax,3.0%,Defense,Sp. Def,,,,,,
-Flamigo,139,stat_alignment,4,Naughty,0.5%,Attack,Sp. Def,,,,,,
-Flamigo,139,stat_alignment,5,Lonely,0.2%,Attack,Defense,,,,,,
-Flamigo,139,stat_alignment,6,Relaxed,0.2%,Defense,Speed,,,,,,
-Flamigo,139,stat_alignment,7,Brave,0.1%,Attack,Speed,,,,,,
-Flamigo,139,stat_alignment,8,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Flamigo,139,stat_points,1,,63.0%,,,2,32,0,0,0,32
-Flamigo,139,stat_points,2,,23.3%,,,0,32,2,0,0,32
-Flamigo,139,stat_points,3,,3.4%,,,0,32,0,0,2,32
-Flamigo,139,stat_points,4,,1.6%,,,0,32,0,0,0,32
-Flamigo,139,stat_points,5,,1.3%,,,0,32,1,0,1,32
-Flamigo,139,stat_points,6,,1.0%,,,1,32,2,0,1,30
-Flamigo,139,stat_points,7,,0.9%,,,32,32,2,0,0,0
-Flamigo,139,stat_points,8,,0.8%,,,28,32,0,0,0,6
-Flamigo,139,stat_points,9,,0.7%,,,2,32,32,0,0,0
-Flamigo,139,stat_points,10,,0.6%,,,1,32,0,0,0,32
-Flamigo,139,ability,1,Scrappy,99.5%,,,,,,,,
-Flamigo,139,ability,2,Costar,0.5%,,,,,,,,
+Flamigo,140,move,1,Close Combat,98.7%,,,,,,,,
+Flamigo,140,move,2,Brave Bird,75.9%,,,,,,,,
+Flamigo,140,move,3,U-turn,60.5%,,,,,,,,
+Flamigo,140,move,4,Feint,32.3%,,,,,,,,
+Flamigo,140,move,5,Throat Chop,22.7%,,,,,,,,
+Flamigo,140,move,6,Upper Hand,18.0%,,,,,,,,
+Flamigo,140,move,7,Endeavor,15.8%,,,,,,,,
+Flamigo,140,move,8,Taunt,11.1%,,,,,,,,
+Flamigo,140,move,9,Tailwind,11.0%,,,,,,,,
+Flamigo,140,move,10,Acrobatics,10.5%,,,,,,,,
+Flamigo,140,held_item,1,Focus Sash,44.0%,,,,,,,,
+Flamigo,140,held_item,2,Choice Scarf,30.1%,,,,,,,,
+Flamigo,140,held_item,3,Choice Band,13.4%,,,,,,,,
+Flamigo,140,held_item,4,Life Orb,3.4%,,,,,,,,
+Flamigo,140,held_item,5,White Herb,1.3%,,,,,,,,
+Flamigo,140,held_item,6,Expert Belt,0.9%,,,,,,,,
+Flamigo,140,held_item,7,Sharp Beak,0.9%,,,,,,,,
+Flamigo,140,held_item,8,Light Ball,0.4%,,,,,,,,
+Flamigo,140,held_item,9,Psychic Seed,0.3%,,,,,,,,
+Flamigo,140,held_item,10,Assault Vest,0.2%,,,,,,,,
+Flamigo,140,teammate,1,Heatran,,,,,,,,,
+Flamigo,140,teammate,2,Golisopod,,,,,,,,,
+Flamigo,140,teammate,3,Latios,,,,,,,,,
+Flamigo,140,teammate,4,Porygon-Z,,,,,,,,,
+Flamigo,140,teammate,5,Primarina,,,,,,,,,
+Flamigo,140,teammate,6,Garchomp,,,,,,,,,
+Flamigo,140,teammate,7,Latias,,,,,,,,,
+Flamigo,140,teammate,8,Tatsugiri,,,,,,,,,
+Flamigo,140,teammate,9,Zangoose,,,,,,,,,
+Flamigo,140,teammate,10,Greninja-Bond,,,,,,,,,
+Flamigo,140,stat_alignment,1,Adamant,54.0%,Attack,Sp. Atk,,,,,,
+Flamigo,140,stat_alignment,2,Jolly,41.3%,Speed,Sp. Atk,,,,,,
+Flamigo,140,stat_alignment,3,Lax,3.3%,Defense,Sp. Def,,,,,,
+Flamigo,140,stat_alignment,4,Lonely,0.5%,Attack,Defense,,,,,,
+Flamigo,140,stat_alignment,5,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Flamigo,140,stat_alignment,6,Hasty,0.1%,Speed,Defense,,,,,,
+Flamigo,140,stat_alignment,7,Relaxed,0.1%,Defense,Speed,,,,,,
+Flamigo,140,stat_alignment,8,Brave,0.1%,Attack,Speed,,,,,,
+Flamigo,140,stat_alignment,9,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
+Flamigo,140,stat_points,1,,62.8%,,,2,32,0,0,0,32
+Flamigo,140,stat_points,2,,22.5%,,,0,32,2,0,0,32
+Flamigo,140,stat_points,3,,3.3%,,,0,32,0,0,2,32
+Flamigo,140,stat_points,4,,1.6%,,,0,32,0,0,0,32
+Flamigo,140,stat_points,5,,1.4%,,,0,32,1,0,1,32
+Flamigo,140,stat_points,6,,1.2%,,,32,32,2,0,0,0
+Flamigo,140,stat_points,7,,1.0%,,,1,32,0,0,0,32
+Flamigo,140,stat_points,8,,0.9%,,,1,32,2,0,1,30
+Flamigo,140,stat_points,9,,0.7%,,,0,32,0,2,0,32
+Flamigo,140,stat_points,10,,0.7%,,,28,32,0,0,0,6
+Flamigo,140,ability,1,Scrappy,99.5%,,,,,,,,
+Flamigo,140,ability,2,Costar,0.5%,,,,,,,,

@@ -1,47 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Machamp,179,move,1,Detect,47.7%,,,,,,,,
-Machamp,179,move,2,Wide Guard,46.0%,,,,,,,,
-Machamp,179,move,3,Dynamic Punch,41.6%,,,,,,,,
-Machamp,179,move,4,Storm Throw,35.6%,,,,,,,,
-Machamp,179,move,5,Rock Slide,29.6%,,,,,,,,
-Machamp,179,move,6,Stone Edge,29.2%,,,,,,,,
-Machamp,179,move,7,Ice Punch,29.2%,,,,,,,,
-Machamp,179,move,8,Bullet Punch,28.6%,,,,,,,,
-Machamp,179,move,9,Protect,12.9%,,,,,,,,
-Machamp,179,move,10,Close Combat,11.6%,,,,,,,,
-Machamp,179,held_item,1,Flame Orb,53.2%,,,,,,,,
-Machamp,179,held_item,2,Life Orb,15.8%,,,,,,,,
-Machamp,179,held_item,3,Expert Belt,9.9%,,,,,,,,
-Machamp,179,held_item,4,Sitrus Berry,8.7%,,,,,,,,
-Machamp,179,held_item,5,Assault Vest,3.3%,,,,,,,,
-Machamp,179,held_item,6,Muscle Band,2.4%,,,,,,,,
-Machamp,179,held_item,7,Choice Band,2.1%,,,,,,,,
-Machamp,179,held_item,8,Scope Lens,1.7%,,,,,,,,
-Machamp,179,held_item,9,Psychic Seed,1.1%,,,,,,,,
-Machamp,179,held_item,10,White Herb,0.6%,,,,,,,,
-Machamp,179,teammate,1,Heatran,,,,,,,,,
-Machamp,179,teammate,2,Indeedee-F,,,,,,,,,
-Machamp,179,teammate,3,Farigiraf,,,,,,,,,
-Machamp,179,teammate,4,Talonflame,,,,,,,,,
-Machamp,179,teammate,5,Metagross,,,,,,,,,
-Machamp,179,teammate,6,Incineroar,,,,,,,,,
-Machamp,179,teammate,7,Whimsicott,,,,,,,,,
-Machamp,179,teammate,8,Feraligatr,,,,,,,,,
-Machamp,179,teammate,9,Mawile,,,,,,,,,
-Machamp,179,teammate,10,Torkoal,,,,,,,,,
-Machamp,179,stat_alignment,1,Adamant,58.4%,Attack,Sp. Atk,,,,,,
-Machamp,179,stat_alignment,2,Brave,38.8%,Attack,Speed,,,,,,
-Machamp,179,stat_alignment,3,Jolly,1.7%,Speed,Sp. Atk,,,,,,
-Machamp,179,stat_alignment,4,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
-Machamp,179,stat_points,1,,42.1%,,,32,32,2,0,0,0
-Machamp,179,stat_points,2,,18.4%,,,32,32,0,0,2,0
-Machamp,179,stat_points,3,,13.2%,,,7,32,0,0,0,27
-Machamp,179,stat_points,4,,2.9%,,,0,32,19,0,15,0
-Machamp,179,stat_points,5,,2.6%,,,32,32,0,0,0,2
-Machamp,179,stat_points,6,,2.4%,,,32,32,0,0,0,0
-Machamp,179,stat_points,7,,2.3%,,,0,32,2,0,1,31
-Machamp,179,stat_points,8,,1.8%,,,2,32,0,0,32,0
-Machamp,179,stat_points,9,,1.8%,,,8,32,0,0,0,26
-Machamp,179,stat_points,10,,1.5%,,,0,32,0,0,2,32
-Machamp,179,ability,1,Guts,54.4%,,,,,,,,
-Machamp,179,ability,2,No Guard,45.6%,,,,,,,,
+Machamp,173,move,1,Detect,49.4%,,,,,,,,
+Machamp,173,move,2,Wide Guard,48.8%,,,,,,,,
+Machamp,173,move,3,Dynamic Punch,38.7%,,,,,,,,
+Machamp,173,move,4,Storm Throw,36.2%,,,,,,,,
+Machamp,173,move,5,Bullet Punch,33.7%,,,,,,,,
+Machamp,173,move,6,Rock Slide,29.1%,,,,,,,,
+Machamp,173,move,7,Stone Edge,27.9%,,,,,,,,
+Machamp,173,move,8,Ice Punch,25.8%,,,,,,,,
+Machamp,173,move,9,Protect,14.0%,,,,,,,,
+Machamp,173,move,10,Close Combat,13.0%,,,,,,,,
+Machamp,173,held_item,1,Flame Orb,55.5%,,,,,,,,
+Machamp,173,held_item,2,Life Orb,14.7%,,,,,,,,
+Machamp,173,held_item,3,Expert Belt,8.6%,,,,,,,,
+Machamp,173,held_item,4,Sitrus Berry,8.2%,,,,,,,,
+Machamp,173,held_item,5,Assault Vest,3.8%,,,,,,,,
+Machamp,173,held_item,6,Scope Lens,2.9%,,,,,,,,
+Machamp,173,held_item,7,Muscle Band,2.1%,,,,,,,,
+Machamp,173,held_item,8,Choice Band,1.8%,,,,,,,,
+Machamp,173,held_item,9,Psychic Seed,0.9%,,,,,,,,
+Machamp,173,held_item,10,White Herb,0.5%,,,,,,,,
+Machamp,173,teammate,1,Heatran,,,,,,,,,
+Machamp,173,teammate,2,Talonflame,,,,,,,,,
+Machamp,173,teammate,3,Indeedee-F,,,,,,,,,
+Machamp,173,teammate,4,Farigiraf,,,,,,,,,
+Machamp,173,teammate,5,Incineroar,,,,,,,,,
+Machamp,173,teammate,6,Metagross,,,,,,,,,
+Machamp,173,teammate,7,Regidrago,,,,,,,,,
+Machamp,173,teammate,8,Whimsicott,,,,,,,,,
+Machamp,173,teammate,9,Mawile,,,,,,,,,
+Machamp,173,teammate,10,Meganium,,,,,,,,,
+Machamp,173,stat_alignment,1,Adamant,57.1%,Attack,Sp. Atk,,,,,,
+Machamp,173,stat_alignment,2,Brave,40.1%,Attack,Speed,,,,,,
+Machamp,173,stat_alignment,3,Jolly,1.4%,Speed,Sp. Atk,,,,,,
+Machamp,173,stat_alignment,4,Careful,1.0%,Sp. Def,Sp. Atk,,,,,,
+Machamp,173,stat_alignment,5,Impish,0.4%,Defense,Sp. Atk,,,,,,
+Machamp,173,stat_points,1,,44.0%,,,32,32,2,0,0,0
+Machamp,173,stat_points,2,,17.1%,,,32,32,0,0,2,0
+Machamp,173,stat_points,3,,11.3%,,,7,32,0,0,0,27
+Machamp,173,stat_points,4,,3.8%,,,27,32,6,0,1,0
+Machamp,173,stat_points,5,,3.1%,,,0,32,2,0,1,31
+Machamp,173,stat_points,6,,2.5%,,,0,32,19,0,15,0
+Machamp,173,stat_points,7,,2.3%,,,32,32,0,0,0,0
+Machamp,173,stat_points,8,,2.2%,,,32,32,0,0,0,2
+Machamp,173,stat_points,9,,1.6%,,,2,32,0,0,32,0
+Machamp,173,stat_points,10,,1.6%,,,8,32,0,0,0,26
+Machamp,173,ability,1,Guts,56.5%,,,,,,,,
+Machamp,173,ability,2,No Guard,43.5%,,,,,,,,

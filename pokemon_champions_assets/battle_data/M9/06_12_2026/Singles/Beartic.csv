@@ -1,43 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beartic,265,move,1,Earthquake,69.2%,,,,,,,,
-Beartic,265,move,2,Close Combat,64.9%,,,,,,,,
-Beartic,265,move,3,Icicle Crash,49.7%,,,,,,,,
-Beartic,265,move,4,Aqua Jet,41.1%,,,,,,,,
-Beartic,265,move,5,Liquidation,31.4%,,,,,,,,
-Beartic,265,move,6,Yawn,25.4%,,,,,,,,
-Beartic,265,move,7,Endeavor,25.4%,,,,,,,,
-Beartic,265,move,8,Icicle Spear,16.8%,,,,,,,,
-Beartic,265,move,9,Protect,15.7%,,,,,,,,
-Beartic,265,move,10,Play Rough,15.7%,,,,,,,,
-Beartic,265,held_item,1,Life Orb,49.7%,,,,,,,,
-Beartic,265,held_item,2,Focus Sash,27.0%,,,,,,,,
-Beartic,265,held_item,3,Choice Band,14.1%,,,,,,,,
-Beartic,265,held_item,4,Bright Powder,7.6%,,,,,,,,
-Beartic,265,held_item,5,Sitrus Berry,0.5%,,,,,,,,
-Beartic,265,held_item,6,Expert Belt,0.5%,,,,,,,,
-Beartic,265,held_item,7,Choice Scarf,0.5%,,,,,,,,
-Beartic,265,teammate,1,Regice,,,,,,,,,
-Beartic,265,teammate,2,Pelipper,,,,,,,,,
-Beartic,265,teammate,3,Vanilluxe,,,,,,,,,
-Beartic,265,teammate,4,Avalugg,,,,,,,,,
-Beartic,265,teammate,5,Cryogonal,,,,,,,,,
-Beartic,265,teammate,6,Golisopod,,,,,,,,,
-Beartic,265,teammate,7,Archaludon,,,,,,,,,
-Beartic,265,teammate,8,Swampert,,,,,,,,,
-Beartic,265,teammate,9,Glaceon,,,,,,,,,
-Beartic,265,teammate,10,Ninetales-Alola,,,,,,,,,
-Beartic,265,stat_alignment,1,Jolly,89.7%,Speed,Sp. Atk,,,,,,
-Beartic,265,stat_alignment,2,Brave,6.5%,Attack,Speed,,,,,,
-Beartic,265,stat_alignment,3,Adamant,3.8%,Attack,Sp. Atk,,,,,,
-Beartic,265,stat_points,1,,59.5%,,,2,32,0,0,0,32
-Beartic,265,stat_points,2,,14.1%,,,1,32,1,0,0,32
-Beartic,265,stat_points,3,,13.0%,,,0,32,2,0,0,32
-Beartic,265,stat_points,4,,5.9%,,,32,32,2,0,0,0
-Beartic,265,stat_points,5,,3.8%,,,0,32,0,0,2,32
-Beartic,265,stat_points,6,,1.6%,,,1,32,0,0,1,32
-Beartic,265,stat_points,7,,1.1%,,,32,32,0,0,0,2
-Beartic,265,stat_points,8,,0.5%,,,4,30,0,0,0,32
-Beartic,265,stat_points,9,,0.5%,,,31,32,3,0,0,0
-Beartic,265,ability,1,Slush Rush,53.0%,,,,,,,,
-Beartic,265,ability,2,Swift Swim,39.5%,,,,,,,,
-Beartic,265,ability,3,Snow Cloak,7.6%,,,,,,,,
+Beartic,254,move,1,Close Combat,61.4%,,,,,,,,
+Beartic,254,move,2,Earthquake,58.6%,,,,,,,,
+Beartic,254,move,3,Aqua Jet,49.6%,,,,,,,,
+Beartic,254,move,4,Icicle Crash,42.5%,,,,,,,,
+Beartic,254,move,5,Yawn,30.7%,,,,,,,,
+Beartic,254,move,6,Endeavor,30.7%,,,,,,,,
+Beartic,254,move,7,Liquidation,27.9%,,,,,,,,
+Beartic,254,move,8,Protect,24.6%,,,,,,,,
+Beartic,254,move,9,Icicle Spear,19.3%,,,,,,,,
+Beartic,254,move,10,Play Rough,12.1%,,,,,,,,
+Beartic,254,held_item,1,Life Orb,48.9%,,,,,,,,
+Beartic,254,held_item,2,Focus Sash,32.5%,,,,,,,,
+Beartic,254,held_item,3,Choice Band,11.1%,,,,,,,,
+Beartic,254,held_item,4,Bright Powder,5.7%,,,,,,,,
+Beartic,254,held_item,5,Weakness Policy,0.7%,,,,,,,,
+Beartic,254,held_item,6,Sitrus Berry,0.4%,,,,,,,,
+Beartic,254,held_item,7,Expert Belt,0.4%,,,,,,,,
+Beartic,254,held_item,8,Choice Scarf,0.4%,,,,,,,,
+Beartic,254,teammate,1,Regice,,,,,,,,,
+Beartic,254,teammate,2,Vanilluxe,,,,,,,,,
+Beartic,254,teammate,3,Avalugg,,,,,,,,,
+Beartic,254,teammate,4,Cryogonal,,,,,,,,,
+Beartic,254,teammate,5,Glaceon,,,,,,,,,
+Beartic,254,teammate,6,Pelipper,,,,,,,,,
+Beartic,254,teammate,7,Archaludon,,,,,,,,,
+Beartic,254,teammate,8,Swampert,,,,,,,,,
+Beartic,254,teammate,9,Golisopod,,,,,,,,,
+Beartic,254,teammate,10,Lucario,,,,,,,,,
+Beartic,254,stat_alignment,1,Jolly,90.0%,Speed,Sp. Atk,,,,,,
+Beartic,254,stat_alignment,2,Brave,5.0%,Attack,Speed,,,,,,
+Beartic,254,stat_alignment,3,Adamant,4.3%,Attack,Sp. Atk,,,,,,
+Beartic,254,stat_alignment,4,Naughty,0.7%,Attack,Sp. Def,,,,,,
+Beartic,254,stat_points,1,,63.9%,,,2,32,0,0,0,32
+Beartic,254,stat_points,2,,10.0%,,,1,32,1,0,0,32
+Beartic,254,stat_points,3,,8.6%,,,0,32,0,0,2,32
+Beartic,254,stat_points,4,,8.6%,,,0,32,2,0,0,32
+Beartic,254,stat_points,5,,3.9%,,,32,32,2,0,0,0
+Beartic,254,stat_points,6,,1.4%,,,1,32,0,0,1,32
+Beartic,254,stat_points,7,,0.7%,,,4,30,0,0,0,32
+Beartic,254,stat_points,8,,0.7%,,,14,32,0,0,0,20
+Beartic,254,stat_points,9,,0.7%,,,21,32,6,0,7,0
+Beartic,254,stat_points,10,,0.7%,,,32,32,0,0,0,2
+Beartic,254,ability,1,Slush Rush,63.6%,,,,,,,,
+Beartic,254,ability,2,Swift Swim,30.7%,,,,,,,,
+Beartic,254,ability,3,Snow Cloak,5.7%,,,,,,,,

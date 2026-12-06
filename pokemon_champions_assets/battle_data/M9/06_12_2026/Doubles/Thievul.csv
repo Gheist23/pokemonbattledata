@@ -1,25 +1,26 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Thievul,253,move,1,Snarl,91.7%,,,,,,,,
-Thievul,253,move,2,Taunt,51.4%,,,,,,,,
-Thievul,253,move,3,Foul Play,51.4%,,,,,,,,
-Thievul,253,move,4,Dark Pulse,41.3%,,,,,,,,
-Thievul,253,move,5,Screech,37.6%,,,,,,,,
-Thievul,253,move,6,Mud Shot,31.2%,,,,,,,,
-Thievul,253,move,7,Quick Attack,27.5%,,,,,,,,
-Thievul,253,move,8,Protect,14.7%,,,,,,,,
-Thievul,253,move,9,Beat Up,12.8%,,,,,,,,
-Thievul,253,move,10,Nasty Plot,10.1%,,,,,,,,
-Thievul,253,held_item,1,Sitrus Berry,32.1%,,,,,,,,
-Thievul,253,held_item,2,Choice Scarf,26.6%,,,,,,,,
-Thievul,253,held_item,3,Psychic Seed,16.5%,,,,,,,,
-Thievul,253,held_item,4,Black Glasses,10.1%,,,,,,,,
-Thievul,253,held_item,5,Adrenaline Orb,5.5%,,,,,,,,
-Thievul,253,held_item,6,Electric Seed,5.5%,,,,,,,,
-Thievul,253,held_item,7,Focus Sash,2.8%,,,,,,,,
-Thievul,253,held_item,8,Grassy Seed,0.9%,,,,,,,,
-Thievul,253,teammate,1,Cobalion,,,,,,,,,
-Thievul,253,teammate,2,Rillaboom,,,,,,,,,
-Thievul,253,teammate,3,Pelipper,,,,,,,,,
+Thievul,253,move,1,Snarl,92.1%,,,,,,,,
+Thievul,253,move,2,Taunt,54.3%,,,,,,,,
+Thievul,253,move,3,Foul Play,48.8%,,,,,,,,
+Thievul,253,move,4,Screech,36.2%,,,,,,,,
+Thievul,253,move,5,Dark Pulse,35.4%,,,,,,,,
+Thievul,253,move,6,Quick Attack,29.9%,,,,,,,,
+Thievul,253,move,7,Mud Shot,26.8%,,,,,,,,
+Thievul,253,move,8,Protect,15.7%,,,,,,,,
+Thievul,253,move,9,Nasty Plot,11.8%,,,,,,,,
+Thievul,253,move,10,Beat Up,11.0%,,,,,,,,
+Thievul,253,held_item,1,Sitrus Berry,33.9%,,,,,,,,
+Thievul,253,held_item,2,Choice Scarf,22.8%,,,,,,,,
+Thievul,253,held_item,3,Psychic Seed,14.2%,,,,,,,,
+Thievul,253,held_item,4,Black Glasses,8.7%,,,,,,,,
+Thievul,253,held_item,5,Electric Seed,8.7%,,,,,,,,
+Thievul,253,held_item,6,Adrenaline Orb,4.7%,,,,,,,,
+Thievul,253,held_item,7,Grassy Seed,3.9%,,,,,,,,
+Thievul,253,held_item,8,Focus Sash,2.4%,,,,,,,,
+Thievul,253,held_item,9,Chople Berry,0.8%,,,,,,,,
+Thievul,253,teammate,1,Pelipper,,,,,,,,,
+Thievul,253,teammate,2,Cobalion,,,,,,,,,
+Thievul,253,teammate,3,Rillaboom,,,,,,,,,
 Thievul,253,teammate,4,Baxcalibur,,,,,,,,,
 Thievul,253,teammate,5,Ditto,,,,,,,,,
 Thievul,253,teammate,6,Lucario,,,,,,,,,
@@ -27,19 +28,20 @@ Thievul,253,teammate,7,Hippowdon,,,,,,,,,
 Thievul,253,teammate,8,Zoroark-Hisui,,,,,,,,,
 Thievul,253,teammate,9,Garganacl,,,,,,,,,
 Thievul,253,teammate,10,Whimsicott,,,,,,,,,
-Thievul,253,stat_alignment,1,Timid,73.4%,Speed,Attack,,,,,,
-Thievul,253,stat_alignment,2,Bold,12.8%,Defense,Attack,,,,,,
-Thievul,253,stat_alignment,3,Modest,9.2%,Sp. Atk,Attack,,,,,,
-Thievul,253,stat_alignment,4,Mild,4.6%,Sp. Atk,Defense,,,,,,
-Thievul,253,stat_points,1,,37.6%,,,32,0,2,0,0,32
-Thievul,253,stat_points,2,,26.6%,,,2,0,0,32,0,32
-Thievul,253,stat_points,3,,6.4%,,,32,0,0,0,29,5
-Thievul,253,stat_points,4,,5.5%,,,2,0,0,32,32,0
-Thievul,253,stat_points,5,,5.5%,,,32,0,22,0,0,12
-Thievul,253,stat_points,6,,4.6%,,,0,0,0,32,2,32
-Thievul,253,stat_points,7,,4.6%,,,32,0,0,32,2,0
-Thievul,253,stat_points,8,,3.7%,,,14,0,27,13,2,10
-Thievul,253,stat_points,9,,2.8%,,,2,0,32,0,0,32
-Thievul,253,stat_points,10,,0.9%,,,10,0,8,14,2,32
-Thievul,253,ability,1,Stakeout,50.5%,,,,,,,,
-Thievul,253,ability,2,Unburden,49.5%,,,,,,,,
+Thievul,253,stat_alignment,1,Timid,69.3%,Speed,Attack,,,,,,
+Thievul,253,stat_alignment,2,Bold,15.0%,Defense,Attack,,,,,,
+Thievul,253,stat_alignment,3,Modest,7.9%,Sp. Atk,Attack,,,,,,
+Thievul,253,stat_alignment,4,Mild,3.9%,Sp. Atk,Defense,,,,,,
+Thievul,253,stat_alignment,5,Adamant,3.9%,Attack,Sp. Atk,,,,,,
+Thievul,253,stat_points,1,,32.3%,,,32,0,2,0,0,32
+Thievul,253,stat_points,2,,22.8%,,,2,0,0,32,0,32
+Thievul,253,stat_points,3,,8.7%,,,32,0,22,0,0,12
+Thievul,253,stat_points,4,,7.1%,,,32,0,0,0,2,32
+Thievul,253,stat_points,5,,5.5%,,,32,0,0,0,29,5
+Thievul,253,stat_points,6,,4.7%,,,2,0,0,32,32,0
+Thievul,253,stat_points,7,,3.9%,,,0,0,0,32,2,32
+Thievul,253,stat_points,8,,3.9%,,,32,0,0,32,2,0
+Thievul,253,stat_points,9,,3.1%,,,0,0,0,32,32,2
+Thievul,253,stat_points,10,,3.1%,,,14,0,27,13,2,10
+Thievul,253,ability,1,Unburden,55.9%,,,,,,,,
+Thievul,253,ability,2,Stakeout,44.1%,,,,,,,,

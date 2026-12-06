@@ -1,43 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gourgeist-Large,286,move,1,Power Whip,66.0%,,,,,,,,
-Gourgeist-Large,286,move,2,Poltergeist,59.6%,,,,,,,,
-Gourgeist-Large,286,move,3,Trick,48.9%,,,,,,,,
-Gourgeist-Large,286,move,4,Destiny Bond,46.8%,,,,,,,,
-Gourgeist-Large,286,move,5,Will-O-Wisp,40.4%,,,,,,,,
-Gourgeist-Large,286,move,6,Leech Seed,27.7%,,,,,,,,
-Gourgeist-Large,286,move,7,Shadow Sneak,21.3%,,,,,,,,
-Gourgeist-Large,286,move,8,Protect,17.0%,,,,,,,,
-Gourgeist-Large,286,move,9,Explosion,12.8%,,,,,,,,
-Gourgeist-Large,286,move,10,Trick Room,12.8%,,,,,,,,
-Gourgeist-Large,286,held_item,1,Choice Scarf,48.9%,,,,,,,,
-Gourgeist-Large,286,held_item,2,Focus Sash,12.8%,,,,,,,,
-Gourgeist-Large,286,held_item,3,Sitrus Berry,10.6%,,,,,,,,
-Gourgeist-Large,286,held_item,4,Leftovers,10.6%,,,,,,,,
-Gourgeist-Large,286,held_item,5,Life Orb,8.5%,,,,,,,,
-Gourgeist-Large,286,held_item,6,Rocky Helmet,8.5%,,,,,,,,
-Gourgeist-Large,286,teammate,1,Venusaur,,,,,,,,,
-Gourgeist-Large,286,teammate,2,Clefable,,,,,,,,,
-Gourgeist-Large,286,teammate,3,Ninetales,,,,,,,,,
-Gourgeist-Large,286,teammate,4,Starmie,,,,,,,,,
-Gourgeist-Large,286,teammate,5,Heatran,,,,,,,,,
-Gourgeist-Large,286,teammate,6,Golisopod,,,,,,,,,
-Gourgeist-Large,286,teammate,7,Ninetales-Alola,,,,,,,,,
-Gourgeist-Large,286,teammate,8,Blaziken,,,,,,,,,
-Gourgeist-Large,286,teammate,9,Mawile,,,,,,,,,
-Gourgeist-Large,286,teammate,10,Basculegion,,,,,,,,,
-Gourgeist-Large,286,stat_alignment,1,Adamant,48.9%,Attack,Sp. Atk,,,,,,
-Gourgeist-Large,286,stat_alignment,2,Impish,25.5%,Defense,Sp. Atk,,,,,,
-Gourgeist-Large,286,stat_alignment,3,Sassy,12.8%,Sp. Def,Speed,,,,,,
-Gourgeist-Large,286,stat_alignment,4,Rash,8.5%,Sp. Atk,Sp. Def,,,,,,
-Gourgeist-Large,286,stat_alignment,5,Brave,2.1%,Attack,Speed,,,,,,
-Gourgeist-Large,286,stat_alignment,6,Relaxed,2.1%,Defense,Speed,,,,,,
-Gourgeist-Large,286,stat_points,1,,46.8%,,,1,32,0,0,0,32
-Gourgeist-Large,286,stat_points,2,,25.5%,,,32,0,32,0,2,0
-Gourgeist-Large,286,stat_points,3,,12.8%,,,32,32,2,0,0,0
-Gourgeist-Large,286,stat_points,4,,8.5%,,,29,0,1,32,0,4
-Gourgeist-Large,286,stat_points,5,,2.1%,,,2,32,0,0,0,32
-Gourgeist-Large,286,stat_points,6,,2.1%,,,32,0,19,0,15,0
-Gourgeist-Large,286,stat_points,7,,2.1%,,,32,32,0,0,2,0
-Gourgeist-Large,286,ability,1,Frisk,66.0%,,,,,,,,
-Gourgeist-Large,286,ability,2,Insomnia,25.5%,,,,,,,,
-Gourgeist-Large,286,ability,3,Pickup,8.5%,,,,,,,,
+Gourgeist-Large,286,move,1,Power Whip,68.3%,,,,,,,,
+Gourgeist-Large,286,move,2,Poltergeist,66.7%,,,,,,,,
+Gourgeist-Large,286,move,3,Will-O-Wisp,51.7%,,,,,,,,
+Gourgeist-Large,286,move,4,Leech Seed,41.7%,,,,,,,,
+Gourgeist-Large,286,move,5,Trick,38.3%,,,,,,,,
+Gourgeist-Large,286,move,6,Destiny Bond,36.7%,,,,,,,,
+Gourgeist-Large,286,move,7,Shadow Sneak,16.7%,,,,,,,,
+Gourgeist-Large,286,move,8,Protect,13.3%,,,,,,,,
+Gourgeist-Large,286,move,9,Explosion,11.7%,,,,,,,,
+Gourgeist-Large,286,move,10,Trick Room,11.7%,,,,,,,,
+Gourgeist-Large,286,held_item,1,Choice Scarf,38.3%,,,,,,,,
+Gourgeist-Large,286,held_item,2,Rocky Helmet,23.3%,,,,,,,,
+Gourgeist-Large,286,held_item,3,Leftovers,11.7%,,,,,,,,
+Gourgeist-Large,286,held_item,4,Focus Sash,10.0%,,,,,,,,
+Gourgeist-Large,286,held_item,5,Sitrus Berry,8.3%,,,,,,,,
+Gourgeist-Large,286,held_item,6,Life Orb,6.7%,,,,,,,,
+Gourgeist-Large,286,held_item,7,Occa Berry,1.7%,,,,,,,,
+Gourgeist-Large,286,teammate,1,Heatran,,,,,,,,,
+Gourgeist-Large,286,teammate,2,Venusaur,,,,,,,,,
+Gourgeist-Large,286,teammate,3,Clefable,,,,,,,,,
+Gourgeist-Large,286,teammate,4,Ninetales,,,,,,,,,
+Gourgeist-Large,286,teammate,5,Starmie,,,,,,,,,
+Gourgeist-Large,286,teammate,6,Zangoose,,,,,,,,,
+Gourgeist-Large,286,teammate,7,Froslass,,,,,,,,,
+Gourgeist-Large,286,teammate,8,Dondozo,,,,,,,,,
+Gourgeist-Large,286,teammate,9,Tatsugiri,,,,,,,,,
+Gourgeist-Large,286,teammate,10,Ninetales-Alola,,,,,,,,,
+Gourgeist-Large,286,stat_alignment,1,Impish,40.0%,Defense,Sp. Atk,,,,,,
+Gourgeist-Large,286,stat_alignment,2,Adamant,38.3%,Attack,Sp. Atk,,,,,,
+Gourgeist-Large,286,stat_alignment,3,Sassy,10.0%,Sp. Def,Speed,,,,,,
+Gourgeist-Large,286,stat_alignment,4,Rash,6.7%,Sp. Atk,Sp. Def,,,,,,
+Gourgeist-Large,286,stat_alignment,5,Brave,1.7%,Attack,Speed,,,,,,
+Gourgeist-Large,286,stat_alignment,6,Careful,1.7%,Sp. Def,Sp. Atk,,,,,,
+Gourgeist-Large,286,stat_alignment,7,Relaxed,1.7%,Defense,Speed,,,,,,
+Gourgeist-Large,286,stat_points,1,,36.7%,,,1,32,0,0,0,32
+Gourgeist-Large,286,stat_points,2,,36.7%,,,32,0,32,0,2,0
+Gourgeist-Large,286,stat_points,3,,10.0%,,,32,32,2,0,0,0
+Gourgeist-Large,286,stat_points,4,,6.7%,,,29,0,1,32,0,4
+Gourgeist-Large,286,stat_points,5,,3.3%,,,32,0,32,0,0,2
+Gourgeist-Large,286,stat_points,6,,1.7%,,,2,32,0,0,0,32
+Gourgeist-Large,286,stat_points,7,,1.7%,,,32,0,2,0,32,0
+Gourgeist-Large,286,stat_points,8,,1.7%,,,32,0,19,0,15,0
+Gourgeist-Large,286,stat_points,9,,1.7%,,,32,32,0,0,2,0
+Gourgeist-Large,286,ability,1,Frisk,51.7%,,,,,,,,
+Gourgeist-Large,286,ability,2,Insomnia,41.7%,,,,,,,,
+Gourgeist-Large,286,ability,3,Pickup,6.7%,,,,,,,,

@@ -1,42 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gourgeist,261,move,1,Poltergeist,87.6%,,,,,,,,
-Gourgeist,261,move,2,Trick,69.8%,,,,,,,,
-Gourgeist,261,move,3,Power Whip,69.8%,,,,,,,,
-Gourgeist,261,move,4,Will-O-Wisp,50.0%,,,,,,,,
-Gourgeist,261,move,5,Shadow Sneak,49.0%,,,,,,,,
-Gourgeist,261,move,6,Leech Seed,28.7%,,,,,,,,
-Gourgeist,261,move,7,Trick Room,12.9%,,,,,,,,
-Gourgeist,261,move,8,Protect,9.4%,,,,,,,,
-Gourgeist,261,move,9,Seed Bomb,7.9%,,,,,,,,
-Gourgeist,261,move,10,Foul Play,7.4%,,,,,,,,
-Gourgeist,261,held_item,1,Choice Scarf,69.8%,,,,,,,,
-Gourgeist,261,held_item,2,Leftovers,20.8%,,,,,,,,
-Gourgeist,261,held_item,3,Rocky Helmet,7.9%,,,,,,,,
-Gourgeist,261,held_item,4,Sitrus Berry,1.5%,,,,,,,,
-Gourgeist,261,teammate,1,Dragapult,,,,,,,,,
-Gourgeist,261,teammate,2,Skeledirge,,,,,,,,,
-Gourgeist,261,teammate,3,Annihilape,,,,,,,,,
-Gourgeist,261,teammate,4,Sharpedo,,,,,,,,,
-Gourgeist,261,teammate,5,Gengar,,,,,,,,,
-Gourgeist,261,teammate,6,Aegislash,,,,,,,,,
-Gourgeist,261,teammate,7,Slowbro,,,,,,,,,
-Gourgeist,261,teammate,8,Ampharos,,,,,,,,,
-Gourgeist,261,teammate,9,Vivillon-Fancy,,,,,,,,,
-Gourgeist,261,teammate,10,Flygon,,,,,,,,,
-Gourgeist,261,stat_alignment,1,Jolly,69.8%,Speed,Sp. Atk,,,,,,
-Gourgeist,261,stat_alignment,2,Impish,27.2%,Defense,Sp. Atk,,,,,,
-Gourgeist,261,stat_alignment,3,Calm,1.5%,Sp. Def,Attack,,,,,,
-Gourgeist,261,stat_alignment,4,Bold,1.0%,Defense,Attack,,,,,,
-Gourgeist,261,stat_alignment,5,Relaxed,0.5%,Defense,Speed,,,,,,
-Gourgeist,261,stat_points,1,,48.5%,,,5,32,0,0,0,29
-Gourgeist,261,stat_points,2,,20.8%,,,4,32,0,0,0,30
-Gourgeist,261,stat_points,3,,17.3%,,,32,0,31,0,3,0
-Gourgeist,261,stat_points,4,,7.4%,,,32,0,32,0,0,0
-Gourgeist,261,stat_points,5,,2.0%,,,32,0,32,0,2,0
-Gourgeist,261,stat_points,6,,1.5%,,,2,0,32,0,32,0
-Gourgeist,261,stat_points,7,,1.0%,,,21,0,32,13,0,0
-Gourgeist,261,stat_points,8,,0.5%,,,0,32,0,0,2,32
-Gourgeist,261,stat_points,9,,0.5%,,,2,32,32,0,0,0
-Gourgeist,261,stat_points,10,,0.5%,,,31,3,32,0,0,0
-Gourgeist,261,ability,1,Insomnia,70.3%,,,,,,,,
-Gourgeist,261,ability,2,Frisk,29.7%,,,,,,,,
+Gourgeist,265,move,1,Poltergeist,88.5%,,,,,,,,
+Gourgeist,265,move,2,Power Whip,71.9%,,,,,,,,
+Gourgeist,265,move,3,Trick,71.4%,,,,,,,,
+Gourgeist,265,move,4,Will-O-Wisp,51.2%,,,,,,,,
+Gourgeist,265,move,5,Shadow Sneak,47.9%,,,,,,,,
+Gourgeist,265,move,6,Leech Seed,26.7%,,,,,,,,
+Gourgeist,265,move,7,Trick Room,12.0%,,,,,,,,
+Gourgeist,265,move,8,Protect,8.8%,,,,,,,,
+Gourgeist,265,move,9,Seed Bomb,7.4%,,,,,,,,
+Gourgeist,265,move,10,Foul Play,6.9%,,,,,,,,
+Gourgeist,265,held_item,1,Choice Scarf,71.4%,,,,,,,,
+Gourgeist,265,held_item,2,Leftovers,19.4%,,,,,,,,
+Gourgeist,265,held_item,3,Rocky Helmet,7.4%,,,,,,,,
+Gourgeist,265,held_item,4,Sitrus Berry,1.4%,,,,,,,,
+Gourgeist,265,held_item,5,Weakness Policy,0.5%,,,,,,,,
+Gourgeist,265,teammate,1,Dragapult,,,,,,,,,
+Gourgeist,265,teammate,2,Sharpedo,,,,,,,,,
+Gourgeist,265,teammate,3,Skeledirge,,,,,,,,,
+Gourgeist,265,teammate,4,Annihilape,,,,,,,,,
+Gourgeist,265,teammate,5,Gengar,,,,,,,,,
+Gourgeist,265,teammate,6,Slowbro,,,,,,,,,
+Gourgeist,265,teammate,7,Ampharos,,,,,,,,,
+Gourgeist,265,teammate,8,Vivillon-Fancy,,,,,,,,,
+Gourgeist,265,teammate,9,Aegislash,,,,,,,,,
+Gourgeist,265,teammate,10,Flygon,,,,,,,,,
+Gourgeist,265,stat_alignment,1,Jolly,71.4%,Speed,Sp. Atk,,,,,,
+Gourgeist,265,stat_alignment,2,Impish,25.3%,Defense,Sp. Atk,,,,,,
+Gourgeist,265,stat_alignment,3,Calm,1.4%,Sp. Def,Attack,,,,,,
+Gourgeist,265,stat_alignment,4,Bold,0.9%,Defense,Attack,,,,,,
+Gourgeist,265,stat_alignment,5,Brave,0.5%,Attack,Speed,,,,,,
+Gourgeist,265,stat_alignment,6,Relaxed,0.5%,Defense,Speed,,,,,,
+Gourgeist,265,stat_points,1,,47.0%,,,5,32,0,0,0,29
+Gourgeist,265,stat_points,2,,24.0%,,,4,32,0,0,0,30
+Gourgeist,265,stat_points,3,,16.1%,,,32,0,31,0,3,0
+Gourgeist,265,stat_points,4,,6.9%,,,32,0,32,0,0,0
+Gourgeist,265,stat_points,5,,1.8%,,,32,0,32,0,2,0
+Gourgeist,265,stat_points,6,,1.4%,,,2,0,32,0,32,0
+Gourgeist,265,stat_points,7,,0.9%,,,21,0,32,13,0,0
+Gourgeist,265,stat_points,8,,0.5%,,,0,32,0,0,2,32
+Gourgeist,265,stat_points,9,,0.5%,,,2,32,32,0,0,0
+Gourgeist,265,stat_points,10,,0.5%,,,13,32,21,0,0,0
+Gourgeist,265,ability,1,Insomnia,71.4%,,,,,,,,
+Gourgeist,265,ability,2,Frisk,28.6%,,,,,,,,

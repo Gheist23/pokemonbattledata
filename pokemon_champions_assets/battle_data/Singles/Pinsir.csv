@@ -1,17 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pinsir,203,move,1,Quick Attack,86.9%,,,,,,,,
-Pinsir,203,move,2,Swords Dance,77.1%,,,,,,,,
-Pinsir,203,move,3,Thrash,63.3%,,,,,,,,
-Pinsir,203,move,4,Storm Throw,58.5%,,,,,,,,
+Pinsir,203,move,1,Quick Attack,86.1%,,,,,,,,
+Pinsir,203,move,2,Swords Dance,74.8%,,,,,,,,
+Pinsir,203,move,3,Thrash,62.9%,,,,,,,,
+Pinsir,203,move,4,Storm Throw,57.5%,,,,,,,,
 Pinsir,203,move,5,Earthquake,34.5%,,,,,,,,
-Pinsir,203,move,6,Body Slam,30.0%,,,,,,,,
-Pinsir,203,move,7,Guillotine,17.2%,,,,,,,,
-Pinsir,203,move,8,Feint,10.0%,,,,,,,,
-Pinsir,203,move,9,Lunge,5.2%,,,,,,,,
-Pinsir,203,move,10,Close Combat,2.9%,,,,,,,,
-Pinsir,203,held_item,1,Pinsirite,98.2%,,,,,,,,
-Pinsir,203,held_item,2,Leftovers,1.6%,,,,,,,,
-Pinsir,203,held_item,3,Choice Scarf,0.1%,,,,,,,,
+Pinsir,203,move,6,Body Slam,28.7%,,,,,,,,
+Pinsir,203,move,7,Guillotine,18.2%,,,,,,,,
+Pinsir,203,move,8,Feint,10.5%,,,,,,,,
+Pinsir,203,move,9,Lunge,6.5%,,,,,,,,
+Pinsir,203,move,10,Close Combat,3.3%,,,,,,,,
+Pinsir,203,held_item,1,Pinsirite,97.6%,,,,,,,,
+Pinsir,203,held_item,2,Leftovers,2.0%,,,,,,,,
+Pinsir,203,held_item,3,Rocky Helmet,0.2%,,,,,,,,
+Pinsir,203,held_item,4,Choice Scarf,0.1%,,,,,,,,
 Pinsir,203,teammate,1,Kleavor,,,,,,,,,
 Pinsir,203,teammate,2,Araquanid,,,,,,,,,
 Pinsir,203,teammate,3,Volcarona,,,,,,,,,
@@ -19,23 +20,23 @@ Pinsir,203,teammate,4,Golisopod,,,,,,,,,
 Pinsir,203,teammate,5,Kingambit,,,,,,,,,
 Pinsir,203,teammate,6,Vivillon-Fancy,,,,,,,,,
 Pinsir,203,teammate,7,Primarina,,,,,,,,,
-Pinsir,203,teammate,8,Gholdengo,,,,,,,,,
-Pinsir,203,teammate,9,Garchomp,,,,,,,,,
-Pinsir,203,teammate,10,Regieleki,,,,,,,,,
-Pinsir,203,stat_alignment,1,Jolly,91.1%,Speed,Sp. Atk,,,,,,
-Pinsir,203,stat_alignment,2,Adamant,7.1%,Attack,Sp. Atk,,,,,,
-Pinsir,203,stat_alignment,3,Impish,1.6%,Defense,Sp. Atk,,,,,,
+Pinsir,203,teammate,8,Garchomp,,,,,,,,,
+Pinsir,203,teammate,9,Gholdengo,,,,,,,,,
+Pinsir,203,teammate,10,Mamoswine,,,,,,,,,
+Pinsir,203,stat_alignment,1,Jolly,90.3%,Speed,Sp. Atk,,,,,,
+Pinsir,203,stat_alignment,2,Adamant,7.2%,Attack,Sp. Atk,,,,,,
+Pinsir,203,stat_alignment,3,Impish,2.2%,Defense,Sp. Atk,,,,,,
 Pinsir,203,stat_alignment,4,Naughty,0.3%,Attack,Sp. Def,,,,,,
-Pinsir,203,stat_points,1,,45.8%,,,1,32,1,0,0,32
-Pinsir,203,stat_points,2,,17.0%,,,2,32,0,0,0,32
-Pinsir,203,stat_points,3,,15.6%,,,1,32,0,0,1,32
-Pinsir,203,stat_points,4,,10.4%,,,3,31,0,0,0,32
-Pinsir,203,stat_points,5,,3.3%,,,0,32,2,0,0,32
-Pinsir,203,stat_points,6,,1.6%,,,32,0,32,0,2,0
-Pinsir,203,stat_points,7,,1.2%,,,19,15,0,0,0,32
-Pinsir,203,stat_points,8,,1.1%,,,13,32,0,0,0,21
-Pinsir,203,stat_points,9,,0.7%,,,32,0,1,0,0,32
-Pinsir,203,stat_points,10,,0.6%,,,21,32,0,0,0,13
-Pinsir,203,ability,1,Moxie,75.2%,,,,,,,,
-Pinsir,203,ability,2,Mold Breaker,12.4%,,,,,,,,
-Pinsir,203,ability,3,Hyper Cutter,12.3%,,,,,,,,
+Pinsir,203,stat_points,1,,43.8%,,,1,32,1,0,0,32
+Pinsir,203,stat_points,2,,16.8%,,,1,32,0,0,1,32
+Pinsir,203,stat_points,3,,16.1%,,,2,32,0,0,0,32
+Pinsir,203,stat_points,4,,10.2%,,,3,31,0,0,0,32
+Pinsir,203,stat_points,5,,3.1%,,,0,32,2,0,0,32
+Pinsir,203,stat_points,6,,2.0%,,,19,15,0,0,0,32
+Pinsir,203,stat_points,7,,2.0%,,,32,0,32,0,2,0
+Pinsir,203,stat_points,8,,1.1%,,,31,32,0,0,3,0
+Pinsir,203,stat_points,9,,1.0%,,,21,32,0,0,0,13
+Pinsir,203,stat_points,10,,0.9%,,,13,32,0,0,0,21
+Pinsir,203,ability,1,Moxie,71.9%,,,,,,,,
+Pinsir,203,ability,2,Hyper Cutter,15.3%,,,,,,,,
+Pinsir,203,ability,3,Mold Breaker,12.8%,,,,,,,,

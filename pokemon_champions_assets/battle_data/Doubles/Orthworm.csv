@@ -1,47 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Orthworm,197,move,1,Body Press,97.5%,,,,,,,,
-Orthworm,197,move,2,Shed Tail,87.7%,,,,,,,,
-Orthworm,197,move,3,Protect,60.5%,,,,,,,,
-Orthworm,197,move,4,Heavy Slam,49.6%,,,,,,,,
-Orthworm,197,move,5,Iron Defense,40.6%,,,,,,,,
-Orthworm,197,move,6,Helping Hand,22.5%,,,,,,,,
-Orthworm,197,move,7,Iron Head,19.0%,,,,,,,,
-Orthworm,197,move,8,Rest,6.3%,,,,,,,,
-Orthworm,197,move,9,Stealth Rock,4.7%,,,,,,,,
-Orthworm,197,move,10,Metal Burst,3.8%,,,,,,,,
-Orthworm,197,held_item,1,Sitrus Berry,70.1%,,,,,,,,
-Orthworm,197,held_item,2,Leftovers,16.5%,,,,,,,,
-Orthworm,197,held_item,3,Rocky Helmet,5.1%,,,,,,,,
-Orthworm,197,held_item,4,Occa Berry,4.5%,,,,,,,,
-Orthworm,197,held_item,5,Grassy Seed,2.2%,,,,,,,,
-Orthworm,197,held_item,6,Focus Sash,1.1%,,,,,,,,
-Orthworm,197,held_item,7,Chople Berry,0.2%,,,,,,,,
-Orthworm,197,held_item,8,Assault Vest,0.2%,,,,,,,,
-Orthworm,197,teammate,1,Garchomp,,,,,,,,,
-Orthworm,197,teammate,2,Regieleki,,,,,,,,,
-Orthworm,197,teammate,3,Whimsicott,,,,,,,,,
-Orthworm,197,teammate,4,Heatran,,,,,,,,,
-Orthworm,197,teammate,5,Flamigo,,,,,,,,,
-Orthworm,197,teammate,6,Rillaboom,,,,,,,,,
-Orthworm,197,teammate,7,Sinistcha,,,,,,,,,
-Orthworm,197,teammate,8,Sableye,,,,,,,,,
-Orthworm,197,teammate,9,Incineroar,,,,,,,,,
-Orthworm,197,teammate,10,Regidrago,,,,,,,,,
-Orthworm,197,stat_alignment,1,Impish,34.8%,Defense,Sp. Atk,,,,,,
-Orthworm,197,stat_alignment,2,Sassy,31.9%,Sp. Def,Speed,,,,,,
-Orthworm,197,stat_alignment,3,Relaxed,22.3%,Defense,Speed,,,,,,
-Orthworm,197,stat_alignment,4,Careful,6.9%,Sp. Def,Sp. Atk,,,,,,
-Orthworm,197,stat_alignment,5,Bold,1.6%,Defense,Attack,,,,,,
-Orthworm,197,stat_alignment,6,Jolly,1.3%,Speed,Sp. Atk,,,,,,
-Orthworm,197,stat_alignment,7,Brave,1.1%,Attack,Speed,,,,,,
-Orthworm,197,stat_points,1,,28.8%,,,32,0,2,0,32,0
-Orthworm,197,stat_points,2,,16.3%,,,32,0,32,0,2,0
-Orthworm,197,stat_points,3,,14.7%,,,31,0,3,0,32,0
-Orthworm,197,stat_points,4,,12.5%,,,32,0,5,0,29,0
-Orthworm,197,stat_points,5,,7.8%,,,32,0,25,0,9,0
-Orthworm,197,stat_points,6,,4.2%,,,31,0,32,0,3,0
-Orthworm,197,stat_points,7,,3.6%,,,32,0,7,0,27,0
-Orthworm,197,stat_points,8,,3.1%,,,2,0,32,0,32,0
-Orthworm,197,stat_points,9,,1.8%,,,25,0,9,0,32,0
-Orthworm,197,stat_points,10,,1.6%,,,32,0,15,0,19,0
-Orthworm,197,ability,1,Earth Eater,100.0%,,,,,,,,
+Orthworm,195,move,1,Body Press,97.5%,,,,,,,,
+Orthworm,195,move,2,Shed Tail,85.0%,,,,,,,,
+Orthworm,195,move,3,Protect,57.6%,,,,,,,,
+Orthworm,195,move,4,Heavy Slam,51.8%,,,,,,,,
+Orthworm,195,move,5,Iron Defense,43.9%,,,,,,,,
+Orthworm,195,move,6,Helping Hand,21.8%,,,,,,,,
+Orthworm,195,move,7,Iron Head,16.6%,,,,,,,,
+Orthworm,195,move,8,Rest,6.7%,,,,,,,,
+Orthworm,195,move,9,Stealth Rock,4.0%,,,,,,,,
+Orthworm,195,move,10,Metal Burst,3.5%,,,,,,,,
+Orthworm,195,held_item,1,Sitrus Berry,67.8%,,,,,,,,
+Orthworm,195,held_item,2,Leftovers,17.0%,,,,,,,,
+Orthworm,195,held_item,3,Rocky Helmet,4.4%,,,,,,,,
+Orthworm,195,held_item,4,Occa Berry,3.9%,,,,,,,,
+Orthworm,195,held_item,5,Grassy Seed,2.1%,,,,,,,,
+Orthworm,195,held_item,6,Focus Sash,1.0%,,,,,,,,
+Orthworm,195,held_item,7,Mirror Herb,0.4%,,,,,,,,
+Orthworm,195,held_item,8,Chople Berry,0.2%,,,,,,,,
+Orthworm,195,held_item,9,Assault Vest,0.2%,,,,,,,,
+Orthworm,195,teammate,1,Garchomp,,,,,,,,,
+Orthworm,195,teammate,2,Heatran,,,,,,,,,
+Orthworm,195,teammate,3,Regieleki,,,,,,,,,
+Orthworm,195,teammate,4,Flamigo,,,,,,,,,
+Orthworm,195,teammate,5,Whimsicott,,,,,,,,,
+Orthworm,195,teammate,6,Rillaboom,,,,,,,,,
+Orthworm,195,teammate,7,Sableye,,,,,,,,,
+Orthworm,195,teammate,8,Sinistcha,,,,,,,,,
+Orthworm,195,teammate,9,Incineroar,,,,,,,,,
+Orthworm,195,teammate,10,Clefable,,,,,,,,,
+Orthworm,195,stat_alignment,1,Impish,33.7%,Defense,Sp. Atk,,,,,,
+Orthworm,195,stat_alignment,2,Sassy,31.0%,Sp. Def,Speed,,,,,,
+Orthworm,195,stat_alignment,3,Relaxed,22.0%,Defense,Speed,,,,,,
+Orthworm,195,stat_alignment,4,Careful,6.6%,Sp. Def,Sp. Atk,,,,,,
+Orthworm,195,stat_alignment,5,Adamant,3.1%,Attack,Sp. Atk,,,,,,
+Orthworm,195,stat_alignment,6,Bold,1.3%,Defense,Attack,,,,,,
+Orthworm,195,stat_alignment,7,Jolly,1.2%,Speed,Sp. Atk,,,,,,
+Orthworm,195,stat_alignment,8,Brave,1.2%,Attack,Speed,,,,,,
+Orthworm,195,stat_points,1,,27.4%,,,32,0,2,0,32,0
+Orthworm,195,stat_points,2,,14.5%,,,31,0,3,0,32,0
+Orthworm,195,stat_points,3,,14.3%,,,32,0,32,0,2,0
+Orthworm,195,stat_points,4,,12.9%,,,32,0,5,0,29,0
+Orthworm,195,stat_points,5,,6.7%,,,32,0,25,0,9,0
+Orthworm,195,stat_points,6,,4.2%,,,2,0,32,0,32,0
+Orthworm,195,stat_points,7,,3.7%,,,31,0,32,0,3,0
+Orthworm,195,stat_points,8,,3.1%,,,2,32,32,0,0,0
+Orthworm,195,stat_points,9,,3.1%,,,32,0,7,0,27,0
+Orthworm,195,stat_points,10,,1.5%,,,25,0,9,0,32,0
+Orthworm,195,ability,1,Earth Eater,100.0%,,,,,,,,

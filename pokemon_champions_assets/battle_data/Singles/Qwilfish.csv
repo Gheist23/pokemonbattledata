@@ -1,53 +1,54 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Qwilfish,255,move,1,Destiny Bond,48.3%,,,,,,,,
-Qwilfish,255,move,2,Flip Turn,41.3%,,,,,,,,
-Qwilfish,255,move,3,Gunk Shot,38.8%,,,,,,,,
-Qwilfish,255,move,4,Fell Stinger,28.9%,,,,,,,,
-Qwilfish,255,move,5,Poison Jab,27.3%,,,,,,,,
-Qwilfish,255,move,6,Aqua Tail,22.7%,,,,,,,,
-Qwilfish,255,move,7,Taunt,21.5%,,,,,,,,
-Qwilfish,255,move,8,Barb Barrage,20.7%,,,,,,,,
-Qwilfish,255,move,9,Pain Split,19.8%,,,,,,,,
-Qwilfish,255,move,10,Toxic,16.9%,,,,,,,,
-Qwilfish,255,held_item,1,Mystic Water,26.0%,,,,,,,,
-Qwilfish,255,held_item,2,Rocky Helmet,25.6%,,,,,,,,
-Qwilfish,255,held_item,3,Leftovers,18.6%,,,,,,,,
-Qwilfish,255,held_item,4,Focus Sash,12.4%,,,,,,,,
-Qwilfish,255,held_item,5,Sitrus Berry,9.9%,,,,,,,,
-Qwilfish,255,held_item,6,Focus Band,2.1%,,,,,,,,
-Qwilfish,255,held_item,7,Assault Vest,1.7%,,,,,,,,
-Qwilfish,255,held_item,8,Grassy Seed,1.7%,,,,,,,,
-Qwilfish,255,held_item,9,Life Orb,0.8%,,,,,,,,
-Qwilfish,255,held_item,10,Choice Scarf,0.8%,,,,,,,,
-Qwilfish,255,teammate,1,Golisopod,,,,,,,,,
-Qwilfish,255,teammate,2,Pelipper,,,,,,,,,
-Qwilfish,255,teammate,3,Mawile,,,,,,,,,
-Qwilfish,255,teammate,4,Jolteon,,,,,,,,,
-Qwilfish,255,teammate,5,Reuniclus,,,,,,,,,
-Qwilfish,255,teammate,6,Latios,,,,,,,,,
-Qwilfish,255,teammate,7,Primarina,,,,,,,,,
-Qwilfish,255,teammate,8,Sharpedo,,,,,,,,,
-Qwilfish,255,teammate,9,Garchomp,,,,,,,,,
-Qwilfish,255,teammate,10,Heatran,,,,,,,,,
-Qwilfish,255,stat_alignment,1,Impish,32.2%,Defense,Sp. Atk,,,,,,
-Qwilfish,255,stat_alignment,2,Adamant,30.6%,Attack,Sp. Atk,,,,,,
-Qwilfish,255,stat_alignment,3,Careful,17.4%,Sp. Def,Sp. Atk,,,,,,
-Qwilfish,255,stat_alignment,4,Jolly,11.2%,Speed,Sp. Atk,,,,,,
-Qwilfish,255,stat_alignment,5,Relaxed,5.0%,Defense,Speed,,,,,,
-Qwilfish,255,stat_alignment,6,Calm,1.7%,Sp. Def,Attack,,,,,,
-Qwilfish,255,stat_alignment,7,Lonely,1.2%,Attack,Defense,,,,,,
-Qwilfish,255,stat_alignment,8,Timid,0.4%,Speed,Attack,,,,,,
-Qwilfish,255,stat_alignment,9,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Qwilfish,255,stat_points,1,,22.7%,,,32,27,0,0,0,7
-Qwilfish,255,stat_points,2,,9.1%,,,2,32,0,0,0,32
-Qwilfish,255,stat_points,3,,9.1%,,,32,0,32,0,2,0
-Qwilfish,255,stat_points,4,,8.3%,,,31,0,29,0,6,0
-Qwilfish,255,stat_points,5,,7.9%,,,5,2,27,0,32,0
-Qwilfish,255,stat_points,6,,6.6%,,,31,0,32,0,3,0
-Qwilfish,255,stat_points,7,,5.4%,,,32,0,0,0,32,0
-Qwilfish,255,stat_points,8,,3.3%,,,1,32,1,0,0,32
-Qwilfish,255,stat_points,9,,3.3%,,,17,32,0,0,1,16
-Qwilfish,255,stat_points,10,,3.3%,,,31,0,32,0,0,3
-Qwilfish,255,ability,1,Intimidate,56.6%,,,,,,,,
-Qwilfish,255,ability,2,Swift Swim,41.3%,,,,,,,,
-Qwilfish,255,ability,3,Poison Point,2.1%,,,,,,,,
+Qwilfish,256,move,1,Destiny Bond,48.5%,,,,,,,,
+Qwilfish,256,move,2,Flip Turn,43.8%,,,,,,,,
+Qwilfish,256,move,3,Gunk Shot,38.0%,,,,,,,,
+Qwilfish,256,move,4,Poison Jab,27.7%,,,,,,,,
+Qwilfish,256,move,5,Fell Stinger,26.6%,,,,,,,,
+Qwilfish,256,move,6,Barb Barrage,21.9%,,,,,,,,
+Qwilfish,256,move,7,Pain Split,20.8%,,,,,,,,
+Qwilfish,256,move,8,Aqua Tail,20.8%,,,,,,,,
+Qwilfish,256,move,9,Taunt,19.3%,,,,,,,,
+Qwilfish,256,move,10,Toxic Spikes,17.5%,,,,,,,,
+Qwilfish,256,held_item,1,Rocky Helmet,25.5%,,,,,,,,
+Qwilfish,256,held_item,2,Mystic Water,23.7%,,,,,,,,
+Qwilfish,256,held_item,3,Leftovers,18.2%,,,,,,,,
+Qwilfish,256,held_item,4,Focus Sash,11.3%,,,,,,,,
+Qwilfish,256,held_item,5,Sitrus Berry,10.6%,,,,,,,,
+Qwilfish,256,held_item,6,Focus Band,2.9%,,,,,,,,
+Qwilfish,256,held_item,7,Assault Vest,1.5%,,,,,,,,
+Qwilfish,256,held_item,8,Grassy Seed,1.5%,,,,,,,,
+Qwilfish,256,held_item,9,Life Orb,1.1%,,,,,,,,
+Qwilfish,256,held_item,10,Normal Gem,1.1%,,,,,,,,
+Qwilfish,256,teammate,1,Golisopod,,,,,,,,,
+Qwilfish,256,teammate,2,Pelipper,,,,,,,,,
+Qwilfish,256,teammate,3,Mawile,,,,,,,,,
+Qwilfish,256,teammate,4,Jolteon,,,,,,,,,
+Qwilfish,256,teammate,5,Reuniclus,,,,,,,,,
+Qwilfish,256,teammate,6,Primarina,,,,,,,,,
+Qwilfish,256,teammate,7,Latios,,,,,,,,,
+Qwilfish,256,teammate,8,Garchomp,,,,,,,,,
+Qwilfish,256,teammate,9,Heatran,,,,,,,,,
+Qwilfish,256,teammate,10,Sharpedo,,,,,,,,,
+Qwilfish,256,stat_alignment,1,Impish,32.8%,Defense,Sp. Atk,,,,,,
+Qwilfish,256,stat_alignment,2,Adamant,28.8%,Attack,Sp. Atk,,,,,,
+Qwilfish,256,stat_alignment,3,Careful,17.2%,Sp. Def,Sp. Atk,,,,,,
+Qwilfish,256,stat_alignment,4,Jolly,11.3%,Speed,Sp. Atk,,,,,,
+Qwilfish,256,stat_alignment,5,Relaxed,4.7%,Defense,Speed,,,,,,
+Qwilfish,256,stat_alignment,6,Brave,1.5%,Attack,Speed,,,,,,
+Qwilfish,256,stat_alignment,7,Calm,1.5%,Sp. Def,Attack,,,,,,
+Qwilfish,256,stat_alignment,8,Lonely,1.1%,Attack,Defense,,,,,,
+Qwilfish,256,stat_alignment,9,Timid,0.4%,Speed,Attack,,,,,,
+Qwilfish,256,stat_alignment,10,Naive,0.4%,Speed,Sp. Def,,,,,,
+Qwilfish,256,stat_points,1,,20.8%,,,32,27,0,0,0,7
+Qwilfish,256,stat_points,2,,9.5%,,,2,32,0,0,0,32
+Qwilfish,256,stat_points,3,,8.4%,,,31,0,32,0,3,0
+Qwilfish,256,stat_points,4,,8.4%,,,32,0,32,0,2,0
+Qwilfish,256,stat_points,5,,7.3%,,,31,0,29,0,6,0
+Qwilfish,256,stat_points,6,,6.9%,,,5,2,27,0,32,0
+Qwilfish,256,stat_points,7,,4.7%,,,32,0,0,0,32,0
+Qwilfish,256,stat_points,8,,4.0%,,,32,0,2,0,32,0
+Qwilfish,256,stat_points,9,,3.3%,,,32,0,25,0,9,0
+Qwilfish,256,stat_points,10,,2.9%,,,0,32,0,0,2,32
+Qwilfish,256,ability,1,Intimidate,56.6%,,,,,,,,
+Qwilfish,256,ability,2,Swift Swim,39.1%,,,,,,,,
+Qwilfish,256,ability,3,Poison Point,4.4%,,,,,,,,

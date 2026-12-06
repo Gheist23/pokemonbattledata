@@ -1,49 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Skarmory,137,move,1,Iron Head,88.5%,,,,,,,,
-Skarmory,137,move,2,Protect,70.8%,,,,,,,,
-Skarmory,137,move,3,Brave Bird,66.2%,,,,,,,,
-Skarmory,137,move,4,Drill Run,44.8%,,,,,,,,
-Skarmory,137,move,5,Tailwind,39.9%,,,,,,,,
-Skarmory,137,move,6,Rock Slide,13.8%,,,,,,,,
-Skarmory,137,move,7,Dual Wingbeat,13.5%,,,,,,,,
-Skarmory,137,move,8,Roost,12.4%,,,,,,,,
-Skarmory,137,move,9,Swords Dance,11.1%,,,,,,,,
-Skarmory,137,move,10,Drill Peck,10.9%,,,,,,,,
-Skarmory,137,held_item,1,Skarmorite,90.9%,,,,,,,,
-Skarmory,137,held_item,2,Sitrus Berry,5.1%,,,,,,,,
-Skarmory,137,held_item,3,Sharp Beak,1.1%,,,,,,,,
-Skarmory,137,held_item,4,Leftovers,0.8%,,,,,,,,
-Skarmory,137,held_item,5,Focus Sash,0.6%,,,,,,,,
-Skarmory,137,held_item,6,Expert Belt,0.4%,,,,,,,,
-Skarmory,137,held_item,7,Rocky Helmet,0.4%,,,,,,,,
-Skarmory,137,held_item,8,Red Card,0.4%,,,,,,,,
-Skarmory,137,held_item,9,Shell Bell,0.1%,,,,,,,,
-Skarmory,137,held_item,10,Muscle Band,0.1%,,,,,,,,
-Skarmory,137,teammate,1,Regidrago,,,,,,,,,
-Skarmory,137,teammate,2,Rillaboom,,,,,,,,,
-Skarmory,137,teammate,3,Regieleki,,,,,,,,,
-Skarmory,137,teammate,4,Sneasler,,,,,,,,,
-Skarmory,137,teammate,5,Whimsicott,,,,,,,,,
-Skarmory,137,teammate,6,Raichu,,,,,,,,,
-Skarmory,137,teammate,7,Garchomp,,,,,,,,,
-Skarmory,137,teammate,8,Indeedee-F,,,,,,,,,
-Skarmory,137,teammate,9,Heatran,,,,,,,,,
-Skarmory,137,teammate,10,Primarina,,,,,,,,,
-Skarmory,137,stat_alignment,1,Jolly,52.1%,Speed,Sp. Atk,,,,,,
-Skarmory,137,stat_alignment,2,Adamant,42.5%,Attack,Sp. Atk,,,,,,
-Skarmory,137,stat_alignment,3,Careful,3.7%,Sp. Def,Sp. Atk,,,,,,
-Skarmory,137,stat_alignment,4,Brave,1.0%,Attack,Speed,,,,,,
-Skarmory,137,stat_alignment,5,Impish,0.6%,Defense,Sp. Atk,,,,,,
-Skarmory,137,stat_points,1,,32.1%,,,2,32,0,0,0,32
-Skarmory,137,stat_points,2,,9.7%,,,0,32,0,0,2,32
-Skarmory,137,stat_points,3,,5.5%,,,0,32,2,0,32,0
-Skarmory,137,stat_points,4,,5.5%,,,1,32,1,0,0,32
-Skarmory,137,stat_points,5,,4.0%,,,1,32,0,0,1,32
-Skarmory,137,stat_points,6,,2.5%,,,32,32,0,0,0,2
-Skarmory,137,stat_points,7,,2.4%,,,9,32,0,0,0,25
-Skarmory,137,stat_points,8,,2.1%,,,0,32,2,0,0,32
-Skarmory,137,stat_points,9,,2.0%,,,7,30,0,0,0,29
-Skarmory,137,stat_points,10,,2.0%,,,32,32,0,0,2,0
-Skarmory,137,ability,1,Sturdy,73.5%,,,,,,,,
-Skarmory,137,ability,2,Weak Armor,18.4%,,,,,,,,
-Skarmory,137,ability,3,Keen Eye,8.0%,,,,,,,,
+Skarmory,140,move,1,Iron Head,88.0%,,,,,,,,
+Skarmory,140,move,2,Protect,71.7%,,,,,,,,
+Skarmory,140,move,3,Brave Bird,66.8%,,,,,,,,
+Skarmory,140,move,4,Drill Run,45.0%,,,,,,,,
+Skarmory,140,move,5,Tailwind,39.8%,,,,,,,,
+Skarmory,140,move,6,Rock Slide,13.4%,,,,,,,,
+Skarmory,140,move,7,Dual Wingbeat,12.6%,,,,,,,,
+Skarmory,140,move,8,Roost,12.1%,,,,,,,,
+Skarmory,140,move,9,Drill Peck,11.1%,,,,,,,,
+Skarmory,140,move,10,Swords Dance,10.5%,,,,,,,,
+Skarmory,140,held_item,1,Skarmorite,90.2%,,,,,,,,
+Skarmory,140,held_item,2,Sitrus Berry,4.7%,,,,,,,,
+Skarmory,140,held_item,3,Sharp Beak,1.6%,,,,,,,,
+Skarmory,140,held_item,4,Leftovers,1.1%,,,,,,,,
+Skarmory,140,held_item,5,Focus Sash,0.9%,,,,,,,,
+Skarmory,140,held_item,6,Expert Belt,0.4%,,,,,,,,
+Skarmory,140,held_item,7,Rocky Helmet,0.4%,,,,,,,,
+Skarmory,140,held_item,8,Red Card,0.4%,,,,,,,,
+Skarmory,140,held_item,9,Muscle Band,0.2%,,,,,,,,
+Skarmory,140,held_item,10,Shell Bell,0.1%,,,,,,,,
+Skarmory,140,teammate,1,Regidrago,,,,,,,,,
+Skarmory,140,teammate,2,Rillaboom,,,,,,,,,
+Skarmory,140,teammate,3,Regieleki,,,,,,,,,
+Skarmory,140,teammate,4,Sneasler,,,,,,,,,
+Skarmory,140,teammate,5,Whimsicott,,,,,,,,,
+Skarmory,140,teammate,6,Garchomp,,,,,,,,,
+Skarmory,140,teammate,7,Raichu,,,,,,,,,
+Skarmory,140,teammate,8,Indeedee-F,,,,,,,,,
+Skarmory,140,teammate,9,Primarina,,,,,,,,,
+Skarmory,140,teammate,10,Heatran,,,,,,,,,
+Skarmory,140,stat_alignment,1,Jolly,53.9%,Speed,Sp. Atk,,,,,,
+Skarmory,140,stat_alignment,2,Adamant,40.4%,Attack,Sp. Atk,,,,,,
+Skarmory,140,stat_alignment,3,Careful,3.6%,Sp. Def,Sp. Atk,,,,,,
+Skarmory,140,stat_alignment,4,Brave,0.9%,Attack,Speed,,,,,,
+Skarmory,140,stat_alignment,5,Impish,0.6%,Defense,Sp. Atk,,,,,,
+Skarmory,140,stat_alignment,6,Naive,0.5%,Speed,Sp. Def,,,,,,
+Skarmory,140,stat_alignment,7,Naughty,0.1%,Attack,Sp. Def,,,,,,
+Skarmory,140,stat_points,1,,34.2%,,,2,32,0,0,0,32
+Skarmory,140,stat_points,2,,9.5%,,,0,32,0,0,2,32
+Skarmory,140,stat_points,3,,5.3%,,,1,32,1,0,0,32
+Skarmory,140,stat_points,4,,5.1%,,,0,32,2,0,32,0
+Skarmory,140,stat_points,5,,3.7%,,,1,32,0,0,1,32
+Skarmory,140,stat_points,6,,2.5%,,,9,32,0,0,0,25
+Skarmory,140,stat_points,7,,2.3%,,,0,32,2,0,0,32
+Skarmory,140,stat_points,8,,2.3%,,,32,32,0,0,0,2
+Skarmory,140,stat_points,9,,2.0%,,,32,32,0,0,2,0
+Skarmory,140,stat_points,10,,1.9%,,,7,30,0,0,0,29
+Skarmory,140,ability,1,Sturdy,73.4%,,,,,,,,
+Skarmory,140,ability,2,Weak Armor,18.2%,,,,,,,,
+Skarmory,140,ability,3,Keen Eye,8.4%,,,,,,,,

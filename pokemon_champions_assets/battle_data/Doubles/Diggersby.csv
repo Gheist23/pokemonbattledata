@@ -1,43 +1,44 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Diggersby,260,move,1,Rock Slide,75.9%,,,,,,,,
-Diggersby,260,move,2,Earthquake,72.2%,,,,,,,,
-Diggersby,260,move,3,Ice Punch,46.8%,,,,,,,,
-Diggersby,260,move,4,High Horsepower,39.2%,,,,,,,,
-Diggersby,260,move,5,U-turn,30.4%,,,,,,,,
-Diggersby,260,move,6,Protect,26.6%,,,,,,,,
-Diggersby,260,move,7,Giga Impact,17.7%,,,,,,,,
-Diggersby,260,move,8,Thunder Punch,16.5%,,,,,,,,
-Diggersby,260,move,9,Fire Punch,15.2%,,,,,,,,
-Diggersby,260,move,10,Low Kick,10.1%,,,,,,,,
-Diggersby,260,held_item,1,Choice Scarf,36.7%,,,,,,,,
-Diggersby,260,held_item,2,Choice Band,22.8%,,,,,,,,
-Diggersby,260,held_item,3,Life Orb,15.2%,,,,,,,,
-Diggersby,260,held_item,4,Focus Sash,11.4%,,,,,,,,
-Diggersby,260,held_item,5,Assault Vest,7.6%,,,,,,,,
-Diggersby,260,held_item,6,White Herb,6.3%,,,,,,,,
-Diggersby,260,teammate,1,Regieleki,,,,,,,,,
-Diggersby,260,teammate,2,Whimsicott,,,,,,,,,
-Diggersby,260,teammate,3,Heatran,,,,,,,,,
-Diggersby,260,teammate,4,Rillaboom,,,,,,,,,
-Diggersby,260,teammate,5,Raichu,,,,,,,,,
-Diggersby,260,teammate,6,Blaziken,,,,,,,,,
-Diggersby,260,teammate,7,Sylveon,,,,,,,,,
-Diggersby,260,teammate,8,Primarina,,,,,,,,,
-Diggersby,260,teammate,9,Tatsugiri,,,,,,,,,
-Diggersby,260,teammate,10,Froslass,,,,,,,,,
-Diggersby,260,stat_alignment,1,Adamant,43.0%,Attack,Sp. Atk,,,,,,
-Diggersby,260,stat_alignment,2,Jolly,41.8%,Speed,Sp. Atk,,,,,,
-Diggersby,260,stat_alignment,3,Brave,11.4%,Attack,Speed,,,,,,
-Diggersby,260,stat_alignment,4,Careful,2.5%,Sp. Def,Sp. Atk,,,,,,
-Diggersby,260,stat_alignment,5,Lonely,1.3%,Attack,Defense,,,,,,
-Diggersby,260,stat_points,1,,39.2%,,,2,32,0,0,0,32
-Diggersby,260,stat_points,2,,15.2%,,,0,32,0,0,0,32
-Diggersby,260,stat_points,3,,15.2%,,,2,32,32,0,0,0
-Diggersby,260,stat_points,4,,10.1%,,,0,32,1,0,1,32
-Diggersby,260,stat_points,5,,7.6%,,,1,32,1,0,0,32
-Diggersby,260,stat_points,6,,5.1%,,,24,30,0,0,0,12
-Diggersby,260,stat_points,7,,2.5%,,,2,32,0,0,32,0
-Diggersby,260,stat_points,8,,1.3%,,,0,32,8,0,6,20
-Diggersby,260,stat_points,9,,1.3%,,,7,31,0,0,0,28
-Diggersby,260,stat_points,10,,1.3%,,,9,24,0,0,1,32
-Diggersby,260,ability,1,Huge Power,100.0%,,,,,,,,
+Diggersby,252,move,1,Earthquake,69.7%,,,,,,,,
+Diggersby,252,move,2,Rock Slide,49.2%,,,,,,,,
+Diggersby,252,move,3,Ice Punch,39.4%,,,,,,,,
+Diggersby,252,move,4,U-turn,37.9%,,,,,,,,
+Diggersby,252,move,5,High Horsepower,37.1%,,,,,,,,
+Diggersby,252,move,6,Protect,28.0%,,,,,,,,
+Diggersby,252,move,7,Iron Head,28.0%,,,,,,,,
+Diggersby,252,move,8,Thunder Punch,26.5%,,,,,,,,
+Diggersby,252,move,9,Giga Impact,14.4%,,,,,,,,
+Diggersby,252,move,10,Body Slam,13.6%,,,,,,,,
+Diggersby,252,held_item,1,Choice Scarf,41.7%,,,,,,,,
+Diggersby,252,held_item,2,Life Orb,19.7%,,,,,,,,
+Diggersby,252,held_item,3,Choice Band,15.9%,,,,,,,,
+Diggersby,252,held_item,4,Focus Sash,13.6%,,,,,,,,
+Diggersby,252,held_item,5,White Herb,4.5%,,,,,,,,
+Diggersby,252,held_item,6,Assault Vest,4.5%,,,,,,,,
+Diggersby,252,teammate,1,Heatran,,,,,,,,,
+Diggersby,252,teammate,2,Regieleki,,,,,,,,,
+Diggersby,252,teammate,3,Tatsugiri,,,,,,,,,
+Diggersby,252,teammate,4,Rillaboom,,,,,,,,,
+Diggersby,252,teammate,5,Dondozo,,,,,,,,,
+Diggersby,252,teammate,6,Pelipper,,,,,,,,,
+Diggersby,252,teammate,7,Kecleon,,,,,,,,,
+Diggersby,252,teammate,8,Archaludon,,,,,,,,,
+Diggersby,252,teammate,9,Whimsicott,,,,,,,,,
+Diggersby,252,teammate,10,Primarina,,,,,,,,,
+Diggersby,252,stat_alignment,1,Jolly,55.3%,Speed,Sp. Atk,,,,,,
+Diggersby,252,stat_alignment,2,Adamant,28.8%,Attack,Sp. Atk,,,,,,
+Diggersby,252,stat_alignment,3,Brave,7.6%,Attack,Speed,,,,,,
+Diggersby,252,stat_alignment,4,Naughty,6.1%,Attack,Sp. Def,,,,,,
+Diggersby,252,stat_alignment,5,Careful,1.5%,Sp. Def,Sp. Atk,,,,,,
+Diggersby,252,stat_alignment,6,Lonely,0.8%,Attack,Defense,,,,,,
+Diggersby,252,stat_points,1,,37.1%,,,2,32,0,0,0,32
+Diggersby,252,stat_points,2,,28.8%,,,0,32,0,0,0,32
+Diggersby,252,stat_points,3,,9.8%,,,2,32,32,0,0,0
+Diggersby,252,stat_points,4,,6.1%,,,0,32,1,0,1,32
+Diggersby,252,stat_points,5,,6.1%,,,0,32,2,0,0,32
+Diggersby,252,stat_points,6,,4.5%,,,1,32,1,0,0,32
+Diggersby,252,stat_points,7,,3.0%,,,24,30,0,0,0,12
+Diggersby,252,stat_points,8,,1.5%,,,2,32,0,0,32,0
+Diggersby,252,stat_points,9,,0.8%,,,0,32,8,0,6,20
+Diggersby,252,stat_points,10,,0.8%,,,7,31,0,0,0,28
+Diggersby,252,ability,1,Huge Power,100.0%,,,,,,,,

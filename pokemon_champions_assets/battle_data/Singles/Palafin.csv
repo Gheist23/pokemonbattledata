@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Palafin,128,move,1,Jet Punch,94.3%,,,,,,,,
-Palafin,128,move,2,Flip Turn,81.5%,,,,,,,,
-Palafin,128,move,3,Wave Crash,79.0%,,,,,,,,
-Palafin,128,move,4,Ice Punch,69.5%,,,,,,,,
-Palafin,128,move,5,Close Combat,38.1%,,,,,,,,
-Palafin,128,move,6,Drain Punch,16.1%,,,,,,,,
-Palafin,128,move,7,Bulk Up,6.8%,,,,,,,,
-Palafin,128,move,8,Encore,3.1%,,,,,,,,
-Palafin,128,move,9,Taunt,2.2%,,,,,,,,
-Palafin,128,move,10,Liquidation,1.9%,,,,,,,,
-Palafin,128,held_item,1,Choice Band,69.6%,,,,,,,,
-Palafin,128,held_item,2,Mystic Water,8.8%,,,,,,,,
-Palafin,128,held_item,3,Assault Vest,6.6%,,,,,,,,
-Palafin,128,held_item,4,Choice Scarf,5.9%,,,,,,,,
+Palafin,128,move,1,Jet Punch,94.2%,,,,,,,,
+Palafin,128,move,2,Flip Turn,80.7%,,,,,,,,
+Palafin,128,move,3,Wave Crash,78.2%,,,,,,,,
+Palafin,128,move,4,Ice Punch,68.8%,,,,,,,,
+Palafin,128,move,5,Close Combat,38.5%,,,,,,,,
+Palafin,128,move,6,Drain Punch,16.9%,,,,,,,,
+Palafin,128,move,7,Bulk Up,6.7%,,,,,,,,
+Palafin,128,move,8,Encore,3.0%,,,,,,,,
+Palafin,128,move,9,Liquidation,2.0%,,,,,,,,
+Palafin,128,move,10,Taunt,2.0%,,,,,,,,
+Palafin,128,held_item,1,Choice Band,68.7%,,,,,,,,
+Palafin,128,held_item,2,Mystic Water,8.5%,,,,,,,,
+Palafin,128,held_item,3,Assault Vest,6.5%,,,,,,,,
+Palafin,128,held_item,4,Choice Scarf,6.3%,,,,,,,,
 Palafin,128,held_item,5,Leftovers,2.8%,,,,,,,,
-Palafin,128,held_item,6,Sitrus Berry,2.5%,,,,,,,,
-Palafin,128,held_item,7,Life Orb,1.2%,,,,,,,,
+Palafin,128,held_item,6,Sitrus Berry,2.6%,,,,,,,,
+Palafin,128,held_item,7,Life Orb,1.3%,,,,,,,,
 Palafin,128,held_item,8,Light Ball,1.1%,,,,,,,,
-Palafin,128,held_item,9,Eject Button,0.7%,,,,,,,,
-Palafin,128,held_item,10,Weakness Policy,0.2%,,,,,,,,
+Palafin,128,held_item,9,Eject Button,0.9%,,,,,,,,
+Palafin,128,held_item,10,Toxic Orb,0.4%,,,,,,,,
 Palafin,128,teammate,1,Golisopod,,,,,,,,,
 Palafin,128,teammate,2,Garchomp,,,,,,,,,
 Palafin,128,teammate,3,Archaludon,,,,,,,,,
@@ -26,26 +26,27 @@ Palafin,128,teammate,4,Pelipper,,,,,,,,,
 Palafin,128,teammate,5,Heatran,,,,,,,,,
 Palafin,128,teammate,6,Latios,,,,,,,,,
 Palafin,128,teammate,7,Corviknight,,,,,,,,,
-Palafin,128,teammate,8,Primarina,,,,,,,,,
-Palafin,128,teammate,9,Regieleki,,,,,,,,,
+Palafin,128,teammate,8,Regieleki,,,,,,,,,
+Palafin,128,teammate,9,Primarina,,,,,,,,,
 Palafin,128,teammate,10,Dragonite,,,,,,,,,
 Palafin,128,stat_alignment,1,Adamant,86.3%,Attack,Sp. Atk,,,,,,
-Palafin,128,stat_alignment,2,Jolly,11.9%,Speed,Sp. Atk,,,,,,
+Palafin,128,stat_alignment,2,Jolly,11.8%,Speed,Sp. Atk,,,,,,
 Palafin,128,stat_alignment,3,Quiet,0.5%,Sp. Atk,Speed,,,,,,
 Palafin,128,stat_alignment,4,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
 Palafin,128,stat_alignment,5,Hasty,0.3%,Speed,Defense,,,,,,
 Palafin,128,stat_alignment,6,Naughty,0.3%,Attack,Sp. Def,,,,,,
-Palafin,128,stat_alignment,7,Brave,0.2%,Attack,Speed,,,,,,
-Palafin,128,stat_alignment,8,Lonely,0.1%,Attack,Defense,,,,,,
-Palafin,128,stat_alignment,9,Timid,0.0%,Speed,Attack,,,,,,
-Palafin,128,stat_points,1,,44.9%,,,2,32,0,0,0,32
-Palafin,128,stat_points,2,,11.4%,,,32,32,0,0,0,2
-Palafin,128,stat_points,3,,5.5%,,,0,32,2,0,0,32
-Palafin,128,stat_points,4,,3.3%,,,32,32,0,0,2,0
-Palafin,128,stat_points,5,,2.5%,,,0,32,0,0,0,32
-Palafin,128,stat_points,6,,2.2%,,,0,32,0,0,2,32
-Palafin,128,stat_points,7,,2.2%,,,0,32,1,0,1,32
-Palafin,128,stat_points,8,,2.1%,,,32,32,1,0,1,0
-Palafin,128,stat_points,9,,2.1%,,,4,30,0,0,0,32
-Palafin,128,stat_points,10,,1.9%,,,32,32,2,0,0,0
+Palafin,128,stat_alignment,7,Brave,0.1%,Attack,Speed,,,,,,
+Palafin,128,stat_alignment,8,Impish,0.1%,Defense,Sp. Atk,,,,,,
+Palafin,128,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
+Palafin,128,stat_alignment,10,Timid,0.0%,Speed,Attack,,,,,,
+Palafin,128,stat_points,1,,43.7%,,,2,32,0,0,0,32
+Palafin,128,stat_points,2,,11.5%,,,32,32,0,0,0,2
+Palafin,128,stat_points,3,,5.6%,,,0,32,2,0,0,32
+Palafin,128,stat_points,4,,3.1%,,,32,32,0,0,2,0
+Palafin,128,stat_points,5,,2.4%,,,0,32,0,0,0,32
+Palafin,128,stat_points,6,,2.3%,,,32,32,2,0,0,0
+Palafin,128,stat_points,7,,2.2%,,,0,32,0,0,2,32
+Palafin,128,stat_points,8,,2.2%,,,4,30,0,0,0,32
+Palafin,128,stat_points,9,,2.0%,,,32,32,1,0,1,0
+Palafin,128,stat_points,10,,2.0%,,,0,32,1,0,1,32
 Palafin,128,ability,1,Zero to Hero,100.0%,,,,,,,,

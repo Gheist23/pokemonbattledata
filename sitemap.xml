@@ -2713,13 +2713,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/stone-edge/</loc>
+    <loc>https://championsbattledata.com/moves/stealth-rock/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/stealth-rock/</loc>
+    <loc>https://championsbattledata.com/moves/stone-edge/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -2761,7 +2761,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/brutal-swing/</loc>
+    <loc>https://championsbattledata.com/moves/high-horsepower/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -2780,6 +2780,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/rest/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/ice-punch/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -2881,7 +2887,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/tri-attack/</loc>
+    <loc>https://championsbattledata.com/moves/stored-power/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -2905,13 +2911,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/draco-meteor/</loc>
+    <loc>https://championsbattledata.com/moves/dragon-pulse/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/dragon-pulse/</loc>
+    <loc>https://championsbattledata.com/moves/draco-meteor/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3019,12 +3025,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/ice-punch/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/phantom-force/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -3055,19 +3055,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/dragon-tail/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/pounce/</loc>
+    <loc>https://championsbattledata.com/moves/curse/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/gyro-ball/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/dragon-tail/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3109,19 +3109,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/lunge/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/hydro-pump/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/sticky-web/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3133,7 +3121,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/sticky-web/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/endeavor/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/lunge/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3367,13 +3367,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/night-shade/</loc>
+    <loc>https://championsbattledata.com/moves/megahorn/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/disable/</loc>
+    <loc>https://championsbattledata.com/moves/night-shade/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3397,12 +3397,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/stored-power/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/trick-room/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -3421,6 +3415,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/psyshock/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/moonblast/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -3428,6 +3428,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/heal-pulse/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/disable/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3446,6 +3452,18 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/misty-explosion/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/sweet-kiss/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/attract/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3487,6 +3505,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/wish/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/freeze-dry/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -3500,6 +3524,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/round/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/icicle-crash/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3523,12 +3553,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/icicle-crash/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/rapid-spin/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -3536,18 +3560,6 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/mountain-gale/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/high-horsepower/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/curse/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3595,19 +3607,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/screech/</loc>
+    <loc>https://championsbattledata.com/moves/shell-smash/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/cross-chop/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/shell-smash/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3698,12 +3704,6 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/scale-shot/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/reversal/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3931,13 +3931,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/sludge-bomb/</loc>
+    <loc>https://championsbattledata.com/moves/sludge-wave/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/sludge-wave/</loc>
+    <loc>https://championsbattledata.com/moves/sludge-bomb/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4003,6 +4003,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/reflect/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/frost-breath/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -4057,7 +4063,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/electroweb/</loc>
+    <loc>https://championsbattledata.com/moves/discharge/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4082,18 +4088,6 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/magnet-rise/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/tearful-look/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/psyshock/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4135,25 +4129,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/discharge/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/supercell-slam/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/hammer-arm/</loc>
+    <loc>https://championsbattledata.com/moves/heat-crash/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/heat-crash/</loc>
+    <loc>https://championsbattledata.com/moves/electroweb/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4189,19 +4177,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/reflect/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/light-screen/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/megahorn/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4243,13 +4219,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/imprison/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/twin-beam/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/imprison/</loc>
+    <loc>https://championsbattledata.com/moves/waterfall/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4309,12 +4291,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/wish/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/explosion/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -4322,12 +4298,6 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/pain-split/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/spikes/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4411,6 +4381,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/spikes/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/horn-leech/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -4459,12 +4435,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/moves/attract/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/moves/trick-or-treat/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -4496,6 +4466,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/topsy-turvy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/brutal-swing/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4538,12 +4514,6 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/future-sight/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/moves/waterfall/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4621,6 +4591,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/hammer-arm/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/kowtow-cleave/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -4675,6 +4651,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/moves/screech/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/moves/copycat/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -4718,6 +4700,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/jaw-lock/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/reversal/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -4862,6 +4850,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/moves/whirlpool/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/moves/tri-attack/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5161,6 +5155,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/items/life-orb/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/items/assault-vest/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -5173,13 +5173,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/wide-lens/</loc>
+    <loc>https://championsbattledata.com/items/focus-sash/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/focus-sash/</loc>
+    <loc>https://championsbattledata.com/items/wide-lens/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5191,7 +5191,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/life-orb/</loc>
+    <loc>https://championsbattledata.com/items/light-clay/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5209,12 +5209,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/light-clay/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/items/occa-berry/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -5227,13 +5221,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/never-melt-ice/</loc>
+    <loc>https://championsbattledata.com/items/expert-belt/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/expert-belt/</loc>
+    <loc>https://championsbattledata.com/items/never-melt-ice/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5252,6 +5246,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/items/scope-lens/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/items/lucarionite-z/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5281,7 +5281,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/kasib-berry/</loc>
+    <loc>https://championsbattledata.com/items/white-herb/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5329,6 +5329,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/items/eject-button/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/items/rocky-helmet/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/items/metronome/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/items/aggronite/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -5359,6 +5377,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/items/kasib-berry/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/items/light-ball/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -5371,19 +5395,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/rocky-helmet/</loc>
+    <loc>https://championsbattledata.com/items/adrenaline-orb/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://championsbattledata.com/items/kebia-berry/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/items/adrenaline-orb/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5461,19 +5479,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/eject-button/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/items/wacan-berry/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/items/white-herb/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5515,12 +5521,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/metronome/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/items/silver-powder/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -5533,13 +5533,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/wise-glasses/</loc>
+    <loc>https://championsbattledata.com/items/charcoal/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/charcoal/</loc>
+    <loc>https://championsbattledata.com/items/wise-glasses/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5659,6 +5659,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/items/charti-berry/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/items/sharp-beak/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -5755,19 +5761,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/tanga-berry/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/items/emboarite/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/items/charti-berry/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5953,13 +5947,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/lucarionite-z/</loc>
+    <loc>https://championsbattledata.com/items/lucarionite/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/lucarionite/</loc>
+    <loc>https://championsbattledata.com/items/tanga-berry/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -6103,12 +6097,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/items/binding-band/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/items/sharpedonite/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -6122,6 +6110,12 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/items/slowbronite/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/items/binding-band/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -6553,13 +6547,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/abilities/ripen/</loc>
+    <loc>https://championsbattledata.com/abilities/thick-fat/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/abilities/thick-fat/</loc>
+    <loc>https://championsbattledata.com/abilities/ripen/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7345,13 +7339,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/abilities/stakeout/</loc>
+    <loc>https://championsbattledata.com/abilities/guard-dog/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/abilities/guard-dog/</loc>
+    <loc>https://championsbattledata.com/abilities/stakeout/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -12961,13 +12955,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-rillaboom/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-rillaboom/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-rillaboom/</loc>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-rillaboom/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -12985,13 +12979,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-rillaboom/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-rillaboom/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-rillaboom/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-rillaboom/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13045,13 +13039,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-rillaboom/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-rillaboom/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-rillaboom/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-rillaboom/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13129,13 +13123,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/heatran-vs-incineroar/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-heatran/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-heatran/</loc>
+    <loc>https://championsbattledata.com/pokemon/heatran-vs-incineroar/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13153,13 +13147,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-heatran/</loc>
+    <loc>https://championsbattledata.com/pokemon/heatran-vs-indeedee-f/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/heatran-vs-indeedee-f/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-heatran/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13213,13 +13207,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/heatran-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/heatran-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/heatran-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/heatran-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13291,13 +13285,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-sneasler/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-sneasler/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-sneasler/</loc>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-sneasler/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13315,13 +13309,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-sneasler/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-sneasler/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-sneasler/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-sneasler/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13375,13 +13369,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-sneasler/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-sneasler/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-sneasler/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-sneasler/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13447,13 +13441,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-whimsicott/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-whimsicott/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-whimsicott/</loc>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-whimsicott/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13471,13 +13465,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-whimsicott/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-whimsicott/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-whimsicott/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-whimsicott/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13531,13 +13525,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-whimsicott/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-whimsicott/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-whimsicott/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-whimsicott/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13597,13 +13591,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-regidrago/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-regidrago/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-regidrago/</loc>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-regidrago/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13621,13 +13615,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-regidrago/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-regidrago/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-regidrago/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-regidrago/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13681,13 +13675,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-regidrago/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-regidrago/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-regidrago/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-regidrago/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13741,13 +13735,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-regieleki/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-regieleki/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-regieleki/</loc>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-regieleki/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13765,13 +13759,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-regieleki/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-regieleki/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-regieleki/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-regieleki/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13825,13 +13819,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-regieleki/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-regieleki/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-regieleki/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-regieleki/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13879,13 +13873,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-primarina/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-primarina/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-primarina/</loc>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-primarina/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13903,13 +13897,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-primarina/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-primarina/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-primarina/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-primarina/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -13963,13 +13957,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-primarina/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-primarina/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-primarina/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-primarina/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14011,13 +14005,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/garchomp-vs-incineroar/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-garchomp/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-garchomp/</loc>
+    <loc>https://championsbattledata.com/pokemon/garchomp-vs-incineroar/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14035,13 +14029,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/garchomp-vs-gholdengo/</loc>
+    <loc>https://championsbattledata.com/pokemon/garchomp-vs-indeedee-f/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/garchomp-vs-indeedee-f/</loc>
+    <loc>https://championsbattledata.com/pokemon/garchomp-vs-gholdengo/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14095,13 +14089,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/garchomp-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/garchomp-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/garchomp-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/garchomp-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14137,13 +14131,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/froslass-vs-incineroar/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-froslass/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-froslass/</loc>
+    <loc>https://championsbattledata.com/pokemon/froslass-vs-incineroar/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14161,13 +14155,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/froslass-vs-gholdengo/</loc>
+    <loc>https://championsbattledata.com/pokemon/froslass-vs-indeedee-f/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/froslass-vs-indeedee-f/</loc>
+    <loc>https://championsbattledata.com/pokemon/froslass-vs-gholdengo/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14221,13 +14215,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/froslass-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/froslass-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/froslass-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/froslass-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14257,13 +14251,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-raichu/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-raichu/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-raichu/</loc>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-raichu/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14281,13 +14275,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-raichu/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-raichu/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-raichu/</loc>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-raichu/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14341,13 +14335,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-raichu/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-raichu/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-raichu/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-raichu/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14383,114 +14377,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/basculegion-vs-incineroar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-incineroar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-incineroar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-indeedee-f/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-kingambit/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-salamence/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/dondozo-vs-incineroar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-staraptor/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-incineroar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-tatsugiri/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-sylveon/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-latias/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-latios/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-ninetales-alola/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/archaludon-vs-incineroar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-pelipper/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/incineroar-vs-tyranitar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/golisopod-vs-incineroar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/pokemon/basculegion-vs-charizard/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -14503,13 +14389,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-gholdengo/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-indeedee-f/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-indeedee-f/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-gholdengo/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14563,13 +14449,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/charizard-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/charizard-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14599,19 +14485,127 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://championsbattledata.com/pokemon/basculegion-vs-incineroar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-incineroar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-indeedee-f/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-incineroar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-kingambit/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-salamence/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/dondozo-vs-incineroar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-staraptor/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-incineroar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-tatsugiri/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-sylveon/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-latias/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-ninetales-alola/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-latios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/archaludon-vs-incineroar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-pelipper/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/incineroar-vs-tyranitar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/golisopod-vs-incineroar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://championsbattledata.com/pokemon/basculegion-vs-farigiraf/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/basculegion-vs-gholdengo/</loc>
+    <loc>https://championsbattledata.com/pokemon/basculegion-vs-indeedee-f/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/basculegion-vs-indeedee-f/</loc>
+    <loc>https://championsbattledata.com/pokemon/basculegion-vs-gholdengo/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14665,13 +14659,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/basculegion-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/basculegion-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/basculegion-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/basculegion-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14701,13 +14695,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-gholdengo/</loc>
+    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-indeedee-f/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-indeedee-f/</loc>
+    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-gholdengo/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14761,13 +14755,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/farigiraf-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14798,90 +14792,6 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/pokemon/gholdengo-vs-indeedee-f/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-kingambit/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-salamence/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/dondozo-vs-gholdengo/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-staraptor/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-gholdengo/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-tatsugiri/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-sylveon/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-latias/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-latios/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-ninetales-alola/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/archaludon-vs-gholdengo/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-pelipper/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-tyranitar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-golisopod/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14935,13 +14845,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/indeedee-f-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -14966,6 +14876,90 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/pokemon/golisopod-vs-indeedee-f/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-kingambit/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-salamence/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/dondozo-vs-gholdengo/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-staraptor/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-gholdengo/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-tatsugiri/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-sylveon/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-latias/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-ninetales-alola/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-latios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/archaludon-vs-gholdengo/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-pelipper/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-tyranitar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/gholdengo-vs-golisopod/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15013,13 +15007,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/kingambit-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/kingambit-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/kingambit-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/kingambit-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15085,13 +15079,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-salamence/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-salamence/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-salamence/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-salamence/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15151,13 +15145,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/dondozo-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/dondozo-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/dondozo-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/dondozo-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15211,13 +15205,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-staraptor/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-staraptor/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-staraptor/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-staraptor/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15265,13 +15259,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/floette-eternal-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15313,13 +15307,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-tatsugiri/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-tatsugiri/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-tatsugiri/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-tatsugiri/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15355,13 +15349,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-sylveon/</loc>
+    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-sylveon/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/ninetales-alola-vs-sylveon/</loc>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-sylveon/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15391,13 +15385,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latias-vs-latios/</loc>
+    <loc>https://championsbattledata.com/pokemon/latias-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/latias-vs-ninetales-alola/</loc>
+    <loc>https://championsbattledata.com/pokemon/latias-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -15433,30 +15427,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://championsbattledata.com/pokemon/archaludon-vs-latios/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-pelipper/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/latios-vs-tyranitar/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://championsbattledata.com/pokemon/golisopod-vs-latios/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://championsbattledata.com/pokemon/archaludon-vs-ninetales-alola/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
@@ -15476,6 +15446,30 @@
   </url>
   <url>
     <loc>https://championsbattledata.com/pokemon/golisopod-vs-ninetales-alola/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/archaludon-vs-latios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-pelipper/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/latios-vs-tyranitar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://championsbattledata.com/pokemon/golisopod-vs-latios/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>

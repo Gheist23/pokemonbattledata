@@ -1,50 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Decidueye,218,move,1,Leaf Blade,72.9%,,,,,,,,
-Decidueye,218,move,2,Spirit Shackle,60.7%,,,,,,,,
-Decidueye,218,move,3,Shadow Sneak,50.6%,,,,,,,,
-Decidueye,218,move,4,Poltergeist,37.8%,,,,,,,,
-Decidueye,218,move,5,U-turn,27.4%,,,,,,,,
-Decidueye,218,move,6,Sucker Punch,27.1%,,,,,,,,
-Decidueye,218,move,7,Knock Off,23.6%,,,,,,,,
-Decidueye,218,move,8,Brave Bird,17.8%,,,,,,,,
-Decidueye,218,move,9,Bullet Seed,13.9%,,,,,,,,
-Decidueye,218,move,10,Curse,11.5%,,,,,,,,
-Decidueye,218,held_item,1,Assault Vest,49.1%,,,,,,,,
-Decidueye,218,held_item,2,Choice Band,23.2%,,,,,,,,
-Decidueye,218,held_item,3,Chesto Berry,6.0%,,,,,,,,
-Decidueye,218,held_item,4,Lum Berry,4.0%,,,,,,,,
-Decidueye,218,held_item,5,Spell Tag,3.7%,,,,,,,,
-Decidueye,218,held_item,6,Sitrus Berry,3.0%,,,,,,,,
-Decidueye,218,held_item,7,Leftovers,2.9%,,,,,,,,
-Decidueye,218,held_item,8,Life Orb,2.9%,,,,,,,,
-Decidueye,218,held_item,9,Miracle Seed,1.0%,,,,,,,,
-Decidueye,218,held_item,10,Focus Sash,0.9%,,,,,,,,
-Decidueye,218,teammate,1,Golisopod,,,,,,,,,
-Decidueye,218,teammate,2,Latios,,,,,,,,,
-Decidueye,218,teammate,3,Primarina,,,,,,,,,
-Decidueye,218,teammate,4,Greninja-Bond,,,,,,,,,
-Decidueye,218,teammate,5,Heatran,,,,,,,,,
-Decidueye,218,teammate,6,Blaziken,,,,,,,,,
-Decidueye,218,teammate,7,Dondozo,,,,,,,,,
-Decidueye,218,teammate,8,Stunfisk-Galar,,,,,,,,,
-Decidueye,218,teammate,9,Garchomp,,,,,,,,,
-Decidueye,218,teammate,10,Tauros-Paldea-Aqua,,,,,,,,,
-Decidueye,218,stat_alignment,1,Adamant,71.6%,Attack,Sp. Atk,,,,,,
-Decidueye,218,stat_alignment,2,Careful,13.5%,Sp. Def,Sp. Atk,,,,,,
-Decidueye,218,stat_alignment,3,Impish,8.2%,Defense,Sp. Atk,,,,,,
-Decidueye,218,stat_alignment,4,Jolly,3.7%,Speed,Sp. Atk,,,,,,
-Decidueye,218,stat_alignment,5,Calm,2.1%,Sp. Def,Attack,,,,,,
-Decidueye,218,stat_alignment,6,Brave,0.7%,Attack,Speed,,,,,,
-Decidueye,218,stat_alignment,7,Naughty,0.1%,Attack,Sp. Def,,,,,,
-Decidueye,218,stat_points,1,,16.5%,,,32,32,2,0,0,0
-Decidueye,218,stat_points,2,,12.8%,,,28,32,0,0,0,6
-Decidueye,218,stat_points,3,,10.7%,,,32,10,0,0,24,0
-Decidueye,218,stat_points,4,,6.4%,,,32,32,0,0,2,0
-Decidueye,218,stat_points,5,,6.3%,,,2,32,0,0,0,32
-Decidueye,218,stat_points,6,,6.3%,,,19,31,9,0,7,0
-Decidueye,218,stat_points,7,,6.2%,,,30,0,32,0,4,0
-Decidueye,218,stat_points,8,,5.9%,,,32,13,0,0,21,0
-Decidueye,218,stat_points,9,,4.6%,,,30,13,0,0,22,1
-Decidueye,218,stat_points,10,,3.7%,,,30,28,0,0,8,0
-Decidueye,218,ability,1,Long Reach,69.2%,,,,,,,,
-Decidueye,218,ability,2,Overgrow,30.8%,,,,,,,,
+Decidueye,220,move,1,Leaf Blade,73.2%,,,,,,,,
+Decidueye,220,move,2,Spirit Shackle,62.1%,,,,,,,,
+Decidueye,220,move,3,Shadow Sneak,53.1%,,,,,,,,
+Decidueye,220,move,4,Poltergeist,37.3%,,,,,,,,
+Decidueye,220,move,5,U-turn,30.6%,,,,,,,,
+Decidueye,220,move,6,Sucker Punch,26.0%,,,,,,,,
+Decidueye,220,move,7,Knock Off,22.2%,,,,,,,,
+Decidueye,220,move,8,Brave Bird,17.5%,,,,,,,,
+Decidueye,220,move,9,Bullet Seed,14.1%,,,,,,,,
+Decidueye,220,move,10,Curse,10.8%,,,,,,,,
+Decidueye,220,held_item,1,Assault Vest,51.9%,,,,,,,,
+Decidueye,220,held_item,2,Choice Band,22.5%,,,,,,,,
+Decidueye,220,held_item,3,Chesto Berry,5.9%,,,,,,,,
+Decidueye,220,held_item,4,Lum Berry,3.6%,,,,,,,,
+Decidueye,220,held_item,5,Spell Tag,3.3%,,,,,,,,
+Decidueye,220,held_item,6,Leftovers,2.8%,,,,,,,,
+Decidueye,220,held_item,7,Sitrus Berry,2.7%,,,,,,,,
+Decidueye,220,held_item,8,Life Orb,2.7%,,,,,,,,
+Decidueye,220,held_item,9,Miracle Seed,0.9%,,,,,,,,
+Decidueye,220,held_item,10,Focus Sash,0.8%,,,,,,,,
+Decidueye,220,teammate,1,Golisopod,,,,,,,,,
+Decidueye,220,teammate,2,Latios,,,,,,,,,
+Decidueye,220,teammate,3,Primarina,,,,,,,,,
+Decidueye,220,teammate,4,Greninja-Bond,,,,,,,,,
+Decidueye,220,teammate,5,Heatran,,,,,,,,,
+Decidueye,220,teammate,6,Blaziken,,,,,,,,,
+Decidueye,220,teammate,7,Garchomp,,,,,,,,,
+Decidueye,220,teammate,8,Dondozo,,,,,,,,,
+Decidueye,220,teammate,9,Stunfisk-Galar,,,,,,,,,
+Decidueye,220,teammate,10,Tauros-Paldea-Aqua,,,,,,,,,
+Decidueye,220,stat_alignment,1,Adamant,72.2%,Attack,Sp. Atk,,,,,,
+Decidueye,220,stat_alignment,2,Careful,13.1%,Sp. Def,Sp. Atk,,,,,,
+Decidueye,220,stat_alignment,3,Impish,7.8%,Defense,Sp. Atk,,,,,,
+Decidueye,220,stat_alignment,4,Jolly,3.3%,Speed,Sp. Atk,,,,,,
+Decidueye,220,stat_alignment,5,Calm,1.9%,Sp. Def,Attack,,,,,,
+Decidueye,220,stat_alignment,6,Lonely,0.8%,Attack,Defense,,,,,,
+Decidueye,220,stat_alignment,7,Brave,0.6%,Attack,Speed,,,,,,
+Decidueye,220,stat_alignment,8,Modest,0.1%,Sp. Atk,Attack,,,,,,
+Decidueye,220,stat_alignment,9,Naughty,0.1%,Attack,Sp. Def,,,,,,
+Decidueye,220,stat_points,1,,14.9%,,,32,32,2,0,0,0
+Decidueye,220,stat_points,2,,13.1%,,,28,32,0,0,0,6
+Decidueye,220,stat_points,3,,12.3%,,,32,10,0,0,24,0
+Decidueye,220,stat_points,4,,7.8%,,,32,32,0,0,2,0
+Decidueye,220,stat_points,5,,6.5%,,,19,31,9,0,7,0
+Decidueye,220,stat_points,6,,6.0%,,,30,0,32,0,4,0
+Decidueye,220,stat_points,7,,5.8%,,,32,13,0,0,21,0
+Decidueye,220,stat_points,8,,5.6%,,,2,32,0,0,0,32
+Decidueye,220,stat_points,9,,4.2%,,,30,28,0,0,8,0
+Decidueye,220,stat_points,10,,4.1%,,,30,13,0,0,22,1
+Decidueye,220,ability,1,Long Reach,68.4%,,,,,,,,
+Decidueye,220,ability,2,Overgrow,31.6%,,,,,,,,

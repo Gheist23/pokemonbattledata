@@ -1,46 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Goodra,244,move,1,Dragon Pulse,54.0%,,,,,,,,
-Goodra,244,move,2,Acid Armor,41.1%,,,,,,,,
-Goodra,244,move,3,Body Press,35.5%,,,,,,,,
-Goodra,244,move,4,Hydro Pump,31.5%,,,,,,,,
-Goodra,244,move,5,Sludge Bomb,30.6%,,,,,,,,
-Goodra,244,move,6,Giga Drain,27.4%,,,,,,,,
-Goodra,244,move,7,Life Dew,26.6%,,,,,,,,
-Goodra,244,move,8,Fire Blast,25.8%,,,,,,,,
-Goodra,244,move,9,Toxic,25.8%,,,,,,,,
-Goodra,244,move,10,Flamethrower,18.5%,,,,,,,,
-Goodra,244,held_item,1,Leftovers,37.1%,,,,,,,,
-Goodra,244,held_item,2,Assault Vest,33.9%,,,,,,,,
-Goodra,244,held_item,3,Expert Belt,6.5%,,,,,,,,
-Goodra,244,held_item,4,Chesto Berry,5.6%,,,,,,,,
-Goodra,244,held_item,5,Scope Lens,5.6%,,,,,,,,
-Goodra,244,held_item,6,Quick Claw,4.8%,,,,,,,,
-Goodra,244,held_item,7,Rocky Helmet,4.0%,,,,,,,,
-Goodra,244,held_item,8,Life Orb,2.4%,,,,,,,,
-Goodra,244,teammate,1,Rillaboom,,,,,,,,,
-Goodra,244,teammate,2,Torkoal,,,,,,,,,
-Goodra,244,teammate,3,Incineroar,,,,,,,,,
-Goodra,244,teammate,4,Venusaur,,,,,,,,,
-Goodra,244,teammate,5,Sableye,,,,,,,,,
-Goodra,244,teammate,6,Grimmsnarl,,,,,,,,,
-Goodra,244,teammate,7,Froslass,,,,,,,,,
-Goodra,244,teammate,8,Sneasler,,,,,,,,,
-Goodra,244,teammate,9,Heatran,,,,,,,,,
-Goodra,244,teammate,10,Tinkaton,,,,,,,,,
-Goodra,244,stat_alignment,1,Modest,61.3%,Sp. Atk,Attack,,,,,,
-Goodra,244,stat_alignment,2,Calm,25.0%,Sp. Def,Attack,,,,,,
-Goodra,244,stat_alignment,3,Bold,8.9%,Defense,Attack,,,,,,
-Goodra,244,stat_alignment,4,Gentle,4.8%,Sp. Def,Defense,,,,,,
-Goodra,244,stat_points,1,,25.0%,,,32,0,32,0,2,0
-Goodra,244,stat_points,2,,22.6%,,,28,0,14,16,1,7
-Goodra,244,stat_points,3,,12.9%,,,2,0,32,32,0,0
-Goodra,244,stat_points,4,,9.7%,,,32,0,4,30,0,0
-Goodra,244,stat_points,5,,8.1%,,,0,0,0,32,32,2
-Goodra,244,stat_points,6,,6.5%,,,2,0,0,32,32,0
-Goodra,244,stat_points,7,,6.5%,,,31,0,3,32,0,0
-Goodra,244,stat_points,8,,5.6%,,,32,0,28,0,0,6
-Goodra,244,stat_points,9,,1.6%,,,32,0,2,32,0,0
-Goodra,244,stat_points,10,,0.8%,,,20,0,24,20,0,2
-Goodra,244,ability,1,Gooey,58.9%,,,,,,,,
-Goodra,244,ability,2,Sap Sipper,39.5%,,,,,,,,
-Goodra,244,ability,3,Hydration,1.6%,,,,,,,,
+Goodra,248,move,1,Dragon Pulse,53.7%,,,,,,,,
+Goodra,248,move,2,Acid Armor,40.4%,,,,,,,,
+Goodra,248,move,3,Body Press,35.3%,,,,,,,,
+Goodra,248,move,4,Hydro Pump,28.7%,,,,,,,,
+Goodra,248,move,5,Sludge Bomb,27.9%,,,,,,,,
+Goodra,248,move,6,Giga Drain,25.0%,,,,,,,,
+Goodra,248,move,7,Life Dew,25.0%,,,,,,,,
+Goodra,248,move,8,Fire Blast,23.5%,,,,,,,,
+Goodra,248,move,9,Toxic,23.5%,,,,,,,,
+Goodra,248,move,10,Flamethrower,17.6%,,,,,,,,
+Goodra,248,held_item,1,Leftovers,36.0%,,,,,,,,
+Goodra,248,held_item,2,Assault Vest,34.6%,,,,,,,,
+Goodra,248,held_item,3,Scope Lens,6.6%,,,,,,,,
+Goodra,248,held_item,4,Expert Belt,5.9%,,,,,,,,
+Goodra,248,held_item,5,Chesto Berry,5.1%,,,,,,,,
+Goodra,248,held_item,6,Quick Claw,4.4%,,,,,,,,
+Goodra,248,held_item,7,Rocky Helmet,3.7%,,,,,,,,
+Goodra,248,held_item,8,Life Orb,2.2%,,,,,,,,
+Goodra,248,held_item,9,Sitrus Berry,0.7%,,,,,,,,
+Goodra,248,held_item,10,Weakness Policy,0.7%,,,,,,,,
+Goodra,248,teammate,1,Rillaboom,,,,,,,,,
+Goodra,248,teammate,2,Torkoal,,,,,,,,,
+Goodra,248,teammate,3,Incineroar,,,,,,,,,
+Goodra,248,teammate,4,Sableye,,,,,,,,,
+Goodra,248,teammate,5,Venusaur,,,,,,,,,
+Goodra,248,teammate,6,Grimmsnarl,,,,,,,,,
+Goodra,248,teammate,7,Froslass,,,,,,,,,
+Goodra,248,teammate,8,Sneasler,,,,,,,,,
+Goodra,248,teammate,9,Indeedee,,,,,,,,,
+Goodra,248,teammate,10,Heatran,,,,,,,,,
+Goodra,248,stat_alignment,1,Modest,55.9%,Sp. Atk,Attack,,,,,,
+Goodra,248,stat_alignment,2,Calm,22.8%,Sp. Def,Attack,,,,,,
+Goodra,248,stat_alignment,3,Bold,13.2%,Defense,Attack,,,,,,
+Goodra,248,stat_alignment,4,Gentle,4.4%,Sp. Def,Defense,,,,,,
+Goodra,248,stat_alignment,5,Quiet,3.7%,Sp. Atk,Speed,,,,,,
+Goodra,248,stat_points,1,,22.8%,,,32,0,32,0,2,0
+Goodra,248,stat_points,2,,20.6%,,,28,0,14,16,1,7
+Goodra,248,stat_points,3,,11.8%,,,2,0,32,32,0,0
+Goodra,248,stat_points,4,,8.8%,,,32,0,4,30,0,0
+Goodra,248,stat_points,5,,7.4%,,,0,0,0,32,32,2
+Goodra,248,stat_points,6,,6.6%,,,32,0,28,0,0,6
+Goodra,248,stat_points,7,,5.9%,,,2,0,0,32,32,0
+Goodra,248,stat_points,8,,5.9%,,,31,0,3,32,0,0
+Goodra,248,stat_points,9,,3.7%,,,20,0,24,20,0,2
+Goodra,248,stat_points,10,,3.7%,,,32,0,0,32,2,0
+Goodra,248,ability,1,Gooey,56.6%,,,,,,,,
+Goodra,248,ability,2,Sap Sipper,41.9%,,,,,,,,
+Goodra,248,ability,3,Hydration,1.5%,,,,,,,,

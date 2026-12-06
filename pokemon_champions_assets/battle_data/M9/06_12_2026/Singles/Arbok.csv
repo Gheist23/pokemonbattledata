@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arbok,250,move,1,Glare,94.4%,,,,,,,,
-Arbok,250,move,2,Toxic Spikes,74.1%,,,,,,,,
-Arbok,250,move,3,Dragon Tail,36.5%,,,,,,,,
-Arbok,250,move,4,Gunk Shot,28.2%,,,,,,,,
-Arbok,250,move,5,Switcheroo,26.7%,,,,,,,,
-Arbok,250,move,6,Earthquake,19.5%,,,,,,,,
-Arbok,250,move,7,Mud-Slap,19.2%,,,,,,,,
-Arbok,250,move,8,Breaking Swipe,13.9%,,,,,,,,
-Arbok,250,move,9,Skitter Smack,13.9%,,,,,,,,
-Arbok,250,move,10,Toxic,12.0%,,,,,,,,
-Arbok,250,held_item,1,Focus Sash,50.4%,,,,,,,,
-Arbok,250,held_item,2,Choice Scarf,26.7%,,,,,,,,
-Arbok,250,held_item,3,Sitrus Berry,9.4%,,,,,,,,
-Arbok,250,held_item,4,Rocky Helmet,5.3%,,,,,,,,
-Arbok,250,held_item,5,Air Balloon,3.8%,,,,,,,,
-Arbok,250,held_item,6,Shuca Berry,3.4%,,,,,,,,
-Arbok,250,held_item,7,Weakness Policy,0.8%,,,,,,,,
-Arbok,250,held_item,8,Leftovers,0.4%,,,,,,,,
-Arbok,250,teammate,1,Garchomp,,,,,,,,,
-Arbok,250,teammate,2,Latias,,,,,,,,,
-Arbok,250,teammate,3,Tyranitar,,,,,,,,,
-Arbok,250,teammate,4,Heatran,,,,,,,,,
-Arbok,250,teammate,5,Greninja-Bond,,,,,,,,,
-Arbok,250,teammate,6,Meowscarada,,,,,,,,,
-Arbok,250,teammate,7,Dragalge,,,,,,,,,
-Arbok,250,teammate,8,Corviknight,,,,,,,,,
-Arbok,250,teammate,9,Gyarados,,,,,,,,,
-Arbok,250,teammate,10,Scovillain,,,,,,,,,
-Arbok,250,stat_alignment,1,Jolly,49.6%,Speed,Sp. Atk,,,,,,
-Arbok,250,stat_alignment,2,Impish,18.0%,Defense,Sp. Atk,,,,,,
-Arbok,250,stat_alignment,3,Adamant,16.9%,Attack,Sp. Atk,,,,,,
-Arbok,250,stat_alignment,4,Timid,8.3%,Speed,Attack,,,,,,
-Arbok,250,stat_alignment,5,Bold,3.0%,Defense,Attack,,,,,,
-Arbok,250,stat_alignment,6,Modest,2.3%,Sp. Atk,Attack,,,,,,
-Arbok,250,stat_alignment,7,Careful,1.9%,Sp. Def,Sp. Atk,,,,,,
-Arbok,250,stat_points,1,,34.2%,,,2,32,0,0,0,32
-Arbok,250,stat_points,2,,28.9%,,,32,0,2,0,0,32
-Arbok,250,stat_points,3,,8.6%,,,32,0,32,0,2,0
-Arbok,250,stat_points,4,,5.3%,,,31,0,32,0,0,3
-Arbok,250,stat_points,5,,3.4%,,,32,2,32,0,0,0
-Arbok,250,stat_points,6,,3.0%,,,32,0,32,0,0,2
-Arbok,250,stat_points,7,,2.6%,,,32,0,18,0,0,16
-Arbok,250,stat_points,8,,2.6%,,,32,2,0,0,0,32
-Arbok,250,stat_points,9,,2.3%,,,2,0,0,32,0,32
-Arbok,250,stat_points,10,,1.9%,,,0,0,32,0,2,32
-Arbok,250,ability,1,Intimidate,99.6%,,,,,,,,
-Arbok,250,ability,2,Shed Skin,0.4%,,,,,,,,
+Arbok,252,move,1,Glare,91.8%,,,,,,,,
+Arbok,252,move,2,Toxic Spikes,72.5%,,,,,,,,
+Arbok,252,move,3,Dragon Tail,39.3%,,,,,,,,
+Arbok,252,move,4,Gunk Shot,30.7%,,,,,,,,
+Arbok,252,move,5,Switcheroo,25.4%,,,,,,,,
+Arbok,252,move,6,Earthquake,20.0%,,,,,,,,
+Arbok,252,move,7,Mud-Slap,18.6%,,,,,,,,
+Arbok,252,move,8,Breaking Swipe,13.2%,,,,,,,,
+Arbok,252,move,9,Skitter Smack,13.2%,,,,,,,,
+Arbok,252,move,10,Toxic,11.4%,,,,,,,,
+Arbok,252,held_item,1,Focus Sash,48.6%,,,,,,,,
+Arbok,252,held_item,2,Choice Scarf,25.4%,,,,,,,,
+Arbok,252,held_item,3,Sitrus Berry,10.0%,,,,,,,,
+Arbok,252,held_item,4,Rocky Helmet,5.0%,,,,,,,,
+Arbok,252,held_item,5,Air Balloon,3.9%,,,,,,,,
+Arbok,252,held_item,6,Shuca Berry,3.2%,,,,,,,,
+Arbok,252,held_item,7,Leftovers,1.8%,,,,,,,,
+Arbok,252,held_item,8,Assault Vest,1.4%,,,,,,,,
+Arbok,252,held_item,9,Weakness Policy,0.7%,,,,,,,,
+Arbok,252,teammate,1,Garchomp,,,,,,,,,
+Arbok,252,teammate,2,Latias,,,,,,,,,
+Arbok,252,teammate,3,Tyranitar,,,,,,,,,
+Arbok,252,teammate,4,Heatran,,,,,,,,,
+Arbok,252,teammate,5,Greninja-Bond,,,,,,,,,
+Arbok,252,teammate,6,Meowscarada,,,,,,,,,
+Arbok,252,teammate,7,Dragalge,,,,,,,,,
+Arbok,252,teammate,8,Corviknight,,,,,,,,,
+Arbok,252,teammate,9,Gyarados,,,,,,,,,
+Arbok,252,teammate,10,Salamence,,,,,,,,,
+Arbok,252,stat_alignment,1,Jolly,47.9%,Speed,Sp. Atk,,,,,,
+Arbok,252,stat_alignment,2,Adamant,18.9%,Attack,Sp. Atk,,,,,,
+Arbok,252,stat_alignment,3,Impish,18.2%,Defense,Sp. Atk,,,,,,
+Arbok,252,stat_alignment,4,Timid,7.9%,Speed,Attack,,,,,,
+Arbok,252,stat_alignment,5,Bold,2.9%,Defense,Attack,,,,,,
+Arbok,252,stat_alignment,6,Modest,2.1%,Sp. Atk,Attack,,,,,,
+Arbok,252,stat_alignment,7,Careful,2.1%,Sp. Def,Sp. Atk,,,,,,
+Arbok,252,stat_points,1,,32.5%,,,2,32,0,0,0,32
+Arbok,252,stat_points,2,,27.9%,,,32,0,2,0,0,32
+Arbok,252,stat_points,3,,9.3%,,,32,0,32,0,2,0
+Arbok,252,stat_points,4,,5.0%,,,31,0,32,0,0,3
+Arbok,252,stat_points,5,,3.2%,,,32,2,32,0,0,0
+Arbok,252,stat_points,6,,2.9%,,,32,0,32,0,0,2
+Arbok,252,stat_points,7,,2.5%,,,32,0,18,0,0,16
+Arbok,252,stat_points,8,,2.5%,,,32,2,0,0,0,32
+Arbok,252,stat_points,9,,2.1%,,,0,0,32,0,2,32
+Arbok,252,stat_points,10,,2.1%,,,2,0,0,32,0,32
+Arbok,252,ability,1,Intimidate,98.2%,,,,,,,,
+Arbok,252,ability,2,Shed Skin,1.8%,,,,,,,,

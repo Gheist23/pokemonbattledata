@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Wyrdeer,248,move,1,Trick Room,59.5%,,,,,,,,
-Wyrdeer,248,move,2,Thunderbolt,59.2%,,,,,,,,
-Wyrdeer,248,move,3,Earth Power,55.9%,,,,,,,,
-Wyrdeer,248,move,4,Thunder Wave,45.8%,,,,,,,,
-Wyrdeer,248,move,5,Psyshield Bash,44.5%,,,,,,,,
-Wyrdeer,248,move,6,Megahorn,16.7%,,,,,,,,
-Wyrdeer,248,move,7,Throat Chop,15.7%,,,,,,,,
-Wyrdeer,248,move,8,Roar,15.4%,,,,,,,,
-Wyrdeer,248,move,9,Thrash,11.7%,,,,,,,,
-Wyrdeer,248,move,10,Shadow Ball,10.7%,,,,,,,,
-Wyrdeer,248,held_item,1,Sitrus Berry,52.2%,,,,,,,,
-Wyrdeer,248,held_item,2,Leftovers,13.4%,,,,,,,,
-Wyrdeer,248,held_item,3,Rocky Helmet,10.7%,,,,,,,,
-Wyrdeer,248,held_item,4,Life Orb,8.0%,,,,,,,,
-Wyrdeer,248,held_item,5,Grassy Seed,7.7%,,,,,,,,
-Wyrdeer,248,held_item,6,Colbur Berry,3.7%,,,,,,,,
-Wyrdeer,248,held_item,7,Assault Vest,2.3%,,,,,,,,
-Wyrdeer,248,held_item,8,Choice Band,0.7%,,,,,,,,
-Wyrdeer,248,held_item,9,Focus Sash,0.7%,,,,,,,,
-Wyrdeer,248,held_item,10,Metronome,0.7%,,,,,,,,
-Wyrdeer,248,teammate,1,Gyarados,,,,,,,,,
-Wyrdeer,248,teammate,2,Staraptor,,,,,,,,,
-Wyrdeer,248,teammate,3,Mawile,,,,,,,,,
-Wyrdeer,248,teammate,4,Salamence,,,,,,,,,
-Wyrdeer,248,teammate,5,Krookodile,,,,,,,,,
-Wyrdeer,248,teammate,6,Indeedee,,,,,,,,,
-Wyrdeer,248,teammate,7,Gallade,,,,,,,,,
-Wyrdeer,248,teammate,8,Metagross,,,,,,,,,
-Wyrdeer,248,teammate,9,Raichu,,,,,,,,,
-Wyrdeer,248,teammate,10,Latias,,,,,,,,,
-Wyrdeer,248,stat_alignment,1,Sassy,47.5%,Sp. Def,Speed,,,,,,
-Wyrdeer,248,stat_alignment,2,Adamant,14.0%,Attack,Sp. Atk,,,,,,
-Wyrdeer,248,stat_alignment,3,Quiet,10.7%,Sp. Atk,Speed,,,,,,
-Wyrdeer,248,stat_alignment,4,Impish,9.4%,Defense,Sp. Atk,,,,,,
-Wyrdeer,248,stat_alignment,5,Jolly,8.4%,Speed,Sp. Atk,,,,,,
-Wyrdeer,248,stat_alignment,6,Careful,7.7%,Sp. Def,Sp. Atk,,,,,,
-Wyrdeer,248,stat_alignment,7,Relaxed,2.3%,Defense,Speed,,,,,,
-Wyrdeer,248,stat_points,1,,44.8%,,,32,0,0,2,32,0
-Wyrdeer,248,stat_points,2,,11.7%,,,0,32,1,0,1,32
-Wyrdeer,248,stat_points,3,,10.7%,,,11,0,19,32,4,0
-Wyrdeer,248,stat_points,4,,6.7%,,,3,32,0,0,0,31
-Wyrdeer,248,stat_points,5,,5.4%,,,32,2,0,0,32,0
-Wyrdeer,248,stat_points,6,,5.0%,,,31,0,32,0,0,3
-Wyrdeer,248,stat_points,7,,4.0%,,,32,2,32,0,0,0
-Wyrdeer,248,stat_points,8,,2.7%,,,32,0,2,0,32,0
-Wyrdeer,248,stat_points,9,,2.3%,,,17,10,8,0,30,1
-Wyrdeer,248,stat_points,10,,2.0%,,,3,31,32,0,0,0
-Wyrdeer,248,ability,1,Intimidate,76.9%,,,,,,,,
-Wyrdeer,248,ability,2,Sap Sipper,23.1%,,,,,,,,
+Wyrdeer,250,move,1,Trick Room,59.0%,,,,,,,,
+Wyrdeer,250,move,2,Thunderbolt,58.7%,,,,,,,,
+Wyrdeer,250,move,3,Earth Power,55.4%,,,,,,,,
+Wyrdeer,250,move,4,Psyshield Bash,44.9%,,,,,,,,
+Wyrdeer,250,move,5,Thunder Wave,44.9%,,,,,,,,
+Wyrdeer,250,move,6,Megahorn,16.4%,,,,,,,,
+Wyrdeer,250,move,7,Throat Chop,15.4%,,,,,,,,
+Wyrdeer,250,move,8,Roar,15.1%,,,,,,,,
+Wyrdeer,250,move,9,Thrash,11.5%,,,,,,,,
+Wyrdeer,250,move,10,Earthquake,11.5%,,,,,,,,
+Wyrdeer,250,held_item,1,Sitrus Berry,51.8%,,,,,,,,
+Wyrdeer,250,held_item,2,Leftovers,13.1%,,,,,,,,
+Wyrdeer,250,held_item,3,Rocky Helmet,10.5%,,,,,,,,
+Wyrdeer,250,held_item,4,Life Orb,7.9%,,,,,,,,
+Wyrdeer,250,held_item,5,Grassy Seed,7.5%,,,,,,,,
+Wyrdeer,250,held_item,6,Colbur Berry,3.6%,,,,,,,,
+Wyrdeer,250,held_item,7,Assault Vest,2.6%,,,,,,,,
+Wyrdeer,250,held_item,8,Focus Sash,1.6%,,,,,,,,
+Wyrdeer,250,held_item,9,Choice Band,0.7%,,,,,,,,
+Wyrdeer,250,held_item,10,Metronome,0.7%,,,,,,,,
+Wyrdeer,250,teammate,1,Gyarados,,,,,,,,,
+Wyrdeer,250,teammate,2,Staraptor,,,,,,,,,
+Wyrdeer,250,teammate,3,Mawile,,,,,,,,,
+Wyrdeer,250,teammate,4,Salamence,,,,,,,,,
+Wyrdeer,250,teammate,5,Krookodile,,,,,,,,,
+Wyrdeer,250,teammate,6,Indeedee,,,,,,,,,
+Wyrdeer,250,teammate,7,Gallade,,,,,,,,,
+Wyrdeer,250,teammate,8,Metagross,,,,,,,,,
+Wyrdeer,250,teammate,9,Raichu,,,,,,,,,
+Wyrdeer,250,teammate,10,Latias,,,,,,,,,
+Wyrdeer,250,stat_alignment,1,Sassy,46.6%,Sp. Def,Speed,,,,,,
+Wyrdeer,250,stat_alignment,2,Adamant,15.1%,Attack,Sp. Atk,,,,,,
+Wyrdeer,250,stat_alignment,3,Quiet,10.5%,Sp. Atk,Speed,,,,,,
+Wyrdeer,250,stat_alignment,4,Impish,9.2%,Defense,Sp. Atk,,,,,,
+Wyrdeer,250,stat_alignment,5,Jolly,8.2%,Speed,Sp. Atk,,,,,,
+Wyrdeer,250,stat_alignment,6,Careful,7.5%,Sp. Def,Sp. Atk,,,,,,
+Wyrdeer,250,stat_alignment,7,Relaxed,2.3%,Defense,Speed,,,,,,
+Wyrdeer,250,stat_alignment,8,Modest,0.7%,Sp. Atk,Attack,,,,,,
+Wyrdeer,250,stat_points,1,,43.9%,,,32,0,0,2,32,0
+Wyrdeer,250,stat_points,2,,11.5%,,,0,32,1,0,1,32
+Wyrdeer,250,stat_points,3,,10.5%,,,11,0,19,32,4,0
+Wyrdeer,250,stat_points,4,,6.6%,,,3,32,0,0,0,31
+Wyrdeer,250,stat_points,5,,5.2%,,,32,2,0,0,32,0
+Wyrdeer,250,stat_points,6,,4.9%,,,31,0,32,0,0,3
+Wyrdeer,250,stat_points,7,,3.9%,,,32,2,32,0,0,0
+Wyrdeer,250,stat_points,8,,2.6%,,,32,0,2,0,32,0
+Wyrdeer,250,stat_points,9,,2.3%,,,17,10,8,0,30,1
+Wyrdeer,250,stat_points,10,,2.0%,,,3,31,32,0,0,0
+Wyrdeer,250,ability,1,Intimidate,77.4%,,,,,,,,
+Wyrdeer,250,ability,2,Sap Sipper,22.6%,,,,,,,,

@@ -1,20 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Banette,88,move,1,Destiny Bond,97.7%,,,,,,,,
-Banette,88,move,2,Poltergeist,97.3%,,,,,,,,
-Banette,88,move,3,Shadow Sneak,63.4%,,,,,,,,
-Banette,88,move,4,Encore,62.5%,,,,,,,,
-Banette,88,move,5,Taunt,27.1%,,,,,,,,
-Banette,88,move,6,Gunk Shot,14.6%,,,,,,,,
-Banette,88,move,7,Will-O-Wisp,13.5%,,,,,,,,
-Banette,88,move,8,Swords Dance,4.8%,,,,,,,,
+Banette,88,move,1,Destiny Bond,97.8%,,,,,,,,
+Banette,88,move,2,Poltergeist,97.4%,,,,,,,,
+Banette,88,move,3,Shadow Sneak,62.7%,,,,,,,,
+Banette,88,move,4,Encore,62.3%,,,,,,,,
+Banette,88,move,5,Taunt,27.6%,,,,,,,,
+Banette,88,move,6,Gunk Shot,15.0%,,,,,,,,
+Banette,88,move,7,Will-O-Wisp,13.3%,,,,,,,,
+Banette,88,move,8,Swords Dance,5.1%,,,,,,,,
 Banette,88,move,9,Sucker Punch,4.2%,,,,,,,,
-Banette,88,move,10,Trick Room,2.7%,,,,,,,,
+Banette,88,move,10,Trick Room,2.6%,,,,,,,,
 Banette,88,held_item,1,Banettite,98.0%,,,,,,,,
-Banette,88,held_item,2,Choice Band,1.7%,,,,,,,,
-Banette,88,held_item,3,Focus Sash,0.1%,,,,,,,,
-Banette,88,held_item,4,Choice Scarf,0.0%,,,,,,,,
+Banette,88,held_item,2,Choice Band,1.6%,,,,,,,,
+Banette,88,held_item,3,Choice Scarf,0.1%,,,,,,,,
+Banette,88,held_item,4,Focus Sash,0.0%,,,,,,,,
 Banette,88,held_item,5,Lum Berry,0.0%,,,,,,,,
-Banette,88,held_item,6,Life Orb,0.0%,,,,,,,,
+Banette,88,held_item,6,Choice Specs,0.0%,,,,,,,,
+Banette,88,held_item,7,Life Orb,0.0%,,,,,,,,
 Banette,88,teammate,1,Basculegion,,,,,,,,,
 Banette,88,teammate,2,Pawmot,,,,,,,,,
 Banette,88,teammate,3,Primarina,,,,,,,,,
@@ -23,28 +24,28 @@ Banette,88,teammate,5,Golisopod,,,,,,,,,
 Banette,88,teammate,6,Heatran,,,,,,,,,
 Banette,88,teammate,7,Kingambit,,,,,,,,,
 Banette,88,teammate,8,Mimikyu,,,,,,,,,
-Banette,88,teammate,9,Victreebel,,,,,,,,,
-Banette,88,teammate,10,Blaziken,,,,,,,,,
-Banette,88,stat_alignment,1,Adamant,78.8%,Attack,Sp. Atk,,,,,,
-Banette,88,stat_alignment,2,Brave,15.6%,Attack,Speed,,,,,,
-Banette,88,stat_alignment,3,Jolly,1.8%,Speed,Sp. Atk,,,,,,
+Banette,88,teammate,9,Latios,,,,,,,,,
+Banette,88,teammate,10,Victreebel,,,,,,,,,
+Banette,88,stat_alignment,1,Adamant,78.1%,Attack,Sp. Atk,,,,,,
+Banette,88,stat_alignment,2,Brave,16.0%,Attack,Speed,,,,,,
+Banette,88,stat_alignment,3,Jolly,1.9%,Speed,Sp. Atk,,,,,,
 Banette,88,stat_alignment,4,Naughty,0.9%,Attack,Sp. Def,,,,,,
 Banette,88,stat_alignment,5,Lonely,0.8%,Attack,Defense,,,,,,
-Banette,88,stat_alignment,6,Sassy,0.7%,Sp. Def,Speed,,,,,,
+Banette,88,stat_alignment,6,Sassy,0.8%,Sp. Def,Speed,,,,,,
 Banette,88,stat_alignment,7,Impish,0.5%,Defense,Sp. Atk,,,,,,
-Banette,88,stat_alignment,8,Relaxed,0.3%,Defense,Speed,,,,,,
-Banette,88,stat_alignment,9,Mild,0.2%,Sp. Atk,Defense,,,,,,
-Banette,88,stat_alignment,10,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
-Banette,88,stat_points,1,,27.9%,,,32,32,2,0,0,0
-Banette,88,stat_points,2,,13.0%,,,32,32,0,0,0,2
-Banette,88,stat_points,3,,12.8%,,,32,32,0,0,2,0
-Banette,88,stat_points,4,,5.2%,,,2,32,0,0,0,32
-Banette,88,stat_points,5,,4.3%,,,32,32,1,0,1,0
-Banette,88,stat_points,6,,3.2%,,,26,30,0,0,0,10
-Banette,88,stat_points,7,,2.4%,,,32,32,0,0,0,0
-Banette,88,stat_points,8,,2.4%,,,31,32,0,0,0,3
-Banette,88,stat_points,9,,2.3%,,,32,25,2,0,7,0
-Banette,88,stat_points,10,,1.5%,,,32,32,1,0,0,1
-Banette,88,ability,1,Frisk,89.0%,,,,,,,,
-Banette,88,ability,2,Cursed Body,5.7%,,,,,,,,
-Banette,88,ability,3,Insomnia,5.3%,,,,,,,,
+Banette,88,stat_alignment,8,Relaxed,0.2%,Defense,Speed,,,,,,
+Banette,88,stat_alignment,9,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
+Banette,88,stat_alignment,10,Mild,0.2%,Sp. Atk,Defense,,,,,,
+Banette,88,stat_points,1,,28.0%,,,32,32,2,0,0,0
+Banette,88,stat_points,2,,12.7%,,,32,32,0,0,0,2
+Banette,88,stat_points,3,,12.7%,,,32,32,0,0,2,0
+Banette,88,stat_points,4,,5.5%,,,2,32,0,0,0,32
+Banette,88,stat_points,5,,4.5%,,,32,32,1,0,1,0
+Banette,88,stat_points,6,,3.0%,,,26,30,0,0,0,10
+Banette,88,stat_points,7,,2.3%,,,31,32,0,0,0,3
+Banette,88,stat_points,8,,2.3%,,,32,25,2,0,7,0
+Banette,88,stat_points,9,,2.3%,,,32,32,0,0,0,0
+Banette,88,stat_points,10,,1.4%,,,32,32,1,0,0,1
+Banette,88,ability,1,Frisk,88.6%,,,,,,,,
+Banette,88,ability,2,Insomnia,5.9%,,,,,,,,
+Banette,88,ability,3,Cursed Body,5.6%,,,,,,,,

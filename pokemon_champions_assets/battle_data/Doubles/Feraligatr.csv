@@ -1,44 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Feraligatr,169,move,1,Liquidation,89.0%,,,,,,,,
-Feraligatr,169,move,2,Protect,87.0%,,,,,,,,
-Feraligatr,169,move,3,Double-Edge,40.3%,,,,,,,,
-Feraligatr,169,move,4,Ice Punch,34.4%,,,,,,,,
-Feraligatr,169,move,5,Body Slam,23.0%,,,,,,,,
-Feraligatr,169,move,6,Aqua Jet,23.0%,,,,,,,,
-Feraligatr,169,move,7,Dragon Dance,15.8%,,,,,,,,
-Feraligatr,169,move,8,Rock Slide,15.5%,,,,,,,,
-Feraligatr,169,move,9,Curse,13.0%,,,,,,,,
-Feraligatr,169,move,10,Giga Impact,10.3%,,,,,,,,
-Feraligatr,169,held_item,1,Feraligite,70.1%,,,,,,,,
-Feraligatr,169,held_item,2,Life Orb,26.6%,,,,,,,,
-Feraligatr,169,held_item,3,Choice Band,2.6%,,,,,,,,
-Feraligatr,169,held_item,4,Sitrus Berry,0.7%,,,,,,,,
-Feraligatr,169,teammate,1,Rillaboom,,,,,,,,,
-Feraligatr,169,teammate,2,Talonflame,,,,,,,,,
-Feraligatr,169,teammate,3,Regieleki,,,,,,,,,
-Feraligatr,169,teammate,4,Heliolisk,,,,,,,,,
-Feraligatr,169,teammate,5,Sneasler,,,,,,,,,
-Feraligatr,169,teammate,6,Indeedee-F,,,,,,,,,
-Feraligatr,169,teammate,7,Metagross,,,,,,,,,
-Feraligatr,169,teammate,8,Ninetales-Alola,,,,,,,,,
-Feraligatr,169,teammate,9,Heatran,,,,,,,,,
-Feraligatr,169,teammate,10,Kingambit,,,,,,,,,
-Feraligatr,169,stat_alignment,1,Adamant,66.9%,Attack,Sp. Atk,,,,,,
-Feraligatr,169,stat_alignment,2,Brave,23.0%,Attack,Speed,,,,,,
-Feraligatr,169,stat_alignment,3,Jolly,6.8%,Speed,Sp. Atk,,,,,,
-Feraligatr,169,stat_alignment,4,Modest,1.9%,Sp. Atk,Attack,,,,,,
-Feraligatr,169,stat_alignment,5,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
-Feraligatr,169,stat_alignment,6,Impish,0.6%,Defense,Sp. Atk,,,,,,
-Feraligatr,169,stat_alignment,7,Lonely,0.3%,Attack,Defense,,,,,,
-Feraligatr,169,stat_points,1,,16.9%,,,32,32,0,0,2,0
-Feraligatr,169,stat_points,2,,12.3%,,,2,32,0,0,0,32
-Feraligatr,169,stat_points,3,,10.0%,,,16,32,10,0,8,0
-Feraligatr,169,stat_points,4,,9.5%,,,20,32,8,0,0,6
-Feraligatr,169,stat_points,5,,5.9%,,,2,28,0,0,9,27
-Feraligatr,169,stat_points,6,,4.9%,,,32,32,2,0,0,0
-Feraligatr,169,stat_points,7,,3.6%,,,18,32,0,0,0,16
-Feraligatr,169,stat_points,8,,3.2%,,,31,30,0,0,0,5
-Feraligatr,169,stat_points,9,,2.7%,,,0,32,14,0,20,0
-Feraligatr,169,stat_points,10,,2.2%,,,20,24,0,0,22,0
-Feraligatr,169,ability,1,Sheer Force,92.6%,,,,,,,,
-Feraligatr,169,ability,2,Torrent,7.4%,,,,,,,,
+Feraligatr,170,move,1,Liquidation,87.9%,,,,,,,,
+Feraligatr,170,move,2,Protect,87.1%,,,,,,,,
+Feraligatr,170,move,3,Double-Edge,42.0%,,,,,,,,
+Feraligatr,170,move,4,Ice Punch,33.3%,,,,,,,,
+Feraligatr,170,move,5,Aqua Jet,22.7%,,,,,,,,
+Feraligatr,170,move,6,Body Slam,21.8%,,,,,,,,
+Feraligatr,170,move,7,Dragon Dance,17.6%,,,,,,,,
+Feraligatr,170,move,8,Rock Slide,15.1%,,,,,,,,
+Feraligatr,170,move,9,Curse,13.0%,,,,,,,,
+Feraligatr,170,move,10,Giga Impact,9.8%,,,,,,,,
+Feraligatr,170,held_item,1,Feraligite,70.0%,,,,,,,,
+Feraligatr,170,held_item,2,Life Orb,26.1%,,,,,,,,
+Feraligatr,170,held_item,3,Choice Band,2.8%,,,,,,,,
+Feraligatr,170,held_item,4,Sitrus Berry,0.7%,,,,,,,,
+Feraligatr,170,held_item,5,Assault Vest,0.3%,,,,,,,,
+Feraligatr,170,held_item,6,Mystic Water,0.1%,,,,,,,,
+Feraligatr,170,teammate,1,Rillaboom,,,,,,,,,
+Feraligatr,170,teammate,2,Talonflame,,,,,,,,,
+Feraligatr,170,teammate,3,Sneasler,,,,,,,,,
+Feraligatr,170,teammate,4,Regieleki,,,,,,,,,
+Feraligatr,170,teammate,5,Heliolisk,,,,,,,,,
+Feraligatr,170,teammate,6,Indeedee-F,,,,,,,,,
+Feraligatr,170,teammate,7,Kingambit,,,,,,,,,
+Feraligatr,170,teammate,8,Incineroar,,,,,,,,,
+Feraligatr,170,teammate,9,Ninetales-Alola,,,,,,,,,
+Feraligatr,170,teammate,10,Metagross,,,,,,,,,
+Feraligatr,170,stat_alignment,1,Adamant,64.5%,Attack,Sp. Atk,,,,,,
+Feraligatr,170,stat_alignment,2,Brave,22.4%,Attack,Speed,,,,,,
+Feraligatr,170,stat_alignment,3,Jolly,7.0%,Speed,Sp. Atk,,,,,,
+Feraligatr,170,stat_alignment,4,Modest,2.8%,Sp. Atk,Attack,,,,,,
+Feraligatr,170,stat_alignment,5,Impish,2.5%,Defense,Sp. Atk,,,,,,
+Feraligatr,170,stat_alignment,6,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Feraligatr,170,stat_alignment,7,Lonely,0.3%,Attack,Defense,,,,,,
+Feraligatr,170,stat_points,1,,16.4%,,,32,32,0,0,2,0
+Feraligatr,170,stat_points,2,,12.6%,,,2,32,0,0,0,32
+Feraligatr,170,stat_points,3,,9.5%,,,16,32,10,0,8,0
+Feraligatr,170,stat_points,4,,8.8%,,,20,32,8,0,0,6
+Feraligatr,170,stat_points,5,,5.4%,,,2,28,0,0,9,27
+Feraligatr,170,stat_points,6,,4.6%,,,32,32,2,0,0,0
+Feraligatr,170,stat_points,7,,3.3%,,,18,32,0,0,0,16
+Feraligatr,170,stat_points,8,,2.9%,,,31,30,0,0,0,5
+Feraligatr,170,stat_points,9,,2.5%,,,0,32,14,0,20,0
+Feraligatr,170,stat_points,10,,2.4%,,,30,32,0,0,4,0
+Feraligatr,170,ability,1,Sheer Force,90.8%,,,,,,,,
+Feraligatr,170,ability,2,Torrent,9.2%,,,,,,,,

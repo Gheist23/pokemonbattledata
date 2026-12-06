@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Medicham,143,move,1,Fake Out,66.4%,,,,,,,,
-Medicham,143,move,2,Close Combat,54.6%,,,,,,,,
-Medicham,143,move,3,Thunder Punch,46.2%,,,,,,,,
-Medicham,143,move,4,Bullet Punch,38.3%,,,,,,,,
-Medicham,143,move,5,High Jump Kick,30.4%,,,,,,,,
-Medicham,143,move,6,Zen Headbutt,28.2%,,,,,,,,
-Medicham,143,move,7,Ice Punch,27.1%,,,,,,,,
-Medicham,143,move,8,Fire Punch,26.3%,,,,,,,,
-Medicham,143,move,9,Blaze Kick,19.7%,,,,,,,,
-Medicham,143,move,10,Psycho Cut,17.5%,,,,,,,,
-Medicham,143,held_item,1,Medichamite,86.1%,,,,,,,,
-Medicham,143,held_item,2,Focus Sash,9.8%,,,,,,,,
-Medicham,143,held_item,3,Choice Scarf,2.7%,,,,,,,,
-Medicham,143,held_item,4,Assault Vest,0.4%,,,,,,,,
-Medicham,143,held_item,5,Sitrus Berry,0.4%,,,,,,,,
-Medicham,143,held_item,6,Choice Band,0.3%,,,,,,,,
-Medicham,143,held_item,7,Expert Belt,0.2%,,,,,,,,
-Medicham,143,held_item,8,Life Orb,0.1%,,,,,,,,
-Medicham,143,teammate,1,Goodra-Hisui,,,,,,,,,
-Medicham,143,teammate,2,Garchomp,,,,,,,,,
-Medicham,143,teammate,3,Heatran,,,,,,,,,
-Medicham,143,teammate,4,Primarina,,,,,,,,,
-Medicham,143,teammate,5,Gardevoir,,,,,,,,,
-Medicham,143,teammate,6,Zoroark-Hisui,,,,,,,,,
-Medicham,143,teammate,7,Snorlax,,,,,,,,,
-Medicham,143,teammate,8,Hatterene,,,,,,,,,
-Medicham,143,teammate,9,Salamence,,,,,,,,,
-Medicham,143,teammate,10,Torkoal,,,,,,,,,
-Medicham,143,stat_alignment,1,Adamant,73.4%,Attack,Sp. Atk,,,,,,
-Medicham,143,stat_alignment,2,Jolly,25.8%,Speed,Sp. Atk,,,,,,
-Medicham,143,stat_alignment,3,Impish,0.3%,Defense,Sp. Atk,,,,,,
-Medicham,143,stat_alignment,4,Naive,0.2%,Speed,Sp. Def,,,,,,
-Medicham,143,stat_alignment,5,Brave,0.1%,Attack,Speed,,,,,,
-Medicham,143,stat_alignment,6,Lonely,0.1%,Attack,Defense,,,,,,
-Medicham,143,stat_points,1,,48.4%,,,2,32,0,0,0,32
-Medicham,143,stat_points,2,,9.0%,,,0,32,2,0,0,32
-Medicham,143,stat_points,3,,8.5%,,,2,32,32,0,0,0
-Medicham,143,stat_points,4,,8.1%,,,0,32,1,0,1,32
-Medicham,143,stat_points,5,,3.7%,,,32,32,0,0,0,2
-Medicham,143,stat_points,6,,3.5%,,,32,32,2,0,0,0
-Medicham,143,stat_points,7,,2.9%,,,8,31,27,0,0,0
-Medicham,143,stat_points,8,,2.3%,,,31,32,0,0,2,1
-Medicham,143,stat_points,9,,1.9%,,,0,32,0,0,2,32
-Medicham,143,stat_points,10,,1.6%,,,30,32,0,0,0,4
-Medicham,143,ability,1,Pure Power,100.0%,,,,,,,,
+Medicham,142,move,1,Fake Out,65.3%,,,,,,,,
+Medicham,142,move,2,Close Combat,55.6%,,,,,,,,
+Medicham,142,move,3,Thunder Punch,45.4%,,,,,,,,
+Medicham,142,move,4,Bullet Punch,38.0%,,,,,,,,
+Medicham,142,move,5,High Jump Kick,30.4%,,,,,,,,
+Medicham,142,move,6,Ice Punch,28.4%,,,,,,,,
+Medicham,142,move,7,Zen Headbutt,27.7%,,,,,,,,
+Medicham,142,move,8,Fire Punch,25.4%,,,,,,,,
+Medicham,142,move,9,Blaze Kick,20.9%,,,,,,,,
+Medicham,142,move,10,Psycho Cut,17.9%,,,,,,,,
+Medicham,142,held_item,1,Medichamite,85.4%,,,,,,,,
+Medicham,142,held_item,2,Focus Sash,9.7%,,,,,,,,
+Medicham,142,held_item,3,Choice Scarf,3.0%,,,,,,,,
+Medicham,142,held_item,4,Assault Vest,0.9%,,,,,,,,
+Medicham,142,held_item,5,Sitrus Berry,0.3%,,,,,,,,
+Medicham,142,held_item,6,Choice Band,0.3%,,,,,,,,
+Medicham,142,held_item,7,Expert Belt,0.2%,,,,,,,,
+Medicham,142,held_item,8,Life Orb,0.1%,,,,,,,,
+Medicham,142,teammate,1,Goodra-Hisui,,,,,,,,,
+Medicham,142,teammate,2,Garchomp,,,,,,,,,
+Medicham,142,teammate,3,Primarina,,,,,,,,,
+Medicham,142,teammate,4,Heatran,,,,,,,,,
+Medicham,142,teammate,5,Gardevoir,,,,,,,,,
+Medicham,142,teammate,6,Zoroark-Hisui,,,,,,,,,
+Medicham,142,teammate,7,Hatterene,,,,,,,,,
+Medicham,142,teammate,8,Salamence,,,,,,,,,
+Medicham,142,teammate,9,Cinderace,,,,,,,,,
+Medicham,142,teammate,10,Snorlax,,,,,,,,,
+Medicham,142,stat_alignment,1,Adamant,73.2%,Attack,Sp. Atk,,,,,,
+Medicham,142,stat_alignment,2,Jolly,25.5%,Speed,Sp. Atk,,,,,,
+Medicham,142,stat_alignment,3,Impish,0.5%,Defense,Sp. Atk,,,,,,
+Medicham,142,stat_alignment,4,Naive,0.4%,Speed,Sp. Def,,,,,,
+Medicham,142,stat_alignment,5,Brave,0.3%,Attack,Speed,,,,,,
+Medicham,142,stat_alignment,6,Lonely,0.1%,Attack,Defense,,,,,,
+Medicham,142,stat_points,1,,47.9%,,,2,32,0,0,0,32
+Medicham,142,stat_points,2,,9.1%,,,0,32,2,0,0,32
+Medicham,142,stat_points,3,,8.0%,,,0,32,1,0,1,32
+Medicham,142,stat_points,4,,7.7%,,,2,32,32,0,0,0
+Medicham,142,stat_points,5,,4.1%,,,32,32,2,0,0,0
+Medicham,142,stat_points,6,,3.3%,,,32,32,0,0,0,2
+Medicham,142,stat_points,7,,2.6%,,,8,31,27,0,0,0
+Medicham,142,stat_points,8,,2.1%,,,31,32,0,0,2,1
+Medicham,142,stat_points,9,,2.0%,,,0,32,0,0,2,32
+Medicham,142,stat_points,10,,1.5%,,,30,32,0,0,0,4
+Medicham,142,ability,1,Pure Power,99.9%,,,,,,,,
+Medicham,142,ability,2,Telepathy,0.1%,,,,,,,,

@@ -1,38 +1,40 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Falinks,261,move,1,Close Combat,95.2%,,,,,,,,
-Falinks,261,move,2,No Retreat,87.6%,,,,,,,,
-Falinks,261,move,3,Poison Jab,79.6%,,,,,,,,
-Falinks,261,move,4,Throat Chop,39.2%,,,,,,,,
-Falinks,261,move,5,Knock Off,26.3%,,,,,,,,
-Falinks,261,move,6,First Impression,22.0%,,,,,,,,
-Falinks,261,move,7,Rock Slide,14.0%,,,,,,,,
-Falinks,261,move,8,High Horsepower,11.3%,,,,,,,,
-Falinks,261,move,9,Iron Head,9.1%,,,,,,,,
-Falinks,261,move,10,Endure,3.8%,,,,,,,,
-Falinks,261,held_item,1,Falinksite,96.2%,,,,,,,,
-Falinks,261,held_item,2,Quick Claw,3.8%,,,,,,,,
-Falinks,261,teammate,1,Sableye,,,,,,,,,
-Falinks,261,teammate,2,Corviknight,,,,,,,,,
-Falinks,261,teammate,3,Cobalion,,,,,,,,,
-Falinks,261,teammate,4,Regieleki,,,,,,,,,
-Falinks,261,teammate,5,Regice,,,,,,,,,
-Falinks,261,teammate,6,Beedrill,,,,,,,,,
-Falinks,261,teammate,7,Milotic,,,,,,,,,
-Falinks,261,teammate,8,Kleavor,,,,,,,,,
-Falinks,261,teammate,9,Golurk,,,,,,,,,
-Falinks,261,teammate,10,Garchomp,,,,,,,,,
-Falinks,261,stat_alignment,1,Jolly,51.6%,Speed,Sp. Atk,,,,,,
-Falinks,261,stat_alignment,2,Adamant,47.3%,Attack,Sp. Atk,,,,,,
-Falinks,261,stat_alignment,3,Impish,1.1%,Defense,Sp. Atk,,,,,,
-Falinks,261,stat_points,1,,53.8%,,,2,32,0,0,0,32
-Falinks,261,stat_points,2,,15.1%,,,1,32,0,0,1,32
-Falinks,261,stat_points,3,,10.8%,,,8,32,5,0,0,21
-Falinks,261,stat_points,4,,5.9%,,,29,32,1,0,0,4
-Falinks,261,stat_points,5,,3.8%,,,32,32,0,0,0,2
-Falinks,261,stat_points,6,,3.2%,,,6,32,0,0,0,28
-Falinks,261,stat_points,7,,2.2%,,,20,30,0,0,1,15
-Falinks,261,stat_points,8,,1.6%,,,21,23,0,0,0,22
-Falinks,261,stat_points,9,,1.1%,,,0,32,2,0,0,32
-Falinks,261,stat_points,10,,1.1%,,,32,2,32,0,0,0
-Falinks,261,ability,1,Defiant,91.4%,,,,,,,,
-Falinks,261,ability,2,Battle Armor,8.6%,,,,,,,,
+Falinks,258,move,1,Close Combat,95.8%,,,,,,,,
+Falinks,258,move,2,No Retreat,85.8%,,,,,,,,
+Falinks,258,move,3,Poison Jab,81.1%,,,,,,,,
+Falinks,258,move,4,Throat Chop,34.4%,,,,,,,,
+Falinks,258,move,5,Knock Off,33.0%,,,,,,,,
+Falinks,258,move,6,First Impression,22.6%,,,,,,,,
+Falinks,258,move,7,Rock Slide,12.3%,,,,,,,,
+Falinks,258,move,8,High Horsepower,10.4%,,,,,,,,
+Falinks,258,move,9,Iron Head,9.9%,,,,,,,,
+Falinks,258,move,10,Endure,3.3%,,,,,,,,
+Falinks,258,held_item,1,Falinksite,93.9%,,,,,,,,
+Falinks,258,held_item,2,Quick Claw,3.3%,,,,,,,,
+Falinks,258,held_item,3,Choice Band,2.4%,,,,,,,,
+Falinks,258,held_item,4,Life Orb,0.5%,,,,,,,,
+Falinks,258,teammate,1,Corviknight,,,,,,,,,
+Falinks,258,teammate,2,Regieleki,,,,,,,,,
+Falinks,258,teammate,3,Sableye,,,,,,,,,
+Falinks,258,teammate,4,Cobalion,,,,,,,,,
+Falinks,258,teammate,5,Regice,,,,,,,,,
+Falinks,258,teammate,6,Beedrill,,,,,,,,,
+Falinks,258,teammate,7,Milotic,,,,,,,,,
+Falinks,258,teammate,8,Kleavor,,,,,,,,,
+Falinks,258,teammate,9,Golurk,,,,,,,,,
+Falinks,258,teammate,10,Latios,,,,,,,,,
+Falinks,258,stat_alignment,1,Adamant,52.8%,Attack,Sp. Atk,,,,,,
+Falinks,258,stat_alignment,2,Jolly,46.2%,Speed,Sp. Atk,,,,,,
+Falinks,258,stat_alignment,3,Impish,0.9%,Defense,Sp. Atk,,,,,,
+Falinks,258,stat_points,1,,49.5%,,,2,32,0,0,0,32
+Falinks,258,stat_points,2,,13.2%,,,1,32,0,0,1,32
+Falinks,258,stat_points,3,,9.4%,,,6,32,0,0,0,28
+Falinks,258,stat_points,4,,9.4%,,,8,32,5,0,0,21
+Falinks,258,stat_points,5,,5.2%,,,29,32,1,0,0,4
+Falinks,258,stat_points,6,,3.3%,,,32,32,0,0,0,2
+Falinks,258,stat_points,7,,1.9%,,,20,30,0,0,1,15
+Falinks,258,stat_points,8,,1.4%,,,0,32,0,0,2,32
+Falinks,258,stat_points,9,,1.4%,,,0,32,2,0,0,32
+Falinks,258,stat_points,10,,1.4%,,,21,23,0,0,0,22
+Falinks,258,ability,1,Defiant,92.5%,,,,,,,,
+Falinks,258,ability,2,Battle Armor,7.5%,,,,,,,,

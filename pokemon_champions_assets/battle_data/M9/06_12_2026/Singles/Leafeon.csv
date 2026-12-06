@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Leafeon,220,move,1,Play Rough,75.2%,,,,,,,,
-Leafeon,220,move,2,Knock Off,72.0%,,,,,,,,
-Leafeon,220,move,3,Leaf Blade,52.3%,,,,,,,,
-Leafeon,220,move,4,Solar Blade,47.7%,,,,,,,,
-Leafeon,220,move,5,Swords Dance,31.7%,,,,,,,,
-Leafeon,220,move,6,Weather Ball,25.9%,,,,,,,,
-Leafeon,220,move,7,Leech Seed,12.8%,,,,,,,,
-Leafeon,220,move,8,Substitute,12.7%,,,,,,,,
-Leafeon,220,move,9,Dig,10.1%,,,,,,,,
-Leafeon,220,move,10,Yawn,9.9%,,,,,,,,
-Leafeon,220,held_item,1,Life Orb,43.2%,,,,,,,,
-Leafeon,220,held_item,2,Focus Sash,13.8%,,,,,,,,
-Leafeon,220,held_item,3,Choice Band,12.1%,,,,,,,,
-Leafeon,220,held_item,4,Leftovers,8.8%,,,,,,,,
-Leafeon,220,held_item,5,Rocky Helmet,8.8%,,,,,,,,
-Leafeon,220,held_item,6,Chesto Berry,4.3%,,,,,,,,
-Leafeon,220,held_item,7,Lum Berry,3.0%,,,,,,,,
-Leafeon,220,held_item,8,Miracle Seed,2.3%,,,,,,,,
-Leafeon,220,held_item,9,Sitrus Berry,1.0%,,,,,,,,
-Leafeon,220,held_item,10,Choice Scarf,0.9%,,,,,,,,
-Leafeon,220,teammate,1,Charizard,,,,,,,,,
-Leafeon,220,teammate,2,Primarina,,,,,,,,,
-Leafeon,220,teammate,3,Torkoal,,,,,,,,,
-Leafeon,220,teammate,4,Garchomp,,,,,,,,,
-Leafeon,220,teammate,5,Heatran,,,,,,,,,
-Leafeon,220,teammate,6,Sylveon,,,,,,,,,
-Leafeon,220,teammate,7,Latias,,,,,,,,,
-Leafeon,220,teammate,8,Umbreon,,,,,,,,,
-Leafeon,220,teammate,9,Vaporeon,,,,,,,,,
-Leafeon,220,teammate,10,Archaludon,,,,,,,,,
-Leafeon,220,stat_alignment,1,Adamant,42.1%,Attack,Sp. Atk,,,,,,
-Leafeon,220,stat_alignment,2,Jolly,26.1%,Speed,Sp. Atk,,,,,,
-Leafeon,220,stat_alignment,3,Naughty,16.9%,Attack,Sp. Def,,,,,,
-Leafeon,220,stat_alignment,4,Impish,11.1%,Defense,Sp. Atk,,,,,,
-Leafeon,220,stat_alignment,5,Bold,2.6%,Defense,Attack,,,,,,
-Leafeon,220,stat_alignment,6,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
-Leafeon,220,stat_alignment,7,Naive,0.1%,Speed,Sp. Def,,,,,,
-Leafeon,220,stat_points,1,,12.1%,,,0,30,0,6,0,30
-Leafeon,220,stat_points,2,,11.7%,,,1,32,1,0,0,32
-Leafeon,220,stat_points,3,,9.7%,,,0,32,2,0,0,32
-Leafeon,220,stat_points,4,,9.1%,,,9,32,0,0,0,25
-Leafeon,220,stat_points,5,,6.5%,,,2,32,0,0,0,32
-Leafeon,220,stat_points,6,,6.2%,,,25,32,1,0,0,8
-Leafeon,220,stat_points,7,,5.5%,,,31,0,32,0,3,0
-Leafeon,220,stat_points,8,,5.3%,,,0,32,0,0,2,32
-Leafeon,220,stat_points,9,,3.9%,,,0,30,20,0,0,16
-Leafeon,220,stat_points,10,,3.0%,,,3,32,0,0,0,31
-Leafeon,220,ability,1,Chlorophyll,95.8%,,,,,,,,
-Leafeon,220,ability,2,Leaf Guard,4.2%,,,,,,,,
+Leafeon,219,move,1,Play Rough,75.2%,,,,,,,,
+Leafeon,219,move,2,Knock Off,68.8%,,,,,,,,
+Leafeon,219,move,3,Leaf Blade,49.9%,,,,,,,,
+Leafeon,219,move,4,Solar Blade,49.2%,,,,,,,,
+Leafeon,219,move,5,Swords Dance,30.2%,,,,,,,,
+Leafeon,219,move,6,Weather Ball,29.6%,,,,,,,,
+Leafeon,219,move,7,Leech Seed,12.2%,,,,,,,,
+Leafeon,219,move,8,Substitute,11.7%,,,,,,,,
+Leafeon,219,move,9,Yawn,10.6%,,,,,,,,
+Leafeon,219,move,10,Dig,9.0%,,,,,,,,
+Leafeon,219,held_item,1,Life Orb,44.8%,,,,,,,,
+Leafeon,219,held_item,2,Focus Sash,14.5%,,,,,,,,
+Leafeon,219,held_item,3,Choice Band,11.0%,,,,,,,,
+Leafeon,219,held_item,4,Rocky Helmet,8.1%,,,,,,,,
+Leafeon,219,held_item,5,Leftovers,8.0%,,,,,,,,
+Leafeon,219,held_item,6,Chesto Berry,3.7%,,,,,,,,
+Leafeon,219,held_item,7,Lum Berry,3.0%,,,,,,,,
+Leafeon,219,held_item,8,Miracle Seed,2.0%,,,,,,,,
+Leafeon,219,held_item,9,Sitrus Berry,1.5%,,,,,,,,
+Leafeon,219,held_item,10,Assault Vest,1.1%,,,,,,,,
+Leafeon,219,teammate,1,Charizard,,,,,,,,,
+Leafeon,219,teammate,2,Torkoal,,,,,,,,,
+Leafeon,219,teammate,3,Garchomp,,,,,,,,,
+Leafeon,219,teammate,4,Primarina,,,,,,,,,
+Leafeon,219,teammate,5,Heatran,,,,,,,,,
+Leafeon,219,teammate,6,Sylveon,,,,,,,,,
+Leafeon,219,teammate,7,Vaporeon,,,,,,,,,
+Leafeon,219,teammate,8,Umbreon,,,,,,,,,
+Leafeon,219,teammate,9,Latias,,,,,,,,,
+Leafeon,219,teammate,10,Ninetales,,,,,,,,,
+Leafeon,219,stat_alignment,1,Adamant,41.3%,Attack,Sp. Atk,,,,,,
+Leafeon,219,stat_alignment,2,Jolly,24.4%,Speed,Sp. Atk,,,,,,
+Leafeon,219,stat_alignment,3,Naughty,18.5%,Attack,Sp. Def,,,,,,
+Leafeon,219,stat_alignment,4,Impish,10.7%,Defense,Sp. Atk,,,,,,
+Leafeon,219,stat_alignment,5,Bold,2.3%,Defense,Attack,,,,,,
+Leafeon,219,stat_alignment,6,Modest,1.6%,Sp. Atk,Attack,,,,,,
+Leafeon,219,stat_alignment,7,Careful,1.0%,Sp. Def,Sp. Atk,,,,,,
+Leafeon,219,stat_alignment,8,Naive,0.1%,Speed,Sp. Def,,,,,,
+Leafeon,219,stat_points,1,,11.3%,,,1,32,1,0,0,32
+Leafeon,219,stat_points,2,,11.0%,,,0,30,0,6,0,30
+Leafeon,219,stat_points,3,,10.0%,,,9,32,0,0,0,25
+Leafeon,219,stat_points,4,,9.1%,,,0,32,2,0,0,32
+Leafeon,219,stat_points,5,,5.5%,,,2,32,0,0,0,32
+Leafeon,219,stat_points,6,,5.3%,,,25,32,1,0,0,8
+Leafeon,219,stat_points,7,,4.9%,,,31,0,32,0,3,0
+Leafeon,219,stat_points,8,,4.6%,,,0,32,0,0,2,32
+Leafeon,219,stat_points,9,,3.7%,,,0,30,20,0,0,16
+Leafeon,219,stat_points,10,,3.6%,,,3,32,0,0,0,31
+Leafeon,219,ability,1,Chlorophyll,95.7%,,,,,,,,
+Leafeon,219,ability,2,Leaf Guard,4.3%,,,,,,,,

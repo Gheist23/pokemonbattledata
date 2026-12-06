@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowstic,231,move,1,Light Screen,88.7%,,,,,,,,
-Meowstic,231,move,2,Reflect,85.8%,,,,,,,,
-Meowstic,231,move,3,Yawn,78.6%,,,,,,,,
-Meowstic,231,move,4,Thunder Wave,28.5%,,,,,,,,
-Meowstic,231,move,5,Rain Dance,19.9%,,,,,,,,
-Meowstic,231,move,6,Psychic Noise,18.9%,,,,,,,,
-Meowstic,231,move,7,Psychic,15.4%,,,,,,,,
-Meowstic,231,move,8,Fake Out,10.5%,,,,,,,,
-Meowstic,231,move,9,Alluring Voice,8.2%,,,,,,,,
-Meowstic,231,move,10,Baton Pass,7.2%,,,,,,,,
-Meowstic,231,held_item,1,Light Clay,67.8%,,,,,,,,
-Meowstic,231,held_item,2,Eject Button,20.1%,,,,,,,,
-Meowstic,231,held_item,3,Focus Sash,3.1%,,,,,,,,
-Meowstic,231,held_item,4,Heat Rock,2.7%,,,,,,,,
-Meowstic,231,held_item,5,Terrain Extender,2.3%,,,,,,,,
-Meowstic,231,held_item,6,Iron Ball,1.6%,,,,,,,,
-Meowstic,231,held_item,7,Meowsticite,1.4%,,,,,,,,
-Meowstic,231,held_item,8,Sitrus Berry,0.8%,,,,,,,,
-Meowstic,231,held_item,9,Red Card,0.2%,,,,,,,,
-Meowstic,231,teammate,1,Garchomp,,,,,,,,,
-Meowstic,231,teammate,2,Zangoose,,,,,,,,,
-Meowstic,231,teammate,3,Lucario,,,,,,,,,
-Meowstic,231,teammate,4,Archaludon,,,,,,,,,
-Meowstic,231,teammate,5,Gyarados,,,,,,,,,
-Meowstic,231,teammate,6,Greninja,,,,,,,,,
-Meowstic,231,teammate,7,Tatsugiri,,,,,,,,,
-Meowstic,231,teammate,8,Sylveon,,,,,,,,,
-Meowstic,231,teammate,9,Heatran,,,,,,,,,
-Meowstic,231,teammate,10,Meowscarada,,,,,,,,,
-Meowstic,231,stat_alignment,1,Bold,52.8%,Defense,Attack,,,,,,
-Meowstic,231,stat_alignment,2,Calm,32.2%,Sp. Def,Attack,,,,,,
-Meowstic,231,stat_alignment,3,Timid,8.2%,Speed,Attack,,,,,,
-Meowstic,231,stat_alignment,4,Jolly,3.9%,Speed,Sp. Atk,,,,,,
-Meowstic,231,stat_alignment,5,Modest,2.1%,Sp. Atk,Attack,,,,,,
-Meowstic,231,stat_alignment,6,Sassy,0.8%,Sp. Def,Speed,,,,,,
-Meowstic,231,stat_points,1,,35.1%,,,32,0,32,0,2,0
-Meowstic,231,stat_points,2,,12.7%,,,32,0,5,0,29,0
-Meowstic,231,stat_points,3,,12.5%,,,32,0,24,0,10,0
-Meowstic,231,stat_points,4,,10.9%,,,32,0,21,0,12,1
-Meowstic,231,stat_points,5,,8.2%,,,32,0,25,0,9,0
-Meowstic,231,stat_points,6,,4.5%,,,32,0,2,0,0,32
-Meowstic,231,stat_points,7,,3.9%,,,32,7,0,0,0,27
-Meowstic,231,stat_points,8,,3.1%,,,2,0,0,32,0,32
-Meowstic,231,stat_points,9,,2.3%,,,32,0,14,0,20,0
-Meowstic,231,stat_points,10,,1.2%,,,32,0,32,2,0,0
-Meowstic,231,ability,1,Prankster,99.0%,,,,,,,,
-Meowstic,231,ability,2,Infiltrator,1.0%,,,,,,,,
+Meowstic,230,move,1,Light Screen,84.0%,,,,,,,,
+Meowstic,230,move,2,Reflect,82.8%,,,,,,,,
+Meowstic,230,move,3,Yawn,77.1%,,,,,,,,
+Meowstic,230,move,4,Thunder Wave,25.5%,,,,,,,,
+Meowstic,230,move,5,Psychic Noise,22.9%,,,,,,,,
+Meowstic,230,move,6,Rain Dance,16.7%,,,,,,,,
+Meowstic,230,move,7,Psychic,15.5%,,,,,,,,
+Meowstic,230,move,8,Alluring Voice,11.5%,,,,,,,,
+Meowstic,230,move,9,Baton Pass,8.5%,,,,,,,,
+Meowstic,230,move,10,Fake Out,8.3%,,,,,,,,
+Meowstic,230,held_item,1,Light Clay,61.2%,,,,,,,,
+Meowstic,230,held_item,2,Eject Button,21.9%,,,,,,,,
+Meowstic,230,held_item,3,Meowsticite,4.4%,,,,,,,,
+Meowstic,230,held_item,4,Terrain Extender,2.8%,,,,,,,,
+Meowstic,230,held_item,5,Focus Sash,2.5%,,,,,,,,
+Meowstic,230,held_item,6,Iron Ball,2.5%,,,,,,,,
+Meowstic,230,held_item,7,Heat Rock,2.1%,,,,,,,,
+Meowstic,230,held_item,8,Red Card,1.1%,,,,,,,,
+Meowstic,230,held_item,9,Rocky Helmet,0.8%,,,,,,,,
+Meowstic,230,held_item,10,Sitrus Berry,0.7%,,,,,,,,
+Meowstic,230,teammate,1,Garchomp,,,,,,,,,
+Meowstic,230,teammate,2,Zangoose,,,,,,,,,
+Meowstic,230,teammate,3,Lucario,,,,,,,,,
+Meowstic,230,teammate,4,Archaludon,,,,,,,,,
+Meowstic,230,teammate,5,Gyarados,,,,,,,,,
+Meowstic,230,teammate,6,Tatsugiri,,,,,,,,,
+Meowstic,230,teammate,7,Sylveon,,,,,,,,,
+Meowstic,230,teammate,8,Heatran,,,,,,,,,
+Meowstic,230,teammate,9,Greninja,,,,,,,,,
+Meowstic,230,teammate,10,Primarina,,,,,,,,,
+Meowstic,230,stat_alignment,1,Bold,52.9%,Defense,Attack,,,,,,
+Meowstic,230,stat_alignment,2,Calm,31.8%,Sp. Def,Attack,,,,,,
+Meowstic,230,stat_alignment,3,Timid,9.2%,Speed,Attack,,,,,,
+Meowstic,230,stat_alignment,4,Jolly,3.1%,Speed,Sp. Atk,,,,,,
+Meowstic,230,stat_alignment,5,Modest,1.6%,Sp. Atk,Attack,,,,,,
+Meowstic,230,stat_alignment,6,Quiet,0.8%,Sp. Atk,Speed,,,,,,
+Meowstic,230,stat_alignment,7,Sassy,0.7%,Sp. Def,Speed,,,,,,
+Meowstic,230,stat_points,1,,34.0%,,,32,0,32,0,2,0
+Meowstic,230,stat_points,2,,12.3%,,,32,0,21,0,12,1
+Meowstic,230,stat_points,3,,12.3%,,,32,0,24,0,10,0
+Meowstic,230,stat_points,4,,10.1%,,,32,0,5,0,29,0
+Meowstic,230,stat_points,5,,8.0%,,,32,0,25,0,9,0
+Meowstic,230,stat_points,6,,4.4%,,,32,0,2,0,0,32
+Meowstic,230,stat_points,7,,3.1%,,,32,7,0,0,0,27
+Meowstic,230,stat_points,8,,2.5%,,,2,0,0,32,0,32
+Meowstic,230,stat_points,9,,2.3%,,,32,0,2,0,32,0
+Meowstic,230,stat_points,10,,1.8%,,,32,0,14,0,20,0
+Meowstic,230,ability,1,Prankster,97.7%,,,,,,,,
+Meowstic,230,ability,2,Infiltrator,2.3%,,,,,,,,

@@ -1,42 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beartic,271,move,1,Earthquake,80.2%,,,,,,,,
-Beartic,271,move,2,Close Combat,73.8%,,,,,,,,
-Beartic,271,move,3,Icicle Crash,65.1%,,,,,,,,
-Beartic,271,move,4,Liquidation,38.1%,,,,,,,,
-Beartic,271,move,5,Aqua Jet,31.0%,,,,,,,,
-Beartic,271,move,6,Icicle Spear,20.6%,,,,,,,,
-Beartic,271,move,7,Play Rough,13.5%,,,,,,,,
-Beartic,271,move,8,Yawn,11.9%,,,,,,,,
-Beartic,271,move,9,Endeavor,11.9%,,,,,,,,
-Beartic,271,move,10,Reversal,11.1%,,,,,,,,
-Beartic,271,held_item,1,Life Orb,55.6%,,,,,,,,
-Beartic,271,held_item,2,Choice Band,16.7%,,,,,,,,
-Beartic,271,held_item,3,Focus Sash,14.3%,,,,,,,,
-Beartic,271,held_item,4,Bright Powder,11.1%,,,,,,,,
-Beartic,271,held_item,5,Sitrus Berry,0.8%,,,,,,,,
-Beartic,271,held_item,6,Expert Belt,0.8%,,,,,,,,
-Beartic,271,held_item,7,Choice Scarf,0.8%,,,,,,,,
-Beartic,271,teammate,1,Pelipper,,,,,,,,,
-Beartic,271,teammate,2,Golisopod,,,,,,,,,
-Beartic,271,teammate,3,Swampert,,,,,,,,,
-Beartic,271,teammate,4,Archaludon,,,,,,,,,
-Beartic,271,teammate,5,Sharpedo,,,,,,,,,
-Beartic,271,teammate,6,Regice,,,,,,,,,
-Beartic,271,teammate,7,Vanilluxe,,,,,,,,,
-Beartic,271,teammate,8,Goodra,,,,,,,,,
-Beartic,271,teammate,9,Avalugg,,,,,,,,,
-Beartic,271,teammate,10,Politoed,,,,,,,,,
-Beartic,271,stat_alignment,1,Jolly,84.9%,Speed,Sp. Atk,,,,,,
-Beartic,271,stat_alignment,2,Brave,9.5%,Attack,Speed,,,,,,
-Beartic,271,stat_alignment,3,Adamant,5.6%,Attack,Sp. Atk,,,,,,
-Beartic,271,stat_points,1,,49.2%,,,2,32,0,0,0,32
-Beartic,271,stat_points,2,,16.7%,,,0,32,2,0,0,32
-Beartic,271,stat_points,3,,16.7%,,,1,32,1,0,0,32
-Beartic,271,stat_points,4,,8.7%,,,32,32,2,0,0,0
-Beartic,271,stat_points,5,,4.0%,,,0,32,0,0,2,32
-Beartic,271,stat_points,6,,2.4%,,,1,32,0,0,1,32
-Beartic,271,stat_points,7,,1.6%,,,32,32,0,0,0,2
-Beartic,271,stat_points,8,,0.8%,,,31,32,3,0,0,0
-Beartic,271,ability,1,Swift Swim,46.8%,,,,,,,,
-Beartic,271,ability,2,Slush Rush,42.1%,,,,,,,,
-Beartic,271,ability,3,Snow Cloak,11.1%,,,,,,,,
+Beartic,265,move,1,Earthquake,69.2%,,,,,,,,
+Beartic,265,move,2,Close Combat,64.9%,,,,,,,,
+Beartic,265,move,3,Icicle Crash,49.7%,,,,,,,,
+Beartic,265,move,4,Aqua Jet,41.1%,,,,,,,,
+Beartic,265,move,5,Liquidation,31.4%,,,,,,,,
+Beartic,265,move,6,Yawn,25.4%,,,,,,,,
+Beartic,265,move,7,Endeavor,25.4%,,,,,,,,
+Beartic,265,move,8,Icicle Spear,16.8%,,,,,,,,
+Beartic,265,move,9,Protect,15.7%,,,,,,,,
+Beartic,265,move,10,Play Rough,15.7%,,,,,,,,
+Beartic,265,held_item,1,Life Orb,49.7%,,,,,,,,
+Beartic,265,held_item,2,Focus Sash,27.0%,,,,,,,,
+Beartic,265,held_item,3,Choice Band,14.1%,,,,,,,,
+Beartic,265,held_item,4,Bright Powder,7.6%,,,,,,,,
+Beartic,265,held_item,5,Sitrus Berry,0.5%,,,,,,,,
+Beartic,265,held_item,6,Expert Belt,0.5%,,,,,,,,
+Beartic,265,held_item,7,Choice Scarf,0.5%,,,,,,,,
+Beartic,265,teammate,1,Regice,,,,,,,,,
+Beartic,265,teammate,2,Pelipper,,,,,,,,,
+Beartic,265,teammate,3,Vanilluxe,,,,,,,,,
+Beartic,265,teammate,4,Avalugg,,,,,,,,,
+Beartic,265,teammate,5,Cryogonal,,,,,,,,,
+Beartic,265,teammate,6,Golisopod,,,,,,,,,
+Beartic,265,teammate,7,Archaludon,,,,,,,,,
+Beartic,265,teammate,8,Swampert,,,,,,,,,
+Beartic,265,teammate,9,Glaceon,,,,,,,,,
+Beartic,265,teammate,10,Ninetales-Alola,,,,,,,,,
+Beartic,265,stat_alignment,1,Jolly,89.7%,Speed,Sp. Atk,,,,,,
+Beartic,265,stat_alignment,2,Brave,6.5%,Attack,Speed,,,,,,
+Beartic,265,stat_alignment,3,Adamant,3.8%,Attack,Sp. Atk,,,,,,
+Beartic,265,stat_points,1,,59.5%,,,2,32,0,0,0,32
+Beartic,265,stat_points,2,,14.1%,,,1,32,1,0,0,32
+Beartic,265,stat_points,3,,13.0%,,,0,32,2,0,0,32
+Beartic,265,stat_points,4,,5.9%,,,32,32,2,0,0,0
+Beartic,265,stat_points,5,,3.8%,,,0,32,0,0,2,32
+Beartic,265,stat_points,6,,1.6%,,,1,32,0,0,1,32
+Beartic,265,stat_points,7,,1.1%,,,32,32,0,0,0,2
+Beartic,265,stat_points,8,,0.5%,,,4,30,0,0,0,32
+Beartic,265,stat_points,9,,0.5%,,,31,32,3,0,0,0
+Beartic,265,ability,1,Slush Rush,53.0%,,,,,,,,
+Beartic,265,ability,2,Swift Swim,39.5%,,,,,,,,
+Beartic,265,ability,3,Snow Cloak,7.6%,,,,,,,,

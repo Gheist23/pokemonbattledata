@@ -1,44 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Meganium,66,move,1,Solar Beam,98.3%,,,,,,,,
-Meganium,66,move,2,Dazzling Gleam,90.8%,,,,,,,,
-Meganium,66,move,3,Weather Ball,89.7%,,,,,,,,
-Meganium,66,move,4,Protect,84.7%,,,,,,,,
-Meganium,66,move,5,Earth Power,25.4%,,,,,,,,
-Meganium,66,move,6,Synthesis,4.2%,,,,,,,,
-Meganium,66,move,7,Curse,3.3%,,,,,,,,
-Meganium,66,move,8,Pollen Puff,1.1%,,,,,,,,
-Meganium,66,move,9,Ancient Power,0.4%,,,,,,,,
-Meganium,66,move,10,Leaf Storm,0.3%,,,,,,,,
+Meganium,66,move,2,Dazzling Gleam,90.6%,,,,,,,,
+Meganium,66,move,3,Weather Ball,89.4%,,,,,,,,
+Meganium,66,move,4,Protect,85.1%,,,,,,,,
+Meganium,66,move,5,Earth Power,25.6%,,,,,,,,
+Meganium,66,move,6,Synthesis,4.1%,,,,,,,,
+Meganium,66,move,7,Curse,3.0%,,,,,,,,
+Meganium,66,move,8,Pollen Puff,1.0%,,,,,,,,
+Meganium,66,move,9,Leech Seed,0.5%,,,,,,,,
+Meganium,66,move,10,Ancient Power,0.4%,,,,,,,,
 Meganium,66,held_item,1,Meganiumite,99.7%,,,,,,,,
+Meganium,66,held_item,2,Leftovers,0.0%,,,,,,,,
 Meganium,66,teammate,1,Sneasler,,,,,,,,,
 Meganium,66,teammate,2,Farigiraf,,,,,,,,,
-Meganium,66,teammate,3,Heatran,,,,,,,,,
-Meganium,66,teammate,4,Pelipper,,,,,,,,,
+Meganium,66,teammate,3,Pelipper,,,,,,,,,
+Meganium,66,teammate,4,Heatran,,,,,,,,,
 Meganium,66,teammate,5,Regieleki,,,,,,,,,
 Meganium,66,teammate,6,Indeedee-F,,,,,,,,,
-Meganium,66,teammate,7,Regidrago,,,,,,,,,
-Meganium,66,teammate,8,Archaludon,,,,,,,,,
+Meganium,66,teammate,7,Archaludon,,,,,,,,,
+Meganium,66,teammate,8,Regidrago,,,,,,,,,
 Meganium,66,teammate,9,Rillaboom,,,,,,,,,
-Meganium,66,teammate,10,Basculegion,,,,,,,,,
-Meganium,66,stat_alignment,1,Modest,77.3%,Sp. Atk,Attack,,,,,,
-Meganium,66,stat_alignment,2,Quiet,12.4%,Sp. Atk,Speed,,,,,,
-Meganium,66,stat_alignment,3,Timid,8.3%,Speed,Attack,,,,,,
-Meganium,66,stat_alignment,4,Calm,1.0%,Sp. Def,Attack,,,,,,
+Meganium,66,teammate,10,Garchomp,,,,,,,,,
+Meganium,66,stat_alignment,1,Modest,77.2%,Sp. Atk,Attack,,,,,,
+Meganium,66,stat_alignment,2,Quiet,12.1%,Sp. Atk,Speed,,,,,,
+Meganium,66,stat_alignment,3,Timid,8.1%,Speed,Attack,,,,,,
+Meganium,66,stat_alignment,4,Calm,1.7%,Sp. Def,Attack,,,,,,
 Meganium,66,stat_alignment,5,Sassy,0.4%,Sp. Def,Speed,,,,,,
 Meganium,66,stat_alignment,6,Bold,0.1%,Defense,Attack,,,,,,
 Meganium,66,stat_alignment,7,Hasty,0.1%,Speed,Defense,,,,,,
 Meganium,66,stat_alignment,8,Mild,0.1%,Sp. Atk,Defense,,,,,,
 Meganium,66,stat_alignment,9,Quirky,0.1%,,,,,,,,
 Meganium,66,stat_alignment,10,Adamant,0.0%,Attack,Sp. Atk,,,,,,
-Meganium,66,stat_points,1,,14.4%,,,32,0,0,32,0,2
-Meganium,66,stat_points,2,,11.5%,,,32,0,1,32,1,0
-Meganium,66,stat_points,3,,7.3%,,,32,0,0,32,2,0
-Meganium,66,stat_points,4,,6.4%,,,2,0,0,32,0,32
-Meganium,66,stat_points,5,,5.5%,,,32,0,2,32,0,0
-Meganium,66,stat_points,6,,2.0%,,,28,0,0,32,0,6
-Meganium,66,stat_points,7,,1.5%,,,18,0,0,32,0,16
-Meganium,66,stat_points,8,,1.2%,,,20,0,0,32,0,14
-Meganium,66,stat_points,9,,1.2%,,,26,0,0,32,0,8
-Meganium,66,stat_points,10,,1.1%,,,32,0,0,31,0,3
-Meganium,66,ability,1,Leaf Guard,54.1%,,,,,,,,
-Meganium,66,ability,2,Overgrow,45.9%,,,,,,,,
+Meganium,66,stat_points,1,,14.0%,,,32,0,0,32,0,2
+Meganium,66,stat_points,2,,11.2%,,,32,0,1,32,1,0
+Meganium,66,stat_points,3,,7.6%,,,32,0,0,32,2,0
+Meganium,66,stat_points,4,,6.2%,,,2,0,0,32,0,32
+Meganium,66,stat_points,5,,5.6%,,,32,0,2,32,0,0
+Meganium,66,stat_points,6,,1.8%,,,28,0,0,32,0,6
+Meganium,66,stat_points,7,,1.5%,,,26,0,0,32,0,8
+Meganium,66,stat_points,8,,1.5%,,,18,0,0,32,0,16
+Meganium,66,stat_points,9,,1.2%,,,20,0,0,32,0,14
+Meganium,66,stat_points,10,,1.1%,,,4,0,0,32,0,30
+Meganium,66,ability,1,Leaf Guard,53.6%,,,,,,,,
+Meganium,66,ability,2,Overgrow,46.4%,,,,,,,,

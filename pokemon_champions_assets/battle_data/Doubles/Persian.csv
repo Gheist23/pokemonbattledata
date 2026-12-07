@@ -1,37 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Persian,270,move,1,Fake Out,100.0%,,,,,,,,
-Persian,270,move,2,Icy Wind,59.5%,,,,,,,,
-Persian,270,move,3,Screech,50.0%,,,,,,,,
-Persian,270,move,4,Feint,44.0%,,,,,,,,
-Persian,270,move,5,Endeavor,37.1%,,,,,,,,
-Persian,270,move,6,Aerial Ace,22.4%,,,,,,,,
-Persian,270,move,7,Bite,22.4%,,,,,,,,
-Persian,270,move,8,Covet,15.5%,,,,,,,,
-Persian,270,move,9,Thief,12.9%,,,,,,,,
-Persian,270,move,10,Thunder Wave,10.3%,,,,,,,,
-Persian,270,held_item,1,Focus Sash,56.0%,,,,,,,,
-Persian,270,held_item,2,Silk Scarf,19.0%,,,,,,,,
-Persian,270,held_item,3,Normal Gem,12.9%,,,,,,,,
-Persian,270,held_item,4,Life Orb,12.1%,,,,,,,,
-Persian,270,teammate,1,Indeedee,,,,,,,,,
-Persian,270,teammate,2,Snorlax,,,,,,,,,
-Persian,270,teammate,3,Farigiraf,,,,,,,,,
-Persian,270,teammate,4,Audino,,,,,,,,,
-Persian,270,teammate,5,Zangoose,,,,,,,,,
-Persian,270,teammate,6,Tauros-Paldea-Combat,,,,,,,,,
-Persian,270,teammate,7,Staraptor,,,,,,,,,
-Persian,270,teammate,8,Garchomp,,,,,,,,,
-Persian,270,teammate,9,Eelektross,,,,,,,,,
-Persian,270,teammate,10,Decidueye,,,,,,,,,
-Persian,270,stat_alignment,1,Hasty,50.0%,Speed,Defense,,,,,,
-Persian,270,stat_alignment,2,Adamant,29.3%,Attack,Sp. Atk,,,,,,
-Persian,270,stat_alignment,3,Jolly,8.6%,Speed,Sp. Atk,,,,,,
-Persian,270,stat_alignment,4,Naughty,8.6%,Attack,Sp. Def,,,,,,
-Persian,270,stat_alignment,5,Timid,3.4%,Speed,Attack,,,,,,
-Persian,270,stat_points,1,,34.5%,,,0,0,0,32,0,32
-Persian,270,stat_points,2,,34.5%,,,2,32,0,0,0,32
-Persian,270,stat_points,3,,15.5%,,,0,2,0,32,0,32
-Persian,270,stat_points,4,,12.1%,,,0,32,2,0,0,32
-Persian,270,stat_points,5,,2.6%,,,2,0,0,32,0,32
-Persian,270,stat_points,6,,0.9%,,,32,0,0,2,0,32
-Persian,270,ability,1,Technician,100.0%,,,,,,,,
+Persian,271,move,1,Fake Out,100.0%,,,,,,,,
+Persian,271,move,2,Icy Wind,57.0%,,,,,,,,
+Persian,271,move,3,Screech,47.9%,,,,,,,,
+Persian,271,move,4,Feint,45.5%,,,,,,,,
+Persian,271,move,5,Endeavor,35.5%,,,,,,,,
+Persian,271,move,6,Aerial Ace,21.5%,,,,,,,,
+Persian,271,move,7,Bite,21.5%,,,,,,,,
+Persian,271,move,8,Covet,14.9%,,,,,,,,
+Persian,271,move,9,Thief,12.4%,,,,,,,,
+Persian,271,move,10,Thunder Wave,9.9%,,,,,,,,
+Persian,271,held_item,1,Focus Sash,53.7%,,,,,,,,
+Persian,271,held_item,2,Silk Scarf,19.0%,,,,,,,,
+Persian,271,held_item,3,Life Orb,12.4%,,,,,,,,
+Persian,271,held_item,4,Normal Gem,12.4%,,,,,,,,
+Persian,271,held_item,5,Toxic Orb,2.5%,,,,,,,,
+Persian,271,teammate,1,Indeedee,,,,,,,,,
+Persian,271,teammate,2,Snorlax,,,,,,,,,
+Persian,271,teammate,3,Farigiraf,,,,,,,,,
+Persian,271,teammate,4,Audino,,,,,,,,,
+Persian,271,teammate,5,Zangoose,,,,,,,,,
+Persian,271,teammate,6,Tauros-Paldea-Combat,,,,,,,,,
+Persian,271,teammate,7,Staraptor,,,,,,,,,
+Persian,271,teammate,8,Garchomp,,,,,,,,,
+Persian,271,teammate,9,Eelektross,,,,,,,,,
+Persian,271,teammate,10,Decidueye,,,,,,,,,
+Persian,271,stat_alignment,1,Hasty,50.4%,Speed,Defense,,,,,,
+Persian,271,stat_alignment,2,Adamant,28.1%,Attack,Sp. Atk,,,,,,
+Persian,271,stat_alignment,3,Jolly,9.1%,Speed,Sp. Atk,,,,,,
+Persian,271,stat_alignment,4,Naughty,8.3%,Attack,Sp. Def,,,,,,
+Persian,271,stat_alignment,5,Timid,3.3%,Speed,Attack,,,,,,
+Persian,271,stat_alignment,6,Lonely,0.8%,Attack,Defense,,,,,,
+Persian,271,stat_points,1,,35.5%,,,2,32,0,0,0,32
+Persian,271,stat_points,2,,33.1%,,,0,0,0,32,0,32
+Persian,271,stat_points,3,,14.9%,,,0,2,0,32,0,32
+Persian,271,stat_points,4,,11.6%,,,0,32,2,0,0,32
+Persian,271,stat_points,5,,2.5%,,,2,0,0,32,0,32
+Persian,271,stat_points,6,,0.8%,,,0,30,0,0,11,25
+Persian,271,stat_points,7,,0.8%,,,0,32,0,0,2,32
+Persian,271,stat_points,8,,0.8%,,,32,0,0,2,0,32
+Persian,271,ability,1,Technician,96.7%,,,,,,,,
+Persian,271,ability,2,Unnerve,3.3%,,,,,,,,

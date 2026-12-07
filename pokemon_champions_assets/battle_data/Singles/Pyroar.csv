@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pyroar,160,move,1,Flamethrower,88.1%,,,,,,,,
-Pyroar,160,move,2,Scorching Sands,58.7%,,,,,,,,
-Pyroar,160,move,3,Overheat,55.1%,,,,,,,,
-Pyroar,160,move,4,Hyper Voice,43.4%,,,,,,,,
-Pyroar,160,move,5,Yawn,40.6%,,,,,,,,
-Pyroar,160,move,6,Dark Pulse,20.3%,,,,,,,,
-Pyroar,160,move,7,Flame Charge,13.8%,,,,,,,,
-Pyroar,160,move,8,Heat Wave,12.3%,,,,,,,,
-Pyroar,160,move,9,Will-O-Wisp,10.2%,,,,,,,,
-Pyroar,160,move,10,Mud-Slap,9.9%,,,,,,,,
-Pyroar,160,held_item,1,Pyroarite,97.0%,,,,,,,,
+Pyroar,160,move,1,Flamethrower,88.5%,,,,,,,,
+Pyroar,160,move,2,Scorching Sands,58.0%,,,,,,,,
+Pyroar,160,move,3,Overheat,54.1%,,,,,,,,
+Pyroar,160,move,4,Hyper Voice,43.9%,,,,,,,,
+Pyroar,160,move,5,Yawn,40.0%,,,,,,,,
+Pyroar,160,move,6,Dark Pulse,20.4%,,,,,,,,
+Pyroar,160,move,7,Flame Charge,14.2%,,,,,,,,
+Pyroar,160,move,8,Heat Wave,12.7%,,,,,,,,
+Pyroar,160,move,9,Mud-Slap,10.4%,,,,,,,,
+Pyroar,160,move,10,Will-O-Wisp,10.2%,,,,,,,,
+Pyroar,160,held_item,1,Pyroarite,97.1%,,,,,,,,
 Pyroar,160,held_item,2,Focus Sash,0.3%,,,,,,,,
 Pyroar,160,held_item,3,Assault Vest,0.2%,,,,,,,,
 Pyroar,160,held_item,4,Wise Glasses,0.1%,,,,,,,,
@@ -24,22 +24,22 @@ Pyroar,160,teammate,6,Zangoose,,,,,,,,,
 Pyroar,160,teammate,7,Gyarados,,,,,,,,,
 Pyroar,160,teammate,8,Corviknight,,,,,,,,,
 Pyroar,160,teammate,9,Vaporeon,,,,,,,,,
-Pyroar,160,teammate,10,Gliscor,,,,,,,,,
-Pyroar,160,stat_alignment,1,Timid,55.5%,Speed,Attack,,,,,,
-Pyroar,160,stat_alignment,2,Modest,43.9%,Sp. Atk,Attack,,,,,,
+Pyroar,160,teammate,10,Latios,,,,,,,,,
+Pyroar,160,stat_alignment,1,Timid,55.2%,Speed,Attack,,,,,,
+Pyroar,160,stat_alignment,2,Modest,44.3%,Sp. Atk,Attack,,,,,,
 Pyroar,160,stat_alignment,3,Bold,0.3%,Defense,Attack,,,,,,
 Pyroar,160,stat_alignment,4,Naive,0.2%,Speed,Sp. Def,,,,,,
 Pyroar,160,stat_alignment,5,Hasty,0.1%,Speed,Defense,,,,,,
-Pyroar,160,stat_points,1,,49.9%,,,2,0,0,32,0,32
-Pyroar,160,stat_points,2,,9.9%,,,32,0,0,14,0,20
-Pyroar,160,stat_points,3,,8.6%,,,0,0,2,32,0,32
-Pyroar,160,stat_points,4,,4.8%,,,4,0,0,32,0,30
-Pyroar,160,stat_points,5,,3.6%,,,10,0,0,32,0,24
-Pyroar,160,stat_points,6,,3.3%,,,32,0,2,32,0,0
-Pyroar,160,stat_points,7,,1.8%,,,0,0,0,32,2,32
-Pyroar,160,stat_points,8,,1.6%,,,32,0,0,11,19,4
-Pyroar,160,stat_points,9,,1.4%,,,0,0,1,32,1,32
-Pyroar,160,stat_points,10,,1.2%,,,15,0,0,0,18,32
-Pyroar,160,ability,1,Unnerve,79.1%,,,,,,,,
-Pyroar,160,ability,2,Moxie,10.6%,,,,,,,,
-Pyroar,160,ability,3,Rivalry,10.3%,,,,,,,,
+Pyroar,160,stat_points,1,,50.2%,,,2,0,0,32,0,32
+Pyroar,160,stat_points,2,,10.4%,,,32,0,0,14,0,20
+Pyroar,160,stat_points,3,,8.5%,,,0,0,2,32,0,32
+Pyroar,160,stat_points,4,,4.6%,,,4,0,0,32,0,30
+Pyroar,160,stat_points,5,,3.4%,,,10,0,0,32,0,24
+Pyroar,160,stat_points,6,,3.1%,,,32,0,2,32,0,0
+Pyroar,160,stat_points,7,,1.9%,,,0,0,0,32,2,32
+Pyroar,160,stat_points,8,,1.7%,,,32,0,0,11,19,4
+Pyroar,160,stat_points,9,,1.7%,,,0,0,1,32,1,32
+Pyroar,160,stat_points,10,,1.1%,,,15,0,0,0,18,32
+Pyroar,160,ability,1,Unnerve,79.0%,,,,,,,,
+Pyroar,160,ability,2,Moxie,10.8%,,,,,,,,
+Pyroar,160,ability,3,Rivalry,10.1%,,,,,,,,

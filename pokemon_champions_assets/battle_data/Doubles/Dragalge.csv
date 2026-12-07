@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragalge,177,move,1,Sludge Bomb,78.1%,,,,,,,,
-Dragalge,177,move,2,Protect,68.1%,,,,,,,,
-Dragalge,177,move,3,Draco Meteor,55.5%,,,,,,,,
-Dragalge,177,move,4,Dragon Pulse,43.6%,,,,,,,,
-Dragalge,177,move,5,Flip Turn,22.7%,,,,,,,,
-Dragalge,177,move,6,Haze,22.4%,,,,,,,,
-Dragalge,177,move,7,Sludge Wave,21.2%,,,,,,,,
-Dragalge,177,move,8,Thunderbolt,18.4%,,,,,,,,
-Dragalge,177,move,9,Acid Spray,12.5%,,,,,,,,
-Dragalge,177,move,10,Scald,11.4%,,,,,,,,
-Dragalge,177,held_item,1,Dragalgite,52.7%,,,,,,,,
-Dragalge,177,held_item,2,Assault Vest,14.0%,,,,,,,,
-Dragalge,177,held_item,3,Life Orb,11.3%,,,,,,,,
-Dragalge,177,held_item,4,Weakness Policy,8.6%,,,,,,,,
-Dragalge,177,held_item,5,White Herb,3.9%,,,,,,,,
-Dragalge,177,held_item,6,Choice Specs,2.9%,,,,,,,,
-Dragalge,177,held_item,7,Air Balloon,1.9%,,,,,,,,
-Dragalge,177,held_item,8,Poison Barb,1.2%,,,,,,,,
-Dragalge,177,held_item,9,Dragon Fang,0.9%,,,,,,,,
-Dragalge,177,held_item,10,Payapa Berry,0.5%,,,,,,,,
-Dragalge,177,teammate,1,Farigiraf,,,,,,,,,
-Dragalge,177,teammate,2,Rillaboom,,,,,,,,,
-Dragalge,177,teammate,3,Primarina,,,,,,,,,
-Dragalge,177,teammate,4,Incineroar,,,,,,,,,
-Dragalge,177,teammate,5,Heatran,,,,,,,,,
-Dragalge,177,teammate,6,Oranguru,,,,,,,,,
-Dragalge,177,teammate,7,Camerupt,,,,,,,,,
-Dragalge,177,teammate,8,Mimikyu,,,,,,,,,
-Dragalge,177,teammate,9,Sinistcha,,,,,,,,,
-Dragalge,177,teammate,10,Indeedee-F,,,,,,,,,
-Dragalge,177,stat_alignment,1,Quiet,43.4%,Sp. Atk,Speed,,,,,,
-Dragalge,177,stat_alignment,2,Modest,32.6%,Sp. Atk,Attack,,,,,,
-Dragalge,177,stat_alignment,3,Sassy,10.2%,Sp. Def,Speed,,,,,,
-Dragalge,177,stat_alignment,4,Calm,5.5%,Sp. Def,Attack,,,,,,
-Dragalge,177,stat_alignment,5,Bold,5.4%,Defense,Attack,,,,,,
-Dragalge,177,stat_alignment,6,Relaxed,1.8%,Defense,Speed,,,,,,
-Dragalge,177,stat_alignment,7,Jolly,1.1%,Speed,Sp. Atk,,,,,,
-Dragalge,177,stat_points,1,,16.5%,,,32,0,2,32,0,0
-Dragalge,177,stat_points,2,,14.7%,,,32,0,0,32,2,0
-Dragalge,177,stat_points,3,,5.6%,,,32,0,0,2,32,0
-Dragalge,177,stat_points,4,,5.5%,,,23,0,0,29,14,0
-Dragalge,177,stat_points,5,,4.7%,,,31,0,3,0,32,0
-Dragalge,177,stat_points,6,,4.0%,,,32,0,24,10,0,0
-Dragalge,177,stat_points,7,,3.5%,,,32,0,2,0,32,0
-Dragalge,177,stat_points,8,,3.4%,,,32,0,2,29,3,0
-Dragalge,177,stat_points,9,,3.4%,,,32,0,10,24,0,0
-Dragalge,177,stat_points,10,,3.0%,,,32,0,1,3,30,0
-Dragalge,177,ability,1,Adaptability,84.2%,,,,,,,,
-Dragalge,177,ability,2,Poison Point,15.6%,,,,,,,,
-Dragalge,177,ability,3,Poison Touch,0.2%,,,,,,,,
+Dragalge,175,move,1,Sludge Bomb,76.3%,,,,,,,,
+Dragalge,175,move,2,Protect,68.7%,,,,,,,,
+Dragalge,175,move,3,Draco Meteor,53.2%,,,,,,,,
+Dragalge,175,move,4,Dragon Pulse,44.1%,,,,,,,,
+Dragalge,175,move,5,Haze,22.9%,,,,,,,,
+Dragalge,175,move,6,Flip Turn,20.7%,,,,,,,,
+Dragalge,175,move,7,Sludge Wave,18.5%,,,,,,,,
+Dragalge,175,move,8,Thunderbolt,18.4%,,,,,,,,
+Dragalge,175,move,9,Acid Spray,13.5%,,,,,,,,
+Dragalge,175,move,10,Scald,12.9%,,,,,,,,
+Dragalge,175,held_item,1,Dragalgite,51.2%,,,,,,,,
+Dragalge,175,held_item,2,Assault Vest,14.5%,,,,,,,,
+Dragalge,175,held_item,3,Life Orb,10.7%,,,,,,,,
+Dragalge,175,held_item,4,Weakness Policy,7.5%,,,,,,,,
+Dragalge,175,held_item,5,White Herb,3.4%,,,,,,,,
+Dragalge,175,held_item,6,Choice Specs,3.4%,,,,,,,,
+Dragalge,175,held_item,7,Air Balloon,1.7%,,,,,,,,
+Dragalge,175,held_item,8,Choice Scarf,1.6%,,,,,,,,
+Dragalge,175,held_item,9,Poison Barb,1.4%,,,,,,,,
+Dragalge,175,held_item,10,Leftovers,1.2%,,,,,,,,
+Dragalge,175,teammate,1,Farigiraf,,,,,,,,,
+Dragalge,175,teammate,2,Rillaboom,,,,,,,,,
+Dragalge,175,teammate,3,Incineroar,,,,,,,,,
+Dragalge,175,teammate,4,Primarina,,,,,,,,,
+Dragalge,175,teammate,5,Oranguru,,,,,,,,,
+Dragalge,175,teammate,6,Heatran,,,,,,,,,
+Dragalge,175,teammate,7,Mimikyu,,,,,,,,,
+Dragalge,175,teammate,8,Sinistcha,,,,,,,,,
+Dragalge,175,teammate,9,Camerupt,,,,,,,,,
+Dragalge,175,teammate,10,Latios,,,,,,,,,
+Dragalge,175,stat_alignment,1,Quiet,41.4%,Sp. Atk,Speed,,,,,,
+Dragalge,175,stat_alignment,2,Modest,31.6%,Sp. Atk,Attack,,,,,,
+Dragalge,175,stat_alignment,3,Sassy,9.9%,Sp. Def,Speed,,,,,,
+Dragalge,175,stat_alignment,4,Bold,6.5%,Defense,Attack,,,,,,
+Dragalge,175,stat_alignment,5,Calm,5.7%,Sp. Def,Attack,,,,,,
+Dragalge,175,stat_alignment,6,Relaxed,2.4%,Defense,Speed,,,,,,
+Dragalge,175,stat_alignment,7,Timid,1.4%,Speed,Attack,,,,,,
+Dragalge,175,stat_alignment,8,Jolly,1.1%,Speed,Sp. Atk,,,,,,
+Dragalge,175,stat_points,1,,15.1%,,,32,0,2,32,0,0
+Dragalge,175,stat_points,2,,13.1%,,,32,0,0,32,2,0
+Dragalge,175,stat_points,3,,6.7%,,,23,0,0,29,14,0
+Dragalge,175,stat_points,4,,5.8%,,,32,0,0,2,32,0
+Dragalge,175,stat_points,5,,4.1%,,,31,0,3,0,32,0
+Dragalge,175,stat_points,6,,3.9%,,,32,0,24,10,0,0
+Dragalge,175,stat_points,7,,3.7%,,,32,0,10,24,0,0
+Dragalge,175,stat_points,8,,3.1%,,,32,0,2,0,32,0
+Dragalge,175,stat_points,9,,3.0%,,,32,0,2,29,3,0
+Dragalge,175,stat_points,10,,2.6%,,,32,0,1,3,30,0
+Dragalge,175,ability,1,Adaptability,84.1%,,,,,,,,
+Dragalge,175,ability,2,Poison Point,15.7%,,,,,,,,
+Dragalge,175,ability,3,Poison Touch,0.2%,,,,,,,,

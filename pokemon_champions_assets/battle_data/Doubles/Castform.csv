@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Castform,281,move,1,Weather Ball,100.0%,,,,,,,,
-Castform,281,move,2,Round,75.0%,,,,,,,,
-Castform,281,move,3,Blizzard,75.0%,,,,,,,,
-Castform,281,move,4,Thunder,75.0%,,,,,,,,
-Castform,281,move,5,Protect,13.9%,,,,,,,,
-Castform,281,move,6,Sandstorm,13.9%,,,,,,,,
-Castform,281,move,7,Snowscape,13.9%,,,,,,,,
-Castform,281,move,8,Sunny Day,11.1%,,,,,,,,
-Castform,281,move,9,Cosmic Power,11.1%,,,,,,,,
-Castform,281,move,10,Solar Beam,11.1%,,,,,,,,
-Castform,281,held_item,1,Choice Scarf,75.0%,,,,,,,,
-Castform,281,held_item,2,Focus Sash,13.9%,,,,,,,,
+Castform,281,move,2,Thunder,76.9%,,,,,,,,
+Castform,281,move,3,Round,69.2%,,,,,,,,
+Castform,281,move,4,Blizzard,69.2%,,,,,,,,
+Castform,281,move,5,Protect,12.8%,,,,,,,,
+Castform,281,move,6,Sandstorm,12.8%,,,,,,,,
+Castform,281,move,7,Snowscape,12.8%,,,,,,,,
+Castform,281,move,8,Sunny Day,10.3%,,,,,,,,
+Castform,281,move,9,Cosmic Power,10.3%,,,,,,,,
+Castform,281,move,10,Solar Beam,10.3%,,,,,,,,
+Castform,281,held_item,1,Choice Scarf,76.9%,,,,,,,,
+Castform,281,held_item,2,Focus Sash,12.8%,,,,,,,,
 Castform,281,teammate,1,Sylveon,,,,,,,,,
 Castform,281,teammate,2,Oranguru,,,,,,,,,
 Castform,281,teammate,3,Dragapult,,,,,,,,,
@@ -21,9 +21,10 @@ Castform,281,teammate,7,Rillaboom,,,,,,,,,
 Castform,281,teammate,8,Rotom-Heat,,,,,,,,,
 Castform,281,teammate,9,Aerodactyl,,,,,,,,,
 Castform,281,teammate,10,Regirock,,,,,,,,,
-Castform,281,stat_alignment,1,Timid,88.9%,Speed,Attack,,,,,,
-Castform,281,stat_alignment,2,Relaxed,11.1%,Defense,Speed,,,,,,
-Castform,281,stat_points,1,,75.0%,,,2,0,0,32,0,32
-Castform,281,stat_points,2,,13.9%,,,32,0,0,0,0,32
-Castform,281,stat_points,3,,11.1%,,,2,0,32,32,0,0
+Castform,281,stat_alignment,1,Timid,82.1%,Speed,Attack,,,,,,
+Castform,281,stat_alignment,2,Relaxed,10.3%,Defense,Speed,,,,,,
+Castform,281,stat_alignment,3,Modest,7.7%,Sp. Atk,Attack,,,,,,
+Castform,281,stat_points,1,,76.9%,,,2,0,0,32,0,32
+Castform,281,stat_points,2,,12.8%,,,32,0,0,0,0,32
+Castform,281,stat_points,3,,10.3%,,,2,0,32,32,0,0
 Castform,281,ability,1,Forecast,100.0%,,,,,,,,

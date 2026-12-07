@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hawlucha,145,move,1,Entrainment,64.5%,,,,,,,,
-Hawlucha,145,move,2,Detect,52.9%,,,,,,,,
-Hawlucha,145,move,3,Close Combat,44.0%,,,,,,,,
-Hawlucha,145,move,4,Brave Bird,39.8%,,,,,,,,
-Hawlucha,145,move,5,Protect,33.5%,,,,,,,,
-Hawlucha,145,move,6,Acrobatics,25.9%,,,,,,,,
-Hawlucha,145,move,7,High Jump Kick,17.9%,,,,,,,,
-Hawlucha,145,move,8,Dual Wingbeat,17.1%,,,,,,,,
-Hawlucha,145,move,9,Encore,14.4%,,,,,,,,
-Hawlucha,145,move,10,Flying Press,12.4%,,,,,,,,
-Hawlucha,145,held_item,1,Hawluchanite,66.0%,,,,,,,,
-Hawlucha,145,held_item,2,Electric Seed,15.0%,,,,,,,,
-Hawlucha,145,held_item,3,Grassy Seed,4.7%,,,,,,,,
-Hawlucha,145,held_item,4,Psychic Seed,4.6%,,,,,,,,
-Hawlucha,145,held_item,5,Focus Sash,4.5%,,,,,,,,
-Hawlucha,145,held_item,6,Lum Berry,1.3%,,,,,,,,
-Hawlucha,145,held_item,7,White Herb,1.2%,,,,,,,,
-Hawlucha,145,held_item,8,Mirror Herb,1.1%,,,,,,,,
-Hawlucha,145,held_item,9,Weakness Policy,0.6%,,,,,,,,
-Hawlucha,145,held_item,10,Mental Herb,0.3%,,,,,,,,
-Hawlucha,145,teammate,1,Snorlax,,,,,,,,,
-Hawlucha,145,teammate,2,Incineroar,,,,,,,,,
-Hawlucha,145,teammate,3,Rillaboom,,,,,,,,,
-Hawlucha,145,teammate,4,Raichu,,,,,,,,,
-Hawlucha,145,teammate,5,Indeedee-F,,,,,,,,,
-Hawlucha,145,teammate,6,Regieleki,,,,,,,,,
-Hawlucha,145,teammate,7,Gengar,,,,,,,,,
-Hawlucha,145,teammate,8,Whimsicott,,,,,,,,,
-Hawlucha,145,teammate,9,Sinistcha,,,,,,,,,
-Hawlucha,145,teammate,10,Ninetales-Alola,,,,,,,,,
-Hawlucha,145,stat_alignment,1,Jolly,73.9%,Speed,Sp. Atk,,,,,,
-Hawlucha,145,stat_alignment,2,Adamant,23.0%,Attack,Sp. Atk,,,,,,
-Hawlucha,145,stat_alignment,3,Careful,2.1%,Sp. Def,Sp. Atk,,,,,,
-Hawlucha,145,stat_alignment,4,Impish,0.6%,Defense,Sp. Atk,,,,,,
-Hawlucha,145,stat_alignment,5,Hasty,0.3%,Speed,Defense,,,,,,
-Hawlucha,145,stat_alignment,6,Lax,0.1%,Defense,Sp. Def,,,,,,
-Hawlucha,145,stat_points,1,,33.2%,,,2,32,0,0,0,32
-Hawlucha,145,stat_points,2,,14.7%,,,32,0,0,0,2,32
-Hawlucha,145,stat_points,3,,6.7%,,,32,2,0,0,0,32
-Hawlucha,145,stat_points,4,,5.8%,,,0,32,2,0,0,32
-Hawlucha,145,stat_points,5,,4.4%,,,0,32,0,0,2,32
-Hawlucha,145,stat_points,6,,4.1%,,,22,0,0,0,12,32
-Hawlucha,145,stat_points,7,,1.7%,,,32,32,0,0,0,2
-Hawlucha,145,stat_points,8,,1.7%,,,32,0,2,0,0,32
-Hawlucha,145,stat_points,9,,1.5%,,,32,0,0,0,0,32
-Hawlucha,145,stat_points,10,,1.4%,,,17,32,0,0,0,17
-Hawlucha,145,ability,1,Unburden,47.6%,,,,,,,,
-Hawlucha,145,ability,2,Limber,30.0%,,,,,,,,
-Hawlucha,145,ability,3,Mold Breaker,22.4%,,,,,,,,
+Hawlucha,143,move,1,Entrainment,65.1%,,,,,,,,
+Hawlucha,143,move,2,Detect,51.0%,,,,,,,,
+Hawlucha,143,move,3,Close Combat,43.9%,,,,,,,,
+Hawlucha,143,move,4,Brave Bird,39.4%,,,,,,,,
+Hawlucha,143,move,5,Protect,34.5%,,,,,,,,
+Hawlucha,143,move,6,Acrobatics,25.5%,,,,,,,,
+Hawlucha,143,move,7,High Jump Kick,18.0%,,,,,,,,
+Hawlucha,143,move,8,Dual Wingbeat,16.6%,,,,,,,,
+Hawlucha,143,move,9,Encore,13.9%,,,,,,,,
+Hawlucha,143,move,10,Flying Press,12.9%,,,,,,,,
+Hawlucha,143,held_item,1,Hawluchanite,65.9%,,,,,,,,
+Hawlucha,143,held_item,2,Electric Seed,14.3%,,,,,,,,
+Hawlucha,143,held_item,3,Focus Sash,5.4%,,,,,,,,
+Hawlucha,143,held_item,4,Grassy Seed,4.6%,,,,,,,,
+Hawlucha,143,held_item,5,Psychic Seed,4.4%,,,,,,,,
+Hawlucha,143,held_item,6,Lum Berry,1.7%,,,,,,,,
+Hawlucha,143,held_item,7,White Herb,1.4%,,,,,,,,
+Hawlucha,143,held_item,8,Mirror Herb,1.0%,,,,,,,,
+Hawlucha,143,held_item,9,Weakness Policy,0.5%,,,,,,,,
+Hawlucha,143,held_item,10,Mental Herb,0.3%,,,,,,,,
+Hawlucha,143,teammate,1,Incineroar,,,,,,,,,
+Hawlucha,143,teammate,2,Snorlax,,,,,,,,,
+Hawlucha,143,teammate,3,Rillaboom,,,,,,,,,
+Hawlucha,143,teammate,4,Raichu,,,,,,,,,
+Hawlucha,143,teammate,5,Regieleki,,,,,,,,,
+Hawlucha,143,teammate,6,Indeedee-F,,,,,,,,,
+Hawlucha,143,teammate,7,Gengar,,,,,,,,,
+Hawlucha,143,teammate,8,Whimsicott,,,,,,,,,
+Hawlucha,143,teammate,9,Sinistcha,,,,,,,,,
+Hawlucha,143,teammate,10,Regigigas,,,,,,,,,
+Hawlucha,143,stat_alignment,1,Jolly,73.7%,Speed,Sp. Atk,,,,,,
+Hawlucha,143,stat_alignment,2,Adamant,22.7%,Attack,Sp. Atk,,,,,,
+Hawlucha,143,stat_alignment,3,Careful,1.9%,Sp. Def,Sp. Atk,,,,,,
+Hawlucha,143,stat_alignment,4,Lonely,0.7%,Attack,Defense,,,,,,
+Hawlucha,143,stat_alignment,5,Impish,0.6%,Defense,Sp. Atk,,,,,,
+Hawlucha,143,stat_alignment,6,Hasty,0.3%,Speed,Defense,,,,,,
+Hawlucha,143,stat_alignment,7,Lax,0.1%,Defense,Sp. Def,,,,,,
+Hawlucha,143,stat_points,1,,33.0%,,,2,32,0,0,0,32
+Hawlucha,143,stat_points,2,,14.7%,,,32,0,0,0,2,32
+Hawlucha,143,stat_points,3,,7.2%,,,32,2,0,0,0,32
+Hawlucha,143,stat_points,4,,6.0%,,,0,32,2,0,0,32
+Hawlucha,143,stat_points,5,,4.1%,,,0,32,0,0,2,32
+Hawlucha,143,stat_points,6,,3.7%,,,22,0,0,0,12,32
+Hawlucha,143,stat_points,7,,2.0%,,,32,0,2,0,0,32
+Hawlucha,143,stat_points,8,,1.5%,,,32,32,0,0,0,2
+Hawlucha,143,stat_points,9,,1.4%,,,32,0,0,0,0,32
+Hawlucha,143,stat_points,10,,1.3%,,,17,32,0,0,0,17
+Hawlucha,143,ability,1,Unburden,47.7%,,,,,,,,
+Hawlucha,143,ability,2,Limber,30.8%,,,,,,,,
+Hawlucha,143,ability,3,Mold Breaker,21.5%,,,,,,,,

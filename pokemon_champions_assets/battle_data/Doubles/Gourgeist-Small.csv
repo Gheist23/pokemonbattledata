@@ -1,20 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gourgeist-Small,233,move,1,Explosion,95.1%,,,,,,,,
-Gourgeist-Small,233,move,2,Poltergeist,89.0%,,,,,,,,
-Gourgeist-Small,233,move,3,Will-O-Wisp,87.3%,,,,,,,,
-Gourgeist-Small,233,move,4,Leech Seed,60.7%,,,,,,,,
-Gourgeist-Small,233,move,5,Power Whip,20.2%,,,,,,,,
-Gourgeist-Small,233,move,6,Trick,11.3%,,,,,,,,
-Gourgeist-Small,233,move,7,Protect,8.4%,,,,,,,,
-Gourgeist-Small,233,move,8,Trick-or-Treat,5.5%,,,,,,,,
-Gourgeist-Small,233,move,9,Destiny Bond,4.9%,,,,,,,,
-Gourgeist-Small,233,move,10,Worry Seed,3.8%,,,,,,,,
-Gourgeist-Small,233,held_item,1,Focus Sash,71.7%,,,,,,,,
-Gourgeist-Small,233,held_item,2,Choice Scarf,19.4%,,,,,,,,
-Gourgeist-Small,233,held_item,3,Choice Band,4.3%,,,,,,,,
-Gourgeist-Small,233,held_item,4,Normal Gem,2.0%,,,,,,,,
+Gourgeist-Small,233,move,1,Explosion,93.2%,,,,,,,,
+Gourgeist-Small,233,move,2,Poltergeist,85.5%,,,,,,,,
+Gourgeist-Small,233,move,3,Will-O-Wisp,83.8%,,,,,,,,
+Gourgeist-Small,233,move,4,Leech Seed,58.6%,,,,,,,,
+Gourgeist-Small,233,move,5,Power Whip,21.1%,,,,,,,,
+Gourgeist-Small,233,move,6,Trick,14.8%,,,,,,,,
+Gourgeist-Small,233,move,7,Protect,7.9%,,,,,,,,
+Gourgeist-Small,233,move,8,Trick-or-Treat,7.1%,,,,,,,,
+Gourgeist-Small,233,move,9,Destiny Bond,6.6%,,,,,,,,
+Gourgeist-Small,233,move,10,Seed Bomb,5.2%,,,,,,,,
+Gourgeist-Small,233,held_item,1,Focus Sash,69.0%,,,,,,,,
+Gourgeist-Small,233,held_item,2,Choice Scarf,21.1%,,,,,,,,
+Gourgeist-Small,233,held_item,3,Choice Band,4.1%,,,,,,,,
+Gourgeist-Small,233,held_item,4,Normal Gem,1.9%,,,,,,,,
 Gourgeist-Small,233,held_item,5,Choice Specs,1.4%,,,,,,,,
-Gourgeist-Small,233,held_item,6,Wide Lens,1.2%,,,,,,,,
+Gourgeist-Small,233,held_item,6,Bright Powder,1.1%,,,,,,,,
+Gourgeist-Small,233,held_item,7,Wide Lens,1.1%,,,,,,,,
+Gourgeist-Small,233,held_item,8,Assault Vest,0.3%,,,,,,,,
 Gourgeist-Small,233,teammate,1,Dondozo,,,,,,,,,
 Gourgeist-Small,233,teammate,2,Tatsugiri,,,,,,,,,
 Gourgeist-Small,233,teammate,3,Flamigo,,,,,,,,,
@@ -25,17 +27,18 @@ Gourgeist-Small,233,teammate,7,Raichu,,,,,,,,,
 Gourgeist-Small,233,teammate,8,Snorlax,,,,,,,,,
 Gourgeist-Small,233,teammate,9,Sinistcha,,,,,,,,,
 Gourgeist-Small,233,teammate,10,Tatsugiri-Droopy,,,,,,,,,
-Gourgeist-Small,233,stat_alignment,1,Jolly,71.4%,Speed,Sp. Atk,,,,,,
-Gourgeist-Small,233,stat_alignment,2,Adamant,28.6%,Attack,Sp. Atk,,,,,,
-Gourgeist-Small,233,stat_points,1,,88.2%,,,2,32,0,0,0,32
-Gourgeist-Small,233,stat_points,2,,3.5%,,,0,32,2,0,0,32
-Gourgeist-Small,233,stat_points,3,,1.7%,,,32,0,0,0,11,23
-Gourgeist-Small,233,stat_points,4,,1.4%,,,32,32,0,0,2,0
-Gourgeist-Small,233,stat_points,5,,1.2%,,,0,32,32,0,0,2
-Gourgeist-Small,233,stat_points,6,,1.2%,,,1,32,0,0,1,32
-Gourgeist-Small,233,stat_points,7,,1.2%,,,32,0,0,0,2,32
-Gourgeist-Small,233,stat_points,8,,0.6%,,,0,32,0,0,2,32
-Gourgeist-Small,233,stat_points,9,,0.6%,,,32,0,2,0,0,32
+Gourgeist-Small,233,stat_alignment,1,Jolly,70.1%,Speed,Sp. Atk,,,,,,
+Gourgeist-Small,233,stat_alignment,2,Adamant,29.6%,Attack,Sp. Atk,,,,,,
+Gourgeist-Small,233,stat_alignment,3,Timid,0.3%,Speed,Attack,,,,,,
+Gourgeist-Small,233,stat_points,1,,86.6%,,,2,32,0,0,0,32
+Gourgeist-Small,233,stat_points,2,,3.3%,,,0,32,2,0,0,32
+Gourgeist-Small,233,stat_points,3,,1.9%,,,0,32,0,0,2,32
+Gourgeist-Small,233,stat_points,4,,1.9%,,,32,32,0,0,2,0
+Gourgeist-Small,233,stat_points,5,,1.6%,,,32,0,0,0,11,23
+Gourgeist-Small,233,stat_points,6,,1.1%,,,0,32,32,0,0,2
+Gourgeist-Small,233,stat_points,7,,1.1%,,,1,32,0,0,1,32
+Gourgeist-Small,233,stat_points,8,,1.1%,,,32,0,0,0,2,32
+Gourgeist-Small,233,stat_points,9,,0.5%,,,32,0,2,0,0,32
 Gourgeist-Small,233,stat_points,10,,0.3%,,,0,32,0,0,0,32
-Gourgeist-Small,233,ability,1,Frisk,99.4%,,,,,,,,
-Gourgeist-Small,233,ability,2,Pickup,0.6%,,,,,,,,
+Gourgeist-Small,233,ability,1,Frisk,99.5%,,,,,,,,
+Gourgeist-Small,233,ability,2,Pickup,0.5%,,,,,,,,

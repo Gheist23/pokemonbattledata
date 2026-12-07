@@ -1,53 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Seviper,232,move,1,Poison Jab,52.6%,,,,,,,,
-Seviper,232,move,2,Glare,35.8%,,,,,,,,
-Seviper,232,move,3,Sludge Bomb,28.6%,,,,,,,,
-Seviper,232,move,4,Psychic Fangs,26.6%,,,,,,,,
-Seviper,232,move,5,Gunk Shot,24.9%,,,,,,,,
-Seviper,232,move,6,Switcheroo,20.8%,,,,,,,,
-Seviper,232,move,7,Final Gambit,20.8%,,,,,,,,
-Seviper,232,move,8,Throat Chop,20.5%,,,,,,,,
-Seviper,232,move,9,Earthquake,20.2%,,,,,,,,
-Seviper,232,move,10,Poison Fang,19.4%,,,,,,,,
-Seviper,232,held_item,1,Focus Sash,26.0%,,,,,,,,
-Seviper,232,held_item,2,Choice Scarf,25.7%,,,,,,,,
-Seviper,232,held_item,3,Choice Band,17.6%,,,,,,,,
-Seviper,232,held_item,4,Assault Vest,17.6%,,,,,,,,
-Seviper,232,held_item,5,Poison Barb,5.5%,,,,,,,,
-Seviper,232,held_item,6,Life Orb,2.0%,,,,,,,,
-Seviper,232,held_item,7,Air Balloon,1.2%,,,,,,,,
-Seviper,232,held_item,8,Psychic Seed,1.2%,,,,,,,,
-Seviper,232,held_item,9,Expert Belt,0.9%,,,,,,,,
-Seviper,232,held_item,10,Choice Specs,0.9%,,,,,,,,
-Seviper,232,teammate,1,Heatran,,,,,,,,,
-Seviper,232,teammate,2,Mr. Rime,,,,,,,,,
-Seviper,232,teammate,3,Salamence,,,,,,,,,
-Seviper,232,teammate,4,Regieleki,,,,,,,,,
-Seviper,232,teammate,5,Regidrago,,,,,,,,,
-Seviper,232,teammate,6,Porygon-Z,,,,,,,,,
-Seviper,232,teammate,7,Malamar,,,,,,,,,
-Seviper,232,teammate,8,Vivillon-Fancy,,,,,,,,,
-Seviper,232,teammate,9,Grapploct,,,,,,,,,
-Seviper,232,teammate,10,Basculegion,,,,,,,,,
-Seviper,232,stat_alignment,1,Jolly,40.5%,Speed,Sp. Atk,,,,,,
-Seviper,232,stat_alignment,2,Adamant,24.9%,Attack,Sp. Atk,,,,,,
-Seviper,232,stat_alignment,3,Lonely,9.0%,Attack,Defense,,,,,,
-Seviper,232,stat_alignment,4,Mild,8.7%,Sp. Atk,Defense,,,,,,
-Seviper,232,stat_alignment,5,Timid,6.9%,Speed,Attack,,,,,,
-Seviper,232,stat_alignment,6,Brave,5.2%,Attack,Speed,,,,,,
-Seviper,232,stat_alignment,7,Quiet,3.2%,Sp. Atk,Speed,,,,,,
-Seviper,232,stat_alignment,8,Modest,0.9%,Sp. Atk,Attack,,,,,,
-Seviper,232,stat_alignment,9,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
-Seviper,232,stat_alignment,10,Naughty,0.3%,Attack,Sp. Def,,,,,,
-Seviper,232,stat_points,1,,20.2%,,,2,32,0,0,0,32
-Seviper,232,stat_points,2,,17.6%,,,1,32,1,0,0,32
-Seviper,232,stat_points,3,,16.8%,,,32,2,0,0,0,32
-Seviper,232,stat_points,4,,9.0%,,,2,32,0,0,32,0
-Seviper,232,stat_points,5,,8.7%,,,2,0,0,32,32,0
-Seviper,232,stat_points,6,,5.8%,,,32,32,1,0,1,0
-Seviper,232,stat_points,7,,5.5%,,,0,0,0,32,0,32
-Seviper,232,stat_points,8,,2.9%,,,32,32,2,0,0,0
-Seviper,232,stat_points,9,,2.3%,,,2,32,0,32,0,0
-Seviper,232,stat_points,10,,1.7%,,,32,0,0,0,0,32
-Seviper,232,ability,1,Infiltrator,73.4%,,,,,,,,
-Seviper,232,ability,2,Shed Skin,26.6%,,,,,,,,
+Seviper,229,move,1,Poison Jab,50.4%,,,,,,,,
+Seviper,229,move,2,Glare,41.6%,,,,,,,,
+Seviper,229,move,3,Gunk Shot,29.4%,,,,,,,,
+Seviper,229,move,4,Sludge Bomb,25.7%,,,,,,,,
+Seviper,229,move,5,Psychic Fangs,23.9%,,,,,,,,
+Seviper,229,move,6,Switcheroo,21.8%,,,,,,,,
+Seviper,229,move,7,Final Gambit,21.8%,,,,,,,,
+Seviper,229,move,8,Throat Chop,19.2%,,,,,,,,
+Seviper,229,move,9,Earthquake,18.2%,,,,,,,,
+Seviper,229,move,10,Poison Fang,17.4%,,,,,,,,
+Seviper,229,held_item,1,Choice Scarf,26.2%,,,,,,,,
+Seviper,229,held_item,2,Focus Sash,24.2%,,,,,,,,
+Seviper,229,held_item,3,Choice Band,15.8%,,,,,,,,
+Seviper,229,held_item,4,Assault Vest,15.8%,,,,,,,,
+Seviper,229,held_item,5,Poison Barb,6.8%,,,,,,,,
+Seviper,229,held_item,6,Quick Claw,2.3%,,,,,,,,
+Seviper,229,held_item,7,Life Orb,1.8%,,,,,,,,
+Seviper,229,held_item,8,Bright Powder,1.6%,,,,,,,,
+Seviper,229,held_item,9,Air Balloon,1.0%,,,,,,,,
+Seviper,229,held_item,10,Psychic Seed,1.0%,,,,,,,,
+Seviper,229,teammate,1,Mr. Rime,,,,,,,,,
+Seviper,229,teammate,2,Regieleki,,,,,,,,,
+Seviper,229,teammate,3,Regidrago,,,,,,,,,
+Seviper,229,teammate,4,Heatran,,,,,,,,,
+Seviper,229,teammate,5,Salamence,,,,,,,,,
+Seviper,229,teammate,6,Malamar,,,,,,,,,
+Seviper,229,teammate,7,Salazzle,,,,,,,,,
+Seviper,229,teammate,8,Porygon-Z,,,,,,,,,
+Seviper,229,teammate,9,Vivillon-Fancy,,,,,,,,,
+Seviper,229,teammate,10,Grapploct,,,,,,,,,
+Seviper,229,stat_alignment,1,Jolly,39.5%,Speed,Sp. Atk,,,,,,
+Seviper,229,stat_alignment,2,Adamant,28.3%,Attack,Sp. Atk,,,,,,
+Seviper,229,stat_alignment,3,Lonely,8.1%,Attack,Defense,,,,,,
+Seviper,229,stat_alignment,4,Mild,7.8%,Sp. Atk,Defense,,,,,,
+Seviper,229,stat_alignment,5,Timid,6.2%,Speed,Attack,,,,,,
+Seviper,229,stat_alignment,6,Brave,4.7%,Attack,Speed,,,,,,
+Seviper,229,stat_alignment,7,Quiet,2.9%,Sp. Atk,Speed,,,,,,
+Seviper,229,stat_alignment,8,Naughty,1.0%,Attack,Sp. Def,,,,,,
+Seviper,229,stat_alignment,9,Modest,0.8%,Sp. Atk,Attack,,,,,,
+Seviper,229,stat_alignment,10,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
+Seviper,229,stat_points,1,,18.2%,,,2,32,0,0,0,32
+Seviper,229,stat_points,2,,18.2%,,,32,2,0,0,0,32
+Seviper,229,stat_points,3,,15.8%,,,1,32,1,0,0,32
+Seviper,229,stat_points,4,,9.1%,,,2,32,0,0,32,0
+Seviper,229,stat_points,5,,7.8%,,,2,0,0,32,32,0
+Seviper,229,stat_points,6,,5.2%,,,32,32,1,0,1,0
+Seviper,229,stat_points,7,,4.9%,,,0,0,0,32,0,32
+Seviper,229,stat_points,8,,4.4%,,,32,32,2,0,0,0
+Seviper,229,stat_points,9,,2.1%,,,0,32,32,0,2,0
+Seviper,229,stat_points,10,,2.1%,,,2,32,0,32,0,0
+Seviper,229,ability,1,Infiltrator,71.7%,,,,,,,,
+Seviper,229,ability,2,Shed Skin,28.3%,,,,,,,,

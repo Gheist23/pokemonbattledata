@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Latios,5,move,1,Luster Purge,95.6%,,,,,,,,
 Latios,5,move,2,Draco Meteor,93.4%,,,,,,,,
-Latios,5,move,3,Mystical Fire,46.6%,,,,,,,,
-Latios,5,move,4,Thunderbolt,43.3%,,,,,,,,
-Latios,5,move,5,Flip Turn,36.3%,,,,,,,,
-Latios,5,move,6,Aura Sphere,30.7%,,,,,,,,
+Latios,5,move,3,Mystical Fire,46.7%,,,,,,,,
+Latios,5,move,4,Thunderbolt,43.6%,,,,,,,,
+Latios,5,move,5,Flip Turn,36.1%,,,,,,,,
+Latios,5,move,6,Aura Sphere,30.6%,,,,,,,,
 Latios,5,move,7,Surf,12.6%,,,,,,,,
-Latios,5,move,8,Ice Beam,12.0%,,,,,,,,
+Latios,5,move,8,Ice Beam,12.1%,,,,,,,,
 Latios,5,move,9,Trick,10.2%,,,,,,,,
 Latios,5,move,10,Dragon Pulse,3.8%,,,,,,,,
 Latios,5,held_item,1,Choice Specs,61.7%,,,,,,,,
@@ -16,7 +16,7 @@ Latios,5,held_item,4,Life Orb,3.0%,,,,,,,,
 Latios,5,held_item,5,Focus Sash,1.7%,,,,,,,,
 Latios,5,held_item,6,Assault Vest,1.1%,,,,,,,,
 Latios,5,held_item,7,Expert Belt,0.4%,,,,,,,,
-Latios,5,held_item,8,Leftovers,0.4%,,,,,,,,
+Latios,5,held_item,8,Leftovers,0.3%,,,,,,,,
 Latios,5,held_item,9,Light Clay,0.2%,,,,,,,,
 Latios,5,held_item,10,White Herb,0.2%,,,,,,,,
 Latios,5,teammate,1,Golisopod,,,,,,,,,
@@ -24,14 +24,14 @@ Latios,5,teammate,2,Primarina,,,,,,,,,
 Latios,5,teammate,3,Heatran,,,,,,,,,
 Latios,5,teammate,4,Garchomp,,,,,,,,,
 Latios,5,teammate,5,Rillaboom,,,,,,,,,
-Latios,5,teammate,6,Hippowdon,,,,,,,,,
-Latios,5,teammate,7,Salamence,,,,,,,,,
+Latios,5,teammate,6,Salamence,,,,,,,,,
+Latios,5,teammate,7,Hippowdon,,,,,,,,,
 Latios,5,teammate,8,Meowscarada,,,,,,,,,
 Latios,5,teammate,9,Mimikyu,,,,,,,,,
 Latios,5,teammate,10,Gliscor,,,,,,,,,
-Latios,5,stat_alignment,1,Timid,81.9%,Speed,Attack,,,,,,
-Latios,5,stat_alignment,2,Modest,16.9%,Sp. Atk,Attack,,,,,,
-Latios,5,stat_alignment,3,Hasty,0.3%,Speed,Defense,,,,,,
+Latios,5,stat_alignment,1,Timid,81.8%,Speed,Attack,,,,,,
+Latios,5,stat_alignment,2,Modest,17.0%,Sp. Atk,Attack,,,,,,
+Latios,5,stat_alignment,3,Hasty,0.2%,Speed,Defense,,,,,,
 Latios,5,stat_alignment,4,Bold,0.2%,Defense,Attack,,,,,,
 Latios,5,stat_alignment,5,Naive,0.2%,Speed,Sp. Def,,,,,,
 Latios,5,stat_alignment,6,Jolly,0.1%,Speed,Sp. Atk,,,,,,
@@ -39,11 +39,11 @@ Latios,5,stat_alignment,7,Calm,0.1%,Sp. Def,Attack,,,,,,
 Latios,5,stat_alignment,8,Adamant,0.1%,Attack,Sp. Atk,,,,,,
 Latios,5,stat_alignment,9,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
 Latios,5,stat_alignment,10,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Latios,5,stat_points,1,,84.2%,,,2,0,0,32,0,32
+Latios,5,stat_points,1,,84.3%,,,2,0,0,32,0,32
 Latios,5,stat_points,2,,3.1%,,,0,0,2,32,0,32
-Latios,5,stat_points,3,,1.1%,,,0,0,1,32,1,32
+Latios,5,stat_points,3,,1.0%,,,0,0,1,32,1,32
 Latios,5,stat_points,4,,0.9%,,,0,0,0,32,2,32
-Latios,5,stat_points,5,,0.7%,,,32,0,2,32,0,0
+Latios,5,stat_points,5,,0.8%,,,32,0,2,32,0,0
 Latios,5,stat_points,6,,0.7%,,,9,0,0,32,0,25
 Latios,5,stat_points,7,,0.6%,,,32,0,0,32,2,0
 Latios,5,stat_points,8,,0.6%,,,0,0,0,32,0,32

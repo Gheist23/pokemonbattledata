@@ -107,6 +107,10 @@ import {
   QUICK_FEET,
   ignoresParalysisSpeedDrop, quickFeetOption, speedFedByStatus, speedGain, statusShare,
 } from "./quick-feet.js";
+import {
+  MID_RUN_DAMAGE, MON_STATUS,
+  burnWasHandedToTheCalculator, damageFedBy, midRunDamageOption,
+} from "./mid-run-damage.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
  *
@@ -1911,7 +1915,7 @@ export class TournamentTest {
    *   `varPowerRule`: the variable-power attacks (TOURNAMENT_VAR_POWER); 0 replays a recording made
    *   before it, where a 0-power attack was no attack at all.
    */
-  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, magicGuardRule = TOURNAMENT_MAGIC_GUARD, blackSludgeRule = BLACK_SLUDGE, quickFeetRule = QUICK_FEET, effects = null } = {}) {
+  constructor(evaluation, known, suggestions, { turnOneRule = TOURNAMENT_TURN_ONE, seatRule = TOURNAMENT_SEAT, bringRule = TOURNAMENT_BRING, fieldRule = TOURNAMENT_FIELD, megaRule = TOURNAMENT_MEGA, altRule = TOURNAMENT_ALT, depthRule = TOURNAMENT_DEPTH, falloffRule = TOURNAMENT_FALLOFF, guardRule = TOURNAMENT_GUARD, varPowerRule = TOURNAMENT_VAR_POWER, effectsRule = TOURNAMENT_EFFECTS, liveHpRule = TOURNAMENT_LIVE_HP, chargeRule = TOURNAMENT_CHARGE, berryRule = TOURNAMENT_BERRY, stagesRule = TOURNAMENT_STAGES, confusionRule = TOURNAMENT_CONFUSION, ppRule = TOURNAMENT_PP, rberryRule = TOURNAMENT_RBERRY, bailRule = TOURNAMENT_BAIL, shieldRule = TOURNAMENT_SHIELD, fieldTurnsRule = TOURNAMENT_FIELD_TURNS, abilityOpsRule = TOURNAMENT_ABILITY_OPS, hazardsRule = TOURNAMENT_HAZARDS, pivotRule = TOURNAMENT_PIVOT, selfRollRule = TOURNAMENT_SELF_ROLL, actionRollRule = TOURNAMENT_ACTION_ROLL, selfStatRule = TOURNAMENT_SELF_STAT, lastResortRule = TOURNAMENT_LAST_RESORT, commanderRule = TOURNAMENT_COMMANDER, statusItemsRule = TOURNAMENT_STATUS_ITEMS, statusProfitRule = STATUS_PROFIT, magicGuardRule = TOURNAMENT_MAGIC_GUARD, blackSludgeRule = BLACK_SLUDGE, quickFeetRule = QUICK_FEET, midRunDamageRule = MID_RUN_DAMAGE, effects = null } = {}) {
     this.turnOneRule = tournamentTurnOneOption(turnOneRule);
     this.seatRule = tournamentSeatOption(seatRule);
     this.bringRule = tournamentBringOption(bringRule);
@@ -1950,6 +1954,7 @@ export class TournamentTest {
     this.magicGuardRule = tournamentMagicGuardOption(magicGuardRule);
     this.blackSludgeRule = blackSludgeOption(blackSludgeRule);
     this.quickFeetRule = quickFeetOption(quickFeetRule);
+    this.midRunDamageRule = midRunDamageOption(midRunDamageRule);
     this.commanderRule = tournamentCommanderOption(commanderRule);
     // The compiled move and Ability effects. Handed in rather than fetched, because this file is
     // run from a Worker, from node and from six suites; `effectsOn` is the one gate every new
@@ -1992,6 +1997,7 @@ export class TournamentTest {
     this.magicGuardOn = this.magicGuardRule >= 1;
     this.blackSludgeOn = this.blackSludgeRule >= 1;
     this.quickFeetOn = this.quickFeetRule >= 1;
+    this.midRunDamageOn = this.midRunDamageRule >= 1;
     // Nor does Commander (TOURNAMENT_COMMANDER): the Ability's name and Dondozo's are the rule.
     this.commanderOn = this.commanderRule >= 1;
     /**
@@ -4006,7 +4012,11 @@ export class TournamentTest {
     // line does not, Guts and Facade. Halving again here would price a board-burned attacker at
     // a quarter and would halve Facade. A burn LANDED during the run has no baked side, so this
     // is the only halving it gets.
-    const burn = att.bakedStatus === "brn" ? 0 : ((pre || att).st?.brn || 0);
+    // V583: ...or a burn a TWIN has handed to it, which is the same fact and was not possible
+    // before. Without this the twin and this line halve the same burn twice -- measured, a
+    // Facade user's hit read 0.1732 where the board's answer is 0.3463.
+    const burn = att.bakedStatus === "brn" || burnWasHandedToTheCalculator(att.u, this.midRunDamageOn)
+      ? 0 : ((pre || att).st?.brn || 0);
     if (this.effectsOn && burn > 0 && att.u.moves[hit.slot]?.physical) {
       damage *= 1 - 0.5 * burn;
     }
@@ -4452,6 +4462,43 @@ export class TournamentTest {
    * or Poison type, and Synchronize sends what it is given straight back. A caller that does
    * not pass one gets exactly what it always got.
    */
+  /**
+   * TELL THE DAMAGE SIDE (V583), for a condition this engine inflicted itself.
+   *
+   * `applyStatus` writes `st[slot]` and nothing else, so Guts, Toxic Boost, Flare Boost and
+   * Facade never saw a condition a move or a hazard landed -- measured, a Guts holder did 0.50x
+   * its clean damage where the game gives it 1.50x, because it took the burn's halving and lost
+   * the gain. `builder/mid-run-damage.js` carries the whole measurement.
+   *
+   * V577's STATUS TWIN is the mechanism, and the only one available: `moveHit`'s key is already
+   * past the integer range a double holds exactly, so a sixth factor is not on offer. The twin
+   * has an `id` of its own and the id is already in the key.
+   *
+   * AT CERTAINTY ONLY, which is `conditionOf`'s own convention for the DEFENDER's condition in
+   * that same key. Toxic Spikes reaches it in one step; a move's status reaches it on a second
+   * application.
+   *
+   * THREE WRITES AND NOT FOUR. `inflictItemStatus` also writes `bakedStatus`, and this must
+   * not: measured, with it set `endOfTurn` charged a poison 0.0000 instead of 0.1250, because
+   * `bakedStatus` stands the per-turn payer down in favour of `Solver.residual` -- and a
+   * Tournament Test has no residual, so the chip would go unpaid. `deal` is told by
+   * `burnWasHandedToTheCalculator` instead, which is the question it always meant to ask.
+   */
+  tellTheDamageSide(target, field) {
+    if (!this.midRunDamageOn || !target || !field) return false;
+    // Already handed over, by a board (`unitFor`) or by an orb (`inflictItemStatus`).
+    if (target.bakedStatus) return false;
+    if (!(Number(target.st?.[field]) >= 1)) return false;
+    if (!damageFedBy(field, target.u?.mon?.ability, target.u?.moves, this.midRunDamageOn)) return false;
+    const next = this.statusUnit(target.u, MON_STATUS[field]);
+    if (!next) return false;
+    // The row and its unit can never fall out of step: the kit is re-read off the twin, exactly
+    // as `setItem` and `setAbility` do.
+    target.u = next;
+    target.k = next.kit;
+    return true;
+  }
+
   applyStatus(target, status, chance, source = null) {
     if (!alive(target) || !target.st) return 0;
     const kind = String(status || "").toLowerCase();
@@ -4482,9 +4529,15 @@ export class TournamentTest {
       target.cure -= eaten;
       // What actually STUCK, which is what the callers report: a status the berry ate did not
       // land, and `landed <= 0` is already their word for that.
+      // ...and the damage side is told only of what is left, which after a berry is normally
+      // nothing at all (V583). Asked here as well as below because this path returns early.
+      this.tellTheDamageSide(target, field);
       return room - eaten;
     }
     this.synchronize(target, source, kind, room);
+    // AFTER `synchronize`, which sends the condition back and lands it through this same method,
+    // so a Synchronize holder's own twin is built by that call rather than by this line (V583).
+    this.tellTheDamageSide(target, field);
     return room;
   }
 

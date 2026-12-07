@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Crabominable,161,move,1,Drain Punch,76.0%,,,,,,,,
-Crabominable,161,move,2,Ice Hammer,72.7%,,,,,,,,
-Crabominable,161,move,3,Mach Punch,51.9%,,,,,,,,
-Crabominable,161,move,4,Protect,51.8%,,,,,,,,
-Crabominable,161,move,5,Thunder Punch,28.9%,,,,,,,,
-Crabominable,161,move,6,Close Combat,24.0%,,,,,,,,
-Crabominable,161,move,7,Wide Guard,23.0%,,,,,,,,
-Crabominable,161,move,8,Knock Off,22.0%,,,,,,,,
-Crabominable,161,move,9,Ice Punch,20.3%,,,,,,,,
-Crabominable,161,move,10,Rock Slide,16.5%,,,,,,,,
-Crabominable,161,held_item,1,Crabominite,63.7%,,,,,,,,
-Crabominable,161,held_item,2,Assault Vest,24.6%,,,,,,,,
+Crabominable,161,move,1,Drain Punch,74.5%,,,,,,,,
+Crabominable,161,move,2,Ice Hammer,72.5%,,,,,,,,
+Crabominable,161,move,3,Mach Punch,53.1%,,,,,,,,
+Crabominable,161,move,4,Protect,52.4%,,,,,,,,
+Crabominable,161,move,5,Thunder Punch,27.9%,,,,,,,,
+Crabominable,161,move,6,Close Combat,25.5%,,,,,,,,
+Crabominable,161,move,7,Wide Guard,22.2%,,,,,,,,
+Crabominable,161,move,8,Knock Off,21.5%,,,,,,,,
+Crabominable,161,move,9,Ice Punch,19.6%,,,,,,,,
+Crabominable,161,move,10,Rock Slide,16.0%,,,,,,,,
+Crabominable,161,held_item,1,Crabominite,63.9%,,,,,,,,
+Crabominable,161,held_item,2,Assault Vest,24.3%,,,,,,,,
 Crabominable,161,held_item,3,Focus Sash,5.5%,,,,,,,,
-Crabominable,161,held_item,4,Chople Berry,2.7%,,,,,,,,
-Crabominable,161,held_item,5,Life Orb,0.8%,,,,,,,,
-Crabominable,161,held_item,6,Quick Claw,0.8%,,,,,,,,
-Crabominable,161,held_item,7,Weakness Policy,0.7%,,,,,,,,
+Crabominable,161,held_item,4,Chople Berry,2.5%,,,,,,,,
+Crabominable,161,held_item,5,Weakness Policy,1.1%,,,,,,,,
+Crabominable,161,held_item,6,Life Orb,0.8%,,,,,,,,
+Crabominable,161,held_item,7,Quick Claw,0.7%,,,,,,,,
 Crabominable,161,held_item,8,Lum Berry,0.4%,,,,,,,,
 Crabominable,161,held_item,9,Mirror Herb,0.3%,,,,,,,,
 Crabominable,161,held_item,10,Occa Berry,0.2%,,,,,,,,
@@ -27,23 +27,24 @@ Crabominable,161,teammate,5,Mawile,,,,,,,,,
 Crabominable,161,teammate,6,Sneasler,,,,,,,,,
 Crabominable,161,teammate,7,Indeedee-F,,,,,,,,,
 Crabominable,161,teammate,8,Rillaboom,,,,,,,,,
-Crabominable,161,teammate,9,Oranguru,,,,,,,,,
-Crabominable,161,teammate,10,Incineroar,,,,,,,,,
+Crabominable,161,teammate,9,Incineroar,,,,,,,,,
+Crabominable,161,teammate,10,Primarina,,,,,,,,,
 Crabominable,161,stat_alignment,1,Brave,91.9%,Attack,Speed,,,,,,
-Crabominable,161,stat_alignment,2,Adamant,5.3%,Attack,Sp. Atk,,,,,,
+Crabominable,161,stat_alignment,2,Adamant,5.2%,Attack,Sp. Atk,,,,,,
 Crabominable,161,stat_alignment,3,Sassy,2.4%,Sp. Def,Speed,,,,,,
-Crabominable,161,stat_alignment,4,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
-Crabominable,161,stat_alignment,5,Jolly,0.2%,Speed,Sp. Atk,,,,,,
-Crabominable,161,stat_points,1,,29.9%,,,32,32,0,0,2,0
-Crabominable,161,stat_points,2,,19.2%,,,32,32,2,0,0,0
-Crabominable,161,stat_points,3,,11.3%,,,29,32,4,0,1,0
-Crabominable,161,stat_points,4,,6.6%,,,3,32,9,0,22,0
-Crabominable,161,stat_points,5,,5.8%,,,24,32,0,0,10,0
-Crabominable,161,stat_points,6,,3.3%,,,1,32,10,0,23,0
-Crabominable,161,stat_points,7,,2.7%,,,3,31,32,0,0,0
-Crabominable,161,stat_points,8,,2.5%,,,2,0,32,0,32,0
-Crabominable,161,stat_points,9,,1.7%,,,31,32,0,0,3,0
-Crabominable,161,stat_points,10,,1.4%,,,27,32,7,0,0,0
-Crabominable,161,ability,1,Hyper Cutter,66.6%,,,,,,,,
-Crabominable,161,ability,2,Anger Point,29.9%,,,,,,,,
-Crabominable,161,ability,3,Iron Fist,3.5%,,,,,,,,
+Crabominable,161,stat_alignment,4,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
+Crabominable,161,stat_alignment,5,Lonely,0.2%,Attack,Defense,,,,,,
+Crabominable,161,stat_alignment,6,Jolly,0.2%,Speed,Sp. Atk,,,,,,
+Crabominable,161,stat_points,1,,29.0%,,,32,32,0,0,2,0
+Crabominable,161,stat_points,2,,18.9%,,,32,32,2,0,0,0
+Crabominable,161,stat_points,3,,10.9%,,,29,32,4,0,1,0
+Crabominable,161,stat_points,4,,6.2%,,,3,32,9,0,22,0
+Crabominable,161,stat_points,5,,5.4%,,,24,32,0,0,10,0
+Crabominable,161,stat_points,6,,3.1%,,,1,32,10,0,23,0
+Crabominable,161,stat_points,7,,2.5%,,,3,31,32,0,0,0
+Crabominable,161,stat_points,8,,2.4%,,,2,0,32,0,32,0
+Crabominable,161,stat_points,9,,2.4%,,,28,29,0,0,9,0
+Crabominable,161,stat_points,10,,1.6%,,,31,32,0,0,3,0
+Crabominable,161,ability,1,Hyper Cutter,66.3%,,,,,,,,
+Crabominable,161,ability,2,Anger Point,29.6%,,,,,,,,
+Crabominable,161,ability,3,Iron Fist,4.1%,,,,,,,,

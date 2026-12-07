@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Espeon,154,move,1,Psychic,56.4%,,,,,,,,
-Espeon,154,move,2,Shadow Ball,47.2%,,,,,,,,
-Espeon,154,move,3,Alluring Voice,35.4%,,,,,,,,
-Espeon,154,move,4,Power Gem,30.0%,,,,,,,,
-Espeon,154,move,5,Calm Mind,29.6%,,,,,,,,
-Espeon,154,move,6,Grass Knot,24.4%,,,,,,,,
-Espeon,154,move,7,Trick,23.6%,,,,,,,,
-Espeon,154,move,8,Baton Pass,17.7%,,,,,,,,
-Espeon,154,move,9,Morning Sun,17.6%,,,,,,,,
-Espeon,154,move,10,Psychic Noise,16.5%,,,,,,,,
-Espeon,154,held_item,1,Choice Scarf,19.6%,,,,,,,,
+Espeon,154,move,1,Psychic,56.7%,,,,,,,,
+Espeon,154,move,2,Shadow Ball,46.1%,,,,,,,,
+Espeon,154,move,3,Alluring Voice,35.0%,,,,,,,,
+Espeon,154,move,4,Calm Mind,31.2%,,,,,,,,
+Espeon,154,move,5,Power Gem,29.2%,,,,,,,,
+Espeon,154,move,6,Grass Knot,23.8%,,,,,,,,
+Espeon,154,move,7,Trick,23.4%,,,,,,,,
+Espeon,154,move,8,Baton Pass,18.7%,,,,,,,,
+Espeon,154,move,9,Morning Sun,18.4%,,,,,,,,
+Espeon,154,move,10,Stored Power,16.1%,,,,,,,,
+Espeon,154,held_item,1,Choice Scarf,18.9%,,,,,,,,
 Espeon,154,held_item,2,Focus Sash,17.6%,,,,,,,,
-Espeon,154,held_item,3,Choice Specs,16.0%,,,,,,,,
-Espeon,154,held_item,4,Sitrus Berry,12.9%,,,,,,,,
-Espeon,154,held_item,5,Leftovers,9.4%,,,,,,,,
-Espeon,154,held_item,6,Light Clay,7.3%,,,,,,,,
-Espeon,154,held_item,7,Life Orb,4.4%,,,,,,,,
-Espeon,154,held_item,8,Air Balloon,3.2%,,,,,,,,
-Espeon,154,held_item,9,Assault Vest,2.1%,,,,,,,,
+Espeon,154,held_item,3,Choice Specs,15.7%,,,,,,,,
+Espeon,154,held_item,4,Sitrus Berry,13.1%,,,,,,,,
+Espeon,154,held_item,5,Leftovers,10.0%,,,,,,,,
+Espeon,154,held_item,6,Light Clay,7.5%,,,,,,,,
+Espeon,154,held_item,7,Life Orb,4.2%,,,,,,,,
+Espeon,154,held_item,8,Air Balloon,3.5%,,,,,,,,
+Espeon,154,held_item,9,Assault Vest,1.9%,,,,,,,,
 Espeon,154,held_item,10,Expert Belt,1.6%,,,,,,,,
 Espeon,154,teammate,1,Umbreon,,,,,,,,,
 Espeon,154,teammate,2,Dragonite,,,,,,,,,
-Espeon,154,teammate,3,Charizard,,,,,,,,,
-Espeon,154,teammate,4,Garchomp,,,,,,,,,
+Espeon,154,teammate,3,Garchomp,,,,,,,,,
+Espeon,154,teammate,4,Charizard,,,,,,,,,
 Espeon,154,teammate,5,Scolipede,,,,,,,,,
 Espeon,154,teammate,6,Clefable,,,,,,,,,
 Espeon,154,teammate,7,Primarina,,,,,,,,,
 Espeon,154,teammate,8,Vaporeon,,,,,,,,,
 Espeon,154,teammate,9,Blaziken,,,,,,,,,
 Espeon,154,teammate,10,Sylveon,,,,,,,,,
-Espeon,154,stat_alignment,1,Timid,50.1%,Speed,Attack,,,,,,
-Espeon,154,stat_alignment,2,Modest,23.8%,Sp. Atk,Attack,,,,,,
-Espeon,154,stat_alignment,3,Calm,14.2%,Sp. Def,Attack,,,,,,
-Espeon,154,stat_alignment,4,Bold,8.1%,Defense,Attack,,,,,,
-Espeon,154,stat_alignment,5,Naive,3.7%,Speed,Sp. Def,,,,,,
-Espeon,154,stat_alignment,6,Relaxed,0.1%,Defense,Speed,,,,,,
-Espeon,154,stat_points,1,,36.2%,,,2,0,0,32,0,32
-Espeon,154,stat_points,2,,7.0%,,,1,0,1,32,0,32
-Espeon,154,stat_points,3,,4.2%,,,31,0,14,0,21,0
-Espeon,154,stat_points,4,,3.7%,,,0,2,0,32,0,32
-Espeon,154,stat_points,5,,3.6%,,,1,0,0,32,1,32
-Espeon,154,stat_points,6,,2.9%,,,32,0,32,0,2,0
-Espeon,154,stat_points,7,,2.4%,,,31,0,32,3,0,0
-Espeon,154,stat_points,8,,2.3%,,,32,0,2,0,0,32
-Espeon,154,stat_points,9,,2.3%,,,0,0,0,32,2,32
-Espeon,154,stat_points,10,,2.3%,,,0,0,2,32,0,32
+Espeon,154,stat_alignment,1,Timid,49.9%,Speed,Attack,,,,,,
+Espeon,154,stat_alignment,2,Modest,22.9%,Sp. Atk,Attack,,,,,,
+Espeon,154,stat_alignment,3,Calm,14.7%,Sp. Def,Attack,,,,,,
+Espeon,154,stat_alignment,4,Bold,8.8%,Defense,Attack,,,,,,
+Espeon,154,stat_alignment,5,Naive,3.4%,Speed,Sp. Def,,,,,,
+Espeon,154,stat_alignment,6,Mild,0.2%,Sp. Atk,Defense,,,,,,
+Espeon,154,stat_alignment,7,Relaxed,0.1%,Defense,Speed,,,,,,
+Espeon,154,stat_points,1,,35.5%,,,2,0,0,32,0,32
+Espeon,154,stat_points,2,,6.9%,,,1,0,1,32,0,32
+Espeon,154,stat_points,3,,3.9%,,,31,0,14,0,21,0
+Espeon,154,stat_points,4,,3.5%,,,1,0,0,32,1,32
+Espeon,154,stat_points,5,,3.4%,,,0,2,0,32,0,32
+Espeon,154,stat_points,6,,3.2%,,,32,0,32,0,2,0
+Espeon,154,stat_points,7,,2.7%,,,32,0,0,0,26,8
+Espeon,154,stat_points,8,,2.4%,,,0,0,0,32,2,32
+Espeon,154,stat_points,9,,2.4%,,,32,0,13,0,17,4
+Espeon,154,stat_points,10,,2.3%,,,32,0,2,0,0,32
 Espeon,154,ability,1,Magic Bounce,100.0%,,,,,,,,

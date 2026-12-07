@@ -1,39 +1,41 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Castform,283,move,1,Thunderbolt,68.7%,,,,,,,,
-Castform,283,move,2,Fire Blast,57.8%,,,,,,,,
-Castform,283,move,3,Ice Beam,56.6%,,,,,,,,
-Castform,283,move,4,Flamethrower,39.8%,,,,,,,,
-Castform,283,move,5,Weather Ball,36.1%,,,,,,,,
-Castform,283,move,6,Shadow Ball,27.7%,,,,,,,,
-Castform,283,move,7,Hydro Pump,25.3%,,,,,,,,
-Castform,283,move,8,Energy Ball,22.9%,,,,,,,,
-Castform,283,move,9,Icy Wind,19.3%,,,,,,,,
-Castform,283,move,10,Scald,16.9%,,,,,,,,
-Castform,283,held_item,1,Focus Sash,24.1%,,,,,,,,
-Castform,283,held_item,2,Assault Vest,21.7%,,,,,,,,
-Castform,283,held_item,3,Choice Scarf,20.5%,,,,,,,,
-Castform,283,held_item,4,Rocky Helmet,19.3%,,,,,,,,
-Castform,283,held_item,5,Expert Belt,12.0%,,,,,,,,
-Castform,283,held_item,6,Aggronite,2.4%,,,,,,,,
-Castform,283,teammate,1,Skeledirge,,,,,,,,,
-Castform,283,teammate,2,Kingambit,,,,,,,,,
-Castform,283,teammate,3,Venusaur,,,,,,,,,
-Castform,283,teammate,4,Mimikyu,,,,,,,,,
-Castform,283,teammate,5,Slowking-Galar,,,,,,,,,
-Castform,283,teammate,6,Pelipper,,,,,,,,,
-Castform,283,teammate,7,Mr. Mime,,,,,,,,,
-Castform,283,teammate,8,Swalot,,,,,,,,,
-Castform,283,teammate,9,Torkoal,,,,,,,,,
-Castform,283,teammate,10,Audino,,,,,,,,,
-Castform,283,stat_alignment,1,Modest,66.3%,Sp. Atk,Attack,,,,,,
-Castform,283,stat_alignment,2,Bold,21.7%,Defense,Attack,,,,,,
-Castform,283,stat_alignment,3,Quiet,9.6%,Sp. Atk,Speed,,,,,,
-Castform,283,stat_alignment,4,Timid,2.4%,Speed,Attack,,,,,,
-Castform,283,stat_points,1,,43.4%,,,2,0,0,32,0,32
-Castform,283,stat_points,2,,22.9%,,,32,0,0,32,0,2
-Castform,283,stat_points,3,,19.3%,,,30,0,30,4,2,0
-Castform,283,stat_points,4,,8.4%,,,30,0,2,32,2,0
-Castform,283,stat_points,5,,2.4%,,,0,0,2,32,0,32
-Castform,283,stat_points,6,,2.4%,,,2,0,32,0,0,32
-Castform,283,stat_points,7,,1.2%,,,30,0,4,32,0,0
-Castform,283,ability,1,Forecast,100.0%,,,,,,,,
+Castform,282,move,1,Thunderbolt,73.8%,,,,,,,,
+Castform,282,move,2,Flamethrower,50.5%,,,,,,,,
+Castform,282,move,3,Fire Blast,46.6%,,,,,,,,
+Castform,282,move,4,Ice Beam,45.6%,,,,,,,,
+Castform,282,move,5,Hydro Pump,38.8%,,,,,,,,
+Castform,282,move,6,Energy Ball,36.9%,,,,,,,,
+Castform,282,move,7,Weather Ball,29.1%,,,,,,,,
+Castform,282,move,8,Shadow Ball,22.3%,,,,,,,,
+Castform,282,move,9,Icy Wind,15.5%,,,,,,,,
+Castform,282,move,10,Scald,14.6%,,,,,,,,
+Castform,282,held_item,1,Expert Belt,24.3%,,,,,,,,
+Castform,282,held_item,2,Focus Sash,19.4%,,,,,,,,
+Castform,282,held_item,3,Assault Vest,17.5%,,,,,,,,
+Castform,282,held_item,4,Choice Scarf,16.5%,,,,,,,,
+Castform,282,held_item,5,Rocky Helmet,15.5%,,,,,,,,
+Castform,282,held_item,6,Aggronite,1.9%,,,,,,,,
+Castform,282,teammate,1,Skeledirge,,,,,,,,,
+Castform,282,teammate,2,Mimikyu,,,,,,,,,
+Castform,282,teammate,3,Kingambit,,,,,,,,,
+Castform,282,teammate,4,Venusaur,,,,,,,,,
+Castform,282,teammate,5,Floette-Eternal,,,,,,,,,
+Castform,282,teammate,6,Slowking-Galar,,,,,,,,,
+Castform,282,teammate,7,Regidrago,,,,,,,,,
+Castform,282,teammate,8,Arcanine-Hisui,,,,,,,,,
+Castform,282,teammate,9,Pelipper,,,,,,,,,
+Castform,282,teammate,10,Quaquaval,,,,,,,,,
+Castform,282,stat_alignment,1,Modest,53.4%,Sp. Atk,Attack,,,,,,
+Castform,282,stat_alignment,2,Bold,35.9%,Defense,Attack,,,,,,
+Castform,282,stat_alignment,3,Quiet,7.8%,Sp. Atk,Speed,,,,,,
+Castform,282,stat_alignment,4,Timid,1.9%,Speed,Attack,,,,,,
+Castform,282,stat_alignment,5,Calm,1.0%,Sp. Def,Attack,,,,,,
+Castform,282,stat_points,1,,35.0%,,,2,0,0,32,0,32
+Castform,282,stat_points,2,,20.4%,,,2,0,32,0,0,32
+Castform,282,stat_points,3,,18.4%,,,32,0,0,32,0,2
+Castform,282,stat_points,4,,15.5%,,,30,0,30,4,2,0
+Castform,282,stat_points,5,,6.8%,,,30,0,2,32,2,0
+Castform,282,stat_points,6,,1.9%,,,0,0,2,32,0,32
+Castform,282,stat_points,7,,1.0%,,,30,0,4,32,0,0
+Castform,282,stat_points,8,,1.0%,,,32,0,32,0,2,0
+Castform,282,ability,1,Forecast,100.0%,,,,,,,,

@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blaziken,68,move,1,Close Combat,76.7%,,,,,,,,
-Blaziken,68,move,2,Flare Blitz,74.8%,,,,,,,,
+Blaziken,68,move,1,Close Combat,76.5%,,,,,,,,
+Blaziken,68,move,2,Flare Blitz,74.6%,,,,,,,,
 Blaziken,68,move,3,Detect,70.5%,,,,,,,,
-Blaziken,68,move,4,Rock Slide,55.7%,,,,,,,,
-Blaziken,68,move,5,Protect,27.9%,,,,,,,,
+Blaziken,68,move,4,Rock Slide,55.4%,,,,,,,,
+Blaziken,68,move,5,Protect,27.8%,,,,,,,,
 Blaziken,68,move,6,Aura Sphere,17.3%,,,,,,,,
-Blaziken,68,move,7,Heat Wave,16.8%,,,,,,,,
-Blaziken,68,move,8,Coaching,14.5%,,,,,,,,
+Blaziken,68,move,7,Heat Wave,16.7%,,,,,,,,
+Blaziken,68,move,8,Coaching,14.4%,,,,,,,,
 Blaziken,68,move,9,Swords Dance,5.4%,,,,,,,,
-Blaziken,68,move,10,Baton Pass,3.8%,,,,,,,,
-Blaziken,68,held_item,1,Blazikenite,65.9%,,,,,,,,
+Blaziken,68,move,10,Blaze Kick,4.0%,,,,,,,,
+Blaziken,68,held_item,1,Blazikenite,66.0%,,,,,,,,
 Blaziken,68,held_item,2,Focus Sash,18.1%,,,,,,,,
 Blaziken,68,held_item,3,Life Orb,8.4%,,,,,,,,
 Blaziken,68,held_item,4,Muscle Band,0.9%,,,,,,,,
@@ -22,32 +22,32 @@ Blaziken,68,held_item,10,Leftovers,0.5%,,,,,,,,
 Blaziken,68,teammate,1,Rillaboom,,,,,,,,,
 Blaziken,68,teammate,2,Whimsicott,,,,,,,,,
 Blaziken,68,teammate,3,Kingambit,,,,,,,,,
-Blaziken,68,teammate,4,Regidrago,,,,,,,,,
-Blaziken,68,teammate,5,Primarina,,,,,,,,,
+Blaziken,68,teammate,4,Primarina,,,,,,,,,
+Blaziken,68,teammate,5,Regidrago,,,,,,,,,
 Blaziken,68,teammate,6,Farigiraf,,,,,,,,,
 Blaziken,68,teammate,7,Regieleki,,,,,,,,,
-Blaziken,68,teammate,8,Basculegion,,,,,,,,,
-Blaziken,68,teammate,9,Sneasler,,,,,,,,,
+Blaziken,68,teammate,8,Sneasler,,,,,,,,,
+Blaziken,68,teammate,9,Basculegion,,,,,,,,,
 Blaziken,68,teammate,10,Gholdengo,,,,,,,,,
-Blaziken,68,stat_alignment,1,Adamant,68.2%,Attack,Sp. Atk,,,,,,
+Blaziken,68,stat_alignment,1,Adamant,68.3%,Attack,Sp. Atk,,,,,,
 Blaziken,68,stat_alignment,2,Modest,15.0%,Sp. Atk,Attack,,,,,,
 Blaziken,68,stat_alignment,3,Jolly,10.9%,Speed,Sp. Atk,,,,,,
-Blaziken,68,stat_alignment,4,Timid,2.1%,Speed,Attack,,,,,,
-Blaziken,68,stat_alignment,5,Hasty,0.8%,Speed,Defense,,,,,,
+Blaziken,68,stat_alignment,4,Timid,2.2%,Speed,Attack,,,,,,
+Blaziken,68,stat_alignment,5,Hasty,0.7%,Speed,Defense,,,,,,
 Blaziken,68,stat_alignment,6,Careful,0.7%,Sp. Def,Sp. Atk,,,,,,
-Blaziken,68,stat_alignment,7,Naive,0.5%,Speed,Sp. Def,,,,,,
-Blaziken,68,stat_alignment,8,Naughty,0.5%,Attack,Sp. Def,,,,,,
-Blaziken,68,stat_alignment,9,Rash,0.4%,Sp. Atk,Sp. Def,,,,,,
+Blaziken,68,stat_alignment,7,Naughty,0.6%,Attack,Sp. Def,,,,,,
+Blaziken,68,stat_alignment,8,Naive,0.5%,Speed,Sp. Def,,,,,,
+Blaziken,68,stat_alignment,9,Rash,0.5%,Sp. Atk,Sp. Def,,,,,,
 Blaziken,68,stat_alignment,10,Serious,0.4%,,,,,,,,
-Blaziken,68,stat_points,1,,38.3%,,,2,32,0,0,0,32
-Blaziken,68,stat_points,2,,10.8%,,,2,0,0,32,0,32
-Blaziken,68,stat_points,3,,4.1%,,,0,32,2,0,0,32
-Blaziken,68,stat_points,4,,2.6%,,,4,32,0,0,0,30
-Blaziken,68,stat_points,5,,2.0%,,,10,32,0,0,1,23
-Blaziken,68,stat_points,6,,2.0%,,,0,32,0,0,0,32
-Blaziken,68,stat_points,7,,2.0%,,,0,32,0,0,2,32
-Blaziken,68,stat_points,8,,1.6%,,,12,20,0,0,4,30
+Blaziken,68,stat_points,1,,37.9%,,,2,32,0,0,0,32
+Blaziken,68,stat_points,2,,10.9%,,,2,0,0,32,0,32
+Blaziken,68,stat_points,3,,4.3%,,,0,32,2,0,0,32
+Blaziken,68,stat_points,4,,2.5%,,,4,32,0,0,0,30
+Blaziken,68,stat_points,5,,2.1%,,,0,32,0,0,0,32
+Blaziken,68,stat_points,6,,2.0%,,,0,32,0,0,2,32
+Blaziken,68,stat_points,7,,1.9%,,,10,32,0,0,1,23
+Blaziken,68,stat_points,8,,1.5%,,,12,20,0,0,4,30
 Blaziken,68,stat_points,9,,1.5%,,,14,24,0,0,2,26
 Blaziken,68,stat_points,10,,1.5%,,,32,32,0,0,0,2
-Blaziken,68,ability,1,Speed Boost,97.3%,,,,,,,,
-Blaziken,68,ability,2,Blaze,2.7%,,,,,,,,
+Blaziken,68,ability,1,Speed Boost,97.2%,,,,,,,,
+Blaziken,68,ability,2,Blaze,2.8%,,,,,,,,

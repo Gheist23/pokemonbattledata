@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Starmie,89,move,1,Protect,74.7%,,,,,,,,
-Starmie,89,move,2,Skill Swap,65.3%,,,,,,,,
-Starmie,89,move,3,Liquidation,54.2%,,,,,,,,
-Starmie,89,move,4,Ice Spinner,36.5%,,,,,,,,
-Starmie,89,move,5,Aqua Jet,22.0%,,,,,,,,
-Starmie,89,move,6,Expanding Force,20.5%,,,,,,,,
-Starmie,89,move,7,Scald,19.6%,,,,,,,,
-Starmie,89,move,8,Flip Turn,18.4%,,,,,,,,
-Starmie,89,move,9,Psycho Cut,17.9%,,,,,,,,
-Starmie,89,move,10,Psychic,11.1%,,,,,,,,
-Starmie,89,held_item,1,Starminite,91.8%,,,,,,,,
-Starmie,89,held_item,2,Choice Scarf,4.8%,,,,,,,,
-Starmie,89,held_item,3,Focus Sash,1.3%,,,,,,,,
+Starmie,89,move,1,Protect,74.0%,,,,,,,,
+Starmie,89,move,2,Skill Swap,65.4%,,,,,,,,
+Starmie,89,move,3,Liquidation,54.3%,,,,,,,,
+Starmie,89,move,4,Ice Spinner,36.9%,,,,,,,,
+Starmie,89,move,5,Aqua Jet,22.9%,,,,,,,,
+Starmie,89,move,6,Expanding Force,20.3%,,,,,,,,
+Starmie,89,move,7,Scald,19.4%,,,,,,,,
+Starmie,89,move,8,Flip Turn,18.3%,,,,,,,,
+Starmie,89,move,9,Psycho Cut,17.7%,,,,,,,,
+Starmie,89,move,10,Zen Headbutt,11.0%,,,,,,,,
+Starmie,89,held_item,1,Starminite,91.9%,,,,,,,,
+Starmie,89,held_item,2,Choice Scarf,4.6%,,,,,,,,
+Starmie,89,held_item,3,Focus Sash,1.2%,,,,,,,,
 Starmie,89,held_item,4,Life Orb,0.9%,,,,,,,,
 Starmie,89,held_item,5,Bright Powder,0.3%,,,,,,,,
 Starmie,89,held_item,6,Quick Claw,0.3%,,,,,,,,
-Starmie,89,held_item,7,Light Clay,0.1%,,,,,,,,
-Starmie,89,held_item,8,Rindo Berry,0.1%,,,,,,,,
-Starmie,89,held_item,9,Expert Belt,0.1%,,,,,,,,
-Starmie,89,held_item,10,Mirror Herb,0.1%,,,,,,,,
+Starmie,89,held_item,7,Weakness Policy,0.3%,,,,,,,,
+Starmie,89,held_item,8,Light Clay,0.1%,,,,,,,,
+Starmie,89,held_item,9,Rindo Berry,0.1%,,,,,,,,
+Starmie,89,held_item,10,Expert Belt,0.1%,,,,,,,,
 Starmie,89,teammate,1,Regigigas,,,,,,,,,
 Starmie,89,teammate,2,Indeedee-F,,,,,,,,,
 Starmie,89,teammate,3,Whimsicott,,,,,,,,,
@@ -29,26 +29,26 @@ Starmie,89,teammate,7,Regidrago,,,,,,,,,
 Starmie,89,teammate,8,Armarouge,,,,,,,,,
 Starmie,89,teammate,9,Regieleki,,,,,,,,,
 Starmie,89,teammate,10,Incineroar,,,,,,,,,
-Starmie,89,stat_alignment,1,Jolly,43.0%,Speed,Sp. Atk,,,,,,
-Starmie,89,stat_alignment,2,Timid,25.6%,Speed,Attack,,,,,,
-Starmie,89,stat_alignment,3,Adamant,15.1%,Attack,Sp. Atk,,,,,,
-Starmie,89,stat_alignment,4,Modest,5.5%,Sp. Atk,Attack,,,,,,
+Starmie,89,stat_alignment,1,Jolly,42.8%,Speed,Sp. Atk,,,,,,
+Starmie,89,stat_alignment,2,Timid,24.7%,Speed,Attack,,,,,,
+Starmie,89,stat_alignment,3,Adamant,15.3%,Attack,Sp. Atk,,,,,,
+Starmie,89,stat_alignment,4,Modest,5.4%,Sp. Atk,Attack,,,,,,
 Starmie,89,stat_alignment,5,Hasty,4.1%,Speed,Defense,,,,,,
-Starmie,89,stat_alignment,6,Naive,2.3%,Speed,Sp. Def,,,,,,
-Starmie,89,stat_alignment,7,Calm,0.9%,Sp. Def,Attack,,,,,,
-Starmie,89,stat_alignment,8,Serious,0.9%,,,,,,,,
-Starmie,89,stat_alignment,9,Brave,0.6%,Attack,Speed,,,,,,
-Starmie,89,stat_alignment,10,Naughty,0.6%,Attack,Sp. Def,,,,,,
-Starmie,89,stat_points,1,,37.2%,,,2,32,0,0,0,32
-Starmie,89,stat_points,2,,15.9%,,,2,0,0,32,0,32
-Starmie,89,stat_points,3,,3.0%,,,0,32,0,0,2,32
-Starmie,89,stat_points,4,,2.7%,,,32,0,2,0,0,32
-Starmie,89,stat_points,5,,2.4%,,,32,0,1,0,1,32
-Starmie,89,stat_points,6,,2.2%,,,32,2,0,0,0,32
-Starmie,89,stat_points,7,,1.9%,,,32,0,0,2,0,32
+Starmie,89,stat_alignment,6,Naive,2.4%,Speed,Sp. Def,,,,,,
+Starmie,89,stat_alignment,7,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
+Starmie,89,stat_alignment,8,Calm,0.9%,Sp. Def,Attack,,,,,,
+Starmie,89,stat_alignment,9,Serious,0.8%,,,,,,,,
+Starmie,89,stat_alignment,10,Brave,0.6%,Attack,Speed,,,,,,
+Starmie,89,stat_points,1,,37.6%,,,2,32,0,0,0,32
+Starmie,89,stat_points,2,,15.8%,,,2,0,0,32,0,32
+Starmie,89,stat_points,3,,2.8%,,,0,32,0,0,2,32
+Starmie,89,stat_points,4,,2.6%,,,32,0,2,0,0,32
+Starmie,89,stat_points,5,,2.3%,,,32,0,1,0,1,32
+Starmie,89,stat_points,6,,2.1%,,,32,2,0,0,0,32
+Starmie,89,stat_points,7,,1.8%,,,32,0,0,2,0,32
 Starmie,89,stat_points,8,,1.5%,,,0,32,2,0,0,32
 Starmie,89,stat_points,9,,1.1%,,,0,2,0,32,0,32
-Starmie,89,stat_points,10,,1.1%,,,0,0,0,32,2,32
-Starmie,89,ability,1,Natural Cure,67.3%,,,,,,,,
-Starmie,89,ability,2,Illuminate,18.9%,,,,,,,,
-Starmie,89,ability,3,Analytic,13.8%,,,,,,,,
+Starmie,89,stat_points,10,,1.0%,,,0,0,0,32,2,32
+Starmie,89,ability,1,Natural Cure,67.7%,,,,,,,,
+Starmie,89,ability,2,Illuminate,18.6%,,,,,,,,
+Starmie,89,ability,3,Analytic,13.6%,,,,,,,,

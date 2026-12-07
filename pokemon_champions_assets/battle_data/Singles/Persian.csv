@@ -1,18 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Persian,288,move,1,Fake Out,97.8%,,,,,,,,
-Persian,288,move,2,Covet,60.9%,,,,,,,,
-Persian,288,move,3,U-turn,54.3%,,,,,,,,
-Persian,288,move,4,Feint,52.2%,,,,,,,,
-Persian,288,move,5,Thunder Wave,41.3%,,,,,,,,
-Persian,288,move,6,Endeavor,39.1%,,,,,,,,
-Persian,288,move,7,Foul Play,32.6%,,,,,,,,
-Persian,288,move,8,Bite,8.7%,,,,,,,,
-Persian,288,move,9,Aerial Ace,6.5%,,,,,,,,
-Persian,288,move,10,Trailblaze,4.3%,,,,,,,,
-Persian,288,held_item,1,Normal Gem,45.7%,,,,,,,,
-Persian,288,held_item,2,Focus Sash,41.3%,,,,,,,,
-Persian,288,held_item,3,Life Orb,6.5%,,,,,,,,
-Persian,288,held_item,4,Silk Scarf,4.3%,,,,,,,,
+Persian,288,move,1,Fake Out,98.0%,,,,,,,,
+Persian,288,move,2,Covet,57.1%,,,,,,,,
+Persian,288,move,3,U-turn,57.1%,,,,,,,,
+Persian,288,move,4,Feint,49.0%,,,,,,,,
+Persian,288,move,5,Thunder Wave,38.8%,,,,,,,,
+Persian,288,move,6,Endeavor,36.7%,,,,,,,,
+Persian,288,move,7,Foul Play,30.6%,,,,,,,,
+Persian,288,move,8,Bite,8.2%,,,,,,,,
+Persian,288,move,9,Trailblaze,8.2%,,,,,,,,
+Persian,288,move,10,Aerial Ace,6.1%,,,,,,,,
+Persian,288,held_item,1,Normal Gem,42.9%,,,,,,,,
+Persian,288,held_item,2,Focus Sash,38.8%,,,,,,,,
+Persian,288,held_item,3,Life Orb,12.2%,,,,,,,,
+Persian,288,held_item,4,Silk Scarf,4.1%,,,,,,,,
 Persian,288,teammate,1,Venusaur,,,,,,,,,
 Persian,288,teammate,2,Pidgeot,,,,,,,,,
 Persian,288,teammate,3,Machamp,,,,,,,,,
@@ -23,9 +23,13 @@ Persian,288,teammate,7,Sneasler,,,,,,,,,
 Persian,288,teammate,8,Arcanine-Hisui,,,,,,,,,
 Persian,288,teammate,9,Lucario,,,,,,,,,
 Persian,288,teammate,10,Meowscarada,,,,,,,,,
-Persian,288,stat_alignment,1,Jolly,100.0%,Speed,Sp. Atk,,,,,,
-Persian,288,stat_points,1,,58.7%,,,2,32,0,0,0,32
-Persian,288,stat_points,2,,32.6%,,,1,32,1,0,0,32
-Persian,288,stat_points,3,,8.7%,,,0,32,2,0,0,32
-Persian,288,ability,1,Technician,97.8%,,,,,,,,
-Persian,288,ability,2,Unnerve,2.2%,,,,,,,,
+Persian,288,stat_alignment,1,Jolly,93.9%,Speed,Sp. Atk,,,,,,
+Persian,288,stat_alignment,2,Naughty,4.1%,Attack,Sp. Def,,,,,,
+Persian,288,stat_alignment,3,Naive,2.0%,Speed,Sp. Def,,,,,,
+Persian,288,stat_points,1,,55.1%,,,2,32,0,0,0,32
+Persian,288,stat_points,2,,30.6%,,,1,32,1,0,0,32
+Persian,288,stat_points,3,,8.2%,,,0,32,2,0,0,32
+Persian,288,stat_points,4,,4.1%,,,0,32,0,0,0,32
+Persian,288,stat_points,5,,2.0%,,,0,32,0,2,0,32
+Persian,288,ability,1,Technician,98.0%,,,,,,,,
+Persian,288,ability,2,Unnerve,2.0%,,,,,,,,

@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Scizor,39,move,1,Bullet Punch,99.6%,,,,,,,,
-Scizor,39,move,2,U-turn,79.1%,,,,,,,,
-Scizor,39,move,3,Roost,49.3%,,,,,,,,
-Scizor,39,move,4,Close Combat,48.1%,,,,,,,,
+Scizor,39,move,2,U-turn,79.0%,,,,,,,,
+Scizor,39,move,3,Roost,49.1%,,,,,,,,
+Scizor,39,move,4,Close Combat,48.2%,,,,,,,,
 Scizor,39,move,5,Knock Off,39.7%,,,,,,,,
-Scizor,39,move,6,Swords Dance,35.5%,,,,,,,,
-Scizor,39,move,7,Dual Wingbeat,16.2%,,,,,,,,
+Scizor,39,move,6,Swords Dance,35.3%,,,,,,,,
+Scizor,39,move,7,Dual Wingbeat,16.3%,,,,,,,,
 Scizor,39,move,8,Curse,7.8%,,,,,,,,
 Scizor,39,move,9,Defog,4.3%,,,,,,,,
-Scizor,39,move,10,Bug Bite,2.9%,,,,,,,,
-Scizor,39,held_item,1,Scizorite,33.2%,,,,,,,,
+Scizor,39,move,10,Bug Bite,2.8%,,,,,,,,
+Scizor,39,held_item,1,Scizorite,32.9%,,,,,,,,
 Scizor,39,held_item,2,Rocky Helmet,26.0%,,,,,,,,
-Scizor,39,held_item,3,Choice Band,24.0%,,,,,,,,
+Scizor,39,held_item,3,Choice Band,24.2%,,,,,,,,
 Scizor,39,held_item,4,Life Orb,4.5%,,,,,,,,
 Scizor,39,held_item,5,Assault Vest,3.8%,,,,,,,,
 Scizor,39,held_item,6,Sitrus Berry,2.9%,,,,,,,,
@@ -30,22 +30,22 @@ Scizor,39,teammate,8,Dragonite,,,,,,,,,
 Scizor,39,teammate,9,Rillaboom,,,,,,,,,
 Scizor,39,teammate,10,Meowscarada,,,,,,,,,
 Scizor,39,stat_alignment,1,Adamant,67.2%,Attack,Sp. Atk,,,,,,
-Scizor,39,stat_alignment,2,Impish,15.4%,Defense,Sp. Atk,,,,,,
+Scizor,39,stat_alignment,2,Impish,15.3%,Defense,Sp. Atk,,,,,,
 Scizor,39,stat_alignment,3,Relaxed,7.8%,Defense,Speed,,,,,,
-Scizor,39,stat_alignment,4,Brave,6.2%,Attack,Speed,,,,,,
+Scizor,39,stat_alignment,4,Brave,6.3%,Attack,Speed,,,,,,
 Scizor,39,stat_alignment,5,Careful,2.0%,Sp. Def,Sp. Atk,,,,,,
 Scizor,39,stat_alignment,6,Jolly,0.9%,Speed,Sp. Atk,,,,,,
 Scizor,39,stat_alignment,7,Sassy,0.3%,Sp. Def,Speed,,,,,,
 Scizor,39,stat_alignment,8,Timid,0.1%,Speed,Attack,,,,,,
-Scizor,39,stat_alignment,9,Naughty,0.0%,Attack,Sp. Def,,,,,,
-Scizor,39,stat_alignment,10,Naive,0.0%,Speed,Sp. Def,,,,,,
+Scizor,39,stat_alignment,9,Bold,0.0%,Defense,Attack,,,,,,
+Scizor,39,stat_alignment,10,Naughty,0.0%,Attack,Sp. Def,,,,,,
 Scizor,39,stat_points,1,,15.5%,,,32,32,2,0,0,0
 Scizor,39,stat_points,2,,13.3%,,,32,2,32,0,0,0
 Scizor,39,stat_points,3,,6.3%,,,32,32,0,0,2,0
 Scizor,39,stat_points,4,,5.9%,,,32,32,0,0,0,2
 Scizor,39,stat_points,5,,5.6%,,,32,0,32,0,2,0
-Scizor,39,stat_points,6,,2.3%,,,32,1,32,0,1,0
-Scizor,39,stat_points,7,,2.3%,,,30,32,0,0,0,4
+Scizor,39,stat_points,6,,2.4%,,,30,32,0,0,0,4
+Scizor,39,stat_points,7,,2.4%,,,32,1,32,0,1,0
 Scizor,39,stat_points,8,,1.8%,,,2,32,0,0,0,32
 Scizor,39,stat_points,9,,1.6%,,,32,32,1,0,1,0
 Scizor,39,stat_points,10,,1.0%,,,30,32,0,0,4,0

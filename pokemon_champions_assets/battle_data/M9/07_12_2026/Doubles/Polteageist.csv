@@ -1,45 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Polteageist,264,move,1,Shadow Ball,87.3%,,,,,,,,
-Polteageist,264,move,2,Shell Smash,75.4%,,,,,,,,
-Polteageist,264,move,3,Stored Power,70.6%,,,,,,,,
-Polteageist,264,move,4,Strength Sap,41.3%,,,,,,,,
-Polteageist,264,move,5,Protect,36.5%,,,,,,,,
-Polteageist,264,move,6,Baton Pass,36.5%,,,,,,,,
-Polteageist,264,move,7,Will-O-Wisp,12.7%,,,,,,,,
-Polteageist,264,move,8,Dark Pulse,10.3%,,,,,,,,
-Polteageist,264,move,9,Calm Mind,10.3%,,,,,,,,
-Polteageist,264,move,10,Trick Room,6.3%,,,,,,,,
-Polteageist,264,held_item,1,White Herb,45.2%,,,,,,,,
-Polteageist,264,held_item,2,Weakness Policy,21.4%,,,,,,,,
-Polteageist,264,held_item,3,Focus Sash,19.8%,,,,,,,,
-Polteageist,264,held_item,4,Kasib Berry,8.7%,,,,,,,,
-Polteageist,264,held_item,5,Mental Herb,2.4%,,,,,,,,
-Polteageist,264,held_item,6,Leftovers,2.4%,,,,,,,,
-Polteageist,264,teammate,1,Indeedee-F,,,,,,,,,
-Polteageist,264,teammate,2,Whimsicott,,,,,,,,,
-Polteageist,264,teammate,3,Flamigo,,,,,,,,,
-Polteageist,264,teammate,4,Raichu,,,,,,,,,
-Polteageist,264,teammate,5,Annihilape,,,,,,,,,
-Polteageist,264,teammate,6,Sinistcha,,,,,,,,,
-Polteageist,264,teammate,7,Heatran,,,,,,,,,
-Polteageist,264,teammate,8,Clefable,,,,,,,,,
-Polteageist,264,teammate,9,Starmie,,,,,,,,,
-Polteageist,264,teammate,10,Lopunny,,,,,,,,,
-Polteageist,264,stat_alignment,1,Calm,46.0%,Sp. Def,Attack,,,,,,
-Polteageist,264,stat_alignment,2,Modest,21.4%,Sp. Atk,Attack,,,,,,
-Polteageist,264,stat_alignment,3,Timid,18.3%,Speed,Attack,,,,,,
-Polteageist,264,stat_alignment,4,Bold,9.5%,Defense,Attack,,,,,,
-Polteageist,264,stat_alignment,5,Rash,4.0%,Sp. Atk,Sp. Def,,,,,,
-Polteageist,264,stat_alignment,6,Quiet,0.8%,Sp. Atk,Speed,,,,,,
-Polteageist,264,stat_points,1,,38.1%,,,32,0,2,0,32,0
-Polteageist,264,stat_points,2,,12.7%,,,32,0,2,32,0,0
-Polteageist,264,stat_points,3,,11.9%,,,2,0,0,32,0,32
-Polteageist,264,stat_points,4,,7.1%,,,5,0,8,23,0,30
-Polteageist,264,stat_points,5,,5.6%,,,0,0,32,0,32,2
-Polteageist,264,stat_points,6,,4.0%,,,32,0,0,2,32,0
-Polteageist,264,stat_points,7,,4.0%,,,2,0,32,0,0,32
-Polteageist,264,stat_points,8,,3.2%,,,0,0,0,32,2,32
-Polteageist,264,stat_points,9,,3.2%,,,1,0,0,32,0,32
-Polteageist,264,stat_points,10,,2.4%,,,32,0,28,0,6,0
-Polteageist,264,ability,1,Weak Armor,65.1%,,,,,,,,
-Polteageist,264,ability,2,Cursed Body,34.9%,,,,,,,,
+Polteageist,260,move,1,Shadow Ball,90.6%,,,,,,,,
+Polteageist,260,move,2,Shell Smash,70.0%,,,,,,,,
+Polteageist,260,move,3,Stored Power,64.7%,,,,,,,,
+Polteageist,260,move,4,Baton Pass,45.9%,,,,,,,,
+Polteageist,260,move,5,Protect,42.4%,,,,,,,,
+Polteageist,260,move,6,Strength Sap,34.7%,,,,,,,,
+Polteageist,260,move,7,Giga Drain,11.2%,,,,,,,,
+Polteageist,260,move,8,Will-O-Wisp,10.6%,,,,,,,,
+Polteageist,260,move,9,Dark Pulse,8.8%,,,,,,,,
+Polteageist,260,move,10,Calm Mind,7.6%,,,,,,,,
+Polteageist,260,held_item,1,White Herb,40.0%,,,,,,,,
+Polteageist,260,held_item,2,Weakness Policy,28.2%,,,,,,,,
+Polteageist,260,held_item,3,Focus Sash,16.5%,,,,,,,,
+Polteageist,260,held_item,4,Kasib Berry,7.1%,,,,,,,,
+Polteageist,260,held_item,5,Leftovers,5.3%,,,,,,,,
+Polteageist,260,held_item,6,Mental Herb,1.8%,,,,,,,,
+Polteageist,260,held_item,7,Life Orb,0.6%,,,,,,,,
+Polteageist,260,held_item,8,Grassy Seed,0.6%,,,,,,,,
+Polteageist,260,teammate,1,Indeedee-F,,,,,,,,,
+Polteageist,260,teammate,2,Raichu,,,,,,,,,
+Polteageist,260,teammate,3,Flamigo,,,,,,,,,
+Polteageist,260,teammate,4,Annihilape,,,,,,,,,
+Polteageist,260,teammate,5,Sinistcha,,,,,,,,,
+Polteageist,260,teammate,6,Whimsicott,,,,,,,,,
+Polteageist,260,teammate,7,Heatran,,,,,,,,,
+Polteageist,260,teammate,8,Dondozo,,,,,,,,,
+Polteageist,260,teammate,9,Clefable,,,,,,,,,
+Polteageist,260,teammate,10,Dragapult,,,,,,,,,
+Polteageist,260,stat_alignment,1,Calm,38.2%,Sp. Def,Attack,,,,,,
+Polteageist,260,stat_alignment,2,Modest,24.7%,Sp. Atk,Attack,,,,,,
+Polteageist,260,stat_alignment,3,Timid,16.5%,Speed,Attack,,,,,,
+Polteageist,260,stat_alignment,4,Bold,16.5%,Defense,Attack,,,,,,
+Polteageist,260,stat_alignment,5,Rash,2.9%,Sp. Atk,Sp. Def,,,,,,
+Polteageist,260,stat_alignment,6,Quiet,1.2%,Sp. Atk,Speed,,,,,,
+Polteageist,260,stat_points,1,,32.4%,,,32,0,2,0,32,0
+Polteageist,260,stat_points,2,,10.6%,,,2,0,0,32,0,32
+Polteageist,260,stat_points,3,,10.6%,,,32,0,2,32,0,0
+Polteageist,260,stat_points,4,,9.4%,,,32,0,32,0,0,2
+Polteageist,260,stat_points,5,,7.6%,,,5,0,8,23,0,30
+Polteageist,260,stat_points,6,,6.5%,,,17,0,15,19,0,15
+Polteageist,260,stat_points,7,,4.1%,,,0,0,32,0,32,2
+Polteageist,260,stat_points,8,,2.9%,,,32,0,0,2,32,0
+Polteageist,260,stat_points,9,,2.9%,,,2,0,32,0,0,32
+Polteageist,260,stat_points,10,,2.4%,,,0,0,0,32,2,32
+Polteageist,260,ability,1,Weak Armor,73.5%,,,,,,,,
+Polteageist,260,ability,2,Cursed Body,26.5%,,,,,,,,

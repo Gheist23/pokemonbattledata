@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Hydrapple,220,move,1,Earth Power,88.9%,,,,,,,,
-Hydrapple,220,move,2,Fickle Beam,74.8%,,,,,,,,
-Hydrapple,220,move,3,Leaf Storm,50.1%,,,,,,,,
-Hydrapple,220,move,4,Sucker Punch,48.9%,,,,,,,,
-Hydrapple,220,move,5,Giga Drain,38.6%,,,,,,,,
-Hydrapple,220,move,6,Draco Meteor,26.8%,,,,,,,,
-Hydrapple,220,move,7,Syrup Bomb,14.4%,,,,,,,,
-Hydrapple,220,move,8,Protect,11.3%,,,,,,,,
-Hydrapple,220,move,9,Hydro Pump,9.5%,,,,,,,,
-Hydrapple,220,move,10,Pollen Puff,7.6%,,,,,,,,
-Hydrapple,220,held_item,1,Assault Vest,57.9%,,,,,,,,
-Hydrapple,220,held_item,2,Rocky Helmet,8.2%,,,,,,,,
-Hydrapple,220,held_item,3,Choice Specs,7.8%,,,,,,,,
-Hydrapple,220,held_item,4,Leftovers,5.6%,,,,,,,,
-Hydrapple,220,held_item,5,Life Orb,4.5%,,,,,,,,
-Hydrapple,220,held_item,6,Weakness Policy,3.7%,,,,,,,,
-Hydrapple,220,held_item,7,Focus Sash,3.1%,,,,,,,,
-Hydrapple,220,held_item,8,Sitrus Berry,2.7%,,,,,,,,
-Hydrapple,220,held_item,9,Big Root,1.3%,,,,,,,,
-Hydrapple,220,held_item,10,Mirror Herb,1.1%,,,,,,,,
-Hydrapple,220,teammate,1,Heatran,,,,,,,,,
-Hydrapple,220,teammate,2,Golisopod,,,,,,,,,
-Hydrapple,220,teammate,3,Primarina,,,,,,,,,
-Hydrapple,220,teammate,4,Garchomp,,,,,,,,,
-Hydrapple,220,teammate,5,Gyarados,,,,,,,,,
-Hydrapple,220,teammate,6,Hatterene,,,,,,,,,
-Hydrapple,220,teammate,7,Dondozo,,,,,,,,,
-Hydrapple,220,teammate,8,Ditto,,,,,,,,,
-Hydrapple,220,teammate,9,Lucario,,,,,,,,,
-Hydrapple,220,teammate,10,Mawile,,,,,,,,,
-Hydrapple,220,stat_alignment,1,Modest,47.5%,Sp. Atk,Attack,,,,,,
-Hydrapple,220,stat_alignment,2,Quiet,32.2%,Sp. Atk,Speed,,,,,,
-Hydrapple,220,stat_alignment,3,Calm,8.2%,Sp. Def,Attack,,,,,,
-Hydrapple,220,stat_alignment,4,Bold,6.4%,Defense,Attack,,,,,,
-Hydrapple,220,stat_alignment,5,Relaxed,2.4%,Defense,Speed,,,,,,
-Hydrapple,220,stat_alignment,6,Sassy,2.2%,Sp. Def,Speed,,,,,,
-Hydrapple,220,stat_alignment,7,Timid,1.2%,Speed,Attack,,,,,,
-Hydrapple,220,stat_points,1,,15.0%,,,32,0,0,32,2,0
-Hydrapple,220,stat_points,2,,8.7%,,,2,0,32,32,0,0
-Hydrapple,220,stat_points,3,,8.3%,,,32,0,2,32,0,0
-Hydrapple,220,stat_points,4,,6.0%,,,32,0,0,18,16,0
-Hydrapple,220,stat_points,5,,5.0%,,,2,0,0,32,32,0
-Hydrapple,220,stat_points,6,,4.5%,,,15,0,0,32,0,19
-Hydrapple,220,stat_points,7,,4.1%,,,32,0,5,19,10,0
-Hydrapple,220,stat_points,8,,3.7%,,,0,0,2,32,32,0
-Hydrapple,220,stat_points,9,,3.3%,,,0,0,32,32,2,0
-Hydrapple,220,stat_points,10,,2.9%,,,32,0,0,30,4,0
-Hydrapple,220,ability,1,Regenerator,98.9%,,,,,,,,
-Hydrapple,220,ability,2,Supersweet Syrup,1.1%,,,,,,,,
+Hydrapple,222,move,1,Earth Power,89.0%,,,,,,,,
+Hydrapple,222,move,2,Fickle Beam,75.1%,,,,,,,,
+Hydrapple,222,move,3,Leaf Storm,49.4%,,,,,,,,
+Hydrapple,222,move,4,Sucker Punch,48.5%,,,,,,,,
+Hydrapple,222,move,5,Giga Drain,37.8%,,,,,,,,
+Hydrapple,222,move,6,Draco Meteor,26.4%,,,,,,,,
+Hydrapple,222,move,7,Syrup Bomb,13.8%,,,,,,,,
+Hydrapple,222,move,8,Protect,10.6%,,,,,,,,
+Hydrapple,222,move,9,Hydro Pump,9.3%,,,,,,,,
+Hydrapple,222,move,10,Recover,7.7%,,,,,,,,
+Hydrapple,222,held_item,1,Assault Vest,56.1%,,,,,,,,
+Hydrapple,222,held_item,2,Choice Specs,8.1%,,,,,,,,
+Hydrapple,222,held_item,3,Rocky Helmet,7.7%,,,,,,,,
+Hydrapple,222,held_item,4,Leftovers,6.6%,,,,,,,,
+Hydrapple,222,held_item,5,Life Orb,4.4%,,,,,,,,
+Hydrapple,222,held_item,6,Weakness Policy,3.5%,,,,,,,,
+Hydrapple,222,held_item,7,Sitrus Berry,2.9%,,,,,,,,
+Hydrapple,222,held_item,8,Focus Sash,2.9%,,,,,,,,
+Hydrapple,222,held_item,9,Mirror Herb,1.6%,,,,,,,,
+Hydrapple,222,held_item,10,Big Root,1.2%,,,,,,,,
+Hydrapple,222,teammate,1,Heatran,,,,,,,,,
+Hydrapple,222,teammate,2,Golisopod,,,,,,,,,
+Hydrapple,222,teammate,3,Primarina,,,,,,,,,
+Hydrapple,222,teammate,4,Garchomp,,,,,,,,,
+Hydrapple,222,teammate,5,Gyarados,,,,,,,,,
+Hydrapple,222,teammate,6,Hatterene,,,,,,,,,
+Hydrapple,222,teammate,7,Dondozo,,,,,,,,,
+Hydrapple,222,teammate,8,Mawile,,,,,,,,,
+Hydrapple,222,teammate,9,Ditto,,,,,,,,,
+Hydrapple,222,teammate,10,Slowking-Galar,,,,,,,,,
+Hydrapple,222,stat_alignment,1,Modest,46.9%,Sp. Atk,Attack,,,,,,
+Hydrapple,222,stat_alignment,2,Quiet,31.9%,Sp. Atk,Speed,,,,,,
+Hydrapple,222,stat_alignment,3,Calm,7.8%,Sp. Def,Attack,,,,,,
+Hydrapple,222,stat_alignment,4,Bold,7.7%,Defense,Attack,,,,,,
+Hydrapple,222,stat_alignment,5,Relaxed,2.6%,Defense,Speed,,,,,,
+Hydrapple,222,stat_alignment,6,Sassy,2.0%,Sp. Def,Speed,,,,,,
+Hydrapple,222,stat_alignment,7,Timid,1.1%,Speed,Attack,,,,,,
+Hydrapple,222,stat_points,1,,15.1%,,,32,0,0,32,2,0
+Hydrapple,222,stat_points,2,,8.9%,,,32,0,2,32,0,0
+Hydrapple,222,stat_points,3,,8.2%,,,2,0,32,32,0,0
+Hydrapple,222,stat_points,4,,5.6%,,,32,0,0,18,16,0
+Hydrapple,222,stat_points,5,,4.7%,,,2,0,0,32,32,0
+Hydrapple,222,stat_points,6,,4.3%,,,15,0,0,32,0,19
+Hydrapple,222,stat_points,7,,3.9%,,,32,0,5,19,10,0
+Hydrapple,222,stat_points,8,,3.6%,,,0,0,32,32,2,0
+Hydrapple,222,stat_points,9,,3.4%,,,0,0,2,32,32,0
+Hydrapple,222,stat_points,10,,3.3%,,,32,0,32,0,2,0
+Hydrapple,222,ability,1,Regenerator,98.5%,,,,,,,,
+Hydrapple,222,ability,2,Supersweet Syrup,1.5%,,,,,,,,
+Hydrapple,222,ability,3,Sticky Hold,0.1%,,,,,,,,

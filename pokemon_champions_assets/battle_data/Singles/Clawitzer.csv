@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Clawitzer,230,move,1,Aura Sphere,97.2%,,,,,,,,
-Clawitzer,230,move,2,Water Pulse,79.9%,,,,,,,,
-Clawitzer,230,move,3,Dark Pulse,79.7%,,,,,,,,
-Clawitzer,230,move,4,Dragon Pulse,54.5%,,,,,,,,
-Clawitzer,230,move,5,Aqua Jet,25.3%,,,,,,,,
-Clawitzer,230,move,6,Ice Beam,23.8%,,,,,,,,
-Clawitzer,230,move,7,Sludge Wave,13.9%,,,,,,,,
-Clawitzer,230,move,8,Terrain Pulse,9.9%,,,,,,,,
-Clawitzer,230,move,9,Hydro Pump,7.2%,,,,,,,,
-Clawitzer,230,move,10,Sludge Bomb,5.1%,,,,,,,,
-Clawitzer,230,held_item,1,Assault Vest,42.5%,,,,,,,,
-Clawitzer,230,held_item,2,Choice Specs,23.6%,,,,,,,,
-Clawitzer,230,held_item,3,Life Orb,13.0%,,,,,,,,
-Clawitzer,230,held_item,4,Choice Scarf,10.1%,,,,,,,,
-Clawitzer,230,held_item,5,Expert Belt,2.8%,,,,,,,,
-Clawitzer,230,held_item,6,Sitrus Berry,2.7%,,,,,,,,
-Clawitzer,230,held_item,7,Wise Glasses,2.0%,,,,,,,,
-Clawitzer,230,held_item,8,Quick Claw,1.6%,,,,,,,,
-Clawitzer,230,held_item,9,Focus Sash,0.1%,,,,,,,,
-Clawitzer,230,teammate,1,Golisopod,,,,,,,,,
-Clawitzer,230,teammate,2,Salamence,,,,,,,,,
-Clawitzer,230,teammate,3,Aegislash,,,,,,,,,
-Clawitzer,230,teammate,4,Charizard,,,,,,,,,
-Clawitzer,230,teammate,5,Mamoswine,,,,,,,,,
-Clawitzer,230,teammate,6,Mimikyu,,,,,,,,,
-Clawitzer,230,teammate,7,Zangoose,,,,,,,,,
-Clawitzer,230,teammate,8,Garchomp,,,,,,,,,
-Clawitzer,230,teammate,9,Latios,,,,,,,,,
-Clawitzer,230,teammate,10,Rillaboom,,,,,,,,,
-Clawitzer,230,stat_alignment,1,Modest,75.2%,Sp. Atk,Attack,,,,,,
-Clawitzer,230,stat_alignment,2,Quiet,15.4%,Sp. Atk,Speed,,,,,,
-Clawitzer,230,stat_alignment,3,Timid,5.3%,Speed,Attack,,,,,,
-Clawitzer,230,stat_alignment,4,Calm,3.0%,Sp. Def,Attack,,,,,,
-Clawitzer,230,stat_alignment,5,Mild,0.5%,Sp. Atk,Defense,,,,,,
-Clawitzer,230,stat_alignment,6,Adamant,0.5%,Attack,Sp. Atk,,,,,,
-Clawitzer,230,stat_alignment,7,Bold,0.1%,Defense,Attack,,,,,,
-Clawitzer,230,stat_points,1,,10.0%,,,32,0,2,32,0,0
-Clawitzer,230,stat_points,2,,7.7%,,,6,0,0,32,0,28
-Clawitzer,230,stat_points,3,,7.3%,,,32,0,0,32,0,2
-Clawitzer,230,stat_points,4,,7.0%,,,31,0,3,32,0,0
-Clawitzer,230,stat_points,5,,5.9%,,,32,0,0,32,2,0
-Clawitzer,230,stat_points,6,,5.3%,,,2,0,0,32,0,32
-Clawitzer,230,stat_points,7,,4.8%,,,31,0,2,32,1,0
-Clawitzer,230,stat_points,8,,4.2%,,,32,0,1,32,1,0
-Clawitzer,230,stat_points,9,,4.1%,,,17,0,9,32,8,0
-Clawitzer,230,stat_points,10,,2.9%,,,0,0,0,10,32,24
-Clawitzer,230,ability,1,Mega Launcher,100.0%,,,,,,,,
+Clawitzer,228,move,1,Aura Sphere,96.4%,,,,,,,,
+Clawitzer,228,move,2,Dark Pulse,79.3%,,,,,,,,
+Clawitzer,228,move,3,Water Pulse,79.1%,,,,,,,,
+Clawitzer,228,move,4,Dragon Pulse,54.2%,,,,,,,,
+Clawitzer,228,move,5,Aqua Jet,27.4%,,,,,,,,
+Clawitzer,228,move,6,Ice Beam,23.6%,,,,,,,,
+Clawitzer,228,move,7,Sludge Wave,14.1%,,,,,,,,
+Clawitzer,228,move,8,Terrain Pulse,9.7%,,,,,,,,
+Clawitzer,228,move,9,Hydro Pump,7.9%,,,,,,,,
+Clawitzer,228,move,10,Sludge Bomb,4.7%,,,,,,,,
+Clawitzer,228,held_item,1,Assault Vest,44.6%,,,,,,,,
+Clawitzer,228,held_item,2,Choice Specs,21.9%,,,,,,,,
+Clawitzer,228,held_item,3,Life Orb,12.5%,,,,,,,,
+Clawitzer,228,held_item,4,Choice Scarf,10.6%,,,,,,,,
+Clawitzer,228,held_item,5,Sitrus Berry,2.9%,,,,,,,,
+Clawitzer,228,held_item,6,Expert Belt,2.5%,,,,,,,,
+Clawitzer,228,held_item,7,Wise Glasses,2.0%,,,,,,,,
+Clawitzer,228,held_item,8,Quick Claw,1.4%,,,,,,,,
+Clawitzer,228,held_item,9,Focus Sash,0.1%,,,,,,,,
+Clawitzer,228,held_item,10,Weakness Policy,0.1%,,,,,,,,
+Clawitzer,228,teammate,1,Golisopod,,,,,,,,,
+Clawitzer,228,teammate,2,Aegislash,,,,,,,,,
+Clawitzer,228,teammate,3,Salamence,,,,,,,,,
+Clawitzer,228,teammate,4,Charizard,,,,,,,,,
+Clawitzer,228,teammate,5,Mimikyu,,,,,,,,,
+Clawitzer,228,teammate,6,Garchomp,,,,,,,,,
+Clawitzer,228,teammate,7,Heatran,,,,,,,,,
+Clawitzer,228,teammate,8,Mamoswine,,,,,,,,,
+Clawitzer,228,teammate,9,Archaludon,,,,,,,,,
+Clawitzer,228,teammate,10,Latios,,,,,,,,,
+Clawitzer,228,stat_alignment,1,Modest,74.1%,Sp. Atk,Attack,,,,,,
+Clawitzer,228,stat_alignment,2,Quiet,16.0%,Sp. Atk,Speed,,,,,,
+Clawitzer,228,stat_alignment,3,Timid,5.9%,Speed,Attack,,,,,,
+Clawitzer,228,stat_alignment,4,Calm,3.1%,Sp. Def,Attack,,,,,,
+Clawitzer,228,stat_alignment,5,Mild,0.4%,Sp. Atk,Defense,,,,,,
+Clawitzer,228,stat_alignment,6,Adamant,0.4%,Attack,Sp. Atk,,,,,,
+Clawitzer,228,stat_alignment,7,Bold,0.1%,Defense,Attack,,,,,,
+Clawitzer,228,stat_points,1,,10.8%,,,32,0,2,32,0,0
+Clawitzer,228,stat_points,2,,7.3%,,,31,0,3,32,0,0
+Clawitzer,228,stat_points,3,,7.0%,,,32,0,0,32,0,2
+Clawitzer,228,stat_points,4,,6.8%,,,6,0,0,32,0,28
+Clawitzer,228,stat_points,5,,5.9%,,,2,0,0,32,0,32
+Clawitzer,228,stat_points,6,,5.7%,,,32,0,0,32,2,0
+Clawitzer,228,stat_points,7,,4.3%,,,31,0,2,32,1,0
+Clawitzer,228,stat_points,8,,3.7%,,,32,0,1,32,1,0
+Clawitzer,228,stat_points,9,,3.6%,,,17,0,9,32,8,0
+Clawitzer,228,stat_points,10,,3.0%,,,0,0,0,10,32,24
+Clawitzer,228,ability,1,Mega Launcher,100.0%,,,,,,,,

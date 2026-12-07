@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Gardevoir,35,move,1,Hyper Voice,95.2%,,,,,,,,
-Gardevoir,35,move,2,Protect,93.8%,,,,,,,,
-Gardevoir,35,move,3,Expanding Force,87.8%,,,,,,,,
-Gardevoir,35,move,4,Thunderbolt,30.5%,,,,,,,,
-Gardevoir,35,move,5,Trick Room,13.4%,,,,,,,,
-Gardevoir,35,move,6,Aura Sphere,13.0%,,,,,,,,
+Gardevoir,35,move,2,Protect,93.7%,,,,,,,,
+Gardevoir,35,move,3,Expanding Force,87.9%,,,,,,,,
+Gardevoir,35,move,4,Thunderbolt,30.6%,,,,,,,,
+Gardevoir,35,move,5,Trick Room,13.5%,,,,,,,,
+Gardevoir,35,move,6,Aura Sphere,12.8%,,,,,,,,
 Gardevoir,35,move,7,Mystical Fire,12.1%,,,,,,,,
-Gardevoir,35,move,8,Calm Mind,10.7%,,,,,,,,
+Gardevoir,35,move,8,Calm Mind,10.5%,,,,,,,,
 Gardevoir,35,move,9,Moonblast,9.2%,,,,,,,,
 Gardevoir,35,move,10,Psychic,7.9%,,,,,,,,
-Gardevoir,35,held_item,1,Gardevoirite,96.1%,,,,,,,,
+Gardevoir,35,held_item,1,Gardevoirite,96.0%,,,,,,,,
 Gardevoir,35,held_item,2,Choice Scarf,1.5%,,,,,,,,
 Gardevoir,35,held_item,3,Focus Sash,0.5%,,,,,,,,
 Gardevoir,35,held_item,4,Choice Specs,0.4%,,,,,,,,
@@ -29,9 +29,9 @@ Gardevoir,35,teammate,7,Garchomp,,,,,,,,,
 Gardevoir,35,teammate,8,Basculegion,,,,,,,,,
 Gardevoir,35,teammate,9,Rillaboom,,,,,,,,,
 Gardevoir,35,teammate,10,Talonflame,,,,,,,,,
-Gardevoir,35,stat_alignment,1,Modest,67.8%,Sp. Atk,Attack,,,,,,
-Gardevoir,35,stat_alignment,2,Timid,25.4%,Speed,Attack,,,,,,
-Gardevoir,35,stat_alignment,3,Quiet,4.8%,Sp. Atk,Speed,,,,,,
+Gardevoir,35,stat_alignment,1,Modest,68.0%,Sp. Atk,Attack,,,,,,
+Gardevoir,35,stat_alignment,2,Timid,25.1%,Speed,Attack,,,,,,
+Gardevoir,35,stat_alignment,3,Quiet,4.9%,Sp. Atk,Speed,,,,,,
 Gardevoir,35,stat_alignment,4,Bold,1.2%,Defense,Attack,,,,,,
 Gardevoir,35,stat_alignment,5,Calm,0.3%,Sp. Def,Attack,,,,,,
 Gardevoir,35,stat_alignment,6,Mild,0.2%,Sp. Atk,Defense,,,,,,
@@ -39,16 +39,16 @@ Gardevoir,35,stat_alignment,7,Relaxed,0.2%,Defense,Speed,,,,,,
 Gardevoir,35,stat_alignment,8,Hasty,0.1%,Speed,Defense,,,,,,
 Gardevoir,35,stat_alignment,9,Jolly,0.0%,Speed,Sp. Atk,,,,,,
 Gardevoir,35,stat_alignment,10,Sassy,0.0%,Sp. Def,Speed,,,,,,
-Gardevoir,35,stat_points,1,,26.6%,,,2,0,0,32,0,32
-Gardevoir,35,stat_points,2,,6.9%,,,32,0,2,32,0,0
-Gardevoir,35,stat_points,3,,5.9%,,,8,0,1,25,0,32
-Gardevoir,35,stat_points,4,,4.8%,,,0,0,2,32,0,32
-Gardevoir,35,stat_points,5,,2.5%,,,0,0,1,32,1,32
-Gardevoir,35,stat_points,6,,2.5%,,,1,0,2,31,0,32
-Gardevoir,35,stat_points,7,,1.7%,,,0,0,0,32,2,32
+Gardevoir,35,stat_points,1,,26.7%,,,2,0,0,32,0,32
+Gardevoir,35,stat_points,2,,7.0%,,,32,0,2,32,0,0
+Gardevoir,35,stat_points,3,,5.8%,,,8,0,1,25,0,32
+Gardevoir,35,stat_points,4,,4.7%,,,0,0,2,32,0,32
+Gardevoir,35,stat_points,5,,2.6%,,,1,0,2,31,0,32
+Gardevoir,35,stat_points,6,,2.6%,,,0,0,1,32,1,32
+Gardevoir,35,stat_points,7,,1.8%,,,0,0,0,32,2,32
 Gardevoir,35,stat_points,8,,1.6%,,,18,0,1,15,0,32
-Gardevoir,35,stat_points,9,,1.5%,,,6,0,10,18,0,32
-Gardevoir,35,stat_points,10,,1.4%,,,29,0,0,32,0,5
-Gardevoir,35,ability,1,Trace,72.9%,,,,,,,,
-Gardevoir,35,ability,2,Telepathy,16.6%,,,,,,,,
-Gardevoir,35,ability,3,Synchronize,10.6%,,,,,,,,
+Gardevoir,35,stat_points,9,,1.5%,,,29,0,0,32,0,5
+Gardevoir,35,stat_points,10,,1.4%,,,6,0,10,18,0,32
+Gardevoir,35,ability,1,Trace,73.1%,,,,,,,,
+Gardevoir,35,ability,2,Telepathy,16.5%,,,,,,,,
+Gardevoir,35,ability,3,Synchronize,10.4%,,,,,,,,

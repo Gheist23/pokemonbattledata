@@ -1,41 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mabosstiff,287,move,1,Jaw Lock,89.5%,,,,,,,,
-Mabosstiff,287,move,2,Psychic Fangs,52.6%,,,,,,,,
-Mabosstiff,287,move,3,Ice Fang,47.4%,,,,,,,,
-Mabosstiff,287,move,4,Pain Split,31.6%,,,,,,,,
-Mabosstiff,287,move,5,Helping Hand,31.6%,,,,,,,,
-Mabosstiff,287,move,6,Double-Edge,31.6%,,,,,,,,
-Mabosstiff,287,move,7,Snarl,31.6%,,,,,,,,
-Mabosstiff,287,move,8,Protect,21.1%,,,,,,,,
-Mabosstiff,287,move,9,Reversal,15.8%,,,,,,,,
-Mabosstiff,287,move,10,Rest,10.5%,,,,,,,,
-Mabosstiff,287,held_item,1,Assault Vest,31.6%,,,,,,,,
-Mabosstiff,287,held_item,2,Life Orb,21.1%,,,,,,,,
-Mabosstiff,287,held_item,3,Adrenaline Orb,21.1%,,,,,,,,
-Mabosstiff,287,held_item,4,Focus Band,10.5%,,,,,,,,
-Mabosstiff,287,held_item,5,Focus Sash,10.5%,,,,,,,,
-Mabosstiff,287,held_item,6,Choice Band,5.3%,,,,,,,,
-Mabosstiff,287,teammate,1,Talonflame,,,,,,,,,
-Mabosstiff,287,teammate,2,Froslass,,,,,,,,,
-Mabosstiff,287,teammate,3,Virizion,,,,,,,,,
-Mabosstiff,287,teammate,4,Dragapult,,,,,,,,,
-Mabosstiff,287,teammate,5,Beedrill,,,,,,,,,
-Mabosstiff,287,teammate,6,Heracross,,,,,,,,,
-Mabosstiff,287,teammate,7,Pelipper,,,,,,,,,
-Mabosstiff,287,teammate,8,Milotic,,,,,,,,,
-Mabosstiff,287,teammate,9,Salamence,,,,,,,,,
-Mabosstiff,287,teammate,10,Metagross,,,,,,,,,
-Mabosstiff,287,stat_alignment,1,Lax,52.6%,Defense,Sp. Def,,,,,,
-Mabosstiff,287,stat_alignment,2,Adamant,31.6%,Attack,Sp. Atk,,,,,,
-Mabosstiff,287,stat_alignment,3,Lonely,10.5%,Attack,Defense,,,,,,
-Mabosstiff,287,stat_alignment,4,Brave,5.3%,Attack,Speed,,,,,,
-Mabosstiff,287,stat_points,1,,31.6%,,,0,32,32,0,0,2
-Mabosstiff,287,stat_points,2,,21.1%,,,0,32,0,0,32,2
-Mabosstiff,287,stat_points,3,,21.1%,,,2,32,0,0,0,32
-Mabosstiff,287,stat_points,4,,10.5%,,,32,32,0,0,0,2
-Mabosstiff,287,stat_points,5,,5.3%,,,0,32,0,0,0,0
-Mabosstiff,287,stat_points,6,,5.3%,,,11,25,0,0,10,20
-Mabosstiff,287,stat_points,7,,5.3%,,,11,32,2,0,21,0
-Mabosstiff,287,ability,1,Guard Dog,63.2%,,,,,,,,
-Mabosstiff,287,ability,2,Stakeout,31.6%,,,,,,,,
-Mabosstiff,287,ability,3,Intimidate,5.3%,,,,,,,,
+Mabosstiff,286,move,1,Jaw Lock,93.3%,,,,,,,,
+Mabosstiff,286,move,2,Psychic Fangs,70.0%,,,,,,,,
+Mabosstiff,286,move,3,Ice Fang,56.7%,,,,,,,,
+Mabosstiff,286,move,4,Helping Hand,43.3%,,,,,,,,
+Mabosstiff,286,move,5,Reversal,20.0%,,,,,,,,
+Mabosstiff,286,move,6,Pain Split,20.0%,,,,,,,,
+Mabosstiff,286,move,7,Double-Edge,20.0%,,,,,,,,
+Mabosstiff,286,move,8,Snarl,20.0%,,,,,,,,
+Mabosstiff,286,move,9,Comeuppance,16.7%,,,,,,,,
+Mabosstiff,286,move,10,Protect,13.3%,,,,,,,,
+Mabosstiff,286,held_item,1,Adrenaline Orb,36.7%,,,,,,,,
+Mabosstiff,286,held_item,2,Assault Vest,20.0%,,,,,,,,
+Mabosstiff,286,held_item,3,Life Orb,13.3%,,,,,,,,
+Mabosstiff,286,held_item,4,Focus Sash,13.3%,,,,,,,,
+Mabosstiff,286,held_item,5,Focus Band,6.7%,,,,,,,,
+Mabosstiff,286,held_item,6,Chople Berry,3.3%,,,,,,,,
+Mabosstiff,286,held_item,7,Choice Band,3.3%,,,,,,,,
+Mabosstiff,286,held_item,8,Black Glasses,3.3%,,,,,,,,
+Mabosstiff,286,teammate,1,Talonflame,,,,,,,,,
+Mabosstiff,286,teammate,2,Beedrill,,,,,,,,,
+Mabosstiff,286,teammate,3,Pelipper,,,,,,,,,
+Mabosstiff,286,teammate,4,Salamence,,,,,,,,,
+Mabosstiff,286,teammate,5,Araquanid,,,,,,,,,
+Mabosstiff,286,teammate,6,Froslass,,,,,,,,,
+Mabosstiff,286,teammate,7,Virizion,,,,,,,,,
+Mabosstiff,286,teammate,8,Dragapult,,,,,,,,,
+Mabosstiff,286,teammate,9,Heracross,,,,,,,,,
+Mabosstiff,286,teammate,10,Milotic,,,,,,,,,
+Mabosstiff,286,stat_alignment,1,Lax,56.7%,Defense,Sp. Def,,,,,,
+Mabosstiff,286,stat_alignment,2,Adamant,30.0%,Attack,Sp. Atk,,,,,,
+Mabosstiff,286,stat_alignment,3,Lonely,6.7%,Attack,Defense,,,,,,
+Mabosstiff,286,stat_alignment,4,Jolly,3.3%,Speed,Sp. Atk,,,,,,
+Mabosstiff,286,stat_alignment,5,Brave,3.3%,Attack,Speed,,,,,,
+Mabosstiff,286,stat_points,1,,36.7%,,,0,32,0,0,32,2
+Mabosstiff,286,stat_points,2,,20.0%,,,0,32,32,0,0,2
+Mabosstiff,286,stat_points,3,,13.3%,,,2,32,0,0,0,32
+Mabosstiff,286,stat_points,4,,13.3%,,,11,32,2,0,21,0
+Mabosstiff,286,stat_points,5,,6.7%,,,32,32,0,0,0,2
+Mabosstiff,286,stat_points,6,,3.3%,,,0,32,0,0,0,0
+Mabosstiff,286,stat_points,7,,3.3%,,,0,32,0,0,2,32
+Mabosstiff,286,stat_points,8,,3.3%,,,11,25,0,0,10,20
+Mabosstiff,286,ability,1,Guard Dog,73.3%,,,,,,,,
+Mabosstiff,286,ability,2,Stakeout,23.3%,,,,,,,,
+Mabosstiff,286,ability,3,Intimidate,3.3%,,,,,,,,

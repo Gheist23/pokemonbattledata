@@ -1,42 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Squawkabilly,245,move,1,Brave Bird,83.6%,,,,,,,,
-Squawkabilly,245,move,2,Parting Shot,61.3%,,,,,,,,
-Squawkabilly,245,move,3,Final Gambit,59.5%,,,,,,,,
-Squawkabilly,245,move,4,Tailwind,35.3%,,,,,,,,
-Squawkabilly,245,move,5,Taunt,24.5%,,,,,,,,
-Squawkabilly,245,move,6,Foul Play,23.4%,,,,,,,,
-Squawkabilly,245,move,7,Double-Edge,21.6%,,,,,,,,
-Squawkabilly,245,move,8,Seed Bomb,21.2%,,,,,,,,
-Squawkabilly,245,move,9,Protect,21.2%,,,,,,,,
-Squawkabilly,245,move,10,Facade,17.8%,,,,,,,,
-Squawkabilly,245,held_item,1,Choice Scarf,71.4%,,,,,,,,
-Squawkabilly,245,held_item,2,Flame Orb,17.8%,,,,,,,,
-Squawkabilly,245,held_item,3,Sitrus Berry,3.0%,,,,,,,,
-Squawkabilly,245,held_item,4,Eject Button,3.0%,,,,,,,,
-Squawkabilly,245,held_item,5,Focus Band,2.6%,,,,,,,,
-Squawkabilly,245,held_item,6,Focus Sash,1.9%,,,,,,,,
-Squawkabilly,245,held_item,7,Adrenaline Orb,0.4%,,,,,,,,
-Squawkabilly,245,teammate,1,Excadrill,,,,,,,,,
-Squawkabilly,245,teammate,2,Whimsicott,,,,,,,,,
-Squawkabilly,245,teammate,3,Grapploct,,,,,,,,,
-Squawkabilly,245,teammate,4,Maushold-Four,,,,,,,,,
-Squawkabilly,245,teammate,5,Tyranitar,,,,,,,,,
-Squawkabilly,245,teammate,6,Farigiraf,,,,,,,,,
-Squawkabilly,245,teammate,7,Raichu,,,,,,,,,
-Squawkabilly,245,teammate,8,Kingambit,,,,,,,,,
-Squawkabilly,245,teammate,9,Delphox,,,,,,,,,
-Squawkabilly,245,teammate,10,Slowbro,,,,,,,,,
-Squawkabilly,245,stat_alignment,1,Jolly,66.9%,Speed,Sp. Atk,,,,,,
-Squawkabilly,245,stat_alignment,2,Adamant,30.9%,Attack,Sp. Atk,,,,,,
-Squawkabilly,245,stat_alignment,3,Timid,2.2%,Speed,Attack,,,,,,
-Squawkabilly,245,stat_points,1,,44.2%,,,32,2,0,0,0,32
-Squawkabilly,245,stat_points,2,,28.6%,,,2,32,0,0,0,32
-Squawkabilly,245,stat_points,3,,8.9%,,,0,32,1,0,1,32
-Squawkabilly,245,stat_points,4,,7.1%,,,32,0,2,0,0,32
-Squawkabilly,245,stat_points,5,,5.9%,,,30,0,15,0,0,21
-Squawkabilly,245,stat_points,6,,2.2%,,,32,19,0,0,0,15
-Squawkabilly,245,stat_points,7,,1.9%,,,0,32,2,0,0,32
-Squawkabilly,245,stat_points,8,,1.1%,,,0,32,0,0,2,32
-Squawkabilly,245,ability,1,Intimidate,61.3%,,,,,,,,
-Squawkabilly,245,ability,2,Hustle,20.8%,,,,,,,,
-Squawkabilly,245,ability,3,Guts,17.8%,,,,,,,,
+Squawkabilly,243,move,1,Brave Bird,85.2%,,,,,,,,
+Squawkabilly,243,move,2,Final Gambit,61.3%,,,,,,,,
+Squawkabilly,243,move,3,Parting Shot,60.6%,,,,,,,,
+Squawkabilly,243,move,4,Tailwind,34.8%,,,,,,,,
+Squawkabilly,243,move,5,Foul Play,25.8%,,,,,,,,
+Squawkabilly,243,move,6,Seed Bomb,21.9%,,,,,,,,
+Squawkabilly,243,move,7,Double-Edge,21.6%,,,,,,,,
+Squawkabilly,243,move,8,Taunt,21.3%,,,,,,,,
+Squawkabilly,243,move,9,Protect,18.4%,,,,,,,,
+Squawkabilly,243,move,10,Facade,15.5%,,,,,,,,
+Squawkabilly,243,held_item,1,Choice Scarf,73.2%,,,,,,,,
+Squawkabilly,243,held_item,2,Flame Orb,15.5%,,,,,,,,
+Squawkabilly,243,held_item,3,Sitrus Berry,2.6%,,,,,,,,
+Squawkabilly,243,held_item,4,Eject Button,2.6%,,,,,,,,
+Squawkabilly,243,held_item,5,Focus Sash,2.3%,,,,,,,,
+Squawkabilly,243,held_item,6,Focus Band,2.3%,,,,,,,,
+Squawkabilly,243,held_item,7,Iron Ball,1.3%,,,,,,,,
+Squawkabilly,243,held_item,8,Adrenaline Orb,0.3%,,,,,,,,
+Squawkabilly,243,teammate,1,Excadrill,,,,,,,,,
+Squawkabilly,243,teammate,2,Whimsicott,,,,,,,,,
+Squawkabilly,243,teammate,3,Grapploct,,,,,,,,,
+Squawkabilly,243,teammate,4,Farigiraf,,,,,,,,,
+Squawkabilly,243,teammate,5,Tyranitar,,,,,,,,,
+Squawkabilly,243,teammate,6,Raichu,,,,,,,,,
+Squawkabilly,243,teammate,7,Kingambit,,,,,,,,,
+Squawkabilly,243,teammate,8,Maushold-Four,,,,,,,,,
+Squawkabilly,243,teammate,9,Delphox,,,,,,,,,
+Squawkabilly,243,teammate,10,Slowbro,,,,,,,,,
+Squawkabilly,243,stat_alignment,1,Jolly,66.1%,Speed,Sp. Atk,,,,,,
+Squawkabilly,243,stat_alignment,2,Adamant,30.0%,Attack,Sp. Atk,,,,,,
+Squawkabilly,243,stat_alignment,3,Timid,1.9%,Speed,Attack,,,,,,
+Squawkabilly,243,stat_alignment,4,Sassy,1.0%,Sp. Def,Speed,,,,,,
+Squawkabilly,243,stat_alignment,5,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
+Squawkabilly,243,stat_alignment,6,Brave,0.3%,Attack,Speed,,,,,,
+Squawkabilly,243,stat_points,1,,46.5%,,,32,2,0,0,0,32
+Squawkabilly,243,stat_points,2,,27.7%,,,2,32,0,0,0,32
+Squawkabilly,243,stat_points,3,,7.7%,,,0,32,1,0,1,32
+Squawkabilly,243,stat_points,4,,6.1%,,,32,0,2,0,0,32
+Squawkabilly,243,stat_points,5,,5.2%,,,30,0,15,0,0,21
+Squawkabilly,243,stat_points,6,,2.3%,,,32,19,0,0,0,15
+Squawkabilly,243,stat_points,7,,1.6%,,,0,32,2,0,0,32
+Squawkabilly,243,stat_points,8,,1.0%,,,32,0,21,0,13,0
+Squawkabilly,243,stat_points,9,,1.0%,,,0,32,0,0,2,32
+Squawkabilly,243,stat_points,10,,0.6%,,,0,19,27,0,20,0
+Squawkabilly,243,ability,1,Intimidate,63.5%,,,,,,,,
+Squawkabilly,243,ability,2,Hustle,21.0%,,,,,,,,
+Squawkabilly,243,ability,3,Guts,15.5%,,,,,,,,

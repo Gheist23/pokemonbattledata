@@ -1,45 +1,46 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dedenne,227,move,1,Protect,85.3%,,,,,,,,
-Dedenne,227,move,2,Dazzling Gleam,63.4%,,,,,,,,
-Dedenne,227,move,3,Thunderbolt,48.5%,,,,,,,,
-Dedenne,227,move,4,Entrainment,47.8%,,,,,,,,
-Dedenne,227,move,5,Parabolic Charge,29.4%,,,,,,,,
-Dedenne,227,move,6,Draining Kiss,28.4%,,,,,,,,
-Dedenne,227,move,7,Thunder,28.4%,,,,,,,,
-Dedenne,227,move,8,Super Fang,12.4%,,,,,,,,
-Dedenne,227,move,9,Discharge,11.2%,,,,,,,,
-Dedenne,227,move,10,Electroweb,11.2%,,,,,,,,
-Dedenne,227,held_item,1,Focus Sash,46.8%,,,,,,,,
-Dedenne,227,held_item,2,Choice Specs,28.1%,,,,,,,,
-Dedenne,227,held_item,3,Sitrus Berry,15.2%,,,,,,,,
-Dedenne,227,held_item,4,Choice Scarf,9.2%,,,,,,,,
-Dedenne,227,held_item,5,Shuca Berry,0.7%,,,,,,,,
-Dedenne,227,teammate,1,Sinistcha,,,,,,,,,
-Dedenne,227,teammate,2,Heatran,,,,,,,,,
-Dedenne,227,teammate,3,Milotic,,,,,,,,,
-Dedenne,227,teammate,4,Chimecho,,,,,,,,,
-Dedenne,227,teammate,5,Staraptor,,,,,,,,,
-Dedenne,227,teammate,6,Mr. Mime,,,,,,,,,
-Dedenne,227,teammate,7,Ditto,,,,,,,,,
-Dedenne,227,teammate,8,Latios,,,,,,,,,
-Dedenne,227,teammate,9,Zoroark-Hisui,,,,,,,,,
-Dedenne,227,teammate,10,Golisopod,,,,,,,,,
-Dedenne,227,stat_alignment,1,Timid,69.2%,Speed,Attack,,,,,,
-Dedenne,227,stat_alignment,2,Modest,28.9%,Sp. Atk,Attack,,,,,,
-Dedenne,227,stat_alignment,3,Jolly,0.7%,Speed,Sp. Atk,,,,,,
-Dedenne,227,stat_alignment,4,Calm,0.7%,Sp. Def,Attack,,,,,,
-Dedenne,227,stat_alignment,5,Bold,0.2%,Defense,Attack,,,,,,
-Dedenne,227,stat_alignment,6,Impish,0.2%,Defense,Sp. Atk,,,,,,
-Dedenne,227,stat_points,1,,54.2%,,,0,0,2,32,0,32
-Dedenne,227,stat_points,2,,28.4%,,,31,0,3,32,0,0
-Dedenne,227,stat_points,3,,6.7%,,,32,0,2,0,0,32
-Dedenne,227,stat_points,4,,5.5%,,,2,0,0,32,0,32
-Dedenne,227,stat_points,5,,1.0%,,,1,0,1,32,0,32
-Dedenne,227,stat_points,6,,1.0%,,,19,0,14,0,1,32
-Dedenne,227,stat_points,7,,0.7%,,,0,0,0,32,2,32
-Dedenne,227,stat_points,8,,0.7%,,,26,0,8,0,0,32
-Dedenne,227,stat_points,9,,0.7%,,,32,0,27,0,7,0
-Dedenne,227,stat_points,10,,0.2%,,,3,0,0,32,0,31
-Dedenne,227,ability,1,Plus,50.0%,,,,,,,,
-Dedenne,227,ability,2,Pickup,35.6%,,,,,,,,
-Dedenne,227,ability,3,Cheek Pouch,14.4%,,,,,,,,
+Dedenne,230,move,1,Protect,84.6%,,,,,,,,
+Dedenne,230,move,2,Dazzling Gleam,63.7%,,,,,,,,
+Dedenne,230,move,3,Entrainment,47.8%,,,,,,,,
+Dedenne,230,move,4,Thunderbolt,47.8%,,,,,,,,
+Dedenne,230,move,5,Parabolic Charge,28.9%,,,,,,,,
+Dedenne,230,move,6,Draining Kiss,27.9%,,,,,,,,
+Dedenne,230,move,7,Thunder,27.9%,,,,,,,,
+Dedenne,230,move,8,Super Fang,13.0%,,,,,,,,
+Dedenne,230,move,9,Nuzzle,11.8%,,,,,,,,
+Dedenne,230,move,10,Discharge,11.5%,,,,,,,,
+Dedenne,230,held_item,1,Focus Sash,46.1%,,,,,,,,
+Dedenne,230,held_item,2,Choice Specs,27.7%,,,,,,,,
+Dedenne,230,held_item,3,Sitrus Berry,16.4%,,,,,,,,
+Dedenne,230,held_item,4,Choice Scarf,9.1%,,,,,,,,
+Dedenne,230,held_item,5,Shuca Berry,0.7%,,,,,,,,
+Dedenne,230,teammate,1,Sinistcha,,,,,,,,,
+Dedenne,230,teammate,2,Heatran,,,,,,,,,
+Dedenne,230,teammate,3,Milotic,,,,,,,,,
+Dedenne,230,teammate,4,Chimecho,,,,,,,,,
+Dedenne,230,teammate,5,Staraptor,,,,,,,,,
+Dedenne,230,teammate,6,Mr. Mime,,,,,,,,,
+Dedenne,230,teammate,7,Ditto,,,,,,,,,
+Dedenne,230,teammate,8,Latios,,,,,,,,,
+Dedenne,230,teammate,9,Zoroark-Hisui,,,,,,,,,
+Dedenne,230,teammate,10,Golisopod,,,,,,,,,
+Dedenne,230,stat_alignment,1,Timid,68.6%,Speed,Attack,,,,,,
+Dedenne,230,stat_alignment,2,Modest,28.4%,Sp. Atk,Attack,,,,,,
+Dedenne,230,stat_alignment,3,Calm,1.5%,Sp. Def,Attack,,,,,,
+Dedenne,230,stat_alignment,4,Jolly,0.7%,Speed,Sp. Atk,,,,,,
+Dedenne,230,stat_alignment,5,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
+Dedenne,230,stat_alignment,6,Bold,0.2%,Defense,Attack,,,,,,
+Dedenne,230,stat_alignment,7,Impish,0.2%,Defense,Sp. Atk,,,,,,
+Dedenne,230,stat_points,1,,53.9%,,,0,0,2,32,0,32
+Dedenne,230,stat_points,2,,27.9%,,,31,0,3,32,0,0
+Dedenne,230,stat_points,3,,6.6%,,,32,0,2,0,0,32
+Dedenne,230,stat_points,4,,5.4%,,,2,0,0,32,0,32
+Dedenne,230,stat_points,5,,1.5%,,,32,0,27,0,7,0
+Dedenne,230,stat_points,6,,1.0%,,,1,0,1,32,0,32
+Dedenne,230,stat_points,7,,1.0%,,,19,0,14,0,1,32
+Dedenne,230,stat_points,8,,0.7%,,,0,0,0,32,2,32
+Dedenne,230,stat_points,9,,0.7%,,,26,0,8,0,0,32
+Dedenne,230,stat_points,10,,0.2%,,,3,0,0,32,0,31
+Dedenne,230,ability,1,Plus,50.0%,,,,,,,,
+Dedenne,230,ability,2,Pickup,35.0%,,,,,,,,
+Dedenne,230,ability,3,Cheek Pouch,15.0%,,,,,,,,

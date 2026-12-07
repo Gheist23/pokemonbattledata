@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Victreebel,208,move,1,Protect,67.8%,,,,,,,,
-Victreebel,208,move,2,Sludge Bomb,54.0%,,,,,,,,
-Victreebel,208,move,3,Giga Drain,48.0%,,,,,,,,
-Victreebel,208,move,4,Clear Smog,43.1%,,,,,,,,
-Victreebel,208,move,5,Strength Sap,33.2%,,,,,,,,
-Victreebel,208,move,6,Sleep Powder,30.9%,,,,,,,,
-Victreebel,208,move,7,Weather Ball,21.5%,,,,,,,,
-Victreebel,208,move,8,Leaf Storm,17.2%,,,,,,,,
-Victreebel,208,move,9,Poison Jab,10.7%,,,,,,,,
-Victreebel,208,move,10,Solar Beam,9.6%,,,,,,,,
-Victreebel,208,held_item,1,Victreebelite,70.6%,,,,,,,,
-Victreebel,208,held_item,2,Wide Lens,8.7%,,,,,,,,
-Victreebel,208,held_item,3,Life Orb,8.3%,,,,,,,,
-Victreebel,208,held_item,4,Focus Sash,7.9%,,,,,,,,
-Victreebel,208,held_item,5,Sitrus Berry,3.1%,,,,,,,,
+Victreebel,208,move,1,Protect,67.5%,,,,,,,,
+Victreebel,208,move,2,Sludge Bomb,54.8%,,,,,,,,
+Victreebel,208,move,3,Giga Drain,48.5%,,,,,,,,
+Victreebel,208,move,4,Clear Smog,42.3%,,,,,,,,
+Victreebel,208,move,5,Strength Sap,33.6%,,,,,,,,
+Victreebel,208,move,6,Sleep Powder,32.7%,,,,,,,,
+Victreebel,208,move,7,Weather Ball,19.8%,,,,,,,,
+Victreebel,208,move,8,Leaf Storm,17.1%,,,,,,,,
+Victreebel,208,move,9,Poison Jab,10.8%,,,,,,,,
+Victreebel,208,move,10,Sludge Wave,9.6%,,,,,,,,
+Victreebel,208,held_item,1,Victreebelite,72.4%,,,,,,,,
+Victreebel,208,held_item,2,Wide Lens,8.1%,,,,,,,,
+Victreebel,208,held_item,3,Life Orb,7.6%,,,,,,,,
+Victreebel,208,held_item,4,Focus Sash,7.6%,,,,,,,,
+Victreebel,208,held_item,5,Sitrus Berry,2.9%,,,,,,,,
 Victreebel,208,held_item,6,Occa Berry,0.5%,,,,,,,,
 Victreebel,208,held_item,7,Expert Belt,0.5%,,,,,,,,
 Victreebel,208,held_item,8,Poison Barb,0.3%,,,,,,,,
-Victreebel,208,teammate,1,Whimsicott,,,,,,,,,
-Victreebel,208,teammate,2,Annihilape,,,,,,,,,
-Victreebel,208,teammate,3,Incineroar,,,,,,,,,
-Victreebel,208,teammate,4,Indeedee-F,,,,,,,,,
+Victreebel,208,held_item,9,Mirror Herb,0.2%,,,,,,,,
+Victreebel,208,teammate,1,Annihilape,,,,,,,,,
+Victreebel,208,teammate,2,Whimsicott,,,,,,,,,
+Victreebel,208,teammate,3,Indeedee-F,,,,,,,,,
+Victreebel,208,teammate,4,Incineroar,,,,,,,,,
 Victreebel,208,teammate,5,Charizard,,,,,,,,,
-Victreebel,208,teammate,6,Salamence,,,,,,,,,
-Victreebel,208,teammate,7,Indeedee,,,,,,,,,
-Victreebel,208,teammate,8,Regidrago,,,,,,,,,
-Victreebel,208,teammate,9,Typhlosion-Hisui,,,,,,,,,
-Victreebel,208,teammate,10,Basculegion,,,,,,,,,
-Victreebel,208,stat_alignment,1,Modest,51.8%,Sp. Atk,Attack,,,,,,
-Victreebel,208,stat_alignment,2,Timid,10.6%,Speed,Attack,,,,,,
-Victreebel,208,stat_alignment,3,Rash,9.9%,Sp. Atk,Sp. Def,,,,,,
-Victreebel,208,stat_alignment,4,Quiet,5.9%,Sp. Atk,Speed,,,,,,
-Victreebel,208,stat_alignment,5,Bold,5.6%,Defense,Attack,,,,,,
-Victreebel,208,stat_alignment,6,Calm,4.5%,Sp. Def,Attack,,,,,,
-Victreebel,208,stat_alignment,7,Jolly,3.8%,Speed,Sp. Atk,,,,,,
-Victreebel,208,stat_alignment,8,Adamant,3.8%,Attack,Sp. Atk,,,,,,
-Victreebel,208,stat_alignment,9,Naive,2.0%,Speed,Sp. Def,,,,,,
-Victreebel,208,stat_alignment,10,Brave,1.5%,Attack,Speed,,,,,,
-Victreebel,208,stat_points,1,,14.9%,,,32,0,0,32,0,2
-Victreebel,208,stat_points,2,,9.7%,,,32,0,0,24,0,10
-Victreebel,208,stat_points,3,,8.6%,,,10,0,0,32,0,24
-Victreebel,208,stat_points,4,,6.9%,,,2,32,0,0,0,32
-Victreebel,208,stat_points,5,,5.4%,,,22,0,0,15,0,29
-Victreebel,208,stat_points,6,,4.5%,,,32,0,19,0,15,0
-Victreebel,208,stat_points,7,,4.0%,,,32,0,0,32,2,0
-Victreebel,208,stat_points,8,,3.3%,,,0,0,0,32,0,32
-Victreebel,208,stat_points,9,,3.3%,,,32,1,25,1,1,6
-Victreebel,208,stat_points,10,,3.0%,,,32,0,0,32,0,0
-Victreebel,208,ability,1,Chlorophyll,95.0%,,,,,,,,
-Victreebel,208,ability,2,Gluttony,5.0%,,,,,,,,
+Victreebel,208,teammate,6,Regidrago,,,,,,,,,
+Victreebel,208,teammate,7,Salamence,,,,,,,,,
+Victreebel,208,teammate,8,Indeedee,,,,,,,,,
+Victreebel,208,teammate,9,Basculegion,,,,,,,,,
+Victreebel,208,teammate,10,Typhlosion-Hisui,,,,,,,,,
+Victreebel,208,stat_alignment,1,Modest,53.9%,Sp. Atk,Attack,,,,,,
+Victreebel,208,stat_alignment,2,Timid,10.1%,Speed,Attack,,,,,,
+Victreebel,208,stat_alignment,3,Rash,9.3%,Sp. Atk,Sp. Def,,,,,,
+Victreebel,208,stat_alignment,4,Quiet,5.5%,Sp. Atk,Speed,,,,,,
+Victreebel,208,stat_alignment,5,Bold,5.2%,Defense,Attack,,,,,,
+Victreebel,208,stat_alignment,6,Adamant,4.4%,Attack,Sp. Atk,,,,,,
+Victreebel,208,stat_alignment,7,Calm,4.3%,Sp. Def,Attack,,,,,,
+Victreebel,208,stat_alignment,8,Jolly,3.5%,Speed,Sp. Atk,,,,,,
+Victreebel,208,stat_alignment,9,Naive,1.8%,Speed,Sp. Def,,,,,,
+Victreebel,208,stat_alignment,10,Brave,1.4%,Attack,Speed,,,,,,
+Victreebel,208,stat_points,1,,15.1%,,,32,0,0,32,0,2
+Victreebel,208,stat_points,2,,9.2%,,,10,0,0,32,0,24
+Victreebel,208,stat_points,3,,9.0%,,,32,0,0,24,0,10
+Victreebel,208,stat_points,4,,6.4%,,,2,32,0,0,0,32
+Victreebel,208,stat_points,5,,5.0%,,,22,0,0,15,0,29
+Victreebel,208,stat_points,6,,4.1%,,,32,0,4,25,0,5
+Victreebel,208,stat_points,7,,4.1%,,,32,0,19,0,15,0
+Victreebel,208,stat_points,8,,3.7%,,,32,0,0,32,2,0
+Victreebel,208,stat_points,9,,3.7%,,,32,0,2,32,0,0
+Victreebel,208,stat_points,10,,3.1%,,,0,0,0,32,0,32
+Victreebel,208,ability,1,Chlorophyll,94.5%,,,,,,,,
+Victreebel,208,ability,2,Gluttony,5.5%,,,,,,,,

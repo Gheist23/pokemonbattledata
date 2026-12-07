@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gyarados,119,move,1,Waterfall,95.5%,,,,,,,,
-Gyarados,119,move,2,Protect,76.6%,,,,,,,,
-Gyarados,119,move,3,Dragon Dance,60.9%,,,,,,,,
-Gyarados,119,move,4,Crunch,51.2%,,,,,,,,
-Gyarados,119,move,5,Ice Fang,20.0%,,,,,,,,
-Gyarados,119,move,6,Power Whip,14.7%,,,,,,,,
-Gyarados,119,move,7,Earthquake,14.1%,,,,,,,,
+Gyarados,119,move,1,Waterfall,95.6%,,,,,,,,
+Gyarados,119,move,2,Protect,75.9%,,,,,,,,
+Gyarados,119,move,3,Dragon Dance,60.6%,,,,,,,,
+Gyarados,119,move,4,Crunch,51.1%,,,,,,,,
+Gyarados,119,move,5,Ice Fang,20.5%,,,,,,,,
+Gyarados,119,move,6,Power Whip,15.1%,,,,,,,,
+Gyarados,119,move,7,Earthquake,14.5%,,,,,,,,
 Gyarados,119,move,8,Taunt,11.5%,,,,,,,,
-Gyarados,119,move,9,Lash Out,11.2%,,,,,,,,
-Gyarados,119,move,10,Thunder Wave,8.7%,,,,,,,,
-Gyarados,119,held_item,1,Gyaradosite,62.9%,,,,,,,,
-Gyarados,119,held_item,2,Sitrus Berry,8.4%,,,,,,,,
-Gyarados,119,held_item,3,Leftovers,8.4%,,,,,,,,
-Gyarados,119,held_item,4,Assault Vest,4.9%,,,,,,,,
-Gyarados,119,held_item,5,Life Orb,4.8%,,,,,,,,
-Gyarados,119,held_item,6,Rocky Helmet,4.0%,,,,,,,,
+Gyarados,119,move,9,Lash Out,10.9%,,,,,,,,
+Gyarados,119,move,10,Thunder Wave,8.4%,,,,,,,,
+Gyarados,119,held_item,1,Gyaradosite,62.4%,,,,,,,,
+Gyarados,119,held_item,2,Leftovers,8.2%,,,,,,,,
+Gyarados,119,held_item,3,Sitrus Berry,8.2%,,,,,,,,
+Gyarados,119,held_item,4,Assault Vest,5.1%,,,,,,,,
+Gyarados,119,held_item,5,Life Orb,5.1%,,,,,,,,
+Gyarados,119,held_item,6,Rocky Helmet,3.8%,,,,,,,,
 Gyarados,119,held_item,7,Choice Band,1.3%,,,,,,,,
-Gyarados,119,held_item,8,Bright Powder,1.2%,,,,,,,,
+Gyarados,119,held_item,8,Bright Powder,1.1%,,,,,,,,
 Gyarados,119,held_item,9,Lum Berry,0.7%,,,,,,,,
-Gyarados,119,held_item,10,Focus Sash,0.5%,,,,,,,,
+Gyarados,119,held_item,10,Choice Scarf,0.6%,,,,,,,,
 Gyarados,119,teammate,1,Rillaboom,,,,,,,,,
 Gyarados,119,teammate,2,Heatran,,,,,,,,,
 Gyarados,119,teammate,3,Sneasler,,,,,,,,,
@@ -27,27 +27,27 @@ Gyarados,119,teammate,5,Garchomp,,,,,,,,,
 Gyarados,119,teammate,6,Sinistcha,,,,,,,,,
 Gyarados,119,teammate,7,Raichu,,,,,,,,,
 Gyarados,119,teammate,8,Regidrago,,,,,,,,,
-Gyarados,119,teammate,9,Incineroar,,,,,,,,,
-Gyarados,119,teammate,10,Regieleki,,,,,,,,,
+Gyarados,119,teammate,9,Regieleki,,,,,,,,,
+Gyarados,119,teammate,10,Incineroar,,,,,,,,,
 Gyarados,119,stat_alignment,1,Adamant,54.8%,Attack,Sp. Atk,,,,,,
-Gyarados,119,stat_alignment,2,Jolly,31.4%,Speed,Sp. Atk,,,,,,
-Gyarados,119,stat_alignment,3,Careful,6.3%,Sp. Def,Sp. Atk,,,,,,
-Gyarados,119,stat_alignment,4,Impish,5.6%,Defense,Sp. Atk,,,,,,
+Gyarados,119,stat_alignment,2,Jolly,31.2%,Speed,Sp. Atk,,,,,,
+Gyarados,119,stat_alignment,3,Impish,6.1%,Defense,Sp. Atk,,,,,,
+Gyarados,119,stat_alignment,4,Careful,5.9%,Sp. Def,Sp. Atk,,,,,,
 Gyarados,119,stat_alignment,5,Modest,0.6%,Sp. Atk,Attack,,,,,,
-Gyarados,119,stat_alignment,6,Serious,0.5%,,,,,,,,
-Gyarados,119,stat_alignment,7,Brave,0.4%,Attack,Speed,,,,,,
+Gyarados,119,stat_alignment,6,Brave,0.5%,Attack,Speed,,,,,,
+Gyarados,119,stat_alignment,7,Serious,0.4%,,,,,,,,
 Gyarados,119,stat_alignment,8,Relaxed,0.3%,Defense,Speed,,,,,,
 Gyarados,119,stat_alignment,9,Naive,0.2%,Speed,Sp. Def,,,,,,
 Gyarados,119,stat_alignment,10,Lonely,0.1%,Attack,Defense,,,,,,
-Gyarados,119,stat_points,1,,22.7%,,,2,32,0,0,0,32
-Gyarados,119,stat_points,2,,4.6%,,,32,32,2,0,0,0
+Gyarados,119,stat_points,1,,22.3%,,,2,32,0,0,0,32
+Gyarados,119,stat_points,2,,4.4%,,,32,32,2,0,0,0
 Gyarados,119,stat_points,3,,2.9%,,,9,25,0,0,0,32
-Gyarados,119,stat_points,4,,2.3%,,,0,32,2,0,0,32
-Gyarados,119,stat_points,5,,2.2%,,,32,5,0,0,8,21
-Gyarados,119,stat_points,6,,1.9%,,,32,2,0,0,32,0
-Gyarados,119,stat_points,7,,1.8%,,,32,32,0,0,0,2
-Gyarados,119,stat_points,8,,1.7%,,,5,25,4,0,0,32
-Gyarados,119,stat_points,9,,1.6%,,,32,32,0,0,2,0
-Gyarados,119,stat_points,10,,1.5%,,,0,32,0,0,2,32
+Gyarados,119,stat_points,4,,2.2%,,,0,32,2,0,0,32
+Gyarados,119,stat_points,5,,2.0%,,,32,5,0,0,8,21
+Gyarados,119,stat_points,6,,1.8%,,,32,2,0,0,32,0
+Gyarados,119,stat_points,7,,1.7%,,,32,32,0,0,0,2
+Gyarados,119,stat_points,8,,1.7%,,,32,32,0,0,2,0
+Gyarados,119,stat_points,9,,1.6%,,,1,32,1,0,0,32
+Gyarados,119,stat_points,10,,1.6%,,,5,25,4,0,0,32
 Gyarados,119,ability,1,Intimidate,96.3%,,,,,,,,
 Gyarados,119,ability,2,Moxie,3.7%,,,,,,,,

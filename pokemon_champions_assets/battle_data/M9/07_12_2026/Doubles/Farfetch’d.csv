@@ -1,40 +1,43 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Farfetch’d,264,move,1,Brave Bird,94.6%,,,,,,,,
-Farfetch’d,264,move,2,Protect,90.2%,,,,,,,,
-Farfetch’d,264,move,3,Night Slash,69.6%,,,,,,,,
-Farfetch’d,264,move,4,Leaf Blade,55.4%,,,,,,,,
-Farfetch’d,264,move,5,Slash,38.4%,,,,,,,,
-Farfetch’d,264,move,6,Simple Beam,13.4%,,,,,,,,
-Farfetch’d,264,move,7,Feint,10.7%,,,,,,,,
-Farfetch’d,264,move,8,Close Combat,8.0%,,,,,,,,
-Farfetch’d,264,move,9,Helping Hand,5.4%,,,,,,,,
-Farfetch’d,264,move,10,Body Slam,5.4%,,,,,,,,
-Farfetch’d,264,held_item,1,Leek,83.9%,,,,,,,,
-Farfetch’d,264,held_item,2,Focus Sash,7.1%,,,,,,,,
-Farfetch’d,264,held_item,3,Choice Scarf,5.4%,,,,,,,,
-Farfetch’d,264,held_item,4,Assault Vest,3.6%,,,,,,,,
-Farfetch’d,264,teammate,1,Regirock,,,,,,,,,
-Farfetch’d,264,teammate,2,Clefable,,,,,,,,,
-Farfetch’d,264,teammate,3,Pawmot,,,,,,,,,
-Farfetch’d,264,teammate,4,Meowstic,,,,,,,,,
-Farfetch’d,264,teammate,5,Pincurchin,,,,,,,,,
-Farfetch’d,264,teammate,6,Regidrago,,,,,,,,,
-Farfetch’d,264,teammate,7,Farigiraf,,,,,,,,,
-Farfetch’d,264,teammate,8,Dondozo,,,,,,,,,
-Farfetch’d,264,teammate,9,Tatsugiri,,,,,,,,,
-Farfetch’d,264,teammate,10,Incineroar,,,,,,,,,
-Farfetch’d,264,stat_alignment,1,Brave,72.3%,Attack,Speed,,,,,,
-Farfetch’d,264,stat_alignment,2,Jolly,18.8%,Speed,Sp. Atk,,,,,,
-Farfetch’d,264,stat_alignment,3,Timid,4.5%,Speed,Attack,,,,,,
-Farfetch’d,264,stat_alignment,4,Adamant,3.6%,Attack,Sp. Atk,,,,,,
-Farfetch’d,264,stat_alignment,5,Serious,0.9%,,,,,,,,
-Farfetch’d,264,stat_points,1,,68.8%,,,32,32,2,0,0,0
-Farfetch’d,264,stat_points,2,,7.1%,,,2,0,32,0,0,32
-Farfetch’d,264,stat_points,3,,6.3%,,,32,0,2,0,0,32
-Farfetch’d,264,stat_points,4,,5.4%,,,2,32,0,0,0,32
-Farfetch’d,264,stat_points,5,,4.5%,,,27,0,7,0,0,32
-Farfetch’d,264,stat_points,6,,3.6%,,,0,32,32,0,2,0
-Farfetch’d,264,stat_points,7,,3.6%,,,32,32,0,0,2,0
-Farfetch’d,264,stat_points,8,,0.9%,,,32,0,7,0,0,27
-Farfetch’d,264,ability,1,Defiant,81.3%,,,,,,,,
-Farfetch’d,264,ability,2,Inner Focus,18.8%,,,,,,,,
+Farfetch’d,261,move,1,Protect,92.0%,,,,,,,,
+Farfetch’d,261,move,2,Brave Bird,85.4%,,,,,,,,
+Farfetch’d,261,move,3,Night Slash,73.0%,,,,,,,,
+Farfetch’d,261,move,4,Leaf Blade,53.3%,,,,,,,,
+Farfetch’d,261,move,5,Slash,32.8%,,,,,,,,
+Farfetch’d,261,move,6,Feint,18.2%,,,,,,,,
+Farfetch’d,261,move,7,Helping Hand,13.1%,,,,,,,,
+Farfetch’d,261,move,8,Simple Beam,10.9%,,,,,,,,
+Farfetch’d,261,move,9,Close Combat,6.6%,,,,,,,,
+Farfetch’d,261,move,10,Body Slam,4.4%,,,,,,,,
+Farfetch’d,261,held_item,1,Leek,86.9%,,,,,,,,
+Farfetch’d,261,held_item,2,Focus Sash,5.8%,,,,,,,,
+Farfetch’d,261,held_item,3,Choice Scarf,4.4%,,,,,,,,
+Farfetch’d,261,held_item,4,Assault Vest,2.9%,,,,,,,,
+Farfetch’d,261,teammate,1,Regirock,,,,,,,,,
+Farfetch’d,261,teammate,2,Clefable,,,,,,,,,
+Farfetch’d,261,teammate,3,Pawmot,,,,,,,,,
+Farfetch’d,261,teammate,4,Meowstic,,,,,,,,,
+Farfetch’d,261,teammate,5,Regidrago,,,,,,,,,
+Farfetch’d,261,teammate,6,Farigiraf,,,,,,,,,
+Farfetch’d,261,teammate,7,Pincurchin,,,,,,,,,
+Farfetch’d,261,teammate,8,Whimsicott,,,,,,,,,
+Farfetch’d,261,teammate,9,Krookodile,,,,,,,,,
+Farfetch’d,261,teammate,10,Indeedee-F,,,,,,,,,
+Farfetch’d,261,stat_alignment,1,Brave,66.4%,Attack,Speed,,,,,,
+Farfetch’d,261,stat_alignment,2,Jolly,16.1%,Speed,Sp. Atk,,,,,,
+Farfetch’d,261,stat_alignment,3,Timid,10.9%,Speed,Attack,,,,,,
+Farfetch’d,261,stat_alignment,4,Adamant,4.4%,Attack,Sp. Atk,,,,,,
+Farfetch’d,261,stat_alignment,5,Sassy,1.5%,Sp. Def,Speed,,,,,,
+Farfetch’d,261,stat_alignment,6,Serious,0.7%,,,,,,,,
+Farfetch’d,261,stat_points,1,,63.5%,,,32,32,2,0,0,0
+Farfetch’d,261,stat_points,2,,10.9%,,,27,0,7,0,0,32
+Farfetch’d,261,stat_points,3,,5.8%,,,2,0,32,0,0,32
+Farfetch’d,261,stat_points,4,,5.1%,,,2,32,0,0,0,32
+Farfetch’d,261,stat_points,5,,5.1%,,,32,0,2,0,0,32
+Farfetch’d,261,stat_points,6,,2.9%,,,0,32,32,0,2,0
+Farfetch’d,261,stat_points,7,,2.9%,,,32,32,0,0,2,0
+Farfetch’d,261,stat_points,8,,1.5%,,,13,30,20,0,3,0
+Farfetch’d,261,stat_points,9,,1.5%,,,32,0,20,0,14,0
+Farfetch’d,261,stat_points,10,,0.7%,,,32,0,7,0,0,27
+Farfetch’d,261,ability,1,Defiant,75.9%,,,,,,,,
+Farfetch’d,261,ability,2,Inner Focus,24.1%,,,,,,,,

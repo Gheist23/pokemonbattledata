@@ -1,48 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aggron,200,move,1,Body Press,90.0%,,,,,,,,
-Aggron,200,move,2,Heavy Slam,85.1%,,,,,,,,
-Aggron,200,move,3,Protect,71.8%,,,,,,,,
-Aggron,200,move,4,Iron Defense,65.8%,,,,,,,,
+Aggron,200,move,1,Body Press,90.3%,,,,,,,,
+Aggron,200,move,2,Heavy Slam,83.2%,,,,,,,,
+Aggron,200,move,3,Protect,72.3%,,,,,,,,
+Aggron,200,move,4,Iron Defense,66.5%,,,,,,,,
 Aggron,200,move,5,Rock Slide,11.6%,,,,,,,,
-Aggron,200,move,6,Curse,8.3%,,,,,,,,
-Aggron,200,move,7,Steel Roller,7.9%,,,,,,,,
-Aggron,200,move,8,Thunder Punch,7.6%,,,,,,,,
-Aggron,200,move,9,Stone Edge,7.3%,,,,,,,,
-Aggron,200,move,10,High Horsepower,7.2%,,,,,,,,
-Aggron,200,held_item,1,Aggronite,78.9%,,,,,,,,
+Aggron,200,move,6,Thunder Punch,8.0%,,,,,,,,
+Aggron,200,move,7,Iron Head,7.9%,,,,,,,,
+Aggron,200,move,8,Curse,7.6%,,,,,,,,
+Aggron,200,move,9,Steel Roller,7.5%,,,,,,,,
+Aggron,200,move,10,High Horsepower,7.1%,,,,,,,,
+Aggron,200,held_item,1,Aggronite,79.6%,,,,,,,,
 Aggron,200,held_item,2,Leftovers,7.9%,,,,,,,,
-Aggron,200,held_item,3,Assault Vest,5.7%,,,,,,,,
-Aggron,200,held_item,4,Life Orb,4.4%,,,,,,,,
-Aggron,200,held_item,5,Weakness Policy,2.0%,,,,,,,,
-Aggron,200,held_item,6,Grassy Seed,1.0%,,,,,,,,
+Aggron,200,held_item,3,Assault Vest,5.5%,,,,,,,,
+Aggron,200,held_item,4,Life Orb,4.1%,,,,,,,,
+Aggron,200,held_item,5,Weakness Policy,1.8%,,,,,,,,
+Aggron,200,held_item,6,Grassy Seed,0.9%,,,,,,,,
+Aggron,200,held_item,7,Wide Lens,0.1%,,,,,,,,
+Aggron,200,held_item,8,Air Balloon,0.1%,,,,,,,,
 Aggron,200,teammate,1,Sinistcha,,,,,,,,,
 Aggron,200,teammate,2,Rillaboom,,,,,,,,,
 Aggron,200,teammate,3,Incineroar,,,,,,,,,
 Aggron,200,teammate,4,Grimmsnarl,,,,,,,,,
 Aggron,200,teammate,5,Regidrago,,,,,,,,,
 Aggron,200,teammate,6,Whimsicott,,,,,,,,,
-Aggron,200,teammate,7,Farigiraf,,,,,,,,,
-Aggron,200,teammate,8,Tyranitar,,,,,,,,,
+Aggron,200,teammate,7,Tyranitar,,,,,,,,,
+Aggron,200,teammate,8,Farigiraf,,,,,,,,,
 Aggron,200,teammate,9,Pelipper,,,,,,,,,
 Aggron,200,teammate,10,Talonflame,,,,,,,,,
-Aggron,200,stat_alignment,1,Sassy,24.5%,Sp. Def,Speed,,,,,,
-Aggron,200,stat_alignment,2,Careful,22.8%,Sp. Def,Sp. Atk,,,,,,
+Aggron,200,stat_alignment,1,Careful,25.9%,Sp. Def,Sp. Atk,,,,,,
+Aggron,200,stat_alignment,2,Sassy,22.4%,Sp. Def,Speed,,,,,,
 Aggron,200,stat_alignment,3,Impish,17.5%,Defense,Sp. Atk,,,,,,
-Aggron,200,stat_alignment,4,Relaxed,14.6%,Defense,Speed,,,,,,
-Aggron,200,stat_alignment,5,Brave,9.5%,Attack,Speed,,,,,,
-Aggron,200,stat_alignment,6,Adamant,9.3%,Attack,Sp. Atk,,,,,,
-Aggron,200,stat_alignment,7,Bold,1.4%,Defense,Attack,,,,,,
+Aggron,200,stat_alignment,4,Relaxed,14.4%,Defense,Speed,,,,,,
+Aggron,200,stat_alignment,5,Adamant,9.4%,Attack,Sp. Atk,,,,,,
+Aggron,200,stat_alignment,6,Brave,8.6%,Attack,Speed,,,,,,
+Aggron,200,stat_alignment,7,Bold,1.3%,Defense,Attack,,,,,,
 Aggron,200,stat_alignment,8,Calm,0.4%,Sp. Def,Attack,,,,,,
-Aggron,200,stat_points,1,,26.8%,,,32,0,2,0,32,0
-Aggron,200,stat_points,2,,10.7%,,,32,0,32,0,2,0
-Aggron,200,stat_points,3,,10.5%,,,32,2,0,0,32,0
-Aggron,200,stat_points,4,,4.4%,,,2,32,0,0,0,32
-Aggron,200,stat_points,5,,4.4%,,,32,0,4,0,30,0
-Aggron,200,stat_points,6,,4.3%,,,32,32,2,0,0,0
-Aggron,200,stat_points,7,,3.9%,,,14,0,10,0,10,32
-Aggron,200,stat_points,8,,3.4%,,,0,2,32,0,32,0
-Aggron,200,stat_points,9,,3.0%,,,22,10,19,0,15,0
-Aggron,200,stat_points,10,,2.9%,,,17,32,2,0,15,0
-Aggron,200,ability,1,Sturdy,70.6%,,,,,,,,
-Aggron,200,ability,2,Heavy Metal,23.1%,,,,,,,,
+Aggron,200,stat_points,1,,25.8%,,,32,0,2,0,32,0
+Aggron,200,stat_points,2,,10.5%,,,32,0,32,0,2,0
+Aggron,200,stat_points,3,,9.8%,,,32,2,0,0,32,0
+Aggron,200,stat_points,4,,5.0%,,,32,0,4,0,30,0
+Aggron,200,stat_points,5,,4.1%,,,2,32,0,0,0,32
+Aggron,200,stat_points,6,,4.1%,,,32,32,2,0,0,0
+Aggron,200,stat_points,7,,3.5%,,,14,0,10,0,10,32
+Aggron,200,stat_points,8,,3.1%,,,0,2,32,0,32,0
+Aggron,200,stat_points,9,,2.7%,,,22,10,19,0,15,0
+Aggron,200,stat_points,10,,2.6%,,,17,32,2,0,15,0
+Aggron,200,ability,1,Sturdy,71.2%,,,,,,,,
+Aggron,200,ability,2,Heavy Metal,22.5%,,,,,,,,
 Aggron,200,ability,3,Rock Head,6.3%,,,,,,,,

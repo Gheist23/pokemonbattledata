@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Machamp,166,move,1,Wide Guard,49.0%,,,,,,,,
-Machamp,166,move,2,Detect,42.9%,,,,,,,,
-Machamp,166,move,3,Dynamic Punch,38.6%,,,,,,,,
-Machamp,166,move,4,Bullet Punch,38.0%,,,,,,,,
-Machamp,166,move,5,Stone Edge,32.7%,,,,,,,,
-Machamp,166,move,6,Storm Throw,32.0%,,,,,,,,
-Machamp,166,move,7,Ice Punch,24.4%,,,,,,,,
-Machamp,166,move,8,Rock Slide,22.3%,,,,,,,,
-Machamp,166,move,9,Protect,13.7%,,,,,,,,
-Machamp,166,move,10,Drain Punch,10.7%,,,,,,,,
-Machamp,166,held_item,1,Flame Orb,50.7%,,,,,,,,
-Machamp,166,held_item,2,Life Orb,12.9%,,,,,,,,
-Machamp,166,held_item,3,Sitrus Berry,8.2%,,,,,,,,
-Machamp,166,held_item,4,Expert Belt,6.6%,,,,,,,,
-Machamp,166,held_item,5,Assault Vest,6.4%,,,,,,,,
-Machamp,166,held_item,6,Scope Lens,5.7%,,,,,,,,
-Machamp,166,held_item,7,Psychic Seed,2.3%,,,,,,,,
+Machamp,166,move,1,Wide Guard,48.0%,,,,,,,,
+Machamp,166,move,2,Detect,42.6%,,,,,,,,
+Machamp,166,move,3,Dynamic Punch,38.5%,,,,,,,,
+Machamp,166,move,4,Bullet Punch,37.1%,,,,,,,,
+Machamp,166,move,5,Stone Edge,32.1%,,,,,,,,
+Machamp,166,move,6,Storm Throw,30.7%,,,,,,,,
+Machamp,166,move,7,Ice Punch,25.3%,,,,,,,,
+Machamp,166,move,8,Rock Slide,23.4%,,,,,,,,
+Machamp,166,move,9,Protect,13.8%,,,,,,,,
+Machamp,166,move,10,Drain Punch,11.6%,,,,,,,,
+Machamp,166,held_item,1,Flame Orb,50.4%,,,,,,,,
+Machamp,166,held_item,2,Life Orb,14.2%,,,,,,,,
+Machamp,166,held_item,3,Sitrus Berry,7.5%,,,,,,,,
+Machamp,166,held_item,4,Scope Lens,6.3%,,,,,,,,
+Machamp,166,held_item,5,Expert Belt,6.3%,,,,,,,,
+Machamp,166,held_item,6,Assault Vest,6.0%,,,,,,,,
+Machamp,166,held_item,7,Psychic Seed,2.2%,,,,,,,,
 Machamp,166,held_item,8,Muscle Band,1.3%,,,,,,,,
-Machamp,166,held_item,9,Choice Band,1.2%,,,,,,,,
-Machamp,166,held_item,10,White Herb,1.1%,,,,,,,,
+Machamp,166,held_item,9,Choice Band,1.1%,,,,,,,,
+Machamp,166,held_item,10,White Herb,1.0%,,,,,,,,
 Machamp,166,teammate,1,Heatran,,,,,,,,,
-Machamp,166,teammate,2,Talonflame,,,,,,,,,
-Machamp,166,teammate,3,Farigiraf,,,,,,,,,
+Machamp,166,teammate,2,Farigiraf,,,,,,,,,
+Machamp,166,teammate,3,Talonflame,,,,,,,,,
 Machamp,166,teammate,4,Mawile,,,,,,,,,
-Machamp,166,teammate,5,Regidrago,,,,,,,,,
-Machamp,166,teammate,6,Indeedee-F,,,,,,,,,
-Machamp,166,teammate,7,Incineroar,,,,,,,,,
-Machamp,166,teammate,8,Cofagrigus,,,,,,,,,
-Machamp,166,teammate,9,Raichu,,,,,,,,,
-Machamp,166,teammate,10,Whimsicott,,,,,,,,,
-Machamp,166,stat_alignment,1,Adamant,53.2%,Attack,Sp. Atk,,,,,,
-Machamp,166,stat_alignment,2,Brave,40.1%,Attack,Speed,,,,,,
-Machamp,166,stat_alignment,3,Jolly,3.2%,Speed,Sp. Atk,,,,,,
-Machamp,166,stat_alignment,4,Careful,3.0%,Sp. Def,Sp. Atk,,,,,,
+Machamp,166,teammate,5,Indeedee-F,,,,,,,,,
+Machamp,166,teammate,6,Regidrago,,,,,,,,,
+Machamp,166,teammate,7,Raichu,,,,,,,,,
+Machamp,166,teammate,8,Incineroar,,,,,,,,,
+Machamp,166,teammate,9,Whimsicott,,,,,,,,,
+Machamp,166,teammate,10,Metagross,,,,,,,,,
+Machamp,166,stat_alignment,1,Adamant,51.8%,Attack,Sp. Atk,,,,,,
+Machamp,166,stat_alignment,2,Brave,41.0%,Attack,Speed,,,,,,
+Machamp,166,stat_alignment,3,Jolly,3.3%,Speed,Sp. Atk,,,,,,
+Machamp,166,stat_alignment,4,Careful,3.1%,Sp. Def,Sp. Atk,,,,,,
 Machamp,166,stat_alignment,5,Impish,0.5%,Defense,Sp. Atk,,,,,,
-Machamp,166,stat_points,1,,40.3%,,,32,32,2,0,0,0
-Machamp,166,stat_points,2,,16.5%,,,32,32,0,0,2,0
-Machamp,166,stat_points,3,,7.0%,,,7,32,0,0,0,27
-Machamp,166,stat_points,4,,4.2%,,,32,32,0,0,0,0
+Machamp,166,stat_alignment,6,Serious,0.2%,,,,,,,,
+Machamp,166,stat_points,1,,40.0%,,,32,32,2,0,0,0
+Machamp,166,stat_points,2,,15.8%,,,32,32,0,0,2,0
+Machamp,166,stat_points,3,,7.1%,,,7,32,0,0,0,27
+Machamp,166,stat_points,4,,4.9%,,,32,32,0,0,0,0
 Machamp,166,stat_points,5,,3.3%,,,27,32,6,0,1,0
-Machamp,166,stat_points,6,,2.3%,,,32,0,9,0,25,0
+Machamp,166,stat_points,6,,2.5%,,,32,0,9,0,25,0
 Machamp,166,stat_points,7,,2.2%,,,0,32,2,0,1,31
-Machamp,166,stat_points,8,,1.6%,,,2,32,0,0,0,32
-Machamp,166,stat_points,9,,1.6%,,,32,32,0,0,0,2
-Machamp,166,stat_points,10,,1.5%,,,0,32,19,0,15,0
-Machamp,166,ability,1,Guts,52.5%,,,,,,,,
-Machamp,166,ability,2,No Guard,47.5%,,,,,,,,
+Machamp,166,stat_points,8,,1.9%,,,2,32,0,0,0,32
+Machamp,166,stat_points,9,,1.5%,,,32,32,0,0,0,2
+Machamp,166,stat_points,10,,1.4%,,,0,32,19,0,15,0
+Machamp,166,ability,1,Guts,52.0%,,,,,,,,
+Machamp,166,ability,2,No Guard,48.0%,,,,,,,,

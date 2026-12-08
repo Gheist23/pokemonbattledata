@@ -1,49 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simisage,282,move,1,Leaf Storm,64.4%,,,,,,,,
-Simisage,282,move,2,Gunk Shot,56.0%,,,,,,,,
-Simisage,282,move,3,Rock Slide,53.4%,,,,,,,,
-Simisage,282,move,4,Taunt,34.0%,,,,,,,,
-Simisage,282,move,5,Low Sweep,32.5%,,,,,,,,
-Simisage,282,move,6,Nasty Plot,29.8%,,,,,,,,
-Simisage,282,move,7,Solar Beam,29.8%,,,,,,,,
-Simisage,282,move,8,Seed Bomb,25.1%,,,,,,,,
-Simisage,282,move,9,Superpower,22.0%,,,,,,,,
-Simisage,282,move,10,Fake Out,13.1%,,,,,,,,
-Simisage,282,held_item,1,Focus Sash,36.6%,,,,,,,,
-Simisage,282,held_item,2,Choice Band,13.1%,,,,,,,,
-Simisage,282,held_item,3,Life Orb,12.0%,,,,,,,,
-Simisage,282,held_item,4,Miracle Seed,3.7%,,,,,,,,
-Simisage,282,held_item,5,Assault Vest,2.1%,,,,,,,,
-Simisage,282,held_item,6,Sitrus Berry,0.5%,,,,,,,,
-Simisage,282,held_item,7,White Herb,0.5%,,,,,,,,
-Simisage,282,held_item,8,Leftovers,0.5%,,,,,,,,
-Simisage,282,held_item,9,Wide Lens,0.5%,,,,,,,,
-Simisage,282,teammate,1,Simipour,,,,,,,,,
-Simisage,282,teammate,2,Golisopod,,,,,,,,,
-Simisage,282,teammate,3,Simisear,,,,,,,,,
-Simisage,282,teammate,4,Heracross,,,,,,,,,
-Simisage,282,teammate,5,Flareon,,,,,,,,,
-Simisage,282,teammate,6,Diggersby,,,,,,,,,
-Simisage,282,teammate,7,Palafin,,,,,,,,,
-Simisage,282,teammate,8,Ariados,,,,,,,,,
-Simisage,282,teammate,9,Espeon,,,,,,,,,
-Simisage,282,teammate,10,Scolipede,,,,,,,,,
-Simisage,282,stat_alignment,1,Naive,33.0%,Speed,Sp. Def,,,,,,
-Simisage,282,stat_alignment,2,Modest,30.4%,Sp. Atk,Attack,,,,,,
-Simisage,282,stat_alignment,3,Adamant,16.8%,Attack,Sp. Atk,,,,,,
-Simisage,282,stat_alignment,4,Jolly,14.1%,Speed,Sp. Atk,,,,,,
-Simisage,282,stat_alignment,5,Timid,4.7%,Speed,Attack,,,,,,
-Simisage,282,stat_alignment,6,Hasty,0.5%,Speed,Defense,,,,,,
-Simisage,282,stat_alignment,7,Calm,0.5%,Sp. Def,Attack,,,,,,
-Simisage,282,stat_points,1,,32.5%,,,0,17,0,17,0,32
-Simisage,282,stat_points,2,,29.8%,,,0,0,32,32,0,2
-Simisage,282,stat_points,3,,21.5%,,,2,32,0,0,0,32
-Simisage,282,stat_points,4,,6.8%,,,1,32,1,0,0,32
-Simisage,282,stat_points,5,,4.2%,,,2,0,0,32,0,32
-Simisage,282,stat_points,6,,1.6%,,,3,32,0,0,0,31
-Simisage,282,stat_points,7,,1.0%,,,0,32,0,0,2,32
-Simisage,282,stat_points,8,,0.5%,,,0,2,0,32,0,32
-Simisage,282,stat_points,9,,0.5%,,,1,20,0,13,0,32
-Simisage,282,stat_points,10,,0.5%,,,27,0,5,0,2,32
-Simisage,282,ability,1,Overgrow,69.1%,,,,,,,,
-Simisage,282,ability,2,Gluttony,30.9%,,,,,,,,
+Simisage,280,move,1,Leaf Storm,64.8%,,,,,,,,
+Simisage,280,move,2,Rock Slide,51.1%,,,,,,,,
+Simisage,280,move,3,Gunk Shot,50.2%,,,,,,,,
+Simisage,280,move,4,Nasty Plot,32.6%,,,,,,,,
+Simisage,280,move,5,Taunt,32.2%,,,,,,,,
+Simisage,280,move,6,Low Sweep,29.5%,,,,,,,,
+Simisage,280,move,7,Solar Beam,28.6%,,,,,,,,
+Simisage,280,move,8,Seed Bomb,22.0%,,,,,,,,
+Simisage,280,move,9,Superpower,19.4%,,,,,,,,
+Simisage,280,move,10,Fake Out,12.3%,,,,,,,,
+Simisage,280,held_item,1,Focus Sash,33.9%,,,,,,,,
+Simisage,280,held_item,2,Life Orb,14.1%,,,,,,,,
+Simisage,280,held_item,3,Choice Band,11.9%,,,,,,,,
+Simisage,280,held_item,4,Miracle Seed,4.4%,,,,,,,,
+Simisage,280,held_item,5,Leftovers,3.5%,,,,,,,,
+Simisage,280,held_item,6,Assault Vest,1.8%,,,,,,,,
+Simisage,280,held_item,7,Sitrus Berry,0.4%,,,,,,,,
+Simisage,280,held_item,8,White Herb,0.4%,,,,,,,,
+Simisage,280,held_item,9,Wide Lens,0.4%,,,,,,,,
+Simisage,280,teammate,1,Simipour,,,,,,,,,
+Simisage,280,teammate,2,Simisear,,,,,,,,,
+Simisage,280,teammate,3,Heracross,,,,,,,,,
+Simisage,280,teammate,4,Golisopod,,,,,,,,,
+Simisage,280,teammate,5,Flareon,,,,,,,,,
+Simisage,280,teammate,6,Diggersby,,,,,,,,,
+Simisage,280,teammate,7,Palafin,,,,,,,,,
+Simisage,280,teammate,8,Ariados,,,,,,,,,
+Simisage,280,teammate,9,Espeon,,,,,,,,,
+Simisage,280,teammate,10,Scolipede,,,,,,,,,
+Simisage,280,stat_alignment,1,Naive,33.9%,Speed,Sp. Def,,,,,,
+Simisage,280,stat_alignment,2,Modest,30.0%,Sp. Atk,Attack,,,,,,
+Simisage,280,stat_alignment,3,Adamant,14.1%,Attack,Sp. Atk,,,,,,
+Simisage,280,stat_alignment,4,Jolly,12.8%,Speed,Sp. Atk,,,,,,
+Simisage,280,stat_alignment,5,Timid,5.3%,Speed,Attack,,,,,,
+Simisage,280,stat_alignment,6,Careful,3.1%,Sp. Def,Sp. Atk,,,,,,
+Simisage,280,stat_alignment,7,Hasty,0.4%,Speed,Defense,,,,,,
+Simisage,280,stat_alignment,8,Calm,0.4%,Sp. Def,Attack,,,,,,
+Simisage,280,stat_points,1,,33.5%,,,0,17,0,17,0,32
+Simisage,280,stat_points,2,,28.6%,,,0,0,32,32,0,2
+Simisage,280,stat_points,3,,18.9%,,,2,32,0,0,0,32
+Simisage,280,stat_points,4,,5.7%,,,1,32,1,0,0,32
+Simisage,280,stat_points,5,,4.8%,,,2,0,0,32,0,32
+Simisage,280,stat_points,6,,3.1%,,,31,0,3,0,32,0
+Simisage,280,stat_points,7,,1.3%,,,3,32,0,0,0,31
+Simisage,280,stat_points,8,,0.9%,,,0,0,2,32,0,32
+Simisage,280,stat_points,9,,0.9%,,,0,32,0,0,2,32
+Simisage,280,stat_points,10,,0.4%,,,0,2,0,32,0,32
+Simisage,280,ability,1,Overgrow,65.6%,,,,,,,,
+Simisage,280,ability,2,Gluttony,34.4%,,,,,,,,

@@ -1,45 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Lycanroc-Midnight,270,move,1,Stone Edge,91.7%,,,,,,,,
-Lycanroc-Midnight,270,move,2,Counter,90.2%,,,,,,,,
-Lycanroc-Midnight,270,move,3,Sucker Punch,74.4%,,,,,,,,
-Lycanroc-Midnight,270,move,4,Endeavor,71.7%,,,,,,,,
-Lycanroc-Midnight,270,move,5,Stealth Rock,25.6%,,,,,,,,
-Lycanroc-Midnight,270,move,6,Close Combat,8.9%,,,,,,,,
-Lycanroc-Midnight,270,move,7,Stomping Tantrum,8.9%,,,,,,,,
-Lycanroc-Midnight,270,move,8,Taunt,7.1%,,,,,,,,
-Lycanroc-Midnight,270,move,9,Iron Tail,4.2%,,,,,,,,
-Lycanroc-Midnight,270,move,10,Trailblaze,3.3%,,,,,,,,
-Lycanroc-Midnight,270,held_item,1,Focus Sash,95.5%,,,,,,,,
-Lycanroc-Midnight,270,held_item,2,Weakness Policy,1.5%,,,,,,,,
-Lycanroc-Midnight,270,held_item,3,Choice Scarf,1.2%,,,,,,,,
-Lycanroc-Midnight,270,held_item,4,Scope Lens,0.6%,,,,,,,,
-Lycanroc-Midnight,270,held_item,5,Air Balloon,0.6%,,,,,,,,
-Lycanroc-Midnight,270,held_item,6,Choice Band,0.3%,,,,,,,,
-Lycanroc-Midnight,270,held_item,7,Light Ball,0.3%,,,,,,,,
-Lycanroc-Midnight,270,teammate,1,Garchomp,,,,,,,,,
-Lycanroc-Midnight,270,teammate,2,Primarina,,,,,,,,,
-Lycanroc-Midnight,270,teammate,3,Golisopod,,,,,,,,,
-Lycanroc-Midnight,270,teammate,4,Meowscarada,,,,,,,,,
-Lycanroc-Midnight,270,teammate,5,Charizard,,,,,,,,,
-Lycanroc-Midnight,270,teammate,6,Delphox,,,,,,,,,
-Lycanroc-Midnight,270,teammate,7,Tatsugiri,,,,,,,,,
-Lycanroc-Midnight,270,teammate,8,Regieleki,,,,,,,,,
-Lycanroc-Midnight,270,teammate,9,Heatran,,,,,,,,,
-Lycanroc-Midnight,270,teammate,10,Meganium,,,,,,,,,
-Lycanroc-Midnight,270,stat_alignment,1,Hasty,49.7%,Speed,Defense,,,,,,
-Lycanroc-Midnight,270,stat_alignment,2,Adamant,34.5%,Attack,Sp. Atk,,,,,,
-Lycanroc-Midnight,270,stat_alignment,3,Jolly,11.6%,Speed,Sp. Atk,,,,,,
-Lycanroc-Midnight,270,stat_alignment,4,Lonely,2.7%,Attack,Defense,,,,,,
-Lycanroc-Midnight,270,stat_alignment,5,Impish,0.9%,Defense,Sp. Atk,,,,,,
-Lycanroc-Midnight,270,stat_alignment,6,Naughty,0.6%,Attack,Sp. Def,,,,,,
-Lycanroc-Midnight,270,stat_points,1,,62.5%,,,2,32,0,0,0,32
-Lycanroc-Midnight,270,stat_points,2,,13.1%,,,1,32,1,0,0,32
-Lycanroc-Midnight,270,stat_points,3,,13.1%,,,32,32,0,0,0,2
-Lycanroc-Midnight,270,stat_points,4,,4.2%,,,0,32,0,0,0,32
-Lycanroc-Midnight,270,stat_points,5,,3.0%,,,0,32,1,0,1,32
-Lycanroc-Midnight,270,stat_points,6,,2.4%,,,32,2,0,0,0,32
-Lycanroc-Midnight,270,stat_points,7,,0.9%,,,32,0,32,0,2,0
-Lycanroc-Midnight,270,stat_points,8,,0.6%,,,4,32,15,0,15,0
-Lycanroc-Midnight,270,stat_points,9,,0.3%,,,1,32,0,0,1,32
-Lycanroc-Midnight,270,ability,1,No Guard,90.8%,,,,,,,,
-Lycanroc-Midnight,270,ability,2,Vital Spirit,9.2%,,,,,,,,
+Lycanroc-Midnight,267,move,1,Stone Edge,86.2%,,,,,,,,
+Lycanroc-Midnight,267,move,2,Counter,83.0%,,,,,,,,
+Lycanroc-Midnight,267,move,3,Endeavor,71.4%,,,,,,,,
+Lycanroc-Midnight,267,move,4,Sucker Punch,70.3%,,,,,,,,
+Lycanroc-Midnight,267,move,5,Stealth Rock,30.3%,,,,,,,,
+Lycanroc-Midnight,267,move,6,Stomping Tantrum,10.0%,,,,,,,,
+Lycanroc-Midnight,267,move,7,Close Combat,8.1%,,,,,,,,
+Lycanroc-Midnight,267,move,8,Taunt,6.5%,,,,,,,,
+Lycanroc-Midnight,267,move,9,Fling,6.5%,,,,,,,,
+Lycanroc-Midnight,267,move,10,Roar,6.5%,,,,,,,,
+Lycanroc-Midnight,267,held_item,1,Focus Sash,87.8%,,,,,,,,
+Lycanroc-Midnight,267,held_item,2,Light Ball,6.5%,,,,,,,,
+Lycanroc-Midnight,267,held_item,3,Hard Stone,1.9%,,,,,,,,
+Lycanroc-Midnight,267,held_item,4,Weakness Policy,1.4%,,,,,,,,
+Lycanroc-Midnight,267,held_item,5,Choice Scarf,1.1%,,,,,,,,
+Lycanroc-Midnight,267,held_item,6,Scope Lens,0.5%,,,,,,,,
+Lycanroc-Midnight,267,held_item,7,Air Balloon,0.5%,,,,,,,,
+Lycanroc-Midnight,267,held_item,8,Choice Band,0.3%,,,,,,,,
+Lycanroc-Midnight,267,teammate,1,Golisopod,,,,,,,,,
+Lycanroc-Midnight,267,teammate,2,Garchomp,,,,,,,,,
+Lycanroc-Midnight,267,teammate,3,Primarina,,,,,,,,,
+Lycanroc-Midnight,267,teammate,4,Meowscarada,,,,,,,,,
+Lycanroc-Midnight,267,teammate,5,Charizard,,,,,,,,,
+Lycanroc-Midnight,267,teammate,6,Delphox,,,,,,,,,
+Lycanroc-Midnight,267,teammate,7,Tatsugiri,,,,,,,,,
+Lycanroc-Midnight,267,teammate,8,Blastoise,,,,,,,,,
+Lycanroc-Midnight,267,teammate,9,Regieleki,,,,,,,,,
+Lycanroc-Midnight,267,teammate,10,Heatran,,,,,,,,,
+Lycanroc-Midnight,267,stat_alignment,1,Hasty,45.1%,Speed,Defense,,,,,,
+Lycanroc-Midnight,267,stat_alignment,2,Adamant,33.5%,Attack,Sp. Atk,,,,,,
+Lycanroc-Midnight,267,stat_alignment,3,Jolly,11.4%,Speed,Sp. Atk,,,,,,
+Lycanroc-Midnight,267,stat_alignment,4,Careful,4.1%,Sp. Def,Sp. Atk,,,,,,
+Lycanroc-Midnight,267,stat_alignment,5,Impish,3.0%,Defense,Sp. Atk,,,,,,
+Lycanroc-Midnight,267,stat_alignment,6,Lonely,2.4%,Attack,Defense,,,,,,
+Lycanroc-Midnight,267,stat_alignment,7,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Lycanroc-Midnight,267,stat_points,1,,58.6%,,,2,32,0,0,0,32
+Lycanroc-Midnight,267,stat_points,2,,11.9%,,,1,32,1,0,0,32
+Lycanroc-Midnight,267,stat_points,3,,11.9%,,,32,32,0,0,0,2
+Lycanroc-Midnight,267,stat_points,4,,4.1%,,,32,0,0,0,32,2
+Lycanroc-Midnight,267,stat_points,5,,3.8%,,,0,32,0,0,0,32
+Lycanroc-Midnight,267,stat_points,6,,3.0%,,,32,0,32,0,2,0
+Lycanroc-Midnight,267,stat_points,7,,2.7%,,,0,32,1,0,1,32
+Lycanroc-Midnight,267,stat_points,8,,2.2%,,,32,2,0,0,0,32
+Lycanroc-Midnight,267,stat_points,9,,1.1%,,,1,32,0,0,1,32
+Lycanroc-Midnight,267,stat_points,10,,0.5%,,,4,32,15,0,15,0
+Lycanroc-Midnight,267,ability,1,No Guard,85.4%,,,,,,,,
+Lycanroc-Midnight,267,ability,2,Vital Spirit,14.6%,,,,,,,,

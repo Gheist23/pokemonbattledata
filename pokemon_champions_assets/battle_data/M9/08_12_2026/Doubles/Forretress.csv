@@ -1,43 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Forretress,288,move,1,Toxic Spikes,45.5%,,,,,,,,
-Forretress,288,move,2,Body Press,43.2%,,,,,,,,
-Forretress,288,move,3,Gyro Ball,40.9%,,,,,,,,
-Forretress,288,move,4,Stealth Rock,40.9%,,,,,,,,
-Forretress,288,move,5,Explosion,34.1%,,,,,,,,
-Forretress,288,move,6,Struggle Bug,31.8%,,,,,,,,
-Forretress,288,move,7,Protect,29.5%,,,,,,,,
-Forretress,288,move,8,Rock Slide,25.0%,,,,,,,,
-Forretress,288,move,9,Iron Defense,25.0%,,,,,,,,
-Forretress,288,move,10,Volt Switch,25.0%,,,,,,,,
-Forretress,288,held_item,1,Choice Band,29.5%,,,,,,,,
-Forretress,288,held_item,2,Grassy Seed,25.0%,,,,,,,,
-Forretress,288,held_item,3,Leftovers,18.2%,,,,,,,,
-Forretress,288,held_item,4,Life Orb,9.1%,,,,,,,,
-Forretress,288,held_item,5,Bright Powder,4.5%,,,,,,,,
-Forretress,288,held_item,6,White Herb,4.5%,,,,,,,,
-Forretress,288,held_item,7,Light Clay,4.5%,,,,,,,,
-Forretress,288,held_item,8,Normal Gem,4.5%,,,,,,,,
+Forretress,288,move,1,Toxic Spikes,42.4%,,,,,,,,
+Forretress,288,move,2,Body Press,42.4%,,,,,,,,
+Forretress,288,move,3,Stealth Rock,40.7%,,,,,,,,
+Forretress,288,move,4,Struggle Bug,35.6%,,,,,,,,
+Forretress,288,move,5,Explosion,33.9%,,,,,,,,
+Forretress,288,move,6,Gyro Ball,33.9%,,,,,,,,
+Forretress,288,move,7,Volt Switch,33.9%,,,,,,,,
+Forretress,288,move,8,Protect,28.8%,,,,,,,,
+Forretress,288,move,9,Iron Defense,27.1%,,,,,,,,
+Forretress,288,move,10,Rock Slide,20.3%,,,,,,,,
+Forretress,288,held_item,1,Choice Band,30.5%,,,,,,,,
+Forretress,288,held_item,2,Grassy Seed,28.8%,,,,,,,,
+Forretress,288,held_item,3,Leftovers,13.6%,,,,,,,,
+Forretress,288,held_item,4,White Herb,8.5%,,,,,,,,
+Forretress,288,held_item,5,Life Orb,8.5%,,,,,,,,
+Forretress,288,held_item,6,Bright Powder,3.4%,,,,,,,,
+Forretress,288,held_item,7,Light Clay,3.4%,,,,,,,,
+Forretress,288,held_item,8,Normal Gem,3.4%,,,,,,,,
 Forretress,288,teammate,1,Farigiraf,,,,,,,,,
 Forretress,288,teammate,2,Dondozo,,,,,,,,,
-Forretress,288,teammate,3,Regidrago,,,,,,,,,
-Forretress,288,teammate,4,Primarina,,,,,,,,,
-Forretress,288,teammate,5,Rillaboom,,,,,,,,,
-Forretress,288,teammate,6,Regieleki,,,,,,,,,
-Forretress,288,teammate,7,Tatsugiri-Droopy,,,,,,,,,
-Forretress,288,teammate,8,Heatran,,,,,,,,,
-Forretress,288,teammate,9,Camerupt,,,,,,,,,
-Forretress,288,teammate,10,Glimmora,,,,,,,,,
-Forretress,288,stat_alignment,1,Relaxed,43.2%,Defense,Speed,,,,,,
-Forretress,288,stat_alignment,2,Brave,29.5%,Attack,Speed,,,,,,
-Forretress,288,stat_alignment,3,Adamant,25.0%,Attack,Sp. Atk,,,,,,
-Forretress,288,stat_alignment,4,Sassy,2.3%,Sp. Def,Speed,,,,,,
-Forretress,288,stat_points,1,,40.9%,,,32,0,32,0,2,0
-Forretress,288,stat_points,2,,20.5%,,,32,32,2,0,0,0
-Forretress,288,stat_points,3,,13.6%,,,32,32,0,0,2,0
-Forretress,288,stat_points,4,,9.1%,,,2,32,32,0,0,0
-Forretress,288,stat_points,5,,4.5%,,,7,32,27,0,0,0
-Forretress,288,stat_points,6,,4.5%,,,31,19,0,0,16,0
-Forretress,288,stat_points,7,,4.5%,,,32,2,32,0,0,0
-Forretress,288,stat_points,8,,2.3%,,,32,0,2,0,32,0
-Forretress,288,ability,1,Sturdy,95.5%,,,,,,,,
-Forretress,288,ability,2,Overcoat,4.5%,,,,,,,,
+Forretress,288,teammate,3,Primarina,,,,,,,,,
+Forretress,288,teammate,4,Rillaboom,,,,,,,,,
+Forretress,288,teammate,5,Regieleki,,,,,,,,,
+Forretress,288,teammate,6,Tatsugiri-Droopy,,,,,,,,,
+Forretress,288,teammate,7,Camerupt,,,,,,,,,
+Forretress,288,teammate,8,Regidrago,,,,,,,,,
+Forretress,288,teammate,9,Glimmora,,,,,,,,,
+Forretress,288,teammate,10,Flamigo,,,,,,,,,
+Forretress,288,stat_alignment,1,Relaxed,42.4%,Defense,Speed,,,,,,
+Forretress,288,stat_alignment,2,Brave,28.8%,Attack,Speed,,,,,,
+Forretress,288,stat_alignment,3,Adamant,27.1%,Attack,Sp. Atk,,,,,,
+Forretress,288,stat_alignment,4,Sassy,1.7%,Sp. Def,Speed,,,,,,
+Forretress,288,stat_points,1,,39.0%,,,32,0,32,0,2,0
+Forretress,288,stat_points,2,,23.7%,,,32,32,2,0,0,0
+Forretress,288,stat_points,3,,11.9%,,,32,32,0,0,2,0
+Forretress,288,stat_points,4,,6.8%,,,2,32,32,0,0,0
+Forretress,288,stat_points,5,,5.1%,,,30,32,4,0,0,0
+Forretress,288,stat_points,6,,3.4%,,,7,32,27,0,0,0
+Forretress,288,stat_points,7,,3.4%,,,31,19,0,0,16,0
+Forretress,288,stat_points,8,,3.4%,,,32,2,32,0,0,0
+Forretress,288,stat_points,9,,1.7%,,,12,10,32,0,10,2
+Forretress,288,stat_points,10,,1.7%,,,32,0,2,0,32,0
+Forretress,288,ability,1,Sturdy,96.6%,,,,,,,,
+Forretress,288,ability,2,Overcoat,3.4%,,,,,,,,

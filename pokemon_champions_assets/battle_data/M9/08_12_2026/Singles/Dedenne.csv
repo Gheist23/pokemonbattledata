@@ -1,49 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dedenne,265,move,1,Nuzzle,70.5%,,,,,,,,
-Dedenne,265,move,2,Volt Switch,58.9%,,,,,,,,
-Dedenne,265,move,3,Dazzling Gleam,57.8%,,,,,,,,
-Dedenne,265,move,4,Super Fang,45.4%,,,,,,,,
-Dedenne,265,move,5,Thunderbolt,40.8%,,,,,,,,
-Dedenne,265,move,6,Charm,26.8%,,,,,,,,
-Dedenne,265,move,7,Grass Knot,26.8%,,,,,,,,
-Dedenne,265,move,8,Endeavor,16.5%,,,,,,,,
-Dedenne,265,move,9,Eerie Impulse,14.9%,,,,,,,,
-Dedenne,265,move,10,Magnet Rise,6.8%,,,,,,,,
-Dedenne,265,held_item,1,Choice Specs,34.6%,,,,,,,,
-Dedenne,265,held_item,2,Sitrus Berry,30.0%,,,,,,,,
-Dedenne,265,held_item,3,Focus Sash,18.1%,,,,,,,,
-Dedenne,265,held_item,4,Assault Vest,8.4%,,,,,,,,
-Dedenne,265,held_item,5,Shuca Berry,7.0%,,,,,,,,
-Dedenne,265,held_item,6,Life Orb,1.4%,,,,,,,,
-Dedenne,265,held_item,7,Choice Scarf,0.3%,,,,,,,,
-Dedenne,265,held_item,8,Air Balloon,0.3%,,,,,,,,
-Dedenne,265,teammate,1,Gardevoir,,,,,,,,,
-Dedenne,265,teammate,2,Malamar,,,,,,,,,
-Dedenne,265,teammate,3,Charizard,,,,,,,,,
-Dedenne,265,teammate,4,Golisopod,,,,,,,,,
-Dedenne,265,teammate,5,Corviknight,,,,,,,,,
-Dedenne,265,teammate,6,Hippowdon,,,,,,,,,
-Dedenne,265,teammate,7,Archaludon,,,,,,,,,
-Dedenne,265,teammate,8,Cinderace,,,,,,,,,
-Dedenne,265,teammate,9,Primarina,,,,,,,,,
-Dedenne,265,teammate,10,Raichu,,,,,,,,,
-Dedenne,265,stat_alignment,1,Timid,33.5%,Speed,Attack,,,,,,
-Dedenne,265,stat_alignment,2,Bold,30.5%,Defense,Attack,,,,,,
-Dedenne,265,stat_alignment,3,Modest,23.0%,Sp. Atk,Attack,,,,,,
-Dedenne,265,stat_alignment,4,Jolly,4.6%,Speed,Sp. Atk,,,,,,
-Dedenne,265,stat_alignment,5,Impish,4.6%,Defense,Sp. Atk,,,,,,
-Dedenne,265,stat_alignment,6,Calm,1.6%,Sp. Def,Attack,,,,,,
-Dedenne,265,stat_alignment,7,Hasty,1.1%,Speed,Defense,,,,,,
-Dedenne,265,stat_alignment,8,Naive,1.1%,Speed,Sp. Def,,,,,,
-Dedenne,265,stat_points,1,,33.0%,,,1,0,1,32,0,32
-Dedenne,265,stat_points,2,,21.4%,,,32,0,32,0,2,0
-Dedenne,265,stat_points,3,,10.3%,,,2,0,0,32,0,32
-Dedenne,265,stat_points,4,,7.3%,,,0,0,0,32,2,32
-Dedenne,265,stat_points,5,,4.6%,,,0,2,0,32,0,32
-Dedenne,265,stat_points,6,,4.6%,,,32,0,15,0,0,19
-Dedenne,265,stat_points,7,,4.1%,,,20,0,32,0,13,1
-Dedenne,265,stat_points,8,,3.5%,,,32,0,32,0,0,2
-Dedenne,265,stat_points,9,,3.0%,,,31,0,32,0,0,3
-Dedenne,265,stat_points,10,,1.6%,,,30,0,32,0,0,4
-Dedenne,265,ability,1,Cheek Pouch,54.3%,,,,,,,,
-Dedenne,265,ability,2,Pickup,45.7%,,,,,,,,
+Dedenne,266,move,1,Nuzzle,70.2%,,,,,,,,
+Dedenne,266,move,2,Volt Switch,59.4%,,,,,,,,
+Dedenne,266,move,3,Dazzling Gleam,56.8%,,,,,,,,
+Dedenne,266,move,4,Super Fang,46.3%,,,,,,,,
+Dedenne,266,move,5,Thunderbolt,40.1%,,,,,,,,
+Dedenne,266,move,6,Charm,28.5%,,,,,,,,
+Dedenne,266,move,7,Grass Knot,26.0%,,,,,,,,
+Dedenne,266,move,8,Endeavor,15.7%,,,,,,,,
+Dedenne,266,move,9,Eerie Impulse,14.4%,,,,,,,,
+Dedenne,266,move,10,Magnet Rise,6.4%,,,,,,,,
+Dedenne,266,held_item,1,Choice Specs,33.4%,,,,,,,,
+Dedenne,266,held_item,2,Sitrus Berry,31.6%,,,,,,,,
+Dedenne,266,held_item,3,Focus Sash,17.2%,,,,,,,,
+Dedenne,266,held_item,4,Assault Vest,8.0%,,,,,,,,
+Dedenne,266,held_item,5,Shuca Berry,6.7%,,,,,,,,
+Dedenne,266,held_item,6,Quick Claw,1.3%,,,,,,,,
+Dedenne,266,held_item,7,Life Orb,1.3%,,,,,,,,
+Dedenne,266,held_item,8,Choice Scarf,0.3%,,,,,,,,
+Dedenne,266,held_item,9,Air Balloon,0.3%,,,,,,,,
+Dedenne,266,teammate,1,Gardevoir,,,,,,,,,
+Dedenne,266,teammate,2,Malamar,,,,,,,,,
+Dedenne,266,teammate,3,Charizard,,,,,,,,,
+Dedenne,266,teammate,4,Golisopod,,,,,,,,,
+Dedenne,266,teammate,5,Corviknight,,,,,,,,,
+Dedenne,266,teammate,6,Hippowdon,,,,,,,,,
+Dedenne,266,teammate,7,Archaludon,,,,,,,,,
+Dedenne,266,teammate,8,Cinderace,,,,,,,,,
+Dedenne,266,teammate,9,Greninja-Bond,,,,,,,,,
+Dedenne,266,teammate,10,Primarina,,,,,,,,,
+Dedenne,266,stat_alignment,1,Bold,32.1%,Defense,Attack,,,,,,
+Dedenne,266,stat_alignment,2,Timid,31.9%,Speed,Attack,,,,,,
+Dedenne,266,stat_alignment,3,Modest,22.4%,Sp. Atk,Attack,,,,,,
+Dedenne,266,stat_alignment,4,Jolly,4.4%,Speed,Sp. Atk,,,,,,
+Dedenne,266,stat_alignment,5,Impish,4.4%,Defense,Sp. Atk,,,,,,
+Dedenne,266,stat_alignment,6,Calm,1.5%,Sp. Def,Attack,,,,,,
+Dedenne,266,stat_alignment,7,Mild,1.3%,Sp. Atk,Defense,,,,,,
+Dedenne,266,stat_alignment,8,Hasty,1.0%,Speed,Defense,,,,,,
+Dedenne,266,stat_alignment,9,Naive,1.0%,Speed,Sp. Def,,,,,,
+Dedenne,266,stat_points,1,,31.4%,,,1,0,1,32,0,32
+Dedenne,266,stat_points,2,,23.1%,,,32,0,32,0,2,0
+Dedenne,266,stat_points,3,,10.3%,,,2,0,0,32,0,32
+Dedenne,266,stat_points,4,,6.9%,,,0,0,0,32,2,32
+Dedenne,266,stat_points,5,,4.4%,,,0,2,0,32,0,32
+Dedenne,266,stat_points,6,,4.4%,,,32,0,15,0,0,19
+Dedenne,266,stat_points,7,,3.9%,,,20,0,32,0,13,1
+Dedenne,266,stat_points,8,,3.3%,,,32,0,32,0,0,2
+Dedenne,266,stat_points,9,,2.8%,,,31,0,32,0,0,3
+Dedenne,266,stat_points,10,,1.8%,,,30,0,32,0,0,4
+Dedenne,266,ability,1,Cheek Pouch,55.3%,,,,,,,,
+Dedenne,266,ability,2,Pickup,43.4%,,,,,,,,
+Dedenne,266,ability,3,Plus,1.3%,,,,,,,,

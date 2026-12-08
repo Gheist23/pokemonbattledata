@@ -1,44 +1,45 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Samurott,284,move,1,Vacuum Wave,64.8%,,,,,,,,
-Samurott,284,move,2,Grass Knot,64.8%,,,,,,,,
-Samurott,284,move,3,Ice Beam,64.8%,,,,,,,,
-Samurott,284,move,4,Hydro Pump,61.1%,,,,,,,,
-Samurott,284,move,5,Night Slash,22.2%,,,,,,,,
-Samurott,284,move,6,Focus Energy,14.8%,,,,,,,,
-Samurott,284,move,7,Aqua Jet,14.8%,,,,,,,,
-Samurott,284,move,8,Sacred Sword,14.8%,,,,,,,,
-Samurott,284,move,9,Drill Run,13.0%,,,,,,,,
-Samurott,284,move,10,Aqua Cutter,13.0%,,,,,,,,
-Samurott,284,held_item,1,Expert Belt,61.1%,,,,,,,,
-Samurott,284,held_item,2,Scope Lens,13.0%,,,,,,,,
-Samurott,284,held_item,3,Focus Sash,9.3%,,,,,,,,
-Samurott,284,held_item,4,Leek,7.4%,,,,,,,,
-Samurott,284,held_item,5,Sitrus Berry,3.7%,,,,,,,,
-Samurott,284,held_item,6,Grassy Seed,3.7%,,,,,,,,
-Samurott,284,held_item,7,Assault Vest,1.9%,,,,,,,,
-Samurott,284,teammate,1,Froslass,,,,,,,,,
-Samurott,284,teammate,2,Rillaboom,,,,,,,,,
-Samurott,284,teammate,3,Sneasler,,,,,,,,,
-Samurott,284,teammate,4,Incineroar,,,,,,,,,
-Samurott,284,teammate,5,Delphox,,,,,,,,,
-Samurott,284,teammate,6,Pelipper,,,,,,,,,
-Samurott,284,teammate,7,Indeedee-F,,,,,,,,,
-Samurott,284,teammate,8,Heatran,,,,,,,,,
-Samurott,284,teammate,9,Raichu,,,,,,,,,
-Samurott,284,teammate,10,Ditto,,,,,,,,,
-Samurott,284,stat_alignment,1,Calm,61.1%,Sp. Def,Attack,,,,,,
-Samurott,284,stat_alignment,2,Brave,13.0%,Attack,Speed,,,,,,
-Samurott,284,stat_alignment,3,Careful,9.3%,Sp. Def,Sp. Atk,,,,,,
-Samurott,284,stat_alignment,4,Serious,7.4%,,,,,,,,
-Samurott,284,stat_alignment,5,Adamant,5.6%,Attack,Sp. Atk,,,,,,
-Samurott,284,stat_alignment,6,Modest,3.7%,Sp. Atk,Attack,,,,,,
-Samurott,284,stat_points,1,,61.1%,,,19,0,0,32,15,0
-Samurott,284,stat_points,2,,9.3%,,,0,32,32,0,2,0
-Samurott,284,stat_points,3,,9.3%,,,24,30,2,0,10,0
-Samurott,284,stat_points,4,,7.4%,,,4,1,3,4,1,3
-Samurott,284,stat_points,5,,3.7%,,,24,20,2,0,20,0
-Samurott,284,stat_points,6,,3.7%,,,32,0,2,32,0,0
-Samurott,284,stat_points,7,,3.7%,,,32,32,0,0,0,2
-Samurott,284,stat_points,8,,1.9%,,,32,20,0,0,10,4
-Samurott,284,ability,1,Shell Armor,85.2%,,,,,,,,
-Samurott,284,ability,2,Torrent,14.8%,,,,,,,,
+Samurott,283,move,1,Vacuum Wave,74.7%,,,,,,,,
+Samurott,283,move,2,Grass Knot,74.7%,,,,,,,,
+Samurott,283,move,3,Ice Beam,74.7%,,,,,,,,
+Samurott,283,move,4,Hydro Pump,72.0%,,,,,,,,
+Samurott,283,move,5,Night Slash,16.0%,,,,,,,,
+Samurott,283,move,6,Focus Energy,10.7%,,,,,,,,
+Samurott,283,move,7,Aqua Jet,10.7%,,,,,,,,
+Samurott,283,move,8,Sacred Sword,10.7%,,,,,,,,
+Samurott,283,move,9,Drill Run,9.3%,,,,,,,,
+Samurott,283,move,10,Aqua Cutter,9.3%,,,,,,,,
+Samurott,283,held_item,1,Expert Belt,72.0%,,,,,,,,
+Samurott,283,held_item,2,Scope Lens,9.3%,,,,,,,,
+Samurott,283,held_item,3,Focus Sash,6.7%,,,,,,,,
+Samurott,283,held_item,4,Leek,5.3%,,,,,,,,
+Samurott,283,held_item,5,Sitrus Berry,2.7%,,,,,,,,
+Samurott,283,held_item,6,Grassy Seed,2.7%,,,,,,,,
+Samurott,283,held_item,7,Assault Vest,1.3%,,,,,,,,
+Samurott,283,teammate,1,Froslass,,,,,,,,,
+Samurott,283,teammate,2,Rillaboom,,,,,,,,,
+Samurott,283,teammate,3,Sneasler,,,,,,,,,
+Samurott,283,teammate,4,Incineroar,,,,,,,,,
+Samurott,283,teammate,5,Delphox,,,,,,,,,
+Samurott,283,teammate,6,Pelipper,,,,,,,,,
+Samurott,283,teammate,7,Indeedee-F,,,,,,,,,
+Samurott,283,teammate,8,Heatran,,,,,,,,,
+Samurott,283,teammate,9,Raichu,,,,,,,,,
+Samurott,283,teammate,10,Ditto,,,,,,,,,
+Samurott,283,stat_alignment,1,Calm,44.0%,Sp. Def,Attack,,,,,,
+Samurott,283,stat_alignment,2,Modest,30.7%,Sp. Atk,Attack,,,,,,
+Samurott,283,stat_alignment,3,Brave,9.3%,Attack,Speed,,,,,,
+Samurott,283,stat_alignment,4,Careful,6.7%,Sp. Def,Sp. Atk,,,,,,
+Samurott,283,stat_alignment,5,Serious,5.3%,,,,,,,,
+Samurott,283,stat_alignment,6,Adamant,4.0%,Attack,Sp. Atk,,,,,,
+Samurott,283,stat_points,1,,44.0%,,,19,0,0,32,15,0
+Samurott,283,stat_points,2,,28.0%,,,19,0,0,22,25,0
+Samurott,283,stat_points,3,,6.7%,,,0,32,32,0,2,0
+Samurott,283,stat_points,4,,6.7%,,,24,30,2,0,10,0
+Samurott,283,stat_points,5,,5.3%,,,4,1,3,4,1,3
+Samurott,283,stat_points,6,,2.7%,,,24,20,2,0,20,0
+Samurott,283,stat_points,7,,2.7%,,,32,0,2,32,0,0
+Samurott,283,stat_points,8,,2.7%,,,32,32,0,0,0,2
+Samurott,283,stat_points,9,,1.3%,,,32,20,0,0,10,4
+Samurott,283,ability,1,Shell Armor,89.3%,,,,,,,,
+Samurott,283,ability,2,Torrent,10.7%,,,,,,,,

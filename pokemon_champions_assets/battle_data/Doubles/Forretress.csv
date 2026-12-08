@@ -1,40 +1,42 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Forretress,288,move,1,Toxic Spikes,68.4%,,,,,,,,
-Forretress,288,move,2,Gyro Ball,57.9%,,,,,,,,
-Forretress,288,move,3,Stealth Rock,47.4%,,,,,,,,
-Forretress,288,move,4,Explosion,36.8%,,,,,,,,
-Forretress,288,move,5,Body Press,36.8%,,,,,,,,
-Forretress,288,move,6,Volt Switch,26.3%,,,,,,,,
-Forretress,288,move,7,Rock Slide,21.1%,,,,,,,,
-Forretress,288,move,8,Bug Bite,21.1%,,,,,,,,
-Forretress,288,move,9,Struggle Bug,21.1%,,,,,,,,
-Forretress,288,move,10,Light Screen,10.5%,,,,,,,,
-Forretress,288,held_item,1,Choice Band,36.8%,,,,,,,,
-Forretress,288,held_item,2,Leftovers,26.3%,,,,,,,,
-Forretress,288,held_item,3,Bright Powder,10.5%,,,,,,,,
-Forretress,288,held_item,4,White Herb,10.5%,,,,,,,,
-Forretress,288,held_item,5,Light Clay,10.5%,,,,,,,,
-Forretress,288,held_item,6,Grassy Seed,5.3%,,,,,,,,
+Forretress,288,move,1,Gyro Ball,60.0%,,,,,,,,
+Forretress,288,move,2,Toxic Spikes,46.7%,,,,,,,,
+Forretress,288,move,3,Rock Slide,36.7%,,,,,,,,
+Forretress,288,move,4,Body Press,36.7%,,,,,,,,
+Forretress,288,move,5,Stealth Rock,33.3%,,,,,,,,
+Forretress,288,move,6,Struggle Bug,26.7%,,,,,,,,
+Forretress,288,move,7,Ice Spinner,26.7%,,,,,,,,
+Forretress,288,move,8,Explosion,23.3%,,,,,,,,
+Forretress,288,move,9,Lunge,20.0%,,,,,,,,
+Forretress,288,move,10,Protect,16.7%,,,,,,,,
+Forretress,288,held_item,1,Leftovers,26.7%,,,,,,,,
+Forretress,288,held_item,2,Choice Band,23.3%,,,,,,,,
+Forretress,288,held_item,3,Grassy Seed,16.7%,,,,,,,,
+Forretress,288,held_item,4,Life Orb,13.3%,,,,,,,,
+Forretress,288,held_item,5,Bright Powder,6.7%,,,,,,,,
+Forretress,288,held_item,6,White Herb,6.7%,,,,,,,,
+Forretress,288,held_item,7,Light Clay,6.7%,,,,,,,,
 Forretress,288,teammate,1,Regidrago,,,,,,,,,
-Forretress,288,teammate,2,Dondozo,,,,,,,,,
+Forretress,288,teammate,2,Farigiraf,,,,,,,,,
 Forretress,288,teammate,3,Heatran,,,,,,,,,
-Forretress,288,teammate,4,Tatsugiri-Droopy,,,,,,,,,
-Forretress,288,teammate,5,Farigiraf,,,,,,,,,
-Forretress,288,teammate,6,Flareon,,,,,,,,,
-Forretress,288,teammate,7,Pelipper,,,,,,,,,
-Forretress,288,teammate,8,Whimsicott,,,,,,,,,
-Forretress,288,teammate,9,Indeedee-F,,,,,,,,,
-Forretress,288,teammate,10,Staraptor,,,,,,,,,
-Forretress,288,stat_alignment,1,Relaxed,47.4%,Defense,Speed,,,,,,
-Forretress,288,stat_alignment,2,Brave,31.6%,Attack,Speed,,,,,,
-Forretress,288,stat_alignment,3,Adamant,15.8%,Attack,Sp. Atk,,,,,,
-Forretress,288,stat_alignment,4,Sassy,5.3%,Sp. Def,Speed,,,,,,
-Forretress,288,stat_points,1,,36.8%,,,32,0,32,0,2,0
-Forretress,288,stat_points,2,,15.8%,,,32,32,2,0,0,0
-Forretress,288,stat_points,3,,10.5%,,,2,32,32,0,0,0
-Forretress,288,stat_points,4,,10.5%,,,7,32,27,0,0,0
-Forretress,288,stat_points,5,,10.5%,,,31,19,0,0,16,0
-Forretress,288,stat_points,6,,10.5%,,,32,2,32,0,0,0
-Forretress,288,stat_points,7,,5.3%,,,32,0,2,0,32,0
-Forretress,288,ability,1,Sturdy,89.5%,,,,,,,,
-Forretress,288,ability,2,Overcoat,10.5%,,,,,,,,
+Forretress,288,teammate,4,Dondozo,,,,,,,,,
+Forretress,288,teammate,5,Whimsicott,,,,,,,,,
+Forretress,288,teammate,6,Primarina,,,,,,,,,
+Forretress,288,teammate,7,Rillaboom,,,,,,,,,
+Forretress,288,teammate,8,Regieleki,,,,,,,,,
+Forretress,288,teammate,9,Pelipper,,,,,,,,,
+Forretress,288,teammate,10,Camerupt,,,,,,,,,
+Forretress,288,stat_alignment,1,Brave,43.3%,Attack,Speed,,,,,,
+Forretress,288,stat_alignment,2,Relaxed,43.3%,Defense,Speed,,,,,,
+Forretress,288,stat_alignment,3,Adamant,10.0%,Attack,Sp. Atk,,,,,,
+Forretress,288,stat_alignment,4,Sassy,3.3%,Sp. Def,Speed,,,,,,
+Forretress,288,stat_points,1,,40.0%,,,32,0,32,0,2,0
+Forretress,288,stat_points,2,,20.0%,,,32,32,0,0,2,0
+Forretress,288,stat_points,3,,10.0%,,,32,32,2,0,0,0
+Forretress,288,stat_points,4,,6.7%,,,2,32,32,0,0,0
+Forretress,288,stat_points,5,,6.7%,,,7,32,27,0,0,0
+Forretress,288,stat_points,6,,6.7%,,,31,19,0,0,16,0
+Forretress,288,stat_points,7,,6.7%,,,32,2,32,0,0,0
+Forretress,288,stat_points,8,,3.3%,,,32,0,2,0,32,0
+Forretress,288,ability,1,Sturdy,93.3%,,,,,,,,
+Forretress,288,ability,2,Overcoat,6.7%,,,,,,,,

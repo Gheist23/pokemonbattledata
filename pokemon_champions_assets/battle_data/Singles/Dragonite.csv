@@ -1,18 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragonite,10,move,1,Extreme Speed,70.6%,,,,,,,,
-Dragonite,10,move,2,Earthquake,65.8%,,,,,,,,
-Dragonite,10,move,3,Fire Punch,34.6%,,,,,,,,
-Dragonite,10,move,4,Flamethrower,29.7%,,,,,,,,
-Dragonite,10,move,5,Roost,24.2%,,,,,,,,
-Dragonite,10,move,6,Thunderbolt,21.7%,,,,,,,,
-Dragonite,10,move,7,Outrage,21.5%,,,,,,,,
-Dragonite,10,move,8,Thunder Punch,20.0%,,,,,,,,
-Dragonite,10,move,9,Dragon Dance,18.0%,,,,,,,,
-Dragonite,10,move,10,Ice Spinner,17.9%,,,,,,,,
-Dragonite,10,held_item,1,Weakness Policy,41.0%,,,,,,,,
-Dragonite,10,held_item,2,Dragoninite,28.9%,,,,,,,,
+Dragonite,10,move,1,Extreme Speed,70.7%,,,,,,,,
+Dragonite,10,move,2,Earthquake,65.9%,,,,,,,,
+Dragonite,10,move,3,Fire Punch,34.8%,,,,,,,,
+Dragonite,10,move,4,Flamethrower,29.5%,,,,,,,,
+Dragonite,10,move,5,Roost,24.1%,,,,,,,,
+Dragonite,10,move,6,Thunderbolt,21.6%,,,,,,,,
+Dragonite,10,move,7,Outrage,21.4%,,,,,,,,
+Dragonite,10,move,8,Thunder Punch,20.1%,,,,,,,,
+Dragonite,10,move,9,Ice Spinner,18.3%,,,,,,,,
+Dragonite,10,move,10,Dragon Dance,18.0%,,,,,,,,
+Dragonite,10,held_item,1,Weakness Policy,41.2%,,,,,,,,
+Dragonite,10,held_item,2,Dragoninite,28.7%,,,,,,,,
 Dragonite,10,held_item,3,Choice Band,15.8%,,,,,,,,
-Dragonite,10,held_item,4,Rocky Helmet,7.7%,,,,,,,,
+Dragonite,10,held_item,4,Rocky Helmet,7.8%,,,,,,,,
 Dragonite,10,held_item,5,Expert Belt,1.4%,,,,,,,,
 Dragonite,10,held_item,6,Lum Berry,1.1%,,,,,,,,
 Dragonite,10,held_item,7,Assault Vest,1.1%,,,,,,,,
@@ -25,12 +25,12 @@ Dragonite,10,teammate,3,Heatran,,,,,,,,,
 Dragonite,10,teammate,4,Garchomp,,,,,,,,,
 Dragonite,10,teammate,5,Lucario,,,,,,,,,
 Dragonite,10,teammate,6,Mimikyu,,,,,,,,,
-Dragonite,10,teammate,7,Hippowdon,,,,,,,,,
-Dragonite,10,teammate,8,Archaludon,,,,,,,,,
-Dragonite,10,teammate,9,Meowscarada,,,,,,,,,
-Dragonite,10,teammate,10,Latios,,,,,,,,,
-Dragonite,10,stat_alignment,1,Adamant,56.0%,Attack,Sp. Atk,,,,,,
-Dragonite,10,stat_alignment,2,Modest,22.2%,Sp. Atk,Attack,,,,,,
+Dragonite,10,teammate,7,Meowscarada,,,,,,,,,
+Dragonite,10,teammate,8,Hippowdon,,,,,,,,,
+Dragonite,10,teammate,9,Archaludon,,,,,,,,,
+Dragonite,10,teammate,10,Rillaboom,,,,,,,,,
+Dragonite,10,stat_alignment,1,Adamant,56.2%,Attack,Sp. Atk,,,,,,
+Dragonite,10,stat_alignment,2,Modest,22.1%,Sp. Atk,Attack,,,,,,
 Dragonite,10,stat_alignment,3,Jolly,8.2%,Speed,Sp. Atk,,,,,,
 Dragonite,10,stat_alignment,4,Timid,6.2%,Speed,Attack,,,,,,
 Dragonite,10,stat_alignment,5,Impish,1.5%,Defense,Sp. Atk,,,,,,
@@ -41,11 +41,11 @@ Dragonite,10,stat_alignment,9,Bold,0.5%,Defense,Attack,,,,,,
 Dragonite,10,stat_alignment,10,Naughty,0.5%,Attack,Sp. Def,,,,,,
 Dragonite,10,stat_points,1,,12.6%,,,2,32,0,0,0,32
 Dragonite,10,stat_points,2,,8.1%,,,1,32,1,0,0,32
-Dragonite,10,stat_points,3,,6.6%,,,1,0,1,32,0,32
-Dragonite,10,stat_points,4,,5.8%,,,2,0,0,32,0,32
+Dragonite,10,stat_points,3,,6.5%,,,1,0,1,32,0,32
+Dragonite,10,stat_points,4,,5.7%,,,2,0,0,32,0,32
 Dragonite,10,stat_points,5,,5.0%,,,31,32,0,0,0,3
 Dragonite,10,stat_points,6,,2.9%,,,32,32,0,0,0,2
-Dragonite,10,stat_points,7,,2.1%,,,32,32,0,0,2,0
+Dragonite,10,stat_points,7,,2.2%,,,32,32,0,0,2,0
 Dragonite,10,stat_points,8,,2.0%,,,31,32,1,0,1,1
 Dragonite,10,stat_points,9,,1.6%,,,25,26,0,0,0,15
 Dragonite,10,stat_points,10,,1.5%,,,32,32,2,0,0,0

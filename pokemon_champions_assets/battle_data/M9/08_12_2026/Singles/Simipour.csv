@@ -1,49 +1,50 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simipour,271,move,1,Surf,82.8%,,,,,,,,
-Simipour,271,move,2,Ice Beam,66.6%,,,,,,,,
-Simipour,271,move,3,Focus Blast,59.6%,,,,,,,,
-Simipour,271,move,4,Fake Out,53.3%,,,,,,,,
-Simipour,271,move,5,Gunk Shot,22.9%,,,,,,,,
-Simipour,271,move,6,Flip Turn,20.2%,,,,,,,,
-Simipour,271,move,7,Iron Tail,19.6%,,,,,,,,
-Simipour,271,move,8,Taunt,19.6%,,,,,,,,
-Simipour,271,move,9,Hydro Pump,8.1%,,,,,,,,
-Simipour,271,move,10,Scald,6.0%,,,,,,,,
-Simipour,271,held_item,1,Focus Sash,52.7%,,,,,,,,
-Simipour,271,held_item,2,Choice Specs,9.0%,,,,,,,,
-Simipour,271,held_item,3,Choice Band,4.8%,,,,,,,,
-Simipour,271,held_item,4,Choice Scarf,3.6%,,,,,,,,
-Simipour,271,held_item,5,Flame Orb,3.0%,,,,,,,,
-Simipour,271,held_item,6,Sitrus Berry,2.1%,,,,,,,,
-Simipour,271,held_item,7,Mystic Water,2.1%,,,,,,,,
-Simipour,271,held_item,8,Light Ball,1.2%,,,,,,,,
-Simipour,271,held_item,9,Wide Lens,1.2%,,,,,,,,
-Simipour,271,teammate,1,Tauros-Paldea-Aqua,,,,,,,,,
-Simipour,271,teammate,2,Rotom-Fan,,,,,,,,,
-Simipour,271,teammate,3,Stunfisk-Galar,,,,,,,,,
-Simipour,271,teammate,4,Decidueye,,,,,,,,,
-Simipour,271,teammate,5,Bastiodon,,,,,,,,,
-Simipour,271,teammate,6,Simisage,,,,,,,,,
-Simipour,271,teammate,7,Simisear,,,,,,,,,
-Simipour,271,teammate,8,Heracross,,,,,,,,,
-Simipour,271,teammate,9,Ariados,,,,,,,,,
-Simipour,271,teammate,10,Espeon,,,,,,,,,
-Simipour,271,stat_alignment,1,Mild,66.9%,Sp. Atk,Defense,,,,,,
-Simipour,271,stat_alignment,2,Timid,16.6%,Speed,Attack,,,,,,
-Simipour,271,stat_alignment,3,Modest,10.2%,Sp. Atk,Attack,,,,,,
-Simipour,271,stat_alignment,4,Jolly,4.5%,Speed,Sp. Atk,,,,,,
-Simipour,271,stat_alignment,5,Adamant,0.9%,Attack,Sp. Atk,,,,,,
-Simipour,271,stat_alignment,6,Gentle,0.6%,Sp. Def,Defense,,,,,,
-Simipour,271,stat_alignment,7,Naive,0.3%,Speed,Sp. Def,,,,,,
-Simipour,271,stat_points,1,,67.8%,,,2,0,0,32,0,32
-Simipour,271,stat_points,2,,19.6%,,,32,0,0,32,0,2
-Simipour,271,stat_points,3,,4.5%,,,2,32,0,0,0,32
-Simipour,271,stat_points,4,,3.0%,,,0,0,23,12,0,31
-Simipour,271,stat_points,5,,2.1%,,,31,0,3,32,0,0
-Simipour,271,stat_points,6,,0.9%,,,0,0,0,32,2,32
-Simipour,271,stat_points,7,,0.6%,,,0,0,0,32,32,2
-Simipour,271,stat_points,8,,0.6%,,,0,32,0,0,0,32
-Simipour,271,stat_points,9,,0.3%,,,0,0,2,32,0,32
-Simipour,271,stat_points,10,,0.3%,,,0,2,0,32,0,32
-Simipour,271,ability,1,Torrent,75.9%,,,,,,,,
-Simipour,271,ability,2,Gluttony,24.1%,,,,,,,,
+Simipour,268,move,1,Surf,82.1%,,,,,,,,
+Simipour,268,move,2,Ice Beam,66.7%,,,,,,,,
+Simipour,268,move,3,Focus Blast,58.7%,,,,,,,,
+Simipour,268,move,4,Fake Out,52.3%,,,,,,,,
+Simipour,268,move,5,Gunk Shot,23.7%,,,,,,,,
+Simipour,268,move,6,Iron Tail,20.8%,,,,,,,,
+Simipour,268,move,7,Taunt,20.8%,,,,,,,,
+Simipour,268,move,8,Flip Turn,19.7%,,,,,,,,
+Simipour,268,move,9,Hydro Pump,9.9%,,,,,,,,
+Simipour,268,move,10,Scald,7.2%,,,,,,,,
+Simipour,268,held_item,1,Focus Sash,52.5%,,,,,,,,
+Simipour,268,held_item,2,Choice Specs,8.0%,,,,,,,,
+Simipour,268,held_item,3,Choice Band,4.3%,,,,,,,,
+Simipour,268,held_item,4,Mystic Water,3.7%,,,,,,,,
+Simipour,268,held_item,5,Choice Scarf,3.2%,,,,,,,,
+Simipour,268,held_item,6,Flame Orb,2.7%,,,,,,,,
+Simipour,268,held_item,7,Sitrus Berry,1.9%,,,,,,,,
+Simipour,268,held_item,8,Light Ball,1.1%,,,,,,,,
+Simipour,268,held_item,9,Wide Lens,1.1%,,,,,,,,
+Simipour,268,teammate,1,Tauros-Paldea-Aqua,,,,,,,,,
+Simipour,268,teammate,2,Rotom-Fan,,,,,,,,,
+Simipour,268,teammate,3,Stunfisk-Galar,,,,,,,,,
+Simipour,268,teammate,4,Decidueye,,,,,,,,,
+Simipour,268,teammate,5,Bastiodon,,,,,,,,,
+Simipour,268,teammate,6,Simisage,,,,,,,,,
+Simipour,268,teammate,7,Simisear,,,,,,,,,
+Simipour,268,teammate,8,Heracross,,,,,,,,,
+Simipour,268,teammate,9,Ariados,,,,,,,,,
+Simipour,268,teammate,10,Espeon,,,,,,,,,
+Simipour,268,stat_alignment,1,Mild,67.7%,Sp. Atk,Defense,,,,,,
+Simipour,268,stat_alignment,2,Timid,16.5%,Speed,Attack,,,,,,
+Simipour,268,stat_alignment,3,Modest,9.1%,Sp. Atk,Attack,,,,,,
+Simipour,268,stat_alignment,4,Jolly,4.0%,Speed,Sp. Atk,,,,,,
+Simipour,268,stat_alignment,5,Naive,1.1%,Speed,Sp. Def,,,,,,
+Simipour,268,stat_alignment,6,Adamant,0.8%,Attack,Sp. Atk,,,,,,
+Simipour,268,stat_alignment,7,Gentle,0.5%,Sp. Def,Defense,,,,,,
+Simipour,268,stat_alignment,8,Quiet,0.3%,Sp. Atk,Speed,,,,,,
+Simipour,268,stat_points,1,,66.9%,,,2,0,0,32,0,32
+Simipour,268,stat_points,2,,20.8%,,,32,0,0,32,0,2
+Simipour,268,stat_points,3,,4.0%,,,2,32,0,0,0,32
+Simipour,268,stat_points,4,,2.7%,,,0,0,23,12,0,31
+Simipour,268,stat_points,5,,1.9%,,,31,0,3,32,0,0
+Simipour,268,stat_points,6,,1.1%,,,0,2,0,32,0,32
+Simipour,268,stat_points,7,,0.8%,,,0,0,0,32,2,32
+Simipour,268,stat_points,8,,0.5%,,,0,0,0,32,32,2
+Simipour,268,stat_points,9,,0.5%,,,0,32,0,0,0,32
+Simipour,268,stat_points,10,,0.3%,,,0,0,2,32,0,32
+Simipour,268,ability,1,Torrent,74.9%,,,,,,,,
+Simipour,268,ability,2,Gluttony,25.1%,,,,,,,,

@@ -1,46 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rotom,279,move,1,Will-O-Wisp,64.4%,,,,,,,,
-Rotom,279,move,2,Volt Switch,58.0%,,,,,,,,
-Rotom,279,move,3,Shadow Ball,47.6%,,,,,,,,
-Rotom,279,move,4,Hex,44.0%,,,,,,,,
-Rotom,279,move,5,Pain Split,41.2%,,,,,,,,
-Rotom,279,move,6,Thunderbolt,41.2%,,,,,,,,
-Rotom,279,move,7,Trick,31.2%,,,,,,,,
-Rotom,279,move,8,Discharge,23.2%,,,,,,,,
-Rotom,279,move,9,Thunder Wave,16.8%,,,,,,,,
-Rotom,279,move,10,Foul Play,10.4%,,,,,,,,
-Rotom,279,held_item,1,Rocky Helmet,28.8%,,,,,,,,
-Rotom,279,held_item,2,Choice Scarf,20.8%,,,,,,,,
-Rotom,279,held_item,3,Focus Sash,12.0%,,,,,,,,
-Rotom,279,held_item,4,Choice Specs,10.8%,,,,,,,,
-Rotom,279,held_item,5,Leftovers,4.4%,,,,,,,,
-Rotom,279,held_item,6,Wide Lens,4.4%,,,,,,,,
-Rotom,279,held_item,7,Bright Powder,4.0%,,,,,,,,
-Rotom,279,held_item,8,Toxic Orb,2.8%,,,,,,,,
-Rotom,279,held_item,9,Flame Orb,2.8%,,,,,,,,
-Rotom,279,held_item,10,Sitrus Berry,2.0%,,,,,,,,
+Rotom,279,move,1,Will-O-Wisp,64.2%,,,,,,,,
+Rotom,279,move,2,Volt Switch,57.9%,,,,,,,,
+Rotom,279,move,3,Shadow Ball,46.9%,,,,,,,,
+Rotom,279,move,4,Thunderbolt,45.8%,,,,,,,,
+Rotom,279,move,5,Hex,45.4%,,,,,,,,
+Rotom,279,move,6,Pain Split,38.0%,,,,,,,,
+Rotom,279,move,7,Trick,28.8%,,,,,,,,
+Rotom,279,move,8,Discharge,21.4%,,,,,,,,
+Rotom,279,move,9,Thunder Wave,18.1%,,,,,,,,
+Rotom,279,move,10,Foul Play,12.5%,,,,,,,,
+Rotom,279,held_item,1,Rocky Helmet,26.6%,,,,,,,,
+Rotom,279,held_item,2,Choice Scarf,22.1%,,,,,,,,
+Rotom,279,held_item,3,Focus Sash,13.7%,,,,,,,,
+Rotom,279,held_item,4,Choice Specs,10.0%,,,,,,,,
+Rotom,279,held_item,5,Leftovers,4.1%,,,,,,,,
+Rotom,279,held_item,6,Wide Lens,4.1%,,,,,,,,
+Rotom,279,held_item,7,Bright Powder,3.7%,,,,,,,,
+Rotom,279,held_item,8,Sitrus Berry,3.3%,,,,,,,,
+Rotom,279,held_item,9,Toxic Orb,2.6%,,,,,,,,
+Rotom,279,held_item,10,Flame Orb,2.6%,,,,,,,,
 Rotom,279,teammate,1,Primarina,,,,,,,,,
 Rotom,279,teammate,2,Golisopod,,,,,,,,,
 Rotom,279,teammate,3,Latias,,,,,,,,,
 Rotom,279,teammate,4,Tyranitar,,,,,,,,,
-Rotom,279,teammate,5,Registeel,,,,,,,,,
-Rotom,279,teammate,6,Regieleki,,,,,,,,,
-Rotom,279,teammate,7,Latios,,,,,,,,,
-Rotom,279,teammate,8,Mawile,,,,,,,,,
-Rotom,279,teammate,9,Kecleon,,,,,,,,,
-Rotom,279,teammate,10,Heatran,,,,,,,,,
-Rotom,279,stat_alignment,1,Timid,39.2%,Speed,Attack,,,,,,
-Rotom,279,stat_alignment,2,Bold,32.4%,Defense,Attack,,,,,,
-Rotom,279,stat_alignment,3,Modest,22.4%,Sp. Atk,Attack,,,,,,
-Rotom,279,stat_alignment,4,Calm,6.0%,Sp. Def,Attack,,,,,,
-Rotom,279,stat_points,1,,20.4%,,,2,0,0,32,0,32
-Rotom,279,stat_points,2,,14.8%,,,32,0,32,0,0,2
-Rotom,279,stat_points,3,,14.8%,,,32,0,32,0,2,0
-Rotom,279,stat_points,4,,12.4%,,,0,0,0,32,2,32
-Rotom,279,stat_points,5,,10.0%,,,0,0,2,32,0,32
-Rotom,279,stat_points,6,,8.0%,,,32,0,0,32,0,2
-Rotom,279,stat_points,7,,4.0%,,,30,0,0,0,13,23
-Rotom,279,stat_points,8,,3.6%,,,0,0,32,32,0,2
-Rotom,279,stat_points,9,,3.6%,,,32,0,0,2,0,32
-Rotom,279,stat_points,10,,1.6%,,,0,0,0,32,0,32
+Rotom,279,teammate,5,Mawile,,,,,,,,,
+Rotom,279,teammate,6,Registeel,,,,,,,,,
+Rotom,279,teammate,7,Gyarados,,,,,,,,,
+Rotom,279,teammate,8,Regieleki,,,,,,,,,
+Rotom,279,teammate,9,Latios,,,,,,,,,
+Rotom,279,teammate,10,Kecleon,,,,,,,,,
+Rotom,279,stat_alignment,1,Timid,38.7%,Speed,Attack,,,,,,
+Rotom,279,stat_alignment,2,Bold,31.4%,Defense,Attack,,,,,,
+Rotom,279,stat_alignment,3,Modest,23.6%,Sp. Atk,Attack,,,,,,
+Rotom,279,stat_alignment,4,Calm,5.5%,Sp. Def,Attack,,,,,,
+Rotom,279,stat_alignment,5,Jolly,0.7%,Speed,Sp. Atk,,,,,,
+Rotom,279,stat_points,1,,21.4%,,,2,0,0,32,0,32
+Rotom,279,stat_points,2,,14.4%,,,0,0,0,32,2,32
+Rotom,279,stat_points,3,,13.7%,,,32,0,32,0,0,2
+Rotom,279,stat_points,4,,13.7%,,,32,0,32,0,2,0
+Rotom,279,stat_points,5,,9.2%,,,0,0,2,32,0,32
+Rotom,279,stat_points,6,,7.4%,,,32,0,0,32,0,2
+Rotom,279,stat_points,7,,3.7%,,,30,0,0,0,13,23
+Rotom,279,stat_points,8,,3.3%,,,0,0,32,32,0,2
+Rotom,279,stat_points,9,,3.3%,,,32,0,0,2,0,32
+Rotom,279,stat_points,10,,3.0%,,,32,0,32,2,0,0
 Rotom,279,ability,1,Levitate,100.0%,,,,,,,,

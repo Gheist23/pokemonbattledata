@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Venusaur,45,move,1,Sludge Bomb,90.9%,,,,,,,,
-Venusaur,45,move,2,Protect,82.6%,,,,,,,,
+Venusaur,45,move,2,Protect,82.3%,,,,,,,,
 Venusaur,45,move,3,Earth Power,75.6%,,,,,,,,
-Venusaur,45,move,4,Giga Drain,51.2%,,,,,,,,
-Venusaur,45,move,5,Sleep Powder,39.5%,,,,,,,,
-Venusaur,45,move,6,Leaf Storm,26.4%,,,,,,,,
+Venusaur,45,move,4,Giga Drain,51.7%,,,,,,,,
+Venusaur,45,move,5,Sleep Powder,39.7%,,,,,,,,
+Venusaur,45,move,6,Leaf Storm,26.0%,,,,,,,,
 Venusaur,45,move,7,Energy Ball,7.6%,,,,,,,,
 Venusaur,45,move,8,Leech Seed,6.3%,,,,,,,,
-Venusaur,45,move,9,Solar Beam,6.2%,,,,,,,,
+Venusaur,45,move,9,Solar Beam,6.0%,,,,,,,,
 Venusaur,45,move,10,Sludge Wave,3.6%,,,,,,,,
-Venusaur,45,held_item,1,Venusaurite,46.2%,,,,,,,,
-Venusaur,45,held_item,2,Focus Sash,20.1%,,,,,,,,
-Venusaur,45,held_item,3,Life Orb,14.7%,,,,,,,,
+Venusaur,45,held_item,1,Venusaurite,46.6%,,,,,,,,
+Venusaur,45,held_item,2,Focus Sash,19.9%,,,,,,,,
+Venusaur,45,held_item,3,Life Orb,14.3%,,,,,,,,
 Venusaur,45,held_item,4,Wide Lens,8.1%,,,,,,,,
 Venusaur,45,held_item,5,Assault Vest,2.0%,,,,,,,,
 Venusaur,45,held_item,6,Sitrus Berry,1.7%,,,,,,,,
-Venusaur,45,held_item,7,Leftovers,1.4%,,,,,,,,
+Venusaur,45,held_item,7,Leftovers,1.5%,,,,,,,,
 Venusaur,45,held_item,8,Choice Specs,1.0%,,,,,,,,
 Venusaur,45,held_item,9,Occa Berry,0.8%,,,,,,,,
-Venusaur,45,held_item,10,Miracle Seed,0.7%,,,,,,,,
+Venusaur,45,held_item,10,Miracle Seed,0.8%,,,,,,,,
 Venusaur,45,teammate,1,Charizard,,,,,,,,,
 Venusaur,45,teammate,2,Farigiraf,,,,,,,,,
 Venusaur,45,teammate,3,Garchomp,,,,,,,,,
@@ -29,25 +29,25 @@ Venusaur,45,teammate,7,Regidrago,,,,,,,,,
 Venusaur,45,teammate,8,Grimmsnarl,,,,,,,,,
 Venusaur,45,teammate,9,Archaludon,,,,,,,,,
 Venusaur,45,teammate,10,Pelipper,,,,,,,,,
-Venusaur,45,stat_alignment,1,Modest,71.1%,Sp. Atk,Attack,,,,,,
-Venusaur,45,stat_alignment,2,Timid,14.0%,Speed,Attack,,,,,,
-Venusaur,45,stat_alignment,3,Quiet,6.0%,Sp. Atk,Speed,,,,,,
+Venusaur,45,stat_alignment,1,Modest,70.8%,Sp. Atk,Attack,,,,,,
+Venusaur,45,stat_alignment,2,Timid,13.9%,Speed,Attack,,,,,,
+Venusaur,45,stat_alignment,3,Quiet,6.1%,Sp. Atk,Speed,,,,,,
 Venusaur,45,stat_alignment,4,Calm,4.7%,Sp. Def,Attack,,,,,,
-Venusaur,45,stat_alignment,5,Bold,3.2%,Defense,Attack,,,,,,
+Venusaur,45,stat_alignment,5,Bold,3.4%,Defense,Attack,,,,,,
 Venusaur,45,stat_alignment,6,Sassy,0.2%,Sp. Def,Speed,,,,,,
-Venusaur,45,stat_alignment,7,Adamant,0.2%,Attack,Sp. Atk,,,,,,
+Venusaur,45,stat_alignment,7,Adamant,0.1%,Attack,Sp. Atk,,,,,,
 Venusaur,45,stat_alignment,8,Hasty,0.1%,Speed,Defense,,,,,,
 Venusaur,45,stat_alignment,9,Serious,0.1%,,,,,,,,
 Venusaur,45,stat_alignment,10,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Venusaur,45,stat_points,1,,26.4%,,,2,0,0,32,0,32
-Venusaur,45,stat_points,2,,7.6%,,,32,0,0,32,2,0
+Venusaur,45,stat_points,1,,26.3%,,,2,0,0,32,0,32
+Venusaur,45,stat_points,2,,7.7%,,,32,0,0,32,2,0
 Venusaur,45,stat_points,3,,4.6%,,,32,0,2,32,0,0
 Venusaur,45,stat_points,4,,2.9%,,,0,0,2,32,0,32
 Venusaur,45,stat_points,5,,2.7%,,,1,0,0,32,1,32
-Venusaur,45,stat_points,6,,2.4%,,,0,0,0,32,2,32
+Venusaur,45,stat_points,6,,2.3%,,,0,0,0,32,2,32
 Venusaur,45,stat_points,7,,1.9%,,,32,0,0,32,0,2
-Venusaur,45,stat_points,8,,1.5%,,,32,0,8,18,0,8
-Venusaur,45,stat_points,9,,1.1%,,,4,0,0,30,0,32
-Venusaur,45,stat_points,10,,0.9%,,,0,0,1,32,1,32
-Venusaur,45,ability,1,Chlorophyll,95.3%,,,,,,,,
-Venusaur,45,ability,2,Overgrow,4.7%,,,,,,,,
+Venusaur,45,stat_points,8,,1.4%,,,32,0,8,18,0,8
+Venusaur,45,stat_points,9,,1.0%,,,4,0,0,30,0,32
+Venusaur,45,stat_points,10,,0.8%,,,0,0,1,32,1,32
+Venusaur,45,ability,1,Chlorophyll,95.2%,,,,,,,,
+Venusaur,45,ability,2,Overgrow,4.8%,,,,,,,,

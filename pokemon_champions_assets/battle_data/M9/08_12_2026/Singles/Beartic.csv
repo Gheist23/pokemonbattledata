@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beartic,251,move,1,Earthquake,67.8%,,,,,,,,
-Beartic,251,move,2,Close Combat,64.3%,,,,,,,,
-Beartic,251,move,3,Icicle Crash,44.1%,,,,,,,,
-Beartic,251,move,4,Aqua Jet,41.9%,,,,,,,,
-Beartic,251,move,5,Liquidation,31.3%,,,,,,,,
-Beartic,251,move,6,Icicle Spear,26.9%,,,,,,,,
-Beartic,251,move,7,Endeavor,21.1%,,,,,,,,
-Beartic,251,move,8,Yawn,20.1%,,,,,,,,
-Beartic,251,move,9,Protect,18.1%,,,,,,,,
-Beartic,251,move,10,Play Rough,9.9%,,,,,,,,
-Beartic,251,held_item,1,Life Orb,51.1%,,,,,,,,
-Beartic,251,held_item,2,Focus Sash,26.0%,,,,,,,,
-Beartic,251,held_item,3,Choice Band,12.9%,,,,,,,,
-Beartic,251,held_item,4,Bright Powder,3.3%,,,,,,,,
-Beartic,251,held_item,5,King's Rock,2.7%,,,,,,,,
-Beartic,251,held_item,6,Choice Scarf,1.2%,,,,,,,,
-Beartic,251,held_item,7,Leftovers,1.1%,,,,,,,,
-Beartic,251,held_item,8,Sitrus Berry,0.8%,,,,,,,,
-Beartic,251,held_item,9,Weakness Policy,0.5%,,,,,,,,
-Beartic,251,held_item,10,Lum Berry,0.2%,,,,,,,,
-Beartic,251,teammate,1,Regice,,,,,,,,,
-Beartic,251,teammate,2,Vanilluxe,,,,,,,,,
-Beartic,251,teammate,3,Avalugg,,,,,,,,,
-Beartic,251,teammate,4,Pelipper,,,,,,,,,
-Beartic,251,teammate,5,Cryogonal,,,,,,,,,
-Beartic,251,teammate,6,Glaceon,,,,,,,,,
-Beartic,251,teammate,7,Golisopod,,,,,,,,,
-Beartic,251,teammate,8,Froslass,,,,,,,,,
-Beartic,251,teammate,9,Ninetales-Alola,,,,,,,,,
-Beartic,251,teammate,10,Archaludon,,,,,,,,,
-Beartic,251,stat_alignment,1,Jolly,79.9%,Speed,Sp. Atk,,,,,,
-Beartic,251,stat_alignment,2,Adamant,16.6%,Attack,Sp. Atk,,,,,,
-Beartic,251,stat_alignment,3,Brave,3.0%,Attack,Speed,,,,,,
-Beartic,251,stat_alignment,4,Naughty,0.5%,Attack,Sp. Def,,,,,,
-Beartic,251,stat_points,1,,60.9%,,,2,32,0,0,0,32
-Beartic,251,stat_points,2,,15.2%,,,1,32,1,0,0,32
-Beartic,251,stat_points,3,,5.2%,,,1,32,0,0,1,32
-Beartic,251,stat_points,4,,5.0%,,,0,32,2,0,0,32
-Beartic,251,stat_points,5,,4.9%,,,0,32,0,0,2,32
-Beartic,251,stat_points,6,,1.7%,,,32,32,2,0,0,0
-Beartic,251,stat_points,7,,1.5%,,,0,32,3,0,0,31
-Beartic,251,stat_points,8,,1.2%,,,21,32,6,0,7,0
-Beartic,251,stat_points,9,,0.9%,,,0,32,1,0,1,32
-Beartic,251,stat_points,10,,0.6%,,,0,25,10,0,10,21
-Beartic,251,ability,1,Slush Rush,62.3%,,,,,,,,
-Beartic,251,ability,2,Swift Swim,34.3%,,,,,,,,
-Beartic,251,ability,3,Snow Cloak,3.3%,,,,,,,,
+Beartic,252,move,1,Earthquake,68.3%,,,,,,,,
+Beartic,252,move,2,Close Combat,66.8%,,,,,,,,
+Beartic,252,move,3,Icicle Crash,47.1%,,,,,,,,
+Beartic,252,move,4,Aqua Jet,41.5%,,,,,,,,
+Beartic,252,move,5,Liquidation,30.2%,,,,,,,,
+Beartic,252,move,6,Icicle Spear,25.4%,,,,,,,,
+Beartic,252,move,7,Endeavor,19.6%,,,,,,,,
+Beartic,252,move,8,Yawn,18.5%,,,,,,,,
+Beartic,252,move,9,Protect,16.7%,,,,,,,,
+Beartic,252,move,10,Swords Dance,10.5%,,,,,,,,
+Beartic,252,held_item,1,Life Orb,51.2%,,,,,,,,
+Beartic,252,held_item,2,Focus Sash,27.1%,,,,,,,,
+Beartic,252,held_item,3,Choice Band,12.1%,,,,,,,,
+Beartic,252,held_item,4,Bright Powder,3.1%,,,,,,,,
+Beartic,252,held_item,5,King's Rock,2.5%,,,,,,,,
+Beartic,252,held_item,6,Choice Scarf,1.1%,,,,,,,,
+Beartic,252,held_item,7,Leftovers,1.0%,,,,,,,,
+Beartic,252,held_item,8,Weakness Policy,0.8%,,,,,,,,
+Beartic,252,held_item,9,Sitrus Berry,0.7%,,,,,,,,
+Beartic,252,held_item,10,Lum Berry,0.1%,,,,,,,,
+Beartic,252,teammate,1,Regice,,,,,,,,,
+Beartic,252,teammate,2,Vanilluxe,,,,,,,,,
+Beartic,252,teammate,3,Avalugg,,,,,,,,,
+Beartic,252,teammate,4,Cryogonal,,,,,,,,,
+Beartic,252,teammate,5,Pelipper,,,,,,,,,
+Beartic,252,teammate,6,Glaceon,,,,,,,,,
+Beartic,252,teammate,7,Golisopod,,,,,,,,,
+Beartic,252,teammate,8,Ninetales-Alola,,,,,,,,,
+Beartic,252,teammate,9,Froslass,,,,,,,,,
+Beartic,252,teammate,10,Archaludon,,,,,,,,,
+Beartic,252,stat_alignment,1,Jolly,78.3%,Speed,Sp. Atk,,,,,,
+Beartic,252,stat_alignment,2,Adamant,17.7%,Attack,Sp. Atk,,,,,,
+Beartic,252,stat_alignment,3,Brave,2.8%,Attack,Speed,,,,,,
+Beartic,252,stat_alignment,4,Hasty,0.8%,Speed,Defense,,,,,,
+Beartic,252,stat_alignment,5,Naughty,0.4%,Attack,Sp. Def,,,,,,
+Beartic,252,stat_points,1,,61.7%,,,2,32,0,0,0,32
+Beartic,252,stat_points,2,,14.0%,,,1,32,1,0,0,32
+Beartic,252,stat_points,3,,5.3%,,,0,32,0,0,2,32
+Beartic,252,stat_points,4,,4.8%,,,1,32,0,0,1,32
+Beartic,252,stat_points,5,,4.6%,,,0,32,2,0,0,32
+Beartic,252,stat_points,6,,1.7%,,,4,30,0,0,0,32
+Beartic,252,stat_points,7,,1.5%,,,32,32,2,0,0,0
+Beartic,252,stat_points,8,,1.4%,,,0,32,3,0,0,31
+Beartic,252,stat_points,9,,1.1%,,,21,32,6,0,7,0
+Beartic,252,stat_points,10,,0.8%,,,0,32,1,0,1,32
+Beartic,252,ability,1,Slush Rush,63.8%,,,,,,,,
+Beartic,252,ability,2,Swift Swim,33.1%,,,,,,,,
+Beartic,252,ability,3,Snow Cloak,3.1%,,,,,,,,

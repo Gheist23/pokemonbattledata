@@ -1,9 +1,9 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pawmot,65,move,1,Double Shock,86.1%,,,,,,,,
-Pawmot,65,move,2,Revival Blessing,78.0%,,,,,,,,
+Pawmot,65,move,2,Revival Blessing,78.1%,,,,,,,,
 Pawmot,65,move,3,Close Combat,70.3%,,,,,,,,
 Pawmot,65,move,4,Ice Punch,63.6%,,,,,,,,
-Pawmot,65,move,5,Mach Punch,50.5%,,,,,,,,
+Pawmot,65,move,5,Mach Punch,50.6%,,,,,,,,
 Pawmot,65,move,6,Nuzzle,16.4%,,,,,,,,
 Pawmot,65,move,7,Fire Punch,11.2%,,,,,,,,
 Pawmot,65,move,8,Encore,7.4%,,,,,,,,
@@ -18,7 +18,7 @@ Pawmot,65,held_item,6,Leppa Berry,0.9%,,,,,,,,
 Pawmot,65,held_item,7,Shuca Berry,0.5%,,,,,,,,
 Pawmot,65,held_item,8,Expert Belt,0.3%,,,,,,,,
 Pawmot,65,held_item,9,Rocky Helmet,0.3%,,,,,,,,
-Pawmot,65,held_item,10,Sitrus Berry,0.2%,,,,,,,,
+Pawmot,65,held_item,10,Quick Claw,0.2%,,,,,,,,
 Pawmot,65,teammate,1,Basculegion,,,,,,,,,
 Pawmot,65,teammate,2,Primarina,,,,,,,,,
 Pawmot,65,teammate,3,Garchomp,,,,,,,,,
@@ -29,26 +29,26 @@ Pawmot,65,teammate,7,Kingambit,,,,,,,,,
 Pawmot,65,teammate,8,Latios,,,,,,,,,
 Pawmot,65,teammate,9,Dragonite,,,,,,,,,
 Pawmot,65,teammate,10,Victreebel,,,,,,,,,
-Pawmot,65,stat_alignment,1,Jolly,82.5%,Speed,Sp. Atk,,,,,,
-Pawmot,65,stat_alignment,2,Adamant,15.3%,Attack,Sp. Atk,,,,,,
+Pawmot,65,stat_alignment,1,Jolly,82.4%,Speed,Sp. Atk,,,,,,
+Pawmot,65,stat_alignment,2,Adamant,15.4%,Attack,Sp. Atk,,,,,,
 Pawmot,65,stat_alignment,3,Hasty,0.6%,Speed,Defense,,,,,,
 Pawmot,65,stat_alignment,4,Lonely,0.4%,Attack,Defense,,,,,,
 Pawmot,65,stat_alignment,5,Impish,0.4%,Defense,Sp. Atk,,,,,,
-Pawmot,65,stat_alignment,6,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Pawmot,65,stat_alignment,7,Naive,0.2%,Speed,Sp. Def,,,,,,
+Pawmot,65,stat_alignment,6,Naive,0.2%,Speed,Sp. Def,,,,,,
+Pawmot,65,stat_alignment,7,Naughty,0.2%,Attack,Sp. Def,,,,,,
 Pawmot,65,stat_alignment,8,Timid,0.1%,Speed,Attack,,,,,,
 Pawmot,65,stat_alignment,9,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
 Pawmot,65,stat_alignment,10,Brave,0.1%,Attack,Speed,,,,,,
-Pawmot,65,stat_points,1,,72.7%,,,2,32,0,0,0,32
-Pawmot,65,stat_points,2,,9.8%,,,0,32,2,0,0,32
+Pawmot,65,stat_points,1,,72.6%,,,2,32,0,0,0,32
+Pawmot,65,stat_points,2,,9.7%,,,0,32,2,0,0,32
 Pawmot,65,stat_points,3,,5.6%,,,0,32,0,0,2,32
 Pawmot,65,stat_points,4,,2.4%,,,0,32,0,0,0,32
 Pawmot,65,stat_points,5,,1.1%,,,2,0,0,0,32,32
-Pawmot,65,stat_points,6,,0.9%,,,0,32,1,0,1,32
+Pawmot,65,stat_points,6,,1.0%,,,0,32,1,0,1,32
 Pawmot,65,stat_points,7,,0.6%,,,1,32,1,0,0,32
 Pawmot,65,stat_points,8,,0.6%,,,4,32,0,0,0,30
 Pawmot,65,stat_points,9,,0.5%,,,1,32,0,0,0,32
 Pawmot,65,stat_points,10,,0.4%,,,32,2,0,0,0,32
-Pawmot,65,ability,1,Iron Fist,90.0%,,,,,,,,
+Pawmot,65,ability,1,Iron Fist,89.9%,,,,,,,,
 Pawmot,65,ability,2,Volt Absorb,8.9%,,,,,,,,
 Pawmot,65,ability,3,Natural Cure,1.2%,,,,,,,,

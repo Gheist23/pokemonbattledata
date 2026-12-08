@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Flareon,235,move,1,Flare Blitz,82.2%,,,,,,,,
-Flareon,235,move,2,Superpower,53.8%,,,,,,,,
-Flareon,235,move,3,Detect,42.9%,,,,,,,,
-Flareon,235,move,4,Play Rough,39.0%,,,,,,,,
-Flareon,235,move,5,Facade,37.7%,,,,,,,,
-Flareon,235,move,6,Quick Attack,28.6%,,,,,,,,
-Flareon,235,move,7,Trailblaze,21.2%,,,,,,,,
-Flareon,235,move,8,Protect,15.4%,,,,,,,,
-Flareon,235,move,9,Endeavor,13.5%,,,,,,,,
-Flareon,235,move,10,Temper Flare,9.6%,,,,,,,,
-Flareon,235,held_item,1,Toxic Orb,50.6%,,,,,,,,
-Flareon,235,held_item,2,Assault Vest,10.2%,,,,,,,,
-Flareon,235,held_item,3,Life Orb,10.0%,,,,,,,,
-Flareon,235,held_item,4,Leftovers,8.3%,,,,,,,,
-Flareon,235,held_item,5,Air Balloon,4.8%,,,,,,,,
-Flareon,235,held_item,6,White Herb,4.5%,,,,,,,,
-Flareon,235,held_item,7,Charcoal,2.4%,,,,,,,,
-Flareon,235,held_item,8,Grassy Seed,2.2%,,,,,,,,
-Flareon,235,held_item,9,Flame Orb,2.0%,,,,,,,,
-Flareon,235,held_item,10,Choice Band,1.5%,,,,,,,,
-Flareon,235,teammate,1,Sylveon,,,,,,,,,
-Flareon,235,teammate,2,Umbreon,,,,,,,,,
-Flareon,235,teammate,3,Espeon,,,,,,,,,
-Flareon,235,teammate,4,Jolteon,,,,,,,,,
-Flareon,235,teammate,5,Whimsicott,,,,,,,,,
-Flareon,235,teammate,6,Regidrago,,,,,,,,,
-Flareon,235,teammate,7,Gallade,,,,,,,,,
-Flareon,235,teammate,8,Glaceon,,,,,,,,,
-Flareon,235,teammate,9,Rillaboom,,,,,,,,,
-Flareon,235,teammate,10,Primarina,,,,,,,,,
-Flareon,235,stat_alignment,1,Brave,45.6%,Attack,Speed,,,,,,
-Flareon,235,stat_alignment,2,Adamant,33.4%,Attack,Sp. Atk,,,,,,
-Flareon,235,stat_alignment,3,Careful,13.4%,Sp. Def,Sp. Atk,,,,,,
-Flareon,235,stat_alignment,4,Jolly,3.3%,Speed,Sp. Atk,,,,,,
-Flareon,235,stat_alignment,5,Sassy,2.0%,Sp. Def,Speed,,,,,,
-Flareon,235,stat_alignment,6,Impish,1.3%,Defense,Sp. Atk,,,,,,
-Flareon,235,stat_alignment,7,Bashful,0.9%,,,,,,,,
-Flareon,235,stat_points,1,,21.2%,,,32,32,2,0,0,0
-Flareon,235,stat_points,2,,13.9%,,,32,32,0,0,0,2
-Flareon,235,stat_points,3,,8.7%,,,32,32,0,0,2,0
-Flareon,235,stat_points,4,,6.7%,,,32,14,0,0,20,0
-Flareon,235,stat_points,5,,6.3%,,,32,32,1,0,1,0
-Flareon,235,stat_points,6,,5.9%,,,0,15,19,0,32,0
-Flareon,235,stat_points,7,,4.5%,,,0,32,2,0,32,0
-Flareon,235,stat_points,8,,3.9%,,,10,32,24,0,0,0
-Flareon,235,stat_points,9,,3.2%,,,2,32,0,0,0,32
-Flareon,235,stat_points,10,,2.8%,,,2,32,32,0,0,0
-Flareon,235,ability,1,Guts,53.6%,,,,,,,,
-Flareon,235,ability,2,Flash Fire,46.4%,,,,,,,,
+Flareon,232,move,1,Flare Blitz,84.8%,,,,,,,,
+Flareon,232,move,2,Superpower,54.0%,,,,,,,,
+Flareon,232,move,3,Detect,43.7%,,,,,,,,
+Flareon,232,move,4,Facade,41.4%,,,,,,,,
+Flareon,232,move,5,Play Rough,35.8%,,,,,,,,
+Flareon,232,move,6,Quick Attack,29.0%,,,,,,,,
+Flareon,232,move,7,Protect,20.4%,,,,,,,,
+Flareon,232,move,8,Trailblaze,18.2%,,,,,,,,
+Flareon,232,move,9,Endeavor,12.8%,,,,,,,,
+Flareon,232,move,10,Temper Flare,11.1%,,,,,,,,
+Flareon,232,held_item,1,Toxic Orb,52.6%,,,,,,,,
+Flareon,232,held_item,2,Life Orb,9.4%,,,,,,,,
+Flareon,232,held_item,3,Assault Vest,8.9%,,,,,,,,
+Flareon,232,held_item,4,Leftovers,7.1%,,,,,,,,
+Flareon,232,held_item,5,Air Balloon,5.4%,,,,,,,,
+Flareon,232,held_item,6,Charcoal,4.9%,,,,,,,,
+Flareon,232,held_item,7,White Herb,3.8%,,,,,,,,
+Flareon,232,held_item,8,Flame Orb,1.9%,,,,,,,,
+Flareon,232,held_item,9,Grassy Seed,1.9%,,,,,,,,
+Flareon,232,held_item,10,Choice Band,1.3%,,,,,,,,
+Flareon,232,teammate,1,Sylveon,,,,,,,,,
+Flareon,232,teammate,2,Espeon,,,,,,,,,
+Flareon,232,teammate,3,Umbreon,,,,,,,,,
+Flareon,232,teammate,4,Jolteon,,,,,,,,,
+Flareon,232,teammate,5,Leafeon,,,,,,,,,
+Flareon,232,teammate,6,Whimsicott,,,,,,,,,
+Flareon,232,teammate,7,Rillaboom,,,,,,,,,
+Flareon,232,teammate,8,Vaporeon,,,,,,,,,
+Flareon,232,teammate,9,Regidrago,,,,,,,,,
+Flareon,232,teammate,10,Glaceon,,,,,,,,,
+Flareon,232,stat_alignment,1,Brave,45.5%,Attack,Speed,,,,,,
+Flareon,232,stat_alignment,2,Adamant,31.9%,Attack,Sp. Atk,,,,,,
+Flareon,232,stat_alignment,3,Careful,14.7%,Sp. Def,Sp. Atk,,,,,,
+Flareon,232,stat_alignment,4,Jolly,3.0%,Speed,Sp. Atk,,,,,,
+Flareon,232,stat_alignment,5,Sassy,2.5%,Sp. Def,Speed,,,,,,
+Flareon,232,stat_alignment,6,Impish,1.1%,Defense,Sp. Atk,,,,,,
+Flareon,232,stat_alignment,7,Bashful,0.8%,,,,,,,,
+Flareon,232,stat_alignment,8,Relaxed,0.5%,Defense,Speed,,,,,,
+Flareon,232,stat_points,1,,21.6%,,,32,32,2,0,0,0
+Flareon,232,stat_points,2,,11.9%,,,32,32,0,0,0,2
+Flareon,232,stat_points,3,,9.0%,,,32,14,0,0,20,0
+Flareon,232,stat_points,4,,7.6%,,,32,32,0,0,2,0
+Flareon,232,stat_points,5,,6.0%,,,32,32,1,0,1,0
+Flareon,232,stat_points,6,,5.1%,,,0,15,19,0,32,0
+Flareon,232,stat_points,7,,4.6%,,,0,32,2,0,32,0
+Flareon,232,stat_points,8,,4.4%,,,0,30,16,0,20,0
+Flareon,232,stat_points,9,,3.5%,,,30,32,4,0,0,0
+Flareon,232,stat_points,10,,3.3%,,,10,32,24,0,0,0
+Flareon,232,ability,1,Guts,55.3%,,,,,,,,
+Flareon,232,ability,2,Flash Fire,44.7%,,,,,,,,

@@ -1,18 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dedenne,243,move,1,Protect,85.4%,,,,,,,,
-Dedenne,243,move,2,Dazzling Gleam,63.0%,,,,,,,,
-Dedenne,243,move,3,Entrainment,46.3%,,,,,,,,
-Dedenne,243,move,4,Thunderbolt,43.7%,,,,,,,,
-Dedenne,243,move,5,Parabolic Charge,29.1%,,,,,,,,
-Dedenne,243,move,6,Thunder,28.5%,,,,,,,,
-Dedenne,243,move,7,Draining Kiss,28.3%,,,,,,,,
-Dedenne,243,move,8,Super Fang,13.7%,,,,,,,,
-Dedenne,243,move,9,Nuzzle,13.5%,,,,,,,,
-Dedenne,243,move,10,Discharge,10.9%,,,,,,,,
-Dedenne,243,held_item,1,Focus Sash,44.3%,,,,,,,,
-Dedenne,243,held_item,2,Choice Specs,28.1%,,,,,,,,
-Dedenne,243,held_item,3,Sitrus Berry,18.6%,,,,,,,,
-Dedenne,243,held_item,4,Choice Scarf,8.4%,,,,,,,,
+Dedenne,243,move,1,Protect,85.9%,,,,,,,,
+Dedenne,243,move,2,Dazzling Gleam,59.9%,,,,,,,,
+Dedenne,243,move,3,Entrainment,44.2%,,,,,,,,
+Dedenne,243,move,4,Thunderbolt,41.5%,,,,,,,,
+Dedenne,243,move,5,Parabolic Charge,32.3%,,,,,,,,
+Dedenne,243,move,6,Thunder,31.7%,,,,,,,,
+Dedenne,243,move,7,Draining Kiss,31.5%,,,,,,,,
+Dedenne,243,move,8,Nuzzle,13.1%,,,,,,,,
+Dedenne,243,move,9,Super Fang,12.9%,,,,,,,,
+Dedenne,243,move,10,Discharge,10.7%,,,,,,,,
+Dedenne,243,held_item,1,Focus Sash,42.3%,,,,,,,,
+Dedenne,243,held_item,2,Choice Specs,31.3%,,,,,,,,
+Dedenne,243,held_item,3,Sitrus Berry,17.9%,,,,,,,,
+Dedenne,243,held_item,4,Choice Scarf,7.9%,,,,,,,,
 Dedenne,243,held_item,5,Shuca Berry,0.6%,,,,,,,,
 Dedenne,243,teammate,1,Heatran,,,,,,,,,
 Dedenne,243,teammate,2,Sinistcha,,,,,,,,,
@@ -24,23 +24,24 @@ Dedenne,243,teammate,7,Latios,,,,,,,,,
 Dedenne,243,teammate,8,Zoroark-Hisui,,,,,,,,,
 Dedenne,243,teammate,9,Golisopod,,,,,,,,,
 Dedenne,243,teammate,10,Staraptor,,,,,,,,,
-Dedenne,243,stat_alignment,1,Timid,67.0%,Speed,Attack,,,,,,
-Dedenne,243,stat_alignment,2,Modest,29.3%,Sp. Atk,Attack,,,,,,
-Dedenne,243,stat_alignment,3,Calm,1.5%,Sp. Def,Attack,,,,,,
-Dedenne,243,stat_alignment,4,Bold,0.9%,Defense,Attack,,,,,,
+Dedenne,243,stat_alignment,1,Timid,63.7%,Speed,Attack,,,,,,
+Dedenne,243,stat_alignment,2,Modest,32.5%,Sp. Atk,Attack,,,,,,
+Dedenne,243,stat_alignment,3,Calm,1.4%,Sp. Def,Attack,,,,,,
+Dedenne,243,stat_alignment,4,Bold,0.8%,Defense,Attack,,,,,,
 Dedenne,243,stat_alignment,5,Jolly,0.6%,Speed,Sp. Atk,,,,,,
-Dedenne,243,stat_alignment,6,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
-Dedenne,243,stat_alignment,7,Impish,0.2%,Defense,Sp. Atk,,,,,,
-Dedenne,243,stat_points,1,,53.7%,,,0,0,2,32,0,32
-Dedenne,243,stat_points,2,,28.3%,,,31,0,3,32,0,0
-Dedenne,243,stat_points,3,,5.8%,,,32,0,2,0,0,32
-Dedenne,243,stat_points,4,,5.1%,,,2,0,0,32,0,32
-Dedenne,243,stat_points,5,,1.3%,,,32,0,27,0,7,0
-Dedenne,243,stat_points,6,,0.9%,,,1,0,1,32,0,32
-Dedenne,243,stat_points,7,,0.9%,,,19,0,14,0,1,32
+Dedenne,243,stat_alignment,6,Mild,0.4%,Sp. Atk,Defense,,,,,,
+Dedenne,243,stat_alignment,7,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
+Dedenne,243,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
+Dedenne,243,stat_points,1,,51.2%,,,0,0,2,32,0,32
+Dedenne,243,stat_points,2,,31.5%,,,31,0,3,32,0,0
+Dedenne,243,stat_points,3,,5.4%,,,32,0,2,0,0,32
+Dedenne,243,stat_points,4,,5.2%,,,2,0,0,32,0,32
+Dedenne,243,stat_points,5,,1.2%,,,32,0,27,0,7,0
+Dedenne,243,stat_points,6,,0.8%,,,1,0,1,32,0,32
+Dedenne,243,stat_points,7,,0.8%,,,19,0,14,0,1,32
 Dedenne,243,stat_points,8,,0.6%,,,0,0,0,32,2,32
 Dedenne,243,stat_points,9,,0.6%,,,26,0,8,0,0,32
 Dedenne,243,stat_points,10,,0.6%,,,32,0,13,0,21,0
-Dedenne,243,ability,1,Plus,48.4%,,,,,,,,
-Dedenne,243,ability,2,Pickup,34.5%,,,,,,,,
-Dedenne,243,ability,3,Cheek Pouch,17.1%,,,,,,,,
+Dedenne,243,ability,1,Plus,46.6%,,,,,,,,
+Dedenne,243,ability,2,Pickup,37.3%,,,,,,,,
+Dedenne,243,ability,3,Cheek Pouch,16.1%,,,,,,,,

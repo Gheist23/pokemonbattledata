@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pidgeot,184,move,1,Hurricane,99.6%,,,,,,,,
-Pidgeot,184,move,2,Heat Wave,98.9%,,,,,,,,
-Pidgeot,184,move,3,Hyper Beam,72.1%,,,,,,,,
-Pidgeot,184,move,4,U-turn,37.4%,,,,,,,,
-Pidgeot,184,move,5,Substitute,25.5%,,,,,,,,
-Pidgeot,184,move,6,Roost,24.4%,,,,,,,,
-Pidgeot,184,move,7,Quick Attack,15.5%,,,,,,,,
-Pidgeot,184,move,8,Tailwind,12.8%,,,,,,,,
-Pidgeot,184,move,9,Feather Dance,4.3%,,,,,,,,
-Pidgeot,184,move,10,Whirlwind,3.1%,,,,,,,,
-Pidgeot,184,held_item,1,Pidgeotite,96.6%,,,,,,,,
-Pidgeot,184,held_item,2,Bright Powder,2.7%,,,,,,,,
-Pidgeot,184,held_item,3,Focus Sash,0.4%,,,,,,,,
-Pidgeot,184,held_item,4,Sitrus Berry,0.2%,,,,,,,,
-Pidgeot,184,held_item,5,Sharp Beak,0.2%,,,,,,,,
+Pidgeot,184,move,2,Heat Wave,99.0%,,,,,,,,
+Pidgeot,184,move,3,Hyper Beam,72.5%,,,,,,,,
+Pidgeot,184,move,4,U-turn,36.5%,,,,,,,,
+Pidgeot,184,move,5,Roost,25.7%,,,,,,,,
+Pidgeot,184,move,6,Substitute,25.3%,,,,,,,,
+Pidgeot,184,move,7,Quick Attack,15.6%,,,,,,,,
+Pidgeot,184,move,8,Tailwind,12.3%,,,,,,,,
+Pidgeot,184,move,9,Feather Dance,4.2%,,,,,,,,
+Pidgeot,184,move,10,Whirlwind,3.0%,,,,,,,,
+Pidgeot,184,held_item,1,Pidgeotite,96.7%,,,,,,,,
+Pidgeot,184,held_item,2,Bright Powder,2.6%,,,,,,,,
+Pidgeot,184,held_item,3,Focus Sash,0.3%,,,,,,,,
+Pidgeot,184,held_item,4,Sitrus Berry,0.1%,,,,,,,,
+Pidgeot,184,held_item,5,Sharp Beak,0.1%,,,,,,,,
 Pidgeot,184,held_item,6,Light Clay,0.0%,,,,,,,,
-Pidgeot,184,teammate,1,Primarina,,,,,,,,,
-Pidgeot,184,teammate,2,Garchomp,,,,,,,,,
-Pidgeot,184,teammate,3,Latios,,,,,,,,,
+Pidgeot,184,teammate,1,Latios,,,,,,,,,
+Pidgeot,184,teammate,2,Primarina,,,,,,,,,
+Pidgeot,184,teammate,3,Garchomp,,,,,,,,,
 Pidgeot,184,teammate,4,Tinkaton,,,,,,,,,
 Pidgeot,184,teammate,5,Medicham,,,,,,,,,
 Pidgeot,184,teammate,6,Swampert,,,,,,,,,
@@ -25,23 +25,23 @@ Pidgeot,184,teammate,7,Slurpuff,,,,,,,,,
 Pidgeot,184,teammate,8,Latias,,,,,,,,,
 Pidgeot,184,teammate,9,Scizor,,,,,,,,,
 Pidgeot,184,teammate,10,Lopunny,,,,,,,,,
-Pidgeot,184,stat_alignment,1,Timid,79.5%,Speed,Attack,,,,,,
+Pidgeot,184,stat_alignment,1,Timid,79.6%,Speed,Attack,,,,,,
 Pidgeot,184,stat_alignment,2,Modest,18.8%,Sp. Atk,Attack,,,,,,
 Pidgeot,184,stat_alignment,3,Calm,0.7%,Sp. Def,Attack,,,,,,
 Pidgeot,184,stat_alignment,4,Rash,0.5%,Sp. Atk,Sp. Def,,,,,,
 Pidgeot,184,stat_alignment,5,Bold,0.3%,Defense,Attack,,,,,,
-Pidgeot,184,stat_alignment,6,Hasty,0.2%,Speed,Defense,,,,,,
+Pidgeot,184,stat_alignment,6,Hasty,0.1%,Speed,Defense,,,,,,
 Pidgeot,184,stat_alignment,7,Adamant,0.1%,Attack,Sp. Atk,,,,,,
-Pidgeot,184,stat_points,1,,36.9%,,,2,0,0,32,0,32
-Pidgeot,184,stat_points,2,,23.3%,,,1,0,1,32,0,32
-Pidgeot,184,stat_points,3,,8.7%,,,1,0,0,32,1,32
-Pidgeot,184,stat_points,4,,4.4%,,,0,0,0,32,2,32
+Pidgeot,184,stat_points,1,,38.1%,,,2,0,0,32,0,32
+Pidgeot,184,stat_points,2,,22.7%,,,1,0,1,32,0,32
+Pidgeot,184,stat_points,3,,8.5%,,,1,0,0,32,1,32
+Pidgeot,184,stat_points,4,,4.2%,,,0,0,0,32,2,32
 Pidgeot,184,stat_points,5,,3.3%,,,0,0,2,32,0,32
-Pidgeot,184,stat_points,6,,2.7%,,,0,0,1,32,0,32
-Pidgeot,184,stat_points,7,,1.9%,,,0,0,1,32,1,32
-Pidgeot,184,stat_points,8,,1.5%,,,15,0,0,19,0,32
-Pidgeot,184,stat_points,9,,1.4%,,,29,0,0,32,0,5
-Pidgeot,184,stat_points,10,,1.3%,,,25,0,0,32,0,9
-Pidgeot,184,ability,1,Big Pecks,59.5%,,,,,,,,
-Pidgeot,184,ability,2,Keen Eye,29.8%,,,,,,,,
-Pidgeot,184,ability,3,Tangled Feet,10.6%,,,,,,,,
+Pidgeot,184,stat_points,6,,2.6%,,,0,0,1,32,0,32
+Pidgeot,184,stat_points,7,,1.8%,,,0,0,1,32,1,32
+Pidgeot,184,stat_points,8,,1.8%,,,25,0,0,32,0,9
+Pidgeot,184,stat_points,9,,1.5%,,,15,0,0,19,0,32
+Pidgeot,184,stat_points,10,,1.3%,,,29,0,0,32,0,5
+Pidgeot,184,ability,1,Big Pecks,60.2%,,,,,,,,
+Pidgeot,184,ability,2,Keen Eye,29.3%,,,,,,,,
+Pidgeot,184,ability,3,Tangled Feet,10.5%,,,,,,,,

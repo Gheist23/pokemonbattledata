@@ -1,18 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Heracross,120,move,1,Close Combat,90.5%,,,,,,,,
-Heracross,120,move,2,Bullet Seed,84.1%,,,,,,,,
-Heracross,120,move,3,Rock Blast,82.1%,,,,,,,,
-Heracross,120,move,4,Pin Missile,54.6%,,,,,,,,
-Heracross,120,move,5,Earthquake,50.0%,,,,,,,,
+Heracross,120,move,2,Bullet Seed,84.0%,,,,,,,,
+Heracross,120,move,3,Rock Blast,81.9%,,,,,,,,
+Heracross,120,move,4,Pin Missile,54.7%,,,,,,,,
+Heracross,120,move,5,Earthquake,49.9%,,,,,,,,
 Heracross,120,move,6,Trailblaze,13.1%,,,,,,,,
 Heracross,120,move,7,Swords Dance,4.7%,,,,,,,,
 Heracross,120,move,8,Megahorn,3.2%,,,,,,,,
 Heracross,120,move,9,Facade,2.6%,,,,,,,,
 Heracross,120,move,10,Knock Off,2.3%,,,,,,,,
-Heracross,120,held_item,1,Heracronite,90.9%,,,,,,,,
-Heracross,120,held_item,2,Flame Orb,6.2%,,,,,,,,
+Heracross,120,held_item,1,Heracronite,90.7%,,,,,,,,
+Heracross,120,held_item,2,Flame Orb,6.3%,,,,,,,,
 Heracross,120,held_item,3,Choice Scarf,1.1%,,,,,,,,
-Heracross,120,held_item,4,Focus Sash,0.8%,,,,,,,,
+Heracross,120,held_item,4,Focus Sash,1.0%,,,,,,,,
 Heracross,120,held_item,5,Sitrus Berry,0.3%,,,,,,,,
 Heracross,120,held_item,6,Choice Band,0.2%,,,,,,,,
 Heracross,120,held_item,7,Occa Berry,0.1%,,,,,,,,
@@ -20,8 +20,8 @@ Heracross,120,held_item,8,White Herb,0.1%,,,,,,,,
 Heracross,120,held_item,9,Quick Claw,0.1%,,,,,,,,
 Heracross,120,held_item,10,Assault Vest,0.0%,,,,,,,,
 Heracross,120,teammate,1,Heatran,,,,,,,,,
-Heracross,120,teammate,2,Primarina,,,,,,,,,
-Heracross,120,teammate,3,Garchomp,,,,,,,,,
+Heracross,120,teammate,2,Garchomp,,,,,,,,,
+Heracross,120,teammate,3,Primarina,,,,,,,,,
 Heracross,120,teammate,4,Polteageist,,,,,,,,,
 Heracross,120,teammate,5,Mimikyu,,,,,,,,,
 Heracross,120,teammate,6,Dragonite,,,,,,,,,
@@ -29,25 +29,25 @@ Heracross,120,teammate,7,Archaludon,,,,,,,,,
 Heracross,120,teammate,8,Grimmsnarl,,,,,,,,,
 Heracross,120,teammate,9,Gyarados,,,,,,,,,
 Heracross,120,teammate,10,Latios,,,,,,,,,
-Heracross,120,stat_alignment,1,Adamant,70.1%,Attack,Sp. Atk,,,,,,
-Heracross,120,stat_alignment,2,Jolly,21.0%,Speed,Sp. Atk,,,,,,
+Heracross,120,stat_alignment,1,Adamant,69.7%,Attack,Sp. Atk,,,,,,
+Heracross,120,stat_alignment,2,Jolly,21.3%,Speed,Sp. Atk,,,,,,
 Heracross,120,stat_alignment,3,Brave,7.2%,Attack,Speed,,,,,,
-Heracross,120,stat_alignment,4,Impish,0.7%,Defense,Sp. Atk,,,,,,
-Heracross,120,stat_alignment,5,Lonely,0.7%,Attack,Defense,,,,,,
+Heracross,120,stat_alignment,4,Lonely,0.7%,Attack,Defense,,,,,,
+Heracross,120,stat_alignment,5,Impish,0.7%,Defense,Sp. Atk,,,,,,
 Heracross,120,stat_alignment,6,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
 Heracross,120,stat_alignment,7,Naughty,0.1%,Attack,Sp. Def,,,,,,
 Heracross,120,stat_alignment,8,Lax,0.0%,Defense,Sp. Def,,,,,,
 Heracross,120,stat_alignment,9,Relaxed,0.0%,Defense,Speed,,,,,,
-Heracross,120,stat_points,1,,35.0%,,,2,32,0,0,0,32
-Heracross,120,stat_points,2,,10.1%,,,32,32,2,0,0,0
-Heracross,120,stat_points,3,,5.1%,,,0,32,2,0,0,32
+Heracross,120,stat_points,1,,35.1%,,,2,32,0,0,0,32
+Heracross,120,stat_points,2,,10.0%,,,32,32,2,0,0,0
+Heracross,120,stat_points,3,,5.2%,,,0,32,2,0,0,32
 Heracross,120,stat_points,4,,4.5%,,,32,32,0,0,2,0
-Heracross,120,stat_points,5,,2.9%,,,32,32,0,0,0,2
+Heracross,120,stat_points,5,,3.0%,,,32,32,0,0,0,2
 Heracross,120,stat_points,6,,2.1%,,,28,9,13,0,16,0
 Heracross,120,stat_points,7,,2.0%,,,26,32,0,0,0,8
-Heracross,120,stat_points,8,,1.8%,,,26,17,0,0,0,23
-Heracross,120,stat_points,9,,1.8%,,,32,32,1,0,1,0
+Heracross,120,stat_points,8,,1.7%,,,26,17,0,0,0,23
+Heracross,120,stat_points,9,,1.7%,,,32,32,1,0,1,0
 Heracross,120,stat_points,10,,1.6%,,,0,32,0,0,2,32
-Heracross,120,ability,1,Moxie,62.7%,,,,,,,,
+Heracross,120,ability,1,Moxie,62.6%,,,,,,,,
 Heracross,120,ability,2,Guts,36.6%,,,,,,,,
 Heracross,120,ability,3,Swarm,0.8%,,,,,,,,

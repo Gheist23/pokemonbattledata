@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Charizard,16,move,1,Solar Beam,60.5%,,,,,,,,
-Charizard,16,move,2,Flamethrower,45.0%,,,,,,,,
-Charizard,16,move,3,Flare Blitz,33.2%,,,,,,,,
-Charizard,16,move,4,Scorching Sands,33.0%,,,,,,,,
-Charizard,16,move,5,Roost,31.7%,,,,,,,,
+Charizard,16,move,2,Flamethrower,45.1%,,,,,,,,
+Charizard,16,move,3,Flare Blitz,33.3%,,,,,,,,
+Charizard,16,move,4,Scorching Sands,32.9%,,,,,,,,
+Charizard,16,move,5,Roost,31.8%,,,,,,,,
 Charizard,16,move,6,Dragon Dance,27.1%,,,,,,,,
 Charizard,16,move,7,Dragon Claw,25.1%,,,,,,,,
 Charizard,16,move,8,Dragon Pulse,24.8%,,,,,,,,
-Charizard,16,move,9,Thunder Punch,19.0%,,,,,,,,
+Charizard,16,move,9,Thunder Punch,19.1%,,,,,,,,
 Charizard,16,move,10,Air Slash,17.0%,,,,,,,,
 Charizard,16,held_item,1,Charizardite Y,62.0%,,,,,,,,
 Charizard,16,held_item,2,Charizardite X,36.3%,,,,,,,,
 Charizard,16,held_item,3,Rocky Helmet,0.1%,,,,,,,,
 Charizard,16,held_item,4,Choice Scarf,0.1%,,,,,,,,
-Charizard,16,held_item,5,Sitrus Berry,0.1%,,,,,,,,
-Charizard,16,held_item,6,Choice Specs,0.0%,,,,,,,,
-Charizard,16,held_item,7,Life Orb,0.0%,,,,,,,,
-Charizard,16,held_item,8,Air Balloon,0.0%,,,,,,,,
-Charizard,16,held_item,9,Focus Sash,0.0%,,,,,,,,
-Charizard,16,held_item,10,Lum Berry,0.0%,,,,,,,,
+Charizard,16,held_item,5,Sitrus Berry,0.0%,,,,,,,,
+Charizard,16,held_item,6,Life Orb,0.0%,,,,,,,,
+Charizard,16,held_item,7,Choice Specs,0.0%,,,,,,,,
+Charizard,16,held_item,8,Focus Sash,0.0%,,,,,,,,
+Charizard,16,held_item,9,Lum Berry,0.0%,,,,,,,,
+Charizard,16,held_item,10,Air Balloon,0.0%,,,,,,,,
 Charizard,16,teammate,1,Primarina,,,,,,,,,
 Charizard,16,teammate,2,Garchomp,,,,,,,,,
 Charizard,16,teammate,3,Mimikyu,,,,,,,,,
@@ -40,14 +40,14 @@ Charizard,16,stat_alignment,8,Impish,0.3%,Defense,Sp. Atk,,,,,,
 Charizard,16,stat_alignment,9,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
 Charizard,16,stat_alignment,10,Naive,0.1%,Speed,Sp. Def,,,,,,
 Charizard,16,stat_points,1,,19.8%,,,2,0,0,32,0,32
-Charizard,16,stat_points,2,,19.3%,,,2,32,0,0,0,32
-Charizard,16,stat_points,3,,3.6%,,,4,30,0,0,0,32
-Charizard,16,stat_points,4,,2.8%,,,0,0,2,32,0,32
-Charizard,16,stat_points,5,,2.8%,,,32,0,21,13,0,0
+Charizard,16,stat_points,2,,19.4%,,,2,32,0,0,0,32
+Charizard,16,stat_points,3,,3.5%,,,4,30,0,0,0,32
+Charizard,16,stat_points,4,,2.8%,,,32,0,21,13,0,0
+Charizard,16,stat_points,5,,2.8%,,,0,0,2,32,0,32
 Charizard,16,stat_points,6,,2.8%,,,28,0,7,11,0,20
 Charizard,16,stat_points,7,,1.7%,,,0,32,2,0,0,32
-Charizard,16,stat_points,8,,1.5%,,,32,0,15,11,8,0
+Charizard,16,stat_points,8,,1.6%,,,32,0,15,11,8,0
 Charizard,16,stat_points,9,,1.2%,,,32,0,32,2,0,0
-Charizard,16,stat_points,10,,1.0%,,,32,0,2,32,0,0
+Charizard,16,stat_points,10,,1.1%,,,32,0,2,32,0,0
 Charizard,16,ability,1,Blaze,90.7%,,,,,,,,
 Charizard,16,ability,2,Solar Power,9.3%,,,,,,,,

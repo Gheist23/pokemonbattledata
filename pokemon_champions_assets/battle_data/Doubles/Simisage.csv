@@ -1,20 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simisage,283,move,1,Protect,89.8%,,,,,,,,
-Simisage,283,move,2,Seed Bomb,62.2%,,,,,,,,
-Simisage,283,move,3,Rock Slide,61.2%,,,,,,,,
-Simisage,283,move,4,Fake Out,56.1%,,,,,,,,
-Simisage,283,move,5,Low Kick,31.6%,,,,,,,,
-Simisage,283,move,6,Energy Ball,17.3%,,,,,,,,
-Simisage,283,move,7,Hyper Beam,17.3%,,,,,,,,
-Simisage,283,move,8,Helping Hand,15.3%,,,,,,,,
-Simisage,283,move,9,Grass Knot,10.2%,,,,,,,,
-Simisage,283,move,10,Shadow Claw,9.2%,,,,,,,,
-Simisage,283,held_item,1,Life Orb,34.7%,,,,,,,,
-Simisage,283,held_item,2,Leftovers,30.6%,,,,,,,,
-Simisage,283,held_item,3,Red Card,17.3%,,,,,,,,
-Simisage,283,held_item,4,Eject Button,11.2%,,,,,,,,
-Simisage,283,held_item,5,Focus Sash,5.1%,,,,,,,,
-Simisage,283,held_item,6,Sitrus Berry,1.0%,,,,,,,,
+Simisage,283,move,1,Protect,89.7%,,,,,,,,
+Simisage,283,move,2,Fake Out,59.8%,,,,,,,,
+Simisage,283,move,3,Seed Bomb,57.0%,,,,,,,,
+Simisage,283,move,4,Rock Slide,56.1%,,,,,,,,
+Simisage,283,move,5,Low Kick,29.0%,,,,,,,,
+Simisage,283,move,6,Energy Ball,15.9%,,,,,,,,
+Simisage,283,move,7,Hyper Beam,15.9%,,,,,,,,
+Simisage,283,move,8,Helping Hand,15.0%,,,,,,,,
+Simisage,283,move,9,Taunt,13.1%,,,,,,,,
+Simisage,283,move,10,Grass Knot,9.3%,,,,,,,,
+Simisage,283,held_item,1,Life Orb,31.8%,,,,,,,,
+Simisage,283,held_item,2,Leftovers,28.0%,,,,,,,,
+Simisage,283,held_item,3,Red Card,15.9%,,,,,,,,
+Simisage,283,held_item,4,Eject Button,10.3%,,,,,,,,
+Simisage,283,held_item,5,Tatsugirinite,7.5%,,,,,,,,
+Simisage,283,held_item,6,Focus Sash,5.6%,,,,,,,,
+Simisage,283,held_item,7,Sitrus Berry,0.9%,,,,,,,,
 Simisage,283,teammate,1,Delphox,,,,,,,,,
 Simisage,283,teammate,2,Primarina,,,,,,,,,
 Simisage,283,teammate,3,Incineroar,,,,,,,,,
@@ -25,18 +26,18 @@ Simisage,283,teammate,7,Talonflame,,,,,,,,,
 Simisage,283,teammate,8,Sneasler,,,,,,,,,
 Simisage,283,teammate,9,Conkeldurr,,,,,,,,,
 Simisage,283,teammate,10,Milotic,,,,,,,,,
-Simisage,283,stat_alignment,1,Jolly,67.3%,Speed,Sp. Atk,,,,,,
-Simisage,283,stat_alignment,2,Modest,18.4%,Sp. Atk,Attack,,,,,,
-Simisage,283,stat_alignment,3,Calm,10.2%,Sp. Def,Attack,,,,,,
-Simisage,283,stat_alignment,4,Mild,3.1%,Sp. Atk,Defense,,,,,,
-Simisage,283,stat_alignment,5,Lonely,1.0%,Attack,Defense,,,,,,
-Simisage,283,stat_points,1,,31.6%,,,0,32,1,0,1,32
-Simisage,283,stat_points,2,,28.6%,,,0,0,2,0,32,32
-Simisage,283,stat_points,3,,20.4%,,,32,0,0,32,0,2
-Simisage,283,stat_points,4,,10.2%,,,32,0,17,0,17,0
-Simisage,283,stat_points,5,,5.1%,,,2,32,0,0,0,32
-Simisage,283,stat_points,6,,2.0%,,,0,0,17,0,17,32
-Simisage,283,stat_points,7,,1.0%,,,0,32,0,32,0,2
-Simisage,283,stat_points,8,,1.0%,,,19,0,0,19,28,0
-Simisage,283,ability,1,Overgrow,96.9%,,,,,,,,
-Simisage,283,ability,2,Gluttony,3.1%,,,,,,,,
+Simisage,283,stat_alignment,1,Jolly,70.1%,Speed,Sp. Atk,,,,,,
+Simisage,283,stat_alignment,2,Modest,16.8%,Sp. Atk,Attack,,,,,,
+Simisage,283,stat_alignment,3,Calm,9.3%,Sp. Def,Attack,,,,,,
+Simisage,283,stat_alignment,4,Mild,2.8%,Sp. Atk,Defense,,,,,,
+Simisage,283,stat_alignment,5,Lonely,0.9%,Attack,Defense,,,,,,
+Simisage,283,stat_points,1,,29.0%,,,0,32,1,0,1,32
+Simisage,283,stat_points,2,,26.2%,,,0,0,2,0,32,32
+Simisage,283,stat_points,3,,18.7%,,,32,0,0,32,0,2
+Simisage,283,stat_points,4,,13.1%,,,2,32,0,0,0,32
+Simisage,283,stat_points,5,,9.3%,,,32,0,17,0,17,0
+Simisage,283,stat_points,6,,1.9%,,,0,0,17,0,17,32
+Simisage,283,stat_points,7,,0.9%,,,0,32,0,32,0,2
+Simisage,283,stat_points,8,,0.9%,,,19,0,0,19,28,0
+Simisage,283,ability,1,Overgrow,97.2%,,,,,,,,
+Simisage,283,ability,2,Gluttony,2.8%,,,,,,,,

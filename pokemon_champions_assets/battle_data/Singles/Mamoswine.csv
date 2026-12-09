@@ -1,36 +1,36 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Mamoswine,63,move,1,Earthquake,98.2%,,,,,,,,
-Mamoswine,63,move,2,Ice Shard,97.9%,,,,,,,,
-Mamoswine,63,move,3,Icicle Crash,48.2%,,,,,,,,
-Mamoswine,63,move,4,Icicle Spear,41.8%,,,,,,,,
+Mamoswine,63,move,2,Ice Shard,98.0%,,,,,,,,
+Mamoswine,63,move,3,Icicle Crash,48.0%,,,,,,,,
+Mamoswine,63,move,4,Icicle Spear,41.9%,,,,,,,,
 Mamoswine,63,move,5,Stealth Rock,35.0%,,,,,,,,
-Mamoswine,63,move,6,Rock Tomb,24.4%,,,,,,,,
-Mamoswine,63,move,7,Endeavor,24.4%,,,,,,,,
+Mamoswine,63,move,6,Endeavor,24.7%,,,,,,,,
+Mamoswine,63,move,7,Rock Tomb,24.3%,,,,,,,,
 Mamoswine,63,move,8,Rock Slide,5.7%,,,,,,,,
-Mamoswine,63,move,9,Superpower,5.3%,,,,,,,,
-Mamoswine,63,move,10,Knock Off,3.7%,,,,,,,,
-Mamoswine,63,held_item,1,Focus Sash,79.7%,,,,,,,,
-Mamoswine,63,held_item,2,Assault Vest,7.3%,,,,,,,,
+Mamoswine,63,move,9,Superpower,5.2%,,,,,,,,
+Mamoswine,63,move,10,Knock Off,3.6%,,,,,,,,
+Mamoswine,63,held_item,1,Focus Sash,80.0%,,,,,,,,
+Mamoswine,63,held_item,2,Assault Vest,7.1%,,,,,,,,
 Mamoswine,63,held_item,3,Choice Band,4.4%,,,,,,,,
 Mamoswine,63,held_item,4,Life Orb,3.6%,,,,,,,,
 Mamoswine,63,held_item,5,Choice Scarf,1.4%,,,,,,,,
 Mamoswine,63,held_item,6,Sitrus Berry,0.8%,,,,,,,,
 Mamoswine,63,held_item,7,Weakness Policy,0.7%,,,,,,,,
-Mamoswine,63,held_item,8,Rocky Helmet,0.3%,,,,,,,,
-Mamoswine,63,held_item,9,Lum Berry,0.3%,,,,,,,,
-Mamoswine,63,held_item,10,Expert Belt,0.3%,,,,,,,,
+Mamoswine,63,held_item,8,Expert Belt,0.3%,,,,,,,,
+Mamoswine,63,held_item,9,Rocky Helmet,0.3%,,,,,,,,
+Mamoswine,63,held_item,10,Lum Berry,0.3%,,,,,,,,
 Mamoswine,63,teammate,1,Primarina,,,,,,,,,
 Mamoswine,63,teammate,2,Golisopod,,,,,,,,,
 Mamoswine,63,teammate,3,Heatran,,,,,,,,,
 Mamoswine,63,teammate,4,Salamence,,,,,,,,,
-Mamoswine,63,teammate,5,Latios,,,,,,,,,
-Mamoswine,63,teammate,6,Mimikyu,,,,,,,,,
+Mamoswine,63,teammate,5,Mimikyu,,,,,,,,,
+Mamoswine,63,teammate,6,Latios,,,,,,,,,
 Mamoswine,63,teammate,7,Charizard,,,,,,,,,
 Mamoswine,63,teammate,8,Dragonite,,,,,,,,,
-Mamoswine,63,teammate,9,Garchomp,,,,,,,,,
-Mamoswine,63,teammate,10,Archaludon,,,,,,,,,
-Mamoswine,63,stat_alignment,1,Adamant,84.1%,Attack,Sp. Atk,,,,,,
-Mamoswine,63,stat_alignment,2,Jolly,12.1%,Speed,Sp. Atk,,,,,,
+Mamoswine,63,teammate,9,Archaludon,,,,,,,,,
+Mamoswine,63,teammate,10,Garchomp,,,,,,,,,
+Mamoswine,63,stat_alignment,1,Adamant,84.3%,Attack,Sp. Atk,,,,,,
+Mamoswine,63,stat_alignment,2,Jolly,11.9%,Speed,Sp. Atk,,,,,,
 Mamoswine,63,stat_alignment,3,Naughty,1.2%,Attack,Sp. Def,,,,,,
 Mamoswine,63,stat_alignment,4,Lonely,0.8%,Attack,Defense,,,,,,
 Mamoswine,63,stat_alignment,5,Impish,0.6%,Defense,Sp. Atk,,,,,,
@@ -39,16 +39,16 @@ Mamoswine,63,stat_alignment,7,Naive,0.2%,Speed,Sp. Def,,,,,,
 Mamoswine,63,stat_alignment,8,Brave,0.2%,Attack,Speed,,,,,,
 Mamoswine,63,stat_alignment,9,Lax,0.1%,Defense,Sp. Def,,,,,,
 Mamoswine,63,stat_alignment,10,Relaxed,0.1%,Defense,Speed,,,,,,
-Mamoswine,63,stat_points,1,,54.0%,,,2,32,0,0,0,32
+Mamoswine,63,stat_points,1,,54.3%,,,2,32,0,0,0,32
 Mamoswine,63,stat_points,2,,14.3%,,,0,32,2,0,0,32
-Mamoswine,63,stat_points,3,,8.1%,,,0,32,0,0,2,32
+Mamoswine,63,stat_points,3,,8.2%,,,0,32,0,0,2,32
 Mamoswine,63,stat_points,4,,2.5%,,,0,32,1,0,1,32
-Mamoswine,63,stat_points,5,,1.6%,,,0,32,0,0,0,32
+Mamoswine,63,stat_points,5,,1.7%,,,0,32,0,0,0,32
 Mamoswine,63,stat_points,6,,1.6%,,,32,32,0,0,0,2
 Mamoswine,63,stat_points,7,,1.1%,,,32,32,2,0,0,0
 Mamoswine,63,stat_points,8,,1.0%,,,32,32,0,0,2,0
 Mamoswine,63,stat_points,9,,0.5%,,,14,32,0,0,19,1
 Mamoswine,63,stat_points,10,,0.4%,,,2,32,0,0,32,0
-Mamoswine,63,ability,1,Oblivious,57.5%,,,,,,,,
-Mamoswine,63,ability,2,Thick Fat,41.9%,,,,,,,,
+Mamoswine,63,ability,1,Oblivious,57.9%,,,,,,,,
+Mamoswine,63,ability,2,Thick Fat,41.5%,,,,,,,,
 Mamoswine,63,ability,3,Snow Cloak,0.6%,,,,,,,,

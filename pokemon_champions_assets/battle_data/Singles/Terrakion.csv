@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Terrakion,66,move,1,Earthquake,91.7%,,,,,,,,
-Terrakion,66,move,2,Head Smash,86.0%,,,,,,,,
-Terrakion,66,move,3,Close Combat,79.1%,,,,,,,,
-Terrakion,66,move,4,Iron Head,32.2%,,,,,,,,
-Terrakion,66,move,5,Rock Blast,25.0%,,,,,,,,
-Terrakion,66,move,6,Sacred Sword,23.1%,,,,,,,,
-Terrakion,66,move,7,Rock Slide,13.1%,,,,,,,,
+Terrakion,66,move,1,Earthquake,91.8%,,,,,,,,
+Terrakion,66,move,2,Head Smash,86.1%,,,,,,,,
+Terrakion,66,move,3,Close Combat,79.0%,,,,,,,,
+Terrakion,66,move,4,Iron Head,32.3%,,,,,,,,
+Terrakion,66,move,5,Rock Blast,24.5%,,,,,,,,
+Terrakion,66,move,6,Sacred Sword,23.2%,,,,,,,,
+Terrakion,66,move,7,Rock Slide,13.4%,,,,,,,,
 Terrakion,66,move,8,Poison Jab,9.7%,,,,,,,,
 Terrakion,66,move,9,Stone Edge,8.0%,,,,,,,,
-Terrakion,66,move,10,Stealth Rock,6.6%,,,,,,,,
-Terrakion,66,held_item,1,Choice Band,66.8%,,,,,,,,
+Terrakion,66,move,10,Stealth Rock,6.5%,,,,,,,,
+Terrakion,66,held_item,1,Choice Band,66.9%,,,,,,,,
 Terrakion,66,held_item,2,Choice Scarf,15.3%,,,,,,,,
-Terrakion,66,held_item,3,Focus Sash,7.3%,,,,,,,,
+Terrakion,66,held_item,3,Focus Sash,7.2%,,,,,,,,
 Terrakion,66,held_item,4,Life Orb,4.9%,,,,,,,,
 Terrakion,66,held_item,5,Assault Vest,1.5%,,,,,,,,
 Terrakion,66,held_item,6,Weakness Policy,0.8%,,,,,,,,
@@ -38,9 +38,9 @@ Terrakion,66,stat_alignment,6,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
 Terrakion,66,stat_alignment,7,Gentle,0.0%,Sp. Def,Defense,,,,,,
 Terrakion,66,stat_alignment,8,Sassy,0.0%,Sp. Def,Speed,,,,,,
 Terrakion,66,stat_alignment,9,Lax,0.0%,Defense,Sp. Def,,,,,,
-Terrakion,66,stat_alignment,10,Serious,0.0%,,,,,,,,
-Terrakion,66,stat_points,1,,58.2%,,,2,32,0,0,0,32
-Terrakion,66,stat_points,2,,25.2%,,,1,32,1,0,0,32
+Terrakion,66,stat_alignment,10,Bashful,0.0%,,,,,,,,
+Terrakion,66,stat_points,1,,58.3%,,,2,32,0,0,0,32
+Terrakion,66,stat_points,2,,24.9%,,,1,32,1,0,0,32
 Terrakion,66,stat_points,3,,7.6%,,,1,32,0,0,1,32
 Terrakion,66,stat_points,4,,1.0%,,,7,32,0,0,0,27
 Terrakion,66,stat_points,5,,0.6%,,,0,32,1,0,1,32
@@ -48,5 +48,5 @@ Terrakion,66,stat_points,6,,0.5%,,,0,32,0,0,2,32
 Terrakion,66,stat_points,7,,0.5%,,,0,32,2,0,0,32
 Terrakion,66,stat_points,8,,0.4%,,,16,18,0,0,0,32
 Terrakion,66,stat_points,9,,0.4%,,,1,32,0,0,0,32
-Terrakion,66,stat_points,10,,0.3%,,,9,32,0,0,0,25
+Terrakion,66,stat_points,10,,0.3%,,,32,32,0,0,0,2
 Terrakion,66,ability,1,Justified,100.0%,,,,,,,,

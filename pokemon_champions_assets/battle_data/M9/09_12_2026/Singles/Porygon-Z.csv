@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Porygon-Z,45,move,1,Ice Beam,87.0%,,,,,,,,
 Porygon-Z,45,move,2,Volt Switch,83.0%,,,,,,,,
-Porygon-Z,45,move,3,Tri Attack,81.4%,,,,,,,,
-Porygon-Z,45,move,4,Dark Pulse,34.9%,,,,,,,,
+Porygon-Z,45,move,3,Tri Attack,81.1%,,,,,,,,
+Porygon-Z,45,move,4,Dark Pulse,35.1%,,,,,,,,
 Porygon-Z,45,move,5,Shadow Ball,29.2%,,,,,,,,
 Porygon-Z,45,move,6,Hyper Beam,26.9%,,,,,,,,
 Porygon-Z,45,move,7,Trick,16.9%,,,,,,,,
-Porygon-Z,45,move,8,Thunderbolt,12.1%,,,,,,,,
-Porygon-Z,45,move,9,Uproar,7.6%,,,,,,,,
+Porygon-Z,45,move,8,Thunderbolt,12.2%,,,,,,,,
+Porygon-Z,45,move,9,Uproar,7.8%,,,,,,,,
 Porygon-Z,45,move,10,Self-Destruct,4.9%,,,,,,,,
-Porygon-Z,45,held_item,1,Choice Scarf,68.4%,,,,,,,,
-Porygon-Z,45,held_item,2,Choice Specs,20.3%,,,,,,,,
+Porygon-Z,45,held_item,1,Choice Scarf,68.5%,,,,,,,,
+Porygon-Z,45,held_item,2,Choice Specs,20.2%,,,,,,,,
 Porygon-Z,45,held_item,3,Focus Sash,2.5%,,,,,,,,
 Porygon-Z,45,held_item,4,Life Orb,1.8%,,,,,,,,
 Porygon-Z,45,held_item,5,Assault Vest,1.8%,,,,,,,,
@@ -30,7 +30,7 @@ Porygon-Z,45,teammate,8,Latios,,,,,,,,,
 Porygon-Z,45,teammate,9,Hippowdon,,,,,,,,,
 Porygon-Z,45,teammate,10,Corviknight,,,,,,,,,
 Porygon-Z,45,stat_alignment,1,Timid,53.1%,Speed,Attack,,,,,,
-Porygon-Z,45,stat_alignment,2,Modest,40.9%,Sp. Atk,Attack,,,,,,
+Porygon-Z,45,stat_alignment,2,Modest,40.8%,Sp. Atk,Attack,,,,,,
 Porygon-Z,45,stat_alignment,3,Naive,1.2%,Speed,Sp. Def,,,,,,
 Porygon-Z,45,stat_alignment,4,Quiet,1.1%,Sp. Atk,Speed,,,,,,
 Porygon-Z,45,stat_alignment,5,Hasty,1.0%,Speed,Defense,,,,,,
@@ -39,8 +39,8 @@ Porygon-Z,45,stat_alignment,7,Rash,0.4%,Sp. Atk,Sp. Def,,,,,,
 Porygon-Z,45,stat_alignment,8,Bold,0.3%,Defense,Attack,,,,,,
 Porygon-Z,45,stat_alignment,9,Calm,0.3%,Sp. Def,Attack,,,,,,
 Porygon-Z,45,stat_alignment,10,Brave,0.2%,Attack,Speed,,,,,,
-Porygon-Z,45,stat_points,1,,35.3%,,,2,0,0,32,0,32
-Porygon-Z,45,stat_points,2,,26.9%,,,1,0,1,32,0,32
+Porygon-Z,45,stat_points,1,,35.5%,,,2,0,0,32,0,32
+Porygon-Z,45,stat_points,2,,26.7%,,,1,0,1,32,0,32
 Porygon-Z,45,stat_points,3,,6.6%,,,1,0,0,32,1,32
 Porygon-Z,45,stat_points,4,,4.3%,,,0,0,2,32,0,32
 Porygon-Z,45,stat_points,5,,3.3%,,,0,0,0,32,2,32
@@ -49,6 +49,6 @@ Porygon-Z,45,stat_points,7,,1.6%,,,0,0,0,32,0,32
 Porygon-Z,45,stat_points,8,,1.6%,,,32,0,2,32,0,0
 Porygon-Z,45,stat_points,9,,0.9%,,,32,0,0,32,0,2
 Porygon-Z,45,stat_points,10,,0.9%,,,0,0,1,32,1,32
-Porygon-Z,45,ability,1,Download,65.1%,,,,,,,,
-Porygon-Z,45,ability,2,Adaptability,33.7%,,,,,,,,
+Porygon-Z,45,ability,1,Download,65.4%,,,,,,,,
+Porygon-Z,45,ability,2,Adaptability,33.5%,,,,,,,,
 Porygon-Z,45,ability,3,Analytic,1.2%,,,,,,,,

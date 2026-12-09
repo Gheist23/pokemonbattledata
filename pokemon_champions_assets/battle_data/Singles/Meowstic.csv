@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowstic,236,move,1,Reflect,66.2%,,,,,,,,
-Meowstic,236,move,2,Yawn,65.0%,,,,,,,,
+Meowstic,236,move,1,Reflect,66.4%,,,,,,,,
+Meowstic,236,move,2,Yawn,64.4%,,,,,,,,
 Meowstic,236,move,3,Light Screen,64.0%,,,,,,,,
-Meowstic,236,move,4,Psychic,21.9%,,,,,,,,
-Meowstic,236,move,5,Psychic Noise,18.0%,,,,,,,,
-Meowstic,236,move,6,Thunder Wave,16.9%,,,,,,,,
-Meowstic,236,move,7,Baton Pass,15.0%,,,,,,,,
-Meowstic,236,move,8,Alluring Voice,14.9%,,,,,,,,
-Meowstic,236,move,9,Calm Mind,13.0%,,,,,,,,
-Meowstic,236,move,10,Wish,12.0%,,,,,,,,
-Meowstic,236,held_item,1,Light Clay,45.4%,,,,,,,,
+Meowstic,236,move,4,Psychic,22.1%,,,,,,,,
+Meowstic,236,move,5,Psychic Noise,17.7%,,,,,,,,
+Meowstic,236,move,6,Thunder Wave,16.6%,,,,,,,,
+Meowstic,236,move,7,Baton Pass,15.7%,,,,,,,,
+Meowstic,236,move,8,Alluring Voice,15.5%,,,,,,,,
+Meowstic,236,move,9,Calm Mind,13.1%,,,,,,,,
+Meowstic,236,move,10,Wish,11.9%,,,,,,,,
+Meowstic,236,held_item,1,Light Clay,45.7%,,,,,,,,
 Meowstic,236,held_item,2,Eject Button,19.0%,,,,,,,,
-Meowstic,236,held_item,3,Meowsticite,17.9%,,,,,,,,
-Meowstic,236,held_item,4,Terrain Extender,8.7%,,,,,,,,
-Meowstic,236,held_item,5,Focus Sash,2.7%,,,,,,,,
-Meowstic,236,held_item,6,Heat Rock,1.4%,,,,,,,,
-Meowstic,236,held_item,7,Sitrus Berry,1.3%,,,,,,,,
+Meowstic,236,held_item,3,Meowsticite,17.7%,,,,,,,,
+Meowstic,236,held_item,4,Terrain Extender,8.5%,,,,,,,,
+Meowstic,236,held_item,5,Focus Sash,2.8%,,,,,,,,
+Meowstic,236,held_item,6,Heat Rock,1.3%,,,,,,,,
+Meowstic,236,held_item,7,Sitrus Berry,1.2%,,,,,,,,
 Meowstic,236,held_item,8,Iron Ball,1.0%,,,,,,,,
 Meowstic,236,held_item,9,Rocky Helmet,0.7%,,,,,,,,
 Meowstic,236,held_item,10,Red Card,0.5%,,,,,,,,
@@ -29,10 +29,10 @@ Meowstic,236,teammate,7,Archaludon,,,,,,,,,
 Meowstic,236,teammate,8,Gengar,,,,,,,,,
 Meowstic,236,teammate,9,Latios,,,,,,,,,
 Meowstic,236,teammate,10,Heatran,,,,,,,,,
-Meowstic,236,stat_alignment,1,Bold,49.6%,Defense,Attack,,,,,,
-Meowstic,236,stat_alignment,2,Calm,25.3%,Sp. Def,Attack,,,,,,
-Meowstic,236,stat_alignment,3,Timid,14.0%,Speed,Attack,,,,,,
-Meowstic,236,stat_alignment,4,Modest,9.1%,Sp. Atk,Attack,,,,,,
+Meowstic,236,stat_alignment,1,Bold,49.2%,Defense,Attack,,,,,,
+Meowstic,236,stat_alignment,2,Calm,25.2%,Sp. Def,Attack,,,,,,
+Meowstic,236,stat_alignment,3,Timid,13.9%,Speed,Attack,,,,,,
+Meowstic,236,stat_alignment,4,Modest,9.8%,Sp. Atk,Attack,,,,,,
 Meowstic,236,stat_alignment,5,Jolly,1.1%,Speed,Sp. Atk,,,,,,
 Meowstic,236,stat_alignment,6,Quiet,0.3%,Sp. Atk,Speed,,,,,,
 Meowstic,236,stat_alignment,7,Sassy,0.2%,Sp. Def,Speed,,,,,,
@@ -40,14 +40,14 @@ Meowstic,236,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Meowstic,236,stat_alignment,9,Hasty,0.1%,Speed,Defense,,,,,,
 Meowstic,236,stat_alignment,10,Rash,0.1%,Sp. Atk,Sp. Def,,,,,,
 Meowstic,236,stat_points,1,,27.8%,,,32,0,32,0,2,0
-Meowstic,236,stat_points,2,,11.7%,,,32,0,24,0,10,0
-Meowstic,236,stat_points,3,,10.0%,,,32,0,21,0,12,1
-Meowstic,236,stat_points,4,,6.7%,,,32,0,25,0,9,0
-Meowstic,236,stat_points,5,,5.9%,,,2,0,0,32,0,32
+Meowstic,236,stat_points,2,,11.6%,,,32,0,24,0,10,0
+Meowstic,236,stat_points,3,,9.9%,,,32,0,21,0,12,1
+Meowstic,236,stat_points,4,,6.6%,,,32,0,25,0,9,0
+Meowstic,236,stat_points,5,,5.8%,,,2,0,0,32,0,32
 Meowstic,236,stat_points,6,,5.2%,,,32,0,2,0,0,32
 Meowstic,236,stat_points,7,,5.2%,,,32,0,5,0,29,0
-Meowstic,236,stat_points,8,,3.1%,,,32,0,2,0,32,0
-Meowstic,236,stat_points,9,,2.8%,,,2,0,32,0,32,0
+Meowstic,236,stat_points,8,,3.0%,,,2,0,32,0,32,0
+Meowstic,236,stat_points,9,,3.0%,,,32,0,2,0,32,0
 Meowstic,236,stat_points,10,,2.0%,,,32,0,14,11,9,0
 Meowstic,236,ability,1,Prankster,97.4%,,,,,,,,
 Meowstic,236,ability,2,Infiltrator,2.4%,,,,,,,,

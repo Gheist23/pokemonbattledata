@@ -1,49 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pikachu,208,move,1,Fake Out,83.3%,,,,,,,,
-Pikachu,208,move,2,Volt Tackle,54.6%,,,,,,,,
-Pikachu,208,move,3,Protect,44.5%,,,,,,,,
-Pikachu,208,move,4,Feint,37.0%,,,,,,,,
-Pikachu,208,move,5,Upper Hand,23.9%,,,,,,,,
-Pikachu,208,move,6,Volt Switch,16.9%,,,,,,,,
-Pikachu,208,move,7,Nuzzle,15.0%,,,,,,,,
-Pikachu,208,move,8,Endeavor,13.5%,,,,,,,,
-Pikachu,208,move,9,Thunder,12.4%,,,,,,,,
-Pikachu,208,move,10,Helping Hand,11.1%,,,,,,,,
-Pikachu,208,held_item,1,Light Ball,76.5%,,,,,,,,
-Pikachu,208,held_item,2,Focus Sash,18.3%,,,,,,,,
-Pikachu,208,held_item,3,Adrenaline Orb,3.4%,,,,,,,,
-Pikachu,208,held_item,4,Choice Scarf,0.8%,,,,,,,,
-Pikachu,208,held_item,5,Magnet,0.6%,,,,,,,,
+Pikachu,208,move,1,Fake Out,83.5%,,,,,,,,
+Pikachu,208,move,2,Volt Tackle,54.8%,,,,,,,,
+Pikachu,208,move,3,Protect,45.1%,,,,,,,,
+Pikachu,208,move,4,Feint,38.0%,,,,,,,,
+Pikachu,208,move,5,Upper Hand,22.7%,,,,,,,,
+Pikachu,208,move,6,Volt Switch,16.8%,,,,,,,,
+Pikachu,208,move,7,Nuzzle,14.6%,,,,,,,,
+Pikachu,208,move,8,Endeavor,13.4%,,,,,,,,
+Pikachu,208,move,9,Thunder,13.0%,,,,,,,,
+Pikachu,208,move,10,Helping Hand,11.3%,,,,,,,,
+Pikachu,208,held_item,1,Light Ball,77.2%,,,,,,,,
+Pikachu,208,held_item,2,Focus Sash,17.8%,,,,,,,,
+Pikachu,208,held_item,3,Adrenaline Orb,3.3%,,,,,,,,
+Pikachu,208,held_item,4,Choice Scarf,0.7%,,,,,,,,
+Pikachu,208,held_item,5,Magnet,0.5%,,,,,,,,
 Pikachu,208,held_item,6,Life Orb,0.5%,,,,,,,,
 Pikachu,208,teammate,1,Whimsicott,,,,,,,,,
 Pikachu,208,teammate,2,Blaziken,,,,,,,,,
-Pikachu,208,teammate,3,Indeedee-F,,,,,,,,,
-Pikachu,208,teammate,4,Rillaboom,,,,,,,,,
-Pikachu,208,teammate,5,Talonflame,,,,,,,,,
+Pikachu,208,teammate,3,Talonflame,,,,,,,,,
+Pikachu,208,teammate,4,Indeedee-F,,,,,,,,,
+Pikachu,208,teammate,5,Rillaboom,,,,,,,,,
 Pikachu,208,teammate,6,Floette-Eternal,,,,,,,,,
 Pikachu,208,teammate,7,Regidrago,,,,,,,,,
 Pikachu,208,teammate,8,Charizard,,,,,,,,,
 Pikachu,208,teammate,9,Dondozo,,,,,,,,,
 Pikachu,208,teammate,10,Kingambit,,,,,,,,,
-Pikachu,208,stat_alignment,1,Jolly,54.0%,Speed,Sp. Atk,,,,,,
-Pikachu,208,stat_alignment,2,Naive,12.5%,Speed,Sp. Def,,,,,,
-Pikachu,208,stat_alignment,3,Timid,12.3%,Speed,Attack,,,,,,
-Pikachu,208,stat_alignment,4,Modest,12.1%,Sp. Atk,Attack,,,,,,
-Pikachu,208,stat_alignment,5,Adamant,3.9%,Attack,Sp. Atk,,,,,,
-Pikachu,208,stat_alignment,6,Naughty,2.0%,Attack,Sp. Def,,,,,,
-Pikachu,208,stat_alignment,7,Brave,0.8%,Attack,Speed,,,,,,
+Pikachu,208,stat_alignment,1,Jolly,52.7%,Speed,Sp. Atk,,,,,,
+Pikachu,208,stat_alignment,2,Naive,13.0%,Speed,Sp. Def,,,,,,
+Pikachu,208,stat_alignment,3,Timid,12.4%,Speed,Attack,,,,,,
+Pikachu,208,stat_alignment,4,Modest,11.8%,Sp. Atk,Attack,,,,,,
+Pikachu,208,stat_alignment,5,Adamant,4.9%,Attack,Sp. Atk,,,,,,
+Pikachu,208,stat_alignment,6,Naughty,1.9%,Attack,Sp. Def,,,,,,
+Pikachu,208,stat_alignment,7,Brave,1.0%,Attack,Speed,,,,,,
 Pikachu,208,stat_alignment,8,Calm,0.8%,Sp. Def,Attack,,,,,,
-Pikachu,208,stat_alignment,9,Serious,0.8%,,,,,,,,
+Pikachu,208,stat_alignment,9,Serious,0.7%,,,,,,,,
 Pikachu,208,stat_alignment,10,Rash,0.3%,Sp. Atk,Sp. Def,,,,,,
-Pikachu,208,stat_points,1,,19.1%,,,1,32,1,0,0,32
-Pikachu,208,stat_points,2,,15.8%,,,2,32,0,0,0,32
-Pikachu,208,stat_points,3,,12.1%,,,0,32,2,0,0,32
-Pikachu,208,stat_points,4,,7.5%,,,0,32,0,0,2,32
-Pikachu,208,stat_points,5,,6.6%,,,0,2,0,32,0,32
-Pikachu,208,stat_points,6,,5.8%,,,0,0,0,32,2,32
-Pikachu,208,stat_points,7,,4.6%,,,2,0,0,32,0,32
-Pikachu,208,stat_points,8,,3.9%,,,11,0,0,32,0,23
-Pikachu,208,stat_points,9,,3.9%,,,32,0,2,0,0,32
-Pikachu,208,stat_points,10,,2.8%,,,0,0,0,32,0,32
+Pikachu,208,stat_points,1,,18.5%,,,1,32,1,0,0,32
+Pikachu,208,stat_points,2,,16.5%,,,2,32,0,0,0,32
+Pikachu,208,stat_points,3,,12.0%,,,0,32,2,0,0,32
+Pikachu,208,stat_points,4,,7.7%,,,0,32,0,0,2,32
+Pikachu,208,stat_points,5,,7.3%,,,0,2,0,32,0,32
+Pikachu,208,stat_points,6,,5.5%,,,0,0,0,32,2,32
+Pikachu,208,stat_points,7,,4.7%,,,2,0,0,32,0,32
+Pikachu,208,stat_points,8,,3.7%,,,11,0,0,32,0,23
+Pikachu,208,stat_points,9,,3.7%,,,32,0,2,0,0,32
+Pikachu,208,stat_points,10,,2.7%,,,0,0,0,32,0,32
 Pikachu,208,ability,1,Lightning Rod,97.4%,,,,,,,,
 Pikachu,208,ability,2,Static,2.6%,,,,,,,,

@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Gholdengo,21,move,1,Shadow Ball,99.1%,,,,,,,,
-Gholdengo,21,move,2,Make It Rain,87.0%,,,,,,,,
-Gholdengo,21,move,3,Thunderbolt,61.0%,,,,,,,,
-Gholdengo,21,move,4,Trick,43.2%,,,,,,,,
-Gholdengo,21,move,5,Nasty Plot,36.3%,,,,,,,,
+Gholdengo,21,move,2,Make It Rain,87.1%,,,,,,,,
+Gholdengo,21,move,3,Thunderbolt,61.1%,,,,,,,,
+Gholdengo,21,move,4,Trick,43.3%,,,,,,,,
+Gholdengo,21,move,5,Nasty Plot,36.2%,,,,,,,,
 Gholdengo,21,move,6,Recover,30.1%,,,,,,,,
-Gholdengo,21,move,7,Focus Blast,13.7%,,,,,,,,
+Gholdengo,21,move,7,Focus Blast,13.6%,,,,,,,,
 Gholdengo,21,move,8,Flash Cannon,10.2%,,,,,,,,
 Gholdengo,21,move,9,Power Gem,5.1%,,,,,,,,
 Gholdengo,21,move,10,Dazzling Gleam,3.1%,,,,,,,,
-Gholdengo,21,held_item,1,Choice Specs,31.4%,,,,,,,,
+Gholdengo,21,held_item,1,Choice Specs,31.5%,,,,,,,,
 Gholdengo,21,held_item,2,Choice Scarf,26.6%,,,,,,,,
 Gholdengo,21,held_item,3,Air Balloon,19.6%,,,,,,,,
 Gholdengo,21,held_item,4,Leftovers,11.3%,,,,,,,,
@@ -33,8 +33,8 @@ Gholdengo,21,stat_alignment,1,Modest,53.5%,Sp. Atk,Attack,,,,,,
 Gholdengo,21,stat_alignment,2,Timid,34.0%,Speed,Attack,,,,,,
 Gholdengo,21,stat_alignment,3,Calm,6.9%,Sp. Def,Attack,,,,,,
 Gholdengo,21,stat_alignment,4,Bold,5.2%,Defense,Attack,,,,,,
-Gholdengo,21,stat_alignment,5,Quiet,0.1%,Sp. Atk,Speed,,,,,,
-Gholdengo,21,stat_alignment,6,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Gholdengo,21,stat_alignment,5,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Gholdengo,21,stat_alignment,6,Quiet,0.1%,Sp. Atk,Speed,,,,,,
 Gholdengo,21,stat_alignment,7,Hasty,0.1%,Speed,Defense,,,,,,
 Gholdengo,21,stat_alignment,8,Relaxed,0.0%,Defense,Speed,,,,,,
 Gholdengo,21,stat_alignment,9,Gentle,0.0%,Sp. Def,Defense,,,,,,
@@ -47,6 +47,6 @@ Gholdengo,21,stat_points,5,,1.7%,,,32,0,0,32,0,2
 Gholdengo,21,stat_points,6,,1.6%,,,29,0,0,27,0,10
 Gholdengo,21,stat_points,7,,1.5%,,,32,0,0,32,2,0
 Gholdengo,21,stat_points,8,,1.4%,,,0,0,2,32,0,32
-Gholdengo,21,stat_points,9,,1.2%,,,0,0,0,32,2,32
+Gholdengo,21,stat_points,9,,1.3%,,,0,0,0,32,2,32
 Gholdengo,21,stat_points,10,,1.1%,,,32,0,2,32,0,0
 Gholdengo,21,ability,1,Good as Gold,100.0%,,,,,,,,

@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Kangaskhan,96,move,1,Fake Out,96.3%,,,,,,,,
-Kangaskhan,96,move,2,Double-Edge,51.0%,,,,,,,,
-Kangaskhan,96,move,3,Last Resort,37.4%,,,,,,,,
+Kangaskhan,96,move,2,Double-Edge,51.2%,,,,,,,,
+Kangaskhan,96,move,3,Last Resort,37.3%,,,,,,,,
 Kangaskhan,96,move,4,Sucker Punch,28.0%,,,,,,,,
-Kangaskhan,96,move,5,Hammer Arm,21.3%,,,,,,,,
-Kangaskhan,96,move,6,Drain Punch,17.0%,,,,,,,,
-Kangaskhan,96,move,7,Ice Punch,16.3%,,,,,,,,
+Kangaskhan,96,move,5,Hammer Arm,21.2%,,,,,,,,
+Kangaskhan,96,move,6,Drain Punch,17.3%,,,,,,,,
+Kangaskhan,96,move,7,Ice Punch,16.7%,,,,,,,,
 Kangaskhan,96,move,8,Low Kick,11.9%,,,,,,,,
-Kangaskhan,96,move,9,Protect,11.7%,,,,,,,,
+Kangaskhan,96,move,9,Protect,11.4%,,,,,,,,
 Kangaskhan,96,move,10,Body Slam,7.2%,,,,,,,,
-Kangaskhan,96,held_item,1,Kangaskhanite,51.1%,,,,,,,,
-Kangaskhan,96,held_item,2,Silk Scarf,25.9%,,,,,,,,
-Kangaskhan,96,held_item,3,Life Orb,12.4%,,,,,,,,
-Kangaskhan,96,held_item,4,Assault Vest,3.6%,,,,,,,,
+Kangaskhan,96,held_item,1,Kangaskhanite,51.3%,,,,,,,,
+Kangaskhan,96,held_item,2,Silk Scarf,25.4%,,,,,,,,
+Kangaskhan,96,held_item,3,Life Orb,12.5%,,,,,,,,
+Kangaskhan,96,held_item,4,Assault Vest,3.8%,,,,,,,,
 Kangaskhan,96,held_item,5,Sitrus Berry,1.1%,,,,,,,,
 Kangaskhan,96,held_item,6,Chople Berry,0.8%,,,,,,,,
 Kangaskhan,96,held_item,7,Eject Button,0.7%,,,,,,,,
-Kangaskhan,96,held_item,8,Iron Ball,0.7%,,,,,,,,
+Kangaskhan,96,held_item,8,Iron Ball,0.6%,,,,,,,,
 Kangaskhan,96,held_item,9,Flame Orb,0.6%,,,,,,,,
 Kangaskhan,96,held_item,10,Metronome,0.3%,,,,,,,,
 Kangaskhan,96,teammate,1,Farigiraf,,,,,,,,,
@@ -27,10 +27,10 @@ Kangaskhan,96,teammate,5,Primarina,,,,,,,,,
 Kangaskhan,96,teammate,6,Camerupt,,,,,,,,,
 Kangaskhan,96,teammate,7,Regidrago,,,,,,,,,
 Kangaskhan,96,teammate,8,Basculegion,,,,,,,,,
-Kangaskhan,96,teammate,9,Golisopod,,,,,,,,,
-Kangaskhan,96,teammate,10,Sylveon,,,,,,,,,
-Kangaskhan,96,stat_alignment,1,Adamant,55.1%,Attack,Sp. Atk,,,,,,
-Kangaskhan,96,stat_alignment,2,Brave,38.7%,Attack,Speed,,,,,,
+Kangaskhan,96,teammate,9,Sylveon,,,,,,,,,
+Kangaskhan,96,teammate,10,Golisopod,,,,,,,,,
+Kangaskhan,96,stat_alignment,1,Adamant,55.5%,Attack,Sp. Atk,,,,,,
+Kangaskhan,96,stat_alignment,2,Brave,38.2%,Attack,Speed,,,,,,
 Kangaskhan,96,stat_alignment,3,Jolly,4.3%,Speed,Sp. Atk,,,,,,
 Kangaskhan,96,stat_alignment,4,Relaxed,0.6%,Defense,Speed,,,,,,
 Kangaskhan,96,stat_alignment,5,Impish,0.3%,Defense,Sp. Atk,,,,,,
@@ -38,17 +38,17 @@ Kangaskhan,96,stat_alignment,6,Lonely,0.3%,Attack,Defense,,,,,,
 Kangaskhan,96,stat_alignment,7,Gentle,0.2%,Sp. Def,Defense,,,,,,
 Kangaskhan,96,stat_alignment,8,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
 Kangaskhan,96,stat_alignment,9,Sassy,0.1%,Sp. Def,Speed,,,,,,
-Kangaskhan,96,stat_alignment,10,Naughty,0.1%,Attack,Sp. Def,,,,,,
-Kangaskhan,96,stat_points,1,,19.4%,,,32,32,2,0,0,0
-Kangaskhan,96,stat_points,2,,15.3%,,,32,32,1,0,1,0
-Kangaskhan,96,stat_points,3,,7.7%,,,32,32,0,0,2,0
-Kangaskhan,96,stat_points,4,,7.5%,,,2,32,0,0,0,32
-Kangaskhan,96,stat_points,5,,4.5%,,,32,32,0,0,0,2
-Kangaskhan,96,stat_points,6,,2.1%,,,30,32,2,0,2,0
-Kangaskhan,96,stat_points,7,,1.9%,,,31,32,3,0,0,0
-Kangaskhan,96,stat_points,8,,1.8%,,,29,32,5,0,0,0
-Kangaskhan,96,stat_points,9,,1.8%,,,32,32,0,0,0,0
+Kangaskhan,96,stat_alignment,10,Naive,0.1%,Speed,Sp. Def,,,,,,
+Kangaskhan,96,stat_points,1,,19.6%,,,32,32,2,0,0,0
+Kangaskhan,96,stat_points,2,,15.5%,,,32,32,1,0,1,0
+Kangaskhan,96,stat_points,3,,7.7%,,,2,32,0,0,0,32
+Kangaskhan,96,stat_points,4,,7.6%,,,32,32,0,0,2,0
+Kangaskhan,96,stat_points,5,,4.4%,,,32,32,0,0,0,2
+Kangaskhan,96,stat_points,6,,2.0%,,,30,32,2,0,2,0
+Kangaskhan,96,stat_points,7,,1.8%,,,31,32,3,0,0,0
+Kangaskhan,96,stat_points,8,,1.7%,,,32,32,0,0,0,0
+Kangaskhan,96,stat_points,9,,1.7%,,,29,32,5,0,0,0
 Kangaskhan,96,stat_points,10,,1.4%,,,29,32,0,0,5,0
-Kangaskhan,96,ability,1,Scrappy,92.8%,,,,,,,,
-Kangaskhan,96,ability,2,Inner Focus,7.1%,,,,,,,,
+Kangaskhan,96,ability,1,Scrappy,92.6%,,,,,,,,
+Kangaskhan,96,ability,2,Inner Focus,7.3%,,,,,,,,
 Kangaskhan,96,ability,3,Early Bird,0.1%,,,,,,,,

@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Indeedee,49,move,1,Expanding Force,99.1%,,,,,,,,
-Indeedee,49,move,2,Trick Room,42.7%,,,,,,,,
-Indeedee,49,move,3,Mystical Fire,39.6%,,,,,,,,
+Indeedee,49,move,2,Trick Room,42.6%,,,,,,,,
+Indeedee,49,move,3,Mystical Fire,39.7%,,,,,,,,
 Indeedee,49,move,4,Protect,32.9%,,,,,,,,
 Indeedee,49,move,5,Hyper Voice,31.3%,,,,,,,,
 Indeedee,49,move,6,Dazzling Gleam,29.9%,,,,,,,,
@@ -10,10 +10,10 @@ Indeedee,49,move,8,Imprison,28.9%,,,,,,,,
 Indeedee,49,move,9,Shadow Ball,13.8%,,,,,,,,
 Indeedee,49,move,10,Helping Hand,11.9%,,,,,,,,
 Indeedee,49,held_item,1,Choice Scarf,36.1%,,,,,,,,
-Indeedee,49,held_item,2,Focus Sash,24.1%,,,,,,,,
-Indeedee,49,held_item,3,Choice Specs,15.6%,,,,,,,,
+Indeedee,49,held_item,2,Focus Sash,24.0%,,,,,,,,
+Indeedee,49,held_item,3,Choice Specs,15.5%,,,,,,,,
 Indeedee,49,held_item,4,Psychic Seed,8.0%,,,,,,,,
-Indeedee,49,held_item,5,Life Orb,3.4%,,,,,,,,
+Indeedee,49,held_item,5,Life Orb,3.5%,,,,,,,,
 Indeedee,49,held_item,6,Twisted Spoon,3.1%,,,,,,,,
 Indeedee,49,held_item,7,Colbur Berry,2.0%,,,,,,,,
 Indeedee,49,held_item,8,Sitrus Berry,1.9%,,,,,,,,
@@ -30,7 +30,7 @@ Indeedee,49,teammate,8,Heatran,,,,,,,,,
 Indeedee,49,teammate,9,Terrakion,,,,,,,,,
 Indeedee,49,teammate,10,Gardevoir,,,,,,,,,
 Indeedee,49,stat_alignment,1,Timid,44.8%,Speed,Attack,,,,,,
-Indeedee,49,stat_alignment,2,Modest,43.5%,Sp. Atk,Attack,,,,,,
+Indeedee,49,stat_alignment,2,Modest,43.4%,Sp. Atk,Attack,,,,,,
 Indeedee,49,stat_alignment,3,Quiet,4.3%,Sp. Atk,Speed,,,,,,
 Indeedee,49,stat_alignment,4,Bold,2.7%,Defense,Attack,,,,,,
 Indeedee,49,stat_alignment,5,Relaxed,1.4%,Defense,Speed,,,,,,
@@ -41,12 +41,12 @@ Indeedee,49,stat_alignment,9,Hasty,0.4%,Speed,Defense,,,,,,
 Indeedee,49,stat_alignment,10,Naive,0.3%,Speed,Sp. Def,,,,,,
 Indeedee,49,stat_points,1,,53.9%,,,2,0,0,32,0,32
 Indeedee,49,stat_points,2,,8.6%,,,0,0,2,32,0,32
-Indeedee,49,stat_points,3,,8.2%,,,0,0,0,32,2,32
+Indeedee,49,stat_points,3,,8.1%,,,0,0,0,32,2,32
 Indeedee,49,stat_points,4,,2.4%,,,32,0,2,32,0,0
 Indeedee,49,stat_points,5,,2.1%,,,0,0,0,32,0,32
 Indeedee,49,stat_points,6,,1.2%,,,2,0,32,32,0,0
-Indeedee,49,stat_points,7,,0.8%,,,32,0,0,32,2,0
-Indeedee,49,stat_points,8,,0.8%,,,0,0,32,32,2,0
+Indeedee,49,stat_points,7,,0.8%,,,0,0,32,32,2,0
+Indeedee,49,stat_points,8,,0.8%,,,32,0,0,32,2,0
 Indeedee,49,stat_points,9,,0.8%,,,32,0,0,32,0,2
 Indeedee,49,stat_points,10,,0.7%,,,1,0,1,32,0,32
 Indeedee,49,ability,1,Psychic Surge,99.8%,,,,,,,,

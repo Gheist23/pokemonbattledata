@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Typhlosion,221,move,1,Scorching Sands,80.8%,,,,,,,,
-Typhlosion,221,move,2,Eruption,62.0%,,,,,,,,
-Typhlosion,221,move,3,Flamethrower,53.5%,,,,,,,,
+Typhlosion,221,move,2,Eruption,61.9%,,,,,,,,
+Typhlosion,221,move,3,Flamethrower,53.4%,,,,,,,,
 Typhlosion,221,move,4,Burn Up,36.2%,,,,,,,,
 Typhlosion,221,move,5,Endeavor,30.7%,,,,,,,,
-Typhlosion,221,move,6,Solar Beam,21.4%,,,,,,,,
+Typhlosion,221,move,6,Solar Beam,21.3%,,,,,,,,
 Typhlosion,221,move,7,Shadow Ball,18.1%,,,,,,,,
-Typhlosion,221,move,8,Focus Blast,15.7%,,,,,,,,
+Typhlosion,221,move,8,Focus Blast,15.8%,,,,,,,,
 Typhlosion,221,move,9,Overheat,13.5%,,,,,,,,
 Typhlosion,221,move,10,Quick Attack,11.9%,,,,,,,,
 Typhlosion,221,held_item,1,Focus Sash,28.8%,,,,,,,,
@@ -29,7 +29,7 @@ Typhlosion,221,teammate,7,Baxcalibur,,,,,,,,,
 Typhlosion,221,teammate,8,Lucario,,,,,,,,,
 Typhlosion,221,teammate,9,Mimikyu,,,,,,,,,
 Typhlosion,221,teammate,10,Manectric,,,,,,,,,
-Typhlosion,221,stat_alignment,1,Timid,47.1%,Speed,Attack,,,,,,
+Typhlosion,221,stat_alignment,1,Timid,47.0%,Speed,Attack,,,,,,
 Typhlosion,221,stat_alignment,2,Modest,41.8%,Sp. Atk,Attack,,,,,,
 Typhlosion,221,stat_alignment,3,Mild,2.2%,Sp. Atk,Defense,,,,,,
 Typhlosion,221,stat_alignment,4,Rash,2.1%,Sp. Atk,Sp. Def,,,,,,
@@ -39,10 +39,10 @@ Typhlosion,221,stat_alignment,7,Hasty,1.2%,Speed,Defense,,,,,,
 Typhlosion,221,stat_alignment,8,Naughty,1.2%,Attack,Sp. Def,,,,,,
 Typhlosion,221,stat_alignment,9,Jolly,0.6%,Speed,Sp. Atk,,,,,,
 Typhlosion,221,stat_alignment,10,Serious,0.1%,,,,,,,,
-Typhlosion,221,stat_points,1,,48.4%,,,2,0,0,32,0,32
-Typhlosion,221,stat_points,2,,22.4%,,,0,0,0,32,2,32
+Typhlosion,221,stat_points,1,,48.3%,,,2,0,0,32,0,32
+Typhlosion,221,stat_points,2,,22.3%,,,0,0,0,32,2,32
 Typhlosion,221,stat_points,3,,5.1%,,,0,0,2,32,0,32
-Typhlosion,221,stat_points,4,,3.3%,,,0,2,0,32,0,32
+Typhlosion,221,stat_points,4,,3.4%,,,0,2,0,32,0,32
 Typhlosion,221,stat_points,5,,2.3%,,,2,0,2,32,0,30
 Typhlosion,221,stat_points,6,,2.0%,,,4,0,0,32,0,30
 Typhlosion,221,stat_points,7,,1.8%,,,0,0,2,32,32,0

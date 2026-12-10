@@ -1,47 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Watchog,267,move,1,Ice Punch,86.8%,,,,,,,,
-Watchog,267,move,2,Gunk Shot,71.3%,,,,,,,,
-Watchog,267,move,3,Fire Punch,44.3%,,,,,,,,
-Watchog,267,move,4,Seed Bomb,38.1%,,,,,,,,
-Watchog,267,move,5,Thunder Punch,37.8%,,,,,,,,
-Watchog,267,move,6,Giga Impact,35.3%,,,,,,,,
-Watchog,267,move,7,Super Fang,15.5%,,,,,,,,
-Watchog,267,move,8,Fling,12.9%,,,,,,,,
-Watchog,267,move,9,Stomping Tantrum,12.6%,,,,,,,,
-Watchog,267,move,10,Shadow Ball,11.6%,,,,,,,,
-Watchog,267,held_item,1,Life Orb,38.6%,,,,,,,,
-Watchog,267,held_item,2,Focus Sash,35.9%,,,,,,,,
-Watchog,267,held_item,3,Choice Specs,11.9%,,,,,,,,
-Watchog,267,held_item,4,Silk Scarf,9.1%,,,,,,,,
-Watchog,267,held_item,5,Zoom Lens,3.0%,,,,,,,,
-Watchog,267,held_item,6,Iron Ball,0.5%,,,,,,,,
-Watchog,267,held_item,7,Light Ball,0.3%,,,,,,,,
-Watchog,267,held_item,8,Choice Band,0.2%,,,,,,,,
-Watchog,267,held_item,9,Wide Lens,0.2%,,,,,,,,
-Watchog,267,held_item,10,Choice Scarf,0.2%,,,,,,,,
-Watchog,267,teammate,1,Gholdengo,,,,,,,,,
-Watchog,267,teammate,2,Garchomp,,,,,,,,,
-Watchog,267,teammate,3,Regieleki,,,,,,,,,
-Watchog,267,teammate,4,Golisopod,,,,,,,,,
-Watchog,267,teammate,5,Meowscarada,,,,,,,,,
-Watchog,267,teammate,6,Azumarill,,,,,,,,,
-Watchog,267,teammate,7,Primarina,,,,,,,,,
-Watchog,267,teammate,8,Heatran,,,,,,,,,
-Watchog,267,teammate,9,Cinderace,,,,,,,,,
-Watchog,267,teammate,10,Salamence,,,,,,,,,
-Watchog,267,stat_alignment,1,Adamant,83.0%,Attack,Sp. Atk,,,,,,
-Watchog,267,stat_alignment,2,Bold,11.6%,Defense,Attack,,,,,,
-Watchog,267,stat_alignment,3,Brave,4.4%,Attack,Speed,,,,,,
-Watchog,267,stat_alignment,4,Naughty,0.9%,Attack,Sp. Def,,,,,,
-Watchog,267,stat_points,1,,37.7%,,,32,2,32,0,0,0
-Watchog,267,stat_points,2,,34.7%,,,2,32,0,0,0,32
-Watchog,267,stat_points,3,,11.6%,,,2,0,32,0,32,0
-Watchog,267,stat_points,4,,9.4%,,,32,32,1,0,1,0
-Watchog,267,stat_points,5,,4.1%,,,32,32,2,0,0,0
-Watchog,267,stat_points,6,,1.7%,,,32,32,0,0,0,2
-Watchog,267,stat_points,7,,0.5%,,,0,32,32,0,0,2
-Watchog,267,stat_points,8,,0.2%,,,2,32,32,0,0,0
-Watchog,267,stat_points,9,,0.2%,,,30,32,0,0,0,4
-Watchog,267,ability,1,Analytic,87.9%,,,,,,,,
-Watchog,267,ability,2,Illuminate,11.9%,,,,,,,,
-Watchog,267,ability,3,Keen Eye,0.2%,,,,,,,,
+Watchog,270,move,1,Ice Punch,84.6%,,,,,,,,
+Watchog,270,move,2,Gunk Shot,66.5%,,,,,,,,
+Watchog,270,move,3,Fire Punch,47.8%,,,,,,,,
+Watchog,270,move,4,Giga Impact,35.4%,,,,,,,,
+Watchog,270,move,5,Seed Bomb,35.1%,,,,,,,,
+Watchog,270,move,6,Thunder Punch,34.8%,,,,,,,,
+Watchog,270,move,7,Super Fang,17.6%,,,,,,,,
+Watchog,270,move,8,Stomping Tantrum,15.3%,,,,,,,,
+Watchog,270,move,9,Double-Edge,12.3%,,,,,,,,
+Watchog,270,move,10,Fling,11.8%,,,,,,,,
+Watchog,270,held_item,1,Life Orb,35.5%,,,,,,,,
+Watchog,270,held_item,2,Focus Sash,33.8%,,,,,,,,
+Watchog,270,held_item,3,Choice Specs,11.0%,,,,,,,,
+Watchog,270,held_item,4,Silk Scarf,8.5%,,,,,,,,
+Watchog,270,held_item,5,Zoom Lens,3.8%,,,,,,,,
+Watchog,270,held_item,6,Assault Vest,3.0%,,,,,,,,
+Watchog,270,held_item,7,Scope Lens,1.6%,,,,,,,,
+Watchog,270,held_item,8,Red Card,1.4%,,,,,,,,
+Watchog,270,held_item,9,Iron Ball,0.4%,,,,,,,,
+Watchog,270,held_item,10,Focus Band,0.3%,,,,,,,,
+Watchog,270,teammate,1,Garchomp,,,,,,,,,
+Watchog,270,teammate,2,Gholdengo,,,,,,,,,
+Watchog,270,teammate,3,Regieleki,,,,,,,,,
+Watchog,270,teammate,4,Golisopod,,,,,,,,,
+Watchog,270,teammate,5,Meowscarada,,,,,,,,,
+Watchog,270,teammate,6,Azumarill,,,,,,,,,
+Watchog,270,teammate,7,Primarina,,,,,,,,,
+Watchog,270,teammate,8,Heatran,,,,,,,,,
+Watchog,270,teammate,9,Cinderace,,,,,,,,,
+Watchog,270,teammate,10,Salamence,,,,,,,,,
+Watchog,270,stat_alignment,1,Adamant,82.0%,Attack,Sp. Atk,,,,,,
+Watchog,270,stat_alignment,2,Bold,10.7%,Defense,Attack,,,,,,
+Watchog,270,stat_alignment,3,Brave,5.1%,Attack,Speed,,,,,,
+Watchog,270,stat_alignment,4,Impish,1.4%,Defense,Sp. Atk,,,,,,
+Watchog,270,stat_alignment,5,Naughty,0.9%,Attack,Sp. Def,,,,,,
+Watchog,270,stat_points,1,,34.6%,,,32,2,32,0,0,0
+Watchog,270,stat_points,2,,32.6%,,,2,32,0,0,0,32
+Watchog,270,stat_points,3,,11.7%,,,32,32,1,0,1,0
+Watchog,270,stat_points,4,,10.7%,,,2,0,32,0,32,0
+Watchog,270,stat_points,5,,4.8%,,,32,32,2,0,0,0
+Watchog,270,stat_points,6,,1.9%,,,19,15,32,0,0,0
+Watchog,270,stat_points,7,,1.6%,,,32,32,0,0,0,2
+Watchog,270,stat_points,8,,1.4%,,,0,0,32,0,0,32
+Watchog,270,stat_points,9,,0.4%,,,0,32,32,0,0,2
+Watchog,270,stat_points,10,,0.1%,,,2,32,32,0,0,0
+Watchog,270,ability,1,Analytic,87.4%,,,,,,,,
+Watchog,270,ability,2,Illuminate,11.0%,,,,,,,,
+Watchog,270,ability,3,Keen Eye,1.6%,,,,,,,,

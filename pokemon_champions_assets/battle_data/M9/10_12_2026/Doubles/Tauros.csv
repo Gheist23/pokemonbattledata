@@ -1,45 +1,47 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Tauros,277,move,1,Throat Chop,74.1%,,,,,,,,
-Tauros,277,move,2,Rock Slide,61.3%,,,,,,,,
-Tauros,277,move,3,Iron Head,47.6%,,,,,,,,
-Tauros,277,move,4,Raging Bull,38.7%,,,,,,,,
-Tauros,277,move,5,Zen Headbutt,38.2%,,,,,,,,
-Tauros,277,move,6,Stone Edge,31.6%,,,,,,,,
-Tauros,277,move,7,Wild Charge,31.6%,,,,,,,,
-Tauros,277,move,8,Earthquake,15.1%,,,,,,,,
-Tauros,277,move,9,Body Slam,14.2%,,,,,,,,
-Tauros,277,move,10,Close Combat,10.4%,,,,,,,,
-Tauros,277,held_item,1,Life Orb,45.3%,,,,,,,,
-Tauros,277,held_item,2,Sitrus Berry,28.3%,,,,,,,,
-Tauros,277,held_item,3,Choice Scarf,9.9%,,,,,,,,
-Tauros,277,held_item,4,Assault Vest,9.4%,,,,,,,,
-Tauros,277,held_item,5,Choice Band,4.2%,,,,,,,,
-Tauros,277,held_item,6,Mirror Herb,1.9%,,,,,,,,
-Tauros,277,held_item,7,Chople Berry,0.9%,,,,,,,,
-Tauros,277,teammate,1,Primarina,,,,,,,,,
-Tauros,277,teammate,2,Heatran,,,,,,,,,
-Tauros,277,teammate,3,Scizor,,,,,,,,,
-Tauros,277,teammate,4,Latios,,,,,,,,,
-Tauros,277,teammate,5,Rillaboom,,,,,,,,,
-Tauros,277,teammate,6,Kingambit,,,,,,,,,
-Tauros,277,teammate,7,Metagross,,,,,,,,,
-Tauros,277,teammate,8,Malamar,,,,,,,,,
-Tauros,277,teammate,9,Sableye,,,,,,,,,
-Tauros,277,teammate,10,Whimsicott,,,,,,,,,
-Tauros,277,stat_alignment,1,Jolly,49.1%,Speed,Sp. Atk,,,,,,
-Tauros,277,stat_alignment,2,Adamant,45.8%,Attack,Sp. Atk,,,,,,
-Tauros,277,stat_alignment,3,Impish,4.2%,Defense,Sp. Atk,,,,,,
-Tauros,277,stat_alignment,4,Naive,0.5%,Speed,Sp. Def,,,,,,
-Tauros,277,stat_alignment,5,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
-Tauros,277,stat_points,1,,75.9%,,,2,32,0,0,0,32
-Tauros,277,stat_points,2,,7.5%,,,11,32,0,0,0,23
-Tauros,277,stat_points,3,,6.1%,,,0,32,0,0,2,32
-Tauros,277,stat_points,4,,4.2%,,,21,21,0,0,21,3
-Tauros,277,stat_points,5,,2.4%,,,1,32,0,0,2,31
-Tauros,277,stat_points,6,,2.4%,,,3,32,2,0,3,26
-Tauros,277,stat_points,7,,0.5%,,,0,2,0,32,0,32
-Tauros,277,stat_points,8,,0.5%,,,0,32,8,0,0,26
-Tauros,277,stat_points,9,,0.5%,,,15,0,19,0,32,0
-Tauros,277,ability,1,Sheer Force,49.5%,,,,,,,,
-Tauros,277,ability,2,Intimidate,41.0%,,,,,,,,
-Tauros,277,ability,3,Anger Point,9.4%,,,,,,,,
+Tauros,275,move,1,Rock Slide,62.5%,,,,,,,,
+Tauros,275,move,2,Throat Chop,55.7%,,,,,,,,
+Tauros,275,move,3,Iron Head,50.5%,,,,,,,,
+Tauros,275,move,4,Zen Headbutt,39.2%,,,,,,,,
+Tauros,275,move,5,Raging Bull,35.7%,,,,,,,,
+Tauros,275,move,6,Stone Edge,30.2%,,,,,,,,
+Tauros,275,move,7,Wild Charge,30.2%,,,,,,,,
+Tauros,275,move,8,Body Slam,24.4%,,,,,,,,
+Tauros,275,move,9,High Horsepower,13.4%,,,,,,,,
+Tauros,275,move,10,Earthquake,11.3%,,,,,,,,
+Tauros,275,held_item,1,Life Orb,44.0%,,,,,,,,
+Tauros,275,held_item,2,Sitrus Berry,22.7%,,,,,,,,
+Tauros,275,held_item,3,Assault Vest,14.1%,,,,,,,,
+Tauros,275,held_item,4,Choice Band,9.3%,,,,,,,,
+Tauros,275,held_item,5,Choice Scarf,7.6%,,,,,,,,
+Tauros,275,held_item,6,Mirror Herb,1.4%,,,,,,,,
+Tauros,275,held_item,7,Chople Berry,0.7%,,,,,,,,
+Tauros,275,held_item,8,Leftovers,0.3%,,,,,,,,
+Tauros,275,teammate,1,Primarina,,,,,,,,,
+Tauros,275,teammate,2,Heatran,,,,,,,,,
+Tauros,275,teammate,3,Latios,,,,,,,,,
+Tauros,275,teammate,4,Rillaboom,,,,,,,,,
+Tauros,275,teammate,5,Scizor,,,,,,,,,
+Tauros,275,teammate,6,Kingambit,,,,,,,,,
+Tauros,275,teammate,7,Metagross,,,,,,,,,
+Tauros,275,teammate,8,Sneasler,,,,,,,,,
+Tauros,275,teammate,9,Malamar,,,,,,,,,
+Tauros,275,teammate,10,Whimsicott,,,,,,,,,
+Tauros,275,stat_alignment,1,Jolly,47.4%,Speed,Sp. Atk,,,,,,
+Tauros,275,stat_alignment,2,Adamant,46.7%,Attack,Sp. Atk,,,,,,
+Tauros,275,stat_alignment,3,Impish,5.2%,Defense,Sp. Atk,,,,,,
+Tauros,275,stat_alignment,4,Naive,0.3%,Speed,Sp. Def,,,,,,
+Tauros,275,stat_alignment,5,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
+Tauros,275,stat_points,1,,67.0%,,,2,32,0,0,0,32
+Tauros,275,stat_points,2,,12.7%,,,11,32,0,0,0,23
+Tauros,275,stat_points,3,,5.8%,,,0,32,2,0,0,32
+Tauros,275,stat_points,4,,5.2%,,,21,21,0,0,21,3
+Tauros,275,stat_points,5,,4.5%,,,0,32,0,0,2,32
+Tauros,275,stat_points,6,,1.7%,,,1,32,0,0,2,31
+Tauros,275,stat_points,7,,1.7%,,,3,32,2,0,3,26
+Tauros,275,stat_points,8,,0.3%,,,0,2,0,32,0,32
+Tauros,275,stat_points,9,,0.3%,,,0,32,8,0,0,26
+Tauros,275,stat_points,10,,0.3%,,,15,0,19,0,32,0
+Tauros,275,ability,1,Sheer Force,53.3%,,,,,,,,
+Tauros,275,ability,2,Intimidate,39.5%,,,,,,,,
+Tauros,275,ability,3,Anger Point,7.2%,,,,,,,,

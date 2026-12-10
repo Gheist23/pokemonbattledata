@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slowking,128,move,1,Scald,84.0%,,,,,,,,
-Slowking,128,move,2,Chilly Reception,71.3%,,,,,,,,
-Slowking,128,move,3,Slack Off,48.5%,,,,,,,,
-Slowking,128,move,4,Ice Beam,40.5%,,,,,,,,
-Slowking,128,move,5,Yawn,36.0%,,,,,,,,
+Slowking,128,move,1,Scald,83.3%,,,,,,,,
+Slowking,128,move,2,Chilly Reception,70.7%,,,,,,,,
+Slowking,128,move,3,Slack Off,48.4%,,,,,,,,
+Slowking,128,move,4,Ice Beam,43.4%,,,,,,,,
+Slowking,128,move,5,Yawn,34.6%,,,,,,,,
 Slowking,128,move,6,Flamethrower,18.0%,,,,,,,,
-Slowking,128,move,7,Protect,17.5%,,,,,,,,
-Slowking,128,move,8,Trick Room,16.9%,,,,,,,,
-Slowking,128,move,9,Psyshock,13.0%,,,,,,,,
-Slowking,128,move,10,Psychic Noise,11.8%,,,,,,,,
-Slowking,128,held_item,1,Leftovers,40.4%,,,,,,,,
-Slowking,128,held_item,2,Sitrus Berry,28.9%,,,,,,,,
-Slowking,128,held_item,3,Assault Vest,15.0%,,,,,,,,
-Slowking,128,held_item,4,Life Orb,5.0%,,,,,,,,
-Slowking,128,held_item,5,Rocky Helmet,2.7%,,,,,,,,
+Slowking,128,move,7,Trick Room,17.8%,,,,,,,,
+Slowking,128,move,8,Protect,16.1%,,,,,,,,
+Slowking,128,move,9,Psyshock,13.3%,,,,,,,,
+Slowking,128,move,10,Psychic Noise,11.4%,,,,,,,,
+Slowking,128,held_item,1,Leftovers,38.6%,,,,,,,,
+Slowking,128,held_item,2,Sitrus Berry,27.4%,,,,,,,,
+Slowking,128,held_item,3,Assault Vest,14.4%,,,,,,,,
+Slowking,128,held_item,4,Life Orb,6.1%,,,,,,,,
+Slowking,128,held_item,5,Rocky Helmet,5.8%,,,,,,,,
 Slowking,128,held_item,6,Choice Specs,1.0%,,,,,,,,
-Slowking,128,held_item,7,Bright Powder,0.9%,,,,,,,,
-Slowking,128,held_item,8,Wacan Berry,0.8%,,,,,,,,
-Slowking,128,held_item,9,Icy Rock,0.8%,,,,,,,,
-Slowking,128,held_item,10,Focus Sash,0.8%,,,,,,,,
+Slowking,128,held_item,7,Focus Sash,0.8%,,,,,,,,
+Slowking,128,held_item,8,Bright Powder,0.8%,,,,,,,,
+Slowking,128,held_item,9,Icy Rock,0.7%,,,,,,,,
+Slowking,128,held_item,10,Wacan Berry,0.7%,,,,,,,,
 Slowking,128,teammate,1,Golisopod,,,,,,,,,
 Slowking,128,teammate,2,Gliscor,,,,,,,,,
 Slowking,128,teammate,3,Corviknight,,,,,,,,,
@@ -26,27 +26,28 @@ Slowking,128,teammate,4,Heatran,,,,,,,,,
 Slowking,128,teammate,5,Garchomp,,,,,,,,,
 Slowking,128,teammate,6,Latios,,,,,,,,,
 Slowking,128,teammate,7,Gengar,,,,,,,,,
-Slowking,128,teammate,8,Hippowdon,,,,,,,,,
-Slowking,128,teammate,9,Dragonite,,,,,,,,,
-Slowking,128,teammate,10,Raichu,,,,,,,,,
-Slowking,128,stat_alignment,1,Sassy,38.1%,Sp. Def,Speed,,,,,,
-Slowking,128,stat_alignment,2,Calm,29.0%,Sp. Def,Attack,,,,,,
-Slowking,128,stat_alignment,3,Bold,10.0%,Defense,Attack,,,,,,
-Slowking,128,stat_alignment,4,Modest,8.6%,Sp. Atk,Attack,,,,,,
-Slowking,128,stat_alignment,5,Quiet,7.4%,Sp. Atk,Speed,,,,,,
-Slowking,128,stat_alignment,6,Relaxed,6.6%,Defense,Speed,,,,,,
+Slowking,128,teammate,8,Dragonite,,,,,,,,,
+Slowking,128,teammate,9,Hippowdon,,,,,,,,,
+Slowking,128,teammate,10,Mawile,,,,,,,,,
+Slowking,128,stat_alignment,1,Sassy,35.7%,Sp. Def,Speed,,,,,,
+Slowking,128,stat_alignment,2,Calm,27.8%,Sp. Def,Attack,,,,,,
+Slowking,128,stat_alignment,3,Bold,10.6%,Defense,Attack,,,,,,
+Slowking,128,stat_alignment,4,Relaxed,8.9%,Defense,Speed,,,,,,
+Slowking,128,stat_alignment,5,Modest,8.5%,Sp. Atk,Attack,,,,,,
+Slowking,128,stat_alignment,6,Quiet,8.2%,Sp. Atk,Speed,,,,,,
 Slowking,128,stat_alignment,7,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
 Slowking,128,stat_alignment,8,Brave,0.1%,Attack,Speed,,,,,,
-Slowking,128,stat_points,1,,13.6%,,,32,0,2,0,32,0
-Slowking,128,stat_points,2,,11.8%,,,32,0,14,0,20,0
-Slowking,128,stat_points,3,,8.9%,,,31,0,20,0,15,0
-Slowking,128,stat_points,4,,6.3%,,,32,0,32,0,2,0
-Slowking,128,stat_points,5,,5.7%,,,31,0,15,0,20,0
+Slowking,128,stat_alignment,9,Mild,0.0%,Sp. Atk,Defense,,,,,,
+Slowking,128,stat_points,1,,13.5%,,,32,0,2,0,32,0
+Slowking,128,stat_points,2,,10.8%,,,32,0,14,0,20,0
+Slowking,128,stat_points,3,,8.6%,,,32,0,32,0,2,0
+Slowking,128,stat_points,4,,8.5%,,,31,0,20,0,15,0
+Slowking,128,stat_points,5,,5.2%,,,31,0,15,0,20,0
 Slowking,128,stat_points,6,,5.2%,,,32,0,0,2,32,0
-Slowking,128,stat_points,7,,5.0%,,,31,0,3,0,32,0
-Slowking,128,stat_points,8,,3.9%,,,29,0,2,22,13,0
-Slowking,128,stat_points,9,,2.5%,,,31,0,25,0,10,0
-Slowking,128,stat_points,10,,2.5%,,,31,0,32,0,3,0
-Slowking,128,ability,1,Regenerator,99.1%,,,,,,,,
-Slowking,128,ability,2,Own Tempo,0.5%,,,,,,,,
-Slowking,128,ability,3,Oblivious,0.4%,,,,,,,,
+Slowking,128,stat_points,7,,4.7%,,,29,0,2,22,13,0
+Slowking,128,stat_points,8,,4.5%,,,31,0,3,0,32,0
+Slowking,128,stat_points,9,,2.7%,,,31,0,32,0,3,0
+Slowking,128,stat_points,10,,2.3%,,,31,0,25,0,10,0
+Slowking,128,ability,1,Regenerator,99.0%,,,,,,,,
+Slowking,128,ability,2,Oblivious,0.5%,,,,,,,,
+Slowking,128,ability,3,Own Tempo,0.5%,,,,,,,,

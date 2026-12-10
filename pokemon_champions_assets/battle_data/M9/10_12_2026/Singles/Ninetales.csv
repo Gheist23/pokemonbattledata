@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Ninetales,202,move,1,Encore,47.8%,,,,,,,,
-Ninetales,202,move,2,Solar Beam,44.4%,,,,,,,,
-Ninetales,202,move,3,Flamethrower,41.8%,,,,,,,,
-Ninetales,202,move,4,Will-O-Wisp,36.3%,,,,,,,,
-Ninetales,202,move,5,Scorching Sands,28.0%,,,,,,,,
-Ninetales,202,move,6,Overheat,23.9%,,,,,,,,
-Ninetales,202,move,7,Memento,23.7%,,,,,,,,
-Ninetales,202,move,8,Baton Pass,22.1%,,,,,,,,
-Ninetales,202,move,9,Nasty Plot,17.9%,,,,,,,,
-Ninetales,202,move,10,Mystical Fire,16.5%,,,,,,,,
-Ninetales,202,held_item,1,Heat Rock,48.7%,,,,,,,,
-Ninetales,202,held_item,2,Focus Sash,6.5%,,,,,,,,
-Ninetales,202,held_item,3,Choice Scarf,5.9%,,,,,,,,
-Ninetales,202,held_item,4,Air Balloon,4.9%,,,,,,,,
-Ninetales,202,held_item,5,Choice Specs,4.8%,,,,,,,,
-Ninetales,202,held_item,6,Eject Button,4.8%,,,,,,,,
-Ninetales,202,held_item,7,Life Orb,3.9%,,,,,,,,
-Ninetales,202,held_item,8,Weakness Policy,3.8%,,,,,,,,
+Ninetales,202,move,1,Encore,47.5%,,,,,,,,
+Ninetales,202,move,2,Solar Beam,44.2%,,,,,,,,
+Ninetales,202,move,3,Flamethrower,41.6%,,,,,,,,
+Ninetales,202,move,4,Will-O-Wisp,37.7%,,,,,,,,
+Ninetales,202,move,5,Scorching Sands,26.9%,,,,,,,,
+Ninetales,202,move,6,Memento,23.9%,,,,,,,,
+Ninetales,202,move,7,Overheat,22.4%,,,,,,,,
+Ninetales,202,move,8,Baton Pass,22.3%,,,,,,,,
+Ninetales,202,move,9,Mystical Fire,17.7%,,,,,,,,
+Ninetales,202,move,10,Nasty Plot,17.5%,,,,,,,,
+Ninetales,202,held_item,1,Heat Rock,49.7%,,,,,,,,
+Ninetales,202,held_item,2,Focus Sash,6.1%,,,,,,,,
+Ninetales,202,held_item,3,Choice Scarf,5.2%,,,,,,,,
+Ninetales,202,held_item,4,Choice Specs,5.0%,,,,,,,,
+Ninetales,202,held_item,5,Eject Button,4.5%,,,,,,,,
+Ninetales,202,held_item,6,Air Balloon,4.4%,,,,,,,,
+Ninetales,202,held_item,7,Weakness Policy,3.9%,,,,,,,,
+Ninetales,202,held_item,8,Life Orb,3.9%,,,,,,,,
 Ninetales,202,held_item,9,Expert Belt,3.0%,,,,,,,,
-Ninetales,202,held_item,10,Sitrus Berry,2.3%,,,,,,,,
+Ninetales,202,held_item,10,Sitrus Berry,2.7%,,,,,,,,
 Ninetales,202,teammate,1,Venusaur,,,,,,,,,
 Ninetales,202,teammate,2,Garchomp,,,,,,,,,
 Ninetales,202,teammate,3,Golisopod,,,,,,,,,
@@ -26,28 +26,28 @@ Ninetales,202,teammate,4,Dragonite,,,,,,,,,
 Ninetales,202,teammate,5,Leafeon,,,,,,,,,
 Ninetales,202,teammate,6,Latios,,,,,,,,,
 Ninetales,202,teammate,7,Corviknight,,,,,,,,,
-Ninetales,202,teammate,8,Archaludon,,,,,,,,,
-Ninetales,202,teammate,9,Greninja-Bond,,,,,,,,,
-Ninetales,202,teammate,10,Heatran,,,,,,,,,
-Ninetales,202,stat_alignment,1,Timid,62.6%,Speed,Attack,,,,,,
-Ninetales,202,stat_alignment,2,Modest,22.6%,Sp. Atk,Attack,,,,,,
-Ninetales,202,stat_alignment,3,Calm,7.3%,Sp. Def,Attack,,,,,,
-Ninetales,202,stat_alignment,4,Bold,5.7%,Defense,Attack,,,,,,
-Ninetales,202,stat_alignment,5,Mild,0.4%,Sp. Atk,Defense,,,,,,
-Ninetales,202,stat_alignment,6,Hasty,0.4%,Speed,Defense,,,,,,
-Ninetales,202,stat_alignment,7,Jolly,0.3%,Speed,Sp. Atk,,,,,,
+Ninetales,202,teammate,8,Greninja-Bond,,,,,,,,,
+Ninetales,202,teammate,9,Archaludon,,,,,,,,,
+Ninetales,202,teammate,10,Clefable,,,,,,,,,
+Ninetales,202,stat_alignment,1,Timid,60.7%,Speed,Attack,,,,,,
+Ninetales,202,stat_alignment,2,Modest,23.0%,Sp. Atk,Attack,,,,,,
+Ninetales,202,stat_alignment,3,Calm,8.3%,Sp. Def,Attack,,,,,,
+Ninetales,202,stat_alignment,4,Bold,6.5%,Defense,Attack,,,,,,
+Ninetales,202,stat_alignment,5,Hasty,0.4%,Speed,Defense,,,,,,
+Ninetales,202,stat_alignment,6,Mild,0.3%,Sp. Atk,Defense,,,,,,
+Ninetales,202,stat_alignment,7,Jolly,0.2%,Speed,Sp. Atk,,,,,,
 Ninetales,202,stat_alignment,8,Quirky,0.2%,,,,,,,,
 Ninetales,202,stat_alignment,9,Serious,0.2%,,,,,,,,
-Ninetales,202,stat_alignment,10,Sassy,0.2%,Sp. Def,Speed,,,,,,
-Ninetales,202,stat_points,1,,22.9%,,,2,0,0,32,0,32
-Ninetales,202,stat_points,2,,9.1%,,,31,0,0,0,14,21
-Ninetales,202,stat_points,3,,8.2%,,,1,0,1,32,0,32
-Ninetales,202,stat_points,4,,7.9%,,,32,0,2,0,0,32
-Ninetales,202,stat_points,5,,6.9%,,,1,0,0,32,1,32
-Ninetales,202,stat_points,6,,2.8%,,,32,0,0,2,0,32
-Ninetales,202,stat_points,7,,2.8%,,,0,0,0,32,0,32
-Ninetales,202,stat_points,8,,2.6%,,,0,0,0,32,2,32
-Ninetales,202,stat_points,9,,2.3%,,,17,0,0,17,0,32
-Ninetales,202,stat_points,10,,1.9%,,,29,0,5,0,32,0
-Ninetales,202,ability,1,Drought,91.2%,,,,,,,,
-Ninetales,202,ability,2,Flash Fire,8.8%,,,,,,,,
+Ninetales,202,stat_alignment,10,Sassy,0.1%,Sp. Def,Speed,,,,,,
+Ninetales,202,stat_points,1,,21.5%,,,2,0,0,32,0,32
+Ninetales,202,stat_points,2,,8.4%,,,31,0,0,0,14,21
+Ninetales,202,stat_points,3,,7.7%,,,1,0,1,32,0,32
+Ninetales,202,stat_points,4,,7.5%,,,32,0,2,0,0,32
+Ninetales,202,stat_points,5,,6.2%,,,1,0,0,32,1,32
+Ninetales,202,stat_points,6,,3.1%,,,0,0,0,32,2,32
+Ninetales,202,stat_points,7,,2.5%,,,0,0,2,32,0,32
+Ninetales,202,stat_points,8,,2.4%,,,2,0,0,0,32,32
+Ninetales,202,stat_points,9,,2.4%,,,32,0,0,2,0,32
+Ninetales,202,stat_points,10,,2.3%,,,0,0,0,32,0,32
+Ninetales,202,ability,1,Drought,91.8%,,,,,,,,
+Ninetales,202,ability,2,Flash Fire,8.2%,,,,,,,,

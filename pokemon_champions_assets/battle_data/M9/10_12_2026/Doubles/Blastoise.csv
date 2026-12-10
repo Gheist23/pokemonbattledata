@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Blastoise,73,move,1,Water Spout,79.6%,,,,,,,,
+Blastoise,73,move,1,Water Spout,79.7%,,,,,,,,
 Blastoise,73,move,2,Dark Pulse,64.8%,,,,,,,,
-Blastoise,73,move,3,Protect,52.2%,,,,,,,,
-Blastoise,73,move,4,Shell Smash,45.5%,,,,,,,,
-Blastoise,73,move,5,Aura Sphere,45.3%,,,,,,,,
-Blastoise,73,move,6,Fake Out,30.6%,,,,,,,,
-Blastoise,73,move,7,Ice Beam,19.2%,,,,,,,,
-Blastoise,73,move,8,Water Pulse,14.8%,,,,,,,,
+Blastoise,73,move,3,Protect,52.4%,,,,,,,,
+Blastoise,73,move,4,Shell Smash,45.9%,,,,,,,,
+Blastoise,73,move,5,Aura Sphere,45.0%,,,,,,,,
+Blastoise,73,move,6,Fake Out,30.5%,,,,,,,,
+Blastoise,73,move,7,Ice Beam,19.1%,,,,,,,,
+Blastoise,73,move,8,Water Pulse,14.7%,,,,,,,,
 Blastoise,73,move,9,Terrain Pulse,11.6%,,,,,,,,
 Blastoise,73,move,10,Dragon Pulse,8.7%,,,,,,,,
 Blastoise,73,held_item,1,Blastoisinite,87.3%,,,,,,,,
@@ -15,10 +15,10 @@ Blastoise,73,held_item,3,Leftovers,1.4%,,,,,,,,
 Blastoise,73,held_item,4,Mystic Water,1.2%,,,,,,,,
 Blastoise,73,held_item,5,Assault Vest,1.1%,,,,,,,,
 Blastoise,73,held_item,6,Sitrus Berry,0.9%,,,,,,,,
-Blastoise,73,held_item,7,Quick Claw,0.7%,,,,,,,,
-Blastoise,73,held_item,8,Choice Scarf,0.7%,,,,,,,,
+Blastoise,73,held_item,7,Choice Scarf,0.7%,,,,,,,,
+Blastoise,73,held_item,8,Quick Claw,0.7%,,,,,,,,
 Blastoise,73,held_item,9,Focus Sash,0.3%,,,,,,,,
-Blastoise,73,held_item,10,Wide Lens,0.3%,,,,,,,,
+Blastoise,73,held_item,10,Choice Specs,0.3%,,,,,,,,
 Blastoise,73,teammate,1,Farigiraf,,,,,,,,,
 Blastoise,73,teammate,2,Indeedee-F,,,,,,,,,
 Blastoise,73,teammate,3,Rillaboom,,,,,,,,,
@@ -29,25 +29,25 @@ Blastoise,73,teammate,7,Kingambit,,,,,,,,,
 Blastoise,73,teammate,8,Incineroar,,,,,,,,,
 Blastoise,73,teammate,9,Garchomp,,,,,,,,,
 Blastoise,73,teammate,10,Armarouge,,,,,,,,,
-Blastoise,73,stat_alignment,1,Modest,54.1%,Sp. Atk,Attack,,,,,,
-Blastoise,73,stat_alignment,2,Quiet,25.0%,Sp. Atk,Speed,,,,,,
-Blastoise,73,stat_alignment,3,Timid,15.1%,Speed,Attack,,,,,,
+Blastoise,73,stat_alignment,1,Modest,54.0%,Sp. Atk,Attack,,,,,,
+Blastoise,73,stat_alignment,2,Quiet,24.9%,Sp. Atk,Speed,,,,,,
+Blastoise,73,stat_alignment,3,Timid,15.3%,Speed,Attack,,,,,,
 Blastoise,73,stat_alignment,4,Calm,1.8%,Sp. Def,Attack,,,,,,
 Blastoise,73,stat_alignment,5,Bold,1.4%,Defense,Attack,,,,,,
 Blastoise,73,stat_alignment,6,Relaxed,0.7%,Defense,Speed,,,,,,
 Blastoise,73,stat_alignment,7,Impish,0.4%,Defense,Sp. Atk,,,,,,
 Blastoise,73,stat_alignment,8,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Blastoise,73,stat_alignment,9,Adamant,0.3%,Attack,Sp. Atk,,,,,,
-Blastoise,73,stat_alignment,10,Brave,0.3%,Attack,Speed,,,,,,
-Blastoise,73,stat_points,1,,26.6%,,,2,0,0,32,0,32
-Blastoise,73,stat_points,2,,17.5%,,,32,0,2,32,0,0
+Blastoise,73,stat_alignment,9,Brave,0.3%,Attack,Speed,,,,,,
+Blastoise,73,stat_alignment,10,Adamant,0.3%,Attack,Sp. Atk,,,,,,
+Blastoise,73,stat_points,1,,26.8%,,,2,0,0,32,0,32
+Blastoise,73,stat_points,2,,17.4%,,,32,0,2,32,0,0
 Blastoise,73,stat_points,3,,6.4%,,,32,0,0,32,2,0
-Blastoise,73,stat_points,4,,4.4%,,,1,0,1,32,0,32
-Blastoise,73,stat_points,5,,2.1%,,,6,0,0,32,0,28
-Blastoise,73,stat_points,6,,2.0%,,,32,0,0,32,0,2
+Blastoise,73,stat_points,4,,4.5%,,,1,0,1,32,0,32
+Blastoise,73,stat_points,5,,2.1%,,,32,0,0,32,0,2
+Blastoise,73,stat_points,6,,2.1%,,,6,0,0,32,0,28
 Blastoise,73,stat_points,7,,2.0%,,,0,0,2,32,0,32
 Blastoise,73,stat_points,8,,1.8%,,,18,0,0,32,0,16
 Blastoise,73,stat_points,9,,1.3%,,,20,0,0,32,0,14
 Blastoise,73,stat_points,10,,1.0%,,,0,0,0,32,2,32
-Blastoise,73,ability,1,Rain Dish,64.9%,,,,,,,,
-Blastoise,73,ability,2,Torrent,35.1%,,,,,,,,
+Blastoise,73,ability,1,Rain Dish,64.8%,,,,,,,,
+Blastoise,73,ability,2,Torrent,35.2%,,,,,,,,

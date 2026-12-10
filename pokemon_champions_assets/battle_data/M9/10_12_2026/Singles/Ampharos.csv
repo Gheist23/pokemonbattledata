@@ -1,18 +1,18 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Ampharos,198,move,1,Dragon Pulse,92.5%,,,,,,,,
-Ampharos,198,move,2,Parabolic Charge,61.3%,,,,,,,,
-Ampharos,198,move,3,Thunderbolt,49.1%,,,,,,,,
-Ampharos,198,move,4,Cotton Guard,48.0%,,,,,,,,
-Ampharos,198,move,5,Focus Blast,41.6%,,,,,,,,
-Ampharos,198,move,6,Power Gem,33.9%,,,,,,,,
-Ampharos,198,move,7,Charge,27.1%,,,,,,,,
-Ampharos,198,move,8,Volt Switch,18.2%,,,,,,,,
+Ampharos,198,move,2,Parabolic Charge,61.5%,,,,,,,,
+Ampharos,198,move,3,Thunderbolt,49.2%,,,,,,,,
+Ampharos,198,move,4,Cotton Guard,47.7%,,,,,,,,
+Ampharos,198,move,5,Focus Blast,41.7%,,,,,,,,
+Ampharos,198,move,6,Power Gem,33.7%,,,,,,,,
+Ampharos,198,move,7,Charge,27.0%,,,,,,,,
+Ampharos,198,move,8,Volt Switch,17.9%,,,,,,,,
 Ampharos,198,move,9,Dazzling Gleam,11.8%,,,,,,,,
-Ampharos,198,move,10,Thunder,3.6%,,,,,,,,
-Ampharos,198,held_item,1,Ampharosite,85.3%,,,,,,,,
+Ampharos,198,move,10,Thunder,3.5%,,,,,,,,
+Ampharos,198,held_item,1,Ampharosite,85.2%,,,,,,,,
 Ampharos,198,held_item,2,Assault Vest,4.6%,,,,,,,,
 Ampharos,198,held_item,3,Choice Specs,3.7%,,,,,,,,
-Ampharos,198,held_item,4,Shuca Berry,2.0%,,,,,,,,
+Ampharos,198,held_item,4,Shuca Berry,2.1%,,,,,,,,
 Ampharos,198,held_item,5,Leftovers,1.5%,,,,,,,,
 Ampharos,198,held_item,6,Sitrus Berry,0.8%,,,,,,,,
 Ampharos,198,held_item,7,Air Balloon,0.5%,,,,,,,,
@@ -25,29 +25,29 @@ Ampharos,198,teammate,3,Heatran,,,,,,,,,
 Ampharos,198,teammate,4,Gyarados,,,,,,,,,
 Ampharos,198,teammate,5,Cinderace,,,,,,,,,
 Ampharos,198,teammate,6,Clefable,,,,,,,,,
-Ampharos,198,teammate,7,Meowscarada,,,,,,,,,
-Ampharos,198,teammate,8,Garchomp,,,,,,,,,
+Ampharos,198,teammate,7,Garchomp,,,,,,,,,
+Ampharos,198,teammate,8,Meowscarada,,,,,,,,,
 Ampharos,198,teammate,9,Primarina,,,,,,,,,
 Ampharos,198,teammate,10,Dragapult,,,,,,,,,
-Ampharos,198,stat_alignment,1,Modest,60.5%,Sp. Atk,Attack,,,,,,
-Ampharos,198,stat_alignment,2,Quiet,27.2%,Sp. Atk,Speed,,,,,,
-Ampharos,198,stat_alignment,3,Calm,5.5%,Sp. Def,Attack,,,,,,
-Ampharos,198,stat_alignment,4,Bold,3.7%,Defense,Attack,,,,,,
+Ampharos,198,stat_alignment,1,Modest,60.6%,Sp. Atk,Attack,,,,,,
+Ampharos,198,stat_alignment,2,Quiet,27.1%,Sp. Atk,Speed,,,,,,
+Ampharos,198,stat_alignment,3,Calm,5.4%,Sp. Def,Attack,,,,,,
+Ampharos,198,stat_alignment,4,Bold,3.8%,Defense,Attack,,,,,,
 Ampharos,198,stat_alignment,5,Timid,1.8%,Speed,Attack,,,,,,
 Ampharos,198,stat_alignment,6,Relaxed,0.8%,Defense,Speed,,,,,,
 Ampharos,198,stat_alignment,7,Brave,0.2%,Attack,Speed,,,,,,
-Ampharos,198,stat_alignment,8,Sassy,0.1%,Sp. Def,Speed,,,,,,
-Ampharos,198,stat_alignment,9,Rash,0.0%,Sp. Atk,Sp. Def,,,,,,
-Ampharos,198,stat_alignment,10,Hasty,0.0%,Speed,Defense,,,,,,
-Ampharos,198,stat_points,1,,38.1%,,,32,0,2,32,0,0
-Ampharos,198,stat_points,2,,11.1%,,,32,0,0,32,2,0
+Ampharos,198,stat_alignment,8,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Ampharos,198,stat_alignment,9,Sassy,0.1%,Sp. Def,Speed,,,,,,
+Ampharos,198,stat_alignment,10,Rash,0.0%,Sp. Atk,Sp. Def,,,,,,
+Ampharos,198,stat_points,1,,37.8%,,,32,0,2,32,0,0
+Ampharos,198,stat_points,2,,11.4%,,,32,0,0,32,2,0
 Ampharos,198,stat_points,3,,5.5%,,,9,0,0,32,0,25
-Ampharos,198,stat_points,4,,3.3%,,,2,0,0,32,0,32
-Ampharos,198,stat_points,5,,2.7%,,,32,0,1,32,1,0
-Ampharos,198,stat_points,6,,2.5%,,,32,0,17,0,17,0
+Ampharos,198,stat_points,4,,3.6%,,,2,0,0,32,0,32
+Ampharos,198,stat_points,5,,2.8%,,,32,0,1,32,1,0
+Ampharos,198,stat_points,6,,2.4%,,,32,0,17,0,17,0
 Ampharos,198,stat_points,7,,2.2%,,,32,0,2,0,32,0
 Ampharos,198,stat_points,8,,1.7%,,,32,0,0,32,0,2
 Ampharos,198,stat_points,9,,1.6%,,,32,0,21,5,8,0
 Ampharos,198,stat_points,10,,1.4%,,,11,0,0,32,0,23
-Ampharos,198,ability,1,Static,98.0%,,,,,,,,
-Ampharos,198,ability,2,Plus,2.0%,,,,,,,,
+Ampharos,198,ability,1,Static,97.9%,,,,,,,,
+Ampharos,198,ability,2,Plus,2.1%,,,,,,,,

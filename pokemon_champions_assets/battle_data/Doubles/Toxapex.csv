@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Toxapex,95,move,1,Toxic,92.2%,,,,,,,,
-Toxapex,95,move,2,Baneful Bunker,86.8%,,,,,,,,
-Toxapex,95,move,3,Infestation,82.9%,,,,,,,,
-Toxapex,95,move,4,Wide Guard,64.6%,,,,,,,,
-Toxapex,95,move,5,Recover,25.5%,,,,,,,,
+Toxapex,95,move,1,Toxic,92.0%,,,,,,,,
+Toxapex,95,move,2,Baneful Bunker,86.9%,,,,,,,,
+Toxapex,95,move,3,Infestation,82.8%,,,,,,,,
+Toxapex,95,move,4,Wide Guard,64.5%,,,,,,,,
+Toxapex,95,move,5,Recover,25.4%,,,,,,,,
 Toxapex,95,move,6,Haze,20.5%,,,,,,,,
 Toxapex,95,move,7,Stockpile,4.5%,,,,,,,,
-Toxapex,95,move,8,Toxic Spikes,2.0%,,,,,,,,
-Toxapex,95,move,9,Venoshock,2.0%,,,,,,,,
-Toxapex,95,move,10,Icy Wind,1.9%,,,,,,,,
+Toxapex,95,move,8,Venoshock,2.1%,,,,,,,,
+Toxapex,95,move,9,Toxic Spikes,2.1%,,,,,,,,
+Toxapex,95,move,10,Muddy Water,1.9%,,,,,,,,
 Toxapex,95,held_item,1,Leftovers,82.2%,,,,,,,,
 Toxapex,95,held_item,2,Sitrus Berry,5.5%,,,,,,,,
 Toxapex,95,held_item,3,Rocky Helmet,4.1%,,,,,,,,
-Toxapex,95,held_item,4,Binding Band,2.4%,,,,,,,,
+Toxapex,95,held_item,4,Binding Band,2.3%,,,,,,,,
 Toxapex,95,held_item,5,Eject Button,1.4%,,,,,,,,
 Toxapex,95,held_item,6,Poison Barb,0.6%,,,,,,,,
 Toxapex,95,held_item,7,Focus Sash,0.4%,,,,,,,,
 Toxapex,95,held_item,8,Bright Powder,0.4%,,,,,,,,
 Toxapex,95,held_item,9,Shuca Berry,0.4%,,,,,,,,
-Toxapex,95,held_item,10,Grassy Seed,0.4%,,,,,,,,
+Toxapex,95,held_item,10,Grassy Seed,0.3%,,,,,,,,
 Toxapex,95,teammate,1,Rillaboom,,,,,,,,,
 Toxapex,95,teammate,2,Garchomp,,,,,,,,,
 Toxapex,95,teammate,3,Incineroar,,,,,,,,,
@@ -28,27 +28,27 @@ Toxapex,95,teammate,6,Froslass,,,,,,,,,
 Toxapex,95,teammate,7,Sylveon,,,,,,,,,
 Toxapex,95,teammate,8,Whimsicott,,,,,,,,,
 Toxapex,95,teammate,9,Sneasler,,,,,,,,,
-Toxapex,95,teammate,10,Regidrago,,,,,,,,,
-Toxapex,95,stat_alignment,1,Bold,35.7%,Defense,Attack,,,,,,
-Toxapex,95,stat_alignment,2,Calm,20.7%,Sp. Def,Attack,,,,,,
+Toxapex,95,teammate,10,Kingambit,,,,,,,,,
+Toxapex,95,stat_alignment,1,Bold,35.8%,Defense,Attack,,,,,,
+Toxapex,95,stat_alignment,2,Calm,20.6%,Sp. Def,Attack,,,,,,
 Toxapex,95,stat_alignment,3,Relaxed,13.3%,Defense,Speed,,,,,,
 Toxapex,95,stat_alignment,4,Sassy,11.9%,Sp. Def,Speed,,,,,,
 Toxapex,95,stat_alignment,5,Careful,7.4%,Sp. Def,Sp. Atk,,,,,,
-Toxapex,95,stat_alignment,6,Impish,7.1%,Defense,Sp. Atk,,,,,,
-Toxapex,95,stat_alignment,7,Modest,1.7%,Sp. Atk,Attack,,,,,,
-Toxapex,95,stat_alignment,8,Adamant,0.8%,Attack,Sp. Atk,,,,,,
+Toxapex,95,stat_alignment,6,Impish,7.0%,Defense,Sp. Atk,,,,,,
+Toxapex,95,stat_alignment,7,Modest,1.8%,Sp. Atk,Attack,,,,,,
+Toxapex,95,stat_alignment,8,Adamant,0.9%,Attack,Sp. Atk,,,,,,
 Toxapex,95,stat_alignment,9,Quiet,0.7%,Sp. Atk,Speed,,,,,,
 Toxapex,95,stat_alignment,10,Jolly,0.3%,Speed,Sp. Atk,,,,,,
 Toxapex,95,stat_points,1,,19.2%,,,32,0,18,0,16,0
-Toxapex,95,stat_points,2,,15.8%,,,32,0,2,0,32,0
-Toxapex,95,stat_points,3,,6.6%,,,32,0,16,0,18,0
+Toxapex,95,stat_points,2,,15.7%,,,32,0,2,0,32,0
+Toxapex,95,stat_points,3,,6.5%,,,32,0,16,0,18,0
 Toxapex,95,stat_points,4,,5.9%,,,2,0,32,0,32,0
 Toxapex,95,stat_points,5,,5.7%,,,32,0,32,0,2,0
-Toxapex,95,stat_points,6,,3.8%,,,32,0,20,0,14,0
+Toxapex,95,stat_points,6,,3.9%,,,32,0,20,0,14,0
 Toxapex,95,stat_points,7,,3.8%,,,32,0,8,0,26,0
-Toxapex,95,stat_points,8,,3.1%,,,32,0,6,0,28,0
+Toxapex,95,stat_points,8,,3.0%,,,32,0,6,0,28,0
 Toxapex,95,stat_points,9,,2.2%,,,32,0,14,0,20,0
 Toxapex,95,stat_points,10,,2.0%,,,0,0,32,2,32,0
-Toxapex,95,ability,1,Regenerator,94.5%,,,,,,,,
+Toxapex,95,ability,1,Regenerator,94.4%,,,,,,,,
 Toxapex,95,ability,2,Merciless,4.3%,,,,,,,,
 Toxapex,95,ability,3,Limber,1.3%,,,,,,,,

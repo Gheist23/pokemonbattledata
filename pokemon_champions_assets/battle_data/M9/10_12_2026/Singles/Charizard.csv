@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Charizard,16,move,1,Solar Beam,60.3%,,,,,,,,
 Charizard,16,move,2,Flamethrower,45.1%,,,,,,,,
-Charizard,16,move,3,Flare Blitz,33.5%,,,,,,,,
-Charizard,16,move,4,Scorching Sands,32.6%,,,,,,,,
+Charizard,16,move,3,Flare Blitz,33.6%,,,,,,,,
+Charizard,16,move,4,Scorching Sands,32.5%,,,,,,,,
 Charizard,16,move,5,Roost,32.0%,,,,,,,,
 Charizard,16,move,6,Dragon Dance,26.7%,,,,,,,,
-Charizard,16,move,7,Dragon Claw,24.7%,,,,,,,,
-Charizard,16,move,8,Dragon Pulse,24.7%,,,,,,,,
+Charizard,16,move,7,Dragon Pulse,24.7%,,,,,,,,
+Charizard,16,move,8,Dragon Claw,24.7%,,,,,,,,
 Charizard,16,move,9,Thunder Punch,19.2%,,,,,,,,
 Charizard,16,move,10,Air Slash,16.8%,,,,,,,,
 Charizard,16,held_item,1,Charizardite Y,61.8%,,,,,,,,
-Charizard,16,held_item,2,Charizardite X,36.5%,,,,,,,,
+Charizard,16,held_item,2,Charizardite X,36.6%,,,,,,,,
 Charizard,16,held_item,3,Rocky Helmet,0.1%,,,,,,,,
 Charizard,16,held_item,4,Choice Scarf,0.1%,,,,,,,,
 Charizard,16,held_item,5,Sitrus Berry,0.0%,,,,,,,,
@@ -29,8 +29,8 @@ Charizard,16,teammate,7,Archaludon,,,,,,,,,
 Charizard,16,teammate,8,Basculegion,,,,,,,,,
 Charizard,16,teammate,9,Latios,,,,,,,,,
 Charizard,16,teammate,10,Rillaboom,,,,,,,,,
-Charizard,16,stat_alignment,1,Modest,43.6%,Sp. Atk,Attack,,,,,,
-Charizard,16,stat_alignment,2,Adamant,20.6%,Attack,Sp. Atk,,,,,,
+Charizard,16,stat_alignment,1,Modest,43.5%,Sp. Atk,Attack,,,,,,
+Charizard,16,stat_alignment,2,Adamant,20.7%,Attack,Sp. Atk,,,,,,
 Charizard,16,stat_alignment,3,Timid,15.6%,Speed,Attack,,,,,,
 Charizard,16,stat_alignment,4,Jolly,15.6%,Speed,Sp. Atk,,,,,,
 Charizard,16,stat_alignment,5,Bold,3.0%,Defense,Attack,,,,,,
@@ -40,7 +40,7 @@ Charizard,16,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Charizard,16,stat_alignment,9,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
 Charizard,16,stat_alignment,10,Naive,0.2%,Speed,Sp. Def,,,,,,
 Charizard,16,stat_points,1,,19.9%,,,2,0,0,32,0,32
-Charizard,16,stat_points,2,,19.8%,,,2,32,0,0,0,32
+Charizard,16,stat_points,2,,19.9%,,,2,32,0,0,0,32
 Charizard,16,stat_points,3,,3.6%,,,4,30,0,0,0,32
 Charizard,16,stat_points,4,,2.7%,,,0,0,2,32,0,32
 Charizard,16,stat_points,5,,2.7%,,,32,0,21,13,0,0

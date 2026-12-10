@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Persian,270,move,1,Fake Out,99.4%,,,,,,,,
-Persian,270,move,2,Feint,67.2%,,,,,,,,
-Persian,270,move,3,Screech,31.6%,,,,,,,,
-Persian,270,move,4,Bite,30.7%,,,,,,,,
-Persian,270,move,5,Aerial Ace,28.7%,,,,,,,,
-Persian,270,move,6,Icy Wind,26.1%,,,,,,,,
-Persian,270,move,7,Foul Play,13.5%,,,,,,,,
-Persian,270,move,8,Endeavor,12.4%,,,,,,,,
-Persian,270,move,9,Protect,11.8%,,,,,,,,
-Persian,270,move,10,Covet,8.9%,,,,,,,,
-Persian,270,held_item,1,Focus Sash,35.9%,,,,,,,,
-Persian,270,held_item,2,Silk Scarf,34.2%,,,,,,,,
-Persian,270,held_item,3,Life Orb,10.1%,,,,,,,,
-Persian,270,held_item,4,Chople Berry,6.3%,,,,,,,,
-Persian,270,held_item,5,Mirror Herb,6.0%,,,,,,,,
-Persian,270,held_item,6,Normal Gem,5.5%,,,,,,,,
-Persian,270,held_item,7,Leftovers,0.9%,,,,,,,,
-Persian,270,held_item,8,Toxic Orb,0.9%,,,,,,,,
+Persian,270,move,1,Fake Out,99.5%,,,,,,,,
+Persian,270,move,2,Feint,65.1%,,,,,,,,
+Persian,270,move,3,Screech,29.7%,,,,,,,,
+Persian,270,move,4,Bite,28.9%,,,,,,,,
+Persian,270,move,5,Icy Wind,27.8%,,,,,,,,
+Persian,270,move,6,Aerial Ace,27.0%,,,,,,,,
+Persian,270,move,7,Protect,14.3%,,,,,,,,
+Persian,270,move,8,Foul Play,12.7%,,,,,,,,
+Persian,270,move,9,Endeavor,11.6%,,,,,,,,
+Persian,270,move,10,Covet,8.4%,,,,,,,,
+Persian,270,held_item,1,Focus Sash,34.6%,,,,,,,,
+Persian,270,held_item,2,Silk Scarf,32.2%,,,,,,,,
+Persian,270,held_item,3,Life Orb,12.7%,,,,,,,,
+Persian,270,held_item,4,Chople Berry,5.9%,,,,,,,,
+Persian,270,held_item,5,Mirror Herb,5.7%,,,,,,,,
+Persian,270,held_item,6,Normal Gem,5.1%,,,,,,,,
+Persian,270,held_item,7,Leftovers,2.7%,,,,,,,,
+Persian,270,held_item,8,Toxic Orb,0.8%,,,,,,,,
 Persian,270,held_item,9,Iron Ball,0.3%,,,,,,,,
 Persian,270,teammate,1,Indeedee,,,,,,,,,
 Persian,270,teammate,2,Drampa,,,,,,,,,
@@ -27,25 +27,25 @@ Persian,270,teammate,6,Tyranitar,,,,,,,,,
 Persian,270,teammate,7,Venusaur,,,,,,,,,
 Persian,270,teammate,8,Slowking-Galar,,,,,,,,,
 Persian,270,teammate,9,Lycanroc,,,,,,,,,
-Persian,270,teammate,10,Staraptor,,,,,,,,,
-Persian,270,stat_alignment,1,Jolly,38.2%,Speed,Sp. Atk,,,,,,
-Persian,270,stat_alignment,2,Adamant,32.8%,Attack,Sp. Atk,,,,,,
-Persian,270,stat_alignment,3,Hasty,17.8%,Speed,Defense,,,,,,
-Persian,270,stat_alignment,4,Modest,3.7%,Sp. Atk,Attack,,,,,,
-Persian,270,stat_alignment,5,Naughty,3.2%,Attack,Sp. Def,,,,,,
-Persian,270,stat_alignment,6,Timid,2.3%,Speed,Attack,,,,,,
-Persian,270,stat_alignment,7,Lonely,1.1%,Attack,Defense,,,,,,
-Persian,270,stat_alignment,8,Impish,0.9%,Defense,Sp. Atk,,,,,,
-Persian,270,stat_points,1,,43.4%,,,2,32,0,0,0,32
-Persian,270,stat_points,2,,21.3%,,,0,32,2,0,0,32
-Persian,270,stat_points,3,,11.5%,,,0,0,0,32,0,32
-Persian,270,stat_points,4,,6.0%,,,11,0,0,0,32,23
-Persian,270,stat_points,5,,5.7%,,,2,0,0,32,0,32
-Persian,270,stat_points,6,,5.2%,,,0,2,0,32,0,32
-Persian,270,stat_points,7,,2.6%,,,9,32,0,0,0,25
-Persian,270,stat_points,8,,1.7%,,,0,32,0,0,2,32
-Persian,270,stat_points,9,,1.1%,,,0,30,0,0,11,25
-Persian,270,stat_points,10,,0.9%,,,0,32,32,0,0,2
-Persian,270,ability,1,Technician,90.5%,,,,,,,,
-Persian,270,ability,2,Unnerve,8.6%,,,,,,,,
-Persian,270,ability,3,Limber,0.9%,,,,,,,,
+Persian,270,teammate,10,Gallade,,,,,,,,,
+Persian,270,stat_alignment,1,Jolly,35.9%,Speed,Sp. Atk,,,,,,
+Persian,270,stat_alignment,2,Adamant,31.6%,Attack,Sp. Atk,,,,,,
+Persian,270,stat_alignment,3,Hasty,16.8%,Speed,Defense,,,,,,
+Persian,270,stat_alignment,4,Modest,6.8%,Sp. Atk,Attack,,,,,,
+Persian,270,stat_alignment,5,Naughty,3.0%,Attack,Sp. Def,,,,,,
+Persian,270,stat_alignment,6,Impish,2.7%,Defense,Sp. Atk,,,,,,
+Persian,270,stat_alignment,7,Timid,2.2%,Speed,Attack,,,,,,
+Persian,270,stat_alignment,8,Lonely,1.1%,Attack,Defense,,,,,,
+Persian,270,stat_points,1,,41.6%,,,2,32,0,0,0,32
+Persian,270,stat_points,2,,20.0%,,,0,32,2,0,0,32
+Persian,270,stat_points,3,,10.8%,,,0,0,0,32,0,32
+Persian,270,stat_points,4,,8.6%,,,2,0,0,32,0,32
+Persian,270,stat_points,5,,5.7%,,,11,0,0,0,32,23
+Persian,270,stat_points,6,,4.9%,,,0,2,0,32,0,32
+Persian,270,stat_points,7,,2.7%,,,0,32,32,0,0,2
+Persian,270,stat_points,8,,2.4%,,,9,32,0,0,0,25
+Persian,270,stat_points,9,,1.6%,,,0,32,0,0,2,32
+Persian,270,stat_points,10,,1.1%,,,0,30,0,0,11,25
+Persian,270,ability,1,Technician,89.2%,,,,,,,,
+Persian,270,ability,2,Unnerve,8.1%,,,,,,,,
+Persian,270,ability,3,Limber,2.7%,,,,,,,,

@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Steelix,145,move,1,Heavy Slam,76.4%,,,,,,,,
-Steelix,145,move,2,High Horsepower,71.0%,,,,,,,,
+Steelix,145,move,1,Heavy Slam,76.2%,,,,,,,,
+Steelix,145,move,2,High Horsepower,69.9%,,,,,,,,
 Steelix,145,move,3,Wide Guard,59.8%,,,,,,,,
 Steelix,145,move,4,Protect,59.0%,,,,,,,,
-Steelix,145,move,5,Body Press,31.1%,,,,,,,,
-Steelix,145,move,6,Earthquake,23.4%,,,,,,,,
-Steelix,145,move,7,Rock Slide,17.4%,,,,,,,,
-Steelix,145,move,8,Steel Roller,8.1%,,,,,,,,
+Steelix,145,move,5,Body Press,31.0%,,,,,,,,
+Steelix,145,move,6,Earthquake,23.5%,,,,,,,,
+Steelix,145,move,7,Rock Slide,17.2%,,,,,,,,
+Steelix,145,move,8,Steel Roller,8.2%,,,,,,,,
 Steelix,145,move,9,Iron Head,8.0%,,,,,,,,
-Steelix,145,move,10,Stone Edge,6.4%,,,,,,,,
-Steelix,145,held_item,1,Steelixite,70.8%,,,,,,,,
-Steelix,145,held_item,2,Leftovers,4.5%,,,,,,,,
+Steelix,145,move,10,Stone Edge,6.5%,,,,,,,,
+Steelix,145,held_item,1,Steelixite,70.5%,,,,,,,,
+Steelix,145,held_item,2,Mirror Herb,4.6%,,,,,,,,
 Steelix,145,held_item,3,Quick Claw,4.4%,,,,,,,,
-Steelix,145,held_item,4,Mirror Herb,4.1%,,,,,,,,
-Steelix,145,held_item,5,Assault Vest,3.2%,,,,,,,,
+Steelix,145,held_item,4,Leftovers,4.3%,,,,,,,,
+Steelix,145,held_item,5,Assault Vest,3.1%,,,,,,,,
 Steelix,145,held_item,6,Life Orb,2.2%,,,,,,,,
-Steelix,145,held_item,7,Weakness Policy,2.0%,,,,,,,,
-Steelix,145,held_item,8,Air Balloon,1.8%,,,,,,,,
+Steelix,145,held_item,7,Air Balloon,1.9%,,,,,,,,
+Steelix,145,held_item,8,Weakness Policy,1.9%,,,,,,,,
 Steelix,145,held_item,9,Iron Ball,1.2%,,,,,,,,
-Steelix,145,held_item,10,Grassy Seed,1.1%,,,,,,,,
+Steelix,145,held_item,10,Rocky Helmet,1.1%,,,,,,,,
 Steelix,145,teammate,1,Tyranitar,,,,,,,,,
 Steelix,145,teammate,2,Rillaboom,,,,,,,,,
 Steelix,145,teammate,3,Sinistcha,,,,,,,,,
@@ -29,26 +29,26 @@ Steelix,145,teammate,7,Regidrago,,,,,,,,,
 Steelix,145,teammate,8,Charizard,,,,,,,,,
 Steelix,145,teammate,9,Whimsicott,,,,,,,,,
 Steelix,145,teammate,10,Sneasler,,,,,,,,,
-Steelix,145,stat_alignment,1,Brave,46.9%,Attack,Speed,,,,,,
-Steelix,145,stat_alignment,2,Adamant,26.9%,Attack,Sp. Atk,,,,,,
-Steelix,145,stat_alignment,3,Relaxed,8.3%,Defense,Speed,,,,,,
-Steelix,145,stat_alignment,4,Careful,6.6%,Sp. Def,Sp. Atk,,,,,,
-Steelix,145,stat_alignment,5,Sassy,6.3%,Sp. Def,Speed,,,,,,
-Steelix,145,stat_alignment,6,Impish,4.3%,Defense,Sp. Atk,,,,,,
+Steelix,145,stat_alignment,1,Brave,46.6%,Attack,Speed,,,,,,
+Steelix,145,stat_alignment,2,Adamant,27.6%,Attack,Sp. Atk,,,,,,
+Steelix,145,stat_alignment,3,Relaxed,8.0%,Defense,Speed,,,,,,
+Steelix,145,stat_alignment,4,Careful,6.5%,Sp. Def,Sp. Atk,,,,,,
+Steelix,145,stat_alignment,5,Sassy,6.1%,Sp. Def,Speed,,,,,,
+Steelix,145,stat_alignment,6,Impish,4.2%,Defense,Sp. Atk,,,,,,
 Steelix,145,stat_alignment,7,Calm,0.2%,Sp. Def,Attack,,,,,,
 Steelix,145,stat_alignment,8,Quiet,0.2%,Sp. Atk,Speed,,,,,,
 Steelix,145,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
 Steelix,145,stat_alignment,10,Jolly,0.1%,Speed,Sp. Atk,,,,,,
-Steelix,145,stat_points,1,,20.3%,,,32,32,0,0,2,0
-Steelix,145,stat_points,2,,10.5%,,,32,32,2,0,0,0
-Steelix,145,stat_points,3,,8.7%,,,2,32,0,0,32,0
-Steelix,145,stat_points,4,,5.1%,,,32,32,0,0,0,2
+Steelix,145,stat_points,1,,21.0%,,,32,32,0,0,2,0
+Steelix,145,stat_points,2,,10.2%,,,32,32,2,0,0,0
+Steelix,145,stat_points,3,,8.8%,,,2,32,0,0,32,0
+Steelix,145,stat_points,4,,5.4%,,,32,32,0,0,0,2
 Steelix,145,stat_points,5,,4.2%,,,2,32,32,0,0,0
-Steelix,145,stat_points,6,,4.1%,,,32,2,32,0,0,0
-Steelix,145,stat_points,7,,3.5%,,,32,2,0,0,32,0
-Steelix,145,stat_points,8,,3.3%,,,0,32,2,0,32,0
-Steelix,145,stat_points,9,,2.4%,,,32,0,2,0,32,0
-Steelix,145,stat_points,10,,2.1%,,,25,32,4,0,5,0
-Steelix,145,ability,1,Sturdy,77.7%,,,,,,,,
-Steelix,145,ability,2,Sheer Force,13.2%,,,,,,,,
-Steelix,145,ability,3,Rock Head,9.1%,,,,,,,,
+Steelix,145,stat_points,6,,3.9%,,,32,2,32,0,0,0
+Steelix,145,stat_points,7,,3.4%,,,32,2,0,0,32,0
+Steelix,145,stat_points,8,,3.2%,,,0,32,2,0,32,0
+Steelix,145,stat_points,9,,2.3%,,,32,0,2,0,32,0
+Steelix,145,stat_points,10,,2.0%,,,25,32,4,0,5,0
+Steelix,145,ability,1,Sturdy,77.9%,,,,,,,,
+Steelix,145,ability,2,Sheer Force,13.3%,,,,,,,,
+Steelix,145,ability,3,Rock Head,8.8%,,,,,,,,

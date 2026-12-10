@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Scizor,40,move,1,Bullet Punch,99.6%,,,,,,,,
-Scizor,40,move,2,U-turn,78.2%,,,,,,,,
+Scizor,40,move,2,U-turn,78.1%,,,,,,,,
 Scizor,40,move,3,Close Combat,50.2%,,,,,,,,
-Scizor,40,move,4,Roost,46.3%,,,,,,,,
-Scizor,40,move,5,Knock Off,41.3%,,,,,,,,
+Scizor,40,move,4,Roost,46.2%,,,,,,,,
+Scizor,40,move,5,Knock Off,41.4%,,,,,,,,
 Scizor,40,move,6,Swords Dance,32.9%,,,,,,,,
-Scizor,40,move,7,Dual Wingbeat,17.0%,,,,,,,,
+Scizor,40,move,7,Dual Wingbeat,17.1%,,,,,,,,
 Scizor,40,move,8,Curse,7.5%,,,,,,,,
 Scizor,40,move,9,Defog,3.8%,,,,,,,,
-Scizor,40,move,10,Iron Defense,3.4%,,,,,,,,
+Scizor,40,move,10,Bug Bite,3.4%,,,,,,,,
 Scizor,40,held_item,1,Scizorite,29.4%,,,,,,,,
 Scizor,40,held_item,2,Choice Band,27.6%,,,,,,,,
 Scizor,40,held_item,3,Rocky Helmet,25.7%,,,,,,,,
@@ -29,8 +29,8 @@ Scizor,40,teammate,7,Dragonite,,,,,,,,,
 Scizor,40,teammate,8,Meowscarada,,,,,,,,,
 Scizor,40,teammate,9,Charizard,,,,,,,,,
 Scizor,40,teammate,10,Rillaboom,,,,,,,,,
-Scizor,40,stat_alignment,1,Adamant,67.5%,Attack,Sp. Atk,,,,,,
-Scizor,40,stat_alignment,2,Impish,15.2%,Defense,Sp. Atk,,,,,,
+Scizor,40,stat_alignment,1,Adamant,67.6%,Attack,Sp. Atk,,,,,,
+Scizor,40,stat_alignment,2,Impish,15.1%,Defense,Sp. Atk,,,,,,
 Scizor,40,stat_alignment,3,Relaxed,7.6%,Defense,Speed,,,,,,
 Scizor,40,stat_alignment,4,Brave,5.9%,Attack,Speed,,,,,,
 Scizor,40,stat_alignment,5,Careful,2.2%,Sp. Def,Sp. Atk,,,,,,
@@ -40,8 +40,8 @@ Scizor,40,stat_alignment,8,Lonely,0.1%,Attack,Defense,,,,,,
 Scizor,40,stat_alignment,9,Naughty,0.1%,Attack,Sp. Def,,,,,,
 Scizor,40,stat_alignment,10,Bold,0.1%,Defense,Attack,,,,,,
 Scizor,40,stat_points,1,,16.9%,,,32,32,2,0,0,0
-Scizor,40,stat_points,2,,13.0%,,,32,2,32,0,0,0
-Scizor,40,stat_points,3,,7.3%,,,32,32,0,0,2,0
+Scizor,40,stat_points,2,,12.9%,,,32,2,32,0,0,0
+Scizor,40,stat_points,3,,7.4%,,,32,32,0,0,2,0
 Scizor,40,stat_points,4,,6.2%,,,32,32,0,0,0,2
 Scizor,40,stat_points,5,,5.4%,,,32,0,32,0,2,0
 Scizor,40,stat_points,6,,2.7%,,,30,32,0,0,0,4

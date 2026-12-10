@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Terrakion,37,move,1,Rock Slide,95.9%,,,,,,,,
 Terrakion,37,move,2,Protect,73.8%,,,,,,,,
-Terrakion,37,move,3,Sacred Sword,63.0%,,,,,,,,
+Terrakion,37,move,3,Sacred Sword,63.1%,,,,,,,,
 Terrakion,37,move,4,High Horsepower,40.3%,,,,,,,,
-Terrakion,37,move,5,Close Combat,39.9%,,,,,,,,
-Terrakion,37,move,6,Earthquake,19.9%,,,,,,,,
-Terrakion,37,move,7,Iron Head,15.2%,,,,,,,,
+Terrakion,37,move,5,Close Combat,39.8%,,,,,,,,
+Terrakion,37,move,6,Earthquake,20.0%,,,,,,,,
+Terrakion,37,move,7,Iron Head,15.3%,,,,,,,,
 Terrakion,37,move,8,Poison Jab,14.2%,,,,,,,,
-Terrakion,37,move,9,Upper Hand,7.9%,,,,,,,,
-Terrakion,37,move,10,Head Smash,6.9%,,,,,,,,
+Terrakion,37,move,9,Upper Hand,7.8%,,,,,,,,
+Terrakion,37,move,10,Head Smash,6.8%,,,,,,,,
 Terrakion,37,held_item,1,Life Orb,46.2%,,,,,,,,
 Terrakion,37,held_item,2,Choice Band,12.1%,,,,,,,,
 Terrakion,37,held_item,3,Focus Sash,8.5%,,,,,,,,
 Terrakion,37,held_item,4,Choice Scarf,5.7%,,,,,,,,
 Terrakion,37,held_item,5,Assault Vest,5.0%,,,,,,,,
 Terrakion,37,held_item,6,Chople Berry,5.0%,,,,,,,,
-Terrakion,37,held_item,7,Sitrus Berry,2.4%,,,,,,,,
-Terrakion,37,held_item,8,Hard Stone,2.1%,,,,,,,,
+Terrakion,37,held_item,7,Sitrus Berry,2.5%,,,,,,,,
+Terrakion,37,held_item,8,Hard Stone,2.0%,,,,,,,,
 Terrakion,37,held_item,9,White Herb,2.0%,,,,,,,,
 Terrakion,37,held_item,10,Rindo Berry,1.6%,,,,,,,,
 Terrakion,37,teammate,1,Whimsicott,,,,,,,,,
@@ -25,8 +25,8 @@ Terrakion,37,teammate,3,Regidrago,,,,,,,,,
 Terrakion,37,teammate,4,Charizard,,,,,,,,,
 Terrakion,37,teammate,5,Heatran,,,,,,,,,
 Terrakion,37,teammate,6,Gholdengo,,,,,,,,,
-Terrakion,37,teammate,7,Farigiraf,,,,,,,,,
-Terrakion,37,teammate,8,Raichu,,,,,,,,,
+Terrakion,37,teammate,7,Raichu,,,,,,,,,
+Terrakion,37,teammate,8,Farigiraf,,,,,,,,,
 Terrakion,37,teammate,9,Incineroar,,,,,,,,,
 Terrakion,37,teammate,10,Froslass,,,,,,,,,
 Terrakion,37,stat_alignment,1,Jolly,77.5%,Speed,Sp. Atk,,,,,,
@@ -37,16 +37,16 @@ Terrakion,37,stat_alignment,5,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
 Terrakion,37,stat_alignment,6,Timid,0.1%,Speed,Attack,,,,,,
 Terrakion,37,stat_alignment,7,Sassy,0.0%,Sp. Def,Speed,,,,,,
 Terrakion,37,stat_alignment,8,Relaxed,0.0%,Defense,Speed,,,,,,
-Terrakion,37,stat_alignment,9,Docile,0.0%,,,,,,,,
-Terrakion,37,stat_alignment,10,Bashful,0.0%,,,,,,,,
+Terrakion,37,stat_alignment,9,Bashful,0.0%,,,,,,,,
+Terrakion,37,stat_alignment,10,Docile,0.0%,,,,,,,,
 Terrakion,37,stat_points,1,,64.3%,,,2,32,0,0,0,32
 Terrakion,37,stat_points,2,,4.3%,,,1,32,0,0,1,32
-Terrakion,37,stat_points,3,,3.2%,,,0,32,2,0,0,32
+Terrakion,37,stat_points,3,,3.1%,,,0,32,2,0,0,32
 Terrakion,37,stat_points,4,,2.1%,,,1,32,1,0,0,32
 Terrakion,37,stat_points,5,,1.2%,,,7,32,0,0,0,27
 Terrakion,37,stat_points,6,,0.8%,,,3,31,0,0,0,32
-Terrakion,37,stat_points,7,,0.8%,,,32,0,30,0,0,4
-Terrakion,37,stat_points,8,,0.8%,,,32,2,0,0,0,32
+Terrakion,37,stat_points,7,,0.8%,,,32,2,0,0,0,32
+Terrakion,37,stat_points,8,,0.8%,,,32,0,30,0,0,4
 Terrakion,37,stat_points,9,,0.7%,,,0,32,0,0,2,32
 Terrakion,37,stat_points,10,,0.7%,,,32,32,0,0,0,2
 Terrakion,37,ability,1,Justified,100.0%,,,,,,,,

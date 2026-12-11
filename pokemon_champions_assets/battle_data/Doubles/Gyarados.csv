@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Gyarados,114,move,1,Waterfall,95.0%,,,,,,,,
 Gyarados,114,move,2,Protect,73.4%,,,,,,,,
-Gyarados,114,move,3,Dragon Dance,59.5%,,,,,,,,
-Gyarados,114,move,4,Crunch,53.1%,,,,,,,,
-Gyarados,114,move,5,Ice Fang,21.2%,,,,,,,,
-Gyarados,114,move,6,Earthquake,16.0%,,,,,,,,
-Gyarados,114,move,7,Power Whip,14.7%,,,,,,,,
+Gyarados,114,move,3,Dragon Dance,59.4%,,,,,,,,
+Gyarados,114,move,4,Crunch,53.0%,,,,,,,,
+Gyarados,114,move,5,Ice Fang,21.4%,,,,,,,,
+Gyarados,114,move,6,Earthquake,16.1%,,,,,,,,
+Gyarados,114,move,7,Power Whip,14.6%,,,,,,,,
 Gyarados,114,move,8,Temper Flare,10.6%,,,,,,,,
 Gyarados,114,move,9,Taunt,8.5%,,,,,,,,
 Gyarados,114,move,10,Lash Out,7.3%,,,,,,,,
-Gyarados,114,held_item,1,Gyaradosite,59.2%,,,,,,,,
-Gyarados,114,held_item,2,Sitrus Berry,10.1%,,,,,,,,
-Gyarados,114,held_item,3,Leftovers,6.4%,,,,,,,,
+Gyarados,114,held_item,1,Gyaradosite,59.4%,,,,,,,,
+Gyarados,114,held_item,2,Sitrus Berry,10.2%,,,,,,,,
+Gyarados,114,held_item,3,Leftovers,6.3%,,,,,,,,
 Gyarados,114,held_item,4,Assault Vest,5.2%,,,,,,,,
 Gyarados,114,held_item,5,Rocky Helmet,4.1%,,,,,,,,
 Gyarados,114,held_item,6,Life Orb,3.7%,,,,,,,,
 Gyarados,114,held_item,7,Choice Band,2.4%,,,,,,,,
-Gyarados,114,held_item,8,Mirror Herb,1.1%,,,,,,,,
+Gyarados,114,held_item,8,Mirror Herb,1.0%,,,,,,,,
 Gyarados,114,held_item,9,Choice Scarf,1.0%,,,,,,,,
 Gyarados,114,held_item,10,Bright Powder,0.9%,,,,,,,,
 Gyarados,114,teammate,1,Rillaboom,,,,,,,,,
@@ -26,26 +26,26 @@ Gyarados,114,teammate,4,Whimsicott,,,,,,,,,
 Gyarados,114,teammate,5,Garchomp,,,,,,,,,
 Gyarados,114,teammate,6,Raichu,,,,,,,,,
 Gyarados,114,teammate,7,Sinistcha,,,,,,,,,
-Gyarados,114,teammate,8,Regieleki,,,,,,,,,
-Gyarados,114,teammate,9,Incineroar,,,,,,,,,
+Gyarados,114,teammate,8,Incineroar,,,,,,,,,
+Gyarados,114,teammate,9,Regieleki,,,,,,,,,
 Gyarados,114,teammate,10,Indeedee-F,,,,,,,,,
 Gyarados,114,stat_alignment,1,Adamant,57.5%,Attack,Sp. Atk,,,,,,
-Gyarados,114,stat_alignment,2,Jolly,27.5%,Speed,Sp. Atk,,,,,,
-Gyarados,114,stat_alignment,3,Careful,6.1%,Sp. Def,Sp. Atk,,,,,,
+Gyarados,114,stat_alignment,2,Jolly,27.6%,Speed,Sp. Atk,,,,,,
+Gyarados,114,stat_alignment,3,Careful,6.0%,Sp. Def,Sp. Atk,,,,,,
 Gyarados,114,stat_alignment,4,Impish,5.8%,Defense,Sp. Atk,,,,,,
-Gyarados,114,stat_alignment,5,Naive,0.6%,Speed,Sp. Def,,,,,,
-Gyarados,114,stat_alignment,6,Brave,0.6%,Attack,Speed,,,,,,
-Gyarados,114,stat_alignment,7,Modest,0.6%,Sp. Atk,Attack,,,,,,
-Gyarados,114,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Gyarados,114,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
-Gyarados,114,stat_alignment,10,Serious,0.2%,,,,,,,,
-Gyarados,114,stat_points,1,,20.5%,,,2,32,0,0,0,32
-Gyarados,114,stat_points,2,,4.8%,,,32,32,2,0,0,0
+Gyarados,114,stat_alignment,5,Brave,0.6%,Attack,Speed,,,,,,
+Gyarados,114,stat_alignment,6,Naive,0.6%,Speed,Sp. Def,,,,,,
+Gyarados,114,stat_alignment,7,Modest,0.5%,Sp. Atk,Attack,,,,,,
+Gyarados,114,stat_alignment,8,Lonely,0.2%,Attack,Defense,,,,,,
+Gyarados,114,stat_alignment,9,Naughty,0.2%,Attack,Sp. Def,,,,,,
+Gyarados,114,stat_alignment,10,Bold,0.2%,Defense,Attack,,,,,,
+Gyarados,114,stat_points,1,,20.6%,,,2,32,0,0,0,32
+Gyarados,114,stat_points,2,,4.9%,,,32,32,2,0,0,0
 Gyarados,114,stat_points,3,,3.3%,,,0,32,2,0,0,32
 Gyarados,114,stat_points,4,,1.9%,,,32,32,0,0,2,0
-Gyarados,114,stat_points,5,,1.8%,,,1,32,1,0,0,32
-Gyarados,114,stat_points,6,,1.8%,,,0,32,0,0,2,32
-Gyarados,114,stat_points,7,,1.7%,,,32,32,0,0,0,2
+Gyarados,114,stat_points,5,,1.8%,,,0,32,0,0,2,32
+Gyarados,114,stat_points,6,,1.8%,,,1,32,1,0,0,32
+Gyarados,114,stat_points,7,,1.6%,,,32,32,0,0,0,2
 Gyarados,114,stat_points,8,,1.4%,,,17,15,6,0,28,0
 Gyarados,114,stat_points,9,,1.2%,,,9,25,0,0,0,32
 Gyarados,114,stat_points,10,,0.9%,,,19,15,1,0,1,30

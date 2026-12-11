@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Corviknight,14,move,1,Roost,99.2%,,,,,,,,
-Corviknight,14,move,2,U-turn,79.9%,,,,,,,,
+Corviknight,14,move,2,U-turn,79.8%,,,,,,,,
 Corviknight,14,move,3,Iron Defense,71.5%,,,,,,,,
 Corviknight,14,move,4,Body Press,69.5%,,,,,,,,
 Corviknight,14,move,5,Brave Bird,21.7%,,,,,,,,
 Corviknight,14,move,6,Iron Head,16.2%,,,,,,,,
 Corviknight,14,move,7,Taunt,14.4%,,,,,,,,
-Corviknight,14,move,8,Bulk Up,11.1%,,,,,,,,
+Corviknight,14,move,8,Bulk Up,11.0%,,,,,,,,
 Corviknight,14,move,9,Defog,6.0%,,,,,,,,
 Corviknight,14,move,10,Curse,3.0%,,,,,,,,
 Corviknight,14,held_item,1,Rocky Helmet,84.5%,,,,,,,,
@@ -18,14 +18,14 @@ Corviknight,14,held_item,6,Assault Vest,0.1%,,,,,,,,
 Corviknight,14,held_item,7,Leppa Berry,0.1%,,,,,,,,
 Corviknight,14,held_item,8,Light Clay,0.1%,,,,,,,,
 Corviknight,14,held_item,9,Occa Berry,0.1%,,,,,,,,
-Corviknight,14,held_item,10,Sharp Beak,0.1%,,,,,,,,
+Corviknight,14,held_item,10,Red Card,0.1%,,,,,,,,
 Corviknight,14,teammate,1,Garchomp,,,,,,,,,
 Corviknight,14,teammate,2,Primarina,,,,,,,,,
 Corviknight,14,teammate,3,Golisopod,,,,,,,,,
 Corviknight,14,teammate,4,Heatran,,,,,,,,,
 Corviknight,14,teammate,5,Meowscarada,,,,,,,,,
-Corviknight,14,teammate,6,Salamence,,,,,,,,,
-Corviknight,14,teammate,7,Gengar,,,,,,,,,
+Corviknight,14,teammate,6,Gengar,,,,,,,,,
+Corviknight,14,teammate,7,Salamence,,,,,,,,,
 Corviknight,14,teammate,8,Gliscor,,,,,,,,,
 Corviknight,14,teammate,9,Slowking-Galar,,,,,,,,,
 Corviknight,14,teammate,10,Latios,,,,,,,,,
@@ -36,10 +36,10 @@ Corviknight,14,stat_alignment,4,Sassy,2.2%,Sp. Def,Speed,,,,,,
 Corviknight,14,stat_alignment,5,Bold,1.6%,Defense,Attack,,,,,,
 Corviknight,14,stat_alignment,6,Adamant,0.7%,Attack,Sp. Atk,,,,,,
 Corviknight,14,stat_alignment,7,Calm,0.2%,Sp. Def,Attack,,,,,,
-Corviknight,14,stat_alignment,8,Jolly,0.2%,Speed,Sp. Atk,,,,,,
+Corviknight,14,stat_alignment,8,Jolly,0.1%,Speed,Sp. Atk,,,,,,
 Corviknight,14,stat_alignment,9,Brave,0.1%,Attack,Speed,,,,,,
 Corviknight,14,stat_alignment,10,Lax,0.0%,Defense,Sp. Def,,,,,,
-Corviknight,14,stat_points,1,,43.1%,,,32,0,32,0,2,0
+Corviknight,14,stat_points,1,,43.2%,,,32,0,32,0,2,0
 Corviknight,14,stat_points,2,,7.0%,,,32,0,28,0,0,6
 Corviknight,14,stat_points,3,,4.9%,,,32,0,32,0,0,2
 Corviknight,14,stat_points,4,,3.8%,,,32,0,2,0,32,0
@@ -49,6 +49,6 @@ Corviknight,14,stat_points,7,,2.2%,,,32,2,32,0,0,0
 Corviknight,14,stat_points,8,,1.4%,,,32,0,5,0,29,0
 Corviknight,14,stat_points,9,,1.1%,,,32,0,15,0,19,0
 Corviknight,14,stat_points,10,,1.0%,,,32,0,32,0,0,0
-Corviknight,14,ability,1,Pressure,53.6%,,,,,,,,
-Corviknight,14,ability,2,Mirror Armor,45.8%,,,,,,,,
+Corviknight,14,ability,1,Pressure,53.5%,,,,,,,,
+Corviknight,14,ability,2,Mirror Armor,45.9%,,,,,,,,
 Corviknight,14,ability,3,Unnerve,0.6%,,,,,,,,

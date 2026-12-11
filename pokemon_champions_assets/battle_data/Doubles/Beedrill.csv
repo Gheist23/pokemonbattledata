@@ -1,19 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beedrill,169,move,1,Poison Jab,91.6%,,,,,,,,
+Beedrill,169,move,1,Poison Jab,91.5%,,,,,,,,
 Beedrill,169,move,2,U-turn,87.0%,,,,,,,,
-Beedrill,169,move,3,Protect,76.0%,,,,,,,,
-Beedrill,169,move,4,Drill Run,69.2%,,,,,,,,
-Beedrill,169,move,5,String Shot,17.6%,,,,,,,,
-Beedrill,169,move,6,Knock Off,12.4%,,,,,,,,
-Beedrill,169,move,7,Fell Stinger,10.8%,,,,,,,,
-Beedrill,169,move,8,Cross Poison,8.0%,,,,,,,,
-Beedrill,169,move,9,Lunge,7.5%,,,,,,,,
-Beedrill,169,move,10,X-Scissor,5.9%,,,,,,,,
-Beedrill,169,held_item,1,Beedrillite,93.8%,,,,,,,,
-Beedrill,169,held_item,2,Choice Band,4.8%,,,,,,,,
+Beedrill,169,move,3,Protect,76.4%,,,,,,,,
+Beedrill,169,move,4,Drill Run,69.7%,,,,,,,,
+Beedrill,169,move,5,String Shot,17.2%,,,,,,,,
+Beedrill,169,move,6,Knock Off,12.7%,,,,,,,,
+Beedrill,169,move,7,Fell Stinger,10.4%,,,,,,,,
+Beedrill,169,move,8,Cross Poison,8.1%,,,,,,,,
+Beedrill,169,move,9,Lunge,7.7%,,,,,,,,
+Beedrill,169,move,10,X-Scissor,5.7%,,,,,,,,
+Beedrill,169,held_item,1,Beedrillite,93.4%,,,,,,,,
+Beedrill,169,held_item,2,Choice Band,5.1%,,,,,,,,
 Beedrill,169,held_item,3,Scope Lens,0.9%,,,,,,,,
-Beedrill,169,held_item,4,Assault Vest,0.3%,,,,,,,,
-Beedrill,169,held_item,5,Poison Barb,0.1%,,,,,,,,
+Beedrill,169,held_item,4,Quick Claw,0.3%,,,,,,,,
+Beedrill,169,held_item,5,Assault Vest,0.3%,,,,,,,,
+Beedrill,169,held_item,6,Poison Barb,0.1%,,,,,,,,
 Beedrill,169,teammate,1,Indeedee-F,,,,,,,,,
 Beedrill,169,teammate,2,Regidrago,,,,,,,,,
 Beedrill,169,teammate,3,Rillaboom,,,,,,,,,
@@ -24,24 +25,24 @@ Beedrill,169,teammate,7,Farigiraf,,,,,,,,,
 Beedrill,169,teammate,8,Talonflame,,,,,,,,,
 Beedrill,169,teammate,9,Garchomp,,,,,,,,,
 Beedrill,169,teammate,10,Dondozo,,,,,,,,,
-Beedrill,169,stat_alignment,1,Jolly,65.9%,Speed,Sp. Atk,,,,,,
-Beedrill,169,stat_alignment,2,Adamant,32.1%,Attack,Sp. Atk,,,,,,
-Beedrill,169,stat_alignment,3,Impish,0.7%,Defense,Sp. Atk,,,,,,
+Beedrill,169,stat_alignment,1,Jolly,65.0%,Speed,Sp. Atk,,,,,,
+Beedrill,169,stat_alignment,2,Adamant,32.6%,Attack,Sp. Atk,,,,,,
+Beedrill,169,stat_alignment,3,Impish,1.1%,Defense,Sp. Atk,,,,,,
 Beedrill,169,stat_alignment,4,Hasty,0.6%,Speed,Defense,,,,,,
-Beedrill,169,stat_alignment,5,Lonely,0.4%,Attack,Defense,,,,,,
-Beedrill,169,stat_alignment,6,Serious,0.1%,,,,,,,,
-Beedrill,169,stat_alignment,7,Timid,0.0%,Speed,Attack,,,,,,
-Beedrill,169,stat_alignment,8,Brave,0.0%,Attack,Speed,,,,,,
+Beedrill,169,stat_alignment,5,Lonely,0.5%,Attack,Defense,,,,,,
+Beedrill,169,stat_alignment,6,Brave,0.1%,Attack,Speed,,,,,,
+Beedrill,169,stat_alignment,7,Serious,0.1%,,,,,,,,
+Beedrill,169,stat_alignment,8,Timid,0.0%,Speed,Attack,,,,,,
 Beedrill,169,stat_alignment,9,Naive,0.0%,Speed,Sp. Def,,,,,,
 Beedrill,169,stat_points,1,,50.4%,,,2,32,0,0,0,32
-Beedrill,169,stat_points,2,,8.9%,,,0,29,12,0,0,25
-Beedrill,169,stat_points,3,,7.6%,,,0,32,0,0,2,32
-Beedrill,169,stat_points,4,,5.4%,,,1,32,0,0,1,32
-Beedrill,169,stat_points,5,,4.7%,,,0,32,2,0,0,32
-Beedrill,169,stat_points,6,,3.1%,,,5,29,10,0,0,22
-Beedrill,169,stat_points,7,,2.7%,,,0,32,9,0,0,25
-Beedrill,169,stat_points,8,,2.1%,,,32,32,0,0,0,2
+Beedrill,169,stat_points,2,,9.1%,,,0,29,12,0,0,25
+Beedrill,169,stat_points,3,,7.4%,,,0,32,0,0,2,32
+Beedrill,169,stat_points,4,,5.6%,,,1,32,0,0,1,32
+Beedrill,169,stat_points,5,,4.5%,,,0,32,2,0,0,32
+Beedrill,169,stat_points,6,,3.3%,,,5,29,10,0,0,22
+Beedrill,169,stat_points,7,,2.6%,,,0,32,9,0,0,25
+Beedrill,169,stat_points,8,,2.0%,,,32,32,0,0,0,2
 Beedrill,169,stat_points,9,,1.8%,,,0,32,0,0,0,32
 Beedrill,169,stat_points,10,,1.4%,,,2,32,0,0,10,22
-Beedrill,169,ability,1,Sniper,64.5%,,,,,,,,
-Beedrill,169,ability,2,Swarm,35.5%,,,,,,,,
+Beedrill,169,ability,1,Sniper,64.6%,,,,,,,,
+Beedrill,169,ability,2,Swarm,35.4%,,,,,,,,

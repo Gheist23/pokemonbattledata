@@ -1,50 +1,51 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Falinks,254,move,1,No Retreat,89.0%,,,,,,,,
-Falinks,254,move,2,Close Combat,84.5%,,,,,,,,
-Falinks,254,move,3,Poison Jab,50.0%,,,,,,,,
-Falinks,254,move,4,Knock Off,48.5%,,,,,,,,
-Falinks,254,move,5,Rock Slide,19.5%,,,,,,,,
-Falinks,254,move,6,Throat Chop,16.5%,,,,,,,,
-Falinks,254,move,7,First Impression,16.1%,,,,,,,,
-Falinks,254,move,8,High Horsepower,14.6%,,,,,,,,
-Falinks,254,move,9,Body Press,11.9%,,,,,,,,
-Falinks,254,move,10,Iron Defense,11.5%,,,,,,,,
-Falinks,254,held_item,1,Falinksite,86.9%,,,,,,,,
-Falinks,254,held_item,2,Life Orb,3.8%,,,,,,,,
-Falinks,254,held_item,3,Leftovers,2.5%,,,,,,,,
-Falinks,254,held_item,4,Choice Band,2.3%,,,,,,,,
-Falinks,254,held_item,5,Lum Berry,1.7%,,,,,,,,
-Falinks,254,held_item,6,Focus Sash,1.7%,,,,,,,,
-Falinks,254,held_item,7,Quick Claw,0.5%,,,,,,,,
-Falinks,254,held_item,8,Expert Belt,0.3%,,,,,,,,
-Falinks,254,held_item,9,Sitrus Berry,0.1%,,,,,,,,
-Falinks,254,held_item,10,Toxic Orb,0.1%,,,,,,,,
-Falinks,254,teammate,1,Primarina,,,,,,,,,
-Falinks,254,teammate,2,Garchomp,,,,,,,,,
-Falinks,254,teammate,3,Heatran,,,,,,,,,
-Falinks,254,teammate,4,Mimikyu,,,,,,,,,
-Falinks,254,teammate,5,Regieleki,,,,,,,,,
-Falinks,254,teammate,6,Latios,,,,,,,,,
-Falinks,254,teammate,7,Regice,,,,,,,,,
-Falinks,254,teammate,8,Rillaboom,,,,,,,,,
-Falinks,254,teammate,9,Grimmsnarl,,,,,,,,,
-Falinks,254,teammate,10,Charizard,,,,,,,,,
-Falinks,254,stat_alignment,1,Adamant,51.8%,Attack,Sp. Atk,,,,,,
-Falinks,254,stat_alignment,2,Jolly,33.3%,Speed,Sp. Atk,,,,,,
-Falinks,254,stat_alignment,3,Impish,13.3%,Defense,Sp. Atk,,,,,,
-Falinks,254,stat_alignment,4,Hasty,1.1%,Speed,Defense,,,,,,
-Falinks,254,stat_alignment,5,Naive,0.2%,Speed,Sp. Def,,,,,,
-Falinks,254,stat_alignment,6,Naughty,0.2%,Attack,Sp. Def,,,,,,
-Falinks,254,stat_alignment,7,Lonely,0.1%,Attack,Defense,,,,,,
-Falinks,254,stat_points,1,,36.2%,,,2,32,0,0,0,32
-Falinks,254,stat_points,2,,6.9%,,,1,32,0,0,1,32
-Falinks,254,stat_points,3,,6.5%,,,1,32,1,0,0,32
-Falinks,254,stat_points,4,,4.1%,,,0,32,2,0,0,32
-Falinks,254,stat_points,5,,3.9%,,,4,32,0,0,0,30
-Falinks,254,stat_points,6,,3.9%,,,9,32,1,0,0,24
-Falinks,254,stat_points,7,,3.4%,,,32,0,2,0,0,32
-Falinks,254,stat_points,8,,3.2%,,,32,32,2,0,0,0
-Falinks,254,stat_points,9,,3.0%,,,10,25,0,0,0,31
-Falinks,254,stat_points,10,,2.8%,,,31,25,0,0,0,10
-Falinks,254,ability,1,Defiant,91.5%,,,,,,,,
-Falinks,254,ability,2,Battle Armor,8.5%,,,,,,,,
+Falinks,253,move,1,No Retreat,88.1%,,,,,,,,
+Falinks,253,move,2,Close Combat,83.9%,,,,,,,,
+Falinks,253,move,3,Poison Jab,49.9%,,,,,,,,
+Falinks,253,move,4,Knock Off,48.9%,,,,,,,,
+Falinks,253,move,5,Rock Slide,20.0%,,,,,,,,
+Falinks,253,move,6,Throat Chop,17.4%,,,,,,,,
+Falinks,253,move,7,First Impression,16.2%,,,,,,,,
+Falinks,253,move,8,High Horsepower,14.0%,,,,,,,,
+Falinks,253,move,9,Body Press,12.7%,,,,,,,,
+Falinks,253,move,10,Iron Defense,12.4%,,,,,,,,
+Falinks,253,held_item,1,Falinksite,87.0%,,,,,,,,
+Falinks,253,held_item,2,Life Orb,3.6%,,,,,,,,
+Falinks,253,held_item,3,Leftovers,3.0%,,,,,,,,
+Falinks,253,held_item,4,Choice Band,2.1%,,,,,,,,
+Falinks,253,held_item,5,Lum Berry,1.8%,,,,,,,,
+Falinks,253,held_item,6,Focus Sash,1.6%,,,,,,,,
+Falinks,253,held_item,7,Quick Claw,0.4%,,,,,,,,
+Falinks,253,held_item,8,Expert Belt,0.3%,,,,,,,,
+Falinks,253,held_item,9,Sitrus Berry,0.1%,,,,,,,,
+Falinks,253,held_item,10,Toxic Orb,0.1%,,,,,,,,
+Falinks,253,teammate,1,Primarina,,,,,,,,,
+Falinks,253,teammate,2,Garchomp,,,,,,,,,
+Falinks,253,teammate,3,Heatran,,,,,,,,,
+Falinks,253,teammate,4,Mimikyu,,,,,,,,,
+Falinks,253,teammate,5,Regieleki,,,,,,,,,
+Falinks,253,teammate,6,Rillaboom,,,,,,,,,
+Falinks,253,teammate,7,Grimmsnarl,,,,,,,,,
+Falinks,253,teammate,8,Latios,,,,,,,,,
+Falinks,253,teammate,9,Regice,,,,,,,,,
+Falinks,253,teammate,10,Charizard,,,,,,,,,
+Falinks,253,stat_alignment,1,Adamant,53.1%,Attack,Sp. Atk,,,,,,
+Falinks,253,stat_alignment,2,Jolly,32.0%,Speed,Sp. Atk,,,,,,
+Falinks,253,stat_alignment,3,Impish,13.3%,Defense,Sp. Atk,,,,,,
+Falinks,253,stat_alignment,4,Hasty,1.0%,Speed,Defense,,,,,,
+Falinks,253,stat_alignment,5,Naive,0.2%,Speed,Sp. Def,,,,,,
+Falinks,253,stat_alignment,6,Naughty,0.2%,Attack,Sp. Def,,,,,,
+Falinks,253,stat_alignment,7,Lonely,0.1%,Attack,Defense,,,,,,
+Falinks,253,stat_alignment,8,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
+Falinks,253,stat_points,1,,34.2%,,,2,32,0,0,0,32
+Falinks,253,stat_points,2,,7.7%,,,1,32,1,0,0,32
+Falinks,253,stat_points,3,,6.9%,,,1,32,0,0,1,32
+Falinks,253,stat_points,4,,4.9%,,,4,32,0,0,0,30
+Falinks,253,stat_points,5,,3.8%,,,0,32,2,0,0,32
+Falinks,253,stat_points,6,,3.7%,,,9,32,1,0,0,24
+Falinks,253,stat_points,7,,3.3%,,,32,0,2,0,0,32
+Falinks,253,stat_points,8,,3.3%,,,32,32,2,0,0,0
+Falinks,253,stat_points,9,,3.0%,,,2,32,32,0,0,0
+Falinks,253,stat_points,10,,2.9%,,,10,25,0,0,0,31
+Falinks,253,ability,1,Defiant,91.1%,,,,,,,,
+Falinks,253,ability,2,Battle Armor,8.9%,,,,,,,,

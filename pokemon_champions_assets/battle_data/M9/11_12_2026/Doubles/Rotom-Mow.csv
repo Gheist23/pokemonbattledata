@@ -1,48 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Rotom-Mow,256,move,1,Leaf Storm,94.4%,,,,,,,,
-Rotom-Mow,256,move,2,Volt Switch,69.3%,,,,,,,,
-Rotom-Mow,256,move,3,Thunderbolt,67.4%,,,,,,,,
-Rotom-Mow,256,move,4,Electroweb,30.2%,,,,,,,,
-Rotom-Mow,256,move,5,Protect,28.6%,,,,,,,,
-Rotom-Mow,256,move,6,Will-O-Wisp,20.3%,,,,,,,,
-Rotom-Mow,256,move,7,Trick,18.3%,,,,,,,,
-Rotom-Mow,256,move,8,Discharge,15.6%,,,,,,,,
-Rotom-Mow,256,move,9,Shadow Ball,10.4%,,,,,,,,
-Rotom-Mow,256,move,10,Nasty Plot,8.6%,,,,,,,,
-Rotom-Mow,256,held_item,1,Choice Scarf,24.2%,,,,,,,,
-Rotom-Mow,256,held_item,2,Assault Vest,23.8%,,,,,,,,
-Rotom-Mow,256,held_item,3,Sitrus Berry,11.7%,,,,,,,,
-Rotom-Mow,256,held_item,4,Quick Claw,8.3%,,,,,,,,
-Rotom-Mow,256,held_item,5,Life Orb,5.7%,,,,,,,,
-Rotom-Mow,256,held_item,6,Occa Berry,4.2%,,,,,,,,
-Rotom-Mow,256,held_item,7,Leftovers,3.9%,,,,,,,,
-Rotom-Mow,256,held_item,8,Choice Specs,3.5%,,,,,,,,
-Rotom-Mow,256,held_item,9,Iron Ball,2.6%,,,,,,,,
-Rotom-Mow,256,held_item,10,Magnet,2.3%,,,,,,,,
-Rotom-Mow,256,teammate,1,Garchomp,,,,,,,,,
-Rotom-Mow,256,teammate,2,Sneasler,,,,,,,,,
-Rotom-Mow,256,teammate,3,Whimsicott,,,,,,,,,
-Rotom-Mow,256,teammate,4,Primarina,,,,,,,,,
-Rotom-Mow,256,teammate,5,Delphox,,,,,,,,,
-Rotom-Mow,256,teammate,6,Grimmsnarl,,,,,,,,,
-Rotom-Mow,256,teammate,7,Indeedee-F,,,,,,,,,
-Rotom-Mow,256,teammate,8,Heatran,,,,,,,,,
-Rotom-Mow,256,teammate,9,Kingambit,,,,,,,,,
-Rotom-Mow,256,teammate,10,Tyranitar,,,,,,,,,
-Rotom-Mow,256,stat_alignment,1,Modest,61.5%,Sp. Atk,Attack,,,,,,
-Rotom-Mow,256,stat_alignment,2,Timid,28.7%,Speed,Attack,,,,,,
-Rotom-Mow,256,stat_alignment,3,Quiet,5.1%,Sp. Atk,Speed,,,,,,
-Rotom-Mow,256,stat_alignment,4,Bold,4.1%,Defense,Attack,,,,,,
-Rotom-Mow,256,stat_alignment,5,Relaxed,0.5%,Defense,Speed,,,,,,
-Rotom-Mow,256,stat_alignment,6,Hasty,0.2%,Speed,Defense,,,,,,
-Rotom-Mow,256,stat_points,1,,20.2%,,,32,0,0,32,2,0
-Rotom-Mow,256,stat_points,2,,12.9%,,,2,0,0,32,0,32
-Rotom-Mow,256,stat_points,3,,5.9%,,,25,0,32,9,0,0
-Rotom-Mow,256,stat_points,4,,5.1%,,,30,0,0,20,0,16
-Rotom-Mow,256,stat_points,5,,4.1%,,,0,0,0,32,16,18
-Rotom-Mow,256,stat_points,6,,4.1%,,,32,0,1,32,1,0
-Rotom-Mow,256,stat_points,7,,3.8%,,,0,0,0,32,2,32
-Rotom-Mow,256,stat_points,8,,3.6%,,,0,0,13,32,0,21
-Rotom-Mow,256,stat_points,9,,3.5%,,,19,0,0,15,0,32
-Rotom-Mow,256,stat_points,10,,2.9%,,,10,0,0,30,2,24
-Rotom-Mow,256,ability,1,Levitate,100.0%,,,,,,,,
+Rotom-Mow,255,move,1,Leaf Storm,93.4%,,,,,,,,
+Rotom-Mow,255,move,2,Volt Switch,68.1%,,,,,,,,
+Rotom-Mow,255,move,3,Thunderbolt,67.0%,,,,,,,,
+Rotom-Mow,255,move,4,Protect,31.0%,,,,,,,,
+Rotom-Mow,255,move,5,Electroweb,30.0%,,,,,,,,
+Rotom-Mow,255,move,6,Will-O-Wisp,19.2%,,,,,,,,
+Rotom-Mow,255,move,7,Discharge,18.5%,,,,,,,,
+Rotom-Mow,255,move,8,Trick,17.4%,,,,,,,,
+Rotom-Mow,255,move,9,Nasty Plot,9.8%,,,,,,,,
+Rotom-Mow,255,move,10,Shadow Ball,9.5%,,,,,,,,
+Rotom-Mow,255,held_item,1,Choice Scarf,24.1%,,,,,,,,
+Rotom-Mow,255,held_item,2,Assault Vest,22.9%,,,,,,,,
+Rotom-Mow,255,held_item,3,Sitrus Berry,11.1%,,,,,,,,
+Rotom-Mow,255,held_item,4,Quick Claw,9.1%,,,,,,,,
+Rotom-Mow,255,held_item,5,Magnet,5.1%,,,,,,,,
+Rotom-Mow,255,held_item,6,Life Orb,5.1%,,,,,,,,
+Rotom-Mow,255,held_item,7,Occa Berry,3.8%,,,,,,,,
+Rotom-Mow,255,held_item,8,Leftovers,3.5%,,,,,,,,
+Rotom-Mow,255,held_item,9,Choice Specs,3.5%,,,,,,,,
+Rotom-Mow,255,held_item,10,Iron Ball,2.3%,,,,,,,,
+Rotom-Mow,255,teammate,1,Garchomp,,,,,,,,,
+Rotom-Mow,255,teammate,2,Primarina,,,,,,,,,
+Rotom-Mow,255,teammate,3,Sneasler,,,,,,,,,
+Rotom-Mow,255,teammate,4,Whimsicott,,,,,,,,,
+Rotom-Mow,255,teammate,5,Delphox,,,,,,,,,
+Rotom-Mow,255,teammate,6,Grimmsnarl,,,,,,,,,
+Rotom-Mow,255,teammate,7,Indeedee-F,,,,,,,,,
+Rotom-Mow,255,teammate,8,Heatran,,,,,,,,,
+Rotom-Mow,255,teammate,9,Swampert,,,,,,,,,
+Rotom-Mow,255,teammate,10,Incineroar,,,,,,,,,
+Rotom-Mow,255,stat_alignment,1,Modest,60.9%,Sp. Atk,Attack,,,,,,
+Rotom-Mow,255,stat_alignment,2,Timid,28.4%,Speed,Attack,,,,,,
+Rotom-Mow,255,stat_alignment,3,Quiet,5.8%,Sp. Atk,Speed,,,,,,
+Rotom-Mow,255,stat_alignment,4,Bold,4.2%,Defense,Attack,,,,,,
+Rotom-Mow,255,stat_alignment,5,Relaxed,0.4%,Defense,Speed,,,,,,
+Rotom-Mow,255,stat_alignment,6,Calm,0.3%,Sp. Def,Attack,,,,,,
+Rotom-Mow,255,stat_alignment,7,Hasty,0.1%,Speed,Defense,,,,,,
+Rotom-Mow,255,stat_points,1,,19.0%,,,32,0,0,32,2,0
+Rotom-Mow,255,stat_points,2,,13.8%,,,2,0,0,32,0,32
+Rotom-Mow,255,stat_points,3,,7.0%,,,25,0,32,9,0,0
+Rotom-Mow,255,stat_points,4,,6.3%,,,32,0,1,32,1,0
+Rotom-Mow,255,stat_points,5,,4.6%,,,30,0,0,20,0,16
+Rotom-Mow,255,stat_points,6,,3.6%,,,0,0,0,32,16,18
+Rotom-Mow,255,stat_points,7,,3.4%,,,0,0,0,32,2,32
+Rotom-Mow,255,stat_points,8,,3.4%,,,32,0,2,32,0,0
+Rotom-Mow,255,stat_points,9,,3.2%,,,0,0,13,32,0,21
+Rotom-Mow,255,stat_points,10,,3.1%,,,19,0,0,15,0,32
+Rotom-Mow,255,ability,1,Levitate,100.0%,,,,,,,,

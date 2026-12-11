@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Persian,287,move,1,Fake Out,57.0%,,,,,,,,
-Persian,287,move,2,U-turn,46.5%,,,,,,,,
-Persian,287,move,3,Feint,34.5%,,,,,,,,
-Persian,287,move,4,Thunder Wave,28.3%,,,,,,,,
-Persian,287,move,5,Bite,27.9%,,,,,,,,
-Persian,287,move,6,Switcheroo,25.2%,,,,,,,,
-Persian,287,move,7,Foul Play,23.6%,,,,,,,,
-Persian,287,move,8,Taunt,22.9%,,,,,,,,
-Persian,287,move,9,Endeavor,19.4%,,,,,,,,
-Persian,287,move,10,Covet,14.3%,,,,,,,,
-Persian,287,held_item,1,Choice Scarf,24.4%,,,,,,,,
-Persian,287,held_item,2,Focus Sash,20.5%,,,,,,,,
-Persian,287,held_item,3,Life Orb,12.8%,,,,,,,,
-Persian,287,held_item,4,Normal Gem,11.6%,,,,,,,,
-Persian,287,held_item,5,Silk Scarf,8.9%,,,,,,,,
-Persian,287,held_item,6,Red Card,6.2%,,,,,,,,
-Persian,287,held_item,7,Quick Claw,4.3%,,,,,,,,
-Persian,287,held_item,8,Assault Vest,1.6%,,,,,,,,
+Persian,287,move,1,Fake Out,55.9%,,,,,,,,
+Persian,287,move,2,U-turn,45.6%,,,,,,,,
+Persian,287,move,3,Feint,35.7%,,,,,,,,
+Persian,287,move,4,Thunder Wave,27.8%,,,,,,,,
+Persian,287,move,5,Bite,27.4%,,,,,,,,
+Persian,287,move,6,Switcheroo,24.7%,,,,,,,,
+Persian,287,move,7,Foul Play,23.2%,,,,,,,,
+Persian,287,move,8,Taunt,22.4%,,,,,,,,
+Persian,287,move,9,Endeavor,19.0%,,,,,,,,
+Persian,287,move,10,Thief,15.2%,,,,,,,,
+Persian,287,held_item,1,Choice Scarf,24.0%,,,,,,,,
+Persian,287,held_item,2,Focus Sash,20.2%,,,,,,,,
+Persian,287,held_item,3,Life Orb,12.5%,,,,,,,,
+Persian,287,held_item,4,Normal Gem,11.4%,,,,,,,,
+Persian,287,held_item,5,Silk Scarf,8.7%,,,,,,,,
+Persian,287,held_item,6,Red Card,6.1%,,,,,,,,
+Persian,287,held_item,7,Quick Claw,4.2%,,,,,,,,
+Persian,287,held_item,8,Assault Vest,1.5%,,,,,,,,
 Persian,287,held_item,9,Choice Specs,0.8%,,,,,,,,
 Persian,287,held_item,10,Focus Band,0.4%,,,,,,,,
 Persian,287,teammate,1,Gyarados,,,,,,,,,
@@ -29,22 +29,22 @@ Persian,287,teammate,7,Clefable,,,,,,,,,
 Persian,287,teammate,8,Dragonite,,,,,,,,,
 Persian,287,teammate,9,Goodra-Hisui,,,,,,,,,
 Persian,287,teammate,10,Sneasler,,,,,,,,,
-Persian,287,stat_alignment,1,Jolly,59.3%,Speed,Sp. Atk,,,,,,
-Persian,287,stat_alignment,2,Adamant,11.2%,Attack,Sp. Atk,,,,,,
-Persian,287,stat_alignment,3,Naughty,8.1%,Attack,Sp. Def,,,,,,
-Persian,287,stat_alignment,4,Timid,7.8%,Speed,Attack,,,,,,
-Persian,287,stat_alignment,5,Hasty,7.8%,Speed,Defense,,,,,,
-Persian,287,stat_alignment,6,Lonely,3.5%,Attack,Defense,,,,,,
-Persian,287,stat_alignment,7,Naive,1.6%,Speed,Sp. Def,,,,,,
+Persian,287,stat_alignment,1,Jolly,58.2%,Speed,Sp. Atk,,,,,,
+Persian,287,stat_alignment,2,Adamant,11.0%,Attack,Sp. Atk,,,,,,
+Persian,287,stat_alignment,3,Naughty,8.0%,Attack,Sp. Def,,,,,,
+Persian,287,stat_alignment,4,Timid,7.6%,Speed,Attack,,,,,,
+Persian,287,stat_alignment,5,Hasty,7.6%,Speed,Defense,,,,,,
+Persian,287,stat_alignment,6,Lonely,5.3%,Attack,Defense,,,,,,
+Persian,287,stat_alignment,7,Naive,1.5%,Speed,Sp. Def,,,,,,
 Persian,287,stat_alignment,8,Impish,0.8%,Defense,Sp. Atk,,,,,,
-Persian,287,stat_points,1,,41.9%,,,2,32,0,0,0,32
-Persian,287,stat_points,2,,9.7%,,,1,32,1,0,0,32
-Persian,287,stat_points,3,,8.5%,,,0,32,0,0,2,32
-Persian,287,stat_points,4,,8.1%,,,1,32,0,0,1,32
-Persian,287,stat_points,5,,7.4%,,,0,32,0,0,0,32
-Persian,287,stat_points,6,,5.4%,,,26,32,0,0,0,8
-Persian,287,stat_points,7,,3.5%,,,32,32,0,0,0,2
-Persian,287,stat_points,8,,3.1%,,,0,0,2,32,0,32
+Persian,287,stat_points,1,,41.1%,,,2,32,0,0,0,32
+Persian,287,stat_points,2,,9.5%,,,1,32,1,0,0,32
+Persian,287,stat_points,3,,8.4%,,,0,32,0,0,2,32
+Persian,287,stat_points,4,,8.0%,,,1,32,0,0,1,32
+Persian,287,stat_points,5,,7.2%,,,0,32,0,0,0,32
+Persian,287,stat_points,6,,5.3%,,,26,32,0,0,0,8
+Persian,287,stat_points,7,,5.3%,,,32,32,0,0,0,2
+Persian,287,stat_points,8,,3.0%,,,0,0,2,32,0,32
 Persian,287,stat_points,9,,2.7%,,,1,32,0,0,0,32
 Persian,287,stat_points,10,,2.3%,,,2,0,0,32,0,32
 Persian,287,ability,1,Technician,98.1%,,,,,,,,

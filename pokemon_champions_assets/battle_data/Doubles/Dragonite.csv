@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragonite,44,move,1,Protect,49.0%,,,,,,,,
-Dragonite,44,move,2,Extreme Speed,46.9%,,,,,,,,
-Dragonite,44,move,3,Dragon Pulse,35.2%,,,,,,,,
+Dragonite,44,move,1,Protect,48.9%,,,,,,,,
+Dragonite,44,move,2,Extreme Speed,46.8%,,,,,,,,
+Dragonite,44,move,3,Dragon Pulse,35.3%,,,,,,,,
 Dragonite,44,move,4,Tailwind,33.5%,,,,,,,,
-Dragonite,44,move,5,Dragon Claw,26.3%,,,,,,,,
-Dragonite,44,move,6,Heat Wave,23.5%,,,,,,,,
-Dragonite,44,move,7,Stomping Tantrum,18.9%,,,,,,,,
+Dragonite,44,move,5,Dragon Claw,26.2%,,,,,,,,
+Dragonite,44,move,6,Heat Wave,23.6%,,,,,,,,
+Dragonite,44,move,7,Stomping Tantrum,18.8%,,,,,,,,
 Dragonite,44,move,8,Ice Spinner,18.1%,,,,,,,,
-Dragonite,44,move,9,Low Kick,13.4%,,,,,,,,
-Dragonite,44,move,10,Haze,12.7%,,,,,,,,
-Dragonite,44,held_item,1,Dragoninite,47.2%,,,,,,,,
+Dragonite,44,move,9,Low Kick,13.3%,,,,,,,,
+Dragonite,44,move,10,Haze,12.6%,,,,,,,,
+Dragonite,44,held_item,1,Dragoninite,47.3%,,,,,,,,
 Dragonite,44,held_item,2,Choice Band,16.5%,,,,,,,,
-Dragonite,44,held_item,3,Life Orb,12.1%,,,,,,,,
+Dragonite,44,held_item,3,Life Orb,12.0%,,,,,,,,
 Dragonite,44,held_item,4,Weakness Policy,6.4%,,,,,,,,
 Dragonite,44,held_item,5,Assault Vest,4.2%,,,,,,,,
 Dragonite,44,held_item,6,Leftovers,2.2%,,,,,,,,
 Dragonite,44,held_item,7,Sitrus Berry,1.4%,,,,,,,,
-Dragonite,44,held_item,8,Haban Berry,1.0%,,,,,,,,
-Dragonite,44,held_item,9,Yache Berry,1.0%,,,,,,,,
+Dragonite,44,held_item,8,Yache Berry,0.9%,,,,,,,,
+Dragonite,44,held_item,9,Haban Berry,0.9%,,,,,,,,
 Dragonite,44,held_item,10,Silk Scarf,0.9%,,,,,,,,
 Dragonite,44,teammate,1,Rillaboom,,,,,,,,,
 Dragonite,44,teammate,2,Sneasler,,,,,,,,,
@@ -29,9 +29,9 @@ Dragonite,44,teammate,7,Whimsicott,,,,,,,,,
 Dragonite,44,teammate,8,Incineroar,,,,,,,,,
 Dragonite,44,teammate,9,Primarina,,,,,,,,,
 Dragonite,44,teammate,10,Garchomp,,,,,,,,,
-Dragonite,44,stat_alignment,1,Adamant,43.8%,Attack,Sp. Atk,,,,,,
-Dragonite,44,stat_alignment,2,Modest,41.0%,Sp. Atk,Attack,,,,,,
-Dragonite,44,stat_alignment,3,Jolly,5.0%,Speed,Sp. Atk,,,,,,
+Dragonite,44,stat_alignment,1,Adamant,43.6%,Attack,Sp. Atk,,,,,,
+Dragonite,44,stat_alignment,2,Modest,41.1%,Sp. Atk,Attack,,,,,,
+Dragonite,44,stat_alignment,3,Jolly,5.1%,Speed,Sp. Atk,,,,,,
 Dragonite,44,stat_alignment,4,Timid,5.0%,Speed,Attack,,,,,,
 Dragonite,44,stat_alignment,5,Brave,1.1%,Attack,Speed,,,,,,
 Dragonite,44,stat_alignment,6,Quiet,0.7%,Sp. Atk,Speed,,,,,,
@@ -39,8 +39,8 @@ Dragonite,44,stat_alignment,7,Mild,0.6%,Sp. Atk,Defense,,,,,,
 Dragonite,44,stat_alignment,8,Careful,0.5%,Sp. Def,Sp. Atk,,,,,,
 Dragonite,44,stat_alignment,9,Impish,0.4%,Defense,Sp. Atk,,,,,,
 Dragonite,44,stat_alignment,10,Calm,0.4%,Sp. Def,Attack,,,,,,
-Dragonite,44,stat_points,1,,18.6%,,,2,0,0,32,0,32
-Dragonite,44,stat_points,2,,15.2%,,,2,32,0,0,0,32
+Dragonite,44,stat_points,1,,18.7%,,,2,0,0,32,0,32
+Dragonite,44,stat_points,2,,15.3%,,,2,32,0,0,0,32
 Dragonite,44,stat_points,3,,3.9%,,,0,0,2,32,0,32
 Dragonite,44,stat_points,4,,2.9%,,,32,32,0,0,0,2
 Dragonite,44,stat_points,5,,2.1%,,,1,0,1,32,0,32
@@ -49,5 +49,5 @@ Dragonite,44,stat_points,7,,2.0%,,,9,0,0,25,0,32
 Dragonite,44,stat_points,8,,1.8%,,,32,32,2,0,0,0
 Dragonite,44,stat_points,9,,1.6%,,,29,32,0,0,0,5
 Dragonite,44,stat_points,10,,1.2%,,,1,32,1,0,0,32
-Dragonite,44,ability,1,Inner Focus,51.2%,,,,,,,,
-Dragonite,44,ability,2,Multiscale,48.8%,,,,,,,,
+Dragonite,44,ability,1,Inner Focus,50.9%,,,,,,,,
+Dragonite,44,ability,2,Multiscale,49.1%,,,,,,,,

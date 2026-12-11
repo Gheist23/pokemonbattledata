@@ -1,52 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slurpuff,248,move,1,Dazzling Gleam,62.3%,,,,,,,,
-Slurpuff,248,move,2,Draining Kiss,46.6%,,,,,,,,
-Slurpuff,248,move,3,Protect,40.9%,,,,,,,,
-Slurpuff,248,move,4,Thunderbolt,28.9%,,,,,,,,
-Slurpuff,248,move,5,Thunder,24.9%,,,,,,,,
-Slurpuff,248,move,6,String Shot,24.8%,,,,,,,,
-Slurpuff,248,move,7,Calm Mind,24.3%,,,,,,,,
-Slurpuff,248,move,8,Flamethrower,22.8%,,,,,,,,
-Slurpuff,248,move,9,Cotton Guard,21.4%,,,,,,,,
-Slurpuff,248,move,10,After You,21.2%,,,,,,,,
-Slurpuff,248,held_item,1,Sitrus Berry,37.0%,,,,,,,,
-Slurpuff,248,held_item,2,Psychic Seed,26.6%,,,,,,,,
-Slurpuff,248,held_item,3,Grassy Seed,12.3%,,,,,,,,
-Slurpuff,248,held_item,4,Electric Seed,8.3%,,,,,,,,
-Slurpuff,248,held_item,5,Lum Berry,2.5%,,,,,,,,
-Slurpuff,248,held_item,6,Weakness Policy,2.5%,,,,,,,,
-Slurpuff,248,held_item,7,Mirror Herb,2.4%,,,,,,,,
-Slurpuff,248,held_item,8,Persim Berry,1.3%,,,,,,,,
-Slurpuff,248,held_item,9,White Herb,1.2%,,,,,,,,
-Slurpuff,248,held_item,10,Red Card,1.1%,,,,,,,,
-Slurpuff,248,teammate,1,Torkoal,,,,,,,,,
-Slurpuff,248,teammate,2,Delphox,,,,,,,,,
-Slurpuff,248,teammate,3,Charizard,,,,,,,,,
-Slurpuff,248,teammate,4,Cryogonal,,,,,,,,,
-Slurpuff,248,teammate,5,Aromatisse,,,,,,,,,
-Slurpuff,248,teammate,6,Indeedee-F,,,,,,,,,
-Slurpuff,248,teammate,7,Sneasler,,,,,,,,,
-Slurpuff,248,teammate,8,Tatsugiri,,,,,,,,,
-Slurpuff,248,teammate,9,Raichu,,,,,,,,,
-Slurpuff,248,teammate,10,Regieleki,,,,,,,,,
-Slurpuff,248,stat_alignment,1,Modest,58.0%,Sp. Atk,Attack,,,,,,
-Slurpuff,248,stat_alignment,2,Timid,18.5%,Speed,Attack,,,,,,
-Slurpuff,248,stat_alignment,3,Calm,10.3%,Sp. Def,Attack,,,,,,
-Slurpuff,248,stat_alignment,4,Adamant,4.4%,Attack,Sp. Atk,,,,,,
-Slurpuff,248,stat_alignment,5,Bold,4.3%,Defense,Attack,,,,,,
-Slurpuff,248,stat_alignment,6,Jolly,2.4%,Speed,Sp. Atk,,,,,,
-Slurpuff,248,stat_alignment,7,Gentle,1.5%,Sp. Def,Defense,,,,,,
-Slurpuff,248,stat_alignment,8,Sassy,0.6%,Sp. Def,Speed,,,,,,
-Slurpuff,248,stat_alignment,9,Relaxed,0.1%,Defense,Speed,,,,,,
-Slurpuff,248,stat_points,1,,25.2%,,,2,0,32,32,0,0
-Slurpuff,248,stat_points,2,,9.9%,,,29,0,0,32,5,0
-Slurpuff,248,stat_points,3,,5.6%,,,2,0,0,32,0,32
-Slurpuff,248,stat_points,4,,3.7%,,,2,0,32,0,32,0
-Slurpuff,248,stat_points,5,,3.3%,,,25,0,0,0,32,9
-Slurpuff,248,stat_points,6,,3.1%,,,32,0,0,0,2,32
-Slurpuff,248,stat_points,7,,2.9%,,,23,0,4,32,5,2
-Slurpuff,248,stat_points,8,,2.8%,,,0,0,0,32,2,32
-Slurpuff,248,stat_points,9,,2.7%,,,2,32,0,0,0,32
-Slurpuff,248,stat_points,10,,2.3%,,,32,0,6,0,7,21
-Slurpuff,248,ability,1,Unburden,97.2%,,,,,,,,
-Slurpuff,248,ability,2,Sweet Veil,2.8%,,,,,,,,
+Slurpuff,245,move,1,Dazzling Gleam,60.7%,,,,,,,,
+Slurpuff,245,move,2,Draining Kiss,47.4%,,,,,,,,
+Slurpuff,245,move,3,Protect,44.1%,,,,,,,,
+Slurpuff,245,move,4,Thunderbolt,26.8%,,,,,,,,
+Slurpuff,245,move,5,Calm Mind,26.5%,,,,,,,,
+Slurpuff,245,move,6,Cotton Guard,23.9%,,,,,,,,
+Slurpuff,245,move,7,String Shot,23.9%,,,,,,,,
+Slurpuff,245,move,8,Flamethrower,23.2%,,,,,,,,
+Slurpuff,245,move,9,Thunder,23.0%,,,,,,,,
+Slurpuff,245,move,10,After You,21.7%,,,,,,,,
+Slurpuff,245,held_item,1,Sitrus Berry,36.6%,,,,,,,,
+Slurpuff,245,held_item,2,Psychic Seed,26.7%,,,,,,,,
+Slurpuff,245,held_item,3,Grassy Seed,12.6%,,,,,,,,
+Slurpuff,245,held_item,4,Electric Seed,8.1%,,,,,,,,
+Slurpuff,245,held_item,5,Weakness Policy,3.0%,,,,,,,,
+Slurpuff,245,held_item,6,Lum Berry,2.3%,,,,,,,,
+Slurpuff,245,held_item,7,Mirror Herb,2.2%,,,,,,,,
+Slurpuff,245,held_item,8,Red Card,1.4%,,,,,,,,
+Slurpuff,245,held_item,9,Persim Berry,1.2%,,,,,,,,
+Slurpuff,245,held_item,10,White Herb,1.1%,,,,,,,,
+Slurpuff,245,teammate,1,Delphox,,,,,,,,,
+Slurpuff,245,teammate,2,Torkoal,,,,,,,,,
+Slurpuff,245,teammate,3,Charizard,,,,,,,,,
+Slurpuff,245,teammate,4,Cryogonal,,,,,,,,,
+Slurpuff,245,teammate,5,Aromatisse,,,,,,,,,
+Slurpuff,245,teammate,6,Sneasler,,,,,,,,,
+Slurpuff,245,teammate,7,Indeedee-F,,,,,,,,,
+Slurpuff,245,teammate,8,Raichu,,,,,,,,,
+Slurpuff,245,teammate,9,Tatsugiri,,,,,,,,,
+Slurpuff,245,teammate,10,Rillaboom,,,,,,,,,
+Slurpuff,245,stat_alignment,1,Modest,57.1%,Sp. Atk,Attack,,,,,,
+Slurpuff,245,stat_alignment,2,Timid,18.5%,Speed,Attack,,,,,,
+Slurpuff,245,stat_alignment,3,Calm,10.1%,Sp. Def,Attack,,,,,,
+Slurpuff,245,stat_alignment,4,Bold,5.9%,Defense,Attack,,,,,,
+Slurpuff,245,stat_alignment,5,Adamant,4.0%,Attack,Sp. Atk,,,,,,
+Slurpuff,245,stat_alignment,6,Jolly,2.2%,Speed,Sp. Atk,,,,,,
+Slurpuff,245,stat_alignment,7,Gentle,1.3%,Sp. Def,Defense,,,,,,
+Slurpuff,245,stat_alignment,8,Sassy,0.5%,Sp. Def,Speed,,,,,,
+Slurpuff,245,stat_alignment,9,Hasty,0.1%,Speed,Defense,,,,,,
+Slurpuff,245,stat_alignment,10,Relaxed,0.1%,Defense,Speed,,,,,,
+Slurpuff,245,stat_points,1,,23.3%,,,2,0,32,32,0,0
+Slurpuff,245,stat_points,2,,9.8%,,,29,0,0,32,5,0
+Slurpuff,245,stat_points,3,,6.7%,,,2,0,0,32,0,32
+Slurpuff,245,stat_points,4,,3.4%,,,2,0,32,0,32,0
+Slurpuff,245,stat_points,5,,3.2%,,,25,0,0,0,32,9
+Slurpuff,245,stat_points,6,,2.9%,,,32,0,0,0,2,32
+Slurpuff,245,stat_points,7,,2.7%,,,23,0,4,32,5,2
+Slurpuff,245,stat_points,8,,2.6%,,,0,0,0,32,2,32
+Slurpuff,245,stat_points,9,,2.5%,,,2,32,0,0,0,32
+Slurpuff,245,stat_points,10,,2.2%,,,32,0,6,0,7,21
+Slurpuff,245,ability,1,Unburden,97.0%,,,,,,,,
+Slurpuff,245,ability,2,Sweet Veil,3.0%,,,,,,,,

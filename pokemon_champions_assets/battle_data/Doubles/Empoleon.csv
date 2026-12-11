@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Empoleon,126,move,1,Flash Cannon,82.4%,,,,,,,,
-Empoleon,126,move,2,Ice Beam,67.6%,,,,,,,,
+Empoleon,126,move,1,Flash Cannon,82.5%,,,,,,,,
+Empoleon,126,move,2,Ice Beam,67.3%,,,,,,,,
 Empoleon,126,move,3,Protect,58.0%,,,,,,,,
-Empoleon,126,move,4,Hydro Pump,53.9%,,,,,,,,
+Empoleon,126,move,4,Hydro Pump,53.8%,,,,,,,,
 Empoleon,126,move,5,Surf,32.1%,,,,,,,,
-Empoleon,126,move,6,Vacuum Wave,21.3%,,,,,,,,
-Empoleon,126,move,7,Icy Wind,14.6%,,,,,,,,
-Empoleon,126,move,8,Haze,10.8%,,,,,,,,
-Empoleon,126,move,9,Grass Knot,9.4%,,,,,,,,
-Empoleon,126,move,10,Hydro Cannon,7.2%,,,,,,,,
-Empoleon,126,held_item,1,Assault Vest,15.6%,,,,,,,,
-Empoleon,126,held_item,2,Leftovers,13.5%,,,,,,,,
-Empoleon,126,held_item,3,Chople Berry,12.0%,,,,,,,,
-Empoleon,126,held_item,4,Sitrus Berry,10.4%,,,,,,,,
-Empoleon,126,held_item,5,Life Orb,8.9%,,,,,,,,
-Empoleon,126,held_item,6,Shuca Berry,8.0%,,,,,,,,
-Empoleon,126,held_item,7,Adrenaline Orb,3.8%,,,,,,,,
-Empoleon,126,held_item,8,Weakness Policy,3.6%,,,,,,,,
-Empoleon,126,held_item,9,Quick Claw,2.5%,,,,,,,,
-Empoleon,126,held_item,10,Focus Sash,2.5%,,,,,,,,
+Empoleon,126,move,6,Vacuum Wave,21.2%,,,,,,,,
+Empoleon,126,move,7,Icy Wind,14.7%,,,,,,,,
+Empoleon,126,move,8,Haze,10.6%,,,,,,,,
+Empoleon,126,move,9,Grass Knot,9.6%,,,,,,,,
+Empoleon,126,move,10,Hydro Cannon,7.3%,,,,,,,,
+Empoleon,126,held_item,1,Assault Vest,15.4%,,,,,,,,
+Empoleon,126,held_item,2,Leftovers,13.6%,,,,,,,,
+Empoleon,126,held_item,3,Chople Berry,11.9%,,,,,,,,
+Empoleon,126,held_item,4,Sitrus Berry,10.5%,,,,,,,,
+Empoleon,126,held_item,5,Life Orb,8.7%,,,,,,,,
+Empoleon,126,held_item,6,Shuca Berry,8.1%,,,,,,,,
+Empoleon,126,held_item,7,Adrenaline Orb,3.7%,,,,,,,,
+Empoleon,126,held_item,8,Weakness Policy,3.5%,,,,,,,,
+Empoleon,126,held_item,9,Quick Claw,2.7%,,,,,,,,
+Empoleon,126,held_item,10,Focus Sash,2.4%,,,,,,,,
 Empoleon,126,teammate,1,Rillaboom,,,,,,,,,
 Empoleon,126,teammate,2,Whimsicott,,,,,,,,,
 Empoleon,126,teammate,3,Garchomp,,,,,,,,,
@@ -29,9 +29,9 @@ Empoleon,126,teammate,7,Indeedee-F,,,,,,,,,
 Empoleon,126,teammate,8,Incineroar,,,,,,,,,
 Empoleon,126,teammate,9,Golisopod,,,,,,,,,
 Empoleon,126,teammate,10,Salamence,,,,,,,,,
-Empoleon,126,stat_alignment,1,Modest,59.6%,Sp. Atk,Attack,,,,,,
-Empoleon,126,stat_alignment,2,Quiet,12.8%,Sp. Atk,Speed,,,,,,
-Empoleon,126,stat_alignment,3,Bold,9.9%,Defense,Attack,,,,,,
+Empoleon,126,stat_alignment,1,Modest,59.3%,Sp. Atk,Attack,,,,,,
+Empoleon,126,stat_alignment,2,Quiet,12.9%,Sp. Atk,Speed,,,,,,
+Empoleon,126,stat_alignment,3,Bold,10.1%,Defense,Attack,,,,,,
 Empoleon,126,stat_alignment,4,Timid,8.8%,Speed,Attack,,,,,,
 Empoleon,126,stat_alignment,5,Calm,3.3%,Sp. Def,Attack,,,,,,
 Empoleon,126,stat_alignment,6,Relaxed,2.4%,Defense,Speed,,,,,,
@@ -42,12 +42,12 @@ Empoleon,126,stat_alignment,10,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Empoleon,126,stat_points,1,,15.7%,,,32,0,2,32,0,0
 Empoleon,126,stat_points,2,,5.0%,,,2,0,0,32,0,32
 Empoleon,126,stat_points,3,,3.3%,,,2,0,0,32,32,0
-Empoleon,126,stat_points,4,,3.0%,,,0,0,2,32,0,32
+Empoleon,126,stat_points,4,,3.2%,,,0,0,2,32,0,32
 Empoleon,126,stat_points,5,,2.9%,,,32,0,0,32,0,2
-Empoleon,126,stat_points,6,,2.5%,,,17,0,32,0,17,0
-Empoleon,126,stat_points,7,,2.5%,,,9,0,0,32,0,25
-Empoleon,126,stat_points,8,,2.0%,,,21,0,13,32,0,0
-Empoleon,126,stat_points,9,,1.8%,,,32,0,0,32,2,0
+Empoleon,126,stat_points,6,,2.4%,,,17,0,32,0,17,0
+Empoleon,126,stat_points,7,,2.4%,,,9,0,0,32,0,25
+Empoleon,126,stat_points,8,,1.9%,,,32,0,0,32,2,0
+Empoleon,126,stat_points,9,,1.9%,,,21,0,13,32,0,0
 Empoleon,126,stat_points,10,,1.7%,,,0,0,32,0,32,0
 Empoleon,126,ability,1,Competitive,97.3%,,,,,,,,
 Empoleon,126,ability,2,Torrent,2.7%,,,,,,,,

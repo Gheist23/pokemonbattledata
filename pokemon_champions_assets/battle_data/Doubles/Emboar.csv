@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Emboar,203,move,1,Flare Blitz,89.5%,,,,,,,,
-Emboar,203,move,2,Protect,63.8%,,,,,,,,
-Emboar,203,move,3,Close Combat,47.8%,,,,,,,,
-Emboar,203,move,4,Sucker Punch,41.4%,,,,,,,,
-Emboar,203,move,5,Drain Punch,29.3%,,,,,,,,
-Emboar,203,move,6,Wild Charge,18.6%,,,,,,,,
-Emboar,203,move,7,Slack Off,17.9%,,,,,,,,
-Emboar,203,move,8,Bulk Up,15.3%,,,,,,,,
-Emboar,203,move,9,Storm Throw,14.9%,,,,,,,,
-Emboar,203,move,10,Head Smash,13.1%,,,,,,,,
-Emboar,203,held_item,1,Emboarite,77.3%,,,,,,,,
-Emboar,203,held_item,2,Focus Sash,5.1%,,,,,,,,
-Emboar,203,held_item,3,Assault Vest,4.3%,,,,,,,,
-Emboar,203,held_item,4,Life Orb,2.9%,,,,,,,,
-Emboar,203,held_item,5,White Herb,2.8%,,,,,,,,
-Emboar,203,held_item,6,Expert Belt,1.6%,,,,,,,,
-Emboar,203,held_item,7,Choice Band,1.4%,,,,,,,,
-Emboar,203,held_item,8,Black Belt,1.3%,,,,,,,,
+Emboar,203,move,2,Protect,63.6%,,,,,,,,
+Emboar,203,move,3,Close Combat,47.3%,,,,,,,,
+Emboar,203,move,4,Sucker Punch,43.1%,,,,,,,,
+Emboar,203,move,5,Drain Punch,29.4%,,,,,,,,
+Emboar,203,move,6,Wild Charge,18.8%,,,,,,,,
+Emboar,203,move,7,Slack Off,17.0%,,,,,,,,
+Emboar,203,move,8,Storm Throw,15.2%,,,,,,,,
+Emboar,203,move,9,Bulk Up,14.3%,,,,,,,,
+Emboar,203,move,10,Head Smash,12.7%,,,,,,,,
+Emboar,203,held_item,1,Emboarite,77.4%,,,,,,,,
+Emboar,203,held_item,2,Focus Sash,4.6%,,,,,,,,
+Emboar,203,held_item,3,Assault Vest,4.0%,,,,,,,,
+Emboar,203,held_item,4,Life Orb,2.8%,,,,,,,,
+Emboar,203,held_item,5,White Herb,2.5%,,,,,,,,
+Emboar,203,held_item,6,Expert Belt,2.1%,,,,,,,,
+Emboar,203,held_item,7,Choice Band,1.9%,,,,,,,,
+Emboar,203,held_item,8,Black Belt,1.4%,,,,,,,,
 Emboar,203,held_item,9,Sitrus Berry,0.8%,,,,,,,,
-Emboar,203,held_item,10,Quick Claw,0.8%,,,,,,,,
+Emboar,203,held_item,10,Choice Scarf,0.8%,,,,,,,,
 Emboar,203,teammate,1,Rillaboom,,,,,,,,,
 Emboar,203,teammate,2,Primarina,,,,,,,,,
 Emboar,203,teammate,3,Regieleki,,,,,,,,,
@@ -28,24 +28,25 @@ Emboar,203,teammate,6,Whimsicott,,,,,,,,,
 Emboar,203,teammate,7,Indeedee-F,,,,,,,,,
 Emboar,203,teammate,8,Dragapult,,,,,,,,,
 Emboar,203,teammate,9,Torkoal,,,,,,,,,
-Emboar,203,teammate,10,Golisopod,,,,,,,,,
-Emboar,203,stat_alignment,1,Adamant,66.9%,Attack,Sp. Atk,,,,,,
-Emboar,203,stat_alignment,2,Brave,21.7%,Attack,Speed,,,,,,
-Emboar,203,stat_alignment,3,Impish,4.5%,Defense,Sp. Atk,,,,,,
-Emboar,203,stat_alignment,4,Jolly,4.3%,Speed,Sp. Atk,,,,,,
-Emboar,203,stat_alignment,5,Sassy,1.1%,Sp. Def,Speed,,,,,,
-Emboar,203,stat_alignment,6,Careful,1.0%,Sp. Def,Sp. Atk,,,,,,
-Emboar,203,stat_alignment,7,Lonely,0.4%,Attack,Defense,,,,,,
+Emboar,203,teammate,10,Zoroark-Hisui,,,,,,,,,
+Emboar,203,stat_alignment,1,Adamant,66.6%,Attack,Sp. Atk,,,,,,
+Emboar,203,stat_alignment,2,Brave,22.3%,Attack,Speed,,,,,,
+Emboar,203,stat_alignment,3,Jolly,4.4%,Speed,Sp. Atk,,,,,,
+Emboar,203,stat_alignment,4,Impish,4.2%,Defense,Sp. Atk,,,,,,
+Emboar,203,stat_alignment,5,Sassy,1.0%,Sp. Def,Speed,,,,,,
+Emboar,203,stat_alignment,6,Careful,0.9%,Sp. Def,Sp. Atk,,,,,,
+Emboar,203,stat_alignment,7,Lonely,0.3%,Attack,Defense,,,,,,
 Emboar,203,stat_alignment,8,Relaxed,0.2%,Defense,Speed,,,,,,
-Emboar,203,stat_points,1,,11.5%,,,32,32,1,0,1,0
-Emboar,203,stat_points,2,,10.8%,,,32,32,2,0,0,0
-Emboar,203,stat_points,3,,9.4%,,,2,32,0,0,0,32
-Emboar,203,stat_points,4,,9.3%,,,23,12,14,0,17,0
-Emboar,203,stat_points,5,,8.8%,,,32,32,0,0,2,0
-Emboar,203,stat_points,6,,3.9%,,,2,32,32,0,0,0
-Emboar,203,stat_points,7,,2.9%,,,21,32,0,0,0,13
-Emboar,203,stat_points,8,,2.8%,,,32,24,0,0,10,0
-Emboar,203,stat_points,9,,2.8%,,,32,30,0,0,4,0
-Emboar,203,stat_points,10,,2.0%,,,32,0,32,0,0,2
-Emboar,203,ability,1,Reckless,73.4%,,,,,,,,
-Emboar,203,ability,2,Blaze,26.6%,,,,,,,,
+Emboar,203,stat_alignment,9,Quiet,0.1%,Sp. Atk,Speed,,,,,,
+Emboar,203,stat_points,1,,12.9%,,,32,32,1,0,1,0
+Emboar,203,stat_points,2,,10.3%,,,32,32,2,0,0,0
+Emboar,203,stat_points,3,,9.3%,,,23,12,14,0,17,0
+Emboar,203,stat_points,4,,8.7%,,,2,32,0,0,0,32
+Emboar,203,stat_points,5,,8.3%,,,32,32,0,0,2,0
+Emboar,203,stat_points,6,,4.4%,,,2,32,32,0,0,0
+Emboar,203,stat_points,7,,2.6%,,,21,32,0,0,0,13
+Emboar,203,stat_points,8,,2.5%,,,32,24,0,0,10,0
+Emboar,203,stat_points,9,,2.5%,,,32,30,0,0,4,0
+Emboar,203,stat_points,10,,2.2%,,,12,28,9,0,1,16
+Emboar,203,ability,1,Reckless,72.9%,,,,,,,,
+Emboar,203,ability,2,Blaze,27.1%,,,,,,,,

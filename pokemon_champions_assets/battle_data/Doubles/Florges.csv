@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Florges,213,move,1,Moonblast,69.3%,,,,,,,,
-Florges,213,move,2,Pollen Puff,57.6%,,,,,,,,
-Florges,213,move,3,Protect,57.4%,,,,,,,,
-Florges,213,move,4,Dazzling Gleam,38.9%,,,,,,,,
-Florges,213,move,5,Calm Mind,36.5%,,,,,,,,
-Florges,213,move,6,Draining Kiss,18.3%,,,,,,,,
-Florges,213,move,7,Giga Drain,18.1%,,,,,,,,
-Florges,213,move,8,Psychic,16.7%,,,,,,,,
-Florges,213,move,9,Psychic Noise,14.4%,,,,,,,,
-Florges,213,move,10,Energy Ball,13.9%,,,,,,,,
-Florges,213,held_item,1,Grassy Seed,25.7%,,,,,,,,
-Florges,213,held_item,2,Leftovers,24.8%,,,,,,,,
-Florges,213,held_item,3,Assault Vest,12.2%,,,,,,,,
-Florges,213,held_item,4,Kebia Berry,8.5%,,,,,,,,
-Florges,213,held_item,5,Life Orb,7.6%,,,,,,,,
-Florges,213,held_item,6,Fairy Feather,6.0%,,,,,,,,
-Florges,213,held_item,7,Sitrus Berry,3.8%,,,,,,,,
-Florges,213,held_item,8,Choice Scarf,3.2%,,,,,,,,
-Florges,213,held_item,9,Mirror Herb,2.0%,,,,,,,,
-Florges,213,held_item,10,Quick Claw,1.8%,,,,,,,,
-Florges,213,teammate,1,Rillaboom,,,,,,,,,
-Florges,213,teammate,2,Charizard,,,,,,,,,
-Florges,213,teammate,3,Sableye,,,,,,,,,
-Florges,213,teammate,4,Swampert,,,,,,,,,
-Florges,213,teammate,5,Milotic,,,,,,,,,
-Florges,213,teammate,6,Heatran,,,,,,,,,
-Florges,213,teammate,7,Venusaur,,,,,,,,,
-Florges,213,teammate,8,Sneasler,,,,,,,,,
-Florges,213,teammate,9,Incineroar,,,,,,,,,
-Florges,213,teammate,10,Farigiraf,,,,,,,,,
-Florges,213,stat_alignment,1,Modest,39.9%,Sp. Atk,Attack,,,,,,
-Florges,213,stat_alignment,2,Bold,24.3%,Defense,Attack,,,,,,
-Florges,213,stat_alignment,3,Calm,21.8%,Sp. Def,Attack,,,,,,
-Florges,213,stat_alignment,4,Timid,7.4%,Speed,Attack,,,,,,
-Florges,213,stat_alignment,5,Quiet,5.8%,Sp. Atk,Speed,,,,,,
-Florges,213,stat_alignment,6,Relaxed,0.4%,Defense,Speed,,,,,,
-Florges,213,stat_alignment,7,Sassy,0.3%,Sp. Def,Speed,,,,,,
-Florges,213,stat_alignment,8,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Florges,213,stat_points,1,,18.8%,,,32,0,32,2,0,0
-Florges,213,stat_points,2,,11.9%,,,32,0,0,32,2,0
-Florges,213,stat_points,3,,8.2%,,,32,0,32,0,2,0
-Florges,213,stat_points,4,,6.5%,,,23,0,27,8,8,0
-Florges,213,stat_points,5,,4.0%,,,32,0,2,32,0,0
-Florges,213,stat_points,6,,3.9%,,,0,0,32,32,2,0
-Florges,213,stat_points,7,,3.6%,,,2,0,20,32,0,12
-Florges,213,stat_points,8,,3.4%,,,32,0,0,32,0,0
-Florges,213,stat_points,9,,3.2%,,,2,0,0,32,0,32
-Florges,213,stat_points,10,,2.6%,,,32,0,14,20,0,0
-Florges,213,ability,1,Flower Veil,82.3%,,,,,,,,
-Florges,213,ability,2,Symbiosis,17.7%,,,,,,,,
+Florges,215,move,1,Moonblast,70.0%,,,,,,,,
+Florges,215,move,2,Pollen Puff,58.6%,,,,,,,,
+Florges,215,move,3,Protect,56.3%,,,,,,,,
+Florges,215,move,4,Dazzling Gleam,38.1%,,,,,,,,
+Florges,215,move,5,Calm Mind,37.5%,,,,,,,,
+Florges,215,move,6,Giga Drain,19.1%,,,,,,,,
+Florges,215,move,7,Draining Kiss,17.3%,,,,,,,,
+Florges,215,move,8,Psychic,17.0%,,,,,,,,
+Florges,215,move,9,Energy Ball,13.6%,,,,,,,,
+Florges,215,move,10,Psychic Noise,13.3%,,,,,,,,
+Florges,215,held_item,1,Leftovers,24.3%,,,,,,,,
+Florges,215,held_item,2,Grassy Seed,24.1%,,,,,,,,
+Florges,215,held_item,3,Assault Vest,11.8%,,,,,,,,
+Florges,215,held_item,4,Kebia Berry,8.5%,,,,,,,,
+Florges,215,held_item,5,Life Orb,8.5%,,,,,,,,
+Florges,215,held_item,6,Fairy Feather,6.6%,,,,,,,,
+Florges,215,held_item,7,Sitrus Berry,3.9%,,,,,,,,
+Florges,215,held_item,8,Choice Scarf,3.4%,,,,,,,,
+Florges,215,held_item,9,Mirror Herb,2.2%,,,,,,,,
+Florges,215,held_item,10,Quick Claw,1.6%,,,,,,,,
+Florges,215,teammate,1,Rillaboom,,,,,,,,,
+Florges,215,teammate,2,Charizard,,,,,,,,,
+Florges,215,teammate,3,Sableye,,,,,,,,,
+Florges,215,teammate,4,Milotic,,,,,,,,,
+Florges,215,teammate,5,Swampert,,,,,,,,,
+Florges,215,teammate,6,Heatran,,,,,,,,,
+Florges,215,teammate,7,Venusaur,,,,,,,,,
+Florges,215,teammate,8,Sneasler,,,,,,,,,
+Florges,215,teammate,9,Incineroar,,,,,,,,,
+Florges,215,teammate,10,Farigiraf,,,,,,,,,
+Florges,215,stat_alignment,1,Modest,41.1%,Sp. Atk,Attack,,,,,,
+Florges,215,stat_alignment,2,Bold,23.0%,Defense,Attack,,,,,,
+Florges,215,stat_alignment,3,Calm,21.6%,Sp. Def,Attack,,,,,,
+Florges,215,stat_alignment,4,Timid,7.1%,Speed,Attack,,,,,,
+Florges,215,stat_alignment,5,Quiet,6.1%,Sp. Atk,Speed,,,,,,
+Florges,215,stat_alignment,6,Sassy,0.4%,Sp. Def,Speed,,,,,,
+Florges,215,stat_alignment,7,Relaxed,0.3%,Defense,Speed,,,,,,
+Florges,215,stat_alignment,8,Mild,0.3%,Sp. Atk,Defense,,,,,,
+Florges,215,stat_alignment,9,Gentle,0.1%,Sp. Def,Defense,,,,,,
+Florges,215,stat_points,1,,17.9%,,,32,0,32,2,0,0
+Florges,215,stat_points,2,,12.0%,,,32,0,0,32,2,0
+Florges,215,stat_points,3,,7.6%,,,32,0,32,0,2,0
+Florges,215,stat_points,4,,6.6%,,,23,0,27,8,8,0
+Florges,215,stat_points,5,,4.0%,,,32,0,2,32,0,0
+Florges,215,stat_points,6,,3.6%,,,0,0,32,32,2,0
+Florges,215,stat_points,7,,3.6%,,,2,0,20,32,0,12
+Florges,215,stat_points,8,,3.5%,,,32,0,0,32,0,0
+Florges,215,stat_points,9,,3.0%,,,2,0,0,32,0,32
+Florges,215,stat_points,10,,2.7%,,,32,0,22,12,0,0
+Florges,215,ability,1,Flower Veil,81.9%,,,,,,,,
+Florges,215,ability,2,Symbiosis,18.1%,,,,,,,,

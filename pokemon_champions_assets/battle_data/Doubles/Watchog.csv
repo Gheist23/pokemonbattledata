@@ -1,43 +1,48 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Watchog,274,move,1,Detect,43.8%,,,,,,,,
-Watchog,274,move,2,Hypnosis,43.2%,,,,,,,,
-Watchog,274,move,3,Gunk Shot,42.9%,,,,,,,,
-Watchog,274,move,4,Low Kick,41.7%,,,,,,,,
-Watchog,274,move,5,Iron Tail,41.4%,,,,,,,,
-Watchog,274,move,6,Ice Punch,41.0%,,,,,,,,
-Watchog,274,move,7,Double-Edge,40.1%,,,,,,,,
-Watchog,274,move,8,Helping Hand,30.6%,,,,,,,,
-Watchog,274,move,9,Protect,23.5%,,,,,,,,
-Watchog,274,move,10,Thunder Wave,15.4%,,,,,,,,
-Watchog,274,held_item,1,Life Orb,40.1%,,,,,,,,
-Watchog,274,held_item,2,Chople Berry,22.5%,,,,,,,,
-Watchog,274,held_item,3,Mirror Herb,18.5%,,,,,,,,
-Watchog,274,held_item,4,Beedrillite,13.9%,,,,,,,,
-Watchog,274,held_item,5,Toxic Orb,2.2%,,,,,,,,
-Watchog,274,held_item,6,Choice Scarf,0.9%,,,,,,,,
-Watchog,274,held_item,7,Normal Gem,0.6%,,,,,,,,
-Watchog,274,teammate,1,Venusaur,,,,,,,,,
-Watchog,274,teammate,2,Charizard,,,,,,,,,
-Watchog,274,teammate,3,Pangoro,,,,,,,,,
-Watchog,274,teammate,4,Staraptor,,,,,,,,,
-Watchog,274,teammate,5,Drampa,,,,,,,,,
-Watchog,274,teammate,6,Thievul,,,,,,,,,
-Watchog,274,teammate,7,Bellibolt,,,,,,,,,
-Watchog,274,teammate,8,Garchomp,,,,,,,,,
-Watchog,274,teammate,9,Farigiraf,,,,,,,,,
-Watchog,274,teammate,10,Gholdengo,,,,,,,,,
-Watchog,274,stat_alignment,1,Brave,42.3%,Attack,Speed,,,,,,
-Watchog,274,stat_alignment,2,Impish,41.0%,Defense,Sp. Atk,,,,,,
-Watchog,274,stat_alignment,3,Jolly,14.8%,Speed,Sp. Atk,,,,,,
-Watchog,274,stat_alignment,4,Lonely,1.2%,Attack,Defense,,,,,,
-Watchog,274,stat_alignment,5,Adamant,0.6%,Attack,Sp. Atk,,,,,,
-Watchog,274,stat_points,1,,41.0%,,,32,2,32,0,0,0
-Watchog,274,stat_points,2,,40.1%,,,12,32,11,0,11,0
-Watchog,274,stat_points,3,,14.2%,,,2,32,0,0,0,32
-Watchog,274,stat_points,4,,2.2%,,,10,32,12,0,12,0
-Watchog,274,stat_points,5,,1.2%,,,0,32,0,0,2,32
-Watchog,274,stat_points,6,,0.6%,,,0,32,0,0,0,32
-Watchog,274,stat_points,7,,0.6%,,,32,0,0,0,0,32
-Watchog,274,ability,1,Analytic,84.0%,,,,,,,,
-Watchog,274,ability,2,Keen Eye,14.2%,,,,,,,,
-Watchog,274,ability,3,Illuminate,1.9%,,,,,,,,
+Watchog,275,move,1,Gunk Shot,45.4%,,,,,,,,
+Watchog,275,move,2,Iron Tail,43.9%,,,,,,,,
+Watchog,275,move,3,Double-Edge,43.1%,,,,,,,,
+Watchog,275,move,4,Detect,42.5%,,,,,,,,
+Watchog,275,move,5,Hypnosis,39.7%,,,,,,,,
+Watchog,275,move,6,Low Kick,38.6%,,,,,,,,
+Watchog,275,move,7,Ice Punch,37.5%,,,,,,,,
+Watchog,275,move,8,Helping Hand,29.9%,,,,,,,,
+Watchog,275,move,9,Protect,27.6%,,,,,,,,
+Watchog,275,move,10,Thunder Wave,16.1%,,,,,,,,
+Watchog,275,held_item,1,Life Orb,42.8%,,,,,,,,
+Watchog,275,held_item,2,Chople Berry,22.5%,,,,,,,,
+Watchog,275,held_item,3,Mirror Herb,16.9%,,,,,,,,
+Watchog,275,held_item,4,Beedrillite,12.7%,,,,,,,,
+Watchog,275,held_item,5,Toxic Orb,2.0%,,,,,,,,
+Watchog,275,held_item,6,Choice Scarf,0.8%,,,,,,,,
+Watchog,275,held_item,7,Normal Gem,0.8%,,,,,,,,
+Watchog,275,held_item,8,Iron Ball,0.3%,,,,,,,,
+Watchog,275,teammate,1,Pangoro,,,,,,,,,
+Watchog,275,teammate,2,Staraptor,,,,,,,,,
+Watchog,275,teammate,3,Drampa,,,,,,,,,
+Watchog,275,teammate,4,Thievul,,,,,,,,,
+Watchog,275,teammate,5,Bellibolt,,,,,,,,,
+Watchog,275,teammate,6,Charizard,,,,,,,,,
+Watchog,275,teammate,7,Venusaur,,,,,,,,,
+Watchog,275,teammate,8,Farigiraf,,,,,,,,,
+Watchog,275,teammate,9,Garchomp,,,,,,,,,
+Watchog,275,teammate,10,Gholdengo,,,,,,,,,
+Watchog,275,stat_alignment,1,Brave,44.8%,Attack,Speed,,,,,,
+Watchog,275,stat_alignment,2,Impish,37.5%,Defense,Sp. Atk,,,,,,
+Watchog,275,stat_alignment,3,Jolly,13.5%,Speed,Sp. Atk,,,,,,
+Watchog,275,stat_alignment,4,Relaxed,2.0%,Defense,Speed,,,,,,
+Watchog,275,stat_alignment,5,Lonely,1.1%,Attack,Defense,,,,,,
+Watchog,275,stat_alignment,6,Adamant,1.1%,Attack,Sp. Atk,,,,,,
+Watchog,275,stat_points,1,,42.8%,,,12,32,11,0,11,0
+Watchog,275,stat_points,2,,37.5%,,,32,2,32,0,0,0
+Watchog,275,stat_points,3,,13.0%,,,2,32,0,0,0,32
+Watchog,275,stat_points,4,,2.0%,,,10,32,12,0,12,0
+Watchog,275,stat_points,5,,1.7%,,,32,0,32,0,2,0
+Watchog,275,stat_points,6,,1.1%,,,0,32,0,0,2,32
+Watchog,275,stat_points,7,,0.8%,,,0,32,0,0,0,32
+Watchog,275,stat_points,8,,0.6%,,,32,0,0,0,0,32
+Watchog,275,stat_points,9,,0.3%,,,32,0,11,0,23,0
+Watchog,275,stat_points,10,,0.3%,,,32,32,0,0,0,2
+Watchog,275,ability,1,Analytic,83.4%,,,,,,,,
+Watchog,275,ability,2,Keen Eye,13.2%,,,,,,,,
+Watchog,275,ability,3,Illuminate,3.4%,,,,,,,,

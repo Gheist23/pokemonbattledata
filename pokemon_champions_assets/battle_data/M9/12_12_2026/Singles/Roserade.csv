@@ -1,19 +1,19 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Roserade,182,move,1,Sludge Bomb,89.4%,,,,,,,,
-Roserade,182,move,2,Shadow Ball,48.3%,,,,,,,,
-Roserade,182,move,3,Leaf Storm,45.5%,,,,,,,,
+Roserade,182,move,2,Shadow Ball,48.5%,,,,,,,,
+Roserade,182,move,3,Leaf Storm,45.6%,,,,,,,,
 Roserade,182,move,4,Dazzling Gleam,31.9%,,,,,,,,
-Roserade,182,move,5,Leech Seed,31.2%,,,,,,,,
-Roserade,182,move,6,Giga Drain,30.4%,,,,,,,,
+Roserade,182,move,5,Leech Seed,31.1%,,,,,,,,
+Roserade,182,move,6,Giga Drain,30.3%,,,,,,,,
 Roserade,182,move,7,Toxic Spikes,26.4%,,,,,,,,
-Roserade,182,move,8,Spikes,15.8%,,,,,,,,
-Roserade,182,move,9,Sleep Powder,12.1%,,,,,,,,
+Roserade,182,move,8,Spikes,15.7%,,,,,,,,
+Roserade,182,move,9,Sleep Powder,12.2%,,,,,,,,
 Roserade,182,move,10,Synthesis,11.9%,,,,,,,,
 Roserade,182,held_item,1,Leftovers,24.4%,,,,,,,,
-Roserade,182,held_item,2,Assault Vest,14.5%,,,,,,,,
-Roserade,182,held_item,3,Focus Sash,13.7%,,,,,,,,
-Roserade,182,held_item,4,Choice Specs,11.7%,,,,,,,,
-Roserade,182,held_item,5,Choice Scarf,10.0%,,,,,,,,
+Roserade,182,held_item,2,Assault Vest,14.4%,,,,,,,,
+Roserade,182,held_item,3,Focus Sash,13.6%,,,,,,,,
+Roserade,182,held_item,4,Choice Specs,11.6%,,,,,,,,
+Roserade,182,held_item,5,Choice Scarf,10.1%,,,,,,,,
 Roserade,182,held_item,6,Sitrus Berry,6.8%,,,,,,,,
 Roserade,182,held_item,7,Life Orb,4.5%,,,,,,,,
 Roserade,182,held_item,8,Expert Belt,2.9%,,,,,,,,
@@ -29,10 +29,10 @@ Roserade,182,teammate,7,Spiritomb,,,,,,,,,
 Roserade,182,teammate,8,Porygon-Z,,,,,,,,,
 Roserade,182,teammate,9,Charizard,,,,,,,,,
 Roserade,182,teammate,10,Salamence,,,,,,,,,
-Roserade,182,stat_alignment,1,Modest,38.8%,Sp. Atk,Attack,,,,,,
-Roserade,182,stat_alignment,2,Calm,29.8%,Sp. Def,Attack,,,,,,
-Roserade,182,stat_alignment,3,Timid,24.9%,Speed,Attack,,,,,,
-Roserade,182,stat_alignment,4,Bold,4.9%,Defense,Attack,,,,,,
+Roserade,182,stat_alignment,1,Modest,38.7%,Sp. Atk,Attack,,,,,,
+Roserade,182,stat_alignment,2,Calm,29.7%,Sp. Def,Attack,,,,,,
+Roserade,182,stat_alignment,3,Timid,25.0%,Speed,Attack,,,,,,
+Roserade,182,stat_alignment,4,Bold,5.0%,Defense,Attack,,,,,,
 Roserade,182,stat_alignment,5,Naughty,0.7%,Attack,Sp. Def,,,,,,
 Roserade,182,stat_alignment,6,Serious,0.2%,,,,,,,,
 Roserade,182,stat_alignment,7,Hasty,0.2%,Speed,Defense,,,,,,
@@ -41,14 +41,14 @@ Roserade,182,stat_alignment,9,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Roserade,182,stat_alignment,10,Mild,0.1%,Sp. Atk,Defense,,,,,,
 Roserade,182,stat_points,1,,23.9%,,,2,0,0,32,0,32
 Roserade,182,stat_points,2,,5.5%,,,32,0,0,2,32,0
-Roserade,182,stat_points,3,,5.0%,,,32,0,0,32,0,2
+Roserade,182,stat_points,3,,4.9%,,,32,0,0,32,0,2
 Roserade,182,stat_points,4,,4.1%,,,32,0,2,0,32,0
-Roserade,182,stat_points,5,,3.4%,,,0,0,0,32,2,32
-Roserade,182,stat_points,6,,3.0%,,,0,0,2,32,0,32
+Roserade,182,stat_points,5,,3.5%,,,0,0,0,32,2,32
+Roserade,182,stat_points,6,,3.1%,,,0,0,2,32,0,32
 Roserade,182,stat_points,7,,3.0%,,,32,0,0,0,32,2
 Roserade,182,stat_points,8,,3.0%,,,32,0,2,32,0,0
 Roserade,182,stat_points,9,,2.9%,,,32,0,15,0,16,3
 Roserade,182,stat_points,10,,2.3%,,,32,0,0,32,2,0
-Roserade,182,ability,1,Natural Cure,64.2%,,,,,,,,
+Roserade,182,ability,1,Natural Cure,64.3%,,,,,,,,
 Roserade,182,ability,2,Poison Point,28.4%,,,,,,,,
 Roserade,182,ability,3,Technician,7.4%,,,,,,,,

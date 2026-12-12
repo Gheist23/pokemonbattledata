@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Chandelure,101,move,1,Shadow Ball,92.4%,,,,,,,,
-Chandelure,101,move,2,Heat Wave,82.6%,,,,,,,,
+Chandelure,101,move,2,Heat Wave,82.7%,,,,,,,,
 Chandelure,101,move,3,Protect,63.9%,,,,,,,,
 Chandelure,101,move,4,Trick Room,42.8%,,,,,,,,
-Chandelure,101,move,5,Energy Ball,23.9%,,,,,,,,
-Chandelure,101,move,6,Flamethrower,15.5%,,,,,,,,
-Chandelure,101,move,7,Calm Mind,10.4%,,,,,,,,
-Chandelure,101,move,8,Psychic,7.7%,,,,,,,,
+Chandelure,101,move,5,Energy Ball,24.0%,,,,,,,,
+Chandelure,101,move,6,Flamethrower,15.4%,,,,,,,,
+Chandelure,101,move,7,Calm Mind,10.3%,,,,,,,,
+Chandelure,101,move,8,Psychic,7.8%,,,,,,,,
 Chandelure,101,move,9,Minimize,7.6%,,,,,,,,
 Chandelure,101,move,10,Haze,7.3%,,,,,,,,
 Chandelure,101,held_item,1,Chandelurite,42.3%,,,,,,,,
@@ -29,7 +29,7 @@ Chandelure,101,teammate,7,Regidrago,,,,,,,,,
 Chandelure,101,teammate,8,Kingambit,,,,,,,,,
 Chandelure,101,teammate,9,Garchomp,,,,,,,,,
 Chandelure,101,teammate,10,Raichu,,,,,,,,,
-Chandelure,101,stat_alignment,1,Modest,54.0%,Sp. Atk,Attack,,,,,,
+Chandelure,101,stat_alignment,1,Modest,54.1%,Sp. Atk,Attack,,,,,,
 Chandelure,101,stat_alignment,2,Quiet,24.8%,Sp. Atk,Speed,,,,,,
 Chandelure,101,stat_alignment,3,Timid,13.1%,Speed,Attack,,,,,,
 Chandelure,101,stat_alignment,4,Relaxed,3.3%,Defense,Speed,,,,,,
@@ -43,7 +43,7 @@ Chandelure,101,stat_points,1,,21.1%,,,2,0,0,32,0,32
 Chandelure,101,stat_points,2,,11.6%,,,32,0,1,32,1,0
 Chandelure,101,stat_points,3,,6.5%,,,32,0,2,32,0,0
 Chandelure,101,stat_points,4,,4.9%,,,32,0,0,32,2,0
-Chandelure,101,stat_points,5,,4.5%,,,32,0,0,25,9,0
+Chandelure,101,stat_points,5,,4.4%,,,32,0,0,25,9,0
 Chandelure,101,stat_points,6,,3.5%,,,32,0,0,32,0,2
 Chandelure,101,stat_points,7,,2.1%,,,0,0,2,32,0,32
 Chandelure,101,stat_points,8,,2.0%,,,32,0,11,0,23,0

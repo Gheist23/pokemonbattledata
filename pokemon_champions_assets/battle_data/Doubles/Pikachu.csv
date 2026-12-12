@@ -1,51 +1,52 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pikachu,208,move,1,Fake Out,82.4%,,,,,,,,
-Pikachu,208,move,2,Volt Tackle,49.3%,,,,,,,,
-Pikachu,208,move,3,Protect,44.1%,,,,,,,,
-Pikachu,208,move,4,Feint,33.2%,,,,,,,,
-Pikachu,208,move,5,Upper Hand,22.2%,,,,,,,,
-Pikachu,208,move,6,Volt Switch,16.7%,,,,,,,,
-Pikachu,208,move,7,Thunderbolt,16.2%,,,,,,,,
-Pikachu,208,move,8,Nuzzle,14.5%,,,,,,,,
-Pikachu,208,move,9,Endeavor,13.3%,,,,,,,,
-Pikachu,208,move,10,Thunder,12.6%,,,,,,,,
-Pikachu,208,held_item,1,Light Ball,80.2%,,,,,,,,
-Pikachu,208,held_item,2,Focus Sash,17.0%,,,,,,,,
-Pikachu,208,held_item,3,Adrenaline Orb,1.7%,,,,,,,,
-Pikachu,208,held_item,4,Choice Scarf,0.4%,,,,,,,,
-Pikachu,208,held_item,5,Life Orb,0.3%,,,,,,,,
-Pikachu,208,held_item,6,Magnet,0.3%,,,,,,,,
-Pikachu,208,held_item,7,Bright Powder,0.0%,,,,,,,,
-Pikachu,208,held_item,8,Quick Claw,0.0%,,,,,,,,
-Pikachu,208,teammate,1,Whimsicott,,,,,,,,,
-Pikachu,208,teammate,2,Blaziken,,,,,,,,,
-Pikachu,208,teammate,3,Indeedee-F,,,,,,,,,
-Pikachu,208,teammate,4,Talonflame,,,,,,,,,
-Pikachu,208,teammate,5,Floette-Eternal,,,,,,,,,
-Pikachu,208,teammate,6,Rillaboom,,,,,,,,,
-Pikachu,208,teammate,7,Charizard,,,,,,,,,
-Pikachu,208,teammate,8,Greninja-Bond,,,,,,,,,
-Pikachu,208,teammate,9,Garchomp,,,,,,,,,
-Pikachu,208,teammate,10,Sneasler,,,,,,,,,
-Pikachu,208,stat_alignment,1,Jolly,46.3%,Speed,Sp. Atk,,,,,,
-Pikachu,208,stat_alignment,2,Naive,16.0%,Speed,Sp. Def,,,,,,
-Pikachu,208,stat_alignment,3,Timid,13.1%,Speed,Attack,,,,,,
-Pikachu,208,stat_alignment,4,Modest,6.5%,Sp. Atk,Attack,,,,,,
-Pikachu,208,stat_alignment,5,Hasty,5.1%,Speed,Defense,,,,,,
-Pikachu,208,stat_alignment,6,Adamant,4.3%,Attack,Sp. Atk,,,,,,
-Pikachu,208,stat_alignment,7,Quiet,2.1%,Sp. Atk,Speed,,,,,,
-Pikachu,208,stat_alignment,8,Rash,1.9%,Sp. Atk,Sp. Def,,,,,,
-Pikachu,208,stat_alignment,9,Brave,1.6%,Attack,Speed,,,,,,
-Pikachu,208,stat_alignment,10,Naughty,1.1%,Attack,Sp. Def,,,,,,
-Pikachu,208,stat_points,1,,22.0%,,,1,32,1,0,0,32
-Pikachu,208,stat_points,2,,14.1%,,,2,32,0,0,0,32
-Pikachu,208,stat_points,3,,9.5%,,,0,2,0,32,0,32
-Pikachu,208,stat_points,4,,8.1%,,,2,0,0,32,0,32
-Pikachu,208,stat_points,5,,6.4%,,,0,32,2,0,0,32
-Pikachu,208,stat_points,6,,5.2%,,,0,32,0,0,2,32
-Pikachu,208,stat_points,7,,3.8%,,,0,32,0,32,0,2
-Pikachu,208,stat_points,8,,3.3%,,,0,14,0,20,0,32
-Pikachu,208,stat_points,9,,3.1%,,,0,0,0,32,2,32
-Pikachu,208,stat_points,10,,2.5%,,,0,0,2,32,0,32
-Pikachu,208,ability,1,Lightning Rod,95.6%,,,,,,,,
-Pikachu,208,ability,2,Static,4.4%,,,,,,,,
+Pikachu,209,move,1,Fake Out,82.3%,,,,,,,,
+Pikachu,209,move,2,Volt Tackle,48.5%,,,,,,,,
+Pikachu,209,move,3,Protect,44.2%,,,,,,,,
+Pikachu,209,move,4,Feint,32.8%,,,,,,,,
+Pikachu,209,move,5,Upper Hand,21.7%,,,,,,,,
+Pikachu,209,move,6,Thunderbolt,16.5%,,,,,,,,
+Pikachu,209,move,7,Volt Switch,16.5%,,,,,,,,
+Pikachu,209,move,8,Nuzzle,14.3%,,,,,,,,
+Pikachu,209,move,9,Endeavor,13.2%,,,,,,,,
+Pikachu,209,move,10,Thunder,12.9%,,,,,,,,
+Pikachu,209,held_item,1,Light Ball,80.2%,,,,,,,,
+Pikachu,209,held_item,2,Focus Sash,16.9%,,,,,,,,
+Pikachu,209,held_item,3,Adrenaline Orb,1.7%,,,,,,,,
+Pikachu,209,held_item,4,Choice Scarf,0.4%,,,,,,,,
+Pikachu,209,held_item,5,Life Orb,0.3%,,,,,,,,
+Pikachu,209,held_item,6,Magnet,0.3%,,,,,,,,
+Pikachu,209,held_item,7,Air Balloon,0.1%,,,,,,,,
+Pikachu,209,held_item,8,Bright Powder,0.0%,,,,,,,,
+Pikachu,209,held_item,9,Quick Claw,0.0%,,,,,,,,
+Pikachu,209,teammate,1,Whimsicott,,,,,,,,,
+Pikachu,209,teammate,2,Blaziken,,,,,,,,,
+Pikachu,209,teammate,3,Talonflame,,,,,,,,,
+Pikachu,209,teammate,4,Indeedee-F,,,,,,,,,
+Pikachu,209,teammate,5,Rillaboom,,,,,,,,,
+Pikachu,209,teammate,6,Floette-Eternal,,,,,,,,,
+Pikachu,209,teammate,7,Charizard,,,,,,,,,
+Pikachu,209,teammate,8,Greninja-Bond,,,,,,,,,
+Pikachu,209,teammate,9,Garchomp,,,,,,,,,
+Pikachu,209,teammate,10,Sneasler,,,,,,,,,
+Pikachu,209,stat_alignment,1,Jolly,45.7%,Speed,Sp. Atk,,,,,,
+Pikachu,209,stat_alignment,2,Naive,16.1%,Speed,Sp. Def,,,,,,
+Pikachu,209,stat_alignment,3,Timid,13.1%,Speed,Attack,,,,,,
+Pikachu,209,stat_alignment,4,Modest,6.7%,Sp. Atk,Attack,,,,,,
+Pikachu,209,stat_alignment,5,Hasty,5.2%,Speed,Defense,,,,,,
+Pikachu,209,stat_alignment,6,Adamant,4.2%,Attack,Sp. Atk,,,,,,
+Pikachu,209,stat_alignment,7,Quiet,2.2%,Sp. Atk,Speed,,,,,,
+Pikachu,209,stat_alignment,8,Rash,1.8%,Sp. Atk,Sp. Def,,,,,,
+Pikachu,209,stat_alignment,9,Brave,1.7%,Attack,Speed,,,,,,
+Pikachu,209,stat_alignment,10,Naughty,1.1%,Attack,Sp. Def,,,,,,
+Pikachu,209,stat_points,1,,21.6%,,,1,32,1,0,0,32
+Pikachu,209,stat_points,2,,13.9%,,,2,32,0,0,0,32
+Pikachu,209,stat_points,3,,9.8%,,,0,2,0,32,0,32
+Pikachu,209,stat_points,4,,8.0%,,,2,0,0,32,0,32
+Pikachu,209,stat_points,5,,6.3%,,,0,32,2,0,0,32
+Pikachu,209,stat_points,6,,5.1%,,,0,32,0,0,2,32
+Pikachu,209,stat_points,7,,3.7%,,,0,32,0,32,0,2
+Pikachu,209,stat_points,8,,3.4%,,,0,14,0,20,0,32
+Pikachu,209,stat_points,9,,3.0%,,,0,0,0,32,2,32
+Pikachu,209,stat_points,10,,2.9%,,,0,0,2,32,0,32
+Pikachu,209,ability,1,Lightning Rod,95.5%,,,,,,,,
+Pikachu,209,ability,2,Static,4.5%,,,,,,,,

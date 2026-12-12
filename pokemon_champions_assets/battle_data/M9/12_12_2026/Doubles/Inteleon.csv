@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Inteleon,130,move,1,Snipe Shot,97.2%,,,,,,,,
-Inteleon,130,move,2,Ice Beam,77.7%,,,,,,,,
-Inteleon,130,move,3,Protect,58.3%,,,,,,,,
-Inteleon,130,move,4,Vacuum Wave,20.5%,,,,,,,,
-Inteleon,130,move,5,Dark Pulse,20.5%,,,,,,,,
-Inteleon,130,move,6,Soak,17.1%,,,,,,,,
-Inteleon,130,move,7,Flip Turn,15.4%,,,,,,,,
-Inteleon,130,move,8,Focus Energy,14.6%,,,,,,,,
+Inteleon,130,move,1,Snipe Shot,97.3%,,,,,,,,
+Inteleon,130,move,2,Ice Beam,77.9%,,,,,,,,
+Inteleon,130,move,3,Protect,58.2%,,,,,,,,
+Inteleon,130,move,4,Dark Pulse,20.6%,,,,,,,,
+Inteleon,130,move,5,Vacuum Wave,20.3%,,,,,,,,
+Inteleon,130,move,6,Soak,16.9%,,,,,,,,
+Inteleon,130,move,7,Flip Turn,15.3%,,,,,,,,
+Inteleon,130,move,8,Focus Energy,14.8%,,,,,,,,
 Inteleon,130,move,9,Icy Wind,13.5%,,,,,,,,
-Inteleon,130,move,10,Air Slash,11.0%,,,,,,,,
+Inteleon,130,move,10,Air Slash,10.9%,,,,,,,,
 Inteleon,130,held_item,1,Scope Lens,46.1%,,,,,,,,
-Inteleon,130,held_item,2,Focus Sash,16.7%,,,,,,,,
-Inteleon,130,held_item,3,Choice Scarf,16.2%,,,,,,,,
+Inteleon,130,held_item,2,Focus Sash,16.9%,,,,,,,,
+Inteleon,130,held_item,3,Choice Scarf,16.1%,,,,,,,,
 Inteleon,130,held_item,4,Mystic Water,5.8%,,,,,,,,
-Inteleon,130,held_item,5,Life Orb,3.5%,,,,,,,,
+Inteleon,130,held_item,5,Life Orb,3.6%,,,,,,,,
 Inteleon,130,held_item,6,Choice Specs,3.4%,,,,,,,,
-Inteleon,130,held_item,7,Quick Claw,1.7%,,,,,,,,
+Inteleon,130,held_item,7,Quick Claw,1.6%,,,,,,,,
 Inteleon,130,held_item,8,Expert Belt,1.1%,,,,,,,,
 Inteleon,130,held_item,9,Assault Vest,0.8%,,,,,,,,
 Inteleon,130,held_item,10,Leftovers,0.4%,,,,,,,,
@@ -32,22 +32,22 @@ Inteleon,130,teammate,10,Garchomp,,,,,,,,,
 Inteleon,130,stat_alignment,1,Timid,78.1%,Speed,Attack,,,,,,
 Inteleon,130,stat_alignment,2,Modest,19.0%,Sp. Atk,Attack,,,,,,
 Inteleon,130,stat_alignment,3,Hasty,1.5%,Speed,Defense,,,,,,
-Inteleon,130,stat_alignment,4,Jolly,0.4%,Speed,Sp. Atk,,,,,,
-Inteleon,130,stat_alignment,5,Calm,0.4%,Sp. Def,Attack,,,,,,
-Inteleon,130,stat_alignment,6,Mild,0.4%,Sp. Atk,Defense,,,,,,
+Inteleon,130,stat_alignment,4,Jolly,0.5%,Speed,Sp. Atk,,,,,,
+Inteleon,130,stat_alignment,5,Mild,0.4%,Sp. Atk,Defense,,,,,,
+Inteleon,130,stat_alignment,6,Calm,0.4%,Sp. Def,Attack,,,,,,
 Inteleon,130,stat_alignment,7,Bold,0.1%,Defense,Attack,,,,,,
 Inteleon,130,stat_alignment,8,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Inteleon,130,stat_alignment,9,Serious,0.1%,,,,,,,,
-Inteleon,130,stat_alignment,10,Naive,0.1%,Speed,Sp. Def,,,,,,
-Inteleon,130,stat_points,1,,71.2%,,,2,0,0,32,0,32
-Inteleon,130,stat_points,2,,10.0%,,,0,0,2,32,0,32
-Inteleon,130,stat_points,3,,5.4%,,,0,0,0,32,2,32
-Inteleon,130,stat_points,4,,3.1%,,,0,0,1,32,1,32
-Inteleon,130,stat_points,5,,0.7%,,,0,0,0,32,0,32
-Inteleon,130,stat_points,6,,0.6%,,,4,0,0,32,0,30
+Inteleon,130,stat_alignment,10,Naive,0.0%,Speed,Sp. Def,,,,,,
+Inteleon,130,stat_points,1,,70.8%,,,2,0,0,32,0,32
+Inteleon,130,stat_points,2,,9.9%,,,0,0,2,32,0,32
+Inteleon,130,stat_points,3,,5.5%,,,0,0,0,32,2,32
+Inteleon,130,stat_points,4,,3.3%,,,0,0,1,32,1,32
+Inteleon,130,stat_points,5,,0.8%,,,4,0,0,32,0,30
+Inteleon,130,stat_points,6,,0.7%,,,0,0,0,32,0,32
 Inteleon,130,stat_points,7,,0.6%,,,24,0,0,32,0,10
 Inteleon,130,stat_points,8,,0.6%,,,32,0,0,32,0,2
-Inteleon,130,stat_points,9,,0.6%,,,0,2,0,32,0,32
+Inteleon,130,stat_points,9,,0.5%,,,0,2,0,32,0,32
 Inteleon,130,stat_points,10,,0.4%,,,2,15,17,0,0,32
-Inteleon,130,ability,1,Sniper,92.6%,,,,,,,,
-Inteleon,130,ability,2,Torrent,7.4%,,,,,,,,
+Inteleon,130,ability,1,Sniper,92.7%,,,,,,,,
+Inteleon,130,ability,2,Torrent,7.3%,,,,,,,,

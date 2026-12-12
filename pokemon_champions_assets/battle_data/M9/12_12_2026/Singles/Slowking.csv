@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Slowking,131,move,1,Scald,81.6%,,,,,,,,
-Slowking,131,move,2,Chilly Reception,69.3%,,,,,,,,
+Slowking,131,move,2,Chilly Reception,69.0%,,,,,,,,
 Slowking,131,move,3,Slack Off,47.5%,,,,,,,,
 Slowking,131,move,4,Ice Beam,46.5%,,,,,,,,
 Slowking,131,move,5,Yawn,33.3%,,,,,,,,
-Slowking,131,move,6,Trick Room,18.5%,,,,,,,,
+Slowking,131,move,6,Trick Room,18.4%,,,,,,,,
 Slowking,131,move,7,Flamethrower,18.0%,,,,,,,,
 Slowking,131,move,8,Protect,14.7%,,,,,,,,
 Slowking,131,move,9,Psyshock,14.6%,,,,,,,,
-Slowking,131,move,10,Surf,12.0%,,,,,,,,
-Slowking,131,held_item,1,Leftovers,36.9%,,,,,,,,
-Slowking,131,held_item,2,Sitrus Berry,26.0%,,,,,,,,
-Slowking,131,held_item,3,Assault Vest,14.4%,,,,,,,,
-Slowking,131,held_item,4,Rocky Helmet,7.7%,,,,,,,,
-Slowking,131,held_item,5,Life Orb,7.1%,,,,,,,,
+Slowking,131,move,10,Surf,11.9%,,,,,,,,
+Slowking,131,held_item,1,Leftovers,37.0%,,,,,,,,
+Slowking,131,held_item,2,Sitrus Berry,25.7%,,,,,,,,
+Slowking,131,held_item,3,Assault Vest,14.5%,,,,,,,,
+Slowking,131,held_item,4,Rocky Helmet,7.8%,,,,,,,,
+Slowking,131,held_item,5,Life Orb,7.0%,,,,,,,,
 Slowking,131,held_item,6,Choice Specs,1.1%,,,,,,,,
-Slowking,131,held_item,7,Focus Sash,0.7%,,,,,,,,
-Slowking,131,held_item,8,Icy Rock,0.7%,,,,,,,,
-Slowking,131,held_item,9,Weakness Policy,0.7%,,,,,,,,
-Slowking,131,held_item,10,Bright Powder,0.7%,,,,,,,,
+Slowking,131,held_item,7,Weakness Policy,0.7%,,,,,,,,
+Slowking,131,held_item,8,Focus Sash,0.7%,,,,,,,,
+Slowking,131,held_item,9,Icy Rock,0.7%,,,,,,,,
+Slowking,131,held_item,10,Bright Powder,0.6%,,,,,,,,
 Slowking,131,teammate,1,Golisopod,,,,,,,,,
 Slowking,131,teammate,2,Gliscor,,,,,,,,,
 Slowking,131,teammate,3,Corviknight,,,,,,,,,
@@ -29,26 +29,26 @@ Slowking,131,teammate,7,Dragonite,,,,,,,,,
 Slowking,131,teammate,8,Lopunny,,,,,,,,,
 Slowking,131,teammate,9,Gengar,,,,,,,,,
 Slowking,131,teammate,10,Mawile,,,,,,,,,
-Slowking,131,stat_alignment,1,Sassy,32.9%,Sp. Def,Speed,,,,,,
-Slowking,131,stat_alignment,2,Calm,27.7%,Sp. Def,Attack,,,,,,
-Slowking,131,stat_alignment,3,Bold,11.3%,Defense,Attack,,,,,,
-Slowking,131,stat_alignment,4,Relaxed,10.1%,Defense,Speed,,,,,,
-Slowking,131,stat_alignment,5,Quiet,9.1%,Sp. Atk,Speed,,,,,,
-Slowking,131,stat_alignment,6,Modest,8.4%,Sp. Atk,Attack,,,,,,
+Slowking,131,stat_alignment,1,Sassy,32.8%,Sp. Def,Speed,,,,,,
+Slowking,131,stat_alignment,2,Calm,27.8%,Sp. Def,Attack,,,,,,
+Slowking,131,stat_alignment,3,Bold,11.5%,Defense,Attack,,,,,,
+Slowking,131,stat_alignment,4,Relaxed,10.0%,Defense,Speed,,,,,,
+Slowking,131,stat_alignment,5,Quiet,9.0%,Sp. Atk,Speed,,,,,,
+Slowking,131,stat_alignment,6,Modest,8.5%,Sp. Atk,Attack,,,,,,
 Slowking,131,stat_alignment,7,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
 Slowking,131,stat_alignment,8,Brave,0.1%,Attack,Speed,,,,,,
 Slowking,131,stat_alignment,9,Mild,0.0%,Sp. Atk,Defense,,,,,,
 Slowking,131,stat_alignment,10,Hasty,0.0%,Speed,Defense,,,,,,
-Slowking,131,stat_points,1,,13.5%,,,32,0,2,0,32,0
+Slowking,131,stat_points,1,,13.6%,,,32,0,2,0,32,0
 Slowking,131,stat_points,2,,10.2%,,,32,0,32,0,2,0
-Slowking,131,stat_points,3,,9.3%,,,32,0,14,0,20,0
-Slowking,131,stat_points,4,,7.8%,,,31,0,20,0,15,0
-Slowking,131,stat_points,5,,5.7%,,,29,0,2,22,13,0
-Slowking,131,stat_points,6,,5.1%,,,31,0,15,0,20,0
+Slowking,131,stat_points,3,,9.1%,,,32,0,14,0,20,0
+Slowking,131,stat_points,4,,7.7%,,,31,0,20,0,15,0
+Slowking,131,stat_points,5,,5.6%,,,29,0,2,22,13,0
+Slowking,131,stat_points,6,,5.3%,,,31,0,15,0,20,0
 Slowking,131,stat_points,7,,4.8%,,,32,0,0,2,32,0
-Slowking,131,stat_points,8,,4.5%,,,31,0,3,0,32,0
+Slowking,131,stat_points,8,,4.4%,,,31,0,3,0,32,0
 Slowking,131,stat_points,9,,2.6%,,,31,0,32,0,3,0
-Slowking,131,stat_points,10,,2.1%,,,31,0,25,0,10,0
-Slowking,131,ability,1,Regenerator,99.0%,,,,,,,,
-Slowking,131,ability,2,Oblivious,0.6%,,,,,,,,
+Slowking,131,stat_points,10,,2.2%,,,31,0,25,0,10,0
+Slowking,131,ability,1,Regenerator,98.9%,,,,,,,,
+Slowking,131,ability,2,Oblivious,0.7%,,,,,,,,
 Slowking,131,ability,3,Own Tempo,0.4%,,,,,,,,

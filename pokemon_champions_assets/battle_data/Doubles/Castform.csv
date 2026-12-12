@@ -1,49 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Castform,285,move,1,Weather Ball,80.2%,,,,,,,,
-Castform,285,move,2,Thunder,41.1%,,,,,,,,
-Castform,285,move,3,Protect,40.1%,,,,,,,,
-Castform,285,move,4,Blizzard,34.8%,,,,,,,,
-Castform,285,move,5,Round,25.1%,,,,,,,,
-Castform,285,move,6,Sunny Day,22.7%,,,,,,,,
-Castform,285,move,7,Icy Wind,22.2%,,,,,,,,
-Castform,285,move,8,Energy Ball,19.3%,,,,,,,,
-Castform,285,move,9,Thunderbolt,19.3%,,,,,,,,
-Castform,285,move,10,Cosmic Power,16.9%,,,,,,,,
-Castform,285,held_item,1,Choice Scarf,48.3%,,,,,,,,
-Castform,285,held_item,2,Salamencite,10.1%,,,,,,,,
-Castform,285,held_item,3,Leftovers,8.7%,,,,,,,,
-Castform,285,held_item,4,Expert Belt,5.3%,,,,,,,,
-Castform,285,held_item,5,Focus Sash,4.8%,,,,,,,,
-Castform,285,held_item,6,Mental Herb,3.9%,,,,,,,,
-Castform,285,held_item,7,Assault Vest,3.9%,,,,,,,,
-Castform,285,held_item,8,Wise Glasses,2.9%,,,,,,,,
-Castform,285,held_item,9,Choice Specs,1.9%,,,,,,,,
-Castform,285,held_item,10,Sitrus Berry,1.4%,,,,,,,,
-Castform,285,teammate,1,Froslass,,,,,,,,,
-Castform,285,teammate,2,Regice,,,,,,,,,
-Castform,285,teammate,3,Oranguru,,,,,,,,,
-Castform,285,teammate,4,Dragapult,,,,,,,,,
-Castform,285,teammate,5,Charizard,,,,,,,,,
-Castform,285,teammate,6,Sylveon,,,,,,,,,
-Castform,285,teammate,7,Salamence,,,,,,,,,
-Castform,285,teammate,8,Chimecho,,,,,,,,,
-Castform,285,teammate,9,Torkoal,,,,,,,,,
-Castform,285,teammate,10,Garchomp,,,,,,,,,
-Castform,285,stat_alignment,1,Timid,51.7%,Speed,Attack,,,,,,
-Castform,285,stat_alignment,2,Modest,29.0%,Sp. Atk,Attack,,,,,,
-Castform,285,stat_alignment,3,Sassy,13.0%,Sp. Def,Speed,,,,,,
-Castform,285,stat_alignment,4,Quiet,1.9%,Sp. Atk,Speed,,,,,,
-Castform,285,stat_alignment,5,Bold,1.9%,Defense,Attack,,,,,,
-Castform,285,stat_alignment,6,Relaxed,1.9%,Defense,Speed,,,,,,
-Castform,285,stat_alignment,7,Hasty,0.5%,Speed,Defense,,,,,,
-Castform,285,stat_points,1,,36.7%,,,2,0,0,32,0,32
-Castform,285,stat_points,2,,13.0%,,,32,0,2,0,32,0
-Castform,285,stat_points,3,,10.6%,,,32,0,2,0,0,32
-Castform,285,stat_points,4,,9.2%,,,4,0,15,0,15,32
-Castform,285,stat_points,5,,9.2%,,,32,0,1,32,1,0
-Castform,285,stat_points,6,,5.8%,,,31,0,0,30,0,5
-Castform,285,stat_points,7,,2.4%,,,2,0,32,32,0,0
-Castform,285,stat_points,8,,2.4%,,,32,0,0,0,0,32
-Castform,285,stat_points,9,,1.9%,,,4,0,0,30,0,32
-Castform,285,stat_points,10,,1.9%,,,32,0,2,30,2,0
-Castform,285,ability,1,Forecast,100.0%,,,,,,,,
+Castform,284,move,1,Weather Ball,80.4%,,,,,,,,
+Castform,284,move,2,Protect,46.8%,,,,,,,,
+Castform,284,move,3,Thunder,37.6%,,,,,,,,
+Castform,284,move,4,Blizzard,28.8%,,,,,,,,
+Castform,284,move,5,Thunderbolt,26.4%,,,,,,,,
+Castform,284,move,6,Energy Ball,26.0%,,,,,,,,
+Castform,284,move,7,Round,20.8%,,,,,,,,
+Castform,284,move,8,Icy Wind,19.6%,,,,,,,,
+Castform,284,move,9,Sunny Day,19.2%,,,,,,,,
+Castform,284,move,10,Rain Dance,15.2%,,,,,,,,
+Castform,284,held_item,1,Choice Scarf,40.8%,,,,,,,,
+Castform,284,held_item,2,Expert Belt,14.4%,,,,,,,,
+Castform,284,held_item,3,Salamencite,8.4%,,,,,,,,
+Castform,284,held_item,4,Leftovers,7.2%,,,,,,,,
+Castform,284,held_item,5,Focus Sash,7.2%,,,,,,,,
+Castform,284,held_item,6,Bright Powder,3.2%,,,,,,,,
+Castform,284,held_item,7,Mental Herb,3.2%,,,,,,,,
+Castform,284,held_item,8,Assault Vest,3.2%,,,,,,,,
+Castform,284,held_item,9,Wise Glasses,2.4%,,,,,,,,
+Castform,284,held_item,10,Choice Specs,1.6%,,,,,,,,
+Castform,284,teammate,1,Froslass,,,,,,,,,
+Castform,284,teammate,2,Charizard,,,,,,,,,
+Castform,284,teammate,3,Regice,,,,,,,,,
+Castform,284,teammate,4,Garchomp,,,,,,,,,
+Castform,284,teammate,5,Oranguru,,,,,,,,,
+Castform,284,teammate,6,Dragapult,,,,,,,,,
+Castform,284,teammate,7,Sylveon,,,,,,,,,
+Castform,284,teammate,8,Rillaboom,,,,,,,,,
+Castform,284,teammate,9,Pelipper,,,,,,,,,
+Castform,284,teammate,10,Salamence,,,,,,,,,
+Castform,284,stat_alignment,1,Timid,46.0%,Speed,Attack,,,,,,
+Castform,284,stat_alignment,2,Modest,34.8%,Sp. Atk,Attack,,,,,,
+Castform,284,stat_alignment,3,Sassy,11.6%,Sp. Def,Speed,,,,,,
+Castform,284,stat_alignment,4,Quiet,4.0%,Sp. Atk,Speed,,,,,,
+Castform,284,stat_alignment,5,Bold,1.6%,Defense,Attack,,,,,,
+Castform,284,stat_alignment,6,Relaxed,1.6%,Defense,Speed,,,,,,
+Castform,284,stat_alignment,7,Hasty,0.4%,Speed,Defense,,,,,,
+Castform,284,stat_points,1,,30.8%,,,2,0,0,32,0,32
+Castform,284,stat_points,2,,17.6%,,,32,0,1,32,1,0
+Castform,284,stat_points,3,,10.8%,,,32,0,2,0,32,0
+Castform,284,stat_points,4,,9.6%,,,4,0,15,0,15,32
+Castform,284,stat_points,5,,8.8%,,,32,0,2,0,0,32
+Castform,284,stat_points,6,,4.8%,,,31,0,0,30,0,5
+Castform,284,stat_points,7,,2.4%,,,0,0,0,32,32,2
+Castform,284,stat_points,8,,2.0%,,,2,0,32,32,0,0
+Castform,284,stat_points,9,,2.0%,,,4,0,0,30,0,32
+Castform,284,stat_points,10,,2.0%,,,32,0,0,0,0,32
+Castform,284,ability,1,Forecast,100.0%,,,,,,,,

@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Vanilluxe,155,move,1,Blizzard,92.6%,,,,,,,,
-Vanilluxe,155,move,2,Freeze-Dry,84.1%,,,,,,,,
-Vanilluxe,155,move,3,Aurora Veil,49.9%,,,,,,,,
-Vanilluxe,155,move,4,Protect,49.8%,,,,,,,,
-Vanilluxe,155,move,5,Ice Shard,28.2%,,,,,,,,
-Vanilluxe,155,move,6,Icy Wind,16.7%,,,,,,,,
+Vanilluxe,155,move,1,Blizzard,92.1%,,,,,,,,
+Vanilluxe,155,move,2,Freeze-Dry,84.3%,,,,,,,,
+Vanilluxe,155,move,3,Protect,49.8%,,,,,,,,
+Vanilluxe,155,move,4,Aurora Veil,49.6%,,,,,,,,
+Vanilluxe,155,move,5,Ice Shard,28.8%,,,,,,,,
+Vanilluxe,155,move,6,Icy Wind,16.5%,,,,,,,,
 Vanilluxe,155,move,7,Sheer Cold,14.3%,,,,,,,,
-Vanilluxe,155,move,8,Flash Cannon,13.5%,,,,,,,,
-Vanilluxe,155,move,9,Ally Switch,12.5%,,,,,,,,
-Vanilluxe,155,move,10,Taunt,8.9%,,,,,,,,
-Vanilluxe,155,held_item,1,Never-Melt Ice,33.4%,,,,,,,,
-Vanilluxe,155,held_item,2,Choice Scarf,23.8%,,,,,,,,
+Vanilluxe,155,move,8,Flash Cannon,13.4%,,,,,,,,
+Vanilluxe,155,move,9,Ally Switch,12.4%,,,,,,,,
+Vanilluxe,155,move,10,Taunt,8.7%,,,,,,,,
+Vanilluxe,155,held_item,1,Never-Melt Ice,33.1%,,,,,,,,
+Vanilluxe,155,held_item,2,Choice Scarf,23.4%,,,,,,,,
 Vanilluxe,155,held_item,3,Light Clay,14.7%,,,,,,,,
-Vanilluxe,155,held_item,4,Focus Sash,9.3%,,,,,,,,
-Vanilluxe,155,held_item,5,Assault Vest,2.8%,,,,,,,,
-Vanilluxe,155,held_item,6,Choice Specs,2.6%,,,,,,,,
+Vanilluxe,155,held_item,4,Focus Sash,9.5%,,,,,,,,
+Vanilluxe,155,held_item,5,Assault Vest,2.9%,,,,,,,,
+Vanilluxe,155,held_item,6,Choice Specs,2.8%,,,,,,,,
 Vanilluxe,155,held_item,7,Occa Berry,2.0%,,,,,,,,
-Vanilluxe,155,held_item,8,Chople Berry,1.7%,,,,,,,,
-Vanilluxe,155,held_item,9,Life Orb,1.7%,,,,,,,,
+Vanilluxe,155,held_item,8,Chople Berry,1.9%,,,,,,,,
+Vanilluxe,155,held_item,9,Life Orb,1.6%,,,,,,,,
 Vanilluxe,155,held_item,10,Icy Rock,1.6%,,,,,,,,
 Vanilluxe,155,teammate,1,Farigiraf,,,,,,,,,
 Vanilluxe,155,teammate,2,Raichu,,,,,,,,,
@@ -29,26 +29,26 @@ Vanilluxe,155,teammate,7,Heatran,,,,,,,,,
 Vanilluxe,155,teammate,8,Camerupt,,,,,,,,,
 Vanilluxe,155,teammate,9,Staraptor,,,,,,,,,
 Vanilluxe,155,teammate,10,Sneasler,,,,,,,,,
-Vanilluxe,155,stat_alignment,1,Timid,33.3%,Speed,Attack,,,,,,
-Vanilluxe,155,stat_alignment,2,Modest,32.4%,Sp. Atk,Attack,,,,,,
+Vanilluxe,155,stat_alignment,1,Timid,33.0%,Speed,Attack,,,,,,
+Vanilluxe,155,stat_alignment,2,Modest,32.5%,Sp. Atk,Attack,,,,,,
 Vanilluxe,155,stat_alignment,3,Quiet,21.2%,Sp. Atk,Speed,,,,,,
 Vanilluxe,155,stat_alignment,4,Bold,3.9%,Defense,Attack,,,,,,
-Vanilluxe,155,stat_alignment,5,Calm,3.1%,Sp. Def,Attack,,,,,,
-Vanilluxe,155,stat_alignment,6,Sassy,2.3%,Sp. Def,Speed,,,,,,
-Vanilluxe,155,stat_alignment,7,Relaxed,1.2%,Defense,Speed,,,,,,
-Vanilluxe,155,stat_alignment,8,Impish,0.7%,Defense,Sp. Atk,,,,,,
-Vanilluxe,155,stat_alignment,9,Mild,0.4%,Sp. Atk,Defense,,,,,,
-Vanilluxe,155,stat_alignment,10,Gentle,0.4%,Sp. Def,Defense,,,,,,
-Vanilluxe,155,stat_points,1,,20.1%,,,2,0,0,32,0,32
+Vanilluxe,155,stat_alignment,5,Calm,3.0%,Sp. Def,Attack,,,,,,
+Vanilluxe,155,stat_alignment,6,Sassy,2.2%,Sp. Def,Speed,,,,,,
+Vanilluxe,155,stat_alignment,7,Relaxed,1.5%,Defense,Speed,,,,,,
+Vanilluxe,155,stat_alignment,8,Impish,0.6%,Defense,Sp. Atk,,,,,,
+Vanilluxe,155,stat_alignment,9,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Vanilluxe,155,stat_alignment,10,Mild,0.4%,Sp. Atk,Defense,,,,,,
+Vanilluxe,155,stat_points,1,,19.9%,,,2,0,0,32,0,32
 Vanilluxe,155,stat_points,2,,12.3%,,,32,0,0,32,2,0
-Vanilluxe,155,stat_points,3,,5.2%,,,1,0,1,32,0,32
+Vanilluxe,155,stat_points,3,,5.1%,,,1,0,1,32,0,32
 Vanilluxe,155,stat_points,4,,4.6%,,,0,0,2,32,0,32
-Vanilluxe,155,stat_points,5,,3.6%,,,18,0,13,11,24,0
-Vanilluxe,155,stat_points,6,,2.9%,,,32,0,2,0,0,32
-Vanilluxe,155,stat_points,7,,2.8%,,,32,0,2,32,0,0
-Vanilluxe,155,stat_points,8,,2.3%,,,31,0,3,32,0,0
+Vanilluxe,155,stat_points,5,,3.5%,,,18,0,13,11,24,0
+Vanilluxe,155,stat_points,6,,2.8%,,,32,0,2,32,0,0
+Vanilluxe,155,stat_points,7,,2.8%,,,32,0,2,0,0,32
+Vanilluxe,155,stat_points,8,,2.4%,,,31,0,3,32,0,0
 Vanilluxe,155,stat_points,9,,2.2%,,,0,0,0,32,2,32
 Vanilluxe,155,stat_points,10,,1.7%,,,0,0,0,32,23,11
-Vanilluxe,155,ability,1,Snow Warning,98.5%,,,,,,,,
-Vanilluxe,155,ability,2,Weak Armor,1.2%,,,,,,,,
-Vanilluxe,155,ability,3,Ice Body,0.4%,,,,,,,,
+Vanilluxe,155,ability,1,Snow Warning,98.4%,,,,,,,,
+Vanilluxe,155,ability,2,Weak Armor,1.1%,,,,,,,,
+Vanilluxe,155,ability,3,Ice Body,0.5%,,,,,,,,

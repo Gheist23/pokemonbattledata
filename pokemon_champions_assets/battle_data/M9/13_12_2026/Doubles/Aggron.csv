@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Aggron,171,move,1,Body Press,88.8%,,,,,,,,
-Aggron,171,move,2,Heavy Slam,71.7%,,,,,,,,
+Aggron,171,move,2,Heavy Slam,71.6%,,,,,,,,
 Aggron,171,move,3,Iron Defense,67.7%,,,,,,,,
-Aggron,171,move,4,Protect,67.0%,,,,,,,,
-Aggron,171,move,5,Iron Head,18.5%,,,,,,,,
-Aggron,171,move,6,Rock Slide,17.2%,,,,,,,,
+Aggron,171,move,4,Protect,66.7%,,,,,,,,
+Aggron,171,move,5,Iron Head,18.7%,,,,,,,,
+Aggron,171,move,6,Rock Slide,17.3%,,,,,,,,
 Aggron,171,move,7,Stone Edge,7.9%,,,,,,,,
 Aggron,171,move,8,Steel Roller,7.4%,,,,,,,,
-Aggron,171,move,9,High Horsepower,7.0%,,,,,,,,
+Aggron,171,move,9,High Horsepower,6.9%,,,,,,,,
 Aggron,171,move,10,Head Smash,6.8%,,,,,,,,
-Aggron,171,held_item,1,Aggronite,85.0%,,,,,,,,
-Aggron,171,held_item,2,Leftovers,3.7%,,,,,,,,
-Aggron,171,held_item,3,Assault Vest,2.6%,,,,,,,,
+Aggron,171,held_item,1,Aggronite,85.1%,,,,,,,,
+Aggron,171,held_item,2,Leftovers,3.6%,,,,,,,,
+Aggron,171,held_item,3,Assault Vest,2.7%,,,,,,,,
 Aggron,171,held_item,4,Mirror Herb,2.2%,,,,,,,,
 Aggron,171,held_item,5,Life Orb,1.8%,,,,,,,,
 Aggron,171,held_item,6,Choice Band,0.7%,,,,,,,,
@@ -24,31 +24,31 @@ Aggron,171,teammate,2,Rillaboom,,,,,,,,,
 Aggron,171,teammate,3,Tyranitar,,,,,,,,,
 Aggron,171,teammate,4,Incineroar,,,,,,,,,
 Aggron,171,teammate,5,Regidrago,,,,,,,,,
-Aggron,171,teammate,6,Farigiraf,,,,,,,,,
-Aggron,171,teammate,7,Basculegion,,,,,,,,,
-Aggron,171,teammate,8,Whimsicott,,,,,,,,,
+Aggron,171,teammate,6,Whimsicott,,,,,,,,,
+Aggron,171,teammate,7,Farigiraf,,,,,,,,,
+Aggron,171,teammate,8,Basculegion,,,,,,,,,
 Aggron,171,teammate,9,Sneasler,,,,,,,,,
-Aggron,171,teammate,10,Grimmsnarl,,,,,,,,,
-Aggron,171,stat_alignment,1,Careful,30.3%,Sp. Def,Sp. Atk,,,,,,
-Aggron,171,stat_alignment,2,Impish,21.8%,Defense,Sp. Atk,,,,,,
-Aggron,171,stat_alignment,3,Sassy,14.4%,Sp. Def,Speed,,,,,,
-Aggron,171,stat_alignment,4,Relaxed,11.7%,Defense,Speed,,,,,,
-Aggron,171,stat_alignment,5,Adamant,11.3%,Attack,Sp. Atk,,,,,,
-Aggron,171,stat_alignment,6,Brave,8.8%,Attack,Speed,,,,,,
+Aggron,171,teammate,10,Pelipper,,,,,,,,,
+Aggron,171,stat_alignment,1,Careful,30.0%,Sp. Def,Sp. Atk,,,,,,
+Aggron,171,stat_alignment,2,Impish,22.0%,Defense,Sp. Atk,,,,,,
+Aggron,171,stat_alignment,3,Sassy,14.5%,Sp. Def,Speed,,,,,,
+Aggron,171,stat_alignment,4,Relaxed,11.8%,Defense,Speed,,,,,,
+Aggron,171,stat_alignment,5,Adamant,11.5%,Attack,Sp. Atk,,,,,,
+Aggron,171,stat_alignment,6,Brave,8.6%,Attack,Speed,,,,,,
 Aggron,171,stat_alignment,7,Bold,0.9%,Defense,Attack,,,,,,
 Aggron,171,stat_alignment,8,Naive,0.4%,Speed,Sp. Def,,,,,,
 Aggron,171,stat_alignment,9,Gentle,0.3%,Sp. Def,Defense,,,,,,
 Aggron,171,stat_alignment,10,Jolly,0.1%,Speed,Sp. Atk,,,,,,
-Aggron,171,stat_points,1,,23.7%,,,32,0,2,0,32,0
-Aggron,171,stat_points,2,,8.0%,,,32,0,32,0,2,0
-Aggron,171,stat_points,3,,5.7%,,,32,2,0,0,32,0
-Aggron,171,stat_points,4,,5.2%,,,32,32,0,0,0,2
-Aggron,171,stat_points,5,,3.3%,,,2,32,32,0,0,0
-Aggron,171,stat_points,6,,2.8%,,,32,32,2,0,0,0
-Aggron,171,stat_points,7,,2.3%,,,32,0,0,0,32,0
-Aggron,171,stat_points,8,,2.2%,,,32,30,0,0,4,0
+Aggron,171,stat_points,1,,23.5%,,,32,0,2,0,32,0
+Aggron,171,stat_points,2,,7.9%,,,32,0,32,0,2,0
+Aggron,171,stat_points,3,,5.8%,,,32,2,0,0,32,0
+Aggron,171,stat_points,4,,5.6%,,,32,32,0,0,0,2
+Aggron,171,stat_points,5,,3.2%,,,2,32,32,0,0,0
+Aggron,171,stat_points,6,,2.9%,,,32,32,2,0,0,0
+Aggron,171,stat_points,7,,2.2%,,,32,0,0,0,32,0
+Aggron,171,stat_points,8,,2.1%,,,32,30,0,0,4,0
 Aggron,171,stat_points,9,,2.1%,,,32,32,0,0,2,0
-Aggron,171,stat_points,10,,2.0%,,,2,0,32,0,32,0
-Aggron,171,ability,1,Sturdy,62.4%,,,,,,,,
-Aggron,171,ability,2,Heavy Metal,26.9%,,,,,,,,
-Aggron,171,ability,3,Rock Head,10.7%,,,,,,,,
+Aggron,171,stat_points,10,,1.9%,,,2,0,32,0,32,0
+Aggron,171,ability,1,Sturdy,62.9%,,,,,,,,
+Aggron,171,ability,2,Heavy Metal,26.6%,,,,,,,,
+Aggron,171,ability,3,Rock Head,10.5%,,,,,,,,

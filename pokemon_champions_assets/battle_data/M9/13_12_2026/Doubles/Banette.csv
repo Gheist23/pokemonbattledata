@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Banette,169,move,1,Poltergeist,70.7%,,,,,,,,
-Banette,169,move,2,Destiny Bond,67.7%,,,,,,,,
-Banette,169,move,3,Encore,51.4%,,,,,,,,
-Banette,169,move,4,Will-O-Wisp,29.4%,,,,,,,,
-Banette,169,move,5,Swagger,26.2%,,,,,,,,
-Banette,169,move,6,Trick Room,18.2%,,,,,,,,
-Banette,169,move,7,Shadow Sneak,16.0%,,,,,,,,
-Banette,169,move,8,Protect,13.6%,,,,,,,,
+Banette,169,move,1,Poltergeist,70.3%,,,,,,,,
+Banette,169,move,2,Destiny Bond,68.1%,,,,,,,,
+Banette,169,move,3,Encore,51.2%,,,,,,,,
+Banette,169,move,4,Will-O-Wisp,29.9%,,,,,,,,
+Banette,169,move,5,Swagger,26.4%,,,,,,,,
+Banette,169,move,6,Trick Room,18.5%,,,,,,,,
+Banette,169,move,7,Shadow Sneak,15.8%,,,,,,,,
+Banette,169,move,8,Protect,13.5%,,,,,,,,
 Banette,169,move,9,Disable,10.6%,,,,,,,,
-Banette,169,move,10,Psych Up,9.1%,,,,,,,,
+Banette,169,move,10,Psych Up,8.9%,,,,,,,,
 Banette,169,held_item,1,Banettite,98.7%,,,,,,,,
 Banette,169,held_item,2,Focus Sash,0.8%,,,,,,,,
 Banette,169,held_item,3,Kasib Berry,0.2%,,,,,,,,
@@ -20,34 +20,34 @@ Banette,169,held_item,8,Spell Tag,0.0%,,,,,,,,
 Banette,169,held_item,9,Shell Bell,0.0%,,,,,,,,
 Banette,169,teammate,1,Sneasler,,,,,,,,,
 Banette,169,teammate,2,Rillaboom,,,,,,,,,
-Banette,169,teammate,3,Regidrago,,,,,,,,,
-Banette,169,teammate,4,Basculegion,,,,,,,,,
+Banette,169,teammate,3,Basculegion,,,,,,,,,
+Banette,169,teammate,4,Regidrago,,,,,,,,,
 Banette,169,teammate,5,Kingambit,,,,,,,,,
 Banette,169,teammate,6,Heatran,,,,,,,,,
 Banette,169,teammate,7,Farigiraf,,,,,,,,,
 Banette,169,teammate,8,Incineroar,,,,,,,,,
-Banette,169,teammate,9,Annihilape,,,,,,,,,
-Banette,169,teammate,10,Milotic,,,,,,,,,
-Banette,169,stat_alignment,1,Adamant,40.0%,Attack,Sp. Atk,,,,,,
-Banette,169,stat_alignment,2,Relaxed,18.5%,Defense,Speed,,,,,,
-Banette,169,stat_alignment,3,Brave,16.6%,Attack,Speed,,,,,,
-Banette,169,stat_alignment,4,Careful,8.2%,Sp. Def,Sp. Atk,,,,,,
-Banette,169,stat_alignment,5,Impish,6.7%,Defense,Sp. Atk,,,,,,
-Banette,169,stat_alignment,6,Jolly,5.6%,Speed,Sp. Atk,,,,,,
-Banette,169,stat_alignment,7,Timid,1.8%,Speed,Attack,,,,,,
-Banette,169,stat_alignment,8,Sassy,1.2%,Sp. Def,Speed,,,,,,
+Banette,169,teammate,9,Milotic,,,,,,,,,
+Banette,169,teammate,10,Annihilape,,,,,,,,,
+Banette,169,stat_alignment,1,Adamant,39.8%,Attack,Sp. Atk,,,,,,
+Banette,169,stat_alignment,2,Relaxed,18.4%,Defense,Speed,,,,,,
+Banette,169,stat_alignment,3,Brave,16.4%,Attack,Speed,,,,,,
+Banette,169,stat_alignment,4,Careful,8.6%,Sp. Def,Sp. Atk,,,,,,
+Banette,169,stat_alignment,5,Impish,6.6%,Defense,Sp. Atk,,,,,,
+Banette,169,stat_alignment,6,Jolly,5.4%,Speed,Sp. Atk,,,,,,
+Banette,169,stat_alignment,7,Timid,1.7%,Speed,Attack,,,,,,
+Banette,169,stat_alignment,8,Sassy,1.5%,Sp. Def,Speed,,,,,,
 Banette,169,stat_alignment,9,Lonely,0.7%,Attack,Defense,,,,,,
 Banette,169,stat_alignment,10,Hasty,0.3%,Speed,Defense,,,,,,
-Banette,169,stat_points,1,,13.5%,,,32,0,30,0,4,0
-Banette,169,stat_points,2,,12.0%,,,32,32,0,0,2,0
-Banette,169,stat_points,3,,7.7%,,,32,32,2,0,0,0
-Banette,169,stat_points,4,,4.0%,,,32,0,15,0,19,0
+Banette,169,stat_points,1,,13.2%,,,32,0,30,0,4,0
+Banette,169,stat_points,2,,11.8%,,,32,32,0,0,2,0
+Banette,169,stat_points,3,,7.5%,,,32,32,2,0,0,0
+Banette,169,stat_points,4,,3.9%,,,32,0,15,0,19,0
 Banette,169,stat_points,5,,3.9%,,,32,3,30,0,1,0
-Banette,169,stat_points,6,,3.8%,,,32,32,0,0,0,2
+Banette,169,stat_points,6,,3.7%,,,32,32,0,0,0,2
 Banette,169,stat_points,7,,2.7%,,,32,0,32,0,2,0
-Banette,169,stat_points,8,,2.7%,,,32,5,12,0,17,0
+Banette,169,stat_points,8,,2.6%,,,32,5,12,0,17,0
 Banette,169,stat_points,9,,2.3%,,,2,32,0,0,0,32
 Banette,169,stat_points,10,,1.9%,,,2,32,0,0,32,0
-Banette,169,ability,1,Frisk,85.5%,,,,,,,,
-Banette,169,ability,2,Cursed Body,9.5%,,,,,,,,
+Banette,169,ability,1,Frisk,85.4%,,,,,,,,
+Banette,169,ability,2,Cursed Body,9.6%,,,,,,,,
 Banette,169,ability,3,Insomnia,5.0%,,,,,,,,

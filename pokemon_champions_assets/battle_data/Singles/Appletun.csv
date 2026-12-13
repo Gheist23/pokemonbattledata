@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Appletun,272,move,1,Apple Acid,90.9%,,,,,,,,
-Appletun,272,move,2,Recover,71.4%,,,,,,,,
-Appletun,272,move,3,Leech Seed,59.2%,,,,,,,,
-Appletun,272,move,4,Draco Meteor,53.6%,,,,,,,,
-Appletun,272,move,5,Iron Defense,22.2%,,,,,,,,
-Appletun,272,move,6,Amnesia,13.6%,,,,,,,,
-Appletun,272,move,7,Dragon Pulse,12.9%,,,,,,,,
-Appletun,272,move,8,Body Press,11.2%,,,,,,,,
-Appletun,272,move,9,Sucker Punch,10.6%,,,,,,,,
-Appletun,272,move,10,Earthquake,7.5%,,,,,,,,
-Appletun,272,held_item,1,Sitrus Berry,39.7%,,,,,,,,
-Appletun,272,held_item,2,Leftovers,19.2%,,,,,,,,
-Appletun,272,held_item,3,Rocky Helmet,9.4%,,,,,,,,
-Appletun,272,held_item,4,Weakness Policy,8.3%,,,,,,,,
-Appletun,272,held_item,5,Haban Berry,8.2%,,,,,,,,
-Appletun,272,held_item,6,Assault Vest,6.2%,,,,,,,,
+Appletun,272,move,1,Apple Acid,90.4%,,,,,,,,
+Appletun,272,move,2,Recover,69.7%,,,,,,,,
+Appletun,272,move,3,Leech Seed,57.8%,,,,,,,,
+Appletun,272,move,4,Draco Meteor,53.1%,,,,,,,,
+Appletun,272,move,5,Iron Defense,21.8%,,,,,,,,
+Appletun,272,move,6,Dragon Pulse,14.1%,,,,,,,,
+Appletun,272,move,7,Amnesia,13.5%,,,,,,,,
+Appletun,272,move,8,Body Press,10.9%,,,,,,,,
+Appletun,272,move,9,Sucker Punch,10.9%,,,,,,,,
+Appletun,272,move,10,Earthquake,8.3%,,,,,,,,
+Appletun,272,held_item,1,Sitrus Berry,39.0%,,,,,,,,
+Appletun,272,held_item,2,Leftovers,18.8%,,,,,,,,
+Appletun,272,held_item,3,Rocky Helmet,9.2%,,,,,,,,
+Appletun,272,held_item,4,Weakness Policy,8.6%,,,,,,,,
+Appletun,272,held_item,5,Haban Berry,8.0%,,,,,,,,
+Appletun,272,held_item,6,Assault Vest,6.9%,,,,,,,,
 Appletun,272,held_item,7,Red Card,2.2%,,,,,,,,
-Appletun,272,held_item,8,Light Clay,1.4%,,,,,,,,
+Appletun,272,held_item,8,Light Clay,1.3%,,,,,,,,
 Appletun,272,held_item,9,Metronome,1.0%,,,,,,,,
 Appletun,272,held_item,10,Black Belt,0.9%,,,,,,,,
 Appletun,272,teammate,1,Baxcalibur,,,,,,,,,
@@ -27,26 +27,27 @@ Appletun,272,teammate,5,Salazzle,,,,,,,,,
 Appletun,272,teammate,6,Golisopod,,,,,,,,,
 Appletun,272,teammate,7,Skeledirge,,,,,,,,,
 Appletun,272,teammate,8,Garchomp,,,,,,,,,
-Appletun,272,teammate,9,Latios,,,,,,,,,
-Appletun,272,teammate,10,Dragonite,,,,,,,,,
-Appletun,272,stat_alignment,1,Calm,24.9%,Sp. Def,Attack,,,,,,
-Appletun,272,stat_alignment,2,Modest,24.4%,Sp. Atk,Attack,,,,,,
-Appletun,272,stat_alignment,3,Bold,18.2%,Defense,Attack,,,,,,
-Appletun,272,stat_alignment,4,Quiet,15.5%,Sp. Atk,Speed,,,,,,
-Appletun,272,stat_alignment,5,Sassy,12.9%,Sp. Def,Speed,,,,,,
-Appletun,272,stat_alignment,6,Relaxed,3.7%,Defense,Speed,,,,,,
-Appletun,272,stat_alignment,7,Impish,0.2%,Defense,Sp. Atk,,,,,,
-Appletun,272,stat_alignment,8,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Appletun,272,stat_points,1,,20.9%,,,32,0,1,32,1,0
-Appletun,272,stat_points,2,,17.8%,,,32,0,2,0,32,0
-Appletun,272,stat_points,3,,7.4%,,,32,0,0,2,32,0
+Appletun,272,teammate,9,Dragonite,,,,,,,,,
+Appletun,272,teammate,10,Latios,,,,,,,,,
+Appletun,272,stat_alignment,1,Calm,24.3%,Sp. Def,Attack,,,,,,
+Appletun,272,stat_alignment,2,Modest,24.0%,Sp. Atk,Attack,,,,,,
+Appletun,272,stat_alignment,3,Bold,17.9%,Defense,Attack,,,,,,
+Appletun,272,stat_alignment,4,Quiet,16.7%,Sp. Atk,Speed,,,,,,
+Appletun,272,stat_alignment,5,Sassy,12.6%,Sp. Def,Speed,,,,,,
+Appletun,272,stat_alignment,6,Relaxed,3.6%,Defense,Speed,,,,,,
+Appletun,272,stat_alignment,7,Adamant,0.5%,Attack,Sp. Atk,,,,,,
+Appletun,272,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
+Appletun,272,stat_alignment,9,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Appletun,272,stat_points,1,,20.4%,,,32,0,1,32,1,0
+Appletun,272,stat_points,2,,17.4%,,,32,0,2,0,32,0
+Appletun,272,stat_points,3,,7.2%,,,32,0,0,2,32,0
 Appletun,272,stat_points,4,,7.0%,,,32,0,32,0,2,0
-Appletun,272,stat_points,5,,5.6%,,,32,0,22,0,12,0
-Appletun,272,stat_points,6,,4.6%,,,28,0,6,32,0,0
-Appletun,272,stat_points,7,,4.0%,,,2,0,0,32,32,0
-Appletun,272,stat_points,8,,3.7%,,,2,0,32,0,32,0
-Appletun,272,stat_points,9,,2.7%,,,32,0,11,0,23,0
-Appletun,272,stat_points,10,,2.4%,,,32,0,0,32,0,0
+Appletun,272,stat_points,5,,5.5%,,,32,0,22,0,12,0
+Appletun,272,stat_points,6,,4.5%,,,28,0,6,32,0,0
+Appletun,272,stat_points,7,,4.1%,,,2,0,32,0,32,0
+Appletun,272,stat_points,8,,3.9%,,,2,0,0,32,32,0
+Appletun,272,stat_points,9,,2.6%,,,32,0,11,0,23,0
+Appletun,272,stat_points,10,,2.3%,,,32,0,0,32,0,0
 Appletun,272,ability,1,Thick Fat,89.5%,,,,,,,,
 Appletun,272,ability,2,Ripen,9.7%,,,,,,,,
-Appletun,272,ability,3,Gluttony,0.8%,,,,,,,,
+Appletun,272,ability,3,Gluttony,0.7%,,,,,,,,

@@ -1,53 +1,53 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Decidueye,256,move,1,Spirit Shackle,84.2%,,,,,,,,
-Decidueye,256,move,2,Leaf Blade,73.4%,,,,,,,,
-Decidueye,256,move,3,Protect,34.8%,,,,,,,,
-Decidueye,256,move,4,Tailwind,27.1%,,,,,,,,
-Decidueye,256,move,5,U-turn,19.2%,,,,,,,,
-Decidueye,256,move,6,Sucker Punch,18.9%,,,,,,,,
-Decidueye,256,move,7,Haze,17.8%,,,,,,,,
-Decidueye,256,move,8,Shadow Sneak,16.3%,,,,,,,,
-Decidueye,256,move,9,Imprison,9.5%,,,,,,,,
-Decidueye,256,move,10,Skitter Smack,8.3%,,,,,,,,
+Decidueye,256,move,1,Spirit Shackle,82.5%,,,,,,,,
+Decidueye,256,move,2,Leaf Blade,74.3%,,,,,,,,
+Decidueye,256,move,3,Protect,35.4%,,,,,,,,
+Decidueye,256,move,4,Tailwind,27.0%,,,,,,,,
+Decidueye,256,move,5,Sucker Punch,18.8%,,,,,,,,
+Decidueye,256,move,6,Haze,18.4%,,,,,,,,
+Decidueye,256,move,7,U-turn,18.4%,,,,,,,,
+Decidueye,256,move,8,Shadow Sneak,16.2%,,,,,,,,
+Decidueye,256,move,9,Imprison,9.4%,,,,,,,,
+Decidueye,256,move,10,Skitter Smack,8.0%,,,,,,,,
 Decidueye,256,held_item,1,Focus Sash,31.4%,,,,,,,,
-Decidueye,256,held_item,2,Life Orb,18.9%,,,,,,,,
-Decidueye,256,held_item,3,Assault Vest,11.1%,,,,,,,,
-Decidueye,256,held_item,4,Choice Scarf,5.4%,,,,,,,,
-Decidueye,256,held_item,5,Expert Belt,4.2%,,,,,,,,
-Decidueye,256,held_item,6,Leftovers,3.8%,,,,,,,,
-Decidueye,256,held_item,7,Miracle Seed,3.2%,,,,,,,,
-Decidueye,256,held_item,8,Sitrus Berry,3.0%,,,,,,,,
-Decidueye,256,held_item,9,Scope Lens,3.0%,,,,,,,,
-Decidueye,256,held_item,10,Muscle Band,2.5%,,,,,,,,
-Decidueye,256,teammate,1,Whimsicott,,,,,,,,,
-Decidueye,256,teammate,2,Latios,,,,,,,,,
-Decidueye,256,teammate,3,Garchomp,,,,,,,,,
-Decidueye,256,teammate,4,Regidrago,,,,,,,,,
+Decidueye,256,held_item,2,Life Orb,18.6%,,,,,,,,
+Decidueye,256,held_item,3,Assault Vest,10.8%,,,,,,,,
+Decidueye,256,held_item,4,Choice Scarf,5.2%,,,,,,,,
+Decidueye,256,held_item,5,Scope Lens,4.3%,,,,,,,,
+Decidueye,256,held_item,6,Leftovers,4.3%,,,,,,,,
+Decidueye,256,held_item,7,Expert Belt,4.0%,,,,,,,,
+Decidueye,256,held_item,8,Miracle Seed,3.4%,,,,,,,,
+Decidueye,256,held_item,9,Sitrus Berry,2.8%,,,,,,,,
+Decidueye,256,held_item,10,Muscle Band,2.4%,,,,,,,,
+Decidueye,256,teammate,1,Latios,,,,,,,,,
+Decidueye,256,teammate,2,Whimsicott,,,,,,,,,
+Decidueye,256,teammate,3,Regidrago,,,,,,,,,
+Decidueye,256,teammate,4,Garchomp,,,,,,,,,
 Decidueye,256,teammate,5,Delphox,,,,,,,,,
 Decidueye,256,teammate,6,Heatran,,,,,,,,,
-Decidueye,256,teammate,7,Floette-Eternal,,,,,,,,,
+Decidueye,256,teammate,7,Regieleki,,,,,,,,,
 Decidueye,256,teammate,8,Milotic,,,,,,,,,
-Decidueye,256,teammate,9,Indeedee,,,,,,,,,
+Decidueye,256,teammate,9,Floette-Eternal,,,,,,,,,
 Decidueye,256,teammate,10,Incineroar,,,,,,,,,
-Decidueye,256,stat_alignment,1,Adamant,51.4%,Attack,Sp. Atk,,,,,,
-Decidueye,256,stat_alignment,2,Jolly,22.8%,Speed,Sp. Atk,,,,,,
-Decidueye,256,stat_alignment,3,Impish,7.9%,Defense,Sp. Atk,,,,,,
-Decidueye,256,stat_alignment,4,Brave,7.8%,Attack,Speed,,,,,,
-Decidueye,256,stat_alignment,5,Timid,4.2%,Speed,Attack,,,,,,
+Decidueye,256,stat_alignment,1,Adamant,50.3%,Attack,Sp. Atk,,,,,,
+Decidueye,256,stat_alignment,2,Jolly,23.1%,Speed,Sp. Atk,,,,,,
+Decidueye,256,stat_alignment,3,Brave,8.4%,Attack,Speed,,,,,,
+Decidueye,256,stat_alignment,4,Impish,8.2%,Defense,Sp. Atk,,,,,,
+Decidueye,256,stat_alignment,5,Timid,4.0%,Speed,Attack,,,,,,
 Decidueye,256,stat_alignment,6,Careful,2.8%,Sp. Def,Sp. Atk,,,,,,
-Decidueye,256,stat_alignment,7,Naughty,1.6%,Attack,Sp. Def,,,,,,
+Decidueye,256,stat_alignment,7,Naughty,1.5%,Attack,Sp. Def,,,,,,
 Decidueye,256,stat_alignment,8,Lonely,0.8%,Attack,Defense,,,,,,
-Decidueye,256,stat_alignment,9,Relaxed,0.5%,Defense,Speed,,,,,,
+Decidueye,256,stat_alignment,9,Relaxed,0.4%,Defense,Speed,,,,,,
 Decidueye,256,stat_alignment,10,Modest,0.3%,Sp. Atk,Attack,,,,,,
-Decidueye,256,stat_points,1,,19.7%,,,2,32,0,0,0,32
-Decidueye,256,stat_points,2,,10.7%,,,1,32,0,0,0,32
-Decidueye,256,stat_points,3,,8.6%,,,32,32,2,0,0,0
-Decidueye,256,stat_points,4,,7.4%,,,32,32,0,0,2,0
-Decidueye,256,stat_points,5,,7.0%,,,4,32,13,0,0,17
-Decidueye,256,stat_points,6,,4.4%,,,0,32,0,0,0,32
-Decidueye,256,stat_points,7,,3.0%,,,17,32,17,0,0,0
-Decidueye,256,stat_points,8,,2.8%,,,18,32,13,0,3,0
-Decidueye,256,stat_points,9,,2.5%,,,27,23,0,0,10,6
-Decidueye,256,stat_points,10,,2.4%,,,14,32,0,0,0,20
-Decidueye,256,ability,1,Long Reach,60.1%,,,,,,,,
-Decidueye,256,ability,2,Overgrow,39.9%,,,,,,,,
+Decidueye,256,stat_points,1,,19.6%,,,2,32,0,0,0,32
+Decidueye,256,stat_points,2,,10.6%,,,1,32,0,0,0,32
+Decidueye,256,stat_points,3,,8.9%,,,32,32,2,0,0,0
+Decidueye,256,stat_points,4,,7.2%,,,32,32,0,0,2,0
+Decidueye,256,stat_points,5,,6.7%,,,4,32,13,0,0,17
+Decidueye,256,stat_points,6,,4.2%,,,0,32,0,0,0,32
+Decidueye,256,stat_points,7,,3.5%,,,17,32,17,0,0,0
+Decidueye,256,stat_points,8,,2.7%,,,18,32,13,0,3,0
+Decidueye,256,stat_points,9,,2.4%,,,27,23,0,0,10,6
+Decidueye,256,stat_points,10,,2.3%,,,14,32,0,0,0,20
+Decidueye,256,ability,1,Long Reach,60.4%,,,,,,,,
+Decidueye,256,ability,2,Overgrow,39.6%,,,,,,,,

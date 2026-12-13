@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pyroar,168,move,1,Flamethrower,88.0%,,,,,,,,
-Pyroar,168,move,2,Scorching Sands,61.6%,,,,,,,,
+Pyroar,168,move,2,Scorching Sands,61.7%,,,,,,,,
 Pyroar,168,move,3,Overheat,52.8%,,,,,,,,
-Pyroar,168,move,4,Hyper Voice,45.9%,,,,,,,,
-Pyroar,168,move,5,Yawn,34.0%,,,,,,,,
+Pyroar,168,move,4,Hyper Voice,46.0%,,,,,,,,
+Pyroar,168,move,5,Yawn,33.8%,,,,,,,,
 Pyroar,168,move,6,Dark Pulse,21.5%,,,,,,,,
 Pyroar,168,move,7,Flame Charge,11.3%,,,,,,,,
 Pyroar,168,move,8,Will-O-Wisp,10.2%,,,,,,,,
-Pyroar,168,move,9,Substitute,9.4%,,,,,,,,
-Pyroar,168,move,10,Protect,8.4%,,,,,,,,
+Pyroar,168,move,9,Substitute,9.3%,,,,,,,,
+Pyroar,168,move,10,Protect,8.5%,,,,,,,,
 Pyroar,168,held_item,1,Pyroarite,96.0%,,,,,,,,
 Pyroar,168,held_item,2,Life Orb,0.8%,,,,,,,,
 Pyroar,168,held_item,3,Choice Scarf,0.6%,,,,,,,,
@@ -29,8 +29,8 @@ Pyroar,168,teammate,7,Sylveon,,,,,,,,,
 Pyroar,168,teammate,8,Rillaboom,,,,,,,,,
 Pyroar,168,teammate,9,Latios,,,,,,,,,
 Pyroar,168,teammate,10,Zangoose,,,,,,,,,
-Pyroar,168,stat_alignment,1,Timid,62.4%,Speed,Attack,,,,,,
-Pyroar,168,stat_alignment,2,Modest,35.7%,Sp. Atk,Attack,,,,,,
+Pyroar,168,stat_alignment,1,Timid,62.6%,Speed,Attack,,,,,,
+Pyroar,168,stat_alignment,2,Modest,35.5%,Sp. Atk,Attack,,,,,,
 Pyroar,168,stat_alignment,3,Bold,0.4%,Defense,Attack,,,,,,
 Pyroar,168,stat_alignment,4,Jolly,0.3%,Speed,Sp. Atk,,,,,,
 Pyroar,168,stat_alignment,5,Mild,0.2%,Sp. Atk,Defense,,,,,,
@@ -39,7 +39,7 @@ Pyroar,168,stat_alignment,7,Hasty,0.2%,Speed,Defense,,,,,,
 Pyroar,168,stat_alignment,8,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
 Pyroar,168,stat_alignment,9,Adamant,0.1%,Attack,Sp. Atk,,,,,,
 Pyroar,168,stat_alignment,10,Calm,0.1%,Sp. Def,Attack,,,,,,
-Pyroar,168,stat_points,1,,49.6%,,,2,0,0,32,0,32
+Pyroar,168,stat_points,1,,49.9%,,,2,0,0,32,0,32
 Pyroar,168,stat_points,2,,8.5%,,,0,0,2,32,0,32
 Pyroar,168,stat_points,3,,6.4%,,,32,0,0,14,0,20
 Pyroar,168,stat_points,4,,4.8%,,,4,0,0,32,0,30
@@ -48,7 +48,7 @@ Pyroar,168,stat_points,6,,3.3%,,,10,0,0,32,0,24
 Pyroar,168,stat_points,7,,1.6%,,,0,0,1,32,1,32
 Pyroar,168,stat_points,8,,1.4%,,,32,0,2,32,0,0
 Pyroar,168,stat_points,9,,1.0%,,,30,0,0,10,9,17
-Pyroar,168,stat_points,10,,0.9%,,,0,0,0,32,0,32
-Pyroar,168,ability,1,Unnerve,76.7%,,,,,,,,
+Pyroar,168,stat_points,10,,0.8%,,,0,0,0,32,0,32
+Pyroar,168,ability,1,Unnerve,76.8%,,,,,,,,
 Pyroar,168,ability,2,Moxie,12.8%,,,,,,,,
-Pyroar,168,ability,3,Rivalry,10.5%,,,,,,,,
+Pyroar,168,ability,3,Rivalry,10.4%,,,,,,,,

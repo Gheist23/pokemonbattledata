@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slowbro,163,move,1,Trick Room,51.4%,,,,,,,,
-Slowbro,163,move,2,Slack Off,44.1%,,,,,,,,
+Slowbro,163,move,1,Trick Room,51.3%,,,,,,,,
+Slowbro,163,move,2,Slack Off,43.9%,,,,,,,,
 Slowbro,163,move,3,Scald,39.4%,,,,,,,,
 Slowbro,163,move,4,Expanding Force,37.7%,,,,,,,,
-Slowbro,163,move,5,Stored Power,23.2%,,,,,,,,
-Slowbro,163,move,6,Body Press,21.5%,,,,,,,,
-Slowbro,163,move,7,Protect,20.4%,,,,,,,,
-Slowbro,163,move,8,Ice Beam,20.1%,,,,,,,,
+Slowbro,163,move,5,Stored Power,23.0%,,,,,,,,
+Slowbro,163,move,6,Body Press,21.3%,,,,,,,,
+Slowbro,163,move,7,Ice Beam,20.5%,,,,,,,,
+Slowbro,163,move,8,Protect,20.2%,,,,,,,,
 Slowbro,163,move,9,Muddy Water,18.6%,,,,,,,,
 Slowbro,163,move,10,Psychic,18.4%,,,,,,,,
 Slowbro,163,held_item,1,Slowbronite,70.7%,,,,,,,,
-Slowbro,163,held_item,2,Leftovers,7.7%,,,,,,,,
-Slowbro,163,held_item,3,Sitrus Berry,3.7%,,,,,,,,
-Slowbro,163,held_item,4,Focus Sash,3.3%,,,,,,,,
+Slowbro,163,held_item,2,Leftovers,7.5%,,,,,,,,
+Slowbro,163,held_item,3,Sitrus Berry,3.9%,,,,,,,,
+Slowbro,163,held_item,4,Focus Sash,3.2%,,,,,,,,
 Slowbro,163,held_item,5,Psychic Seed,2.2%,,,,,,,,
-Slowbro,163,held_item,6,Assault Vest,1.5%,,,,,,,,
+Slowbro,163,held_item,6,Assault Vest,1.7%,,,,,,,,
 Slowbro,163,held_item,7,Rocky Helmet,1.2%,,,,,,,,
 Slowbro,163,held_item,8,Kasib Berry,0.9%,,,,,,,,
 Slowbro,163,held_item,9,Life Orb,0.8%,,,,,,,,
@@ -22,33 +22,33 @@ Slowbro,163,held_item,10,Weakness Policy,0.7%,,,,,,,,
 Slowbro,163,teammate,1,Indeedee-F,,,,,,,,,
 Slowbro,163,teammate,2,Rillaboom,,,,,,,,,
 Slowbro,163,teammate,3,Incineroar,,,,,,,,,
-Slowbro,163,teammate,4,Heatran,,,,,,,,,
-Slowbro,163,teammate,5,Torkoal,,,,,,,,,
+Slowbro,163,teammate,4,Torkoal,,,,,,,,,
+Slowbro,163,teammate,5,Heatran,,,,,,,,,
 Slowbro,163,teammate,6,Audino,,,,,,,,,
 Slowbro,163,teammate,7,Whimsicott,,,,,,,,,
 Slowbro,163,teammate,8,Sinistcha,,,,,,,,,
-Slowbro,163,teammate,9,Farigiraf,,,,,,,,,
-Slowbro,163,teammate,10,Golisopod,,,,,,,,,
-Slowbro,163,stat_alignment,1,Quiet,28.0%,Sp. Atk,Speed,,,,,,
-Slowbro,163,stat_alignment,2,Calm,18.8%,Sp. Def,Attack,,,,,,
-Slowbro,163,stat_alignment,3,Sassy,18.7%,Sp. Def,Speed,,,,,,
+Slowbro,163,teammate,9,Golisopod,,,,,,,,,
+Slowbro,163,teammate,10,Farigiraf,,,,,,,,,
+Slowbro,163,stat_alignment,1,Quiet,28.4%,Sp. Atk,Speed,,,,,,
+Slowbro,163,stat_alignment,2,Calm,18.9%,Sp. Def,Attack,,,,,,
+Slowbro,163,stat_alignment,3,Sassy,18.4%,Sp. Def,Speed,,,,,,
 Slowbro,163,stat_alignment,4,Modest,15.2%,Sp. Atk,Attack,,,,,,
-Slowbro,163,stat_alignment,5,Relaxed,10.3%,Defense,Speed,,,,,,
-Slowbro,163,stat_alignment,6,Bold,8.6%,Defense,Attack,,,,,,
+Slowbro,163,stat_alignment,5,Relaxed,10.1%,Defense,Speed,,,,,,
+Slowbro,163,stat_alignment,6,Bold,8.7%,Defense,Attack,,,,,,
 Slowbro,163,stat_alignment,7,Timid,0.3%,Speed,Attack,,,,,,
 Slowbro,163,stat_alignment,8,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
 Slowbro,163,stat_alignment,9,Adamant,0.0%,Attack,Sp. Atk,,,,,,
 Slowbro,163,stat_alignment,10,Brave,0.0%,Attack,Speed,,,,,,
-Slowbro,163,stat_points,1,,16.2%,,,32,0,2,0,32,0
+Slowbro,163,stat_points,1,,16.3%,,,32,0,2,0,32,0
 Slowbro,163,stat_points,2,,11.8%,,,32,0,0,32,2,0
-Slowbro,163,stat_points,3,,7.9%,,,32,0,2,32,0,0
-Slowbro,163,stat_points,4,,5.2%,,,31,0,0,0,20,15
-Slowbro,163,stat_points,5,,4.8%,,,2,0,0,32,32,0
-Slowbro,163,stat_points,6,,4.0%,,,2,0,32,0,32,0
-Slowbro,163,stat_points,7,,3.9%,,,0,0,2,32,32,0
-Slowbro,163,stat_points,8,,3.8%,,,2,0,32,32,0,0
-Slowbro,163,stat_points,9,,3.5%,,,32,0,32,0,2,0
-Slowbro,163,stat_points,10,,2.4%,,,32,0,4,0,30,0
-Slowbro,163,ability,1,Oblivious,54.6%,,,,,,,,
-Slowbro,163,ability,2,Regenerator,42.9%,,,,,,,,
-Slowbro,163,ability,3,Own Tempo,2.4%,,,,,,,,
+Slowbro,163,stat_points,3,,8.1%,,,32,0,2,32,0,0
+Slowbro,163,stat_points,4,,5.4%,,,31,0,0,0,20,15
+Slowbro,163,stat_points,5,,5.1%,,,2,0,0,32,32,0
+Slowbro,163,stat_points,6,,3.8%,,,0,0,2,32,32,0
+Slowbro,163,stat_points,7,,3.8%,,,2,0,32,0,32,0
+Slowbro,163,stat_points,8,,3.7%,,,2,0,32,32,0,0
+Slowbro,163,stat_points,9,,3.4%,,,32,0,32,0,2,0
+Slowbro,163,stat_points,10,,2.3%,,,32,0,4,0,30,0
+Slowbro,163,ability,1,Oblivious,54.3%,,,,,,,,
+Slowbro,163,ability,2,Regenerator,43.2%,,,,,,,,
+Slowbro,163,ability,3,Own Tempo,2.5%,,,,,,,,

@@ -1,19 +1,19 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Baxcalibur,70,move,1,Glaive Rush,91.5%,,,,,,,,
-Baxcalibur,70,move,2,Ice Shard,88.5%,,,,,,,,
-Baxcalibur,70,move,3,Protect,67.4%,,,,,,,,
-Baxcalibur,70,move,4,High Horsepower,61.5%,,,,,,,,
-Baxcalibur,70,move,5,Icicle Crash,31.7%,,,,,,,,
+Baxcalibur,70,move,2,Ice Shard,88.3%,,,,,,,,
+Baxcalibur,70,move,3,Protect,67.3%,,,,,,,,
+Baxcalibur,70,move,4,High Horsepower,61.3%,,,,,,,,
+Baxcalibur,70,move,5,Icicle Crash,32.0%,,,,,,,,
 Baxcalibur,70,move,6,Swords Dance,13.5%,,,,,,,,
-Baxcalibur,70,move,7,Earthquake,9.9%,,,,,,,,
-Baxcalibur,70,move,8,Dragon Dance,7.4%,,,,,,,,
+Baxcalibur,70,move,7,Earthquake,10.0%,,,,,,,,
+Baxcalibur,70,move,8,Dragon Dance,7.3%,,,,,,,,
 Baxcalibur,70,move,9,Icicle Spear,5.4%,,,,,,,,
-Baxcalibur,70,move,10,Iron Head,4.8%,,,,,,,,
-Baxcalibur,70,held_item,1,Baxcalibrite,55.3%,,,,,,,,
+Baxcalibur,70,move,10,Iron Head,4.9%,,,,,,,,
+Baxcalibur,70,held_item,1,Baxcalibrite,55.2%,,,,,,,,
 Baxcalibur,70,held_item,2,Assault Vest,16.0%,,,,,,,,
-Baxcalibur,70,held_item,3,Life Orb,13.1%,,,,,,,,
+Baxcalibur,70,held_item,3,Life Orb,13.2%,,,,,,,,
 Baxcalibur,70,held_item,4,Choice Band,3.9%,,,,,,,,
-Baxcalibur,70,held_item,5,Leftovers,1.8%,,,,,,,,
+Baxcalibur,70,held_item,5,Leftovers,1.9%,,,,,,,,
 Baxcalibur,70,held_item,6,Focus Sash,1.7%,,,,,,,,
 Baxcalibur,70,held_item,7,Weakness Policy,1.7%,,,,,,,,
 Baxcalibur,70,held_item,8,Never-Melt Ice,1.4%,,,,,,,,
@@ -28,26 +28,26 @@ Baxcalibur,70,teammate,6,Raichu,,,,,,,,,
 Baxcalibur,70,teammate,7,Basculegion,,,,,,,,,
 Baxcalibur,70,teammate,8,Whimsicott,,,,,,,,,
 Baxcalibur,70,teammate,9,Incineroar,,,,,,,,,
-Baxcalibur,70,teammate,10,Primarina,,,,,,,,,
-Baxcalibur,70,stat_alignment,1,Adamant,80.0%,Attack,Sp. Atk,,,,,,
+Baxcalibur,70,teammate,10,Froslass,,,,,,,,,
+Baxcalibur,70,stat_alignment,1,Adamant,79.8%,Attack,Sp. Atk,,,,,,
 Baxcalibur,70,stat_alignment,2,Jolly,8.8%,Speed,Sp. Atk,,,,,,
 Baxcalibur,70,stat_alignment,3,Careful,4.1%,Sp. Def,Sp. Atk,,,,,,
 Baxcalibur,70,stat_alignment,4,Brave,3.3%,Attack,Speed,,,,,,
-Baxcalibur,70,stat_alignment,5,Impish,1.4%,Defense,Sp. Atk,,,,,,
+Baxcalibur,70,stat_alignment,5,Impish,1.3%,Defense,Sp. Atk,,,,,,
 Baxcalibur,70,stat_alignment,6,Naive,0.6%,Speed,Sp. Def,,,,,,
-Baxcalibur,70,stat_alignment,7,Sassy,0.6%,Sp. Def,Speed,,,,,,
+Baxcalibur,70,stat_alignment,7,Sassy,0.5%,Sp. Def,Speed,,,,,,
 Baxcalibur,70,stat_alignment,8,Lonely,0.4%,Attack,Defense,,,,,,
 Baxcalibur,70,stat_alignment,9,Relaxed,0.2%,Defense,Speed,,,,,,
-Baxcalibur,70,stat_alignment,10,Hasty,0.2%,Speed,Defense,,,,,,
-Baxcalibur,70,stat_points,1,,10.3%,,,2,32,0,0,0,32
-Baxcalibur,70,stat_points,2,,5.7%,,,25,15,2,0,0,24
-Baxcalibur,70,stat_points,3,,5.7%,,,32,32,0,0,2,0
+Baxcalibur,70,stat_alignment,10,Hasty,0.1%,Speed,Defense,,,,,,
+Baxcalibur,70,stat_points,1,,10.4%,,,2,32,0,0,0,32
+Baxcalibur,70,stat_points,2,,5.7%,,,32,32,0,0,2,0
+Baxcalibur,70,stat_points,3,,5.5%,,,25,15,2,0,0,24
 Baxcalibur,70,stat_points,4,,4.9%,,,32,32,0,0,0,2
-Baxcalibur,70,stat_points,5,,4.3%,,,18,25,1,0,17,5
+Baxcalibur,70,stat_points,5,,4.2%,,,18,25,1,0,17,5
 Baxcalibur,70,stat_points,6,,2.8%,,,31,10,10,0,15,0
 Baxcalibur,70,stat_points,7,,2.8%,,,32,32,2,0,0,0
 Baxcalibur,70,stat_points,8,,2.5%,,,0,32,0,0,2,32
 Baxcalibur,70,stat_points,9,,2.3%,,,9,31,0,0,0,26
-Baxcalibur,70,stat_points,10,,1.8%,,,1,32,1,0,0,32
+Baxcalibur,70,stat_points,10,,1.9%,,,1,32,1,0,0,32
 Baxcalibur,70,ability,1,Thermal Exchange,91.5%,,,,,,,,
 Baxcalibur,70,ability,2,Ice Body,8.5%,,,,,,,,

@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pangoro,237,move,1,Drain Punch,54.2%,,,,,,,,
-Pangoro,237,move,2,Bullet Punch,50.3%,,,,,,,,
-Pangoro,237,move,3,Darkest Lariat,47.0%,,,,,,,,
-Pangoro,237,move,4,Close Combat,39.1%,,,,,,,,
-Pangoro,237,move,5,Ice Punch,28.3%,,,,,,,,
-Pangoro,237,move,6,Fire Punch,22.2%,,,,,,,,
+Pangoro,237,move,1,Drain Punch,54.4%,,,,,,,,
+Pangoro,237,move,2,Bullet Punch,50.7%,,,,,,,,
+Pangoro,237,move,3,Darkest Lariat,47.2%,,,,,,,,
+Pangoro,237,move,4,Close Combat,39.0%,,,,,,,,
+Pangoro,237,move,5,Ice Punch,28.6%,,,,,,,,
+Pangoro,237,move,6,Fire Punch,21.9%,,,,,,,,
 Pangoro,237,move,7,Comeuppance,20.1%,,,,,,,,
-Pangoro,237,move,8,Gunk Shot,14.3%,,,,,,,,
-Pangoro,237,move,9,Headlong Rush,14.2%,,,,,,,,
-Pangoro,237,move,10,Storm Throw,12.6%,,,,,,,,
-Pangoro,237,held_item,1,Focus Sash,33.3%,,,,,,,,
-Pangoro,237,held_item,2,Assault Vest,13.9%,,,,,,,,
-Pangoro,237,held_item,3,Sitrus Berry,11.6%,,,,,,,,
-Pangoro,237,held_item,4,Expert Belt,10.2%,,,,,,,,
-Pangoro,237,held_item,5,Leftovers,5.8%,,,,,,,,
-Pangoro,237,held_item,6,Choice Band,5.0%,,,,,,,,
-Pangoro,237,held_item,7,Life Orb,4.7%,,,,,,,,
+Pangoro,237,move,8,Headlong Rush,14.2%,,,,,,,,
+Pangoro,237,move,9,Gunk Shot,14.1%,,,,,,,,
+Pangoro,237,move,10,Storm Throw,13.1%,,,,,,,,
+Pangoro,237,held_item,1,Focus Sash,32.9%,,,,,,,,
+Pangoro,237,held_item,2,Assault Vest,13.8%,,,,,,,,
+Pangoro,237,held_item,3,Sitrus Berry,11.5%,,,,,,,,
+Pangoro,237,held_item,4,Expert Belt,10.1%,,,,,,,,
+Pangoro,237,held_item,5,Leftovers,5.7%,,,,,,,,
+Pangoro,237,held_item,6,Choice Band,5.6%,,,,,,,,
+Pangoro,237,held_item,7,Life Orb,5.0%,,,,,,,,
 Pangoro,237,held_item,8,Roseli Berry,4.6%,,,,,,,,
 Pangoro,237,held_item,9,Black Glasses,2.9%,,,,,,,,
 Pangoro,237,held_item,10,Quick Claw,2.2%,,,,,,,,
@@ -30,25 +30,25 @@ Pangoro,237,teammate,8,Raichu,,,,,,,,,
 Pangoro,237,teammate,9,Charizard,,,,,,,,,
 Pangoro,237,teammate,10,Meowscarada,,,,,,,,,
 Pangoro,237,stat_alignment,1,Adamant,66.9%,Attack,Sp. Atk,,,,,,
-Pangoro,237,stat_alignment,2,Brave,13.1%,Attack,Speed,,,,,,
+Pangoro,237,stat_alignment,2,Brave,13.2%,Attack,Speed,,,,,,
 Pangoro,237,stat_alignment,3,Impish,10.0%,Defense,Sp. Atk,,,,,,
-Pangoro,237,stat_alignment,4,Jolly,4.8%,Speed,Sp. Atk,,,,,,
-Pangoro,237,stat_alignment,5,Careful,1.9%,Sp. Def,Sp. Atk,,,,,,
+Pangoro,237,stat_alignment,4,Jolly,4.7%,Speed,Sp. Atk,,,,,,
+Pangoro,237,stat_alignment,5,Careful,1.8%,Sp. Def,Sp. Atk,,,,,,
 Pangoro,237,stat_alignment,6,Relaxed,1.1%,Defense,Speed,,,,,,
 Pangoro,237,stat_alignment,7,Sassy,0.8%,Sp. Def,Speed,,,,,,
-Pangoro,237,stat_alignment,8,Naughty,0.7%,Attack,Sp. Def,,,,,,
+Pangoro,237,stat_alignment,8,Naughty,0.6%,Attack,Sp. Def,,,,,,
 Pangoro,237,stat_alignment,9,Lonely,0.4%,Attack,Defense,,,,,,
 Pangoro,237,stat_alignment,10,Naive,0.2%,Speed,Sp. Def,,,,,,
-Pangoro,237,stat_points,1,,12.5%,,,1,32,1,0,0,32
-Pangoro,237,stat_points,2,,11.3%,,,0,32,32,0,2,0
-Pangoro,237,stat_points,3,,6.0%,,,32,32,2,0,0,0
-Pangoro,237,stat_points,4,,5.7%,,,2,32,0,0,0,32
-Pangoro,237,stat_points,5,,5.7%,,,32,32,0,0,2,0
-Pangoro,237,stat_points,6,,4.9%,,,32,0,32,0,0,0
-Pangoro,237,stat_points,7,,4.4%,,,32,32,0,0,0,0
+Pangoro,237,stat_points,1,,12.9%,,,1,32,1,0,0,32
+Pangoro,237,stat_points,2,,11.1%,,,0,32,32,0,2,0
+Pangoro,237,stat_points,3,,6.3%,,,32,32,2,0,0,0
+Pangoro,237,stat_points,4,,5.7%,,,32,32,0,0,2,0
+Pangoro,237,stat_points,5,,5.6%,,,2,32,0,0,0,32
+Pangoro,237,stat_points,6,,5.0%,,,32,0,32,0,0,0
+Pangoro,237,stat_points,7,,4.3%,,,32,32,0,0,0,0
 Pangoro,237,stat_points,8,,3.9%,,,32,6,4,0,11,13
 Pangoro,237,stat_points,9,,3.7%,,,7,32,0,0,0,27
-Pangoro,237,stat_points,10,,3.6%,,,31,0,32,0,3,0
-Pangoro,237,ability,1,Iron Fist,43.0%,,,,,,,,
-Pangoro,237,ability,2,Mold Breaker,30.3%,,,,,,,,
-Pangoro,237,ability,3,Scrappy,26.8%,,,,,,,,
+Pangoro,237,stat_points,10,,3.5%,,,31,0,32,0,3,0
+Pangoro,237,ability,1,Iron Fist,43.6%,,,,,,,,
+Pangoro,237,ability,2,Mold Breaker,29.9%,,,,,,,,
+Pangoro,237,ability,3,Scrappy,26.6%,,,,,,,,

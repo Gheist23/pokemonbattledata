@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Slurpuff,233,move,1,Draining Kiss,51.3%,,,,,,,,
-Slurpuff,233,move,2,Dazzling Gleam,45.9%,,,,,,,,
-Slurpuff,233,move,3,Cotton Guard,43.7%,,,,,,,,
-Slurpuff,233,move,4,Protect,43.3%,,,,,,,,
-Slurpuff,233,move,5,Calm Mind,42.2%,,,,,,,,
-Slurpuff,233,move,6,After You,32.8%,,,,,,,,
-Slurpuff,233,move,7,Flamethrower,21.5%,,,,,,,,
-Slurpuff,233,move,8,String Shot,16.6%,,,,,,,,
-Slurpuff,233,move,9,Thunderbolt,16.1%,,,,,,,,
-Slurpuff,233,move,10,Thunder,11.8%,,,,,,,,
-Slurpuff,233,held_item,1,Psychic Seed,36.0%,,,,,,,,
+Slurpuff,233,move,1,Draining Kiss,51.6%,,,,,,,,
+Slurpuff,233,move,2,Dazzling Gleam,45.7%,,,,,,,,
+Slurpuff,233,move,3,Cotton Guard,44.0%,,,,,,,,
+Slurpuff,233,move,4,Protect,42.9%,,,,,,,,
+Slurpuff,233,move,5,Calm Mind,42.5%,,,,,,,,
+Slurpuff,233,move,6,After You,32.7%,,,,,,,,
+Slurpuff,233,move,7,Flamethrower,21.0%,,,,,,,,
+Slurpuff,233,move,8,String Shot,16.3%,,,,,,,,
+Slurpuff,233,move,9,Thunderbolt,15.7%,,,,,,,,
+Slurpuff,233,move,10,Thunder,11.5%,,,,,,,,
+Slurpuff,233,held_item,1,Psychic Seed,36.4%,,,,,,,,
 Slurpuff,233,held_item,2,Sitrus Berry,28.8%,,,,,,,,
-Slurpuff,233,held_item,3,Grassy Seed,10.8%,,,,,,,,
-Slurpuff,233,held_item,4,Electric Seed,6.4%,,,,,,,,
-Slurpuff,233,held_item,5,White Herb,4.0%,,,,,,,,
-Slurpuff,233,held_item,6,Weakness Policy,2.7%,,,,,,,,
+Slurpuff,233,held_item,3,Grassy Seed,10.7%,,,,,,,,
+Slurpuff,233,held_item,4,Electric Seed,6.2%,,,,,,,,
+Slurpuff,233,held_item,5,White Herb,3.9%,,,,,,,,
+Slurpuff,233,held_item,6,Weakness Policy,2.6%,,,,,,,,
 Slurpuff,233,held_item,7,Life Orb,2.1%,,,,,,,,
 Slurpuff,233,held_item,8,Mirror Herb,1.5%,,,,,,,,
 Slurpuff,233,held_item,9,Leftovers,1.4%,,,,,,,,
-Slurpuff,233,held_item,10,Persim Berry,1.2%,,,,,,,,
+Slurpuff,233,held_item,10,Persim Berry,1.4%,,,,,,,,
 Slurpuff,233,teammate,1,Indeedee-F,,,,,,,,,
 Slurpuff,233,teammate,2,Latias,,,,,,,,,
 Slurpuff,233,teammate,3,Garchomp,,,,,,,,,
@@ -27,27 +27,27 @@ Slurpuff,233,teammate,5,Torkoal,,,,,,,,,
 Slurpuff,233,teammate,6,Delphox,,,,,,,,,
 Slurpuff,233,teammate,7,Armarouge,,,,,,,,,
 Slurpuff,233,teammate,8,Charizard,,,,,,,,,
-Slurpuff,233,teammate,9,Sableye,,,,,,,,,
-Slurpuff,233,teammate,10,Floette-Eternal,,,,,,,,,
-Slurpuff,233,stat_alignment,1,Modest,37.5%,Sp. Atk,Attack,,,,,,
-Slurpuff,233,stat_alignment,2,Calm,20.7%,Sp. Def,Attack,,,,,,
-Slurpuff,233,stat_alignment,3,Timid,18.1%,Speed,Attack,,,,,,
-Slurpuff,233,stat_alignment,4,Bold,12.6%,Defense,Attack,,,,,,
-Slurpuff,233,stat_alignment,5,Adamant,4.1%,Attack,Sp. Atk,,,,,,
-Slurpuff,233,stat_alignment,6,Jolly,2.5%,Speed,Sp. Atk,,,,,,
-Slurpuff,233,stat_alignment,7,Quiet,2.4%,Sp. Atk,Speed,,,,,,
+Slurpuff,233,teammate,9,Floette-Eternal,,,,,,,,,
+Slurpuff,233,teammate,10,Sableye,,,,,,,,,
+Slurpuff,233,stat_alignment,1,Modest,37.0%,Sp. Atk,Attack,,,,,,
+Slurpuff,233,stat_alignment,2,Calm,21.0%,Sp. Def,Attack,,,,,,
+Slurpuff,233,stat_alignment,3,Timid,18.0%,Speed,Attack,,,,,,
+Slurpuff,233,stat_alignment,4,Bold,13.0%,Defense,Attack,,,,,,
+Slurpuff,233,stat_alignment,5,Adamant,4.0%,Attack,Sp. Atk,,,,,,
+Slurpuff,233,stat_alignment,6,Jolly,2.6%,Speed,Sp. Atk,,,,,,
+Slurpuff,233,stat_alignment,7,Quiet,2.3%,Sp. Atk,Speed,,,,,,
 Slurpuff,233,stat_alignment,8,Relaxed,0.7%,Defense,Speed,,,,,,
 Slurpuff,233,stat_alignment,9,Gentle,0.6%,Sp. Def,Defense,,,,,,
-Slurpuff,233,stat_alignment,10,Serious,0.3%,,,,,,,,
-Slurpuff,233,stat_points,1,,11.5%,,,2,0,32,32,0,0
-Slurpuff,233,stat_points,2,,11.1%,,,17,0,13,0,25,11
-Slurpuff,233,stat_points,3,,5.8%,,,29,0,0,32,5,0
-Slurpuff,233,stat_points,4,,4.8%,,,2,0,0,32,0,32
-Slurpuff,233,stat_points,5,,3.9%,,,32,0,14,0,9,11
-Slurpuff,233,stat_points,6,,3.0%,,,25,0,0,32,0,9
-Slurpuff,233,stat_points,7,,3.0%,,,32,0,0,32,2,0
+Slurpuff,233,stat_alignment,10,Serious,0.2%,,,,,,,,
+Slurpuff,233,stat_points,1,,11.3%,,,17,0,13,0,25,11
+Slurpuff,233,stat_points,2,,11.2%,,,2,0,32,32,0,0
+Slurpuff,233,stat_points,3,,5.7%,,,29,0,0,32,5,0
+Slurpuff,233,stat_points,4,,4.7%,,,2,0,0,32,0,32
+Slurpuff,233,stat_points,5,,4.0%,,,32,0,14,0,9,11
+Slurpuff,233,stat_points,6,,2.9%,,,25,0,0,32,0,9
+Slurpuff,233,stat_points,7,,2.9%,,,32,0,0,32,2,0
 Slurpuff,233,stat_points,8,,2.8%,,,32,0,0,0,2,32
-Slurpuff,233,stat_points,9,,2.1%,,,2,0,32,0,32,0
-Slurpuff,233,stat_points,10,,1.8%,,,0,0,0,32,2,32
-Slurpuff,233,ability,1,Unburden,94.0%,,,,,,,,
-Slurpuff,233,ability,2,Sweet Veil,6.0%,,,,,,,,
+Slurpuff,233,stat_points,9,,2.0%,,,2,0,32,0,32,0
+Slurpuff,233,stat_points,10,,1.7%,,,0,0,0,32,2,32
+Slurpuff,233,ability,1,Unburden,93.9%,,,,,,,,
+Slurpuff,233,ability,2,Sweet Veil,6.1%,,,,,,,,

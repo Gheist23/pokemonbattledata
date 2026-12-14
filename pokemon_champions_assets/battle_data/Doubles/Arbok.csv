@@ -1,11 +1,11 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Arbok,250,move,1,Gunk Shot,80.2%,,,,,,,,
 Arbok,250,move,2,Glare,42.3%,,,,,,,,
-Arbok,250,move,3,Protect,37.4%,,,,,,,,
+Arbok,250,move,3,Protect,37.5%,,,,,,,,
 Arbok,250,move,4,Coil,31.6%,,,,,,,,
 Arbok,250,move,5,Stomping Tantrum,27.8%,,,,,,,,
-Arbok,250,move,6,Haze,22.7%,,,,,,,,
-Arbok,250,move,7,Earthquake,18.7%,,,,,,,,
+Arbok,250,move,6,Haze,22.6%,,,,,,,,
+Arbok,250,move,7,Earthquake,18.8%,,,,,,,,
 Arbok,250,move,8,Sucker Punch,18.3%,,,,,,,,
 Arbok,250,move,9,Knock Off,16.7%,,,,,,,,
 Arbok,250,move,10,Poison Jab,10.4%,,,,,,,,
@@ -13,7 +13,7 @@ Arbok,250,held_item,1,Choice Scarf,21.5%,,,,,,,,
 Arbok,250,held_item,2,Mirror Herb,12.6%,,,,,,,,
 Arbok,250,held_item,3,Sitrus Berry,10.8%,,,,,,,,
 Arbok,250,held_item,4,Choice Band,9.3%,,,,,,,,
-Arbok,250,held_item,5,Leftovers,7.1%,,,,,,,,
+Arbok,250,held_item,5,Leftovers,7.2%,,,,,,,,
 Arbok,250,held_item,6,Focus Sash,6.6%,,,,,,,,
 Arbok,250,held_item,7,Rocky Helmet,6.3%,,,,,,,,
 Arbok,250,held_item,8,Air Balloon,3.6%,,,,,,,,
@@ -39,8 +39,8 @@ Arbok,250,stat_alignment,7,Timid,2.1%,Speed,Attack,,,,,,
 Arbok,250,stat_alignment,8,Naughty,0.6%,Attack,Sp. Def,,,,,,
 Arbok,250,stat_alignment,9,Relaxed,0.2%,Defense,Speed,,,,,,
 Arbok,250,stat_alignment,10,Naive,0.1%,Speed,Sp. Def,,,,,,
-Arbok,250,stat_points,1,,33.9%,,,2,32,0,0,0,32
-Arbok,250,stat_points,2,,8.7%,,,14,25,0,0,0,27
+Arbok,250,stat_points,1,,33.8%,,,2,32,0,0,0,32
+Arbok,250,stat_points,2,,8.6%,,,14,25,0,0,0,27
 Arbok,250,stat_points,3,,8.3%,,,2,32,0,0,2,30
 Arbok,250,stat_points,4,,5.4%,,,32,15,5,0,1,13
 Arbok,250,stat_points,5,,4.3%,,,32,0,2,0,32,0
@@ -49,6 +49,6 @@ Arbok,250,stat_points,7,,2.1%,,,32,0,15,0,19,0
 Arbok,250,stat_points,8,,2.0%,,,25,32,6,0,1,2
 Arbok,250,stat_points,9,,1.9%,,,32,32,0,0,2,0
 Arbok,250,stat_points,10,,1.8%,,,25,0,9,0,32,0
-Arbok,250,ability,1,Intimidate,97.1%,,,,,,,,
+Arbok,250,ability,1,Intimidate,97.0%,,,,,,,,
 Arbok,250,ability,2,Unnerve,2.6%,,,,,,,,
 Arbok,250,ability,3,Shed Skin,0.4%,,,,,,,,

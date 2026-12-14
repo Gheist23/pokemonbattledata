@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Basculegion-F,128,move,1,Shadow Ball,84.8%,,,,,,,,
-Basculegion-F,128,move,2,Ice Beam,76.2%,,,,,,,,
+Basculegion-F,128,move,2,Ice Beam,76.1%,,,,,,,,
 Basculegion-F,128,move,3,Surf,62.1%,,,,,,,,
 Basculegion-F,128,move,4,Aqua Jet,53.7%,,,,,,,,
-Basculegion-F,128,move,5,Flip Turn,36.0%,,,,,,,,
-Basculegion-F,128,move,6,Hydro Pump,28.5%,,,,,,,,
+Basculegion-F,128,move,5,Flip Turn,36.1%,,,,,,,,
+Basculegion-F,128,move,6,Hydro Pump,28.4%,,,,,,,,
 Basculegion-F,128,move,7,Last Respects,16.3%,,,,,,,,
 Basculegion-F,128,move,8,Wave Crash,11.0%,,,,,,,,
 Basculegion-F,128,move,9,Agility,6.4%,,,,,,,,
@@ -29,9 +29,9 @@ Basculegion-F,128,teammate,7,Archaludon,,,,,,,,,
 Basculegion-F,128,teammate,8,Charizard,,,,,,,,,
 Basculegion-F,128,teammate,9,Dragonite,,,,,,,,,
 Basculegion-F,128,teammate,10,Primarina,,,,,,,,,
-Basculegion-F,128,stat_alignment,1,Modest,64.1%,Sp. Atk,Attack,,,,,,
+Basculegion-F,128,stat_alignment,1,Modest,64.0%,Sp. Atk,Attack,,,,,,
 Basculegion-F,128,stat_alignment,2,Timid,9.1%,Speed,Attack,,,,,,
-Basculegion-F,128,stat_alignment,3,Quiet,7.0%,Sp. Atk,Speed,,,,,,
+Basculegion-F,128,stat_alignment,3,Quiet,7.1%,Sp. Atk,Speed,,,,,,
 Basculegion-F,128,stat_alignment,4,Adamant,4.9%,Attack,Sp. Atk,,,,,,
 Basculegion-F,128,stat_alignment,5,Jolly,4.6%,Speed,Sp. Atk,,,,,,
 Basculegion-F,128,stat_alignment,6,Rash,2.1%,Sp. Atk,Sp. Def,,,,,,
@@ -39,7 +39,7 @@ Basculegion-F,128,stat_alignment,7,Naive,1.5%,Speed,Sp. Def,,,,,,
 Basculegion-F,128,stat_alignment,8,Bold,1.4%,Defense,Attack,,,,,,
 Basculegion-F,128,stat_alignment,9,Mild,1.2%,Sp. Atk,Defense,,,,,,
 Basculegion-F,128,stat_alignment,10,Hasty,0.9%,Speed,Defense,,,,,,
-Basculegion-F,128,stat_points,1,,13.6%,,,2,0,0,32,0,32
+Basculegion-F,128,stat_points,1,,13.7%,,,2,0,0,32,0,32
 Basculegion-F,128,stat_points,2,,5.5%,,,0,0,2,32,0,32
 Basculegion-F,128,stat_points,3,,5.2%,,,2,32,0,0,0,32
 Basculegion-F,128,stat_points,4,,3.6%,,,32,0,0,32,0,2

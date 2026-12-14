@@ -74,9 +74,10 @@ function memoryBucket() {
     },
     async delete(key) { store.delete(key); },
     /** functions/api/campaign/[code].js counts by listing. One page is plenty
-     *  for a dev server, so `truncated` is always false here. */
-    async list({ prefix = "", limit = 1000 } = {}) {
-      const keys = [...store.keys()].filter((key) => key.startsWith(prefix)).sort().slice(0, limit);
+     *  for a dev server, so `truncated` is always false here. `startAfter` is
+     *  honoured because `?since=` depends on it. */
+    async list({ prefix = "", limit = 1000, startAfter = "" } = {}) {
+      const keys = [...store.keys()].filter((key) => key.startsWith(prefix) && key > startAfter).sort().slice(0, limit);
       return { objects: keys.map((key) => object(key, store.get(key))), truncated: false, cursor: undefined };
     },
   };

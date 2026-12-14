@@ -956,6 +956,12 @@ async function addPokemonToBox() {
  * to be argued from their dates. A campaign the visitor arrived on is appended here, so the next
  * one is answered by the licence record instead: `monthly-gate-evaluation-giuseppe-md`.
  *
+ * This covers only a click in the SAME visit, and that was nearly nobody: the December 2026
+ * campaign started 27 trials and none came through here tagged, because the gate opens after
+ * three free runs and people buy on a later visit. The plans page therefore adds the campaign
+ * itself from the arrival campaign-teams.js records (ARRIVAL_KEY), and skips it when this label
+ * already ends with it.
+ *
  * It is still only a label. `campaignOnScreen` is a campaign code out of `_redirects` -- the same
  * string for everybody who followed that link -- never the visitor id the funnel counter uses,
  * which is deliberately kept out of anything that is stored next to an email address.
@@ -2457,6 +2463,8 @@ function syncFormatSwitch() {
 // The campaign a visitor arrived on, so the two things they can do next from
 // the banner can be counted as well. Not persisted: a campaign is one visit,
 // and a number that keeps counting a week later says nothing useful.
+// (That is the FUNNEL. The sale's label is persisted on purpose, separately:
+// ARRIVAL_KEY in campaign-teams.js, read by pro-tool/plans/index.html.)
 let campaignOnScreen = "";
 // The ruleset that campaign's teams were built for, straight out of its own file
 // (`regulation` in data/campaigns/<code>.json). Only the meta-watch box reads it,

@@ -317,7 +317,62 @@
         }
       }
 
-      var source = sourceLabel();
+      // -------------------------------------------------------------------
+      // AND WHICH CAMPAIGN BROUGHT THEM -- EVEN ON A LATER VISIT.
+      //
+      // `?from=` names a campaign only when the Pro ask was clicked in the
+      // very visit that arrived on the creator's link, and almost nobody buys
+      // then: the gate opens after three free runs. The December 2026
+      // collaboration started 27 trials in nine days and NOT ONE was tagged.
+      // builder/campaign-teams.js now records the arrival (ARRIVAL_KEY, the
+      // same key as below) and this page reads it, so the label names the
+      // campaign however the buyer gets here: gate, nav, home page, typed URL.
+      //
+      // Still a label, never a person: the code is the same string for
+      // everybody who followed that link, and only the DAY of arrival is kept.
+      // -------------------------------------------------------------------
+      var ARRIVAL_KEY = "cbd.campaign.arrival";
+      var CAMPAIGN_DAYS = 90;
+      // Before the arrival record existed, only the undated list of campaigns
+      // whose teams were loaded was kept. It is read so that the people who
+      // arrived on the December 2026 video before this shipped are still
+      // named -- but only until 90 days after that video, because an undated
+      // list would otherwise name a campaign for ever. A visitor who first
+      // came on the short is named by the video's code from that list (the
+      // short borrows the video's teams and the list records both); the dated
+      // record keeps the two apart.
+      var LEGACY_UNTIL = "2027-03-05";
+      function cleanCampaign(raw) {
+        var code = String(raw || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
+        return code.length >= 2 && code.length <= 32 ? code : "";
+      }
+      function campaignCode() {
+        try {
+          var arrival = JSON.parse(localStorage.getItem(ARRIVAL_KEY) || "null");
+          if (arrival && typeof arrival === "object") {
+            var code = cleanCampaign(arrival.code);
+            var at = Date.parse(arrival.at);
+            if (!code || isNaN(at)) return "";
+            // A dated arrival supersedes the old list, even once it has lapsed.
+            return Date.now() - at <= CAMPAIGN_DAYS * 86400000 ? code : "";
+          }
+          if (new Date().toISOString().slice(0, 10) > LEGACY_UNTIL) return "";
+          var loaded = JSON.parse(localStorage.getItem("cbd.campaign.loaded") || "[]");
+          return Array.isArray(loaded) && loaded.length ? cleanCampaign(loaded[loaded.length - 1]) : "";
+        } catch (error) {
+          return "";
+        }
+      }
+      // The campaign goes on the END and is never the part that gets cut: the
+      // label is capped at 40 characters, so the source makes room for it.
+      function withCampaign(label, code) {
+        if (!code) return label;
+        if (label === code || label.slice(-(code.length + 1)) === "-" + code) return label;
+        var head = label.slice(0, 40 - code.length - 1).replace(/-+$/, "");
+        return head ? head + "-" + code : code;
+      }
+
+      var source = withCampaign(sourceLabel(), campaignCode());
       step("plans");
 
       var links = { monthly: STRIPE_MONTHLY, yearly: STRIPE_YEARLY };

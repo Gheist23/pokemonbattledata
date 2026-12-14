@@ -33,6 +33,16 @@
 // READING THE NUMBERS.  GET returns counts only.  Set a CAMPAIGN_KEY environment
 // variable in the Pages project to require `?key=` on it; with none set the
 // counts are open, which is the state this ships in.
+//
+// A DATE RANGE, AND NEVER HALF A DAY.  `?since=YYYY-MM-DD` and `?until=YYYY-MM-DD`
+// (both inclusive) read only those days.  They exist because `site` outgrew the
+// whole-history read: by 14 Dec 2026 it held more objects than MAX_LIST_PAGES
+// lists, so the answer stopped part-way through 9 Dec and the five days after
+// it -- the tail of a paid campaign -- could not be read at all.  Keys sort by
+// day, so `since` starts the listing at that day instead of at the beginning.
+// And when the page cap is still hit, the LAST day read is dropped rather than
+// reported, because it is almost certainly incomplete and looks exactly like a
+// quiet day; `resume` names it, so `?since=<resume>` carries on from there.
 
 // The funnel, in order. `land` is the click the video bought; `builder` means
 // the teams really arrived; the next two are the visitor asking the site to do
@@ -108,6 +118,13 @@ function today() {
   return new Date().toISOString().slice(0, 10);
 }
 
+/** A day the way the keys spell it, or "" -- so a query string can only ever move where a
+ *  listing starts and stops inside this campaign's own prefix. */
+function cleanDay(raw) {
+  const day = String(raw || "");
+  return /^\d{4}-\d{2}-\d{2}$/.test(day) ? day : "";
+}
+
 export function onRequestOptions() {
   return new Response(null, { status: 204, headers });
 }
@@ -143,32 +160,73 @@ export async function onRequestGet({ params, request, env }) {
   const code = cleanCode(params.code);
   if (!code) return json({ error: "That is not a campaign code." }, 400);
 
+  const query = new URL(request.url).searchParams;
   const required = env.CAMPAIGN_KEY ? String(env.CAMPAIGN_KEY) : "";
-  if (required && new URL(request.url).searchParams.get("key") !== required) {
+  if (required && query.get("key") !== required) {
     return json({ error: "Wrong or missing key." }, 403);
+  }
+
+  const since = cleanDay(query.get("since"));
+  const until = cleanDay(query.get("until"));
+  if ((query.has("since") && !since) || (query.has("until") && !until)) {
+    return json({ error: "since and until are days, written YYYY-MM-DD." }, 400);
   }
 
   const prefix = `campaign/${code}/`;
   const days = {};
-  const steps = {};
-  let total = 0;
   let cursor;
   let truncated = false;
-  for (let page = 0; page < MAX_LIST_PAGES; page += 1) {
-    const listed = await bucket.list({ prefix, cursor, limit: 1000 });
+  let pastUntil = false;
+  for (let page = 0; page < MAX_LIST_PAGES && !pastUntil; page += 1) {
+    const options = { prefix, limit: 1000 };
+    // `startAfter` only opens the listing; after that the cursor knows where it is. The
+    // bare day is not a key, and every key of that day sorts after it, so the day is kept.
+    if (cursor) options.cursor = cursor;
+    else if (since) options.startAfter = `${prefix}${since}`;
+    const listed = await bucket.list(options);
     for (const object of listed.objects) {
       // campaign/<code>/<day>/<step>/<visitor>
       const [, , day, step] = object.key.split("/");
       if (!day || !step) continue;
+      if (since && day < since) continue;
+      if (until && day > until) { pastUntil = true; break; }
       days[day] = days[day] || {};
       days[day][step] = (days[day][step] || 0) + 1;
-      steps[step] = (steps[step] || 0) + 1;
-      total += 1;
     }
     if (!listed.truncated) break;
     cursor = listed.cursor;
-    if (page === MAX_LIST_PAGES - 1) truncated = true;
+    if (page === MAX_LIST_PAGES - 1 && !pastUntil) truncated = true;
   }
 
-  return json({ code, total, steps, days, truncated });
+  // Cut off mid-day: that day is incomplete, so it is not reported as if it were done. The one
+  // exception is a single day too big to list, which is kept and named rather than looping a
+  // caller on `?since=` for ever.
+  let resume = null;
+  let partial = null;
+  if (truncated) {
+    const read = Object.keys(days).sort();
+    const last = read[read.length - 1];
+    if (read.length > 1) {
+      delete days[last];
+      resume = last;
+    } else if (last) {
+      partial = last;
+    }
+  }
+
+  const steps = {};
+  let total = 0;
+  for (const counts of Object.values(days)) {
+    for (const [step, count] of Object.entries(counts)) {
+      steps[step] = (steps[step] || 0) + count;
+      total += count;
+    }
+  }
+
+  const answer = { code, total, steps, days, truncated };
+  if (since) answer.since = since;
+  if (until) answer.until = until;
+  if (resume) answer.resume = resume;
+  if (partial) answer.partial = partial;
+  return json(answer);
 }

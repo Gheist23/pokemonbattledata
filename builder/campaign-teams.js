@@ -23,6 +23,20 @@
 
 const SEEN_KEY = "cbd.campaign.loaded";
 
+// WHICH CAMPAIGN THIS BROWSER LAST ARRIVED ON, AND WHICH DAY -- for the SALE, not the funnel.
+//
+// pro-tool/plans/index.html reads this to name the campaign in the label Stripe stores, and
+// that page has no module graph, so the key is spelled out there too (tests/
+// run-campaign-attribution.mjs holds the two spellings together). Without it a sale named its
+// campaign only if the Pro ask was clicked in the very visit that arrived on the link, and
+// almost nobody buys then: the gate opens after three free runs, so the December 2026
+// collaboration started 27 trials in nine days and not one of them was tagged.
+//
+// Last touch wins: arriving on a second campaign replaces the first. Only the code and the DAY
+// are kept -- the code is the same string for everybody who followed the link, and no time,
+// visitor id or anything about the person goes in.
+export const ARRIVAL_KEY = "cbd.campaign.arrival";
+
 /** "" for anything that is not a campaign code, so the fetch below can only
  *  ever reach a file under data/campaigns/. */
 export function cleanCampaignCode(raw) {
@@ -46,6 +60,17 @@ function remember(code) {
   } catch {
     // Private browsing with storage switched off: the teams still load, they
     // just load again next time. That is the right way round.
+  }
+}
+
+/** Record a real arrival on `code` (see ARRIVAL_KEY). Called only once the campaign is known
+ *  to exist -- its teams loaded, or this browser already holds them -- so a made-up
+ *  `?campaign=` can never become a sale's label. */
+function rememberArrival(code) {
+  try {
+    localStorage.setItem(ARRIVAL_KEY, JSON.stringify({ code, at: new Date().toISOString().slice(0, 10) }));
+  } catch {
+    // No storage: the sale goes untagged, exactly as it did before this existed.
   }
 }
 
@@ -79,7 +104,11 @@ export async function installCampaignTeams(code, deps, { force = false, only = 0
   if (!clean) return empty;
   // One team asked for by number is always honoured: the "seen" rule is there
   // so a reload does not re-add the whole set, not to refuse a second team.
-  if (!force && !only && alreadyLoaded(clean)) return { ...empty, skipped: "seen" };
+  if (!force && !only && alreadyLoaded(clean)) {
+    // Coming back on the link is still arriving on it: the sale it leads to is this campaign's.
+    rememberArrival(clean);
+    return { ...empty, skipped: "seen" };
+  }
 
   const fetchCampaign = deps.fetchCampaign || loadCampaign;
   let campaign;
@@ -109,6 +138,7 @@ export async function installCampaignTeams(code, deps, { force = false, only = 0
     // the teams, not on the link.
     if (!force && !only && alreadyLoaded(borrowFrom)) {
       remember(clean);
+      rememberArrival(clean);
       return { ...empty, campaign, skipped: "seen" };
     }
     try {
@@ -160,6 +190,9 @@ export async function installCampaignTeams(code, deps, { force = false, only = 0
   if (titles.length) {
     remember(clean);
     if (teamsCode !== clean) remember(teamsCode);
+    // The arriving link, not the file the teams were borrowed from: the short's own code is
+    // what its sales must carry, or the two placements could not be told apart.
+    rememberArrival(clean);
   }
   return { loaded: titles.length, titles, campaign };
 }

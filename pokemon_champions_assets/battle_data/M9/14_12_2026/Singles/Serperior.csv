@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Serperior,126,move,1,Leaf Storm,99.2%,,,,,,,,
-Serperior,126,move,2,Dragon Pulse,56.4%,,,,,,,,
-Serperior,126,move,3,Glare,53.7%,,,,,,,,
+Serperior,126,move,2,Dragon Pulse,56.7%,,,,,,,,
+Serperior,126,move,3,Glare,53.2%,,,,,,,,
 Serperior,126,move,4,Taunt,29.7%,,,,,,,,
-Serperior,126,move,5,Leech Seed,26.7%,,,,,,,,
-Serperior,126,move,6,Mirror Coat,23.6%,,,,,,,,
-Serperior,126,move,7,Giga Drain,21.6%,,,,,,,,
+Serperior,126,move,5,Leech Seed,26.6%,,,,,,,,
+Serperior,126,move,6,Mirror Coat,23.4%,,,,,,,,
+Serperior,126,move,7,Giga Drain,21.8%,,,,,,,,
 Serperior,126,move,8,Substitute,19.5%,,,,,,,,
-Serperior,126,move,9,Reflect,12.3%,,,,,,,,
-Serperior,126,move,10,Light Screen,12.0%,,,,,,,,
+Serperior,126,move,9,Reflect,12.2%,,,,,,,,
+Serperior,126,move,10,Light Screen,11.9%,,,,,,,,
 Serperior,126,held_item,1,Leftovers,24.3%,,,,,,,,
-Serperior,126,held_item,2,Focus Sash,18.8%,,,,,,,,
-Serperior,126,held_item,3,Assault Vest,12.4%,,,,,,,,
-Serperior,126,held_item,4,Light Clay,7.2%,,,,,,,,
-Serperior,126,held_item,5,Sitrus Berry,6.5%,,,,,,,,
+Serperior,126,held_item,2,Focus Sash,18.7%,,,,,,,,
+Serperior,126,held_item,3,Assault Vest,12.6%,,,,,,,,
+Serperior,126,held_item,4,Light Clay,7.1%,,,,,,,,
+Serperior,126,held_item,5,Sitrus Berry,6.4%,,,,,,,,
 Serperior,126,held_item,6,Choice Scarf,6.3%,,,,,,,,
-Serperior,126,held_item,7,Choice Specs,5.7%,,,,,,,,
+Serperior,126,held_item,7,Choice Specs,5.6%,,,,,,,,
 Serperior,126,held_item,8,Wide Lens,3.9%,,,,,,,,
-Serperior,126,held_item,9,Miracle Seed,3.4%,,,,,,,,
+Serperior,126,held_item,9,Miracle Seed,3.5%,,,,,,,,
 Serperior,126,held_item,10,Life Orb,1.7%,,,,,,,,
 Serperior,126,teammate,1,Garchomp,,,,,,,,,
 Serperior,126,teammate,2,Primarina,,,,,,,,,
@@ -30,15 +30,15 @@ Serperior,126,teammate,8,Dragonite,,,,,,,,,
 Serperior,126,teammate,9,Gyarados,,,,,,,,,
 Serperior,126,teammate,10,Latias,,,,,,,,,
 Serperior,126,stat_alignment,1,Timid,71.0%,Speed,Attack,,,,,,
-Serperior,126,stat_alignment,2,Modest,14.5%,Sp. Atk,Attack,,,,,,
+Serperior,126,stat_alignment,2,Modest,14.4%,Sp. Atk,Attack,,,,,,
 Serperior,126,stat_alignment,3,Calm,8.7%,Sp. Def,Attack,,,,,,
-Serperior,126,stat_alignment,4,Bold,3.8%,Defense,Attack,,,,,,
+Serperior,126,stat_alignment,4,Bold,3.9%,Defense,Attack,,,,,,
 Serperior,126,stat_alignment,5,Mild,0.9%,Sp. Atk,Defense,,,,,,
 Serperior,126,stat_alignment,6,Quiet,0.4%,Sp. Atk,Speed,,,,,,
 Serperior,126,stat_alignment,7,Hasty,0.2%,Speed,Defense,,,,,,
-Serperior,126,stat_alignment,8,Gentle,0.2%,Sp. Def,Defense,,,,,,
+Serperior,126,stat_alignment,8,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Serperior,126,stat_alignment,9,Jolly,0.1%,Speed,Sp. Atk,,,,,,
-Serperior,126,stat_alignment,10,Naive,0.1%,Speed,Sp. Def,,,,,,
+Serperior,126,stat_alignment,10,Relaxed,0.1%,Defense,Speed,,,,,,
 Serperior,126,stat_points,1,,26.7%,,,2,0,0,32,0,32
 Serperior,126,stat_points,2,,4.7%,,,0,0,0,32,2,32
 Serperior,126,stat_points,3,,3.6%,,,1,0,1,32,0,32
@@ -46,7 +46,7 @@ Serperior,126,stat_points,4,,3.5%,,,0,0,2,32,0,32
 Serperior,126,stat_points,5,,3.1%,,,1,0,0,32,1,32
 Serperior,126,stat_points,6,,3.0%,,,32,0,0,2,0,32
 Serperior,126,stat_points,7,,2.3%,,,32,0,2,0,32,0
-Serperior,126,stat_points,8,,1.8%,,,27,0,9,0,0,30
+Serperior,126,stat_points,8,,1.9%,,,27,0,9,0,0,30
 Serperior,126,stat_points,9,,1.4%,,,27,0,0,7,0,32
 Serperior,126,stat_points,10,,1.4%,,,32,0,2,0,0,32
 Serperior,126,ability,1,Contrary,99.3%,,,,,,,,

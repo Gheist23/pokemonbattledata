@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Sylveon,69,move,1,Hyper Voice,96.9%,,,,,,,,
 Sylveon,69,move,2,Mystical Fire,62.9%,,,,,,,,
-Sylveon,69,move,3,Yawn,53.1%,,,,,,,,
+Sylveon,69,move,3,Yawn,53.2%,,,,,,,,
 Sylveon,69,move,4,Quick Attack,39.2%,,,,,,,,
 Sylveon,69,move,5,Wish,34.8%,,,,,,,,
-Sylveon,69,move,6,Protect,30.6%,,,,,,,,
+Sylveon,69,move,6,Protect,30.7%,,,,,,,,
 Sylveon,69,move,7,Shadow Ball,16.9%,,,,,,,,
 Sylveon,69,move,8,Hyper Beam,13.9%,,,,,,,,
 Sylveon,69,move,9,Calm Mind,12.2%,,,,,,,,
@@ -23,8 +23,8 @@ Sylveon,69,teammate,1,Garchomp,,,,,,,,,
 Sylveon,69,teammate,2,Golisopod,,,,,,,,,
 Sylveon,69,teammate,3,Salamence,,,,,,,,,
 Sylveon,69,teammate,4,Lucario,,,,,,,,,
-Sylveon,69,teammate,5,Gyarados,,,,,,,,,
-Sylveon,69,teammate,6,Meowscarada,,,,,,,,,
+Sylveon,69,teammate,5,Meowscarada,,,,,,,,,
+Sylveon,69,teammate,6,Gyarados,,,,,,,,,
 Sylveon,69,teammate,7,Heatran,,,,,,,,,
 Sylveon,69,teammate,8,Dragonite,,,,,,,,,
 Sylveon,69,teammate,9,Charizard,,,,,,,,,
@@ -46,7 +46,7 @@ Sylveon,69,stat_points,4,,4.2%,,,32,0,32,0,0,2
 Sylveon,69,stat_points,5,,3.6%,,,32,0,32,2,0,0
 Sylveon,69,stat_points,6,,3.3%,,,32,0,0,32,2,0
 Sylveon,69,stat_points,7,,2.1%,,,31,0,32,0,3,0
-Sylveon,69,stat_points,8,,1.9%,,,31,0,0,32,0,3
+Sylveon,69,stat_points,8,,2.0%,,,31,0,0,32,0,3
 Sylveon,69,stat_points,9,,1.7%,,,32,0,0,2,32,0
 Sylveon,69,stat_points,10,,1.5%,,,32,0,32,0,1,1
 Sylveon,69,ability,1,Pixilate,98.8%,,,,,,,,

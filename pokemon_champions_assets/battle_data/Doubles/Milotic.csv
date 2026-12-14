@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Milotic,34,move,1,Protect,70.1%,,,,,,,,
 Milotic,34,move,2,Scald,69.6%,,,,,,,,
-Milotic,34,move,3,Ice Beam,57.9%,,,,,,,,
+Milotic,34,move,3,Ice Beam,58.0%,,,,,,,,
 Milotic,34,move,4,Icy Wind,38.5%,,,,,,,,
 Milotic,34,move,5,Haze,35.4%,,,,,,,,
-Milotic,34,move,6,Muddy Water,30.9%,,,,,,,,
+Milotic,34,move,6,Muddy Water,30.8%,,,,,,,,
 Milotic,34,move,7,Recover,21.8%,,,,,,,,
 Milotic,34,move,8,Coil,20.6%,,,,,,,,
 Milotic,34,move,9,Hypnosis,19.8%,,,,,,,,
@@ -27,8 +27,8 @@ Milotic,34,teammate,5,Sneasler,,,,,,,,,
 Milotic,34,teammate,6,Salamence,,,,,,,,,
 Milotic,34,teammate,7,Whimsicott,,,,,,,,,
 Milotic,34,teammate,8,Staraptor,,,,,,,,,
-Milotic,34,teammate,9,Incineroar,,,,,,,,,
-Milotic,34,teammate,10,Gholdengo,,,,,,,,,
+Milotic,34,teammate,9,Gholdengo,,,,,,,,,
+Milotic,34,teammate,10,Incineroar,,,,,,,,,
 Milotic,34,stat_alignment,1,Calm,37.3%,Sp. Def,Attack,,,,,,
 Milotic,34,stat_alignment,2,Modest,29.5%,Sp. Atk,Attack,,,,,,
 Milotic,34,stat_alignment,3,Bold,24.7%,Defense,Attack,,,,,,
@@ -39,7 +39,7 @@ Milotic,34,stat_alignment,7,Sassy,1.0%,Sp. Def,Speed,,,,,,
 Milotic,34,stat_alignment,8,Mild,0.2%,Sp. Atk,Defense,,,,,,
 Milotic,34,stat_alignment,9,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
 Milotic,34,stat_alignment,10,Gentle,0.1%,Sp. Def,Defense,,,,,,
-Milotic,34,stat_points,1,,7.7%,,,32,0,17,8,5,4
+Milotic,34,stat_points,1,,7.8%,,,32,0,17,8,5,4
 Milotic,34,stat_points,2,,5.5%,,,32,0,32,0,2,0
 Milotic,34,stat_points,3,,4.4%,,,30,0,27,5,0,4
 Milotic,34,stat_points,4,,3.2%,,,32,0,2,32,0,0

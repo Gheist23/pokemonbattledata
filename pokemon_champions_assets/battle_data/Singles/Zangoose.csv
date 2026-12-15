@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Zangoose,30,move,1,Facade,95.6%,,,,,,,,
-Zangoose,30,move,2,Fake Out,93.0%,,,,,,,,
+Zangoose,30,move,2,Fake Out,92.9%,,,,,,,,
 Zangoose,30,move,3,Quick Attack,76.4%,,,,,,,,
 Zangoose,30,move,4,Fire Punch,57.5%,,,,,,,,
 Zangoose,30,move,5,Knock Off,27.5%,,,,,,,,
-Zangoose,30,move,6,Close Combat,24.1%,,,,,,,,
+Zangoose,30,move,6,Close Combat,24.0%,,,,,,,,
 Zangoose,30,move,7,Shadow Claw,4.3%,,,,,,,,
 Zangoose,30,move,8,Throat Chop,4.0%,,,,,,,,
 Zangoose,30,move,9,Feint,2.6%,,,,,,,,
@@ -35,8 +35,8 @@ Zangoose,30,stat_alignment,3,Naughty,0.6%,Attack,Sp. Def,,,,,,
 Zangoose,30,stat_alignment,4,Lonely,0.5%,Attack,Defense,,,,,,
 Zangoose,30,stat_alignment,5,Brave,0.3%,Attack,Speed,,,,,,
 Zangoose,30,stat_alignment,6,Impish,0.3%,Defense,Sp. Atk,,,,,,
-Zangoose,30,stat_alignment,7,Naive,0.2%,Speed,Sp. Def,,,,,,
-Zangoose,30,stat_alignment,8,Hasty,0.2%,Speed,Defense,,,,,,
+Zangoose,30,stat_alignment,7,Hasty,0.2%,Speed,Defense,,,,,,
+Zangoose,30,stat_alignment,8,Naive,0.2%,Speed,Sp. Def,,,,,,
 Zangoose,30,stat_alignment,9,Timid,0.1%,Speed,Attack,,,,,,
 Zangoose,30,stat_alignment,10,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
 Zangoose,30,stat_points,1,,42.9%,,,2,32,0,0,0,32
@@ -48,6 +48,6 @@ Zangoose,30,stat_points,6,,3.4%,,,32,32,0,0,0,2
 Zangoose,30,stat_points,7,,1.9%,,,0,32,0,0,2,32
 Zangoose,30,stat_points,8,,1.8%,,,27,32,0,0,0,7
 Zangoose,30,stat_points,9,,1.8%,,,0,32,0,0,0,32
-Zangoose,30,stat_points,10,,0.9%,,,32,32,2,0,0,0
+Zangoose,30,stat_points,10,,1.0%,,,32,32,2,0,0,0
 Zangoose,30,ability,1,Toxic Boost,99.4%,,,,,,,,
 Zangoose,30,ability,2,Immunity,0.6%,,,,,,,,

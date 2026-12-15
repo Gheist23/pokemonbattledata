@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Arbok,244,move,1,Glare,67.1%,,,,,,,,
-Arbok,244,move,2,Toxic Spikes,50.2%,,,,,,,,
-Arbok,244,move,3,Gunk Shot,46.2%,,,,,,,,
-Arbok,244,move,4,Earthquake,36.8%,,,,,,,,
-Arbok,244,move,5,Dragon Tail,29.8%,,,,,,,,
-Arbok,244,move,6,Knock Off,20.5%,,,,,,,,
-Arbok,244,move,7,Sucker Punch,18.8%,,,,,,,,
-Arbok,244,move,8,Pain Split,16.0%,,,,,,,,
-Arbok,244,move,9,Poison Jab,14.6%,,,,,,,,
-Arbok,244,move,10,Coil,13.3%,,,,,,,,
-Arbok,244,held_item,1,Focus Sash,32.9%,,,,,,,,
-Arbok,244,held_item,2,Sitrus Berry,13.6%,,,,,,,,
-Arbok,244,held_item,3,Choice Scarf,11.9%,,,,,,,,
-Arbok,244,held_item,4,Shuca Berry,7.1%,,,,,,,,
+Arbok,244,move,1,Glare,67.5%,,,,,,,,
+Arbok,244,move,2,Toxic Spikes,50.7%,,,,,,,,
+Arbok,244,move,3,Gunk Shot,45.7%,,,,,,,,
+Arbok,244,move,4,Earthquake,36.4%,,,,,,,,
+Arbok,244,move,5,Dragon Tail,30.2%,,,,,,,,
+Arbok,244,move,6,Knock Off,20.3%,,,,,,,,
+Arbok,244,move,7,Sucker Punch,18.7%,,,,,,,,
+Arbok,244,move,8,Pain Split,16.4%,,,,,,,,
+Arbok,244,move,9,Poison Jab,14.5%,,,,,,,,
+Arbok,244,move,10,Coil,13.2%,,,,,,,,
+Arbok,244,held_item,1,Focus Sash,33.3%,,,,,,,,
+Arbok,244,held_item,2,Sitrus Berry,13.5%,,,,,,,,
+Arbok,244,held_item,3,Choice Scarf,12.1%,,,,,,,,
+Arbok,244,held_item,4,Shuca Berry,7.0%,,,,,,,,
 Arbok,244,held_item,5,Leftovers,4.4%,,,,,,,,
 Arbok,244,held_item,6,Air Balloon,4.1%,,,,,,,,
-Arbok,244,held_item,7,Mental Herb,3.1%,,,,,,,,
-Arbok,244,held_item,8,Red Card,2.8%,,,,,,,,
-Arbok,244,held_item,9,Rocky Helmet,2.3%,,,,,,,,
+Arbok,244,held_item,7,Mental Herb,3.0%,,,,,,,,
+Arbok,244,held_item,8,Red Card,2.7%,,,,,,,,
+Arbok,244,held_item,9,Rocky Helmet,2.2%,,,,,,,,
 Arbok,244,held_item,10,Payapa Berry,2.1%,,,,,,,,
 Arbok,244,teammate,1,Garchomp,,,,,,,,,
 Arbok,244,teammate,2,Charizard,,,,,,,,,
@@ -29,9 +29,9 @@ Arbok,244,teammate,7,Basculegion,,,,,,,,,
 Arbok,244,teammate,8,Salamence,,,,,,,,,
 Arbok,244,teammate,9,Latias,,,,,,,,,
 Arbok,244,teammate,10,Heatran,,,,,,,,,
-Arbok,244,stat_alignment,1,Adamant,34.3%,Attack,Sp. Atk,,,,,,
-Arbok,244,stat_alignment,2,Jolly,33.5%,Speed,Sp. Atk,,,,,,
-Arbok,244,stat_alignment,3,Impish,23.5%,Defense,Sp. Atk,,,,,,
+Arbok,244,stat_alignment,1,Jolly,34.2%,Speed,Sp. Atk,,,,,,
+Arbok,244,stat_alignment,2,Adamant,33.9%,Attack,Sp. Atk,,,,,,
+Arbok,244,stat_alignment,3,Impish,23.3%,Defense,Sp. Atk,,,,,,
 Arbok,244,stat_alignment,4,Careful,5.1%,Sp. Def,Sp. Atk,,,,,,
 Arbok,244,stat_alignment,5,Naughty,1.0%,Attack,Sp. Def,,,,,,
 Arbok,244,stat_alignment,6,Bold,0.9%,Defense,Attack,,,,,,
@@ -40,15 +40,15 @@ Arbok,244,stat_alignment,8,Naive,0.3%,Speed,Sp. Def,,,,,,
 Arbok,244,stat_alignment,9,Docile,0.3%,,,,,,,,
 Arbok,244,stat_alignment,10,Modest,0.2%,Sp. Atk,Attack,,,,,,
 Arbok,244,stat_points,1,,21.2%,,,2,32,0,0,0,32
-Arbok,244,stat_points,2,,8.7%,,,32,0,2,0,0,32
-Arbok,244,stat_points,3,,7.5%,,,32,0,32,0,2,0
-Arbok,244,stat_points,4,,6.5%,,,32,32,0,0,0,1
+Arbok,244,stat_points,2,,8.9%,,,32,0,2,0,0,32
+Arbok,244,stat_points,3,,7.4%,,,32,0,32,0,2,0
+Arbok,244,stat_points,4,,6.4%,,,32,32,0,0,0,1
 Arbok,244,stat_points,5,,4.3%,,,32,0,31,0,0,3
-Arbok,244,stat_points,6,,3.7%,,,2,0,32,0,0,32
-Arbok,244,stat_points,7,,3.0%,,,0,0,32,0,2,32
-Arbok,244,stat_points,8,,2.9%,,,32,32,2,0,0,0
-Arbok,244,stat_points,9,,2.4%,,,32,16,0,0,0,18
+Arbok,244,stat_points,6,,3.6%,,,2,0,32,0,0,32
+Arbok,244,stat_points,7,,3.6%,,,0,0,32,0,2,32
+Arbok,244,stat_points,8,,2.8%,,,32,32,2,0,0,0
+Arbok,244,stat_points,9,,2.3%,,,32,16,0,0,0,18
 Arbok,244,stat_points,10,,2.3%,,,32,0,32,0,0,2
-Arbok,244,ability,1,Intimidate,92.1%,,,,,,,,
-Arbok,244,ability,2,Shed Skin,7.6%,,,,,,,,
+Arbok,244,ability,1,Intimidate,92.2%,,,,,,,,
+Arbok,244,ability,2,Shed Skin,7.5%,,,,,,,,
 Arbok,244,ability,3,Unnerve,0.3%,,,,,,,,

@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Alcremie,223,move,1,Calm Mind,74.0%,,,,,,,,
 Alcremie,223,move,2,Acid Armor,66.8%,,,,,,,,
-Alcremie,223,move,3,Recover,56.5%,,,,,,,,
-Alcremie,223,move,4,Alluring Voice,52.0%,,,,,,,,
-Alcremie,223,move,5,Mystical Fire,43.6%,,,,,,,,
-Alcremie,223,move,6,Draining Kiss,39.8%,,,,,,,,
-Alcremie,223,move,7,Stored Power,14.6%,,,,,,,,
+Alcremie,223,move,3,Recover,56.4%,,,,,,,,
+Alcremie,223,move,4,Alluring Voice,51.9%,,,,,,,,
+Alcremie,223,move,5,Mystical Fire,43.1%,,,,,,,,
+Alcremie,223,move,6,Draining Kiss,40.0%,,,,,,,,
+Alcremie,223,move,7,Stored Power,14.4%,,,,,,,,
 Alcremie,223,move,8,Giga Drain,11.1%,,,,,,,,
-Alcremie,223,move,9,Psychic,7.5%,,,,,,,,
-Alcremie,223,move,10,Solar Beam,7.3%,,,,,,,,
-Alcremie,223,held_item,1,Leftovers,56.6%,,,,,,,,
-Alcremie,223,held_item,2,Sitrus Berry,12.7%,,,,,,,,
-Alcremie,223,held_item,3,Choice Specs,8.9%,,,,,,,,
+Alcremie,223,move,9,Psychic,7.4%,,,,,,,,
+Alcremie,223,move,10,Solar Beam,7.2%,,,,,,,,
+Alcremie,223,held_item,1,Leftovers,56.7%,,,,,,,,
+Alcremie,223,held_item,2,Sitrus Berry,12.5%,,,,,,,,
+Alcremie,223,held_item,3,Choice Specs,8.8%,,,,,,,,
 Alcremie,223,held_item,4,Assault Vest,4.5%,,,,,,,,
-Alcremie,223,held_item,5,Babiri Berry,3.0%,,,,,,,,
-Alcremie,223,held_item,6,Life Orb,2.4%,,,,,,,,
+Alcremie,223,held_item,5,Babiri Berry,2.9%,,,,,,,,
+Alcremie,223,held_item,6,Life Orb,2.3%,,,,,,,,
 Alcremie,223,held_item,7,Rocky Helmet,2.0%,,,,,,,,
 Alcremie,223,held_item,8,Big Root,1.5%,,,,,,,,
 Alcremie,223,held_item,9,Kebia Berry,1.4%,,,,,,,,
@@ -26,28 +26,28 @@ Alcremie,223,teammate,4,Basculegion,,,,,,,,,
 Alcremie,223,teammate,5,Meowscarada,,,,,,,,,
 Alcremie,223,teammate,6,Dragapult,,,,,,,,,
 Alcremie,223,teammate,7,Salamence,,,,,,,,,
-Alcremie,223,teammate,8,Weavile,,,,,,,,,
-Alcremie,223,teammate,9,Primarina,,,,,,,,,
-Alcremie,223,teammate,10,Dragonite,,,,,,,,,
-Alcremie,223,stat_alignment,1,Bold,41.9%,Defense,Attack,,,,,,
-Alcremie,223,stat_alignment,2,Calm,25.9%,Sp. Def,Attack,,,,,,
-Alcremie,223,stat_alignment,3,Modest,20.0%,Sp. Atk,Attack,,,,,,
-Alcremie,223,stat_alignment,4,Timid,8.8%,Speed,Attack,,,,,,
+Alcremie,223,teammate,8,Primarina,,,,,,,,,
+Alcremie,223,teammate,9,Weavile,,,,,,,,,
+Alcremie,223,teammate,10,Heatran,,,,,,,,,
+Alcremie,223,stat_alignment,1,Bold,42.4%,Defense,Attack,,,,,,
+Alcremie,223,stat_alignment,2,Calm,25.7%,Sp. Def,Attack,,,,,,
+Alcremie,223,stat_alignment,3,Modest,19.8%,Sp. Atk,Attack,,,,,,
+Alcremie,223,stat_alignment,4,Timid,8.7%,Speed,Attack,,,,,,
 Alcremie,223,stat_alignment,5,Quiet,1.2%,Sp. Atk,Speed,,,,,,
-Alcremie,223,stat_alignment,6,Sassy,0.9%,Sp. Def,Speed,,,,,,
+Alcremie,223,stat_alignment,6,Sassy,0.8%,Sp. Def,Speed,,,,,,
 Alcremie,223,stat_alignment,7,Impish,0.8%,Defense,Sp. Atk,,,,,,
 Alcremie,223,stat_alignment,8,Relaxed,0.4%,Defense,Speed,,,,,,
 Alcremie,223,stat_alignment,9,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Alcremie,223,stat_alignment,10,Careful,0.0%,Sp. Def,Sp. Atk,,,,,,
-Alcremie,223,stat_points,1,,22.5%,,,32,0,32,0,2,0
-Alcremie,223,stat_points,2,,7.2%,,,0,0,2,32,0,32
-Alcremie,223,stat_points,3,,5.0%,,,32,0,0,2,32,0
+Alcremie,223,stat_points,1,,23.0%,,,32,0,32,0,2,0
+Alcremie,223,stat_points,2,,7.1%,,,0,0,2,32,0,32
+Alcremie,223,stat_points,3,,4.9%,,,32,0,0,2,32,0
 Alcremie,223,stat_points,4,,4.0%,,,32,0,2,0,32,0
 Alcremie,223,stat_points,5,,2.8%,,,31,0,32,0,3,0
-Alcremie,223,stat_points,6,,2.8%,,,32,0,32,2,0,0
+Alcremie,223,stat_points,6,,2.7%,,,32,0,32,2,0,0
 Alcremie,223,stat_points,7,,2.6%,,,32,0,32,0,0,2
 Alcremie,223,stat_points,8,,2.2%,,,31,0,3,32,0,0
 Alcremie,223,stat_points,9,,2.2%,,,2,0,0,32,32,0
 Alcremie,223,stat_points,10,,2.1%,,,2,0,32,32,0,0
-Alcremie,223,ability,1,Aroma Veil,76.1%,,,,,,,,
-Alcremie,223,ability,2,Sweet Veil,23.9%,,,,,,,,
+Alcremie,223,ability,1,Aroma Veil,76.3%,,,,,,,,
+Alcremie,223,ability,2,Sweet Veil,23.7%,,,,,,,,

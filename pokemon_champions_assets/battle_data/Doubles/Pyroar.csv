@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pyroar,154,move,1,Protect,94.9%,,,,,,,,
-Pyroar,154,move,2,Heat Wave,94.0%,,,,,,,,
-Pyroar,154,move,3,Overheat,56.5%,,,,,,,,
-Pyroar,154,move,4,Scorching Sands,48.1%,,,,,,,,
+Pyroar,154,move,1,Protect,94.5%,,,,,,,,
+Pyroar,154,move,2,Heat Wave,94.2%,,,,,,,,
+Pyroar,154,move,3,Overheat,55.6%,,,,,,,,
+Pyroar,154,move,4,Scorching Sands,47.9%,,,,,,,,
 Pyroar,154,move,5,Hyper Voice,35.0%,,,,,,,,
-Pyroar,154,move,6,Flamethrower,16.9%,,,,,,,,
-Pyroar,154,move,7,Solar Beam,14.1%,,,,,,,,
+Pyroar,154,move,6,Flamethrower,16.6%,,,,,,,,
+Pyroar,154,move,7,Solar Beam,14.3%,,,,,,,,
 Pyroar,154,move,8,Sunny Day,9.2%,,,,,,,,
-Pyroar,154,move,9,Dark Pulse,8.2%,,,,,,,,
-Pyroar,154,move,10,Snarl,5.1%,,,,,,,,
+Pyroar,154,move,9,Dark Pulse,8.3%,,,,,,,,
+Pyroar,154,move,10,Snarl,5.5%,,,,,,,,
 Pyroar,154,held_item,1,Pyroarite,97.7%,,,,,,,,
-Pyroar,154,held_item,2,Charcoal,0.9%,,,,,,,,
+Pyroar,154,held_item,2,Charcoal,0.8%,,,,,,,,
 Pyroar,154,held_item,3,Choice Specs,0.6%,,,,,,,,
 Pyroar,154,held_item,4,Life Orb,0.2%,,,,,,,,
 Pyroar,154,held_item,5,Quick Claw,0.1%,,,,,,,,
@@ -23,32 +23,32 @@ Pyroar,154,teammate,1,Whimsicott,,,,,,,,,
 Pyroar,154,teammate,2,Rillaboom,,,,,,,,,
 Pyroar,154,teammate,3,Sneasler,,,,,,,,,
 Pyroar,154,teammate,4,Torkoal,,,,,,,,,
-Pyroar,154,teammate,5,Indeedee,,,,,,,,,
+Pyroar,154,teammate,5,Indeedee-F,,,,,,,,,
 Pyroar,154,teammate,6,Basculegion,,,,,,,,,
-Pyroar,154,teammate,7,Indeedee-F,,,,,,,,,
+Pyroar,154,teammate,7,Indeedee,,,,,,,,,
 Pyroar,154,teammate,8,Regidrago,,,,,,,,,
 Pyroar,154,teammate,9,Farigiraf,,,,,,,,,
 Pyroar,154,teammate,10,Regieleki,,,,,,,,,
-Pyroar,154,stat_alignment,1,Timid,75.8%,Speed,Attack,,,,,,
-Pyroar,154,stat_alignment,2,Modest,22.0%,Sp. Atk,Attack,,,,,,
+Pyroar,154,stat_alignment,1,Timid,76.0%,Speed,Attack,,,,,,
+Pyroar,154,stat_alignment,2,Modest,21.9%,Sp. Atk,Attack,,,,,,
 Pyroar,154,stat_alignment,3,Hasty,1.2%,Speed,Defense,,,,,,
 Pyroar,154,stat_alignment,4,Bold,0.3%,Defense,Attack,,,,,,
 Pyroar,154,stat_alignment,5,Mild,0.2%,Sp. Atk,Defense,,,,,,
 Pyroar,154,stat_alignment,6,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Pyroar,154,stat_alignment,7,Naive,0.1%,Speed,Sp. Def,,,,,,
-Pyroar,154,stat_alignment,8,Serious,0.1%,,,,,,,,
-Pyroar,154,stat_alignment,9,Adamant,0.1%,Attack,Sp. Atk,,,,,,
+Pyroar,154,stat_alignment,8,Adamant,0.1%,Attack,Sp. Atk,,,,,,
+Pyroar,154,stat_alignment,9,Serious,0.1%,,,,,,,,
 Pyroar,154,stat_alignment,10,Quiet,0.0%,Sp. Atk,Speed,,,,,,
-Pyroar,154,stat_points,1,,62.6%,,,2,0,0,32,0,32
-Pyroar,154,stat_points,2,,7.9%,,,0,0,2,32,0,32
-Pyroar,154,stat_points,3,,6.6%,,,0,0,0,32,2,32
-Pyroar,154,stat_points,4,,3.4%,,,7,0,0,32,0,27
-Pyroar,154,stat_points,5,,1.2%,,,0,0,1,32,1,32
+Pyroar,154,stat_points,1,,62.9%,,,2,0,0,32,0,32
+Pyroar,154,stat_points,2,,8.1%,,,0,0,2,32,0,32
+Pyroar,154,stat_points,3,,6.5%,,,0,0,0,32,2,32
+Pyroar,154,stat_points,4,,3.2%,,,7,0,0,32,0,27
+Pyroar,154,stat_points,5,,1.1%,,,0,0,1,32,1,32
 Pyroar,154,stat_points,6,,1.1%,,,6,0,0,31,0,29
 Pyroar,154,stat_points,7,,1.0%,,,1,0,0,32,1,32
-Pyroar,154,stat_points,8,,1.0%,,,0,0,0,32,0,32
+Pyroar,154,stat_points,8,,0.9%,,,0,0,0,32,0,32
 Pyroar,154,stat_points,9,,0.9%,,,10,0,0,32,0,24
-Pyroar,154,stat_points,10,,0.9%,,,32,0,2,32,0,0
-Pyroar,154,ability,1,Unnerve,84.4%,,,,,,,,
-Pyroar,154,ability,2,Moxie,8.4%,,,,,,,,
-Pyroar,154,ability,3,Rivalry,7.3%,,,,,,,,
+Pyroar,154,stat_points,10,,0.8%,,,32,0,2,32,0,0
+Pyroar,154,ability,1,Unnerve,83.5%,,,,,,,,
+Pyroar,154,ability,2,Moxie,9.0%,,,,,,,,
+Pyroar,154,ability,3,Rivalry,7.5%,,,,,,,,

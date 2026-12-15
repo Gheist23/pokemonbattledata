@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pidgeot,188,move,1,Hurricane,98.5%,,,,,,,,
-Pidgeot,188,move,2,Heat Wave,97.6%,,,,,,,,
-Pidgeot,188,move,3,Hyper Beam,62.5%,,,,,,,,
-Pidgeot,188,move,4,U-turn,33.9%,,,,,,,,
-Pidgeot,188,move,5,Roost,30.2%,,,,,,,,
+Pidgeot,188,move,2,Heat Wave,97.7%,,,,,,,,
+Pidgeot,188,move,3,Hyper Beam,62.2%,,,,,,,,
+Pidgeot,188,move,4,U-turn,33.6%,,,,,,,,
+Pidgeot,188,move,5,Roost,30.4%,,,,,,,,
 Pidgeot,188,move,6,Substitute,22.9%,,,,,,,,
-Pidgeot,188,move,7,Quick Attack,22.2%,,,,,,,,
-Pidgeot,188,move,8,Tailwind,10.4%,,,,,,,,
-Pidgeot,188,move,9,Feather Dance,6.4%,,,,,,,,
-Pidgeot,188,move,10,Whirlwind,2.8%,,,,,,,,
-Pidgeot,188,held_item,1,Pidgeotite,94.1%,,,,,,,,
+Pidgeot,188,move,7,Quick Attack,21.9%,,,,,,,,
+Pidgeot,188,move,8,Tailwind,10.7%,,,,,,,,
+Pidgeot,188,move,9,Feather Dance,6.6%,,,,,,,,
+Pidgeot,188,move,10,Whirlwind,2.9%,,,,,,,,
+Pidgeot,188,held_item,1,Pidgeotite,94.2%,,,,,,,,
 Pidgeot,188,held_item,2,Bright Powder,3.8%,,,,,,,,
 Pidgeot,188,held_item,3,Sharp Beak,0.5%,,,,,,,,
 Pidgeot,188,held_item,4,Rocky Helmet,0.2%,,,,,,,,
 Pidgeot,188,held_item,5,Focus Sash,0.2%,,,,,,,,
 Pidgeot,188,held_item,6,Choice Scarf,0.1%,,,,,,,,
-Pidgeot,188,held_item,7,Lum Berry,0.1%,,,,,,,,
-Pidgeot,188,held_item,8,Sitrus Berry,0.1%,,,,,,,,
-Pidgeot,188,held_item,9,King's Rock,0.0%,,,,,,,,
-Pidgeot,188,held_item,10,Choice Specs,0.0%,,,,,,,,
+Pidgeot,188,held_item,7,Wide Lens,0.1%,,,,,,,,
+Pidgeot,188,held_item,8,Lum Berry,0.1%,,,,,,,,
+Pidgeot,188,held_item,9,Sitrus Berry,0.1%,,,,,,,,
+Pidgeot,188,held_item,10,King's Rock,0.0%,,,,,,,,
 Pidgeot,188,teammate,1,Garchomp,,,,,,,,,
 Pidgeot,188,teammate,2,Primarina,,,,,,,,,
 Pidgeot,188,teammate,3,Tinkaton,,,,,,,,,
@@ -27,28 +27,28 @@ Pidgeot,188,teammate,5,Latios,,,,,,,,,
 Pidgeot,188,teammate,6,Slurpuff,,,,,,,,,
 Pidgeot,188,teammate,7,Medicham,,,,,,,,,
 Pidgeot,188,teammate,8,Zangoose,,,,,,,,,
-Pidgeot,188,teammate,9,Mimikyu,,,,,,,,,
+Pidgeot,188,teammate,9,Rillaboom,,,,,,,,,
 Pidgeot,188,teammate,10,Archaludon,,,,,,,,,
-Pidgeot,188,stat_alignment,1,Timid,73.6%,Speed,Attack,,,,,,
-Pidgeot,188,stat_alignment,2,Modest,21.7%,Sp. Atk,Attack,,,,,,
+Pidgeot,188,stat_alignment,1,Timid,73.4%,Speed,Attack,,,,,,
+Pidgeot,188,stat_alignment,2,Modest,22.0%,Sp. Atk,Attack,,,,,,
 Pidgeot,188,stat_alignment,3,Naive,1.3%,Speed,Sp. Def,,,,,,
 Pidgeot,188,stat_alignment,4,Jolly,0.9%,Speed,Sp. Atk,,,,,,
 Pidgeot,188,stat_alignment,5,Bold,0.8%,Defense,Attack,,,,,,
 Pidgeot,188,stat_alignment,6,Hasty,0.5%,Speed,Defense,,,,,,
 Pidgeot,188,stat_alignment,7,Rash,0.4%,Sp. Atk,Sp. Def,,,,,,
-Pidgeot,188,stat_alignment,8,Calm,0.3%,Sp. Def,Attack,,,,,,
+Pidgeot,188,stat_alignment,8,Calm,0.4%,Sp. Def,Attack,,,,,,
 Pidgeot,188,stat_alignment,9,Mild,0.3%,Sp. Atk,Defense,,,,,,
 Pidgeot,188,stat_alignment,10,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Pidgeot,188,stat_points,1,,34.8%,,,2,0,0,32,0,32
-Pidgeot,188,stat_points,2,,21.9%,,,1,0,1,32,0,32
-Pidgeot,188,stat_points,3,,8.0%,,,1,0,0,32,1,32
+Pidgeot,188,stat_points,1,,34.6%,,,2,0,0,32,0,32
+Pidgeot,188,stat_points,2,,21.8%,,,1,0,1,32,0,32
+Pidgeot,188,stat_points,3,,8.2%,,,1,0,0,32,1,32
 Pidgeot,188,stat_points,4,,3.9%,,,0,0,2,32,0,32
-Pidgeot,188,stat_points,5,,3.7%,,,0,0,1,32,0,32
-Pidgeot,188,stat_points,6,,2.9%,,,0,0,0,32,2,32
-Pidgeot,188,stat_points,7,,1.4%,,,11,0,0,32,1,22
-Pidgeot,188,stat_points,8,,1.3%,,,32,0,2,32,0,0
-Pidgeot,188,stat_points,9,,1.2%,,,15,0,0,19,0,32
-Pidgeot,188,stat_points,10,,1.1%,,,29,0,0,32,0,5
-Pidgeot,188,ability,1,Big Pecks,58.9%,,,,,,,,
-Pidgeot,188,ability,2,Keen Eye,30.8%,,,,,,,,
-Pidgeot,188,ability,3,Tangled Feet,10.2%,,,,,,,,
+Pidgeot,188,stat_points,5,,3.6%,,,0,0,1,32,0,32
+Pidgeot,188,stat_points,6,,2.8%,,,0,0,0,32,2,32
+Pidgeot,188,stat_points,7,,1.3%,,,29,0,0,32,0,5
+Pidgeot,188,stat_points,8,,1.3%,,,11,0,0,32,1,22
+Pidgeot,188,stat_points,9,,1.2%,,,32,0,2,32,0,0
+Pidgeot,188,stat_points,10,,1.2%,,,7,0,0,27,0,32
+Pidgeot,188,ability,1,Big Pecks,58.6%,,,,,,,,
+Pidgeot,188,ability,2,Keen Eye,31.0%,,,,,,,,
+Pidgeot,188,ability,3,Tangled Feet,10.5%,,,,,,,,

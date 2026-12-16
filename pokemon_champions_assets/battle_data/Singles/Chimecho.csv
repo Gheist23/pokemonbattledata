@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Chimecho,158,move,1,Recover,88.5%,,,,,,,,
-Chimecho,158,move,2,Psychic Noise,43.6%,,,,,,,,
-Chimecho,158,move,3,Cosmic Power,43.5%,,,,,,,,
-Chimecho,158,move,4,Calm Mind,41.3%,,,,,,,,
+Chimecho,158,move,2,Cosmic Power,43.6%,,,,,,,,
+Chimecho,158,move,3,Psychic Noise,43.5%,,,,,,,,
+Chimecho,158,move,4,Calm Mind,41.2%,,,,,,,,
 Chimecho,158,move,5,Stored Power,33.3%,,,,,,,,
-Chimecho,158,move,6,Boomburst,23.6%,,,,,,,,
-Chimecho,158,move,7,Flash Cannon,18.1%,,,,,,,,
+Chimecho,158,move,6,Boomburst,23.7%,,,,,,,,
+Chimecho,158,move,7,Flash Cannon,18.0%,,,,,,,,
 Chimecho,158,move,8,Dazzling Gleam,12.9%,,,,,,,,
 Chimecho,158,move,9,Baton Pass,12.2%,,,,,,,,
-Chimecho,158,move,10,Charge Beam,11.0%,,,,,,,,
+Chimecho,158,move,10,Charge Beam,10.9%,,,,,,,,
 Chimecho,158,held_item,1,Chimechite,95.1%,,,,,,,,
 Chimecho,158,held_item,2,Sitrus Berry,1.8%,,,,,,,,
 Chimecho,158,held_item,3,Leftovers,0.8%,,,,,,,,
@@ -17,8 +17,8 @@ Chimecho,158,held_item,5,Focus Sash,0.5%,,,,,,,,
 Chimecho,158,held_item,6,Lum Berry,0.2%,,,,,,,,
 Chimecho,158,held_item,7,Red Card,0.2%,,,,,,,,
 Chimecho,158,held_item,8,Heat Rock,0.1%,,,,,,,,
-Chimecho,158,held_item,9,Life Orb,0.1%,,,,,,,,
-Chimecho,158,held_item,10,Mental Herb,0.1%,,,,,,,,
+Chimecho,158,held_item,9,Weakness Policy,0.1%,,,,,,,,
+Chimecho,158,held_item,10,Life Orb,0.1%,,,,,,,,
 Chimecho,158,teammate,1,Garchomp,,,,,,,,,
 Chimecho,158,teammate,2,Gliscor,,,,,,,,,
 Chimecho,158,teammate,3,Primarina,,,,,,,,,
@@ -36,15 +36,15 @@ Chimecho,158,stat_alignment,4,Relaxed,1.6%,Defense,Speed,,,,,,
 Chimecho,158,stat_alignment,5,Timid,1.3%,Speed,Attack,,,,,,
 Chimecho,158,stat_alignment,6,Quiet,0.8%,Sp. Atk,Speed,,,,,,
 Chimecho,158,stat_alignment,7,Sassy,0.3%,Sp. Def,Speed,,,,,,
-Chimecho,158,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
-Chimecho,158,stat_alignment,9,Docile,0.2%,,,,,,,,
+Chimecho,158,stat_alignment,8,Docile,0.2%,,,,,,,,
+Chimecho,158,stat_alignment,9,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Chimecho,158,stat_alignment,10,Mild,0.1%,Sp. Atk,Defense,,,,,,
 Chimecho,158,stat_points,1,,11.8%,,,32,0,32,0,2,0
 Chimecho,158,stat_points,2,,4.2%,,,32,0,2,0,32,0
 Chimecho,158,stat_points,3,,3.8%,,,32,0,30,0,4,0
 Chimecho,158,stat_points,4,,3.0%,,,32,0,20,0,14,0
 Chimecho,158,stat_points,5,,2.9%,,,32,0,32,2,0,0
-Chimecho,158,stat_points,6,,2.9%,,,31,0,32,0,3,0
+Chimecho,158,stat_points,6,,2.8%,,,31,0,32,0,3,0
 Chimecho,158,stat_points,7,,2.3%,,,32,0,21,5,0,8
 Chimecho,158,stat_points,8,,2.3%,,,2,0,32,0,32,0
 Chimecho,158,stat_points,9,,2.0%,,,32,0,20,1,5,8

@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Beartic,247,move,1,Earthquake,74.2%,,,,,,,,
-Beartic,247,move,2,Icicle Crash,68.3%,,,,,,,,
-Beartic,247,move,3,Close Combat,67.3%,,,,,,,,
-Beartic,247,move,4,Aqua Jet,36.4%,,,,,,,,
-Beartic,247,move,5,Icicle Spear,19.0%,,,,,,,,
+Beartic,247,move,1,Earthquake,74.1%,,,,,,,,
+Beartic,247,move,2,Icicle Crash,68.1%,,,,,,,,
+Beartic,247,move,3,Close Combat,67.5%,,,,,,,,
+Beartic,247,move,4,Aqua Jet,36.5%,,,,,,,,
+Beartic,247,move,5,Icicle Spear,19.2%,,,,,,,,
 Beartic,247,move,6,Liquidation,16.2%,,,,,,,,
-Beartic,247,move,7,Swords Dance,14.4%,,,,,,,,
-Beartic,247,move,8,Sheer Cold,9.5%,,,,,,,,
-Beartic,247,move,9,Ice Punch,9.1%,,,,,,,,
-Beartic,247,move,10,Play Rough,8.2%,,,,,,,,
+Beartic,247,move,7,Swords Dance,14.6%,,,,,,,,
+Beartic,247,move,8,Sheer Cold,9.6%,,,,,,,,
+Beartic,247,move,9,Ice Punch,9.0%,,,,,,,,
+Beartic,247,move,10,Play Rough,8.1%,,,,,,,,
 Beartic,247,held_item,1,Life Orb,50.1%,,,,,,,,
-Beartic,247,held_item,2,Focus Sash,18.4%,,,,,,,,
-Beartic,247,held_item,3,Choice Band,12.5%,,,,,,,,
-Beartic,247,held_item,4,Assault Vest,3.4%,,,,,,,,
+Beartic,247,held_item,2,Focus Sash,18.3%,,,,,,,,
+Beartic,247,held_item,3,Choice Band,12.4%,,,,,,,,
+Beartic,247,held_item,4,Assault Vest,3.6%,,,,,,,,
 Beartic,247,held_item,5,Bright Powder,3.1%,,,,,,,,
 Beartic,247,held_item,6,Quick Claw,2.2%,,,,,,,,
-Beartic,247,held_item,7,Weakness Policy,1.8%,,,,,,,,
+Beartic,247,held_item,7,Weakness Policy,1.9%,,,,,,,,
 Beartic,247,held_item,8,Leftovers,1.0%,,,,,,,,
 Beartic,247,held_item,9,Choice Scarf,1.0%,,,,,,,,
-Beartic,247,held_item,10,King's Rock,1.0%,,,,,,,,
+Beartic,247,held_item,10,King's Rock,0.9%,,,,,,,,
 Beartic,247,teammate,1,Pelipper,,,,,,,,,
 Beartic,247,teammate,2,Regice,,,,,,,,,
 Beartic,247,teammate,3,Vanilluxe,,,,,,,,,
@@ -27,10 +27,10 @@ Beartic,247,teammate,5,Swampert,,,,,,,,,
 Beartic,247,teammate,6,Archaludon,,,,,,,,,
 Beartic,247,teammate,7,Ninetales-Alola,,,,,,,,,
 Beartic,247,teammate,8,Froslass,,,,,,,,,
-Beartic,247,teammate,9,Raichu,,,,,,,,,
-Beartic,247,teammate,10,Basculegion,,,,,,,,,
+Beartic,247,teammate,9,Slowking-Galar,,,,,,,,,
+Beartic,247,teammate,10,Raichu,,,,,,,,,
 Beartic,247,stat_alignment,1,Jolly,59.2%,Speed,Sp. Atk,,,,,,
-Beartic,247,stat_alignment,2,Adamant,33.6%,Attack,Sp. Atk,,,,,,
+Beartic,247,stat_alignment,2,Adamant,33.7%,Attack,Sp. Atk,,,,,,
 Beartic,247,stat_alignment,3,Brave,2.9%,Attack,Speed,,,,,,
 Beartic,247,stat_alignment,4,Lonely,1.7%,Attack,Defense,,,,,,
 Beartic,247,stat_alignment,5,Careful,0.7%,Sp. Def,Sp. Atk,,,,,,
@@ -39,16 +39,16 @@ Beartic,247,stat_alignment,7,Hasty,0.3%,Speed,Defense,,,,,,
 Beartic,247,stat_alignment,8,Impish,0.3%,Defense,Sp. Atk,,,,,,
 Beartic,247,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
 Beartic,247,stat_alignment,10,Timid,0.2%,Speed,Attack,,,,,,
-Beartic,247,stat_points,1,,48.2%,,,2,32,0,0,0,32
-Beartic,247,stat_points,2,,11.4%,,,1,32,1,0,0,32
-Beartic,247,stat_points,3,,6.7%,,,1,32,0,0,1,32
-Beartic,247,stat_points,4,,5.8%,,,0,32,0,0,2,32
-Beartic,247,stat_points,5,,5.7%,,,32,32,0,0,2,0
-Beartic,247,stat_points,6,,3.6%,,,0,32,2,0,0,32
-Beartic,247,stat_points,7,,2.6%,,,0,32,1,0,1,32
-Beartic,247,stat_points,8,,2.5%,,,4,30,0,0,0,32
-Beartic,247,stat_points,9,,2.0%,,,14,32,10,0,10,0
+Beartic,247,stat_points,1,,48.6%,,,2,32,0,0,0,32
+Beartic,247,stat_points,2,,11.3%,,,1,32,1,0,0,32
+Beartic,247,stat_points,3,,6.6%,,,1,32,0,0,1,32
+Beartic,247,stat_points,4,,5.7%,,,0,32,0,0,2,32
+Beartic,247,stat_points,5,,5.6%,,,32,32,0,0,2,0
+Beartic,247,stat_points,6,,3.5%,,,0,32,2,0,0,32
+Beartic,247,stat_points,7,,2.7%,,,0,32,1,0,1,32
+Beartic,247,stat_points,8,,2.4%,,,4,30,0,0,0,32
+Beartic,247,stat_points,9,,1.9%,,,14,32,10,0,10,0
 Beartic,247,stat_points,10,,1.7%,,,31,32,3,0,0,0
 Beartic,247,ability,1,Slush Rush,54.5%,,,,,,,,
-Beartic,247,ability,2,Swift Swim,38.0%,,,,,,,,
-Beartic,247,ability,3,Snow Cloak,7.5%,,,,,,,,
+Beartic,247,ability,2,Swift Swim,38.1%,,,,,,,,
+Beartic,247,ability,3,Snow Cloak,7.4%,,,,,,,,

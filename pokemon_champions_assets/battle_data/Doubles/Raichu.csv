@@ -1,6 +1,6 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Raichu,9,move,1,Fake Out,89.1%,,,,,,,,
-Raichu,9,move,2,Protect,83.4%,,,,,,,,
+Raichu,9,move,2,Protect,83.3%,,,,,,,,
 Raichu,9,move,3,Zap Cannon,80.7%,,,,,,,,
 Raichu,9,move,4,Focus Blast,79.7%,,,,,,,,
 Raichu,9,move,5,Volt Switch,13.4%,,,,,,,,
@@ -39,9 +39,9 @@ Raichu,9,stat_alignment,7,Naive,0.3%,Speed,Sp. Def,,,,,,
 Raichu,9,stat_alignment,8,Calm,0.2%,Sp. Def,Attack,,,,,,
 Raichu,9,stat_alignment,9,Impish,0.1%,Defense,Sp. Atk,,,,,,
 Raichu,9,stat_alignment,10,Brave,0.1%,Attack,Speed,,,,,,
-Raichu,9,stat_points,1,,17.1%,,,2,0,0,32,0,32
-Raichu,9,stat_points,2,,8.0%,,,32,0,11,0,0,23
-Raichu,9,stat_points,3,,5.0%,,,28,0,14,0,0,24
+Raichu,9,stat_points,1,,17.2%,,,2,0,0,32,0,32
+Raichu,9,stat_points,2,,7.9%,,,32,0,11,0,0,23
+Raichu,9,stat_points,3,,4.9%,,,28,0,14,0,0,24
 Raichu,9,stat_points,4,,4.4%,,,2,32,0,0,0,32
 Raichu,9,stat_points,5,,3.5%,,,26,0,14,0,0,26
 Raichu,9,stat_points,6,,3.3%,,,32,0,10,0,0,24
@@ -49,5 +49,5 @@ Raichu,9,stat_points,7,,2.4%,,,32,0,2,0,0,32
 Raichu,9,stat_points,8,,2.3%,,,29,0,8,0,0,29
 Raichu,9,stat_points,9,,2.3%,,,30,0,4,0,0,32
 Raichu,9,stat_points,10,,2.1%,,,0,0,2,32,0,32
-Raichu,9,ability,1,Lightning Rod,98.0%,,,,,,,,
-Raichu,9,ability,2,Static,2.0%,,,,,,,,
+Raichu,9,ability,1,Lightning Rod,97.9%,,,,,,,,
+Raichu,9,ability,2,Static,2.1%,,,,,,,,

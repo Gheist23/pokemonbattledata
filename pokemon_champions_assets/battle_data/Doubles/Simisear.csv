@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simisear,283,move,1,Heat Wave,66.4%,,,,,,,,
-Simisear,283,move,2,Fake Out,60.5%,,,,,,,,
-Simisear,283,move,3,Protect,37.4%,,,,,,,,
-Simisear,283,move,4,Thief,29.0%,,,,,,,,
-Simisear,283,move,5,Uproar,29.0%,,,,,,,,
-Simisear,283,move,6,Payback,29.0%,,,,,,,,
-Simisear,283,move,7,Overheat,25.0%,,,,,,,,
-Simisear,283,move,8,Scorching Sands,21.8%,,,,,,,,
-Simisear,283,move,9,Taunt,15.2%,,,,,,,,
-Simisear,283,move,10,Rock Slide,11.4%,,,,,,,,
-Simisear,283,held_item,1,Charcoal,31.7%,,,,,,,,
-Simisear,283,held_item,2,Focus Sash,24.2%,,,,,,,,
-Simisear,283,held_item,3,Sitrus Berry,12.5%,,,,,,,,
-Simisear,283,held_item,4,Charizardite Y,8.1%,,,,,,,,
-Simisear,283,held_item,5,Choice Specs,4.3%,,,,,,,,
-Simisear,283,held_item,6,Expert Belt,3.6%,,,,,,,,
+Simisear,283,move,1,Heat Wave,66.3%,,,,,,,,
+Simisear,283,move,2,Fake Out,61.2%,,,,,,,,
+Simisear,283,move,3,Protect,38.3%,,,,,,,,
+Simisear,283,move,4,Thief,28.5%,,,,,,,,
+Simisear,283,move,5,Uproar,28.5%,,,,,,,,
+Simisear,283,move,6,Payback,28.5%,,,,,,,,
+Simisear,283,move,7,Overheat,24.6%,,,,,,,,
+Simisear,283,move,8,Scorching Sands,22.3%,,,,,,,,
+Simisear,283,move,9,Taunt,14.9%,,,,,,,,
+Simisear,283,move,10,Rock Slide,11.2%,,,,,,,,
+Simisear,283,held_item,1,Charcoal,31.1%,,,,,,,,
+Simisear,283,held_item,2,Focus Sash,23.7%,,,,,,,,
+Simisear,283,held_item,3,Sitrus Berry,13.2%,,,,,,,,
+Simisear,283,held_item,4,Charizardite Y,7.9%,,,,,,,,
+Simisear,283,held_item,5,Choice Specs,4.2%,,,,,,,,
+Simisear,283,held_item,6,Expert Belt,3.5%,,,,,,,,
 Simisear,283,held_item,7,Iron Ball,2.3%,,,,,,,,
-Simisear,283,held_item,8,Metronome,2.0%,,,,,,,,
+Simisear,283,held_item,8,Metronome,2.1%,,,,,,,,
 Simisear,283,held_item,9,Quick Claw,1.8%,,,,,,,,
-Simisear,283,held_item,10,Normal Gem,1.6%,,,,,,,,
+Simisear,283,held_item,10,Bright Powder,1.6%,,,,,,,,
 Simisear,283,teammate,1,Porygon-Z,,,,,,,,,
 Simisear,283,teammate,2,Kangaskhan,,,,,,,,,
 Simisear,283,teammate,3,Pinsir,,,,,,,,,
@@ -29,25 +29,25 @@ Simisear,283,teammate,7,Indeedee-F,,,,,,,,,
 Simisear,283,teammate,8,Rillaboom,,,,,,,,,
 Simisear,283,teammate,9,Simisage,,,,,,,,,
 Simisear,283,teammate,10,Feraligatr,,,,,,,,,
-Simisear,283,stat_alignment,1,Timid,46.5%,Speed,Attack,,,,,,
-Simisear,283,stat_alignment,2,Modest,16.8%,Sp. Atk,Attack,,,,,,
-Simisear,283,stat_alignment,3,Jolly,14.1%,Speed,Sp. Atk,,,,,,
-Simisear,283,stat_alignment,4,Hasty,10.4%,Speed,Defense,,,,,,
-Simisear,283,stat_alignment,5,Brave,4.3%,Attack,Speed,,,,,,
-Simisear,283,stat_alignment,6,Bold,4.3%,Defense,Attack,,,,,,
-Simisear,283,stat_alignment,7,Adamant,2.7%,Attack,Sp. Atk,,,,,,
+Simisear,283,stat_alignment,1,Timid,47.3%,Speed,Attack,,,,,,
+Simisear,283,stat_alignment,2,Modest,16.7%,Sp. Atk,Attack,,,,,,
+Simisear,283,stat_alignment,3,Jolly,13.9%,Speed,Sp. Atk,,,,,,
+Simisear,283,stat_alignment,4,Hasty,10.2%,Speed,Defense,,,,,,
+Simisear,283,stat_alignment,5,Brave,4.2%,Attack,Speed,,,,,,
+Simisear,283,stat_alignment,6,Bold,4.2%,Defense,Attack,,,,,,
+Simisear,283,stat_alignment,7,Adamant,2.6%,Attack,Sp. Atk,,,,,,
 Simisear,283,stat_alignment,8,Quiet,0.5%,Sp. Atk,Speed,,,,,,
 Simisear,283,stat_alignment,9,Naive,0.2%,Speed,Sp. Def,,,,,,
 Simisear,283,stat_alignment,10,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
-Simisear,283,stat_points,1,,30.2%,,,0,0,2,32,0,32
-Simisear,283,stat_points,2,,13.2%,,,2,32,0,0,0,32
-Simisear,283,stat_points,3,,12.0%,,,2,0,0,32,0,32
-Simisear,283,stat_points,4,,10.0%,,,1,0,0,32,1,32
-Simisear,283,stat_points,5,,7.9%,,,20,0,0,14,0,32
-Simisear,283,stat_points,6,,4.3%,,,32,32,2,0,0,0
-Simisear,283,stat_points,7,,4.1%,,,0,0,0,22,27,17
-Simisear,283,stat_points,8,,3.6%,,,24,0,14,8,2,18
-Simisear,283,stat_points,9,,3.4%,,,0,0,0,32,2,32
-Simisear,283,stat_points,10,,2.7%,,,32,0,17,0,17,0
-Simisear,283,ability,1,Blaze,81.8%,,,,,,,,
-Simisear,283,ability,2,Gluttony,18.2%,,,,,,,,
+Simisear,283,stat_points,1,,29.7%,,,0,0,2,32,0,32
+Simisear,283,stat_points,2,,13.0%,,,2,32,0,0,0,32
+Simisear,283,stat_points,3,,12.7%,,,2,0,0,32,0,32
+Simisear,283,stat_points,4,,9.8%,,,1,0,0,32,1,32
+Simisear,283,stat_points,5,,8.4%,,,20,0,0,14,0,32
+Simisear,283,stat_points,6,,4.2%,,,32,32,2,0,0,0
+Simisear,283,stat_points,7,,4.0%,,,0,0,0,22,27,17
+Simisear,283,stat_points,8,,3.5%,,,24,0,14,8,2,18
+Simisear,283,stat_points,9,,3.3%,,,0,0,0,32,2,32
+Simisear,283,stat_points,10,,2.6%,,,32,0,17,0,17,0
+Simisear,283,ability,1,Blaze,81.2%,,,,,,,,
+Simisear,283,ability,2,Gluttony,18.8%,,,,,,,,

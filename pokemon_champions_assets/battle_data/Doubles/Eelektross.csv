@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Eelektross,148,move,1,Protect,65.0%,,,,,,,,
+Eelektross,148,move,1,Protect,65.1%,,,,,,,,
 Eelektross,148,move,2,Flamethrower,52.9%,,,,,,,,
 Eelektross,148,move,3,Thunderbolt,42.2%,,,,,,,,
-Eelektross,148,move,4,Giga Drain,37.9%,,,,,,,,
-Eelektross,148,move,5,Drain Punch,24.2%,,,,,,,,
-Eelektross,148,move,6,Dragon Pulse,20.8%,,,,,,,,
+Eelektross,148,move,4,Giga Drain,37.7%,,,,,,,,
+Eelektross,148,move,5,Drain Punch,24.1%,,,,,,,,
+Eelektross,148,move,6,Dragon Pulse,20.6%,,,,,,,,
 Eelektross,148,move,7,Supercell Slam,19.8%,,,,,,,,
-Eelektross,148,move,8,Discharge,17.3%,,,,,,,,
+Eelektross,148,move,8,Discharge,17.2%,,,,,,,,
 Eelektross,148,move,9,Coil,13.2%,,,,,,,,
-Eelektross,148,move,10,Muddy Water,10.0%,,,,,,,,
-Eelektross,148,held_item,1,Eelektrossite,84.7%,,,,,,,,
-Eelektross,148,held_item,2,Sitrus Berry,3.3%,,,,,,,,
+Eelektross,148,move,10,Muddy Water,10.2%,,,,,,,,
+Eelektross,148,held_item,1,Eelektrossite,84.8%,,,,,,,,
+Eelektross,148,held_item,2,Sitrus Berry,3.2%,,,,,,,,
 Eelektross,148,held_item,3,Assault Vest,2.9%,,,,,,,,
 Eelektross,148,held_item,4,Quick Claw,1.6%,,,,,,,,
-Eelektross,148,held_item,5,Life Orb,1.4%,,,,,,,,
-Eelektross,148,held_item,6,Magnet,1.1%,,,,,,,,
+Eelektross,148,held_item,5,Life Orb,1.5%,,,,,,,,
+Eelektross,148,held_item,6,Magnet,1.0%,,,,,,,,
 Eelektross,148,held_item,7,Leftovers,0.9%,,,,,,,,
 Eelektross,148,held_item,8,Expert Belt,0.8%,,,,,,,,
 Eelektross,148,held_item,9,Muscle Band,0.6%,,,,,,,,
@@ -29,24 +29,24 @@ Eelektross,148,teammate,7,Rillaboom,,,,,,,,,
 Eelektross,148,teammate,8,Incineroar,,,,,,,,,
 Eelektross,148,teammate,9,Sneasler,,,,,,,,,
 Eelektross,148,teammate,10,Indeedee-F,,,,,,,,,
-Eelektross,148,stat_alignment,1,Modest,35.9%,Sp. Atk,Attack,,,,,,
-Eelektross,148,stat_alignment,2,Quiet,19.1%,Sp. Atk,Speed,,,,,,
-Eelektross,148,stat_alignment,3,Adamant,18.5%,Attack,Sp. Atk,,,,,,
+Eelektross,148,stat_alignment,1,Modest,36.0%,Sp. Atk,Attack,,,,,,
+Eelektross,148,stat_alignment,2,Quiet,19.0%,Sp. Atk,Speed,,,,,,
+Eelektross,148,stat_alignment,3,Adamant,18.4%,Attack,Sp. Atk,,,,,,
 Eelektross,148,stat_alignment,4,Brave,10.1%,Attack,Speed,,,,,,
 Eelektross,148,stat_alignment,5,Timid,3.9%,Speed,Attack,,,,,,
-Eelektross,148,stat_alignment,6,Jolly,3.3%,Speed,Sp. Atk,,,,,,
-Eelektross,148,stat_alignment,7,Calm,2.8%,Sp. Def,Attack,,,,,,
-Eelektross,148,stat_alignment,8,Careful,2.5%,Sp. Def,Sp. Atk,,,,,,
-Eelektross,148,stat_alignment,9,Serious,0.5%,,,,,,,,
-Eelektross,148,stat_alignment,10,Hasty,0.5%,Speed,Defense,,,,,,
-Eelektross,148,stat_points,1,,9.9%,,,32,0,2,32,0,0
-Eelektross,148,stat_points,2,,7.3%,,,32,0,0,32,2,0
-Eelektross,148,stat_points,3,,6.1%,,,2,0,0,32,0,32
+Eelektross,148,stat_alignment,6,Jolly,3.4%,Speed,Sp. Atk,,,,,,
+Eelektross,148,stat_alignment,7,Calm,2.7%,Sp. Def,Attack,,,,,,
+Eelektross,148,stat_alignment,8,Careful,2.6%,Sp. Def,Sp. Atk,,,,,,
+Eelektross,148,stat_alignment,9,Hasty,0.6%,Speed,Defense,,,,,,
+Eelektross,148,stat_alignment,10,Lonely,0.5%,Attack,Defense,,,,,,
+Eelektross,148,stat_points,1,,10.1%,,,32,0,2,32,0,0
+Eelektross,148,stat_points,2,,7.2%,,,32,0,0,32,2,0
+Eelektross,148,stat_points,3,,6.0%,,,2,0,0,32,0,32
 Eelektross,148,stat_points,4,,4.3%,,,2,32,0,0,0,32
-Eelektross,148,stat_points,5,,3.1%,,,32,0,1,32,1,0
+Eelektross,148,stat_points,5,,3.2%,,,32,0,1,32,1,0
 Eelektross,148,stat_points,6,,3.1%,,,30,0,4,32,0,0
 Eelektross,148,stat_points,7,,2.6%,,,32,32,2,0,0,0
 Eelektross,148,stat_points,8,,2.0%,,,0,0,20,19,12,15
-Eelektross,148,stat_points,9,,1.8%,,,32,32,1,0,1,0
-Eelektross,148,stat_points,10,,1.8%,,,32,32,0,0,2,0
+Eelektross,148,stat_points,9,,1.8%,,,32,32,0,0,2,0
+Eelektross,148,stat_points,10,,1.8%,,,32,32,1,0,1,0
 Eelektross,148,ability,1,Levitate,100.0%,,,,,,,,

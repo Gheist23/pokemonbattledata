@@ -1,6 +1,6 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Staraptor,17,move,1,Close Combat,99.0%,,,,,,,,
-Staraptor,17,move,2,Protect,90.8%,,,,,,,,
+Staraptor,17,move,2,Protect,90.7%,,,,,,,,
 Staraptor,17,move,3,Brave Bird,89.5%,,,,,,,,
 Staraptor,17,move,4,Roost,50.8%,,,,,,,,
 Staraptor,17,move,5,Tailwind,42.8%,,,,,,,,
@@ -9,7 +9,7 @@ Staraptor,17,move,7,Final Gambit,5.0%,,,,,,,,
 Staraptor,17,move,8,U-turn,4.1%,,,,,,,,
 Staraptor,17,move,9,Blaze Kick,3.4%,,,,,,,,
 Staraptor,17,move,10,Quick Attack,0.9%,,,,,,,,
-Staraptor,17,held_item,1,Staraptite,95.3%,,,,,,,,
+Staraptor,17,held_item,1,Staraptite,95.2%,,,,,,,,
 Staraptor,17,held_item,2,Choice Scarf,4.0%,,,,,,,,
 Staraptor,17,held_item,3,Life Orb,0.1%,,,,,,,,
 Staraptor,17,held_item,4,Focus Sash,0.1%,,,,,,,,
@@ -25,13 +25,13 @@ Staraptor,17,teammate,3,Whimsicott,,,,,,,,,
 Staraptor,17,teammate,4,Regidrago,,,,,,,,,
 Staraptor,17,teammate,5,Raichu,,,,,,,,,
 Staraptor,17,teammate,6,Primarina,,,,,,,,,
-Staraptor,17,teammate,7,Farigiraf,,,,,,,,,
-Staraptor,17,teammate,8,Gholdengo,,,,,,,,,
+Staraptor,17,teammate,7,Gholdengo,,,,,,,,,
+Staraptor,17,teammate,8,Farigiraf,,,,,,,,,
 Staraptor,17,teammate,9,Basculegion,,,,,,,,,
-Staraptor,17,teammate,10,Ninetales-Alola,,,,,,,,,
-Staraptor,17,stat_alignment,1,Jolly,78.9%,Speed,Sp. Atk,,,,,,
+Staraptor,17,teammate,10,Tyranitar,,,,,,,,,
+Staraptor,17,stat_alignment,1,Jolly,78.8%,Speed,Sp. Atk,,,,,,
 Staraptor,17,stat_alignment,2,Adamant,16.8%,Attack,Sp. Atk,,,,,,
-Staraptor,17,stat_alignment,3,Careful,2.2%,Sp. Def,Sp. Atk,,,,,,
+Staraptor,17,stat_alignment,3,Careful,2.3%,Sp. Def,Sp. Atk,,,,,,
 Staraptor,17,stat_alignment,4,Impish,0.5%,Defense,Sp. Atk,,,,,,
 Staraptor,17,stat_alignment,5,Brave,0.4%,Attack,Speed,,,,,,
 Staraptor,17,stat_alignment,6,Hasty,0.3%,Speed,Defense,,,,,,
@@ -42,7 +42,7 @@ Staraptor,17,stat_alignment,10,Timid,0.1%,Speed,Attack,,,,,,
 Staraptor,17,stat_points,1,,15.8%,,,2,32,0,0,0,32
 Staraptor,17,stat_points,2,,11.2%,,,29,1,0,0,4,32
 Staraptor,17,stat_points,3,,7.4%,,,32,2,0,0,0,32
-Staraptor,17,stat_points,4,,3.1%,,,4,28,0,0,2,32
+Staraptor,17,stat_points,4,,3.0%,,,4,28,0,0,2,32
 Staraptor,17,stat_points,5,,2.8%,,,32,0,0,0,2,32
 Staraptor,17,stat_points,6,,2.7%,,,0,32,0,0,2,32
 Staraptor,17,stat_points,7,,2.7%,,,29,1,2,0,2,32

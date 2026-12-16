@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Hydreigon,61,move,1,Dark Pulse,96.7%,,,,,,,,
-Hydreigon,61,move,2,Draco Meteor,84.4%,,,,,,,,
+Hydreigon,61,move,2,Draco Meteor,84.3%,,,,,,,,
 Hydreigon,61,move,3,Flamethrower,69.5%,,,,,,,,
-Hydreigon,61,move,4,U-turn,58.8%,,,,,,,,
+Hydreigon,61,move,4,U-turn,58.9%,,,,,,,,
 Hydreigon,61,move,5,Earth Power,16.5%,,,,,,,,
 Hydreigon,61,move,6,Fire Blast,15.5%,,,,,,,,
 Hydreigon,61,move,7,Taunt,7.4%,,,,,,,,
-Hydreigon,61,move,8,Roost,7.3%,,,,,,,,
+Hydreigon,61,move,8,Roost,7.4%,,,,,,,,
 Hydreigon,61,move,9,Flash Cannon,7.1%,,,,,,,,
 Hydreigon,61,move,10,Nasty Plot,6.0%,,,,,,,,
 Hydreigon,61,held_item,1,Choice Scarf,55.2%,,,,,,,,
@@ -34,7 +34,7 @@ Hydreigon,61,stat_alignment,2,Timid,33.2%,Speed,Attack,,,,,,
 Hydreigon,61,stat_alignment,3,Bold,2.1%,Defense,Attack,,,,,,
 Hydreigon,61,stat_alignment,4,Calm,1.1%,Sp. Def,Attack,,,,,,
 Hydreigon,61,stat_alignment,5,Mild,0.6%,Sp. Atk,Defense,,,,,,
-Hydreigon,61,stat_alignment,6,Hasty,0.3%,Speed,Defense,,,,,,
+Hydreigon,61,stat_alignment,6,Hasty,0.4%,Speed,Defense,,,,,,
 Hydreigon,61,stat_alignment,7,Naive,0.3%,Speed,Sp. Def,,,,,,
 Hydreigon,61,stat_alignment,8,Adamant,0.3%,Attack,Sp. Atk,,,,,,
 Hydreigon,61,stat_alignment,9,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
@@ -44,7 +44,7 @@ Hydreigon,61,stat_points,2,,4.7%,,,0,0,2,32,0,32
 Hydreigon,61,stat_points,3,,4.6%,,,0,0,0,32,2,32
 Hydreigon,61,stat_points,4,,3.4%,,,0,0,1,32,1,32
 Hydreigon,61,stat_points,5,,1.3%,,,32,0,2,32,0,0
-Hydreigon,61,stat_points,6,,1.2%,,,0,0,0,32,0,32
+Hydreigon,61,stat_points,6,,1.1%,,,0,0,0,32,0,32
 Hydreigon,61,stat_points,7,,0.9%,,,32,0,0,32,2,0
 Hydreigon,61,stat_points,8,,0.9%,,,1,0,0,32,1,32
 Hydreigon,61,stat_points,9,,0.8%,,,32,0,0,32,0,2

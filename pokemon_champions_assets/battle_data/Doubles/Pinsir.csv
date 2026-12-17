@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pinsir,240,move,1,Storm Throw,52.0%,,,,,,,,
-Pinsir,240,move,2,Body Slam,49.5%,,,,,,,,
+Pinsir,240,move,1,Storm Throw,52.1%,,,,,,,,
+Pinsir,240,move,2,Body Slam,49.7%,,,,,,,,
 Pinsir,240,move,3,Feint,43.8%,,,,,,,,
-Pinsir,240,move,4,Protect,29.8%,,,,,,,,
-Pinsir,240,move,5,Detect,26.6%,,,,,,,,
+Pinsir,240,move,4,Protect,30.2%,,,,,,,,
+Pinsir,240,move,5,Detect,26.8%,,,,,,,,
 Pinsir,240,move,6,X-Scissor,26.4%,,,,,,,,
-Pinsir,240,move,7,Close Combat,19.6%,,,,,,,,
-Pinsir,240,move,8,Quick Attack,16.4%,,,,,,,,
-Pinsir,240,move,9,Lunge,15.7%,,,,,,,,
+Pinsir,240,move,7,Close Combat,19.7%,,,,,,,,
+Pinsir,240,move,8,Quick Attack,16.6%,,,,,,,,
+Pinsir,240,move,9,Lunge,16.2%,,,,,,,,
 Pinsir,240,move,10,Earthquake,13.1%,,,,,,,,
-Pinsir,240,held_item,1,Pinsirite,80.3%,,,,,,,,
-Pinsir,240,held_item,2,Psychic Seed,2.7%,,,,,,,,
+Pinsir,240,held_item,1,Pinsirite,80.6%,,,,,,,,
+Pinsir,240,held_item,2,Psychic Seed,2.6%,,,,,,,,
 Pinsir,240,held_item,3,Assault Vest,1.0%,,,,,,,,
 Pinsir,240,held_item,4,Focus Sash,0.9%,,,,,,,,
 Pinsir,240,held_item,5,Choice Scarf,0.5%,,,,,,,,
 Pinsir,240,held_item,6,Adrenaline Orb,0.4%,,,,,,,,
 Pinsir,240,held_item,7,Sitrus Berry,0.3%,,,,,,,,
 Pinsir,240,held_item,8,Quick Claw,0.3%,,,,,,,,
-Pinsir,240,held_item,9,Yache Berry,0.3%,,,,,,,,
-Pinsir,240,held_item,10,Bright Powder,0.2%,,,,,,,,
+Pinsir,240,held_item,9,Life Orb,0.3%,,,,,,,,
+Pinsir,240,held_item,10,Yache Berry,0.3%,,,,,,,,
 Pinsir,240,teammate,1,Whimsicott,,,,,,,,,
 Pinsir,240,teammate,2,Talonflame,,,,,,,,,
 Pinsir,240,teammate,3,Metagross,,,,,,,,,
@@ -29,26 +29,26 @@ Pinsir,240,teammate,7,Porygon-Z,,,,,,,,,
 Pinsir,240,teammate,8,Kangaskhan,,,,,,,,,
 Pinsir,240,teammate,9,Regieleki,,,,,,,,,
 Pinsir,240,teammate,10,Volcarona,,,,,,,,,
-Pinsir,240,stat_alignment,1,Jolly,61.3%,Speed,Sp. Atk,,,,,,
-Pinsir,240,stat_alignment,2,Adamant,19.4%,Attack,Sp. Atk,,,,,,
-Pinsir,240,stat_alignment,3,Lonely,12.3%,Attack,Defense,,,,,,
-Pinsir,240,stat_alignment,4,Timid,2.1%,Speed,Attack,,,,,,
-Pinsir,240,stat_alignment,5,Brave,2.1%,Attack,Speed,,,,,,
+Pinsir,240,stat_alignment,1,Jolly,61.2%,Speed,Sp. Atk,,,,,,
+Pinsir,240,stat_alignment,2,Adamant,19.5%,Attack,Sp. Atk,,,,,,
+Pinsir,240,stat_alignment,3,Lonely,12.0%,Attack,Defense,,,,,,
+Pinsir,240,stat_alignment,4,Timid,2.4%,Speed,Attack,,,,,,
+Pinsir,240,stat_alignment,5,Brave,2.0%,Attack,Speed,,,,,,
 Pinsir,240,stat_alignment,6,Impish,0.8%,Defense,Sp. Atk,,,,,,
 Pinsir,240,stat_alignment,7,Careful,0.8%,Sp. Def,Sp. Atk,,,,,,
 Pinsir,240,stat_alignment,8,Naive,0.5%,Speed,Sp. Def,,,,,,
 Pinsir,240,stat_alignment,9,Sassy,0.4%,Sp. Def,Speed,,,,,,
 Pinsir,240,stat_alignment,10,Lax,0.2%,Defense,Sp. Def,,,,,,
-Pinsir,240,stat_points,1,,38.4%,,,2,32,0,0,0,32
-Pinsir,240,stat_points,2,,13.6%,,,32,32,0,0,0,2
-Pinsir,240,stat_points,3,,8.3%,,,32,0,2,0,0,32
-Pinsir,240,stat_points,4,,5.4%,,,0,32,2,0,0,32
+Pinsir,240,stat_points,1,,38.1%,,,2,32,0,0,0,32
+Pinsir,240,stat_points,2,,13.3%,,,32,32,0,0,0,2
+Pinsir,240,stat_points,3,,8.2%,,,32,0,2,0,0,32
+Pinsir,240,stat_points,4,,5.7%,,,0,32,2,0,0,32
 Pinsir,240,stat_points,5,,2.9%,,,21,10,0,0,32,3
 Pinsir,240,stat_points,6,,2.4%,,,0,32,0,0,2,32
-Pinsir,240,stat_points,7,,2.3%,,,15,19,0,0,14,18
+Pinsir,240,stat_points,7,,2.4%,,,15,19,0,0,14,18
 Pinsir,240,stat_points,8,,1.8%,,,11,25,0,0,0,30
 Pinsir,240,stat_points,9,,1.6%,,,0,32,0,0,0,32
-Pinsir,240,stat_points,10,,1.5%,,,32,32,0,0,0,0
-Pinsir,240,ability,1,Hyper Cutter,62.9%,,,,,,,,
-Pinsir,240,ability,2,Moxie,20.5%,,,,,,,,
-Pinsir,240,ability,3,Mold Breaker,16.6%,,,,,,,,
+Pinsir,240,stat_points,10,,1.4%,,,32,32,0,0,0,0
+Pinsir,240,ability,1,Hyper Cutter,63.1%,,,,,,,,
+Pinsir,240,ability,2,Moxie,20.6%,,,,,,,,
+Pinsir,240,ability,3,Mold Breaker,16.4%,,,,,,,,

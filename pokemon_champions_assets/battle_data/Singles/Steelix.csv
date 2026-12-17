@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Steelix,187,move,1,Earthquake,72.6%,,,,,,,,
 Steelix,187,move,2,Body Press,62.6%,,,,,,,,
-Steelix,187,move,3,Heavy Slam,45.1%,,,,,,,,
+Steelix,187,move,3,Heavy Slam,45.0%,,,,,,,,
 Steelix,187,move,4,Stealth Rock,37.1%,,,,,,,,
-Steelix,187,move,5,Iron Defense,27.6%,,,,,,,,
-Steelix,187,move,6,Dragon Tail,15.6%,,,,,,,,
+Steelix,187,move,5,Iron Defense,27.7%,,,,,,,,
+Steelix,187,move,6,Dragon Tail,15.7%,,,,,,,,
 Steelix,187,move,7,Ice Fang,15.3%,,,,,,,,
 Steelix,187,move,8,Fire Fang,11.4%,,,,,,,,
-Steelix,187,move,9,Gyro Ball,10.2%,,,,,,,,
+Steelix,187,move,9,Gyro Ball,10.3%,,,,,,,,
 Steelix,187,move,10,Iron Tail,10.0%,,,,,,,,
-Steelix,187,held_item,1,Steelixite,30.7%,,,,,,,,
-Steelix,187,held_item,2,Leftovers,13.1%,,,,,,,,
-Steelix,187,held_item,3,Sitrus Berry,12.0%,,,,,,,,
-Steelix,187,held_item,4,Rocky Helmet,10.3%,,,,,,,,
-Steelix,187,held_item,5,Life Orb,10.1%,,,,,,,,
-Steelix,187,held_item,6,Choice Band,5.0%,,,,,,,,
+Steelix,187,held_item,1,Steelixite,30.8%,,,,,,,,
+Steelix,187,held_item,2,Leftovers,13.0%,,,,,,,,
+Steelix,187,held_item,3,Sitrus Berry,11.9%,,,,,,,,
+Steelix,187,held_item,4,Rocky Helmet,10.2%,,,,,,,,
+Steelix,187,held_item,5,Life Orb,10.2%,,,,,,,,
+Steelix,187,held_item,6,Choice Band,4.9%,,,,,,,,
 Steelix,187,held_item,7,Quick Claw,4.3%,,,,,,,,
-Steelix,187,held_item,8,Weakness Policy,3.2%,,,,,,,,
+Steelix,187,held_item,8,Weakness Policy,3.3%,,,,,,,,
 Steelix,187,held_item,9,Assault Vest,2.1%,,,,,,,,
-Steelix,187,held_item,10,Air Balloon,1.7%,,,,,,,,
+Steelix,187,held_item,10,Red Card,1.7%,,,,,,,,
 Steelix,187,teammate,1,Charizard,,,,,,,,,
 Steelix,187,teammate,2,Gyarados,,,,,,,,,
 Steelix,187,teammate,3,Tyranitar,,,,,,,,,
@@ -29,9 +29,9 @@ Steelix,187,teammate,7,Raichu,,,,,,,,,
 Steelix,187,teammate,8,Azumarill,,,,,,,,,
 Steelix,187,teammate,9,Gengar,,,,,,,,,
 Steelix,187,teammate,10,Whimsicott,,,,,,,,,
-Steelix,187,stat_alignment,1,Adamant,37.6%,Attack,Sp. Atk,,,,,,
-Steelix,187,stat_alignment,2,Impish,29.9%,Defense,Sp. Atk,,,,,,
-Steelix,187,stat_alignment,3,Careful,10.8%,Sp. Def,Sp. Atk,,,,,,
+Steelix,187,stat_alignment,1,Adamant,37.5%,Attack,Sp. Atk,,,,,,
+Steelix,187,stat_alignment,2,Impish,30.0%,Defense,Sp. Atk,,,,,,
+Steelix,187,stat_alignment,3,Careful,10.9%,Sp. Def,Sp. Atk,,,,,,
 Steelix,187,stat_alignment,4,Brave,7.2%,Attack,Speed,,,,,,
 Steelix,187,stat_alignment,5,Relaxed,6.6%,Defense,Speed,,,,,,
 Steelix,187,stat_alignment,6,Jolly,2.8%,Speed,Sp. Atk,,,,,,
@@ -39,16 +39,16 @@ Steelix,187,stat_alignment,7,Sassy,2.5%,Sp. Def,Speed,,,,,,
 Steelix,187,stat_alignment,8,Bold,1.0%,Defense,Attack,,,,,,
 Steelix,187,stat_alignment,9,Quiet,0.9%,Sp. Atk,Speed,,,,,,
 Steelix,187,stat_alignment,10,Lonely,0.2%,Attack,Defense,,,,,,
-Steelix,187,stat_points,1,,15.4%,,,32,0,32,0,2,0
-Steelix,187,stat_points,2,,14.7%,,,32,32,0,0,0,2
+Steelix,187,stat_points,1,,15.3%,,,32,0,32,0,2,0
+Steelix,187,stat_points,2,,14.5%,,,32,32,0,0,0,2
 Steelix,187,stat_points,3,,7.6%,,,2,32,32,0,0,0
-Steelix,187,stat_points,4,,7.2%,,,32,32,2,0,0,0
-Steelix,187,stat_points,5,,5.4%,,,32,32,0,0,2,0
+Steelix,187,stat_points,4,,7.3%,,,32,32,2,0,0,0
+Steelix,187,stat_points,5,,5.3%,,,32,32,0,0,2,0
 Steelix,187,stat_points,6,,5.1%,,,31,32,3,0,0,0
 Steelix,187,stat_points,7,,4.6%,,,32,0,2,0,32,0
 Steelix,187,stat_points,8,,4.5%,,,32,2,32,0,0,0
 Steelix,187,stat_points,9,,3.3%,,,31,32,0,0,3,0
-Steelix,187,stat_points,10,,1.9%,,,31,0,3,0,32,0
-Steelix,187,ability,1,Sturdy,74.4%,,,,,,,,
+Steelix,187,stat_points,10,,1.8%,,,31,0,3,0,32,0
+Steelix,187,ability,1,Sturdy,74.3%,,,,,,,,
 Steelix,187,ability,2,Sheer Force,19.5%,,,,,,,,
 Steelix,187,ability,3,Rock Head,6.1%,,,,,,,,

@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Vaporeon,126,move,1,Scald,65.1%,,,,,,,,
-Vaporeon,126,move,2,Wish,49.1%,,,,,,,,
+Vaporeon,126,move,2,Wish,49.2%,,,,,,,,
 Vaporeon,126,move,3,Flip Turn,36.5%,,,,,,,,
 Vaporeon,126,move,4,Calm Mind,36.4%,,,,,,,,
-Vaporeon,126,move,5,Acid Armor,36.1%,,,,,,,,
-Vaporeon,126,move,6,Protect,31.6%,,,,,,,,
-Vaporeon,126,move,7,Yawn,31.1%,,,,,,,,
-Vaporeon,126,move,8,Baton Pass,26.1%,,,,,,,,
-Vaporeon,126,move,9,Ice Beam,25.6%,,,,,,,,
+Vaporeon,126,move,5,Acid Armor,36.2%,,,,,,,,
+Vaporeon,126,move,6,Protect,31.5%,,,,,,,,
+Vaporeon,126,move,7,Yawn,31.2%,,,,,,,,
+Vaporeon,126,move,8,Baton Pass,26.2%,,,,,,,,
+Vaporeon,126,move,9,Ice Beam,25.5%,,,,,,,,
 Vaporeon,126,move,10,Aqua Ring,11.1%,,,,,,,,
 Vaporeon,126,held_item,1,Leftovers,57.0%,,,,,,,,
 Vaporeon,126,held_item,2,Sitrus Berry,17.2%,,,,,,,,
@@ -15,21 +15,21 @@ Vaporeon,126,held_item,3,Chesto Berry,8.6%,,,,,,,,
 Vaporeon,126,held_item,4,Rocky Helmet,3.1%,,,,,,,,
 Vaporeon,126,held_item,5,Choice Scarf,3.1%,,,,,,,,
 Vaporeon,126,held_item,6,Assault Vest,2.2%,,,,,,,,
-Vaporeon,126,held_item,7,Choice Specs,1.5%,,,,,,,,
+Vaporeon,126,held_item,7,Choice Specs,1.4%,,,,,,,,
 Vaporeon,126,held_item,8,Mystic Water,0.9%,,,,,,,,
 Vaporeon,126,held_item,9,Mirror Herb,0.9%,,,,,,,,
-Vaporeon,126,held_item,10,Weakness Policy,0.8%,,,,,,,,
+Vaporeon,126,held_item,10,Weakness Policy,0.9%,,,,,,,,
 Vaporeon,126,teammate,1,Garchomp,,,,,,,,,
 Vaporeon,126,teammate,2,Golisopod,,,,,,,,,
 Vaporeon,126,teammate,3,Sylveon,,,,,,,,,
 Vaporeon,126,teammate,4,Latias,,,,,,,,,
 Vaporeon,126,teammate,5,Umbreon,,,,,,,,,
 Vaporeon,126,teammate,6,Clefable,,,,,,,,,
-Vaporeon,126,teammate,7,Gliscor,,,,,,,,,
-Vaporeon,126,teammate,8,Heatran,,,,,,,,,
+Vaporeon,126,teammate,7,Heatran,,,,,,,,,
+Vaporeon,126,teammate,8,Gliscor,,,,,,,,,
 Vaporeon,126,teammate,9,Archaludon,,,,,,,,,
 Vaporeon,126,teammate,10,Meowscarada,,,,,,,,,
-Vaporeon,126,stat_alignment,1,Bold,38.9%,Defense,Attack,,,,,,
+Vaporeon,126,stat_alignment,1,Bold,39.0%,Defense,Attack,,,,,,
 Vaporeon,126,stat_alignment,2,Relaxed,21.6%,Defense,Speed,,,,,,
 Vaporeon,126,stat_alignment,3,Calm,18.0%,Sp. Def,Attack,,,,,,
 Vaporeon,126,stat_alignment,4,Modest,11.0%,Sp. Atk,Attack,,,,,,
@@ -40,13 +40,13 @@ Vaporeon,126,stat_alignment,8,Timid,0.7%,Speed,Attack,,,,,,
 Vaporeon,126,stat_alignment,9,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
 Vaporeon,126,stat_alignment,10,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Vaporeon,126,stat_points,1,,29.6%,,,32,0,32,0,2,0
-Vaporeon,126,stat_points,2,,6.7%,,,32,0,2,0,32,0
+Vaporeon,126,stat_points,2,,6.8%,,,32,0,2,0,32,0
 Vaporeon,126,stat_points,3,,3.2%,,,2,0,32,0,32,0
 Vaporeon,126,stat_points,4,,3.0%,,,32,0,0,12,0,22
-Vaporeon,126,stat_points,5,,2.9%,,,32,0,32,0,0,2
+Vaporeon,126,stat_points,5,,2.8%,,,32,0,32,0,0,2
 Vaporeon,126,stat_points,6,,2.5%,,,32,0,32,2,0,0
 Vaporeon,126,stat_points,7,,2.4%,,,32,0,30,0,4,0
-Vaporeon,126,stat_points,8,,2.4%,,,32,0,32,0,0,0
+Vaporeon,126,stat_points,8,,2.3%,,,32,0,32,0,0,0
 Vaporeon,126,stat_points,9,,2.2%,,,32,0,0,2,32,0
 Vaporeon,126,stat_points,10,,2.0%,,,32,0,20,0,14,0
 Vaporeon,126,ability,1,Water Absorb,97.2%,,,,,,,,

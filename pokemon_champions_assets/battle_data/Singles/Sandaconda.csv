@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Sandaconda,229,move,1,Earthquake,73.5%,,,,,,,,
-Sandaconda,229,move,2,Stealth Rock,65.1%,,,,,,,,
+Sandaconda,229,move,2,Stealth Rock,65.0%,,,,,,,,
 Sandaconda,229,move,3,Glare,64.2%,,,,,,,,
-Sandaconda,229,move,4,Endeavor,41.1%,,,,,,,,
-Sandaconda,229,move,5,Coil,20.5%,,,,,,,,
-Sandaconda,229,move,6,Minimize,16.3%,,,,,,,,
-Sandaconda,229,move,7,Rock Tomb,15.7%,,,,,,,,
-Sandaconda,229,move,8,Rest,15.7%,,,,,,,,
-Sandaconda,229,move,9,Body Press,10.9%,,,,,,,,
-Sandaconda,229,move,10,Stone Edge,8.7%,,,,,,,,
-Sandaconda,229,held_item,1,Focus Sash,38.7%,,,,,,,,
+Sandaconda,229,move,4,Endeavor,41.0%,,,,,,,,
+Sandaconda,229,move,5,Coil,20.6%,,,,,,,,
+Sandaconda,229,move,6,Minimize,16.4%,,,,,,,,
+Sandaconda,229,move,7,Rest,15.9%,,,,,,,,
+Sandaconda,229,move,8,Rock Tomb,15.8%,,,,,,,,
+Sandaconda,229,move,9,Body Press,10.8%,,,,,,,,
+Sandaconda,229,move,10,Stone Edge,8.8%,,,,,,,,
+Sandaconda,229,held_item,1,Focus Sash,38.5%,,,,,,,,
 Sandaconda,229,held_item,2,Leftovers,10.4%,,,,,,,,
-Sandaconda,229,held_item,3,Smooth Rock,10.1%,,,,,,,,
+Sandaconda,229,held_item,3,Smooth Rock,10.3%,,,,,,,,
 Sandaconda,229,held_item,4,Sitrus Berry,9.4%,,,,,,,,
 Sandaconda,229,held_item,5,Rocky Helmet,6.6%,,,,,,,,
-Sandaconda,229,held_item,6,Choice Scarf,6.4%,,,,,,,,
-Sandaconda,229,held_item,7,Bright Powder,6.4%,,,,,,,,
+Sandaconda,229,held_item,6,Bright Powder,6.5%,,,,,,,,
+Sandaconda,229,held_item,7,Choice Scarf,6.3%,,,,,,,,
 Sandaconda,229,held_item,8,Scope Lens,2.1%,,,,,,,,
 Sandaconda,229,held_item,9,Red Card,1.7%,,,,,,,,
 Sandaconda,229,held_item,10,Lum Berry,1.5%,,,,,,,,
@@ -27,28 +27,28 @@ Sandaconda,229,teammate,5,Heatran,,,,,,,,,
 Sandaconda,229,teammate,6,Gholdengo,,,,,,,,,
 Sandaconda,229,teammate,7,Dragonite,,,,,,,,,
 Sandaconda,229,teammate,8,Archaludon,,,,,,,,,
-Sandaconda,229,teammate,9,Salamence,,,,,,,,,
-Sandaconda,229,teammate,10,Houndstone,,,,,,,,,
-Sandaconda,229,stat_alignment,1,Jolly,30.9%,Speed,Sp. Atk,,,,,,
-Sandaconda,229,stat_alignment,2,Careful,23.9%,Sp. Def,Sp. Atk,,,,,,
-Sandaconda,229,stat_alignment,3,Impish,23.0%,Defense,Sp. Atk,,,,,,
-Sandaconda,229,stat_alignment,4,Adamant,17.5%,Attack,Sp. Atk,,,,,,
+Sandaconda,229,teammate,9,Houndstone,,,,,,,,,
+Sandaconda,229,teammate,10,Salamence,,,,,,,,,
+Sandaconda,229,stat_alignment,1,Jolly,30.8%,Speed,Sp. Atk,,,,,,
+Sandaconda,229,stat_alignment,2,Careful,24.0%,Sp. Def,Sp. Atk,,,,,,
+Sandaconda,229,stat_alignment,3,Impish,23.2%,Defense,Sp. Atk,,,,,,
+Sandaconda,229,stat_alignment,4,Adamant,17.4%,Attack,Sp. Atk,,,,,,
 Sandaconda,229,stat_alignment,5,Naughty,1.1%,Attack,Sp. Def,,,,,,
 Sandaconda,229,stat_alignment,6,Hasty,0.9%,Speed,Defense,,,,,,
 Sandaconda,229,stat_alignment,7,Relaxed,0.8%,Defense,Speed,,,,,,
 Sandaconda,229,stat_alignment,8,Brave,0.4%,Attack,Speed,,,,,,
 Sandaconda,229,stat_alignment,9,Sassy,0.4%,Sp. Def,Speed,,,,,,
 Sandaconda,229,stat_alignment,10,Serious,0.4%,,,,,,,,
-Sandaconda,229,stat_points,1,,22.6%,,,2,32,0,0,0,32
+Sandaconda,229,stat_points,1,,22.5%,,,2,32,0,0,0,32
 Sandaconda,229,stat_points,2,,12.0%,,,32,0,2,0,32,0
 Sandaconda,229,stat_points,3,,6.4%,,,32,0,32,0,2,0
 Sandaconda,229,stat_points,4,,5.6%,,,0,32,2,0,0,32
-Sandaconda,229,stat_points,5,,3.3%,,,32,2,32,0,0,0
+Sandaconda,229,stat_points,5,,3.5%,,,32,2,32,0,0,0
 Sandaconda,229,stat_points,6,,2.8%,,,1,32,0,0,0,32
 Sandaconda,229,stat_points,7,,2.5%,,,0,32,0,0,2,32
 Sandaconda,229,stat_points,8,,2.2%,,,32,0,32,0,0,2
-Sandaconda,229,stat_points,9,,2.2%,,,32,1,1,0,32,0
+Sandaconda,229,stat_points,9,,2.1%,,,32,1,1,0,32,0
 Sandaconda,229,stat_points,10,,1.8%,,,0,32,0,0,0,32
-Sandaconda,229,ability,1,Sand Spit,72.8%,,,,,,,,
+Sandaconda,229,ability,1,Sand Spit,72.7%,,,,,,,,
 Sandaconda,229,ability,2,Shed Skin,23.6%,,,,,,,,
-Sandaconda,229,ability,3,Sand Veil,3.6%,,,,,,,,
+Sandaconda,229,ability,3,Sand Veil,3.7%,,,,,,,,

@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Greninja,58,move,1,Ice Beam,89.1%,,,,,,,,
-Greninja,58,move,2,Dark Pulse,80.0%,,,,,,,,
+Greninja,58,move,2,Dark Pulse,79.9%,,,,,,,,
 Greninja,58,move,3,Sludge Wave,74.3%,,,,,,,,
 Greninja,58,move,4,Surf,40.0%,,,,,,,,
 Greninja,58,move,5,Water Shuriken,34.6%,,,,,,,,
-Greninja,58,move,6,Grass Knot,16.1%,,,,,,,,
+Greninja,58,move,6,Grass Knot,16.2%,,,,,,,,
 Greninja,58,move,7,Hydro Pump,10.7%,,,,,,,,
 Greninja,58,move,8,Mud Shot,8.5%,,,,,,,,
 Greninja,58,move,9,Counter,7.9%,,,,,,,,
@@ -37,7 +37,7 @@ Greninja,58,stat_alignment,5,Hasty,1.8%,Speed,Defense,,,,,,
 Greninja,58,stat_alignment,6,Mild,1.1%,Sp. Atk,Defense,,,,,,
 Greninja,58,stat_alignment,7,Jolly,1.0%,Speed,Sp. Atk,,,,,,
 Greninja,58,stat_alignment,8,Adamant,0.6%,Attack,Sp. Atk,,,,,,
-Greninja,58,stat_alignment,9,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Greninja,58,stat_alignment,9,Naughty,0.6%,Attack,Sp. Def,,,,,,
 Greninja,58,stat_alignment,10,Bold,0.2%,Defense,Attack,,,,,,
 Greninja,58,stat_points,1,,64.1%,,,2,0,0,32,0,32
 Greninja,58,stat_points,2,,7.4%,,,0,0,2,32,0,32

@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Chimecho,158,move,1,Recover,88.6%,,,,,,,,
-Chimecho,158,move,2,Cosmic Power,43.7%,,,,,,,,
+Chimecho,158,move,2,Cosmic Power,43.8%,,,,,,,,
 Chimecho,158,move,3,Psychic Noise,43.4%,,,,,,,,
 Chimecho,158,move,4,Calm Mind,41.2%,,,,,,,,
 Chimecho,158,move,5,Stored Power,33.4%,,,,,,,,
 Chimecho,158,move,6,Boomburst,23.7%,,,,,,,,
 Chimecho,158,move,7,Flash Cannon,18.0%,,,,,,,,
-Chimecho,158,move,8,Dazzling Gleam,12.9%,,,,,,,,
+Chimecho,158,move,8,Dazzling Gleam,12.8%,,,,,,,,
 Chimecho,158,move,9,Baton Pass,12.2%,,,,,,,,
 Chimecho,158,move,10,Charge Beam,11.0%,,,,,,,,
 Chimecho,158,held_item,1,Chimechite,95.1%,,,,,,,,
@@ -17,8 +17,8 @@ Chimecho,158,held_item,5,Focus Sash,0.5%,,,,,,,,
 Chimecho,158,held_item,6,Lum Berry,0.2%,,,,,,,,
 Chimecho,158,held_item,7,Red Card,0.2%,,,,,,,,
 Chimecho,158,held_item,8,Heat Rock,0.1%,,,,,,,,
-Chimecho,158,held_item,9,Weakness Policy,0.1%,,,,,,,,
-Chimecho,158,held_item,10,Life Orb,0.1%,,,,,,,,
+Chimecho,158,held_item,9,Life Orb,0.1%,,,,,,,,
+Chimecho,158,held_item,10,Weakness Policy,0.1%,,,,,,,,
 Chimecho,158,teammate,1,Garchomp,,,,,,,,,
 Chimecho,158,teammate,2,Gliscor,,,,,,,,,
 Chimecho,158,teammate,3,Primarina,,,,,,,,,
@@ -29,7 +29,7 @@ Chimecho,158,teammate,7,Tyranitar,,,,,,,,,
 Chimecho,158,teammate,8,Regieleki,,,,,,,,,
 Chimecho,158,teammate,9,Meowscarada,,,,,,,,,
 Chimecho,158,teammate,10,Emboar,,,,,,,,,
-Chimecho,158,stat_alignment,1,Bold,53.2%,Defense,Attack,,,,,,
+Chimecho,158,stat_alignment,1,Bold,53.3%,Defense,Attack,,,,,,
 Chimecho,158,stat_alignment,2,Modest,21.8%,Sp. Atk,Attack,,,,,,
 Chimecho,158,stat_alignment,3,Calm,20.4%,Sp. Def,Attack,,,,,,
 Chimecho,158,stat_alignment,4,Relaxed,1.6%,Defense,Speed,,,,,,
@@ -47,6 +47,6 @@ Chimecho,158,stat_points,5,,2.9%,,,32,0,32,2,0,0
 Chimecho,158,stat_points,6,,2.9%,,,31,0,32,0,3,0
 Chimecho,158,stat_points,7,,2.3%,,,2,0,32,0,32,0
 Chimecho,158,stat_points,8,,2.3%,,,32,0,21,5,0,8
-Chimecho,158,stat_points,9,,2.0%,,,32,0,20,1,5,8
+Chimecho,158,stat_points,9,,2.1%,,,32,0,20,1,5,8
 Chimecho,158,stat_points,10,,1.8%,,,32,0,2,32,0,0
 Chimecho,158,ability,1,Levitate,100.0%,,,,,,,,

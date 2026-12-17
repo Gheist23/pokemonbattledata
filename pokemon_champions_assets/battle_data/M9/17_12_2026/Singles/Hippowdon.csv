@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Hippowdon,11,move,1,Earthquake,97.4%,,,,,,,,
 Hippowdon,11,move,2,Yawn,95.1%,,,,,,,,
-Hippowdon,11,move,3,Stealth Rock,82.7%,,,,,,,,
-Hippowdon,11,move,4,Slack Off,50.5%,,,,,,,,
-Hippowdon,11,move,5,Whirlwind,47.1%,,,,,,,,
+Hippowdon,11,move,3,Stealth Rock,82.6%,,,,,,,,
+Hippowdon,11,move,4,Slack Off,50.6%,,,,,,,,
+Hippowdon,11,move,5,Whirlwind,47.0%,,,,,,,,
 Hippowdon,11,move,6,Ice Fang,11.4%,,,,,,,,
 Hippowdon,11,move,7,Protect,7.0%,,,,,,,,
 Hippowdon,11,move,8,Roar,2.6%,,,,,,,,
-Hippowdon,11,move,9,Fire Fang,1.8%,,,,,,,,
+Hippowdon,11,move,9,Fire Fang,1.9%,,,,,,,,
 Hippowdon,11,move,10,Rock Tomb,1.1%,,,,,,,,
-Hippowdon,11,held_item,1,Sitrus Berry,57.2%,,,,,,,,
+Hippowdon,11,held_item,1,Sitrus Berry,57.1%,,,,,,,,
 Hippowdon,11,held_item,2,Leftovers,22.9%,,,,,,,,
 Hippowdon,11,held_item,3,Rocky Helmet,18.2%,,,,,,,,
 Hippowdon,11,held_item,4,Smooth Rock,0.5%,,,,,,,,
@@ -29,7 +29,7 @@ Hippowdon,11,teammate,7,Meowscarada,,,,,,,,,
 Hippowdon,11,teammate,8,Garchomp,,,,,,,,,
 Hippowdon,11,teammate,9,Heatran,,,,,,,,,
 Hippowdon,11,teammate,10,Dragonite,,,,,,,,,
-Hippowdon,11,stat_alignment,1,Impish,69.6%,Defense,Sp. Atk,,,,,,
+Hippowdon,11,stat_alignment,1,Impish,69.5%,Defense,Sp. Atk,,,,,,
 Hippowdon,11,stat_alignment,2,Careful,21.9%,Sp. Def,Sp. Atk,,,,,,
 Hippowdon,11,stat_alignment,3,Relaxed,4.7%,Defense,Speed,,,,,,
 Hippowdon,11,stat_alignment,4,Sassy,1.2%,Sp. Def,Speed,,,,,,
@@ -38,9 +38,9 @@ Hippowdon,11,stat_alignment,6,Adamant,1.0%,Attack,Sp. Atk,,,,,,
 Hippowdon,11,stat_alignment,7,Calm,0.3%,Sp. Def,Attack,,,,,,
 Hippowdon,11,stat_alignment,8,Brave,0.1%,Attack,Speed,,,,,,
 Hippowdon,11,stat_alignment,9,Jolly,0.0%,Speed,Sp. Atk,,,,,,
-Hippowdon,11,stat_alignment,10,Naughty,0.0%,Attack,Sp. Def,,,,,,
-Hippowdon,11,stat_points,1,,24.3%,,,32,0,2,0,32,0
-Hippowdon,11,stat_points,2,,20.5%,,,32,0,32,0,2,0
+Hippowdon,11,stat_alignment,10,Lax,0.0%,Defense,Sp. Def,,,,,,
+Hippowdon,11,stat_points,1,,24.2%,,,32,0,2,0,32,0
+Hippowdon,11,stat_points,2,,20.6%,,,32,0,32,0,2,0
 Hippowdon,11,stat_points,3,,10.2%,,,32,0,12,0,22,0
 Hippowdon,11,stat_points,4,,6.7%,,,32,0,22,0,12,0
 Hippowdon,11,stat_points,5,,2.8%,,,32,0,6,0,28,0

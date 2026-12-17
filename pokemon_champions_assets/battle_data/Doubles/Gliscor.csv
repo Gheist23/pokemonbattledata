@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gliscor,73,move,1,Protect,80.6%,,,,,,,,
-Gliscor,73,move,2,High Horsepower,77.6%,,,,,,,,
+Gliscor,73,move,1,Protect,80.5%,,,,,,,,
+Gliscor,73,move,2,High Horsepower,77.5%,,,,,,,,
 Gliscor,73,move,3,Tailwind,49.5%,,,,,,,,
-Gliscor,73,move,4,Dual Wingbeat,49.2%,,,,,,,,
-Gliscor,73,move,5,Earthquake,19.7%,,,,,,,,
+Gliscor,73,move,4,Dual Wingbeat,49.1%,,,,,,,,
+Gliscor,73,move,5,Earthquake,19.8%,,,,,,,,
 Gliscor,73,move,6,Swords Dance,15.4%,,,,,,,,
 Gliscor,73,move,7,Acrobatics,14.8%,,,,,,,,
-Gliscor,73,move,8,Rock Slide,13.9%,,,,,,,,
-Gliscor,73,move,9,Toxic,11.7%,,,,,,,,
+Gliscor,73,move,8,Rock Slide,14.0%,,,,,,,,
+Gliscor,73,move,9,Toxic,11.8%,,,,,,,,
 Gliscor,73,move,10,Knock Off,8.5%,,,,,,,,
-Gliscor,73,held_item,1,Toxic Orb,67.4%,,,,,,,,
+Gliscor,73,held_item,1,Toxic Orb,67.6%,,,,,,,,
 Gliscor,73,held_item,2,Life Orb,4.9%,,,,,,,,
 Gliscor,73,held_item,3,Grassy Seed,4.8%,,,,,,,,
 Gliscor,73,held_item,4,Psychic Seed,3.7%,,,,,,,,
 Gliscor,73,held_item,5,Focus Sash,3.0%,,,,,,,,
 Gliscor,73,held_item,6,Expert Belt,2.0%,,,,,,,,
-Gliscor,73,held_item,7,Choice Band,1.8%,,,,,,,,
+Gliscor,73,held_item,7,Choice Band,1.7%,,,,,,,,
 Gliscor,73,held_item,8,Sitrus Berry,1.6%,,,,,,,,
 Gliscor,73,held_item,9,Assault Vest,1.5%,,,,,,,,
 Gliscor,73,held_item,10,Bright Powder,1.4%,,,,,,,,
@@ -29,8 +29,8 @@ Gliscor,73,teammate,7,Sneasler,,,,,,,,,
 Gliscor,73,teammate,8,Froslass,,,,,,,,,
 Gliscor,73,teammate,9,Whimsicott,,,,,,,,,
 Gliscor,73,teammate,10,Tyranitar,,,,,,,,,
-Gliscor,73,stat_alignment,1,Adamant,52.5%,Attack,Sp. Atk,,,,,,
-Gliscor,73,stat_alignment,2,Jolly,18.5%,Speed,Sp. Atk,,,,,,
+Gliscor,73,stat_alignment,1,Adamant,52.6%,Attack,Sp. Atk,,,,,,
+Gliscor,73,stat_alignment,2,Jolly,18.4%,Speed,Sp. Atk,,,,,,
 Gliscor,73,stat_alignment,3,Careful,15.9%,Sp. Def,Sp. Atk,,,,,,
 Gliscor,73,stat_alignment,4,Impish,9.0%,Defense,Sp. Atk,,,,,,
 Gliscor,73,stat_alignment,5,Brave,1.3%,Attack,Speed,,,,,,
@@ -38,8 +38,8 @@ Gliscor,73,stat_alignment,6,Relaxed,0.4%,Defense,Speed,,,,,,
 Gliscor,73,stat_alignment,7,Sassy,0.4%,Sp. Def,Speed,,,,,,
 Gliscor,73,stat_alignment,8,Naive,0.4%,Speed,Sp. Def,,,,,,
 Gliscor,73,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
-Gliscor,73,stat_alignment,10,Lonely,0.3%,Attack,Defense,,,,,,
-Gliscor,73,stat_points,1,,13.0%,,,2,32,0,0,0,32
+Gliscor,73,stat_alignment,10,Naughty,0.3%,Attack,Sp. Def,,,,,,
+Gliscor,73,stat_points,1,,12.9%,,,2,32,0,0,0,32
 Gliscor,73,stat_points,2,,5.5%,,,32,32,0,0,2,0
 Gliscor,73,stat_points,3,,4.0%,,,0,32,0,0,2,32
 Gliscor,73,stat_points,4,,3.3%,,,32,0,2,0,32,0
@@ -47,8 +47,8 @@ Gliscor,73,stat_points,5,,2.8%,,,32,32,0,0,0,2
 Gliscor,73,stat_points,6,,2.3%,,,0,32,2,0,0,32
 Gliscor,73,stat_points,7,,1.4%,,,15,25,0,0,0,26
 Gliscor,73,stat_points,8,,1.4%,,,32,32,2,0,0,0
-Gliscor,73,stat_points,9,,1.3%,,,10,15,0,0,11,30
-Gliscor,73,stat_points,10,,1.3%,,,2,32,0,0,32,0
-Gliscor,73,ability,1,Poison Heal,69.0%,,,,,,,,
-Gliscor,73,ability,2,Hyper Cutter,28.6%,,,,,,,,
-Gliscor,73,ability,3,Sand Veil,2.3%,,,,,,,,
+Gliscor,73,stat_points,9,,1.3%,,,2,32,0,0,32,0
+Gliscor,73,stat_points,10,,1.3%,,,10,15,0,0,11,30
+Gliscor,73,ability,1,Poison Heal,69.1%,,,,,,,,
+Gliscor,73,ability,2,Hyper Cutter,28.5%,,,,,,,,
+Gliscor,73,ability,3,Sand Veil,2.4%,,,,,,,,

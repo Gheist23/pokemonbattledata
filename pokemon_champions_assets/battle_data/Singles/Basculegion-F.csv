@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Basculegion-F,128,move,1,Shadow Ball,83.5%,,,,,,,,
-Basculegion-F,128,move,2,Ice Beam,73.6%,,,,,,,,
-Basculegion-F,128,move,3,Surf,60.2%,,,,,,,,
-Basculegion-F,128,move,4,Aqua Jet,53.3%,,,,,,,,
-Basculegion-F,128,move,5,Flip Turn,36.7%,,,,,,,,
-Basculegion-F,128,move,6,Hydro Pump,28.2%,,,,,,,,
+Basculegion-F,128,move,1,Shadow Ball,83.4%,,,,,,,,
+Basculegion-F,128,move,2,Ice Beam,73.5%,,,,,,,,
+Basculegion-F,128,move,3,Surf,60.1%,,,,,,,,
+Basculegion-F,128,move,4,Aqua Jet,53.4%,,,,,,,,
+Basculegion-F,128,move,5,Flip Turn,36.9%,,,,,,,,
+Basculegion-F,128,move,6,Hydro Pump,28.1%,,,,,,,,
 Basculegion-F,128,move,7,Last Respects,18.6%,,,,,,,,
 Basculegion-F,128,move,8,Wave Crash,12.1%,,,,,,,,
 Basculegion-F,128,move,9,Blizzard,6.2%,,,,,,,,
-Basculegion-F,128,move,10,Agility,6.1%,,,,,,,,
-Basculegion-F,128,held_item,1,Choice Specs,30.9%,,,,,,,,
-Basculegion-F,128,held_item,2,Assault Vest,16.9%,,,,,,,,
+Basculegion-F,128,move,10,Agility,6.0%,,,,,,,,
+Basculegion-F,128,held_item,1,Choice Specs,30.8%,,,,,,,,
+Basculegion-F,128,held_item,2,Assault Vest,17.0%,,,,,,,,
 Basculegion-F,128,held_item,3,Choice Scarf,15.2%,,,,,,,,
-Basculegion-F,128,held_item,4,Life Orb,12.6%,,,,,,,,
+Basculegion-F,128,held_item,4,Life Orb,12.7%,,,,,,,,
 Basculegion-F,128,held_item,5,Focus Sash,7.6%,,,,,,,,
 Basculegion-F,128,held_item,6,Mystic Water,5.6%,,,,,,,,
-Basculegion-F,128,held_item,7,Sitrus Berry,2.4%,,,,,,,,
+Basculegion-F,128,held_item,7,Sitrus Berry,2.3%,,,,,,,,
 Basculegion-F,128,held_item,8,Spell Tag,1.8%,,,,,,,,
 Basculegion-F,128,held_item,9,Expert Belt,0.9%,,,,,,,,
 Basculegion-F,128,held_item,10,Weakness Policy,0.9%,,,,,,,,
@@ -26,10 +26,10 @@ Basculegion-F,128,teammate,4,Salamence,,,,,,,,,
 Basculegion-F,128,teammate,5,Archaludon,,,,,,,,,
 Basculegion-F,128,teammate,6,Heatran,,,,,,,,,
 Basculegion-F,128,teammate,7,Rillaboom,,,,,,,,,
-Basculegion-F,128,teammate,8,Primarina,,,,,,,,,
-Basculegion-F,128,teammate,9,Charizard,,,,,,,,,
-Basculegion-F,128,teammate,10,Tyranitar,,,,,,,,,
-Basculegion-F,128,stat_alignment,1,Modest,62.8%,Sp. Atk,Attack,,,,,,
+Basculegion-F,128,teammate,8,Charizard,,,,,,,,,
+Basculegion-F,128,teammate,9,Tyranitar,,,,,,,,,
+Basculegion-F,128,teammate,10,Primarina,,,,,,,,,
+Basculegion-F,128,stat_alignment,1,Modest,62.7%,Sp. Atk,Attack,,,,,,
 Basculegion-F,128,stat_alignment,2,Timid,9.1%,Speed,Attack,,,,,,
 Basculegion-F,128,stat_alignment,3,Quiet,6.8%,Sp. Atk,Speed,,,,,,
 Basculegion-F,128,stat_alignment,4,Jolly,5.8%,Speed,Sp. Atk,,,,,,
@@ -39,16 +39,16 @@ Basculegion-F,128,stat_alignment,7,Bold,1.4%,Defense,Attack,,,,,,
 Basculegion-F,128,stat_alignment,8,Naive,1.3%,Speed,Sp. Def,,,,,,
 Basculegion-F,128,stat_alignment,9,Mild,1.2%,Sp. Atk,Defense,,,,,,
 Basculegion-F,128,stat_alignment,10,Hasty,0.9%,Speed,Defense,,,,,,
-Basculegion-F,128,stat_points,1,,14.7%,,,2,0,0,32,0,32
-Basculegion-F,128,stat_points,2,,5.6%,,,2,32,0,0,0,32
+Basculegion-F,128,stat_points,1,,14.6%,,,2,0,0,32,0,32
+Basculegion-F,128,stat_points,2,,5.5%,,,2,32,0,0,0,32
 Basculegion-F,128,stat_points,3,,5.2%,,,0,0,2,32,0,32
 Basculegion-F,128,stat_points,4,,3.3%,,,32,0,0,32,0,2
 Basculegion-F,128,stat_points,5,,3.1%,,,32,0,2,32,0,0
-Basculegion-F,128,stat_points,6,,3.0%,,,2,0,32,32,0,0
-Basculegion-F,128,stat_points,7,,2.2%,,,0,32,2,0,0,32
+Basculegion-F,128,stat_points,6,,2.9%,,,2,0,32,32,0,0
+Basculegion-F,128,stat_points,7,,2.3%,,,0,32,2,0,0,32
 Basculegion-F,128,stat_points,8,,1.9%,,,0,0,0,32,2,32
-Basculegion-F,128,stat_points,9,,1.7%,,,2,0,0,32,32,0
-Basculegion-F,128,stat_points,10,,1.7%,,,32,0,0,32,2,0
-Basculegion-F,128,ability,1,Adaptability,90.0%,,,,,,,,
-Basculegion-F,128,ability,2,Swift Swim,7.1%,,,,,,,,
+Basculegion-F,128,stat_points,9,,1.7%,,,32,0,0,32,2,0
+Basculegion-F,128,stat_points,10,,1.7%,,,2,0,0,32,32,0
+Basculegion-F,128,ability,1,Adaptability,90.1%,,,,,,,,
+Basculegion-F,128,ability,2,Swift Swim,7.0%,,,,,,,,
 Basculegion-F,128,ability,3,Mold Breaker,2.9%,,,,,,,,

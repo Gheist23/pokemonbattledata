@@ -1,9 +1,9 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Terrakion,74,move,1,Earthquake,90.4%,,,,,,,,
-Terrakion,74,move,2,Head Smash,84.1%,,,,,,,,
-Terrakion,74,move,3,Close Combat,73.0%,,,,,,,,
-Terrakion,74,move,4,Iron Head,37.0%,,,,,,,,
-Terrakion,74,move,5,Sacred Sword,29.3%,,,,,,,,
+Terrakion,74,move,2,Head Smash,84.0%,,,,,,,,
+Terrakion,74,move,3,Close Combat,72.9%,,,,,,,,
+Terrakion,74,move,4,Iron Head,37.1%,,,,,,,,
+Terrakion,74,move,5,Sacred Sword,29.4%,,,,,,,,
 Terrakion,74,move,6,Rock Blast,17.6%,,,,,,,,
 Terrakion,74,move,7,Rock Slide,15.8%,,,,,,,,
 Terrakion,74,move,8,Poison Jab,10.7%,,,,,,,,
@@ -13,7 +13,7 @@ Terrakion,74,held_item,1,Choice Band,63.5%,,,,,,,,
 Terrakion,74,held_item,2,Choice Scarf,16.1%,,,,,,,,
 Terrakion,74,held_item,3,Focus Sash,7.3%,,,,,,,,
 Terrakion,74,held_item,4,Life Orb,5.4%,,,,,,,,
-Terrakion,74,held_item,5,Assault Vest,2.0%,,,,,,,,
+Terrakion,74,held_item,5,Assault Vest,2.1%,,,,,,,,
 Terrakion,74,held_item,6,Weakness Policy,0.9%,,,,,,,,
 Terrakion,74,held_item,7,Sitrus Berry,0.6%,,,,,,,,
 Terrakion,74,held_item,8,Air Balloon,0.4%,,,,,,,,
@@ -33,8 +33,8 @@ Terrakion,74,stat_alignment,1,Jolly,81.1%,Speed,Sp. Atk,,,,,,
 Terrakion,74,stat_alignment,2,Adamant,18.2%,Attack,Sp. Atk,,,,,,
 Terrakion,74,stat_alignment,3,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Terrakion,74,stat_alignment,4,Careful,0.1%,Sp. Def,Sp. Atk,,,,,,
-Terrakion,74,stat_alignment,5,Timid,0.1%,Speed,Attack,,,,,,
-Terrakion,74,stat_alignment,6,Hasty,0.1%,Speed,Defense,,,,,,
+Terrakion,74,stat_alignment,5,Hasty,0.1%,Speed,Defense,,,,,,
+Terrakion,74,stat_alignment,6,Timid,0.1%,Speed,Attack,,,,,,
 Terrakion,74,stat_alignment,7,Docile,0.0%,,,,,,,,
 Terrakion,74,stat_alignment,8,Naive,0.0%,Speed,Sp. Def,,,,,,
 Terrakion,74,stat_alignment,9,Brave,0.0%,Attack,Speed,,,,,,
@@ -46,7 +46,7 @@ Terrakion,74,stat_points,4,,1.0%,,,7,32,0,0,0,27
 Terrakion,74,stat_points,5,,0.8%,,,0,32,1,0,1,32
 Terrakion,74,stat_points,6,,0.7%,,,0,32,2,0,0,32
 Terrakion,74,stat_points,7,,0.5%,,,0,32,0,0,2,32
-Terrakion,74,stat_points,8,,0.4%,,,9,32,0,0,0,25
+Terrakion,74,stat_points,8,,0.5%,,,9,32,0,0,0,25
 Terrakion,74,stat_points,9,,0.4%,,,3,31,0,0,0,32
 Terrakion,74,stat_points,10,,0.4%,,,12,32,0,0,0,22
 Terrakion,74,ability,1,Justified,100.0%,,,,,,,,

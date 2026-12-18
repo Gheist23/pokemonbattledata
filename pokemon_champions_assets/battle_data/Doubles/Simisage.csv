@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simisage,288,move,1,Fake Out,77.2%,,,,,,,,
-Simisage,288,move,2,Protect,47.4%,,,,,,,,
-Simisage,288,move,3,Rock Slide,32.4%,,,,,,,,
-Simisage,288,move,4,Seed Bomb,28.2%,,,,,,,,
-Simisage,288,move,5,Taunt,20.9%,,,,,,,,
-Simisage,288,move,6,Helping Hand,20.0%,,,,,,,,
-Simisage,288,move,7,Energy Ball,18.3%,,,,,,,,
-Simisage,288,move,8,Leaf Storm,15.0%,,,,,,,,
-Simisage,288,move,9,Low Kick,13.6%,,,,,,,,
-Simisage,288,move,10,Gunk Shot,12.2%,,,,,,,,
-Simisage,288,held_item,1,Focus Sash,16.2%,,,,,,,,
-Simisage,288,held_item,2,Life Orb,13.8%,,,,,,,,
-Simisage,288,held_item,3,Red Card,13.8%,,,,,,,,
-Simisage,288,held_item,4,Sitrus Berry,13.1%,,,,,,,,
-Simisage,288,held_item,5,Tatsugirinite,10.6%,,,,,,,,
-Simisage,288,held_item,6,Leftovers,7.3%,,,,,,,,
-Simisage,288,held_item,7,Assault Vest,4.7%,,,,,,,,
+Simisage,288,move,1,Fake Out,78.0%,,,,,,,,
+Simisage,288,move,2,Protect,45.8%,,,,,,,,
+Simisage,288,move,3,Rock Slide,31.5%,,,,,,,,
+Simisage,288,move,4,Seed Bomb,30.2%,,,,,,,,
+Simisage,288,move,5,Taunt,20.2%,,,,,,,,
+Simisage,288,move,6,Helping Hand,19.5%,,,,,,,,
+Simisage,288,move,7,Energy Ball,17.7%,,,,,,,,
+Simisage,288,move,8,Gunk Shot,14.7%,,,,,,,,
+Simisage,288,move,9,Leaf Storm,14.5%,,,,,,,,
+Simisage,288,move,10,Low Kick,13.2%,,,,,,,,
+Simisage,288,held_item,1,Focus Sash,15.6%,,,,,,,,
+Simisage,288,held_item,2,Life Orb,13.4%,,,,,,,,
+Simisage,288,held_item,3,Red Card,13.4%,,,,,,,,
+Simisage,288,held_item,4,Sitrus Berry,12.9%,,,,,,,,
+Simisage,288,held_item,5,Tatsugirinite,10.2%,,,,,,,,
+Simisage,288,held_item,6,Leftovers,7.0%,,,,,,,,
+Simisage,288,held_item,7,Coba Berry,5.7%,,,,,,,,
 Simisage,288,held_item,8,Eject Button,4.5%,,,,,,,,
-Simisage,288,held_item,9,Choice Band,3.3%,,,,,,,,
-Simisage,288,held_item,10,Coba Berry,2.8%,,,,,,,,
+Simisage,288,held_item,9,Assault Vest,4.5%,,,,,,,,
+Simisage,288,held_item,10,Choice Band,3.2%,,,,,,,,
 Simisage,288,teammate,1,Simipour,,,,,,,,,
 Simisage,288,teammate,2,Simisear,,,,,,,,,
 Simisage,288,teammate,3,Delphox,,,,,,,,,
@@ -27,27 +27,27 @@ Simisage,288,teammate,5,Gardevoir,,,,,,,,,
 Simisage,288,teammate,6,Incineroar,,,,,,,,,
 Simisage,288,teammate,7,Indeedee-F,,,,,,,,,
 Simisage,288,teammate,8,Grimmsnarl,,,,,,,,,
-Simisage,288,teammate,9,Samurott,,,,,,,,,
-Simisage,288,teammate,10,Watchog,,,,,,,,,
-Simisage,288,stat_alignment,1,Jolly,46.5%,Speed,Sp. Atk,,,,,,
-Simisage,288,stat_alignment,2,Modest,19.7%,Sp. Atk,Attack,,,,,,
-Simisage,288,stat_alignment,3,Timid,9.9%,Speed,Attack,,,,,,
-Simisage,288,stat_alignment,4,Adamant,9.9%,Attack,Sp. Atk,,,,,,
-Simisage,288,stat_alignment,5,Naive,7.0%,Speed,Sp. Def,,,,,,
+Simisage,288,teammate,9,Stunfisk,,,,,,,,,
+Simisage,288,teammate,10,Barbaracle,,,,,,,,,
+Simisage,288,stat_alignment,1,Jolly,45.1%,Speed,Sp. Atk,,,,,,
+Simisage,288,stat_alignment,2,Modest,19.0%,Sp. Atk,Attack,,,,,,
+Simisage,288,stat_alignment,3,Adamant,12.7%,Attack,Sp. Atk,,,,,,
+Simisage,288,stat_alignment,4,Timid,9.5%,Speed,Attack,,,,,,
+Simisage,288,stat_alignment,5,Naive,6.8%,Speed,Sp. Def,,,,,,
 Simisage,288,stat_alignment,6,Calm,2.3%,Sp. Def,Attack,,,,,,
-Simisage,288,stat_alignment,7,Quiet,1.2%,Sp. Atk,Speed,,,,,,
+Simisage,288,stat_alignment,7,Quiet,1.1%,Sp. Atk,Speed,,,,,,
 Simisage,288,stat_alignment,8,Brave,0.9%,Attack,Speed,,,,,,
 Simisage,288,stat_alignment,9,Gentle,0.9%,Sp. Def,Defense,,,,,,
 Simisage,288,stat_alignment,10,Mild,0.7%,Sp. Atk,Defense,,,,,,
-Simisage,288,stat_points,1,,21.8%,,,2,32,0,0,0,32
-Simisage,288,stat_points,2,,15.3%,,,32,0,0,32,0,2
-Simisage,288,stat_points,3,,14.3%,,,2,0,0,32,0,32
-Simisage,288,stat_points,4,,9.6%,,,0,32,1,0,1,32
-Simisage,288,stat_points,5,,6.6%,,,0,0,2,0,32,32
-Simisage,288,stat_points,6,,4.5%,,,15,17,1,0,1,32
-Simisage,288,stat_points,7,,4.5%,,,32,0,10,12,10,2
-Simisage,288,stat_points,8,,3.1%,,,0,32,0,0,0,32
-Simisage,288,stat_points,9,,2.8%,,,32,32,0,0,0,2
+Simisage,288,stat_points,1,,21.3%,,,2,32,0,0,0,32
+Simisage,288,stat_points,2,,14.7%,,,32,0,0,32,0,2
+Simisage,288,stat_points,3,,13.8%,,,2,0,0,32,0,32
+Simisage,288,stat_points,4,,12.2%,,,0,32,1,0,1,32
+Simisage,288,stat_points,5,,6.3%,,,0,0,2,0,32,32
+Simisage,288,stat_points,6,,4.3%,,,15,17,1,0,1,32
+Simisage,288,stat_points,7,,4.3%,,,32,0,10,12,10,2
+Simisage,288,stat_points,8,,2.9%,,,0,32,0,0,0,32
+Simisage,288,stat_points,9,,2.9%,,,32,32,0,0,0,2
 Simisage,288,stat_points,10,,2.3%,,,32,0,17,0,17,0
-Simisage,288,ability,1,Overgrow,89.0%,,,,,,,,
-Simisage,288,ability,2,Gluttony,11.0%,,,,,,,,
+Simisage,288,ability,1,Overgrow,89.3%,,,,,,,,
+Simisage,288,ability,2,Gluttony,10.7%,,,,,,,,

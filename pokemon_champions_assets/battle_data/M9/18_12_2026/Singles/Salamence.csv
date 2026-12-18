@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Salamence,5,move,1,Earthquake,80.7%,,,,,,,,
-Salamence,5,move,2,Double-Edge,78.6%,,,,,,,,
+Salamence,5,move,2,Double-Edge,78.5%,,,,,,,,
 Salamence,5,move,3,Dragon Dance,76.1%,,,,,,,,
 Salamence,5,move,4,Roost,41.9%,,,,,,,,
 Salamence,5,move,5,Fire Blast,33.4%,,,,,,,,
 Salamence,5,move,6,Draco Meteor,26.8%,,,,,,,,
-Salamence,5,move,7,Flamethrower,11.8%,,,,,,,,
-Salamence,5,move,8,Thrash,10.5%,,,,,,,,
+Salamence,5,move,7,Flamethrower,11.7%,,,,,,,,
+Salamence,5,move,8,Thrash,10.6%,,,,,,,,
 Salamence,5,move,9,Temper Flare,9.1%,,,,,,,,
 Salamence,5,move,10,Substitute,6.4%,,,,,,,,
 Salamence,5,held_item,1,Salamencite,96.8%,,,,,,,,
@@ -17,8 +17,8 @@ Salamence,5,held_item,5,Rocky Helmet,0.3%,,,,,,,,
 Salamence,5,held_item,6,Focus Sash,0.1%,,,,,,,,
 Salamence,5,held_item,7,Choice Band,0.1%,,,,,,,,
 Salamence,5,held_item,8,Lum Berry,0.1%,,,,,,,,
-Salamence,5,held_item,9,Expert Belt,0.1%,,,,,,,,
-Salamence,5,held_item,10,Assault Vest,0.1%,,,,,,,,
+Salamence,5,held_item,9,Assault Vest,0.1%,,,,,,,,
+Salamence,5,held_item,10,Expert Belt,0.1%,,,,,,,,
 Salamence,5,teammate,1,Primarina,,,,,,,,,
 Salamence,5,teammate,2,Hippowdon,,,,,,,,,
 Salamence,5,teammate,3,Golisopod,,,,,,,,,
@@ -30,7 +30,7 @@ Salamence,5,teammate,8,Meowscarada,,,,,,,,,
 Salamence,5,teammate,9,Rillaboom,,,,,,,,,
 Salamence,5,teammate,10,Aegislash,,,,,,,,,
 Salamence,5,stat_alignment,1,Adamant,34.2%,Attack,Sp. Atk,,,,,,
-Salamence,5,stat_alignment,2,Naive,27.1%,Speed,Sp. Def,,,,,,
+Salamence,5,stat_alignment,2,Naive,27.0%,Speed,Sp. Def,,,,,,
 Salamence,5,stat_alignment,3,Jolly,23.4%,Speed,Sp. Atk,,,,,,
 Salamence,5,stat_alignment,4,Naughty,4.1%,Attack,Sp. Def,,,,,,
 Salamence,5,stat_alignment,5,Modest,3.6%,Sp. Atk,Attack,,,,,,
@@ -41,10 +41,10 @@ Salamence,5,stat_alignment,9,Impish,0.5%,Defense,Sp. Atk,,,,,,
 Salamence,5,stat_alignment,10,Rash,0.5%,Sp. Atk,Sp. Def,,,,,,
 Salamence,5,stat_points,1,,18.2%,,,1,32,1,0,0,32
 Salamence,5,stat_points,2,,13.1%,,,2,32,0,0,0,32
-Salamence,5,stat_points,3,,3.8%,,,1,32,0,0,1,32
+Salamence,5,stat_points,3,,3.9%,,,1,32,0,0,1,32
 Salamence,5,stat_points,4,,3.5%,,,1,19,0,14,0,32
 Salamence,5,stat_points,5,,1.9%,,,2,0,0,32,0,32
-Salamence,5,stat_points,6,,1.8%,,,0,21,0,13,0,32
+Salamence,5,stat_points,6,,1.7%,,,0,21,0,13,0,32
 Salamence,5,stat_points,7,,1.5%,,,1,0,1,32,0,32
 Salamence,5,stat_points,8,,1.5%,,,11,32,0,0,0,23
 Salamence,5,stat_points,9,,1.4%,,,21,15,0,0,0,30

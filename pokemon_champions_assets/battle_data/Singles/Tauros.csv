@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Tauros,261,move,1,Earthquake,39.9%,,,,,,,,
-Tauros,261,move,2,Ice Beam,38.6%,,,,,,,,
+Tauros,261,move,2,Ice Beam,38.5%,,,,,,,,
 Tauros,261,move,3,Iron Head,36.4%,,,,,,,,
-Tauros,261,move,4,Fire Blast,33.2%,,,,,,,,
-Tauros,261,move,5,Throat Chop,31.6%,,,,,,,,
-Tauros,261,move,6,Close Combat,29.5%,,,,,,,,
-Tauros,261,move,7,Rock Slide,28.6%,,,,,,,,
+Tauros,261,move,4,Fire Blast,33.4%,,,,,,,,
+Tauros,261,move,5,Throat Chop,31.2%,,,,,,,,
+Tauros,261,move,6,Close Combat,29.2%,,,,,,,,
+Tauros,261,move,7,Rock Slide,28.5%,,,,,,,,
 Tauros,261,move,8,Raging Bull,21.5%,,,,,,,,
-Tauros,261,move,9,Body Slam,21.4%,,,,,,,,
-Tauros,261,move,10,Thunderbolt,20.6%,,,,,,,,
-Tauros,261,held_item,1,Life Orb,63.9%,,,,,,,,
-Tauros,261,held_item,2,Choice Band,10.6%,,,,,,,,
-Tauros,261,held_item,3,Expert Belt,6.8%,,,,,,,,
+Tauros,261,move,9,Body Slam,21.3%,,,,,,,,
+Tauros,261,move,10,Thunderbolt,20.7%,,,,,,,,
+Tauros,261,held_item,1,Life Orb,63.7%,,,,,,,,
+Tauros,261,held_item,2,Choice Band,10.4%,,,,,,,,
+Tauros,261,held_item,3,Expert Belt,6.9%,,,,,,,,
 Tauros,261,held_item,4,Choice Scarf,4.7%,,,,,,,,
-Tauros,261,held_item,5,Assault Vest,2.0%,,,,,,,,
-Tauros,261,held_item,6,Rocky Helmet,1.9%,,,,,,,,
+Tauros,261,held_item,5,Assault Vest,1.9%,,,,,,,,
+Tauros,261,held_item,6,Rocky Helmet,1.8%,,,,,,,,
 Tauros,261,held_item,7,Focus Sash,1.6%,,,,,,,,
-Tauros,261,held_item,8,Muscle Band,1.3%,,,,,,,,
-Tauros,261,held_item,9,Leftovers,0.9%,,,,,,,,
-Tauros,261,held_item,10,Chople Berry,0.8%,,,,,,,,
+Tauros,261,held_item,8,Muscle Band,1.4%,,,,,,,,
+Tauros,261,held_item,9,Scope Lens,0.9%,,,,,,,,
+Tauros,261,held_item,10,Leftovers,0.8%,,,,,,,,
 Tauros,261,teammate,1,Zangoose,,,,,,,,,
 Tauros,261,teammate,2,Staraptor,,,,,,,,,
 Tauros,261,teammate,3,Lopunny,,,,,,,,,
@@ -29,25 +29,25 @@ Tauros,261,teammate,7,Charizard,,,,,,,,,
 Tauros,261,teammate,8,Diggersby,,,,,,,,,
 Tauros,261,teammate,9,Snorlax,,,,,,,,,
 Tauros,261,teammate,10,Primarina,,,,,,,,,
-Tauros,261,stat_alignment,1,Jolly,35.3%,Speed,Sp. Atk,,,,,,
-Tauros,261,stat_alignment,2,Naive,24.1%,Speed,Sp. Def,,,,,,
-Tauros,261,stat_alignment,3,Adamant,16.3%,Attack,Sp. Atk,,,,,,
-Tauros,261,stat_alignment,4,Modest,10.3%,Sp. Atk,Attack,,,,,,
-Tauros,261,stat_alignment,5,Timid,4.2%,Speed,Attack,,,,,,
-Tauros,261,stat_alignment,6,Rash,2.6%,Sp. Atk,Sp. Def,,,,,,
+Tauros,261,stat_alignment,1,Jolly,35.1%,Speed,Sp. Atk,,,,,,
+Tauros,261,stat_alignment,2,Naive,24.0%,Speed,Sp. Def,,,,,,
+Tauros,261,stat_alignment,3,Adamant,16.5%,Attack,Sp. Atk,,,,,,
+Tauros,261,stat_alignment,4,Modest,10.4%,Sp. Atk,Attack,,,,,,
+Tauros,261,stat_alignment,5,Timid,4.1%,Speed,Attack,,,,,,
+Tauros,261,stat_alignment,6,Rash,2.8%,Sp. Atk,Sp. Def,,,,,,
 Tauros,261,stat_alignment,7,Hasty,2.0%,Speed,Defense,,,,,,
 Tauros,261,stat_alignment,8,Mild,1.4%,Sp. Atk,Defense,,,,,,
 Tauros,261,stat_alignment,9,Relaxed,1.0%,Defense,Speed,,,,,,
 Tauros,261,stat_alignment,10,Careful,0.8%,Sp. Def,Sp. Atk,,,,,,
 Tauros,261,stat_points,1,,25.8%,,,2,32,0,0,0,32
-Tauros,261,stat_points,2,,7.4%,,,1,1,0,32,0,32
-Tauros,261,stat_points,3,,7.2%,,,0,0,7,32,0,27
-Tauros,261,stat_points,4,,5.9%,,,1,0,1,32,0,32
-Tauros,261,stat_points,5,,5.8%,,,0,2,0,32,0,32
+Tauros,261,stat_points,2,,7.4%,,,0,0,7,32,0,27
+Tauros,261,stat_points,3,,7.4%,,,1,1,0,32,0,32
+Tauros,261,stat_points,4,,5.8%,,,0,2,0,32,0,32
+Tauros,261,stat_points,5,,5.8%,,,1,0,1,32,0,32
 Tauros,261,stat_points,6,,5.1%,,,2,0,0,32,0,32
 Tauros,261,stat_points,7,,4.2%,,,0,32,0,0,2,32
-Tauros,261,stat_points,8,,4.0%,,,1,32,0,0,1,32
-Tauros,261,stat_points,9,,3.8%,,,0,11,0,23,0,32
+Tauros,261,stat_points,8,,3.9%,,,1,32,0,0,1,32
+Tauros,261,stat_points,9,,3.7%,,,0,11,0,23,0,32
 Tauros,261,stat_points,10,,3.4%,,,1,32,1,0,0,32
 Tauros,261,ability,1,Sheer Force,76.1%,,,,,,,,
 Tauros,261,ability,2,Intimidate,22.9%,,,,,,,,

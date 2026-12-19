@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Latios,34,move,1,Luster Purge,93.9%,,,,,,,,
-Latios,34,move,2,Draco Meteor,75.5%,,,,,,,,
-Latios,34,move,3,Protect,49.8%,,,,,,,,
-Latios,34,move,4,Tailwind,37.1%,,,,,,,,
+Latios,34,move,2,Draco Meteor,75.4%,,,,,,,,
+Latios,34,move,3,Protect,49.7%,,,,,,,,
+Latios,34,move,4,Tailwind,37.0%,,,,,,,,
 Latios,34,move,5,Aura Sphere,34.2%,,,,,,,,
-Latios,34,move,6,Flip Turn,18.6%,,,,,,,,
+Latios,34,move,6,Flip Turn,18.7%,,,,,,,,
 Latios,34,move,7,Dragon Pulse,17.5%,,,,,,,,
-Latios,34,move,8,Ice Beam,12.4%,,,,,,,,
-Latios,34,move,9,Simple Beam,10.1%,,,,,,,,
+Latios,34,move,8,Ice Beam,12.5%,,,,,,,,
+Latios,34,move,9,Simple Beam,10.2%,,,,,,,,
 Latios,34,move,10,Trick,7.7%,,,,,,,,
 Latios,34,held_item,1,Latiosite,29.6%,,,,,,,,
 Latios,34,held_item,2,Choice Scarf,23.6%,,,,,,,,
@@ -35,11 +35,11 @@ Latios,34,stat_alignment,3,Bold,0.8%,Defense,Attack,,,,,,
 Latios,34,stat_alignment,4,Calm,0.4%,Sp. Def,Attack,,,,,,
 Latios,34,stat_alignment,5,Naive,0.1%,Speed,Sp. Def,,,,,,
 Latios,34,stat_alignment,6,Quiet,0.1%,Sp. Atk,Speed,,,,,,
-Latios,34,stat_alignment,7,Jolly,0.1%,Speed,Sp. Atk,,,,,,
-Latios,34,stat_alignment,8,Hasty,0.1%,Speed,Defense,,,,,,
+Latios,34,stat_alignment,7,Hasty,0.1%,Speed,Defense,,,,,,
+Latios,34,stat_alignment,8,Jolly,0.1%,Speed,Sp. Atk,,,,,,
 Latios,34,stat_alignment,9,Serious,0.1%,,,,,,,,
-Latios,34,stat_alignment,10,Adamant,0.0%,Attack,Sp. Atk,,,,,,
-Latios,34,stat_points,1,,69.3%,,,2,0,0,32,0,32
+Latios,34,stat_alignment,10,Quirky,0.0%,,,,,,,,
+Latios,34,stat_points,1,,69.4%,,,2,0,0,32,0,32
 Latios,34,stat_points,2,,3.5%,,,4,0,17,20,0,25
 Latios,34,stat_points,3,,2.5%,,,0,0,2,32,0,32
 Latios,34,stat_points,4,,1.4%,,,32,0,2,0,0,32

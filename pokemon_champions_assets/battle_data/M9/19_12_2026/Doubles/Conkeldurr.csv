@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Conkeldurr,97,move,1,Drain Punch,69.2%,,,,,,,,
-Conkeldurr,97,move,2,Knock Off,46.9%,,,,,,,,
-Conkeldurr,97,move,3,Mach Punch,43.1%,,,,,,,,
+Conkeldurr,97,move,2,Knock Off,47.0%,,,,,,,,
+Conkeldurr,97,move,3,Mach Punch,43.0%,,,,,,,,
 Conkeldurr,97,move,4,Ice Punch,33.6%,,,,,,,,
 Conkeldurr,97,move,5,Wide Guard,30.0%,,,,,,,,
 Conkeldurr,97,move,6,Facade,25.0%,,,,,,,,
-Conkeldurr,97,move,7,Detect,24.7%,,,,,,,,
-Conkeldurr,97,move,8,Close Combat,24.7%,,,,,,,,
-Conkeldurr,97,move,9,Protect,23.8%,,,,,,,,
+Conkeldurr,97,move,7,Close Combat,24.7%,,,,,,,,
+Conkeldurr,97,move,8,Detect,24.7%,,,,,,,,
+Conkeldurr,97,move,9,Protect,23.9%,,,,,,,,
 Conkeldurr,97,move,10,Thunder Punch,18.9%,,,,,,,,
-Conkeldurr,97,held_item,1,Flame Orb,78.0%,,,,,,,,
+Conkeldurr,97,held_item,1,Flame Orb,77.9%,,,,,,,,
 Conkeldurr,97,held_item,2,Life Orb,9.0%,,,,,,,,
 Conkeldurr,97,held_item,3,Assault Vest,6.6%,,,,,,,,
 Conkeldurr,97,held_item,4,Choice Band,1.6%,,,,,,,,
@@ -29,18 +29,18 @@ Conkeldurr,97,teammate,7,Camerupt,,,,,,,,,
 Conkeldurr,97,teammate,8,Kingambit,,,,,,,,,
 Conkeldurr,97,teammate,9,Raichu,,,,,,,,,
 Conkeldurr,97,teammate,10,Golisopod,,,,,,,,,
-Conkeldurr,97,stat_alignment,1,Brave,63.0%,Attack,Speed,,,,,,
-Conkeldurr,97,stat_alignment,2,Adamant,32.5%,Attack,Sp. Atk,,,,,,
-Conkeldurr,97,stat_alignment,3,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
-Conkeldurr,97,stat_alignment,4,Sassy,1.2%,Sp. Def,Speed,,,,,,
-Conkeldurr,97,stat_alignment,5,Impish,0.7%,Defense,Sp. Atk,,,,,,
-Conkeldurr,97,stat_alignment,6,Jolly,0.7%,Speed,Sp. Atk,,,,,,
+Conkeldurr,97,stat_alignment,1,Brave,62.9%,Attack,Speed,,,,,,
+Conkeldurr,97,stat_alignment,2,Adamant,32.4%,Attack,Sp. Atk,,,,,,
+Conkeldurr,97,stat_alignment,3,Sassy,1.2%,Sp. Def,Speed,,,,,,
+Conkeldurr,97,stat_alignment,4,Careful,1.2%,Sp. Def,Sp. Atk,,,,,,
+Conkeldurr,97,stat_alignment,5,Jolly,0.7%,Speed,Sp. Atk,,,,,,
+Conkeldurr,97,stat_alignment,6,Impish,0.7%,Defense,Sp. Atk,,,,,,
 Conkeldurr,97,stat_alignment,7,Relaxed,0.3%,Defense,Speed,,,,,,
 Conkeldurr,97,stat_alignment,8,Lonely,0.2%,Attack,Defense,,,,,,
 Conkeldurr,97,stat_alignment,9,Naughty,0.1%,Attack,Sp. Def,,,,,,
 Conkeldurr,97,stat_alignment,10,Hardy,0.0%,,,,,,,,
-Conkeldurr,97,stat_points,1,,33.5%,,,32,32,0,0,2,0
-Conkeldurr,97,stat_points,2,,13.8%,,,32,32,2,0,0,0
+Conkeldurr,97,stat_points,1,,33.6%,,,32,32,0,0,2,0
+Conkeldurr,97,stat_points,2,,13.7%,,,32,32,2,0,0,0
 Conkeldurr,97,stat_points,3,,5.1%,,,2,32,0,0,32,0
 Conkeldurr,97,stat_points,4,,3.7%,,,0,32,2,0,32,0
 Conkeldurr,97,stat_points,5,,2.8%,,,32,30,0,0,2,0
@@ -50,5 +50,5 @@ Conkeldurr,97,stat_points,8,,1.1%,,,2,32,32,0,0,0
 Conkeldurr,97,stat_points,9,,0.9%,,,14,32,0,0,0,20
 Conkeldurr,97,stat_points,10,,0.9%,,,30,20,0,0,16,0
 Conkeldurr,97,ability,1,Guts,80.2%,,,,,,,,
-Conkeldurr,97,ability,2,Iron Fist,13.9%,,,,,,,,
+Conkeldurr,97,ability,2,Iron Fist,13.8%,,,,,,,,
 Conkeldurr,97,ability,3,Sheer Force,6.0%,,,,,,,,

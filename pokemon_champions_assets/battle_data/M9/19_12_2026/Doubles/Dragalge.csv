@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragalge,169,move,1,Sludge Bomb,77.7%,,,,,,,,
-Dragalge,169,move,2,Protect,64.3%,,,,,,,,
-Dragalge,169,move,3,Draco Meteor,57.6%,,,,,,,,
-Dragalge,169,move,4,Dragon Pulse,39.0%,,,,,,,,
-Dragalge,169,move,5,Sludge Wave,21.8%,,,,,,,,
-Dragalge,169,move,6,Flip Turn,20.6%,,,,,,,,
-Dragalge,169,move,7,Thunderbolt,17.1%,,,,,,,,
+Dragalge,169,move,1,Sludge Bomb,77.8%,,,,,,,,
+Dragalge,169,move,2,Protect,64.2%,,,,,,,,
+Dragalge,169,move,3,Draco Meteor,57.5%,,,,,,,,
+Dragalge,169,move,4,Dragon Pulse,39.2%,,,,,,,,
+Dragalge,169,move,5,Sludge Wave,21.7%,,,,,,,,
+Dragalge,169,move,6,Flip Turn,20.7%,,,,,,,,
+Dragalge,169,move,7,Thunderbolt,17.0%,,,,,,,,
 Dragalge,169,move,8,Haze,16.2%,,,,,,,,
-Dragalge,169,move,9,Scald,14.7%,,,,,,,,
-Dragalge,169,move,10,Toxic,9.8%,,,,,,,,
-Dragalge,169,held_item,1,Dragalgite,59.8%,,,,,,,,
-Dragalge,169,held_item,2,Life Orb,10.8%,,,,,,,,
+Dragalge,169,move,9,Scald,14.8%,,,,,,,,
+Dragalge,169,move,10,Toxic,9.9%,,,,,,,,
+Dragalge,169,held_item,1,Dragalgite,59.7%,,,,,,,,
+Dragalge,169,held_item,2,Life Orb,10.9%,,,,,,,,
 Dragalge,169,held_item,3,Assault Vest,8.9%,,,,,,,,
 Dragalge,169,held_item,4,Choice Specs,6.4%,,,,,,,,
-Dragalge,169,held_item,5,Haban Berry,2.4%,,,,,,,,
+Dragalge,169,held_item,5,Haban Berry,2.3%,,,,,,,,
 Dragalge,169,held_item,6,Leftovers,2.0%,,,,,,,,
 Dragalge,169,held_item,7,Weakness Policy,1.7%,,,,,,,,
-Dragalge,169,held_item,8,White Herb,1.1%,,,,,,,,
+Dragalge,169,held_item,8,White Herb,1.0%,,,,,,,,
 Dragalge,169,held_item,9,Poison Barb,1.0%,,,,,,,,
 Dragalge,169,held_item,10,Expert Belt,0.8%,,,,,,,,
 Dragalge,169,teammate,1,Incineroar,,,,,,,,,
@@ -29,8 +29,8 @@ Dragalge,169,teammate,7,Heatran,,,,,,,,,
 Dragalge,169,teammate,8,Ninetales-Alola,,,,,,,,,
 Dragalge,169,teammate,9,Golisopod,,,,,,,,,
 Dragalge,169,teammate,10,Whimsicott,,,,,,,,,
-Dragalge,169,stat_alignment,1,Quiet,40.3%,Sp. Atk,Speed,,,,,,
-Dragalge,169,stat_alignment,2,Modest,35.6%,Sp. Atk,Attack,,,,,,
+Dragalge,169,stat_alignment,1,Quiet,40.4%,Sp. Atk,Speed,,,,,,
+Dragalge,169,stat_alignment,2,Modest,35.8%,Sp. Atk,Attack,,,,,,
 Dragalge,169,stat_alignment,3,Bold,8.9%,Defense,Attack,,,,,,
 Dragalge,169,stat_alignment,4,Sassy,6.2%,Sp. Def,Speed,,,,,,
 Dragalge,169,stat_alignment,5,Calm,3.9%,Sp. Def,Attack,,,,,,
@@ -40,13 +40,13 @@ Dragalge,169,stat_alignment,8,Gentle,0.5%,Sp. Def,Defense,,,,,,
 Dragalge,169,stat_alignment,9,Brave,0.4%,Attack,Speed,,,,,,
 Dragalge,169,stat_alignment,10,Mild,0.4%,Sp. Atk,Defense,,,,,,
 Dragalge,169,stat_points,1,,22.3%,,,32,0,2,32,0,0
-Dragalge,169,stat_points,2,,8.5%,,,32,0,0,32,2,0
-Dragalge,169,stat_points,3,,3.0%,,,2,0,32,32,0,0
-Dragalge,169,stat_points,4,,2.8%,,,0,0,32,32,2,0
+Dragalge,169,stat_points,2,,8.4%,,,32,0,0,32,2,0
+Dragalge,169,stat_points,3,,3.0%,,,0,0,32,32,2,0
+Dragalge,169,stat_points,4,,3.0%,,,2,0,32,32,0,0
 Dragalge,169,stat_points,5,,2.8%,,,32,0,32,2,0,0
 Dragalge,169,stat_points,6,,2.7%,,,2,0,0,32,32,0
-Dragalge,169,stat_points,7,,2.6%,,,32,0,2,0,32,0
-Dragalge,169,stat_points,8,,2.5%,,,32,0,0,2,32,0
+Dragalge,169,stat_points,7,,2.5%,,,32,0,0,2,32,0
+Dragalge,169,stat_points,8,,2.5%,,,32,0,2,0,32,0
 Dragalge,169,stat_points,9,,2.4%,,,0,0,32,32,0,2
 Dragalge,169,stat_points,10,,2.3%,,,0,0,2,32,32,0
 Dragalge,169,ability,1,Adaptability,86.6%,,,,,,,,

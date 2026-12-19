@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Meganium,35,move,1,Weather Ball,98.7%,,,,,,,,
 Meganium,35,move,2,Solar Beam,96.9%,,,,,,,,
-Meganium,35,move,3,Dazzling Gleam,84.5%,,,,,,,,
-Meganium,35,move,4,Earth Power,64.9%,,,,,,,,
+Meganium,35,move,3,Dazzling Gleam,84.6%,,,,,,,,
+Meganium,35,move,4,Earth Power,64.8%,,,,,,,,
 Meganium,35,move,5,Synthesis,38.6%,,,,,,,,
 Meganium,35,move,6,Trailblaze,4.2%,,,,,,,,
 Meganium,35,move,7,Substitute,3.4%,,,,,,,,
-Meganium,35,move,8,Protect,2.4%,,,,,,,,
-Meganium,35,move,9,Leech Seed,1.6%,,,,,,,,
+Meganium,35,move,8,Protect,2.3%,,,,,,,,
+Meganium,35,move,9,Leech Seed,1.7%,,,,,,,,
 Meganium,35,move,10,Leaf Storm,1.4%,,,,,,,,
 Meganium,35,held_item,1,Meganiumite,99.8%,,,,,,,,
 Meganium,35,held_item,2,Light Clay,0.0%,,,,,,,,
@@ -18,7 +18,7 @@ Meganium,35,held_item,6,Assault Vest,0.0%,,,,,,,,
 Meganium,35,held_item,7,Rocky Helmet,0.0%,,,,,,,,
 Meganium,35,held_item,8,Focus Sash,0.0%,,,,,,,,
 Meganium,35,held_item,9,Bright Powder,0.0%,,,,,,,,
-Meganium,35,held_item,10,Choice Scarf,0.0%,,,,,,,,
+Meganium,35,held_item,10,Sitrus Berry,0.0%,,,,,,,,
 Meganium,35,teammate,1,Primarina,,,,,,,,,
 Meganium,35,teammate,2,Garchomp,,,,,,,,,
 Meganium,35,teammate,3,Heatran,,,,,,,,,
@@ -32,7 +32,7 @@ Meganium,35,teammate,10,Gyarados,,,,,,,,,
 Meganium,35,stat_alignment,1,Modest,86.8%,Sp. Atk,Attack,,,,,,
 Meganium,35,stat_alignment,2,Timid,7.4%,Speed,Attack,,,,,,
 Meganium,35,stat_alignment,3,Bold,3.0%,Defense,Attack,,,,,,
-Meganium,35,stat_alignment,4,Calm,1.9%,Sp. Def,Attack,,,,,,
+Meganium,35,stat_alignment,4,Calm,2.0%,Sp. Def,Attack,,,,,,
 Meganium,35,stat_alignment,5,Quiet,0.4%,Sp. Atk,Speed,,,,,,
 Meganium,35,stat_alignment,6,Mild,0.2%,Sp. Atk,Defense,,,,,,
 Meganium,35,stat_alignment,7,Jolly,0.0%,Speed,Sp. Atk,,,,,,
@@ -40,13 +40,13 @@ Meganium,35,stat_alignment,8,Relaxed,0.0%,Defense,Speed,,,,,,
 Meganium,35,stat_alignment,9,Adamant,0.0%,Attack,Sp. Atk,,,,,,
 Meganium,35,stat_alignment,10,Gentle,0.0%,Sp. Def,Defense,,,,,,
 Meganium,35,stat_points,1,,19.3%,,,32,0,0,32,0,2
-Meganium,35,stat_points,2,,14.0%,,,2,0,0,32,0,32
+Meganium,35,stat_points,2,,13.9%,,,2,0,0,32,0,32
 Meganium,35,stat_points,3,,4.9%,,,20,0,0,32,0,14
 Meganium,35,stat_points,4,,3.5%,,,32,0,2,32,0,0
 Meganium,35,stat_points,5,,3.1%,,,32,0,0,32,2,0
-Meganium,35,stat_points,6,,2.8%,,,32,0,1,32,1,0
+Meganium,35,stat_points,6,,2.9%,,,32,0,1,32,1,0
 Meganium,35,stat_points,7,,2.1%,,,18,0,0,32,0,16
-Meganium,35,stat_points,8,,1.8%,,,4,0,0,32,0,30
+Meganium,35,stat_points,8,,1.7%,,,4,0,0,32,0,30
 Meganium,35,stat_points,9,,1.7%,,,26,0,0,32,0,8
 Meganium,35,stat_points,10,,1.4%,,,26,0,0,27,0,13
 Meganium,35,ability,1,Overgrow,66.3%,,,,,,,,

@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Chandelure,101,move,1,Shadow Ball,92.0%,,,,,,,,
-Chandelure,101,move,2,Heat Wave,82.3%,,,,,,,,
-Chandelure,101,move,3,Protect,64.7%,,,,,,,,
-Chandelure,101,move,4,Trick Room,36.8%,,,,,,,,
-Chandelure,101,move,5,Energy Ball,28.5%,,,,,,,,
-Chandelure,101,move,6,Flamethrower,15.7%,,,,,,,,
+Chandelure,101,move,2,Heat Wave,82.0%,,,,,,,,
+Chandelure,101,move,3,Protect,64.6%,,,,,,,,
+Chandelure,101,move,4,Trick Room,36.9%,,,,,,,,
+Chandelure,101,move,5,Energy Ball,28.3%,,,,,,,,
+Chandelure,101,move,6,Flamethrower,15.9%,,,,,,,,
 Chandelure,101,move,7,Calm Mind,10.8%,,,,,,,,
-Chandelure,101,move,8,Minimize,8.0%,,,,,,,,
-Chandelure,101,move,9,Psychic,7.8%,,,,,,,,
-Chandelure,101,move,10,Haze,6.4%,,,,,,,,
-Chandelure,101,held_item,1,Chandelurite,44.4%,,,,,,,,
-Chandelure,101,held_item,2,Focus Sash,22.9%,,,,,,,,
+Chandelure,101,move,8,Minimize,7.9%,,,,,,,,
+Chandelure,101,move,9,Psychic,7.7%,,,,,,,,
+Chandelure,101,move,10,Haze,6.6%,,,,,,,,
+Chandelure,101,held_item,1,Chandelurite,44.3%,,,,,,,,
+Chandelure,101,held_item,2,Focus Sash,23.1%,,,,,,,,
 Chandelure,101,held_item,3,Choice Scarf,7.4%,,,,,,,,
 Chandelure,101,held_item,4,Life Orb,3.6%,,,,,,,,
-Chandelure,101,held_item,5,Colbur Berry,3.5%,,,,,,,,
+Chandelure,101,held_item,5,Colbur Berry,3.4%,,,,,,,,
 Chandelure,101,held_item,6,Choice Specs,3.1%,,,,,,,,
-Chandelure,101,held_item,7,Bright Powder,2.2%,,,,,,,,
+Chandelure,101,held_item,7,Bright Powder,2.1%,,,,,,,,
 Chandelure,101,held_item,8,Leftovers,2.0%,,,,,,,,
 Chandelure,101,held_item,9,Sitrus Berry,1.7%,,,,,,,,
 Chandelure,101,held_item,10,Air Balloon,1.1%,,,,,,,,
@@ -24,31 +24,31 @@ Chandelure,101,teammate,2,Whimsicott,,,,,,,,,
 Chandelure,101,teammate,3,Sneasler,,,,,,,,,
 Chandelure,101,teammate,4,Primarina,,,,,,,,,
 Chandelure,101,teammate,5,Farigiraf,,,,,,,,,
-Chandelure,101,teammate,6,Kingambit,,,,,,,,,
-Chandelure,101,teammate,7,Basculegion,,,,,,,,,
+Chandelure,101,teammate,6,Basculegion,,,,,,,,,
+Chandelure,101,teammate,7,Kingambit,,,,,,,,,
 Chandelure,101,teammate,8,Garchomp,,,,,,,,,
 Chandelure,101,teammate,9,Regidrago,,,,,,,,,
 Chandelure,101,teammate,10,Indeedee-F,,,,,,,,,
-Chandelure,101,stat_alignment,1,Modest,55.4%,Sp. Atk,Attack,,,,,,
-Chandelure,101,stat_alignment,2,Quiet,21.4%,Sp. Atk,Speed,,,,,,
+Chandelure,101,stat_alignment,1,Modest,55.3%,Sp. Atk,Attack,,,,,,
+Chandelure,101,stat_alignment,2,Quiet,21.6%,Sp. Atk,Speed,,,,,,
 Chandelure,101,stat_alignment,3,Timid,14.4%,Speed,Attack,,,,,,
-Chandelure,101,stat_alignment,4,Calm,2.8%,Sp. Def,Attack,,,,,,
+Chandelure,101,stat_alignment,4,Calm,2.7%,Sp. Def,Attack,,,,,,
 Chandelure,101,stat_alignment,5,Relaxed,2.6%,Defense,Speed,,,,,,
 Chandelure,101,stat_alignment,6,Bold,1.4%,Defense,Attack,,,,,,
 Chandelure,101,stat_alignment,7,Sassy,1.1%,Sp. Def,Speed,,,,,,
 Chandelure,101,stat_alignment,8,Mild,0.3%,Sp. Atk,Defense,,,,,,
 Chandelure,101,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
 Chandelure,101,stat_alignment,10,Lonely,0.1%,Attack,Defense,,,,,,
-Chandelure,101,stat_points,1,,21.4%,,,2,0,0,32,0,32
+Chandelure,101,stat_points,1,,21.5%,,,2,0,0,32,0,32
 Chandelure,101,stat_points,2,,9.1%,,,32,0,1,32,1,0
-Chandelure,101,stat_points,3,,7.1%,,,32,0,2,32,0,0
-Chandelure,101,stat_points,4,,4.7%,,,32,0,0,32,2,0
-Chandelure,101,stat_points,5,,3.5%,,,32,0,0,32,0,2
-Chandelure,101,stat_points,6,,3.4%,,,0,0,0,32,2,32
+Chandelure,101,stat_points,3,,7.0%,,,32,0,2,32,0,0
+Chandelure,101,stat_points,4,,4.6%,,,32,0,0,32,2,0
+Chandelure,101,stat_points,5,,3.4%,,,32,0,0,32,0,2
+Chandelure,101,stat_points,6,,3.3%,,,0,0,0,32,2,32
 Chandelure,101,stat_points,7,,2.7%,,,0,0,2,32,0,32
 Chandelure,101,stat_points,8,,2.1%,,,32,0,0,25,9,0
 Chandelure,101,stat_points,9,,2.0%,,,32,0,11,0,23,0
 Chandelure,101,stat_points,10,,1.9%,,,0,0,0,32,0,32
-Chandelure,101,ability,1,Flash Fire,85.2%,,,,,,,,
-Chandelure,101,ability,2,Infiltrator,10.1%,,,,,,,,
+Chandelure,101,ability,1,Flash Fire,85.1%,,,,,,,,
+Chandelure,101,ability,2,Infiltrator,10.3%,,,,,,,,
 Chandelure,101,ability,3,Flame Body,4.6%,,,,,,,,

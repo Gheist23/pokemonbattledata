@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Cryogonal,190,move,1,Freeze-Dry,66.7%,,,,,,,,
-Cryogonal,190,move,2,Protect,52.8%,,,,,,,,
-Cryogonal,190,move,3,Sheer Cold,46.9%,,,,,,,,
-Cryogonal,190,move,4,Icy Wind,45.7%,,,,,,,,
-Cryogonal,190,move,5,Frost Breath,29.9%,,,,,,,,
+Cryogonal,190,move,1,Freeze-Dry,66.4%,,,,,,,,
+Cryogonal,190,move,2,Protect,52.9%,,,,,,,,
+Cryogonal,190,move,3,Sheer Cold,46.7%,,,,,,,,
+Cryogonal,190,move,4,Icy Wind,45.9%,,,,,,,,
+Cryogonal,190,move,5,Frost Breath,30.2%,,,,,,,,
 Cryogonal,190,move,6,Recover,24.9%,,,,,,,,
-Cryogonal,190,move,7,Haze,23.6%,,,,,,,,
-Cryogonal,190,move,8,Blizzard,19.3%,,,,,,,,
+Cryogonal,190,move,7,Haze,23.7%,,,,,,,,
+Cryogonal,190,move,8,Blizzard,19.1%,,,,,,,,
 Cryogonal,190,move,9,Flash Cannon,15.4%,,,,,,,,
 Cryogonal,190,move,10,Ice Shard,12.7%,,,,,,,,
-Cryogonal,190,held_item,1,Focus Sash,28.2%,,,,,,,,
-Cryogonal,190,held_item,2,Choice Specs,14.1%,,,,,,,,
-Cryogonal,190,held_item,3,Never-Melt Ice,9.7%,,,,,,,,
-Cryogonal,190,held_item,4,Assault Vest,8.8%,,,,,,,,
+Cryogonal,190,held_item,1,Focus Sash,28.1%,,,,,,,,
+Cryogonal,190,held_item,2,Choice Specs,13.8%,,,,,,,,
+Cryogonal,190,held_item,3,Never-Melt Ice,9.8%,,,,,,,,
+Cryogonal,190,held_item,4,Assault Vest,8.6%,,,,,,,,
 Cryogonal,190,held_item,5,Choice Scarf,5.7%,,,,,,,,
-Cryogonal,190,held_item,6,Leftovers,5.1%,,,,,,,,
-Cryogonal,190,held_item,7,Life Orb,4.4%,,,,,,,,
+Cryogonal,190,held_item,6,Leftovers,5.4%,,,,,,,,
+Cryogonal,190,held_item,7,Life Orb,4.3%,,,,,,,,
 Cryogonal,190,held_item,8,Bright Powder,4.2%,,,,,,,,
 Cryogonal,190,held_item,9,Sitrus Berry,3.4%,,,,,,,,
 Cryogonal,190,held_item,10,Occa Berry,2.5%,,,,,,,,
@@ -23,30 +23,30 @@ Cryogonal,190,teammate,1,Hawlucha,,,,,,,,,
 Cryogonal,190,teammate,2,Whimsicott,,,,,,,,,
 Cryogonal,190,teammate,3,Rillaboom,,,,,,,,,
 Cryogonal,190,teammate,4,Heatran,,,,,,,,,
-Cryogonal,190,teammate,5,Basculegion,,,,,,,,,
-Cryogonal,190,teammate,6,Indeedee-F,,,,,,,,,
+Cryogonal,190,teammate,5,Indeedee-F,,,,,,,,,
+Cryogonal,190,teammate,6,Basculegion,,,,,,,,,
 Cryogonal,190,teammate,7,Garchomp,,,,,,,,,
-Cryogonal,190,teammate,8,Regieleki,,,,,,,,,
-Cryogonal,190,teammate,9,Froslass,,,,,,,,,
+Cryogonal,190,teammate,8,Froslass,,,,,,,,,
+Cryogonal,190,teammate,9,Regieleki,,,,,,,,,
 Cryogonal,190,teammate,10,Kingambit,,,,,,,,,
 Cryogonal,190,stat_alignment,1,Timid,67.5%,Speed,Attack,,,,,,
 Cryogonal,190,stat_alignment,2,Modest,13.9%,Sp. Atk,Attack,,,,,,
-Cryogonal,190,stat_alignment,3,Jolly,5.4%,Speed,Sp. Atk,,,,,,
-Cryogonal,190,stat_alignment,4,Calm,3.4%,Sp. Def,Attack,,,,,,
-Cryogonal,190,stat_alignment,5,Bold,3.4%,Defense,Attack,,,,,,
-Cryogonal,190,stat_alignment,6,Mild,2.7%,Sp. Atk,Defense,,,,,,
-Cryogonal,190,stat_alignment,7,Hasty,1.3%,Speed,Defense,,,,,,
+Cryogonal,190,stat_alignment,3,Jolly,5.3%,Speed,Sp. Atk,,,,,,
+Cryogonal,190,stat_alignment,4,Calm,3.5%,Sp. Def,Attack,,,,,,
+Cryogonal,190,stat_alignment,5,Bold,3.5%,Defense,Attack,,,,,,
+Cryogonal,190,stat_alignment,6,Mild,2.6%,Sp. Atk,Defense,,,,,,
+Cryogonal,190,stat_alignment,7,Hasty,1.2%,Speed,Defense,,,,,,
 Cryogonal,190,stat_alignment,8,Sassy,0.9%,Sp. Def,Speed,,,,,,
 Cryogonal,190,stat_alignment,9,Quiet,0.5%,Sp. Atk,Speed,,,,,,
 Cryogonal,190,stat_alignment,10,Relaxed,0.5%,Defense,Speed,,,,,,
-Cryogonal,190,stat_points,1,,27.6%,,,2,0,0,32,0,32
+Cryogonal,190,stat_points,1,,27.5%,,,2,0,0,32,0,32
 Cryogonal,190,stat_points,2,,8.3%,,,0,0,0,32,2,32
 Cryogonal,190,stat_points,3,,7.9%,,,32,0,2,0,0,32
-Cryogonal,190,stat_points,4,,6.7%,,,0,0,2,32,0,32
+Cryogonal,190,stat_points,4,,6.6%,,,0,0,2,32,0,32
 Cryogonal,190,stat_points,5,,4.9%,,,32,0,0,0,2,32
-Cryogonal,190,stat_points,6,,3.7%,,,2,0,32,0,0,32
-Cryogonal,190,stat_points,7,,2.6%,,,2,0,0,32,32,0
-Cryogonal,190,stat_points,8,,2.5%,,,32,0,0,32,2,0
-Cryogonal,190,stat_points,9,,2.4%,,,0,0,32,2,0,32
+Cryogonal,190,stat_points,6,,3.8%,,,2,0,32,0,0,32
+Cryogonal,190,stat_points,7,,2.5%,,,0,0,32,2,0,32
+Cryogonal,190,stat_points,8,,2.5%,,,2,0,0,32,32,0
+Cryogonal,190,stat_points,9,,2.4%,,,32,0,0,32,2,0
 Cryogonal,190,stat_points,10,,2.0%,,,14,0,0,20,0,32
 Cryogonal,190,ability,1,Levitate,100.0%,,,,,,,,

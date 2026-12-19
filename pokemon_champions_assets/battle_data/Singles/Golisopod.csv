@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Golisopod,3,move,1,Sucker Punch,70.3%,,,,,,,,
-Golisopod,3,move,2,Iron Head,55.7%,,,,,,,,
+Golisopod,3,move,2,Iron Head,55.6%,,,,,,,,
 Golisopod,3,move,3,First Impression,55.0%,,,,,,,,
 Golisopod,3,move,4,Leech Life,54.4%,,,,,,,,
-Golisopod,3,move,5,U-turn,39.6%,,,,,,,,
-Golisopod,3,move,6,Swords Dance,36.9%,,,,,,,,
-Golisopod,3,move,7,Close Combat,35.7%,,,,,,,,
-Golisopod,3,move,8,Drill Run,22.6%,,,,,,,,
+Golisopod,3,move,5,U-turn,39.5%,,,,,,,,
+Golisopod,3,move,6,Swords Dance,37.0%,,,,,,,,
+Golisopod,3,move,7,Close Combat,35.6%,,,,,,,,
+Golisopod,3,move,8,Drill Run,22.5%,,,,,,,,
 Golisopod,3,move,9,Aqua Jet,17.6%,,,,,,,,
 Golisopod,3,move,10,Bulk Up,3.6%,,,,,,,,
 Golisopod,3,held_item,1,Golisopite,98.7%,,,,,,,,
@@ -38,8 +38,8 @@ Golisopod,3,stat_alignment,6,Relaxed,0.3%,Defense,Speed,,,,,,
 Golisopod,3,stat_alignment,7,Sassy,0.2%,Sp. Def,Speed,,,,,,
 Golisopod,3,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
 Golisopod,3,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
-Golisopod,3,stat_alignment,10,Quiet,0.0%,Sp. Atk,Speed,,,,,,
-Golisopod,3,stat_points,1,,19.2%,,,32,32,0,0,2,0
+Golisopod,3,stat_alignment,10,Lax,0.0%,Defense,Sp. Def,,,,,,
+Golisopod,3,stat_points,1,,19.3%,,,32,32,0,0,2,0
 Golisopod,3,stat_points,2,,19.0%,,,31,32,0,0,3,0
 Golisopod,3,stat_points,3,,9.0%,,,32,32,2,0,0,0
 Golisopod,3,stat_points,4,,5.7%,,,31,32,0,0,0,3

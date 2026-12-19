@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Chimecho,158,move,1,Recover,88.7%,,,,,,,,
-Chimecho,158,move,2,Cosmic Power,45.1%,,,,,,,,
-Chimecho,158,move,3,Psychic Noise,42.6%,,,,,,,,
+Chimecho,158,move,2,Cosmic Power,45.2%,,,,,,,,
+Chimecho,158,move,3,Psychic Noise,42.5%,,,,,,,,
 Chimecho,158,move,4,Calm Mind,40.5%,,,,,,,,
-Chimecho,158,move,5,Stored Power,34.5%,,,,,,,,
-Chimecho,158,move,6,Boomburst,23.7%,,,,,,,,
+Chimecho,158,move,5,Stored Power,34.6%,,,,,,,,
+Chimecho,158,move,6,Boomburst,23.8%,,,,,,,,
 Chimecho,158,move,7,Flash Cannon,17.7%,,,,,,,,
 Chimecho,158,move,8,Baton Pass,12.8%,,,,,,,,
-Chimecho,158,move,9,Dazzling Gleam,12.6%,,,,,,,,
+Chimecho,158,move,9,Dazzling Gleam,12.5%,,,,,,,,
 Chimecho,158,move,10,Charge Beam,10.8%,,,,,,,,
-Chimecho,158,held_item,1,Chimechite,95.1%,,,,,,,,
+Chimecho,158,held_item,1,Chimechite,95.2%,,,,,,,,
 Chimecho,158,held_item,2,Sitrus Berry,1.7%,,,,,,,,
 Chimecho,158,held_item,3,Leftovers,0.8%,,,,,,,,
 Chimecho,158,held_item,4,Focus Sash,0.6%,,,,,,,,
@@ -33,7 +33,7 @@ Chimecho,158,stat_alignment,1,Bold,53.6%,Defense,Attack,,,,,,
 Chimecho,158,stat_alignment,2,Modest,21.3%,Sp. Atk,Attack,,,,,,
 Chimecho,158,stat_alignment,3,Calm,20.2%,Sp. Def,Attack,,,,,,
 Chimecho,158,stat_alignment,4,Relaxed,1.7%,Defense,Speed,,,,,,
-Chimecho,158,stat_alignment,5,Timid,1.4%,Speed,Attack,,,,,,
+Chimecho,158,stat_alignment,5,Timid,1.5%,Speed,Attack,,,,,,
 Chimecho,158,stat_alignment,6,Quiet,0.8%,Sp. Atk,Speed,,,,,,
 Chimecho,158,stat_alignment,7,Sassy,0.5%,Sp. Def,Speed,,,,,,
 Chimecho,158,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
@@ -47,6 +47,6 @@ Chimecho,158,stat_points,5,,2.8%,,,31,0,32,0,3,0
 Chimecho,158,stat_points,6,,2.8%,,,32,0,20,0,14,0
 Chimecho,158,stat_points,7,,2.2%,,,2,0,32,0,32,0
 Chimecho,158,stat_points,8,,2.1%,,,32,0,21,5,0,8
-Chimecho,158,stat_points,9,,2.0%,,,32,0,20,1,5,8
+Chimecho,158,stat_points,9,,1.9%,,,32,0,20,1,5,8
 Chimecho,158,stat_points,10,,1.8%,,,32,0,2,32,0,0
 Chimecho,158,ability,1,Levitate,100.0%,,,,,,,,

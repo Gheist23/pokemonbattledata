@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Lucario,15,move,1,Dark Pulse,58.1%,,,,,,,,
-Lucario,15,move,2,Aura Sphere,54.8%,,,,,,,,
+Lucario,15,move,1,Dark Pulse,58.2%,,,,,,,,
+Lucario,15,move,2,Aura Sphere,54.9%,,,,,,,,
 Lucario,15,move,3,Flash Cannon,34.9%,,,,,,,,
-Lucario,15,move,4,Close Combat,34.7%,,,,,,,,
+Lucario,15,move,4,Close Combat,34.5%,,,,,,,,
 Lucario,15,move,5,Nasty Plot,34.5%,,,,,,,,
 Lucario,15,move,6,Vacuum Wave,33.9%,,,,,,,,
 Lucario,15,move,7,Steel Beam,33.4%,,,,,,,,
-Lucario,15,move,8,Meteor Mash,30.2%,,,,,,,,
-Lucario,15,move,9,Swords Dance,27.2%,,,,,,,,
+Lucario,15,move,8,Meteor Mash,30.1%,,,,,,,,
+Lucario,15,move,9,Swords Dance,27.1%,,,,,,,,
 Lucario,15,move,10,Bullet Punch,25.2%,,,,,,,,
-Lucario,15,held_item,1,Lucarionite Z,62.5%,,,,,,,,
-Lucario,15,held_item,2,Lucarionite,36.3%,,,,,,,,
-Lucario,15,held_item,3,Focus Sash,0.5%,,,,,,,,
+Lucario,15,held_item,1,Lucarionite Z,62.7%,,,,,,,,
+Lucario,15,held_item,2,Lucarionite,36.2%,,,,,,,,
+Lucario,15,held_item,3,Focus Sash,0.4%,,,,,,,,
 Lucario,15,held_item,4,Choice Scarf,0.2%,,,,,,,,
 Lucario,15,held_item,5,Life Orb,0.1%,,,,,,,,
 Lucario,15,held_item,6,Falinksite,0.1%,,,,,,,,
@@ -29,9 +29,9 @@ Lucario,15,teammate,7,Meowscarada,,,,,,,,,
 Lucario,15,teammate,8,Archaludon,,,,,,,,,
 Lucario,15,teammate,9,Rillaboom,,,,,,,,,
 Lucario,15,teammate,10,Mimikyu,,,,,,,,,
-Lucario,15,stat_alignment,1,Timid,40.5%,Speed,Attack,,,,,,
-Lucario,15,stat_alignment,2,Jolly,28.6%,Speed,Sp. Atk,,,,,,
-Lucario,15,stat_alignment,3,Modest,23.0%,Sp. Atk,Attack,,,,,,
+Lucario,15,stat_alignment,1,Timid,40.6%,Speed,Attack,,,,,,
+Lucario,15,stat_alignment,2,Jolly,28.5%,Speed,Sp. Atk,,,,,,
+Lucario,15,stat_alignment,3,Modest,23.1%,Sp. Atk,Attack,,,,,,
 Lucario,15,stat_alignment,4,Adamant,6.3%,Attack,Sp. Atk,,,,,,
 Lucario,15,stat_alignment,5,Naive,0.6%,Speed,Sp. Def,,,,,,
 Lucario,15,stat_alignment,6,Hasty,0.3%,Speed,Defense,,,,,,
@@ -39,8 +39,8 @@ Lucario,15,stat_alignment,7,Naughty,0.1%,Attack,Sp. Def,,,,,,
 Lucario,15,stat_alignment,8,Bold,0.1%,Defense,Attack,,,,,,
 Lucario,15,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
 Lucario,15,stat_alignment,10,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Lucario,15,stat_points,1,,38.4%,,,2,0,0,32,0,32
-Lucario,15,stat_points,2,,27.7%,,,2,32,0,0,0,32
+Lucario,15,stat_points,1,,38.5%,,,2,0,0,32,0,32
+Lucario,15,stat_points,2,,27.6%,,,2,32,0,0,0,32
 Lucario,15,stat_points,3,,2.5%,,,4,0,0,32,0,30
 Lucario,15,stat_points,4,,2.2%,,,0,0,2,32,0,32
 Lucario,15,stat_points,5,,1.7%,,,0,32,2,0,0,32
@@ -50,5 +50,5 @@ Lucario,15,stat_points,8,,1.5%,,,0,0,0,32,2,32
 Lucario,15,stat_points,9,,1.2%,,,30,0,11,16,0,9
 Lucario,15,stat_points,10,,1.0%,,,1,0,1,32,0,32
 Lucario,15,ability,1,Inner Focus,84.3%,,,,,,,,
-Lucario,15,ability,2,Steadfast,9.0%,,,,,,,,
+Lucario,15,ability,2,Steadfast,9.1%,,,,,,,,
 Lucario,15,ability,3,Justified,6.7%,,,,,,,,

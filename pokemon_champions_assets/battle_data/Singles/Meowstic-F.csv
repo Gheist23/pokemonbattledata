@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Meowstic-F,256,move,1,Alluring Voice,71.1%,,,,,,,,
-Meowstic-F,256,move,2,Thunderbolt,59.1%,,,,,,,,
-Meowstic-F,256,move,3,Psychic,57.0%,,,,,,,,
+Meowstic-F,256,move,1,Alluring Voice,71.3%,,,,,,,,
+Meowstic-F,256,move,2,Thunderbolt,59.0%,,,,,,,,
+Meowstic-F,256,move,3,Psychic,57.3%,,,,,,,,
 Meowstic-F,256,move,4,Nasty Plot,35.5%,,,,,,,,
 Meowstic-F,256,move,5,Shadow Ball,26.7%,,,,,,,,
-Meowstic-F,256,move,6,Dark Pulse,24.6%,,,,,,,,
-Meowstic-F,256,move,7,Yawn,12.8%,,,,,,,,
-Meowstic-F,256,move,8,Psychic Noise,11.5%,,,,,,,,
-Meowstic-F,256,move,9,Psyshock,11.0%,,,,,,,,
-Meowstic-F,256,move,10,Protect,9.8%,,,,,,,,
-Meowstic-F,256,held_item,1,Meowsticite,87.5%,,,,,,,,
-Meowstic-F,256,held_item,2,Choice Specs,3.0%,,,,,,,,
+Meowstic-F,256,move,6,Dark Pulse,25.0%,,,,,,,,
+Meowstic-F,256,move,7,Yawn,12.6%,,,,,,,,
+Meowstic-F,256,move,8,Psychic Noise,11.4%,,,,,,,,
+Meowstic-F,256,move,9,Psyshock,11.1%,,,,,,,,
+Meowstic-F,256,move,10,Protect,9.7%,,,,,,,,
+Meowstic-F,256,held_item,1,Meowsticite,87.6%,,,,,,,,
+Meowstic-F,256,held_item,2,Choice Specs,2.9%,,,,,,,,
 Meowstic-F,256,held_item,3,Choice Scarf,1.9%,,,,,,,,
 Meowstic-F,256,held_item,4,Quick Claw,1.0%,,,,,,,,
 Meowstic-F,256,held_item,5,Assault Vest,1.0%,,,,,,,,
@@ -23,12 +23,12 @@ Meowstic-F,256,teammate,1,Scrafty,,,,,,,,,
 Meowstic-F,256,teammate,2,Houndstone,,,,,,,,,
 Meowstic-F,256,teammate,3,Meowscarada,,,,,,,,,
 Meowstic-F,256,teammate,4,Sneasler,,,,,,,,,
-Meowstic-F,256,teammate,5,Aurorus,,,,,,,,,
-Meowstic-F,256,teammate,6,Milotic,,,,,,,,,
+Meowstic-F,256,teammate,5,Milotic,,,,,,,,,
+Meowstic-F,256,teammate,6,Aurorus,,,,,,,,,
 Meowstic-F,256,teammate,7,Diggersby,,,,,,,,,
-Meowstic-F,256,teammate,8,Golurk,,,,,,,,,
-Meowstic-F,256,teammate,9,Krookodile,,,,,,,,,
-Meowstic-F,256,teammate,10,Primarina,,,,,,,,,
+Meowstic-F,256,teammate,8,Krookodile,,,,,,,,,
+Meowstic-F,256,teammate,9,Primarina,,,,,,,,,
+Meowstic-F,256,teammate,10,Golurk,,,,,,,,,
 Meowstic-F,256,stat_alignment,1,Timid,84.1%,Speed,Attack,,,,,,
 Meowstic-F,256,stat_alignment,2,Modest,9.5%,Sp. Atk,Attack,,,,,,
 Meowstic-F,256,stat_alignment,3,Calm,2.7%,Sp. Def,Attack,,,,,,
@@ -39,16 +39,16 @@ Meowstic-F,256,stat_alignment,7,Hasty,0.2%,Speed,Defense,,,,,,
 Meowstic-F,256,stat_alignment,8,Mild,0.0%,Sp. Atk,Defense,,,,,,
 Meowstic-F,256,stat_alignment,9,Sassy,0.0%,Sp. Def,Speed,,,,,,
 Meowstic-F,256,stat_alignment,10,Naive,0.0%,Speed,Sp. Def,,,,,,
-Meowstic-F,256,stat_points,1,,43.3%,,,2,0,0,32,0,32
+Meowstic-F,256,stat_points,1,,43.6%,,,2,0,0,32,0,32
 Meowstic-F,256,stat_points,2,,16.9%,,,0,0,2,32,0,32
-Meowstic-F,256,stat_points,3,,8.1%,,,24,0,0,10,0,32
+Meowstic-F,256,stat_points,3,,8.0%,,,24,0,0,10,0,32
 Meowstic-F,256,stat_points,4,,3.0%,,,0,0,3,31,0,32
-Meowstic-F,256,stat_points,5,,2.8%,,,18,0,0,29,0,19
-Meowstic-F,256,stat_points,6,,2.7%,,,0,0,8,26,0,32
+Meowstic-F,256,stat_points,5,,2.7%,,,18,0,0,29,0,19
+Meowstic-F,256,stat_points,6,,2.6%,,,0,0,8,26,0,32
 Meowstic-F,256,stat_points,7,,2.0%,,,2,0,32,32,0,0
 Meowstic-F,256,stat_points,8,,1.6%,,,0,0,0,32,2,32
 Meowstic-F,256,stat_points,9,,1.4%,,,6,0,3,25,0,32
 Meowstic-F,256,stat_points,10,,1.4%,,,24,0,0,12,0,30
-Meowstic-F,256,ability,1,Competitive,82.6%,,,,,,,,
-Meowstic-F,256,ability,2,Infiltrator,15.5%,,,,,,,,
-Meowstic-F,256,ability,3,Keen Eye,1.9%,,,,,,,,
+Meowstic-F,256,ability,1,Competitive,82.7%,,,,,,,,
+Meowstic-F,256,ability,2,Infiltrator,15.3%,,,,,,,,
+Meowstic-F,256,ability,3,Keen Eye,2.0%,,,,,,,,

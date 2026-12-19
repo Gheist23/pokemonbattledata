@@ -1,49 +1,49 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Kecleon,170,move,1,Fake Out,52.1%,,,,,,,,
-Kecleon,170,move,2,First Impression,38.5%,,,,,,,,
+Kecleon,170,move,1,Fake Out,52.2%,,,,,,,,
+Kecleon,170,move,2,First Impression,38.1%,,,,,,,,
 Kecleon,170,move,3,Sucker Punch,36.4%,,,,,,,,
-Kecleon,170,move,4,Shadow Sneak,31.0%,,,,,,,,
-Kecleon,170,move,5,Knock Off,28.7%,,,,,,,,
+Kecleon,170,move,4,Shadow Sneak,30.8%,,,,,,,,
+Kecleon,170,move,5,Knock Off,28.9%,,,,,,,,
 Kecleon,170,move,6,Drain Punch,27.9%,,,,,,,,
-Kecleon,170,move,7,Trick Room,21.4%,,,,,,,,
-Kecleon,170,move,8,Ice Punch,20.6%,,,,,,,,
+Kecleon,170,move,7,Trick Room,21.7%,,,,,,,,
+Kecleon,170,move,8,Ice Punch,20.8%,,,,,,,,
 Kecleon,170,move,9,Fire Punch,17.2%,,,,,,,,
-Kecleon,170,move,10,Rock Slide,14.7%,,,,,,,,
-Kecleon,170,held_item,1,Assault Vest,33.4%,,,,,,,,
-Kecleon,170,held_item,2,Life Orb,19.2%,,,,,,,,
-Kecleon,170,held_item,3,Choice Band,13.1%,,,,,,,,
+Kecleon,170,move,10,Rock Slide,14.9%,,,,,,,,
+Kecleon,170,held_item,1,Assault Vest,33.2%,,,,,,,,
+Kecleon,170,held_item,2,Life Orb,19.1%,,,,,,,,
+Kecleon,170,held_item,3,Choice Band,13.4%,,,,,,,,
 Kecleon,170,held_item,4,Focus Sash,7.2%,,,,,,,,
 Kecleon,170,held_item,5,Sitrus Berry,6.6%,,,,,,,,
 Kecleon,170,held_item,6,Chople Berry,3.1%,,,,,,,,
-Kecleon,170,held_item,7,Quick Claw,2.2%,,,,,,,,
-Kecleon,170,held_item,8,Eject Button,1.9%,,,,,,,,
+Kecleon,170,held_item,7,Quick Claw,2.1%,,,,,,,,
+Kecleon,170,held_item,8,Eject Button,1.8%,,,,,,,,
 Kecleon,170,held_item,9,Expert Belt,1.8%,,,,,,,,
-Kecleon,170,held_item,10,Hard Stone,1.8%,,,,,,,,
+Kecleon,170,held_item,10,Hard Stone,1.7%,,,,,,,,
 Kecleon,170,teammate,1,Rillaboom,,,,,,,,,
 Kecleon,170,teammate,2,Farigiraf,,,,,,,,,
 Kecleon,170,teammate,3,Heatran,,,,,,,,,
-Kecleon,170,teammate,4,Regieleki,,,,,,,,,
-Kecleon,170,teammate,5,Basculegion,,,,,,,,,
+Kecleon,170,teammate,4,Basculegion,,,,,,,,,
+Kecleon,170,teammate,5,Regieleki,,,,,,,,,
 Kecleon,170,teammate,6,Incineroar,,,,,,,,,
 Kecleon,170,teammate,7,Camerupt,,,,,,,,,
 Kecleon,170,teammate,8,Primarina,,,,,,,,,
 Kecleon,170,teammate,9,Regidrago,,,,,,,,,
 Kecleon,170,teammate,10,Golisopod,,,,,,,,,
 Kecleon,170,stat_alignment,1,Adamant,36.5%,Attack,Sp. Atk,,,,,,
-Kecleon,170,stat_alignment,2,Brave,33.2%,Attack,Speed,,,,,,
-Kecleon,170,stat_alignment,3,Relaxed,7.1%,Defense,Speed,,,,,,
-Kecleon,170,stat_alignment,4,Careful,6.9%,Sp. Def,Sp. Atk,,,,,,
+Kecleon,170,stat_alignment,2,Brave,33.3%,Attack,Speed,,,,,,
+Kecleon,170,stat_alignment,3,Relaxed,7.0%,Defense,Speed,,,,,,
+Kecleon,170,stat_alignment,4,Careful,6.7%,Sp. Def,Sp. Atk,,,,,,
 Kecleon,170,stat_alignment,5,Impish,6.7%,Defense,Sp. Atk,,,,,,
-Kecleon,170,stat_alignment,6,Sassy,6.3%,Sp. Def,Speed,,,,,,
+Kecleon,170,stat_alignment,6,Sassy,6.5%,Sp. Def,Speed,,,,,,
 Kecleon,170,stat_alignment,7,Jolly,0.9%,Speed,Sp. Atk,,,,,,
 Kecleon,170,stat_alignment,8,Bold,0.7%,Defense,Attack,,,,,,
 Kecleon,170,stat_alignment,9,Lonely,0.6%,Attack,Defense,,,,,,
 Kecleon,170,stat_alignment,10,Quiet,0.3%,Sp. Atk,Speed,,,,,,
-Kecleon,170,stat_points,1,,27.2%,,,32,32,2,0,0,0
-Kecleon,170,stat_points,2,,9.3%,,,32,0,32,0,2,0
+Kecleon,170,stat_points,1,,27.1%,,,32,32,2,0,0,0
+Kecleon,170,stat_points,2,,9.2%,,,32,0,32,0,2,0
 Kecleon,170,stat_points,3,,7.0%,,,32,32,0,0,2,0
-Kecleon,170,stat_points,4,,5.9%,,,2,32,32,0,0,0
-Kecleon,170,stat_points,5,,4.7%,,,2,32,0,0,32,0
+Kecleon,170,stat_points,4,,6.1%,,,2,32,32,0,0,0
+Kecleon,170,stat_points,5,,4.9%,,,2,32,0,0,32,0
 Kecleon,170,stat_points,6,,4.6%,,,31,12,0,23,0,0
 Kecleon,170,stat_points,7,,3.2%,,,32,32,0,0,0,2
 Kecleon,170,stat_points,8,,2.6%,,,0,32,2,0,32,0

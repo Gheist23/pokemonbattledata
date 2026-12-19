@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Mawile,68,move,1,Play Rough,94.3%,,,,,,,,
-Mawile,68,move,2,Sucker Punch,86.1%,,,,,,,,
+Mawile,68,move,2,Sucker Punch,86.0%,,,,,,,,
 Mawile,68,move,3,Protect,74.8%,,,,,,,,
-Mawile,68,move,4,Iron Head,68.7%,,,,,,,,
-Mawile,68,move,5,Rock Slide,33.6%,,,,,,,,
+Mawile,68,move,4,Iron Head,68.8%,,,,,,,,
+Mawile,68,move,5,Rock Slide,33.4%,,,,,,,,
 Mawile,68,move,6,Swords Dance,12.4%,,,,,,,,
 Mawile,68,move,7,Brick Break,10.9%,,,,,,,,
-Mawile,68,move,8,Knock Off,4.5%,,,,,,,,
+Mawile,68,move,8,Knock Off,4.6%,,,,,,,,
 Mawile,68,move,9,Fire Fang,3.6%,,,,,,,,
 Mawile,68,move,10,Thunder Punch,2.2%,,,,,,,,
 Mawile,68,held_item,1,Mawilite,99.1%,,,,,,,,
@@ -29,11 +29,11 @@ Mawile,68,teammate,7,Regidrago,,,,,,,,,
 Mawile,68,teammate,8,Pelipper,,,,,,,,,
 Mawile,68,teammate,9,Sneasler,,,,,,,,,
 Mawile,68,teammate,10,Archaludon,,,,,,,,,
-Mawile,68,stat_alignment,1,Brave,57.6%,Attack,Speed,,,,,,
-Mawile,68,stat_alignment,2,Adamant,39.0%,Attack,Sp. Atk,,,,,,
+Mawile,68,stat_alignment,1,Brave,57.5%,Attack,Speed,,,,,,
+Mawile,68,stat_alignment,2,Adamant,39.1%,Attack,Sp. Atk,,,,,,
 Mawile,68,stat_alignment,3,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
 Mawile,68,stat_alignment,4,Sassy,0.8%,Sp. Def,Speed,,,,,,
-Mawile,68,stat_alignment,5,Jolly,0.6%,Speed,Sp. Atk,,,,,,
+Mawile,68,stat_alignment,5,Jolly,0.5%,Speed,Sp. Atk,,,,,,
 Mawile,68,stat_alignment,6,Impish,0.3%,Defense,Sp. Atk,,,,,,
 Mawile,68,stat_alignment,7,Relaxed,0.3%,Defense,Speed,,,,,,
 Mawile,68,stat_alignment,8,Naughty,0.2%,Attack,Sp. Def,,,,,,
@@ -43,7 +43,7 @@ Mawile,68,stat_points,1,,40.4%,,,32,32,0,0,2,0
 Mawile,68,stat_points,2,,12.4%,,,32,32,2,0,0,0
 Mawile,68,stat_points,3,,5.7%,,,16,32,5,0,13,0
 Mawile,68,stat_points,4,,2.6%,,,32,32,0,0,0,2
-Mawile,68,stat_points,5,,2.4%,,,32,32,1,0,1,0
+Mawile,68,stat_points,5,,2.3%,,,32,32,1,0,1,0
 Mawile,68,stat_points,6,,1.6%,,,2,32,0,0,32,0
 Mawile,68,stat_points,7,,1.5%,,,0,32,2,0,32,0
 Mawile,68,stat_points,8,,1.2%,,,32,32,0,0,0,0

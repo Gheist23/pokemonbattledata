@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Palafin,135,move,1,Flip Turn,79.1%,,,,,,,,
+Palafin,135,move,1,Flip Turn,79.0%,,,,,,,,
 Palafin,135,move,2,Wave Crash,76.5%,,,,,,,,
-Palafin,135,move,3,Jet Punch,72.3%,,,,,,,,
+Palafin,135,move,3,Jet Punch,72.2%,,,,,,,,
 Palafin,135,move,4,Close Combat,55.0%,,,,,,,,
-Palafin,135,move,5,Ice Punch,32.9%,,,,,,,,
-Palafin,135,move,6,Protect,20.3%,,,,,,,,
+Palafin,135,move,5,Ice Punch,33.0%,,,,,,,,
+Palafin,135,move,6,Protect,20.5%,,,,,,,,
 Palafin,135,move,7,Drain Punch,20.1%,,,,,,,,
 Palafin,135,move,8,Haze,17.7%,,,,,,,,
 Palafin,135,move,9,Throat Chop,4.5%,,,,,,,,
-Palafin,135,move,10,Liquidation,4.5%,,,,,,,,
+Palafin,135,move,10,Liquidation,4.4%,,,,,,,,
 Palafin,135,held_item,1,Choice Scarf,34.2%,,,,,,,,
-Palafin,135,held_item,2,Choice Band,25.3%,,,,,,,,
-Palafin,135,held_item,3,Mystic Water,16.7%,,,,,,,,
+Palafin,135,held_item,2,Choice Band,25.2%,,,,,,,,
+Palafin,135,held_item,3,Mystic Water,16.8%,,,,,,,,
 Palafin,135,held_item,4,Assault Vest,7.6%,,,,,,,,
 Palafin,135,held_item,5,Life Orb,4.9%,,,,,,,,
 Palafin,135,held_item,6,Sitrus Berry,2.5%,,,,,,,,
@@ -29,9 +29,9 @@ Palafin,135,teammate,7,Whimsicott,,,,,,,,,
 Palafin,135,teammate,8,Raichu,,,,,,,,,
 Palafin,135,teammate,9,Pelipper,,,,,,,,,
 Palafin,135,teammate,10,Heatran,,,,,,,,,
-Palafin,135,stat_alignment,1,Adamant,61.0%,Attack,Sp. Atk,,,,,,
+Palafin,135,stat_alignment,1,Adamant,61.1%,Attack,Sp. Atk,,,,,,
 Palafin,135,stat_alignment,2,Jolly,32.2%,Speed,Sp. Atk,,,,,,
-Palafin,135,stat_alignment,3,Impish,1.4%,Defense,Sp. Atk,,,,,,
+Palafin,135,stat_alignment,3,Impish,1.3%,Defense,Sp. Atk,,,,,,
 Palafin,135,stat_alignment,4,Brave,1.1%,Attack,Speed,,,,,,
 Palafin,135,stat_alignment,5,Lonely,0.9%,Attack,Defense,,,,,,
 Palafin,135,stat_alignment,6,Naughty,0.7%,Attack,Sp. Def,,,,,,
@@ -40,13 +40,13 @@ Palafin,135,stat_alignment,8,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
 Palafin,135,stat_alignment,9,Hasty,0.4%,Speed,Defense,,,,,,
 Palafin,135,stat_alignment,10,Naive,0.3%,Speed,Sp. Def,,,,,,
 Palafin,135,stat_points,1,,40.8%,,,2,32,0,0,0,32
-Palafin,135,stat_points,2,,8.6%,,,32,32,0,0,0,2
+Palafin,135,stat_points,2,,8.7%,,,32,32,0,0,0,2
 Palafin,135,stat_points,3,,4.2%,,,0,32,2,0,0,32
-Palafin,135,stat_points,4,,3.4%,,,0,32,0,0,2,32
+Palafin,135,stat_points,4,,3.5%,,,0,32,0,0,2,32
 Palafin,135,stat_points,5,,2.8%,,,32,32,0,0,2,0
-Palafin,135,stat_points,6,,2.4%,,,16,22,2,0,1,25
-Palafin,135,stat_points,7,,1.8%,,,0,32,0,0,0,32
-Palafin,135,stat_points,8,,1.8%,,,32,32,2,0,0,0
+Palafin,135,stat_points,6,,2.3%,,,16,22,2,0,1,25
+Palafin,135,stat_points,7,,1.8%,,,32,32,2,0,0,0
+Palafin,135,stat_points,8,,1.8%,,,0,32,0,0,0,32
 Palafin,135,stat_points,9,,1.4%,,,8,32,18,0,8,0
 Palafin,135,stat_points,10,,1.0%,,,4,32,0,0,0,30
 Palafin,135,ability,1,Zero to Hero,100.0%,,,,,,,,

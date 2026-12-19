@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Beartic,248,move,1,Earthquake,75.7%,,,,,,,,
-Beartic,248,move,2,Icicle Crash,68.9%,,,,,,,,
+Beartic,248,move,2,Icicle Crash,68.8%,,,,,,,,
 Beartic,248,move,3,Close Combat,68.6%,,,,,,,,
-Beartic,248,move,4,Aqua Jet,36.1%,,,,,,,,
-Beartic,248,move,5,Icicle Spear,20.2%,,,,,,,,
-Beartic,248,move,6,Liquidation,16.3%,,,,,,,,
-Beartic,248,move,7,Swords Dance,15.1%,,,,,,,,
-Beartic,248,move,8,Sheer Cold,10.6%,,,,,,,,
+Beartic,248,move,4,Aqua Jet,35.9%,,,,,,,,
+Beartic,248,move,5,Icicle Spear,20.4%,,,,,,,,
+Beartic,248,move,6,Liquidation,16.5%,,,,,,,,
+Beartic,248,move,7,Swords Dance,15.2%,,,,,,,,
+Beartic,248,move,8,Sheer Cold,10.5%,,,,,,,,
 Beartic,248,move,9,Play Rough,9.1%,,,,,,,,
-Beartic,248,move,10,Ice Punch,8.6%,,,,,,,,
-Beartic,248,held_item,1,Life Orb,50.9%,,,,,,,,
-Beartic,248,held_item,2,Focus Sash,15.7%,,,,,,,,
-Beartic,248,held_item,3,Choice Band,12.5%,,,,,,,,
-Beartic,248,held_item,4,Assault Vest,4.1%,,,,,,,,
-Beartic,248,held_item,5,Bright Powder,3.0%,,,,,,,,
-Beartic,248,held_item,6,Weakness Policy,3.0%,,,,,,,,
+Beartic,248,move,10,Ice Punch,8.5%,,,,,,,,
+Beartic,248,held_item,1,Life Orb,50.8%,,,,,,,,
+Beartic,248,held_item,2,Focus Sash,15.5%,,,,,,,,
+Beartic,248,held_item,3,Choice Band,12.7%,,,,,,,,
+Beartic,248,held_item,4,Assault Vest,4.2%,,,,,,,,
+Beartic,248,held_item,5,Weakness Policy,3.0%,,,,,,,,
+Beartic,248,held_item,6,Bright Powder,3.0%,,,,,,,,
 Beartic,248,held_item,7,Quick Claw,2.6%,,,,,,,,
 Beartic,248,held_item,8,Choice Scarf,1.0%,,,,,,,,
 Beartic,248,held_item,9,Leftovers,0.9%,,,,,,,,
@@ -26,12 +26,12 @@ Beartic,248,teammate,4,Archaludon,,,,,,,,,
 Beartic,248,teammate,5,Swampert,,,,,,,,,
 Beartic,248,teammate,6,Regice,,,,,,,,,
 Beartic,248,teammate,7,Ninetales-Alola,,,,,,,,,
-Beartic,248,teammate,8,Slowking-Galar,,,,,,,,,
-Beartic,248,teammate,9,Froslass,,,,,,,,,
+Beartic,248,teammate,8,Froslass,,,,,,,,,
+Beartic,248,teammate,9,Slowking-Galar,,,,,,,,,
 Beartic,248,teammate,10,Garchomp,,,,,,,,,
-Beartic,248,stat_alignment,1,Jolly,60.4%,Speed,Sp. Atk,,,,,,
-Beartic,248,stat_alignment,2,Adamant,33.2%,Attack,Sp. Atk,,,,,,
-Beartic,248,stat_alignment,3,Brave,2.8%,Attack,Speed,,,,,,
+Beartic,248,stat_alignment,1,Jolly,60.6%,Speed,Sp. Atk,,,,,,
+Beartic,248,stat_alignment,2,Adamant,33.1%,Attack,Sp. Atk,,,,,,
+Beartic,248,stat_alignment,3,Brave,2.7%,Attack,Speed,,,,,,
 Beartic,248,stat_alignment,4,Lonely,1.5%,Attack,Defense,,,,,,
 Beartic,248,stat_alignment,5,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
 Beartic,248,stat_alignment,6,Naughty,0.3%,Attack,Sp. Def,,,,,,
@@ -39,16 +39,16 @@ Beartic,248,stat_alignment,7,Hasty,0.3%,Speed,Defense,,,,,,
 Beartic,248,stat_alignment,8,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Beartic,248,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
 Beartic,248,stat_alignment,10,Timid,0.1%,Speed,Attack,,,,,,
-Beartic,248,stat_points,1,,49.4%,,,2,32,0,0,0,32
-Beartic,248,stat_points,2,,11.7%,,,1,32,1,0,0,32
-Beartic,248,stat_points,3,,5.9%,,,1,32,0,0,1,32
+Beartic,248,stat_points,1,,49.1%,,,2,32,0,0,0,32
+Beartic,248,stat_points,2,,12.0%,,,1,32,1,0,0,32
+Beartic,248,stat_points,3,,6.0%,,,1,32,0,0,1,32
 Beartic,248,stat_points,4,,4.9%,,,0,32,0,0,2,32
 Beartic,248,stat_points,5,,4.5%,,,32,32,0,0,2,0
-Beartic,248,stat_points,6,,4.1%,,,0,32,2,0,0,32
+Beartic,248,stat_points,6,,4.0%,,,0,32,2,0,0,32
 Beartic,248,stat_points,7,,2.5%,,,4,30,0,0,0,32
-Beartic,248,stat_points,8,,2.3%,,,0,32,1,0,1,32
+Beartic,248,stat_points,8,,2.2%,,,0,32,1,0,1,32
 Beartic,248,stat_points,9,,2.2%,,,14,32,10,0,10,0
 Beartic,248,stat_points,10,,1.4%,,,31,32,3,0,0,0
-Beartic,248,ability,1,Slush Rush,54.6%,,,,,,,,
+Beartic,248,ability,1,Slush Rush,54.8%,,,,,,,,
 Beartic,248,ability,2,Swift Swim,38.1%,,,,,,,,
-Beartic,248,ability,3,Snow Cloak,7.2%,,,,,,,,
+Beartic,248,ability,3,Snow Cloak,7.1%,,,,,,,,

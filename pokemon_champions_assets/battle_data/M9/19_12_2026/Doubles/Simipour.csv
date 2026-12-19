@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simipour,279,move,1,Fake Out,74.6%,,,,,,,,
-Simipour,279,move,2,Ice Beam,64.6%,,,,,,,,
-Simipour,279,move,3,Scald,50.1%,,,,,,,,
-Simipour,279,move,4,Protect,24.4%,,,,,,,,
-Simipour,279,move,5,Surf,23.4%,,,,,,,,
-Simipour,279,move,6,Icy Wind,21.4%,,,,,,,,
-Simipour,279,move,7,Grass Knot,17.4%,,,,,,,,
-Simipour,279,move,8,Flip Turn,16.8%,,,,,,,,
-Simipour,279,move,9,Hydro Pump,16.6%,,,,,,,,
-Simipour,279,move,10,Taunt,13.3%,,,,,,,,
-Simipour,279,held_item,1,Focus Sash,42.0%,,,,,,,,
-Simipour,279,held_item,2,Mystic Water,12.9%,,,,,,,,
-Simipour,279,held_item,3,Choice Scarf,11.9%,,,,,,,,
-Simipour,279,held_item,4,Life Orb,5.1%,,,,,,,,
-Simipour,279,held_item,5,Assault Vest,4.7%,,,,,,,,
-Simipour,279,held_item,6,Blastoisinite,4.6%,,,,,,,,
-Simipour,279,held_item,7,Sitrus Berry,4.4%,,,,,,,,
+Simipour,279,move,1,Fake Out,73.2%,,,,,,,,
+Simipour,279,move,2,Ice Beam,64.2%,,,,,,,,
+Simipour,279,move,3,Scald,48.6%,,,,,,,,
+Simipour,279,move,4,Protect,23.8%,,,,,,,,
+Simipour,279,move,5,Surf,23.5%,,,,,,,,
+Simipour,279,move,6,Icy Wind,20.7%,,,,,,,,
+Simipour,279,move,7,Hydro Pump,18.3%,,,,,,,,
+Simipour,279,move,8,Grass Knot,17.6%,,,,,,,,
+Simipour,279,move,9,Flip Turn,16.3%,,,,,,,,
+Simipour,279,move,10,Nasty Plot,13.3%,,,,,,,,
+Simipour,279,held_item,1,Focus Sash,41.7%,,,,,,,,
+Simipour,279,held_item,2,Mystic Water,12.4%,,,,,,,,
+Simipour,279,held_item,3,Choice Scarf,12.2%,,,,,,,,
+Simipour,279,held_item,4,Life Orb,4.9%,,,,,,,,
+Simipour,279,held_item,5,Assault Vest,4.5%,,,,,,,,
+Simipour,279,held_item,6,Blastoisinite,4.4%,,,,,,,,
+Simipour,279,held_item,7,Sitrus Berry,4.2%,,,,,,,,
 Simipour,279,held_item,8,Oran Berry,2.4%,,,,,,,,
 Simipour,279,held_item,9,Choice Specs,2.2%,,,,,,,,
-Simipour,279,held_item,10,Mirror Herb,1.9%,,,,,,,,
+Simipour,279,held_item,10,Yache Berry,2.0%,,,,,,,,
 Simipour,279,teammate,1,Chandelure,,,,,,,,,
 Simipour,279,teammate,2,Whimsicott,,,,,,,,,
 Simipour,279,teammate,3,Rillaboom,,,,,,,,,
@@ -29,25 +29,25 @@ Simipour,279,teammate,7,Grimmsnarl,,,,,,,,,
 Simipour,279,teammate,8,Zoroark,,,,,,,,,
 Simipour,279,teammate,9,Beedrill,,,,,,,,,
 Simipour,279,teammate,10,Skarmory,,,,,,,,,
-Simipour,279,stat_alignment,1,Modest,32.2%,Sp. Atk,Attack,,,,,,
-Simipour,279,stat_alignment,2,Timid,27.7%,Speed,Attack,,,,,,
-Simipour,279,stat_alignment,3,Rash,10.6%,Sp. Atk,Sp. Def,,,,,,
-Simipour,279,stat_alignment,4,Jolly,9.7%,Speed,Sp. Atk,,,,,,
-Simipour,279,stat_alignment,5,Quiet,4.3%,Sp. Atk,Speed,,,,,,
-Simipour,279,stat_alignment,6,Naive,3.9%,Speed,Sp. Def,,,,,,
-Simipour,279,stat_alignment,7,Adamant,3.7%,Attack,Sp. Atk,,,,,,
-Simipour,279,stat_alignment,8,Naughty,3.2%,Attack,Sp. Def,,,,,,
-Simipour,279,stat_alignment,9,Hasty,2.8%,Speed,Defense,,,,,,
+Simipour,279,stat_alignment,1,Modest,32.1%,Sp. Atk,Attack,,,,,,
+Simipour,279,stat_alignment,2,Timid,26.7%,Speed,Attack,,,,,,
+Simipour,279,stat_alignment,3,Rash,11.1%,Sp. Atk,Sp. Def,,,,,,
+Simipour,279,stat_alignment,4,Jolly,9.4%,Speed,Sp. Atk,,,,,,
+Simipour,279,stat_alignment,5,Naughty,4.6%,Attack,Sp. Def,,,,,,
+Simipour,279,stat_alignment,6,Quiet,4.1%,Sp. Atk,Speed,,,,,,
+Simipour,279,stat_alignment,7,Naive,3.7%,Speed,Sp. Def,,,,,,
+Simipour,279,stat_alignment,8,Adamant,3.6%,Attack,Sp. Atk,,,,,,
+Simipour,279,stat_alignment,9,Hasty,2.7%,Speed,Defense,,,,,,
 Simipour,279,stat_alignment,10,Calm,1.2%,Sp. Def,Attack,,,,,,
-Simipour,279,stat_points,1,,27.2%,,,2,0,0,32,0,32
-Simipour,279,stat_points,2,,13.4%,,,0,0,0,32,0,32
-Simipour,279,stat_points,3,,12.9%,,,0,0,2,32,0,32
-Simipour,279,stat_points,4,,9.5%,,,2,32,0,0,0,32
-Simipour,279,stat_points,5,,4.3%,,,30,0,0,32,0,4
-Simipour,279,stat_points,6,,3.4%,,,5,0,0,32,0,29
-Simipour,279,stat_points,7,,3.4%,,,32,0,0,32,2,0
-Simipour,279,stat_points,8,,3.0%,,,13,0,0,32,2,19
-Simipour,279,stat_points,9,,2.9%,,,0,32,0,32,0,2
-Simipour,279,stat_points,10,,2.7%,,,14,0,10,0,10,32
-Simipour,279,ability,1,Torrent,91.9%,,,,,,,,
-Simipour,279,ability,2,Gluttony,8.1%,,,,,,,,
+Simipour,279,stat_points,1,,26.5%,,,2,0,0,32,0,32
+Simipour,279,stat_points,2,,13.8%,,,0,0,0,32,0,32
+Simipour,279,stat_points,3,,12.4%,,,0,0,2,32,0,32
+Simipour,279,stat_points,4,,9.2%,,,2,32,0,0,0,32
+Simipour,279,stat_points,5,,4.3%,,,0,32,0,32,0,2
+Simipour,279,stat_points,6,,4.1%,,,30,0,0,32,0,4
+Simipour,279,stat_points,7,,3.9%,,,5,0,0,32,0,29
+Simipour,279,stat_points,8,,3.3%,,,32,0,0,32,2,0
+Simipour,279,stat_points,9,,2.9%,,,13,0,0,32,2,19
+Simipour,279,stat_points,10,,2.6%,,,14,0,10,0,10,32
+Simipour,279,ability,1,Torrent,92.2%,,,,,,,,
+Simipour,279,ability,2,Gluttony,7.8%,,,,,,,,

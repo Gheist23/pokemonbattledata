@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Lycanroc,275,move,1,Accelerock,76.7%,,,,,,,,
-Lycanroc,275,move,2,Close Combat,55.9%,,,,,,,,
-Lycanroc,275,move,3,Stealth Rock,44.5%,,,,,,,,
-Lycanroc,275,move,4,Endeavor,39.2%,,,,,,,,
-Lycanroc,275,move,5,Rock Slide,31.3%,,,,,,,,
+Lycanroc,275,move,1,Accelerock,76.8%,,,,,,,,
+Lycanroc,275,move,2,Close Combat,56.3%,,,,,,,,
+Lycanroc,275,move,3,Stealth Rock,44.6%,,,,,,,,
+Lycanroc,275,move,4,Endeavor,39.5%,,,,,,,,
+Lycanroc,275,move,5,Rock Slide,31.1%,,,,,,,,
 Lycanroc,275,move,6,Psychic Fangs,26.3%,,,,,,,,
-Lycanroc,275,move,7,Drill Run,18.7%,,,,,,,,
-Lycanroc,275,move,8,Play Rough,14.8%,,,,,,,,
+Lycanroc,275,move,7,Drill Run,18.6%,,,,,,,,
+Lycanroc,275,move,8,Play Rough,14.6%,,,,,,,,
 Lycanroc,275,move,9,Taunt,11.4%,,,,,,,,
-Lycanroc,275,move,10,Swords Dance,10.4%,,,,,,,,
-Lycanroc,275,held_item,1,Focus Sash,68.8%,,,,,,,,
-Lycanroc,275,held_item,2,Life Orb,10.6%,,,,,,,,
-Lycanroc,275,held_item,3,Choice Band,10.5%,,,,,,,,
+Lycanroc,275,move,10,Swords Dance,10.3%,,,,,,,,
+Lycanroc,275,held_item,1,Focus Sash,68.9%,,,,,,,,
+Lycanroc,275,held_item,2,Choice Band,10.6%,,,,,,,,
+Lycanroc,275,held_item,3,Life Orb,10.5%,,,,,,,,
 Lycanroc,275,held_item,4,Choice Scarf,2.5%,,,,,,,,
 Lycanroc,275,held_item,5,Expert Belt,1.2%,,,,,,,,
 Lycanroc,275,held_item,6,Sitrus Berry,1.1%,,,,,,,,
-Lycanroc,275,held_item,7,Weakness Policy,1.1%,,,,,,,,
+Lycanroc,275,held_item,7,Weakness Policy,1.0%,,,,,,,,
 Lycanroc,275,held_item,8,Hard Stone,0.9%,,,,,,,,
 Lycanroc,275,held_item,9,Quick Claw,0.4%,,,,,,,,
 Lycanroc,275,held_item,10,Fairy Feather,0.4%,,,,,,,,
@@ -26,11 +26,11 @@ Lycanroc,275,teammate,4,Primarina,,,,,,,,,
 Lycanroc,275,teammate,5,Lucario,,,,,,,,,
 Lycanroc,275,teammate,6,Clefable,,,,,,,,,
 Lycanroc,275,teammate,7,Golisopod,,,,,,,,,
-Lycanroc,275,teammate,8,Cobalion,,,,,,,,,
-Lycanroc,275,teammate,9,Houndstone,,,,,,,,,
+Lycanroc,275,teammate,8,Houndstone,,,,,,,,,
+Lycanroc,275,teammate,9,Cobalion,,,,,,,,,
 Lycanroc,275,teammate,10,Runerigus,,,,,,,,,
-Lycanroc,275,stat_alignment,1,Adamant,54.1%,Attack,Sp. Atk,,,,,,
-Lycanroc,275,stat_alignment,2,Jolly,40.1%,Speed,Sp. Atk,,,,,,
+Lycanroc,275,stat_alignment,1,Adamant,53.7%,Attack,Sp. Atk,,,,,,
+Lycanroc,275,stat_alignment,2,Jolly,40.4%,Speed,Sp. Atk,,,,,,
 Lycanroc,275,stat_alignment,3,Naughty,2.1%,Attack,Sp. Def,,,,,,
 Lycanroc,275,stat_alignment,4,Naive,1.1%,Speed,Sp. Def,,,,,,
 Lycanroc,275,stat_alignment,5,Hasty,1.0%,Speed,Defense,,,,,,
@@ -38,16 +38,16 @@ Lycanroc,275,stat_alignment,6,Impish,0.8%,Defense,Sp. Atk,,,,,,
 Lycanroc,275,stat_alignment,7,Lonely,0.7%,Attack,Defense,,,,,,
 Lycanroc,275,stat_alignment,8,Hardy,0.1%,,,,,,,,
 Lycanroc,275,stat_alignment,9,Brave,0.1%,Attack,Speed,,,,,,
-Lycanroc,275,stat_points,1,,51.8%,,,2,32,0,0,0,32
+Lycanroc,275,stat_points,1,,52.0%,,,2,32,0,0,0,32
 Lycanroc,275,stat_points,2,,8.7%,,,0,32,2,0,0,32
 Lycanroc,275,stat_points,3,,5.4%,,,1,32,1,0,0,32
 Lycanroc,275,stat_points,4,,5.1%,,,0,32,0,0,0,32
-Lycanroc,275,stat_points,5,,4.5%,,,0,32,0,0,2,32
+Lycanroc,275,stat_points,5,,4.6%,,,0,32,0,0,2,32
 Lycanroc,275,stat_points,6,,3.4%,,,0,32,1,0,0,32
 Lycanroc,275,stat_points,7,,3.4%,,,1,32,0,0,0,32
-Lycanroc,275,stat_points,8,,2.7%,,,32,32,0,0,0,2
-Lycanroc,275,stat_points,9,,2.3%,,,0,32,32,0,2,0
+Lycanroc,275,stat_points,8,,2.6%,,,32,32,0,0,0,2
+Lycanroc,275,stat_points,9,,2.2%,,,0,32,32,0,2,0
 Lycanroc,275,stat_points,10,,1.4%,,,13,32,0,0,0,21
-Lycanroc,275,ability,1,Sand Rush,53.0%,,,,,,,,
+Lycanroc,275,ability,1,Sand Rush,53.1%,,,,,,,,
 Lycanroc,275,ability,2,Steadfast,30.4%,,,,,,,,
 Lycanroc,275,ability,3,Keen Eye,16.5%,,,,,,,,

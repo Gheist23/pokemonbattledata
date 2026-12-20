@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Beedrill,146,move,1,Poison Jab,95.9%,,,,,,,,
-Beedrill,146,move,2,Drill Run,90.3%,,,,,,,,
+Beedrill,146,move,2,Drill Run,90.2%,,,,,,,,
 Beedrill,146,move,3,U-turn,85.7%,,,,,,,,
-Beedrill,146,move,4,Knock Off,39.1%,,,,,,,,
-Beedrill,146,move,5,Fell Stinger,38.3%,,,,,,,,
+Beedrill,146,move,4,Knock Off,39.0%,,,,,,,,
+Beedrill,146,move,5,Fell Stinger,38.4%,,,,,,,,
 Beedrill,146,move,6,Lunge,13.6%,,,,,,,,
-Beedrill,146,move,7,Roost,5.9%,,,,,,,,
+Beedrill,146,move,7,Roost,5.8%,,,,,,,,
 Beedrill,146,move,8,Swords Dance,4.3%,,,,,,,,
-Beedrill,146,move,9,Cross Poison,3.5%,,,,,,,,
+Beedrill,146,move,9,Cross Poison,3.6%,,,,,,,,
 Beedrill,146,move,10,Protect,3.0%,,,,,,,,
 Beedrill,146,held_item,1,Beedrillite,96.7%,,,,,,,,
 Beedrill,146,held_item,2,King's Rock,1.2%,,,,,,,,
@@ -17,30 +17,30 @@ Beedrill,146,held_item,5,Choice Scarf,0.3%,,,,,,,,
 Beedrill,146,held_item,6,Life Orb,0.1%,,,,,,,,
 Beedrill,146,held_item,7,Scope Lens,0.1%,,,,,,,,
 Beedrill,146,held_item,8,Muscle Band,0.0%,,,,,,,,
-Beedrill,146,held_item,9,Leftovers,0.0%,,,,,,,,
-Beedrill,146,held_item,10,Lum Berry,0.0%,,,,,,,,
+Beedrill,146,held_item,9,Sitrus Berry,0.0%,,,,,,,,
+Beedrill,146,held_item,10,Leftovers,0.0%,,,,,,,,
 Beedrill,146,teammate,1,Primarina,,,,,,,,,
 Beedrill,146,teammate,2,Garchomp,,,,,,,,,
 Beedrill,146,teammate,3,Corviknight,,,,,,,,,
 Beedrill,146,teammate,4,Golisopod,,,,,,,,,
 Beedrill,146,teammate,5,Heatran,,,,,,,,,
 Beedrill,146,teammate,6,Volcarona,,,,,,,,,
-Beedrill,146,teammate,7,Kleavor,,,,,,,,,
-Beedrill,146,teammate,8,Araquanid,,,,,,,,,
+Beedrill,146,teammate,7,Araquanid,,,,,,,,,
+Beedrill,146,teammate,8,Kleavor,,,,,,,,,
 Beedrill,146,teammate,9,Latios,,,,,,,,,
 Beedrill,146,teammate,10,Meowscarada,,,,,,,,,
 Beedrill,146,stat_alignment,1,Jolly,82.4%,Speed,Sp. Atk,,,,,,
 Beedrill,146,stat_alignment,2,Adamant,16.3%,Attack,Sp. Atk,,,,,,
 Beedrill,146,stat_alignment,3,Lonely,0.3%,Attack,Defense,,,,,,
-Beedrill,146,stat_alignment,4,Hasty,0.2%,Speed,Defense,,,,,,
+Beedrill,146,stat_alignment,4,Hasty,0.3%,Speed,Defense,,,,,,
 Beedrill,146,stat_alignment,5,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Beedrill,146,stat_alignment,6,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
 Beedrill,146,stat_alignment,7,Timid,0.1%,Speed,Attack,,,,,,
 Beedrill,146,stat_alignment,8,Naive,0.1%,Speed,Sp. Def,,,,,,
 Beedrill,146,stat_alignment,9,Naughty,0.0%,Attack,Sp. Def,,,,,,
 Beedrill,146,stat_alignment,10,Gentle,0.0%,Sp. Def,Defense,,,,,,
-Beedrill,146,stat_points,1,,46.1%,,,2,32,0,0,0,32
-Beedrill,146,stat_points,2,,14.8%,,,1,32,1,0,0,32
+Beedrill,146,stat_points,1,,46.2%,,,2,32,0,0,0,32
+Beedrill,146,stat_points,2,,14.7%,,,1,32,1,0,0,32
 Beedrill,146,stat_points,3,,7.4%,,,1,32,0,0,1,32
 Beedrill,146,stat_points,4,,6.0%,,,0,32,0,0,2,32
 Beedrill,146,stat_points,5,,4.6%,,,0,32,2,0,0,32
@@ -49,5 +49,5 @@ Beedrill,146,stat_points,7,,1.9%,,,1,18,0,0,29,18
 Beedrill,146,stat_points,8,,1.2%,,,0,32,0,0,1,32
 Beedrill,146,stat_points,9,,0.7%,,,0,32,0,0,0,32
 Beedrill,146,stat_points,10,,0.7%,,,3,32,0,0,0,31
-Beedrill,146,ability,1,Swarm,57.5%,,,,,,,,
-Beedrill,146,ability,2,Sniper,42.5%,,,,,,,,
+Beedrill,146,ability,1,Swarm,57.6%,,,,,,,,
+Beedrill,146,ability,2,Sniper,42.4%,,,,,,,,

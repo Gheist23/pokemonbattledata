@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Rillaboom,1,move,1,Grassy Glide,97.9%,,,,,,,,
-Rillaboom,1,move,2,Fake Out,97.2%,,,,,,,,
+Rillaboom,1,move,2,Fake Out,97.1%,,,,,,,,
 Rillaboom,1,move,3,Wood Hammer,89.0%,,,,,,,,
 Rillaboom,1,move,4,High Horsepower,70.6%,,,,,,,,
 Rillaboom,1,move,5,U-turn,33.4%,,,,,,,,
-Rillaboom,1,move,6,Protect,3.9%,,,,,,,,
+Rillaboom,1,move,6,Protect,4.0%,,,,,,,,
 Rillaboom,1,move,7,Knock Off,2.9%,,,,,,,,
 Rillaboom,1,move,8,Drum Beating,1.5%,,,,,,,,
 Rillaboom,1,move,9,Stomping Tantrum,0.7%,,,,,,,,
@@ -29,7 +29,7 @@ Rillaboom,1,teammate,7,Raichu,,,,,,,,,
 Rillaboom,1,teammate,8,Garchomp,,,,,,,,,
 Rillaboom,1,teammate,9,Whimsicott,,,,,,,,,
 Rillaboom,1,teammate,10,Basculegion,,,,,,,,,
-Rillaboom,1,stat_alignment,1,Adamant,89.0%,Attack,Sp. Atk,,,,,,
+Rillaboom,1,stat_alignment,1,Adamant,88.9%,Attack,Sp. Atk,,,,,,
 Rillaboom,1,stat_alignment,2,Brave,4.2%,Attack,Speed,,,,,,
 Rillaboom,1,stat_alignment,3,Careful,2.2%,Sp. Def,Sp. Atk,,,,,,
 Rillaboom,1,stat_alignment,4,Jolly,1.5%,Speed,Sp. Atk,,,,,,
@@ -39,7 +39,7 @@ Rillaboom,1,stat_alignment,7,Relaxed,0.5%,Defense,Speed,,,,,,
 Rillaboom,1,stat_alignment,8,Naughty,0.1%,Attack,Sp. Def,,,,,,
 Rillaboom,1,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
 Rillaboom,1,stat_alignment,10,Serious,0.0%,,,,,,,,
-Rillaboom,1,stat_points,1,,7.4%,,,32,32,0,0,0,2
+Rillaboom,1,stat_points,1,,7.5%,,,32,32,0,0,0,2
 Rillaboom,1,stat_points,2,,6.0%,,,32,32,0,0,2,0
 Rillaboom,1,stat_points,3,,4.8%,,,32,15,0,0,6,13
 Rillaboom,1,stat_points,4,,2.4%,,,23,15,0,0,14,14

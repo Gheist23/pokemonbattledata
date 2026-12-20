@@ -240,8 +240,15 @@ function askedGame({ team = ranked.slice(0, 6), seeds = 20, cap = 30 } = {}) {
   const { solver, game } = freshGame();
   const rainer = ranked.find((set) => /drizzle/i.test(set.ability || ""));
   ok("a weather setter was found in the meta", Boolean(rainer), rainer?.species || "none");
-  const team = [rainer, ...ranked.filter((s) => s !== rainer).slice(0, 3)];
-  const view = game.start({ player: team, foe: FOE, seed: 3 });
+  // The other three set NO field of their own. They were simply the next three on the ladder,
+  // and the moment a Grassy Surge holder (Rillaboom) climbed into them the terrain check below
+  // read "Grassy" -- a ladder move, not a regression. A foe's setter would do the same, so the
+  // foe leads are checked too.
+  const FIELD_SETTER = /drizzle|drought|sand stream|snow warning|surge|orichalcum|hadron/i;
+  const team = [rainer, ...ranked.filter((s) => s !== rainer && !FIELD_SETTER.test(s.ability || "")).slice(0, 3)];
+  // The same for the foe's LEADS: its setters go to the back, where they do not enter.
+  const calmFoe = [...FOE.filter((s) => !FIELD_SETTER.test(s.ability || "")), ...FOE.filter((s) => FIELD_SETTER.test(s.ability || ""))];
+  const view = game.start({ player: team, foe: calmFoe, seed: 3 });
 
   // IN WORDS. This handed over `board.w`, a position in WEATHERS, and the page prints what it
   // is given -- so the banner read "2".
@@ -270,9 +277,11 @@ function askedGame({ team = ranked.slice(0, 6), seeds = 20, cap = 30 } = {}) {
 
   // The page prints them, which is the half the view cannot prove.
   const page = readFileSync(join(root, "builder", "play-page.js"), "utf8");
-  ok("the page shows the Trick Room turns", /Trick Room\$\{left\(view\.field\.trickRoomTurns\)\}/.test(page));
-  ok("and both Tailwinds", /Your Tailwind\$\{left\(tw\[0\]\)\}/.test(page)
-    && /Their Tailwind\$\{left\(tw\[1\]\)\}/.test(page));
+  // `turnsLeft` and "Opposing": the helper was renamed and the opponent's banner reworded when
+  // the weather, terrain and screen counts joined these two.
+  ok("the page shows the Trick Room turns", /Trick Room\$\{turnsLeft\(view\.field\.trickRoomTurns\)\}/.test(page));
+  ok("and both Tailwinds", /Your Tailwind\$\{turnsLeft\(tw\[0\]\)\}/.test(page)
+    && /Opposing Tailwind\$\{turnsLeft\(tw\[1\]\)\}/.test(page));
   ok("and it has a panel for the replacement", /function renderReplacement\(view\)/.test(page));
   ok("which sends it to the worker", /action: "replace"/.test(page));
   const worker = readFileSync(join(root, "builder", "analysis-worker.js"), "utf8");

@@ -1160,12 +1160,17 @@ const foeJointBy = (state, pick) => [0, 1].map((position) => {
   return { ...choice, position };
 });
 
-/** A plain attack: one target, no priority, no stone, so Speed alone decides when it goes. */
+/** A plain attack: one target, no priority, no stone, so Speed alone decides when it goes.
+ *  `a.pr` as well as the move's own number: Grassy Glide has priority 0 on paper and +1 in the
+ *  Grassy Terrain its user's own Grassy Surge sets, which is how a Rillaboom on the ladder's top
+ *  team came to move before a Pokemon 65 Speed faster than it. */
+const CONDITIONAL_PRIORITY = new Set(["grassyglide"]);
 const plainAttack = (state, s, position) => {
   const m = state.active[s][position];
   if (!m) return null;
   return solver.slotCandidates(state, s, position, { cap: 0 }).find((a) => a.kind === ACTION_KINDS.ATTACK
-    && a.target >= 0 && !a.spread && !a.mega && (m.u.moves[a.slot]?.priority || 0) === 0) || null;
+    && a.target >= 0 && !a.spread && !a.mega && (m.u.moves[a.slot]?.priority || 0) === 0
+    && (a.pr || 0) === 0 && !CONDITIONAL_PRIORITY.has(m.u.moves[a.slot]?.key)) || null;
 };
 
 const stepsFor = (stream, kinds, side, tag) => stream.filter((step) => kinds.includes(step.kind)
@@ -1299,13 +1304,30 @@ const tagOf = (record, side, name) => {
 // 7d. a protected Pokemon gets a protect step and no hit step.
 {
   const wall = new PlayGame(solver, data, FORMAT, library);
-  wall.start({ player: PLAYER, foe: FOE, seed: 74 });
+  // A FOE THAT LEADS WITH A PROTECT. The ladder's first team is whatever it is that day; its
+  // Protect user is moved to the front, and failing one there the first known team that has one
+  // is used, so this tests Protect rather than the order a team happened to be typed in.
+  const hasProtect = (set) => (set?.moves || []).some((move) => compact(move) === "protect");
+  const shielded = (team) => {
+    const at = team.findIndex(hasProtect);
+    return at < 0 ? null : [team[at], ...team.filter((_, i) => i !== at)];
+  };
+  const wallFoe = shielded(FOE) || known.teams.map((row) => shielded(teamFromKnown(data, FORMAT, row).slice(0, 4)))
+    .find(Boolean) || FOE;
+  wall.start({ player: PLAYER, foe: wallFoe, seed: 74 });
   const options = wall.options();
-  const attack = options[0].actions.find((a) => a.target === 0 && !a.spread);
+  // WHICHEVER FOE SEAT HAS A PROTECT. This assumed seat 0, and the ladder's first team stopped
+  // leading with one there -- so `find` came back empty, the seat attacked instead, and every
+  // check below measured a Pokemon that never protected.
+  const shield = [0, 1].find((position) => solver.slotCandidates(wall.state, 1, position, { cap: 0 })
+    .some((a) => a.kind === ACTION_KINDS.PROTECT)) ?? 0;
+  ok("a foe lead with a Protect to test", solver.slotCandidates(wall.state, 1, shield, { cap: 0 })
+    .some((a) => a.kind === ACTION_KINDS.PROTECT));
+  const attack = options[0].actions.find((a) => a.target === shield && !a.spread);
   const ourJoint = wall.jointFrom(options, [attack?.id, options[1].actions[0]?.id]);
-  const foeJoint = foeJointBy(wall.state, (list, position) => (position === 0
+  const foeJoint = foeJointBy(wall.state, (list, position) => (position === shield
     ? list.find((a) => a.kind === ACTION_KINDS.PROTECT) : list.find((a) => !a.wait)));
-  const guarded = wall.state.active[1][0].tag;
+  const guarded = wall.state.active[1][shield].tag;
   const record = wall.resolve(ourJoint, foeJoint);
   const stream = record.stream;
   ok("a Protect is a step of its own", stepsFor(stream, ["protect"], 1, guarded).length === 1,

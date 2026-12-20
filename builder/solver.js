@@ -44,7 +44,18 @@ import {
 } from "./tournament-test.js";
 import { compact } from "./engine.js";
 import { POISON_HEAL_SHARE, poisonFeeds } from "./status-profit.js";
+import { itemSentence } from "./item-triggers.js";
 
+// What a hit makes an Ability do (`afterBeingHit`, CHAMPIONS_RULES): the move types (or
+// category) it answers, and the stages it moves.
+const HIT_ANSWERS = {
+  justified: { types: ["Dark"], raise: [["atk", 1]] },
+  rattled: { types: ["Bug", "Dark", "Ghost"], raise: [["spe", 1]] },
+  weakarmor: { physical: true, raise: [["def", -1], ["spe", 2]] },
+  watercompaction: { types: ["Water"], raise: [["def", 2]] },
+  steamengine: { types: ["Fire", "Water"], raise: [["spe", 6]] },
+  thermalexchange: { types: ["Fire"], raise: [["atk", 1]] },
+};
 const { FAKE_OUT, TAILWIND, TRICK_ROOM, REDIRECT, ATTACK, PROTECT, HELPING_HAND,
   WIDE_GUARD, QUICK_GUARD, SLEEP, TAUNT, ENCORE, LOWER, BURN, EFFECT } = ACTION_KINDS;
 
@@ -403,7 +414,18 @@ export class Solver {
    */
   afterBeingHit(target, att, hit, events = null) {
     if (!target || target.out) return;
-    if (compact(target.u.mon.ability || "") !== "stamina") return;
+    const ability = compact(target.u.mon.ability || "");
+    // THE OTHER ABILITIES THAT ANSWER A HIT (CHAMPIONS_RULES): Justified, Rattled, Weak Armor,
+    // Water Compaction, Steam Engine and Thermal Exchange each move a stage when a move of the
+    // kind they answer lands -- and did nothing at all here. Reported with their cause.
+    const answer = this.t.championsOn ? HIT_ANSWERS[ability] : null;
+    if (answer) {
+      const info = att?.u?.moves?.[hit?.slot >= 0 ? hit.slot : hit?.moveSlot];
+      if (!info || (answer.types && !answer.types.includes(info.type)) || (answer.physical && !info.physical)) return;
+      for (const [field, by] of answer.raise) this.t.raiseFor(target, field, by, target.u.mon.ability);
+      return;
+    }
+    if (ability !== "stamina") return;
     // +6 is the ceiling the game has, and the stage the board was set up with counts towards it.
     const base = target.u.mon.defense_stage || 0;
     const was = target.def || 0;
@@ -608,7 +630,7 @@ export class Solver {
         // A badly poisoned Pokemon has been poisoned for some number of turns already. A board
         // that says how many is believed; one that does not starts where the game starts.
         m.toxTurns = slot === "tox"
-          ? Math.max(1, Math.trunc(Number(row.toxTurns) || 1))
+          ? (this.t.championsOn ? Math.max(0, Math.trunc(Number(row.toxTurns) || 0)) : Math.max(1, Math.trunc(Number(row.toxTurns) || 1)))
           : 0;
         m.justIn = Boolean(row.justIn);
         // WHICH MOVES IT HAS USED SINCE IT CAME IN (TOURNAMENT_LAST_RESORT). A row that says so --
@@ -628,6 +650,19 @@ export class Solver {
         // Protected on the turn just ended, so it cannot protect on this one (TOURNAMENT_GUARD).
         // `slotCandidates` reads this; without it every searched board offered Protect again.
         m.guardedLast = Boolean(row.guardedLast);
+        // A Taunt still running (CHAMPIONS_RULES), and how many turns of it are left.
+        m.tauntTurns = Math.max(0, Math.trunc(Number(row.tauntTurns) || 0));
+        m.taunted = m.tauntTurns > 0;
+        // A Choice item's lock, by move name (CHAMPIONS_RULES).
+        if (typeof row.choiceLock === "string" && row.choiceLock) m.choiceLock = row.choiceLock;
+        if (typeof row.lastMove === "string") m.lastMove = row.lastMove;
+        if (typeof row.encoreMove === "string" && row.encoreMove && Number(row.encoreTurns) > 0) {
+          m.encoreMove = row.encoreMove;
+          m.encoreTurns = Math.trunc(Number(row.encoreTurns));
+        }
+        // How many protecting moves in a row, ending last turn (CHAMPIONS_RULES). A row that
+        // only says it protected last turn is a run of one.
+        m.guardChain = Math.max(0, Math.trunc(Number(row.guardChain) || (row.guardedLast ? 1 : 0)));
         // A Focus Sash breaks once and a Sitrus Berry is eaten once. `fresh` sets both from the
         // KIT -- a fact about the set, not about this battle -- so a board describing a game in
         // progress has to be able to say they are gone.
@@ -653,6 +688,11 @@ export class Solver {
         }
         if (row.leppa !== undefined) m.leppa = Boolean(row.leppa);
         if (row.rberry !== undefined) m.rberry = Boolean(row.rberry);
+        // An item already used up, and the Speed Unburden is giving for it (ITEM_TRIGGERS).
+        // Without these every board the opponent searched handed a Sneasler its seed back and
+        // planned against it at half the Speed it really had.
+        if (row.itemGone !== undefined) m.itemGone = Boolean(row.itemGone);
+        if (row.unburden !== undefined) m.unburden = Boolean(row.unburden);
         if (row.critStage !== undefined) m.critStage = Math.max(0, Math.trunc(Number(row.critStage) || 0));
         // Already on the field, so already entered: the board describes a game in progress and
         // its entry Abilities resolved before the person described it. Without this the first
@@ -881,6 +921,16 @@ export class Solver {
       return out.length ? out : [{ kind: 0, label: "", value: 0, wait: true }];
     }
 
+    const lockedTo = typeof t.choiceLockOf === "function" ? t.choiceLockOf(m) : "";
+    const lockHolds = lockedTo && u.moves.some((info, slot) => info?.name === lockedTo && t.hasPp(m, slot) && !t.slotDisabled(m, slot)
+      && !(t.championsOn && (m.taunted || m.k.assaultVest) && !info.physical && !info.special));
+    if (lockedTo && !lockHolds) m.choiceLock = -1;
+    // HELD BY AN ENCORE (CHAMPIONS_RULES): the move it must repeat, and switching -- while that
+    // move can still be chosen. One that cannot (out of PP, or a status move under a Taunt)
+    // lets go of the list, as the Choice lock does; the Encore itself still runs out its turns.
+    const encoredTo = t.championsOn && m.encoreTurns > 0 && typeof m.encoreMove === "string" ? m.encoreMove : "";
+    const encoreHolds = encoredTo && u.moves.some((info, slot) => info?.name === encoredTo && t.hasPp(m, slot) && !t.slotDisabled(m, slot)
+      && !((m.taunted || m.k.assaultVest) && !info.physical && !info.special));
     u.moves.forEach((info, slot) => {
       if (!info || !info.name) return;
       // Out of PP, out of the list (TOURNAMENT_PP). With the rule off this is always true,
@@ -893,6 +943,22 @@ export class Solver {
       // Feature-tested: this file and tournament-test.js are cached apart for up to four hours,
       // and a fresh solver.js meeting a stale engine must not throw on every move.
       if (typeof t.lastResortReady === "function" && !t.lastResortReady(m, slot)) return;
+      // TAUNTED, OR HOLDING AN ASSAULT VEST: no status move can be chosen at all
+      // (CHAMPIONS_RULES). The game greys them out; this offered them and the move then failed,
+      // or -- for the Vest -- simply worked.
+      // The game's test is the CATEGORY, not "the engine prices it as an attack": Fake Out and
+      // Explosion are physical, so a Taunt or a Vest leaves them alone.
+      if (t.championsOn && (m.taunted || m.k.assaultVest) && !info.physical && !info.special) return;
+      // LOCKED BY A CHOICE ITEM (CHAMPIONS_RULES): the one move it has been using, and switching.
+      // Only while that move can still be chosen -- the game would make it Struggle, which this
+      // engine has no move for, so a lock that has nothing left to offer lets go instead.
+      if (lockedTo && info.name !== lockedTo) return;
+      if (encoreHolds && info.name !== encoredTo) return;
+      // An Encore into a Fake Out after its first turn: the game has it use the move and fail.
+      if (encoreHolds && info.key === "fakeout" && !m.justIn) {
+        add({ kind: FAKE_OUT, slot, target: liveFoes[0]?.[1] ?? 0, move: info.name, pr: 3, value: 0, spent: true });
+        return;
+      }
       const key = info.key;
       if (key === "fakeout") {
         if (!m.justIn) return;
@@ -966,7 +1032,18 @@ export class Solver {
       }
       // --- the status moves the turn machinery resolves ---------------------------------
       if (t.protectMoves.has(key)) {
-        if (t.guardRule >= 1 && m.guardedLast) return;
+        // CHAMPIONS_RULES: a Protect straight after a protecting move is a legal choice that
+        // works one time in three (one in nine after two...), and `plannedTurn` rolls it. The
+        // person playing is offered it (`cap === 0` is their own uncut list); the search is not,
+        // because a board with no roll to hand counts it as failing.
+        const chained = t.championsOn ? (m.guardChain || 0) > 0 : t.guardRule >= 1 && m.guardedLast;
+        if (chained) {
+          if (t.championsOn && cap === 0) {
+            const odds = 3 ** (m.guardChain || 1);
+            add({ kind: PROTECT, slot, move: info.name, value: 4 / odds, odds: `1 in ${odds}` });
+          }
+          return;
+        }
         add({ kind: PROTECT, slot, move: info.name, value: 4 });
         return;
       }
@@ -979,10 +1056,15 @@ export class Solver {
       }
       if (key === "tailwind") { add({ kind: TAILWIND, slot, move: info.name, pr: k.prankster ? 1 : 0, value: state.board.tw[s] > 0 ? 0.2 : 5 }); return; }
       if (key === "trickroom") { add({ kind: TRICK_ROOM, slot, move: info.name, pr: k.prankster ? -6 : -7, value: 5 }); return; }
-      if (t.redirectMoves.has(key) && this.activeCount > 1) { add({ kind: REDIRECT, slot, move: info.name, value: 2.5 }); return; }
+      // +2, ON THE ACTION. Every copy a played game makes of an action (`PlayGame.options`,
+      // `reportPooled`) writes a priority it does not find as 0, so a Follow Me or a Rage Powder
+      // with none of its own resolved at 0 in /play/ and a fast attacker hit the partner first.
+      if (t.redirectMoves.has(key) && this.activeCount > 1) { add({ kind: REDIRECT, slot, move: info.name, pr: (info.priority || 2) + (k.prankster ? 1 : 0), value: 2.5 }); return; }
       if (k.sleep === slot) {
         for (const [foe, fp] of liveFoes) {
-          if (foe.k.sleepProof || (k.powder && foe.k.powderProof)) continue;
+          // The person playing may still aim it there (`cap === 0`): the slot can change hands
+          // before it lands, and finding out it fails is theirs to do (CHAMPIONS_RULES).
+          if ((foe.k.sleepProof || (k.powder && foe.k.powderProof)) && !(t.championsOn && cap === 0)) continue;
           add({ kind: SLEEP, slot, target: fp, move: info.name, value: 4 + (k.sleepTurns || 0) });
         }
         return;
@@ -1000,7 +1082,9 @@ export class Solver {
       }
       if (k.wisp === slot) {
         for (const [foe, fp] of liveFoes) {
-          if (foe.k.burnProof) continue;
+          // A Guts holder CAN be burned under CHAMPIONS_RULES, and a person may want to; the
+          // search keeps declining it, because the burn is a gift there.
+          if (foe.k.burnProof && !(t.championsOn && cap === 0)) continue;
           add({ kind: BURN, slot, target: fp, move: info.name, pr: k.prankster ? 1 : 0, value: 3 });
         }
         return;
@@ -1311,6 +1395,9 @@ export class Solver {
       out.ix = action.into;
       into.ix = outIx;
       into.justIn = true;
+      // Its first turn on the field is the NEXT one, so `tickBoard` at the end of this one must
+      // leave `justIn` alone (CHAMPIONS_RULES): Fake Out works on the turn after a switch-in.
+      into.switchedIn = Boolean(this.t.championsOn);
       // Nothing used since it came in (TOURNAMENT_LAST_RESORT); `enter` says so too, but a
       // replacement that is not entered this turn would otherwise carry its old bits.
       into.used = 0;
@@ -1493,6 +1580,13 @@ export class Solver {
    */
   applyChosenTurn(state, ourJoint, theirJoint, turn, events) {
     const { active, sides, next, board, slower } = state;
+    // The board the switches happen on: an arrival's Toxic Spikes asks it about Misty Terrain.
+    this.t.currentBoard = state.board;
+    // THE BENCH OF THIS BOARD (CHAMPIONS_RULES). `benchPool` was only ever set by
+    // `buildState`, so after the opponent had searched it named the LAST board the search
+    // built -- and a played turn's pivot and Revival Blessing read that board's bench, not the
+    // game's.
+    if (this.t.championsOn) this.t.benchPool = sides;
     this.applySwitches(state, ourJoint, 0, events);
     this.applySwitches(state, theirJoint, 1, events);
     // A Pokemon that came in this turn gets its entry Ability, exactly as a replacement does --
@@ -1728,7 +1822,9 @@ export class Solver {
         let cost = 0;
         if (m.psn) cost = 1 / 8;
         else if (m.tox) {
-          m.toxTurns = Math.min(15, (m.toxTurns || 1) + 1);
+          // A bad poison takes 1/16, then 2/16... (CHAMPIONS_RULES): a counter at 0 is one that
+          // has not ticked yet. `|| 1` made the first tick 2/16.
+          m.toxTurns = Math.min(15, (m.toxTurns || (this.t.championsOn ? 0 : 1)) + 1);
           cost = Math.min(15, m.toxTurns) / 16;
         }
         if (!cost) continue;
@@ -1782,7 +1878,17 @@ export class Solver {
     // Impression at EVERY searched turn, and one that switched in during the search kept the
     // flag for the rest of the line.
     const before = active.map((row) => row.map((m) => (m && !m.out ? m.u.id : null)));
-    for (const row of active) for (const m of row) if (m) m.justIn = false;
+    for (const row of active) {
+      for (const m of row) {
+        if (!m) continue;
+        // A Pokemon that switched in by choice THIS turn spent it switching: it has not had a
+        // turn on the field yet, so it keeps `justIn` for the next one and can Fake Out then
+        // (CHAMPIONS_RULES). The flag was cleared here for everyone, so after a chosen switch
+        // Fake Out and First Impression were never offered again.
+        if (m.switchedIn) { m.switchedIn = false; continue; }
+        m.justIn = false;
+      }
+    }
     // THE LIVE LIST, with the filtering done at the moment of the pick (`skipSpent`). This used
     // to hand over `benchFor(state)`, a copy with the fainted and the standing already removed,
     // and a copy cannot work here: `refill` writes to the list as well as reading it. See the
@@ -1905,6 +2011,8 @@ export class Solver {
       pivot: "went back",
       flinchproof: "could not flinch the target",
       encore: "locked the target with Encore", burn: "burned the target", blocked: "was blocked",
+      // The Champions rule's sleep and freeze ending on a try (`TournamentTest.conditionHolds`).
+      woke: "woke up", thawed: "thawed out",
     };
     /**
      * The events that lower a stat, and whose stat it is.
@@ -1932,6 +2040,11 @@ export class Solver {
       }
       if (event.kind === "weather" || event.kind === "terrain") {
         add(`${this.label(event.actor)} set ${event.value}`);
+        continue;
+      }
+      // A held item that fired (ITEM_TRIGGERS), in the same words the played game's stream uses.
+      if (event.kind === "item") {
+        add(itemSentence(this.label(event.actor), event));
         continue;
       }
       // What Intimidate did NOT do, named rather than left as a silence that reads as a bug.
@@ -2531,10 +2644,16 @@ export class Solver {
         // The actions themselves, so a caller that has to PLAY this row -- the game against the
         // Solver does -- can hand them straight to `applyChosenTurn` rather than trying to match
         // a printed line back to the action it came from.
+        // `ops` TRAVELS TOO. An EFFECT action's registry ops ride on the action (`planFor` copies
+        // them into the plan entry, and `statusMove` reads them from there), and this copy left
+        // them behind -- so every status move the Solver chose in a played game resolved with
+        // no ops at all. Measured 20 Dec 2026 in /play/: Mega Staraptor used Roost at 42% and
+        // stayed at 42%, and the Solver's Swords Dance, Leech Seed and Rain Dance were the same.
         raw: joint.map((a) => ({
           position: a.position, kind: a.kind, slot: a.slot ?? null, target: a.target ?? -1,
           into: a.into ?? null, partner: a.partner ?? null, pr: a.pr ?? 0,
           move: a.move || "", spread: Boolean(a.spread), mega: Boolean(a.mega), wait: Boolean(a.wait),
+          ops: Array.isArray(a.ops) ? a.ops : null,
         })),
         played: arm.n,
         share: total ? arm.n / total : 0,

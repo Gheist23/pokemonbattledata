@@ -18,6 +18,7 @@ import { ACTIVE_BY_FORMAT, BRING_BY_FORMAT, TERRAINS, TournamentTest, WEATHERS }
 import { Solver } from "./solver.js";
 import { HiddenSets } from "./hidden-sets.js";
 import { PLAY_LOOKAHEAD, PLAY_POOL, PlayGame, THINK_MS, teamFromKnown } from "./play-game.js";
+import { clauseBreach } from "./champions-rules.js";
 import { loadSetLibrary } from "./pokemon-sets.js";
 import { TeamEvaluator, normalizeSettings } from "./team-eval.js";
 import { TeamEvaluation } from "./team-payload.js";
@@ -112,11 +113,25 @@ function keepGame(id, game) {
   games.set(id, game);
 }
 
-/** The opponent's whole team: one real tournament team, all six of it. */
+/**
+ * The opponent's whole team: one real tournament team, all six of it.
+ *
+ * A LEGAL one (`clauseBreach`): 28 of the library's 8,092 teams hold one item twice and one
+ * holds a species twice -- transcription slips and events run under their own rules -- and
+ * Pokemon Champions allows neither. The roll walks forward from where it landed to the first
+ * team that keeps both clauses, so every seed that dealt a legal team still deals that team.
+ */
 function foeTeam(data, format, known, rng) {
   const teams = known?.teams || [];
   if (!teams.length) return { name: "", sets: [] };
-  const team = teams[Math.min(teams.length - 1, Math.floor(rng() * teams.length))];
+  const first = Math.min(teams.length - 1, Math.floor(rng() * teams.length));
+  const baseIds = data.app?.baseSpeciesIds || {};
+  for (let k = 0; k < teams.length; k += 1) {
+    const team = teams[(first + k) % teams.length];
+    const sets = teamFromKnown(data, format, team);
+    if (!clauseBreach(sets, baseIds)) return { name: team.name || "", sets };
+  }
+  const team = teams[first];
   return { name: team.name || "", sets: teamFromKnown(data, format, team) };
 }
 
@@ -584,7 +599,7 @@ self.addEventListener("message", async (event) => {
         // deliberately does not model that either -- it halves the damage instead, which is an
         // average over the two turns -- and a battle happens on one of them, which is how
         // Electro Shot came to fire on the spot with no rain up.
-        { effects: await moveEffects(), liveHpRule: 1, chargeRule: 1, berryRule: 1, stagesRule: 1, confusionRule: 1, ppRule: 1, rberryRule: 1, bailRule: 1, shieldRule: 1, fieldTurnsRule: 1, abilityOpsRule: 1, hazardsRule: 1, pivotRule: 1, selfRollRule: 1, actionRollRule: 1, selfStatRule: 1, lastResortRule: 1, commanderRule: 1, statusItemsRule: 1, magicGuardRule: 1, midRunDamageRule: 1 },
+        { effects: await moveEffects(), liveHpRule: 1, chargeRule: 1, berryRule: 1, stagesRule: 1, confusionRule: 1, ppRule: 1, rberryRule: 1, bailRule: 1, shieldRule: 1, fieldTurnsRule: 1, abilityOpsRule: 1, hazardsRule: 1, pivotRule: 1, selfRollRule: 1, actionRollRule: 1, selfStatRule: 1, lastResortRule: 1, commanderRule: 1, statusItemsRule: 1, magicGuardRule: 1, midRunDamageRule: 1, championsRule: 1, itemTriggerRule: 1 },
       );
       evaluation.playSolver ||= new Solver(evaluation.playTournament);
       const library = await loadSetLibrary();
@@ -704,7 +719,7 @@ self.addEventListener("message", async (event) => {
       }
       if (payload.action === "turn") {
         const options = game.options();
-        const ourJoint = game.jointFrom(options, payload.chosen || []);
+        const ourJoint = game.jointFrom(options, payload.chosen || [], payload.pivotInto || []);
         progress({ stage: "thinking" });
         const { joint, thinking } = await game.chooseFoe({
           thinkMs: Math.max(300, Math.min(10000, Number(payload.thinkMs) || THINK_MS)),
@@ -745,6 +760,9 @@ self.addEventListener("message", async (event) => {
             // False when the tag was not one of the choices -- the page then just redraws
             // the same question rather than losing the turn.
             replaced: took,
+            // WHAT THE ARRIVALS DID, as steps for the page to play out before it shows the new
+            // board: the Pokemon coming out, and anything they brought in with them.
+            record: took && game.lastArrival ? { turn: game.lastArrival.turn, stream: game.lastArrival.stream } : null,
           },
         });
         if (view.over) games.delete(payload.gameId);
@@ -787,7 +805,7 @@ self.addEventListener("message", async (event) => {
       // written, and the Companion's own resolution path passes live HP and status into the
       // damage call -- so this instance was the odd one out of all three.
       evaluation.solverTournament ||= new TournamentTest(evaluation, evaluation.knownTeams || new KnownTeams({ teams: [] }), new TeamSuggestions(evaluation),
-        { effects: await moveEffects(), liveHpRule: 1, chargeRule: 1, berryRule: 1, stagesRule: 1, confusionRule: 1, ppRule: 1, rberryRule: 1, bailRule: 1, shieldRule: 1, fieldTurnsRule: 1, abilityOpsRule: 1, hazardsRule: 1, pivotRule: 1, selfRollRule: 1, actionRollRule: 1, selfStatRule: 1, lastResortRule: 1, commanderRule: 1, statusItemsRule: 1, magicGuardRule: 1, midRunDamageRule: 1 });
+        { effects: await moveEffects(), liveHpRule: 1, chargeRule: 1, berryRule: 1, stagesRule: 1, confusionRule: 1, ppRule: 1, rberryRule: 1, bailRule: 1, shieldRule: 1, fieldTurnsRule: 1, abilityOpsRule: 1, hazardsRule: 1, pivotRule: 1, selfRollRule: 1, actionRollRule: 1, selfStatRule: 1, lastResortRule: 1, commanderRule: 1, statusItemsRule: 1, magicGuardRule: 1, midRunDamageRule: 1, championsRule: 1, itemTriggerRule: 1 });
       evaluation.solver ||= new Solver(evaluation.solverTournament);
       // A closed sheet is not one board but many: the sets are rolled, and the answer is the move
       // that does best across the possible boards rather than against one guess at theirs.

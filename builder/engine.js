@@ -2385,7 +2385,10 @@ export class DamageEngine {
     }
 
     const generalMods = [];
-    if ((meta.spread || ctx.spread_move) && doubles) generalMods.push(["Spread move", 0.75]);
+    // `lone_target_v600`: the turn engine's played spread move that has ONE target as it is used,
+    // which takes no 0.75 in the game. Only the turn engine sets it (`TournamentTest.loneHit`);
+    // the calculator's own contexts never do, so V547's rule for them stands.
+    if ((meta.spread || ctx.spread_move) && doubles && !ctx.lone_target_v600) generalMods.push(["Spread move", 0.75]);
     if (weather === "Sun" && moveType === "Fire") generalMods.push(["Sun", 1.5]);
     else if (weather === "Sun" && moveType === "Water") generalMods.push(["Sun", String(meta.special) === "hydro_steam" ? 1.5 : 0.5]);
     else if (weather === "Rain" && moveType === "Water") generalMods.push(["Rain", 1.5]);

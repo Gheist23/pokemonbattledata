@@ -23,6 +23,8 @@
 import { HiddenSets } from "./hidden-sets.js";
 import { ACTION_KINDS, ACTIVE_BY_FORMAT, AIMED_AT_FOE, BRING_BY_FORMAT, TERRAINS, WEATHERS, alive, hazardLayers, hpPercent, screenTurns } from "./tournament-test.js";
 import { SOLVER_SLEEP_TURNS, SWITCH } from "./solver.js";
+import { sleepTriesRolled } from "./champions-rules.js";
+import { itemSentence } from "./item-triggers.js";
 import { pointsForNature } from "./nature-spreads.js";
 import { makeSet } from "./common.js";
 import { compact } from "./engine.js";
@@ -73,7 +75,10 @@ export const THINK_RANGE = [1200, 5200];
 export const LOOKAHEAD_BAND = [6, 12];
 /** Turns ahead the opponent looks. */
 export const PLAY_LOOKAHEAD = 10;
-/** Nobody wants a game that never ends; past this the fuller side wins on what is left. */
+/**
+ * Nobody wants a game that never ends. Past this it is over: a DRAW under the Champions rules, as
+ * a Ranked game that runs out of time is, and without them the fuller side's win.
+ */
 export const TURN_LIMIT = 40;
 
 /**
@@ -196,6 +201,8 @@ const EFFECT_SAID = {
 const FREEZE_THAW = 0.2;
 const ENTERED = "play:entered";
 const SETTLED = "play:settled";
+/** A stat stage that moved, as it moved (`watchTurn`'s `onStage`). */
+const STAGED = "play:staged";
 
 /**
  * The engine events that mean "this Pokemon is taking its action, now".
@@ -227,6 +234,8 @@ const LOST_TURN_SAID = {
   flinch: "flinched and could not move!",
   paralysis: "is paralysed and could not move!",
   freeze: "is frozen solid!",
+  // The Champions rule's sleep (`TournamentTest.conditionHolds`): a turn the sleep takes.
+  sleep: "is fast asleep.",
   confusion: "is confused!",
 };
 const STAT_WORDS = { atk: "Attack", spa: "Sp. Atk", spe: "Speed", def: "Defense", spd: "Sp. Def" };
@@ -534,6 +543,15 @@ export class PlayGame {
         arriving.push(m);
       }
     }
+    // ALL FOUR COME OUT FIRST, and only then does anything they carry happen. Each lead used to
+    // be sent and fire its Ability before the next one appeared, so the opening read "Staraptor
+    // lowered Rillaboom's Attack / Rillaboom's Attack fell!" and only THEN "Rillaboom comes
+    // out" -- an Intimidate landing on a Pokemon that was not there yet. The game sends both
+    // sides out and then resolves the entry Abilities fastest first. The ENTERED marks are
+    // pushed here, in seat order, and `streamFrom` says each arrival once.
+    for (let s = 0; s < 2; s += 1) {
+      for (const m of this.state.active[s]) if (m && arriving.includes(m)) events.push({ kind: ENTERED, mon: m });
+    }
     arriving.sort((a, b) => this.solver.t.entrySpeedOf(b.u) - this.solver.t.entrySpeedOf(a.u));
     for (const m of arriving) this.solver.t.enter(m, this.state.active, this.state.board, events);
   }
@@ -611,6 +629,8 @@ export class PlayGame {
       // `chooseReplacement(tag)` answers it; with one or no bench Pokemon this stays null and
       // the turn runs straight through as it always did.
       replacement: this.heldRefill ? { choices: this.replacementChoices() } : null,
+      // Who could come in after a pivot move, for the page's "who comes in?" step.
+      bench: this.replacementChoices(),
       log: this.log,
     };
   }
@@ -698,7 +718,46 @@ export class PlayGame {
     // its entry Ability firing a second time next turn. Measured: without this the Pokemon the
     // player chose arrived unable to use Fake Out.
     const before = this.state.active[0].map((m) => (m && !m.out ? m.u.id : null));
-    held.run();
+    // THE ARRIVALS ARE PART OF THE TURN, and they were never written down. The held call ran
+    // here, after `resolve` had released its watch, so nothing it did reached a record: the
+    // Pokemon the player picked never "came out", neither did the opponent's own replacement
+    // when both sides lost one in the same turn, and an Intimidate or a weather they brought
+    // with them happened off the page. Measured 20 Dec 2026: a turn that ended with Whimsicott
+    // chosen showed no line for it at all. So it runs under a watch of its own, with the same
+    // borrowed roll stream and residual reasons `resolve` gives a turn, and what it said is
+    // added to that turn's record.
+    const snapshot = this.solver.snapshot(this.state);
+    const heldBefore = this.state.sides.map((list) =>
+      new Map(list.map((m) => [m.tag, { sash: m.sash, berry: m.berry, oran: m.oran, cure: m.cure, leppa: m.leppa, rberry: m.rberry, mega: Boolean(m.mega), busted: Boolean(m.busted) }])));
+    const events = [];
+    const watch = this.watchTurn(events);
+    const borrowed = this.solver.random;
+    this.solver.random = randomFrom((this.seed ^ ((this.turn + 1) * 0x27d4eb2f)) >>> 0);
+    const explaining = this.solver.t.explainResiduals;
+    this.solver.t.explainResiduals = true;
+    try {
+      held.run();
+    } finally {
+      this.solver.random = borrowed;
+      this.solver.t.explainResiduals = explaining;
+      watch.release();
+    }
+    this.learnFrom(events, heldBefore[0], 0, this.seen);
+    this.learnFrom(events, heldBefore[1], 1, this.shown);
+    this.frisk();
+    const steps = this.streamFrom({ events, before: snapshot });
+    const record = this.log[this.log.length - 1];
+    if (record && steps.length) {
+      record.stream = [...(record.stream || []), ...steps];
+      // The written buckets as well, for any reader of the record that is not the page's log.
+      const extra = this.solver.turnRecord(record.turn, [], events, snapshot, this.solver.snapshot(this.state));
+      record.notes = [...(record.notes || []), ...extra.notes.filter((note) => !(record.notes || []).includes(note))];
+      record.damage = [...(record.damage || []), ...extra.damage];
+      record.fainted = [...(record.fainted || []), ...extra.fainted];
+      record.hp = extra.hp;
+    }
+    // What the page has to play out before it shows the new board: the arrivals, in order.
+    this.lastArrival = { turn: record ? record.turn : this.turn, stream: steps };
     this.state.active[0].forEach((m, i) => {
       if (m && !m.out && before[i] !== m.u.id) {
         m.justIn = true;
@@ -715,7 +774,18 @@ export class PlayGame {
   /** null while the game is on, else who won and why. */
   over() {
     const left = this.state.sides.map((list) => list.filter((m) => !m.out).length);
-    if (!left[0] && !left[1]) return { winner: "draw", why: "Both sides went down together." };
+    if (!left[0] && !left[1]) {
+      // THE SIDE WHOSE POKEMON FELL LAST WINS (CHAMPIONS_RULES), as in the game: a recoil
+      // move, Life Orb or a Rocky Helmet that takes its user down with the last foe wins the
+      // game, and an Explosion loses it. The stream lists the faints in the order they
+      // happened.
+      if (this.solver.t.championsOn) {
+        const last = this.lastFaint();
+        if (last === 0) return { winner: 0, why: "Both last Pokemon fell -- yours went down last, which wins it." };
+        if (last === 1) return { winner: 1, why: "Both last Pokemon fell -- theirs went down last, which wins it." };
+      }
+      return { winner: "draw", why: "Both sides went down together." };
+    }
     if (!left[0]) return { winner: 1, why: "You have nothing left standing." };
     if (!left[1]) return { winner: 0, why: "Their last Pokemon went down." };
     // AND A SIDE THAT CANNOT PUT ANYBODY ON THE FIELD HAS LOST, whatever its bench says.
@@ -735,12 +805,30 @@ export class PlayGame {
       if (!standing[0]) return { winner: 1, why: "You have nobody left to send out." };
       if (!standing[1]) return { winner: 0, why: "They have nobody left to send out." };
     }
+    if (this.turn >= TURN_LIMIT && this.solver.t.championsOn) {
+      // TIME IS UP, AND THAT IS A DRAW (CHAMPIONS_RULES): a Ranked or Casual battle that runs out
+      // of time is drawn whatever is left on either side, with no tiebreak. This page has a turn
+      // limit where the game has a clock, and its ladder is the Ranked kind of game, so it copies
+      // Ranked. (A Private Battle would count Pokemon left, then HP; the page does not.)
+      return { winner: "draw", why: `${TURN_LIMIT} turns are up, and a game that runs out of time is a draw, as in Ranked Battles.` };
+    }
     if (this.turn >= TURN_LIMIT) {
       const hp = this.state.sides.map((list) => list.reduce((sum, m) => sum + Math.max(0, m.hp), 0));
       if (Math.abs(hp[0] - hp[1]) < 1e-9) return { winner: "draw", why: `${TURN_LIMIT} turns, and nothing between you.` };
       return { winner: hp[0] > hp[1] ? 0 : 1, why: `${TURN_LIMIT} turns: the fuller side takes it.` };
     }
     return null;
+  }
+
+  /** The side of the Pokemon that fainted last, from the newest record that has a faint; -1 if none. */
+  lastFaint() {
+    for (let r = this.log.length - 1; r >= 0; r -= 1) {
+      const stream = this.log[r]?.stream || [];
+      for (let i = stream.length - 1; i >= 0; i -= 1) {
+        if (stream[i]?.kind === "faint") return stream[i].side;
+      }
+    }
+    return -1;
   }
 
   /**
@@ -778,8 +866,13 @@ export class PlayGame {
             ? this.solver.label(this.state.sides[0][a.into].u) : "",
           partner: a.partner ?? null,
           pr: a.pr ?? 0,
+          // A choice that only sometimes works says how often (a Protect straight after one).
+          odds: a.odds || "",
           spread: Boolean(a.spread),
           mega: Boolean(a.mega),
+          // A move that sends its user back (CHAMPIONS_RULES): the page asks who comes in when
+          // the move is picked, because in a played turn the swap is made the moment it lands.
+          pivot: Boolean(this.solver.t.championsOn && a.slot >= 0 && this.solver.t.pivotOf?.(m.u.moves[a.slot])),
         })),
       };
     });
@@ -870,8 +963,14 @@ export class PlayGame {
 
   /** One live Pokemon as a board row the Solver can rebuild from. */
   rowOf(m, side, set) {
+    const held = set || this.setOf(m);
     return {
-      set: set || this.setOf(m),
+      // AN ITEM THAT IS GONE IS GONE FROM THE ROW (ITEM_TRIGGERS). Every one of them is announced
+      // as it goes, so the opponent knows -- and a rolled or rebuilt set that still held it would
+      // eat a seed a second time, or hand a broken Sash back.
+      set: m.itemGone && held?.item ? { ...held, item: "" } : held,
+      itemGone: Boolean(m.itemGone),
+      unburden: Boolean(m.unburden),
       hp: percent(m.hp),
       front: this.state.active[side].includes(m),
       justIn: Boolean(m.justIn),
@@ -899,6 +998,20 @@ export class PlayGame {
       // board the opponent searched said it had not, and it protected every turn of the game
       // while the player -- whose options come off the real board -- correctly could not.
       guardedLast: Boolean(m.guardedLast),
+      // ...and how many protecting moves in a row (CHAMPIONS_RULES), which is what the next
+      // Protect's one-in-three is measured against.
+      guardChain: m.guardChain || 0,
+      // A Taunt's turns still to run (CHAMPIONS_RULES).
+      tauntTurns: m.tauntTurns || 0,
+      // The move a Choice item has locked it into, and the two counters Last Respects,
+      // Supreme Overlord and Rage Fist read (CHAMPIONS_RULES): the search builds its units
+      // from these, and without them it priced every Last Respects at 50.
+      choiceLock: typeof m.choiceLock === "string" ? m.choiceLock : "",
+      lastMove: typeof m.lastMove === "string" ? m.lastMove : "",
+      encoreMove: m.encoreTurns > 0 && typeof m.encoreMove === "string" ? m.encoreMove : "",
+      encoreTurns: m.encoreTurns > 0 ? m.encoreTurns : 0,
+      faintedAllies: this.faintedOn(side),
+      timesHit: m.timesHit || 0,
       // The moves it has used since it came in, by NAME (TOURNAMENT_LAST_RESORT): a rolled set's
       // slots are not the live set's, and a name it does not carry simply matches nothing.
       // Without this every board the opponent searched handed its Last Resort back to waiting,
@@ -1033,6 +1146,13 @@ export class PlayGame {
     // engine attributes each of those to the unit that caused it.
     for (const event of events || []) {
       if (!event || !event.actor) continue;
+      // AN ITEM THAT FIRED names itself (ITEM_TRIGGERS) -- a seed, a herb, a Sash -- by its seat,
+      // because the herb and the seed rebuilt the unit as they went and `m.u.item` is now "".
+      // Unburden is an Ability that says nothing in the game, and so shows nothing here.
+      if (event.kind === "item") {
+        if (event.s === side) show(this.state.sides[side].find((x) => x.tag === event.tag), "item", event.item);
+        continue;
+      }
       if (!ABILITY_TELLS.has(event.kind)) continue;
       const m = this.monFor(event.actor.u || event.actor, side);
       if (m) show(m, "ability", m.u.mon?.ability || "");
@@ -1053,16 +1173,21 @@ export class PlayGame {
    * Everything else is permanent and is simply held at the certainty it was pinned to.
    */
   settleConditions() {
+    // UNDER THE CHAMPIONS RULE NEITHER ENDS HERE. A sleeper wakes and a frozen Pokemon thaws as
+    // it tries to move (`TournamentTest.conditionHolds`), and acts on that turn -- so at the end
+    // of a turn both are still simply what they are, and the decay `endOfTurn` applied is undone.
+    const champions = Boolean(this.solver.t.championsOn);
     for (const side of this.state.sides) {
       for (const m of side) {
         const st = m.st;
         if (!st) continue;
         if (st.slp > 0) {
-          if ((m.idle || 0) > 0) st.slp = 1;
+          if (champions || (m.idle || 0) > 0) st.slp = 1;
           else st.slp = 0;
         }
         if (st.frz > 0 && st.frz < 1) {
-          if (this.rng() < FREEZE_THAW) { st.frz = 0; m.frozen = false; } else st.frz = 1;
+          if (champions) st.frz = 1;
+          else if (this.rng() < FREEZE_THAW) { st.frz = 0; m.frozen = false; } else st.frz = 1;
         }
       }
     }
@@ -1157,6 +1282,15 @@ export class PlayGame {
         const seat = live(this.state.active[1], ourSeats[out.position]);
         if (seat < 0) return { ...out, wait: true };
         if (seat !== out.position) out = { ...out, position: seat };
+      }
+      // AN EFFECT ACTION WITHOUT ITS OPS DOES NOTHING. `statusMove` runs the registry ops it is
+      // handed, and the search's report used to drop them (`Solver.reportPooled`), so every
+      // Roost, Swords Dance and Leech Seed the Solver chose was inert. The report carries them
+      // now; this is the floor under it, read off the move the Pokemon really has.
+      if (out.kind === ACTION_KINDS.EFFECT && !Array.isArray(out.ops) && !out.wait) {
+        const user = this.state.active[1][out.position];
+        const fx = user?.u?.moves?.[out.slot]?.fx;
+        if (Array.isArray(fx) && fx.length) out = { ...out, ops: fx };
       }
       // THE FOE IT IS AIMED AT, which has the same hole in it for the same reason -- our side
       // can be down to one with an empty seat too, and then the opponent's attack was aimed at
@@ -1289,7 +1423,7 @@ export class PlayGame {
    * Both are dropped to a plain wait, which is what the engine does with an action it cannot
    * carry out, rather than being silently mangled into something else.
    */
-  jointFrom(options, chosen) {
+  jointFrom(options, chosen, pivotInto = []) {
     const joint = [];
     const taken = new Set();
     let megaSpent = false;
@@ -1311,6 +1445,8 @@ export class PlayGame {
         // `statusMove` reads them off it rather than looking the move up again.
         ops: pick.ops || null,
         spread: pick.spread, mega,
+        // Who comes in after a pivot move, by tag (CHAMPIONS_RULES; `TournamentTest.pivotNow`).
+        pivotInto: pick.pivot && Number.isInteger(Number(pivotInto?.[position])) ? Number(pivotInto[position]) : null,
       });
     });
     return joint;
@@ -1332,10 +1468,40 @@ export class PlayGame {
    */
   renumber() {
     const t = this.solver.t;
+    this.syncCounters();
     for (const side of this.state.sides) {
       for (const m of side) {
         if (m.u) t.prepare(m.u);
         if (m.mega) t.prepare(m.mega);
+      }
+    }
+  }
+
+  /** How many of side `s`'s Pokemon have fainted (Last Respects, Supreme Overlord). */
+  faintedOn(s) {
+    return (this.state.sides[s] || []).filter((m) => m && m.out).length;
+  }
+
+  /**
+   * THE COUNTS THE ENGINE READS OFF A UNIT (CHAMPIONS_RULES): fainted team-mates and hits
+   * taken. Written onto the live units at the turn's edge; a unit whose counts changed takes a
+   * new id, so nothing priced under the old counts is read back from the damage cache.
+   */
+  syncCounters() {
+    if (!this.solver.t.championsOn) return;
+    const t = this.solver.t;
+    for (let s = 0; s < 2; s += 1) {
+      const fainted = this.faintedOn(s);
+      for (const m of this.state.sides[s] || []) {
+        for (const unit of [m.u, m.mega]) {
+          if (!unit) continue;
+          const hits = m.timesHit || 0;
+          if ((unit.faintedAllies || 0) === fainted && (unit.timesHit || 0) === hits) continue;
+          unit.faintedAllies = fainted;
+          unit.timesHit = hits;
+          unit.gen = -1;
+          t.prepare(unit);
+        }
       }
     }
   }
@@ -1407,8 +1573,17 @@ export class PlayGame {
     const explaining = this.solver.t.explainResiduals;
     this.solver.t.explainResiduals = true;
     try {
+      for (const action of ourJoint || []) {
+        const m = action && this.state.active[0][action.position];
+        if (!m) continue;
+        m.pivotInto = action.pivotInto !== null && action.pivotInto !== undefined
+          ? this.state.sides[0].find((x) => x && x.tag === action.pivotInto) || null
+          : null;
+      }
       this.solver.applyChosenTurn(this.state, ourJoint, theirJoint, this.turn, events);
+      if (this.solver.t.championsOn) this.noteFailures(events);
     } finally {
+      for (const side of this.state.sides) for (const m of side) if (m) m.pivotInto = null;
       // Whatever happens, the engine goes back exactly as it was found. A turn that left
       // `onHit` wrapped would be a game that quietly stops Stamina working after turn one.
       this.solver.random = borrowed;
@@ -1617,6 +1792,13 @@ export class PlayGame {
       if (target) {
         step.landed = Boolean(landed);
         step.to = target.hp;
+        // A HIT TAKEN, for Rage Fist (CHAMPIONS_RULES): any damage from a move.
+        if (this.championsOn && target.hp < step.from) target.timesHit = (target.timesHit || 0) + 1;
+        // TAKEN IN BY AN ABILITY (CHAMPIONS_RULES): its own line says so, not "had no effect".
+        if (target.absorbedNow) {
+          step.refused = "absorbed";
+          target.absorbedNow = false;
+        }
       }
       return landed;
     });
@@ -1647,14 +1829,33 @@ export class PlayGame {
       // new status lands: a Thunder Wave on a sleeping Pokemon succeeded about half the time,
       // wiped the sleep, and handed the opponent back the turns it was going to lose.
       if (target?.st && Object.keys(target.st).some((key) => (target.st[key] || 0) >= 1)) return 0;
-      const room = was.call(this, target, status, chance, source);
-      if (!(room > 0) || !target || !target.st) return room;
       const field = STATUS_SLOT[String(status || "").toLowerCase()] || "";
+      // A CURE BERRY ANSWERS THE CONDITION THAT LANDED, NOT ITS CHANCE. The engine spends a Lum
+      // Berry in proportion to the chance (the right expectation for a search), and here that
+      // ate three quarters of it on every Sleep Powder -- before the roll -- so the move read
+      // "failed" on every seed, a phantom quarter of the berry stayed in hand, and a Sleep
+      // Powder that should have missed one time in four never did. Kept from the engine while
+      // it prices the chance, and spent below on the roll that lands.
+      const berry = target?.cure || 0;
+      const curable = Boolean(field) && berry > 0 && Boolean(this.berryOn)
+        && (target.k?.cures || []).includes(field);
+      const unitBefore = target?.u;
+      const kitBefore = target?.k;
+      if (curable) target.cure = 0;
+      let room;
+      try {
+        room = was.call(this, target, status, chance, source);
+      } finally {
+        if (curable) target.cure = berry;
+      }
+      if (!(room > 0) || !target || !target.st) return room;
       if (!field) return room;
       if (game.rng() >= room) {
         // It did not happen. Give the room back so nothing downstream prices a chance that was
         // already resolved.
         target.st[field] = Math.max(0, (target.st[field] || 0) - room);
+        // ...and say it MISSED, where the caller asks (`TournamentTest.rolledMiss`).
+        this.statusRollMissed = target;
         return 0;
       }
       for (const key of Object.keys(target.st)) target.st[key] = 0;
@@ -1665,11 +1866,98 @@ export class PlayGame {
       // lost an eighth a turn, and `statusFree` went negative. The slot is the whole of it --
       // `speed()`, the end-of-turn chip, the burn's halving of a physical attack and the damage
       // cache's `conditionOf` all read it, and at 1 every one of them prices a fact.
-      if (field === "tox") target.toxTurns = Math.max(1, target.toxTurns || 1);
-      if (field === "slp") target.idle = Math.max(target.idle || 0, SOLVER_SLEEP_TURNS);
+      // A new bad poison has not ticked yet: 1/16 at the end of this turn (CHAMPIONS_RULES).
+      if (field === "tox") target.toxTurns = this.championsOn ? 0 : Math.max(1, target.toxTurns || 1);
+      // HOW LONG A SLEEP LASTS. Pokemon Champions: one try lost a third of the time, two
+      // otherwise (champions-rules.js), rolled once here. Without the rule, the fixed two.
+      if (field === "slp") {
+        target.idle = Math.max(target.idle || 0,
+          this.championsOn ? sleepTriesRolled(() => game.rng()) : SOLVER_SLEEP_TURNS);
+      }
+      // A NEW FREEZE STARTS ITS TRIES FROM ONE. A freeze can end by a Fire move or Scald as
+      // well as by a try, and none of those know about the count.
+      if (field === "frz") target.frzTries = 0;
+      if (curable) {
+        // It landed, and the berry takes it straight off again -- all of it, and the berry with
+        // it. The status twin the engine may have handed the damage side goes back too.
+        target.st[field] = 0;
+        if (field === "slp") target.idle = 0;
+        if (field === "frz") target.frzTries = 0;
+        if (field === "tox") target.toxTurns = 0;
+        target.cure = 0;
+        if (target.u !== unitBefore && unitBefore) { target.u = unitBefore; target.k = kitBefore; }
+        // Named BEFORE it is spent: under CHAMPIONS_RULES `itemSpent` takes it off the unit.
+        const berryName = target.u?.mon?.item || "Lum Berry";
+        this.itemSpent(target);
+        events.push({ kind: STATUS, mon: target, field, cured: berryName });
+        return room;
+      }
+      // NOW IT IS A FACT, so the damage side is told (CHAMPIONS_RULES): Guts, Facade, Toxic
+      // Boost and Flare Boost read the condition off the Pokemon, and `applyStatus` asked
+      // with the CHANCE -- 0.85 for a Will-O-Wisp -- so a burned Facade was halved, not doubled.
+      if (this.championsOn) this.tellTheDamageSide(target, field);
       events.push({ kind: STATUS, mon: target, field });
       return room;
     });
+
+    // EVERY STAGE THAT MOVES, AT THE MOMENT IT MOVES (CHAMPIONS_RULES). Only Intimidate, an
+    // entry boost and a White Herb carried their stages, so a Fire Lash's Defense drop, a Swords
+    // Dance, a Close Combat's own drops and a Defiant answer moved the chips only when the turn
+    // was over -- and the log named few of them. `acting` is whoever's move it is, so the stream
+    // can put the stage after that move's own line; outside a move (a Speed Boost at the end of
+    // the turn, a Sticky Web on entry) it is the Pokemon itself.
+    let acting = null;
+    if (t.championsOn) {
+      const hadHook = Object.prototype.hasOwnProperty.call(t, "onStage");
+      const wasHook = t.onStage;
+      t.onStage = (unit, stat, from, to, cause) => {
+        const who = acting || unit;
+        events.push({
+          kind: STAGED, actor: who.u, s: who.s, by: acting, mon: unit, cause: cause || "",
+          stages: [{ s: unit.s, tag: unit.tag, moved: [{ stat, by: to - from, to, cause: cause || "" }] }],
+        });
+      };
+      undo.push(() => { if (hadHook) t.onStage = wasHook; else delete t.onStage; });
+      // The live counts for a hit priced in this turn (`calc`'s `liveCounts`).
+      const hadCounts = Object.prototype.hasOwnProperty.call(t, "liveCounts");
+      const wasCounts = t.liveCounts;
+      t.liveCounts = (unit) => {
+        for (let s = 0; s < 2; s += 1) {
+          const m = game.state.sides[s].find((x) => x && (x.u === unit || x.mega === unit));
+          if (m) return { fainted: game.faintedOn(s), hits: m.timesHit || 0, failed: Boolean(m.failedLast) };
+        }
+        return null;
+      };
+      undo.push(() => { if (hadCounts) t.liveCounts = wasCounts; else delete t.liveCounts; });
+      // An Encore that lands before its target moved (`plannedTurn`): the target's action
+      // becomes the move it must repeat, at a target drawn as the game draws one -- any of the
+      // ones the search would offer for that move -- and keeps its place in the order.
+      const hadEncore = Object.prototype.hasOwnProperty.call(t, "encoreOverride");
+      const wasEncore = t.encoreOverride;
+      t.encoreOverride = (m, a) => {
+        const position = (game.state.active[m.s] || []).indexOf(m);
+        if (position < 0) return false;
+        const list = game.solver.slotCandidates(game.state, m.s, position, { cap: 0 })
+          .filter((c) => c && !c.wait && !c.mega && c.move === m.encoreMove);
+        if (!list.length) return false;
+        const chosen = list[Math.min(list.length - 1, Math.floor(game.rng() * list.length))];
+        const [entry] = game.solver.planFor(game.state, [{ ...chosen, position }], m.s);
+        if (!entry) return false;
+        delete a.ops;
+        delete a.partner;
+        Object.assign(a, { kind: entry.kind, slot: entry.slot, move: entry.move, target: entry.target, hit: entry.hit, value: entry.value },
+          entry.ops ? { ops: entry.ops } : {}, entry.partner ? { partner: entry.partner } : {});
+        return true;
+      };
+      undo.push(() => { if (hadEncore) t.encoreOverride = wasEncore; else delete t.encoreOverride; });
+      const during = (name) => decorate(name, (was) => function during(first, ...rest) {
+        const before = acting;
+        acting = (name === "statusMove" ? first?.m : first) || before;
+        try { return was.call(this, first, ...rest); } finally { acting = before; }
+      });
+      during("statusMove");
+      during("attack");
+    }
 
     decorate("rollHit", (was) => function rollHit(...args) {
       const roll = was.apply(this, args);
@@ -1718,7 +2006,13 @@ export class PlayGame {
     if (!unit) return null;
     const rows = this.state.sides[side] || [];
     const standing = this.state.active[side] || [];
-    return rows.find((m) => m.u === unit && standing.includes(m)) || rows.find((m) => m.u === unit) || null;
+    return rows.find((m) => m.u === unit && standing.includes(m)) || rows.find((m) => m.u === unit)
+      // A UNIT REBUILT SINCE the event was written. `setItem` hands a Pokemon a new unit when its
+      // White Herb or seed is used (and `typedUnit`, `stanceUnit` for a Soak or a stance), and
+      // the rebuilt unit's key extends the old one's -- so an event that named the Pokemon before
+      // the rebuild still finds it, rather than losing its move or its hit from the stream.
+      || (unit.key ? rows.find((m) => m.u?.key && m.u.key.startsWith(`${unit.key}|`)) : null)
+      || null;
   }
 
   /**
@@ -1983,6 +2277,11 @@ export class PlayGame {
             at: steps.length,
             step: { kind: "status", side: event.mon.s, tag: event.mon.tag, condition: event.field },
           });
+          // ...and the berry that took it straight off again, right behind it.
+          if (event.cured) {
+            const text = this.noteFor({ kind: "item", actor: event.mon.u, what: "cure", item: event.cured, field: event.field });
+            if (text) pending.push({ at: steps.length, step: { kind: "note", text, side: event.mon.s, tag: event.mon.tag } });
+          }
         }
         continue;
       }
@@ -2000,7 +2299,12 @@ export class PlayGame {
         const m = event.mon;
         // A Pokemon that switched in already has a step that says where it came from. One that
         // did not is a replacement for something that went down, or a lead.
-        if (m && !arrived.has(seatKey(m.s, m.tag))) steps.push({ kind: "send", side: m.s, tag: m.tag });
+        if (m && !arrived.has(seatKey(m.s, m.tag))) {
+          steps.push({ kind: "send", side: m.s, tag: m.tag });
+          // Said once. The opening announces every lead before any of them acts, and the
+          // `enter` each one then goes through marks it again.
+          arrived.add(seatKey(m.s, m.tag));
+        }
         continue;
       }
       if (event.kind === SETTLED) {
@@ -2038,6 +2342,43 @@ export class PlayGame {
         faint(victim);
         continue;
       }
+      // CONTACT DAMAGE, PAID AT THE HIT (CHAMPIONS_RULES): a residual-style step said there
+      // and then, and a faint if it was the last of the attacker's health.
+      if (event.kind === "contacthurt" || event.kind === "abilityhp") {
+        const victim = this.monFor(event.actor, event.s);
+        if (victim) {
+          const key = seatKey(victim.s, victim.tag);
+          const to = percent(event.to);
+          const from = hp.has(key) ? hp.get(key) : percent(event.from);
+          steps.push({ kind: "residual", side: victim.s, tag: victim.tag, from, to, cause: event.cause, causes: [] });
+          hp.set(key, to);
+          if (event.to <= 0) faint(victim);
+        }
+        continue;
+      }
+      // DRAWN BY LIGHTNING ROD OR STORM DRAIN: the move is used -- at the holder -- and THEN
+      // the Ability takes it, which is the order the game says it in.
+      if (event.kind === "drawn") {
+        const holder = this.monFor(event.actor, event.s);
+        const user = event.user ? this.monFor(event.user, event.userS) : null;
+        if (user) ensureMove(user, holder ? { side: holder.s, tag: holder.tag } : null);
+        const text = this.noteFor(event);
+        if (text) steps.push(holder ? { kind: "note", text, side: holder.s, tag: holder.tag } : { kind: "note", text });
+        continue;
+      }
+      // A STAGE THAT MOVED: after the line of the move that moved it, then the stage itself.
+      if (event.kind === STAGED) {
+        if (event.by) ensureMove(event.by);
+        for (const change of event.stages || []) {
+          for (const one of change.moved || []) {
+            steps.push({
+              kind: "stage", side: change.s, tag: change.tag, stat: String(one.stat || ""),
+              by: Number(one.by) || 0, to: Number(one.to) || 0, ...(one.cause ? { cause: one.cause } : {}),
+            });
+          }
+        }
+        continue;
+      }
       if (event.kind === "protect") {
         const m = this.monFor(event.actor, event.s);
         ensureMove(m);
@@ -2047,6 +2388,23 @@ export class PlayGame {
       // A LOST TURN (TOURNAMENT_ACTION_ROLL). Not in ACTING -- it used no move, so no "used X"
       // step -- and it reuses the flinch step because that is already the one that means "this
       // Pokemon did nothing and here is why", animation and all.
+      // AN ENCORE CHANGED THE MOVE before its Pokemon acted (CHAMPIONS_RULES): what it will be
+      // announced as using is the move it must repeat, at the target the game drew.
+      if (event.kind === "encored") {
+        const m = this.monFor(event.actor, event.s);
+        if (m && declared?.[m.s]) {
+          const aim = event.target ? this.monFor(event.target, 1 - m.s) : null;
+          const info = this.solver.t.moveInfo(event.move);
+          declared[m.s].set(m.tag, {
+            move: event.move,
+            attack: Boolean(info && (info.damaging || info.varPower)),
+            spread: Boolean(event.spread),
+            shared: Boolean(!aim && this.solver.t.splitsHits(info)),
+            target: aim ? { side: aim.s, tag: aim.tag } : null,
+          });
+        }
+        continue;
+      }
       if (event.kind === "lostturn") {
         const m = this.monFor(event.actor, event.s);
         if (m) {
@@ -2057,6 +2415,9 @@ export class PlayGame {
       }
       if (event.kind === "fakeout") {
         ensureMove(this.monFor(event.actor, event.s));
+        // Under CHAMPIONS_RULES the flinch is told at the flinched Pokemon's own turn (a
+        // `lostturn` event), and not at all if it fainted first.
+        if (this.solver.t.championsOn) continue;
         // The one flinch this model has as a fact rather than a share of an action. The hit is
         // the step before this: `deal` runs before the flinch is set.
         const victim = this.monFor(event.target, 1 - event.s);
@@ -2112,14 +2473,11 @@ export class PlayGame {
       //
       // `stages` is carried by the ENGINE (`intimidateFrom`), seat by seat and with the real
       // offsets, because Contrary and Simple change them and -1 would be an assumption.
-      for (const change of event.stages || []) {
-        for (const one of change.moved || []) {
-          steps.push({
-            kind: "stage", side: change.s, tag: change.tag,
-            stat: String(one.stat || ""), by: Number(one.by) || 0, to: Number(one.to) || 0,
-          });
-        }
-      }
+      //
+      // CAUSE FIRST, THEN EFFECT. The stage steps used to be pushed before the move step and the
+      // note, so a log read "the opposing Garchomp's Attack fell!" and only then "Incineroar
+      // lowered Garchomp's Attack" -- the effect announced before anyone had done anything. The
+      // game says who did it first ("Incineroar's Intimidate") and then what moved.
       const actor = this.monFor(event.actor, event.s);
       // THE `move` STEP FIRST, AND WHETHER OR NOT THERE IS A NOTE BESIDE IT. An ACTING event is
       // a Pokemon using a move, and the step that says so must not depend on the note: this used
@@ -2127,8 +2485,17 @@ export class PlayGame {
       // duplicate its move step went with it and the move vanished from the log entirely.
       if (ACTING.has(event.kind)) ensureMove(actor);
       const text = this.noteFor(event);
-      if (!text) continue;
-      steps.push(actor ? { kind: "note", text, side: actor.s, tag: actor.tag } : { kind: "note", text });
+      if (text) steps.push(actor ? { kind: "note", text, side: actor.s, tag: actor.tag } : { kind: "note", text });
+      for (const change of event.stages || []) {
+        for (const one of change.moved || []) {
+          steps.push({
+            kind: "stage", side: change.s, tag: change.tag,
+            stat: String(one.stat || ""), by: Number(one.by) || 0, to: Number(one.to) || 0,
+            // The Ability that moved it, when it was not the Intimidate itself (Defiant).
+            ...(one.cause ? { cause: one.cause } : {}),
+          });
+        }
+      }
     }
     if (!settled) settle();
     releaseAll();
@@ -2141,9 +2508,57 @@ export class PlayGame {
    * `turnRecord` has its own, de-duplicated, for the log that is printed beside the animation.
    * This one is positional: it is said where it happened.
    */
+  /**
+   * Whether each Pokemon's move this turn FAILED, for Stomping Tantrum and Temper Flare next turn
+   * (CHAMPIONS_RULES). The game's rule: a move that missed, was refused, met an immunity or an
+   * Ability that took it in, or was never made because its user flinched, slept, froze or was
+   * fully paralysed, failed. One a Protect, Wide Guard or Quick Guard turned away did not, nor
+   * did a turn spent switching -- and a spread move that hit anything at all succeeded.
+   */
+  noteFailures(events) {
+    const failed = new Set();
+    const worked = new Set();
+    const GUARDS = new Set(["protect", "detect", "wideguard", "quickguard", "spikyshield", "kingsshield",
+      "banefulbunker", "silktrap", "burningbulwark", "obstruct"]);
+    for (const event of events || []) {
+      if (!event) continue;
+      if (event.kind === ATTEMPT) {
+        const m = event.att;
+        if (!m) continue;
+        if (event.landed || (event.target && event.target.hp < event.from)) worked.add(m);
+        else if (event.refused === "nothing" || event.refused === "absorbed" || event.refused === "away") failed.add(m);
+        continue;
+      }
+      const m = event.actor ? this.monFor(event.actor, event.s) : null;
+      if (!m) continue;
+      if (event.kind === "missed" || event.kind === "fails" || event.kind === "encorefail" || event.kind === "taunted"
+        || event.kind === "lostturn") failed.add(m);
+      else if (event.kind === "blocked") { if (!GUARDS.has(compact(event.by || ""))) failed.add(m); }
+      else if (ACTING.has(event.kind)) worked.add(m);
+    }
+    for (const side of this.state.sides) {
+      for (const m of side) {
+        if (!m) continue;
+        const standing = this.state.active.some((row) => row.includes(m));
+        m.failedLast = Boolean(standing && failed.has(m) && !worked.has(m));
+      }
+    }
+  }
+
   noteFor(event) {
     if (!event || !event.actor) return "";
-    const name = (unit) => this.solver.label(unit);
+    // THE PAGE'S OWN NAMING RULE (`play-page.js nameFor`): a name both sides have is "the
+    // opposing X" on the opponent's side. A note is text made here, so the page cannot apply it
+    // afterwards -- and a mirror match read "Incineroar lowered Incineroar's Attack", which does
+    // not say whose Intimidate it was.
+    const name = (unit) => {
+      const label = this.solver.label(unit);
+      // A caller with no game behind it (a suite asking for one sentence) gets the plain name.
+      if (typeof this.monFor !== "function" || !this.state) return label;
+      if (!this.monFor(unit, 1) || this.monFor(unit, 0)) return label;
+      const mirrored = (this.state.sides[0] || []).some((m) => m && this.solver.label(m.u) === label);
+      return mirrored ? `the opposing ${label}` : label;
+    };
     const list = (units) => (units || []).map(name).join(" and ");
     const by = name(event.actor);
     switch (event.kind) {
@@ -2154,7 +2569,9 @@ export class PlayGame {
       // of the turn, and this had no case at all -- so Parting Shot read as a stat drop and
       // then the board quietly held a different Pokemon, with nothing in the log between the
       // two. Reported from a played game.
-      case "pivot": return `${by} went back after ${event.move || "a pivot move"}`;
+      // Said by the switch itself when the pivot happens mid-move (CHAMPIONS_RULES): "went back,
+      // and out came X" straight after -- and with nobody left to come in, nothing went back.
+      case "pivot": return this.solver.t.championsOn ? "" : `${by} went back after ${event.move || "a pivot move"}`;
       case "intimidate": return `${by} lowered ${list(event.targets)}'s Attack`;
       // V573. COMMANDER: Tatsugiri goes into an allied Dondozo's mouth and Dondozo's stats rise
       // sharply; it comes back out the moment Dondozo is gone (TOURNAMENT_COMMANDER).
@@ -2180,6 +2597,8 @@ export class PlayGame {
       // outside a Make It Rain looked like a free 120 BP spread move. Scale Shot raises one
       // stat and lowers another in the same breath, so both halves are carried.
       case "selfstat": {
+        // Each stage that moved has its own line now (`STAGED`), as the game says it.
+        if (this.solver.t.championsOn) return "";
         const said = (keys) => keys.map((key) => STAT_WORDS[key] || key).join(" and ");
         const lines = [];
         if ((event.lowered || []).length) lines.push(`${by}'s ${event.move} lowered its own ${said(event.lowered)}`);
@@ -2188,6 +2607,8 @@ export class PlayGame {
       }
       case "speeddrop":
       case "lower": {
+        // The same: "The opposing Garchomp's Speed fell!" is the stage's own line (`STAGED`).
+        if (this.solver.t.championsOn) return "";
         const stats = (DROPPED[event.kind] || event.stats || []).map((key) => STAT_WORDS[key] || key);
         const said = stats.length ? stats.join(" and ") : "stats";
         const lines = [];
@@ -2200,20 +2621,46 @@ export class PlayGame {
       // it is the step the pending condition waits for. Without it the poison was announced
       // after the poison damage had already been shown.
       case "effect": {
-        const did = (event.did || []).filter((word) => !STATUS_SLOT[String(word).toLowerCase()]);
+        // A stage the move moved is said by its own line (`STAGED`): "+2 attack" goes.
+        const staged = Boolean(this.solver.t.championsOn);
+        const did = (event.did || []).filter((word) => !STATUS_SLOT[String(word).toLowerCase()]
+          && !(staged && /^[+-]?\d/.test(String(word))));
+        // Nothing left to say but the stages: their own lines follow the move's, so this line
+        // would only say "X used Swords Dance" a second time.
+        if (staged && !did.length && (event.did || []).some((word) => /^[+-]?\d/.test(String(word)))) return "";
         const said = did.map((word) => EFFECT_SAID[word] || word).join(" and ");
         if (event.target) return `${by} used ${event.move} on ${name(event.target)}`;
         return said ? `${by} used ${event.move}, ${said}` : `${by} used ${event.move}`;
       }
       case "lostturn": return `${by} ${LOST_TURN_SAID[event.why] || "could not move!"}`;
+      // The Champions rule's wake-up and thaw, said where they happen: before the move.
+      case "woke": return `${by} woke up!`;
+      // A held item that fired (ITEM_TRIGGERS): a Sash, a resist berry, a White Herb, a seed.
+      case "item": return itemSentence(by, event);
+      case "thawed": return `${by} thawed out!`;
       case "blocked": return `${by}'s ${event.move} was blocked${event.by ? ` by ${event.by}` : ""}`;
-      case "fails": return `${by}'s ${event.move} failed`;
+      // An item taken by a move (CHAMPIONS_RULES): the game's own two lines.
+      case "knockoff": return `${by} knocked off ${name(event.target)}'s ${event.item}!`;
+      // The Abilities that take a move in or draw it (CHAMPIONS_RULES).
+      case "drawn": return `${by}'s ${event.ability} took the attack!`;
+      case "flashfire": return `the power of ${by}'s Fire-type moves rose!`;
+      case "absorbed": return `${by}'s ${event.ability} took in ${event.move}`;
+      case "stole": return `${by} stole ${name(event.target)}'s ${event.item}!`;
+      // A type that cannot be affected at all: the game's own "It doesn't affect..." line.
+      case "fails": return event.immune && event.target
+        ? `it doesn't affect ${name(event.target)}`
+        : `${by}'s ${event.move} failed`;
       case "taunted": return `${by} is taunted and could not use ${event.move}`;
       case "heldback": return `${by} held back ${event.move}`;
-      case "sleep": return `${by} put ${name(event.target)} to sleep`;
-      case "burn": return `${by} burned ${name(event.target)}`;
+      // SAID BY THE STATUS STEP. A played turn pins the condition and the stream carries it as
+      // its own step ("X fell asleep!", "X was burned!"), so a note beside it said the same
+      // thing twice. The move step is still ensured: both kinds are in ACTING.
+      case "sleep": return "";
+      case "burn": return "";
       case "taunt": return `${by} taunted ${name(event.target)}`;
-      case "encore": return `${by} locked ${name(event.target)} with Encore`;
+      // The game's own lines, when the Encore says which move it holds (CHAMPIONS_RULES).
+      case "encore": return event.move ? `${name(event.target)} must do an encore!` : `${by} locked ${name(event.target)} with Encore`;
+      case "encoreend": return `${by}'s encore ended!`;
       case "encorefail": return `${by}'s Encore failed`;
       case "helpinghand": return `${by} helped ${name(event.target)}`;
       // SAID TWICE, in a real game's log: "Pelipper used Wide Guard / Pelipper used Wide Guard".

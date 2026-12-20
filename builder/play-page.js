@@ -22,6 +22,7 @@ import { trackSite } from "./campaign-track.js";
 import { DEFAULT_PACE, PACES, createTurnPlayer, damageByMove, sentenceFor, streamFromRecord } from "./play-anim.js";
 import { BattleMusic } from "./play-music.js";
 import { armMega } from "./play-choice.js";
+import { clauseBreach } from "./champions-rules.js";
 
 try { window.__bdPageModuleRan = true; } catch { /* no window: nothing to guard */ }
 
@@ -285,6 +286,13 @@ function whyNotPlayable(sets) {
     return named.length
       ? `${named.join(" and ")} ${named.length === 1 ? "has" : "have"} no moves yet`
       : "One of these has nothing in it yet";
+  }
+  // THE GAME'S TEAM RULES: no two of one Pokemon, no two of one item.
+  const breach = clauseBreach(sets, data?.app?.baseSpeciesIds || {});
+  if (breach) {
+    return breach.clause === "species"
+      ? `Species Clause: ${breach.names[0]} and ${breach.names[1]} are the same Pokemon`
+      : `Item Clause: ${breach.names[0]} and ${breach.names[1]} both hold ${breach.item}`;
   }
   return "";
 }
@@ -897,7 +905,7 @@ async function startGame() {
     // What is actually being played, as the GAME reports it -- not what the page asked for. An
     // old cached worker answers without it and really is playing the closed sheet.
     state.sheet = answer.sheet === "open" ? "open" : "closed";
-    state.chosen = [];
+    state.chosen = []; state.pivotInto = []; state.pivoting = null;
     state.mega = [];
     state.caption = "";
     revealed.clear();
@@ -922,7 +930,7 @@ function turnReady() {
   // `state.options` left over from the last turn, must not start one.
   if (state.view?.over) return false;
   const slots = state.options.filter((slot) => !slot.empty);
-  return slots.length > 0 && !state.targeting && slots.every((slot) => state.chosen[slot.position]);
+  return slots.length > 0 && !state.targeting && !state.pivoting && slots.every((slot) => state.chosen[slot.position]);
 }
 
 /**
@@ -975,14 +983,21 @@ async function sendReplacement(tag) {
     render();
     return;
   }
+  // THE ARRIVALS PLAY OUT FIRST, on the board still on screen, exactly as a turn does: the
+  // Pokemon you picked comes out, the opponent's replacement with it, and whatever their entry
+  // Abilities do. Only then is the new board committed.
+  if (answer.record?.stream?.length) await playOut(answer.record);
   state.view = answer.view;
   state.options = answer.options || [];
-  state.chosen = [];
+  state.chosen = []; state.pivotInto = []; state.pivoting = null;
   state.mega = [];
   state.targeting = null;
+  state.caption = "";
   if (answer.view.over) await musicForBattle(false);
   render();
   if (answer.view.over) finishGame(resultOf(answer.view.over));
+  const log = document.querySelector(".bd-play-log");
+  if (log) log.scrollTop = log.scrollHeight;
 }
 
 async function sendTurn() {
@@ -997,6 +1012,8 @@ async function sendTurn() {
       settings: getState().settings || {},
       gameId: state.gameId,
       chosen: state.chosen,
+      // Who comes in after a pivot move, by seat (CHAMPIONS_RULES).
+      pivotInto: state.pivotInto || [],
     });
   } catch (error) {
     state.error = error.message || "The turn could not be played.";
@@ -1023,7 +1040,7 @@ async function sendTurn() {
   await playOut(answer.record);
   state.view = answer.view;
   state.options = answer.options || [];
-  state.chosen = [];
+  state.chosen = []; state.pivotInto = []; state.pivoting = null;
   state.mega = [];
   state.targeting = null;
   state.caption = "";
@@ -1547,6 +1564,31 @@ function chooseTarget(position) {
     && a.mega === action.mega && a.kind === action.kind && a.target === position);
   state.targeting = null;
   if (pick) state.chosen[slot] = pick.id;
+  if (pick && askPivot(slot, pick)) return;
+  afterChoice();
+}
+
+/**
+ * WHO COMES IN AFTER A PIVOT MOVE (CHAMPIONS_RULES). In a played turn the user of a U-turn or a
+ * Parting Shot leaves the moment the move is done, so who replaces it is asked when the move is
+ * picked rather than after the turn. Only when there is a real choice: with one Pokemon on the
+ * bench it simply comes in. True when the question is now on screen.
+ */
+function askPivot(slot, action) {
+  if (state.pivotInto) state.pivotInto[slot] = undefined;
+  if (!action?.pivot) return false;
+  const bench = (state.view?.bench || []).filter((choice) => choice.hp > 0);
+  if (bench.length < 2) return false;
+  state.pivoting = { slot, move: action.move, choices: bench };
+  render();
+  return true;
+}
+
+function choosePivot(tag) {
+  if (!state.pivoting) return;
+  state.pivotInto ||= [];
+  state.pivotInto[state.pivoting.slot] = tag;
+  state.pivoting = null;
   afterChoice();
 }
 
@@ -1587,8 +1629,19 @@ function renderControls(view) {
   const left = slots.filter((slot) => !state.chosen[slot.position]).length;
   return h("div", { class: "bd-play-controls" },
     state.error ? h("p", { class: "bd-play-error" }, state.error) : null,
-    state.targeting
-      ? h("p", { class: "bd-play-note targeting" }, `Pick a target for ${state.targeting.action.move}.`)
+    // ALWAYS THERE, AND ONLY SHOWN WHEN IT HAS SOMETHING TO SAY. Added and removed, this line
+    // pushed every move button below it down by its own height the moment a move needing a
+    // target was picked -- so the second click landed on whatever had slid under the pointer.
+    // Measured 20 Dec 2026: a Close Combat click came out as Protect.
+    h("p", { class: `bd-play-note targeting${state.targeting || state.pivoting ? "" : " idle"}`, "aria-live": "polite" },
+      state.targeting ? `Pick a target for ${state.targeting.action.move}.`
+        : state.pivoting ? `Who comes in after ${state.pivoting.move}?` : "\u00a0"),
+    state.pivoting
+      ? h("div", { class: "bd-play-slots bd-play-pivot" }, state.pivoting.choices.map((choice) => h("button", {
+        type: "button",
+        class: "ghost-button bd-play-replacement",
+        onclick: () => choosePivot(choice.tag),
+      }, `${choice.name} · ${choice.hp}%`)))
       : null,
     h("div", { class: "bd-play-slots" }, slots.map((slot) => renderSlotChoice(slot, view))),
     h("div", { class: "bd-play-submit" },
@@ -1603,7 +1656,7 @@ function renderControls(view) {
       }, state.musicOn ? "🔊" : "🔈"),
       h("button", {
         type: "button", class: "ghost-button",
-        onclick: () => { state.chosen = []; state.mega = []; state.targeting = null; render(); },
+        onclick: () => { state.chosen = []; state.pivotInto = []; state.pivoting = null; state.mega = []; state.targeting = null; render(); },
       }, "Clear"),
       calculatorButton(),
       h("button", {
@@ -1757,7 +1810,7 @@ function renderSlotChoice(slot, view) {
           // Clicking what is already chosen takes it back. Without this the last choice of a
           // turn could not be changed at all, because making it starts the turn.
           if (on) {
-            state.chosen[slot.position] = undefined;
+            state.chosen[slot.position] = undefined; if (state.pivoting?.slot === slot.position) state.pivoting = null;
             if (state.targeting?.slot === slot.position) state.targeting = null;
             render();
             return;
@@ -1768,7 +1821,7 @@ function renderSlotChoice(slot, view) {
             // held the move being replaced, so `turnReady` counted it as chosen -- and the last
             // click of a turn started it with the OLD move while a prompt for the new one was
             // still on screen.
-            state.chosen[slot.position] = undefined;
+            state.chosen[slot.position] = undefined; if (state.pivoting?.slot === slot.position) state.pivoting = null;
             state.targeting = { slot: slot.position, action: first, targets };
             render();
             return;
@@ -1777,11 +1830,15 @@ function renderSlotChoice(slot, view) {
           // Only this slot's own prompt is cancelled: clearing it outright let one seat's click
           // cancel the prompt the OTHER seat was waiting on.
           if (state.targeting?.slot === slot.position) state.targeting = null;
+          if (state.pivoting?.slot === slot.position) state.pivoting = null;
+          if (askPivot(slot.position, group[0])) return;
           afterChoice();
         },
       },
       h("span", { class: "bd-play-move-name" }, first.move),
-      first.spread ? h("span", { class: "bd-play-move-tag" }, "Spread") : null);
+      first.spread ? h("span", { class: "bd-play-move-tag" }, "Spread") : null,
+      // A Protect straight after one works one time in three: said on the button, not discovered.
+      first.odds ? h("span", { class: "bd-play-move-tag", title: "Used straight after a protecting move" }, first.odds) : null);
       }), ...refused];
     })()),
     switches.length
@@ -1793,13 +1850,15 @@ function renderSlotChoice(slot, view) {
           "aria-pressed": on ? "true" : "false",
           onclick: () => {
             if (on) {
-              state.chosen[slot.position] = undefined;
+              state.chosen[slot.position] = undefined; if (state.pivoting?.slot === slot.position) state.pivoting = null;
               if (state.targeting?.slot === slot.position) state.targeting = null;
               render();
               return;
             }
             state.chosen[slot.position] = action.id;
             if (state.targeting?.slot === slot.position) state.targeting = null;
+            if (state.pivoting?.slot === slot.position) state.pivoting = null;
+            if (state.pivotInto) state.pivotInto[slot.position] = undefined;
             afterChoice();
           },
         }, `→ ${action.intoName}`);
@@ -1833,7 +1892,7 @@ async function nextGame() {
       state.gameId = "";
       state.view = null;
       state.options = [];
-      state.chosen = [];
+      state.chosen = []; state.pivotInto = []; state.pivoting = null;
       state.mega = [];
       state.targeting = null;
       ask("play", { action: "resign", format: state.format, settings: getState().settings || {}, gameId })
@@ -1916,10 +1975,12 @@ function renderResult(view) {
  * Evolution renames a Pokemon mid-turn: two Garchomps that both evolve are both
  * "Mega Garchomp Z" from that point on, and a rule settled before the turn would not know it.
  */
-function nameFor(view, side, tag) {
+function nameFor(view, side, tag, { base = false } = {}) {
   const mon = monByTag(view, side, tag);
   if (!mon) return "";
-  const name = mon.name || mon.species;
+  // `base`: the name it had BEFORE it Mega Evolved. The species is that name for every Mega in
+  // the game -- none of them evolves from a regional or alternate form.
+  const name = base && mon.mega ? mon.species : (mon.name || mon.species);
   const mirrored = (view?.sides?.[1 - side] || [])
     .some((other) => (other.name || other.species) === name);
   return mirrored && side === 1 ? `the opposing ${name}` : name;
@@ -1938,11 +1999,25 @@ function nameFor(view, side, tag) {
  * a turn with no stream on it falls back to printing them the old way.
  */
 function renderLog(view) {
-  const line = (step, index, damage) => {
+  // NAMED AS THEY WERE AT THE TIME. A name is looked up by tag when the log is drawn, so once a
+  // Pokemon had Mega Evolved every line about it was renamed after the fact: the opening read
+  // "Mega Staraptor comes out" for a Staraptor that evolved two turns later. Where each one
+  // evolved is read off the stream's own `mega` step, and every line before it uses the name
+  // it had then.
+  const megaAt = new Map();
+  (view.log || []).forEach((entry, at) => (entry.stream || []).forEach((step, index) => {
+    if (step.kind === "mega" && !megaAt.has(`${step.side}:${step.tag}`)) megaAt.set(`${step.side}:${step.tag}`, [at, index]);
+  }));
+  const evolvedBy = (side, tag, at, index) => {
+    const when = megaAt.get(`${side}:${tag}`);
+    return !when || when[0] < at || (when[0] === at && when[1] < index);
+  };
+  const nameAt = (at, index) => (side, tag) => nameFor(view, side, tag, { base: !evolvedBy(side, tag, at, index) });
+  const line = (step, index, damage, at) => {
     // THE SAME NAMES THE ANIMATION USED. This had its own lookup with no mirror rule, so the
     // caption said "the opposing Mega Garchomp Z" while the transcript beside it said
     // "Mega Garchomp Z" for both of them -- and in a mirror match the transcript named neither.
-    const said = sentenceFor(step, (side, tag) => nameFor(view, side, tag));
+    const said = sentenceFor(step, nameAt(at, index));
     if (!said) return null;
     // ...and what it cost, for a move that landed one.
     const text = said + (step.kind === "move" ? (damage?.get(index) || "") : "");
@@ -1955,14 +2030,14 @@ function renderLog(view) {
   };
   return h("div", { class: "bd-play-log-wrap" },
     h("h3", {}, "What happened"),
-    h("div", { class: "bd-play-log" }, (view.log || []).map((entry) => {
+    h("div", { class: "bd-play-log" }, (view.log || []).map((entry, at) => {
       const stream = entry.stream?.length ? entry.stream : null;
       return h("div", { class: "bd-play-log-turn" },
         entry.turn ? h("strong", {}, `Turn ${entry.turn}`) : h("strong", {}, "The teams come out"),
         stream
           ? h("div", { class: "bd-play-log-lines" },
-            ((damage) => stream.map((step, index) => line(step, index, damage)).filter(Boolean))(
-              damageByMove(stream, (side, tag) => nameFor(view, side, tag))))
+            ((damage) => stream.map((step, index) => line(step, index, damage, at)).filter(Boolean))(
+              damageByMove(stream, nameAt(at, stream.length))))
           : h("div", { class: "bd-play-log-lines" },
             (entry.plays || []).map((play) => h("span", { class: `bd-play-log-line side-${play.side}` }, play.text)),
             (entry.notes || []).map((note) => h("span", { class: "bd-play-log-line" }, note)),

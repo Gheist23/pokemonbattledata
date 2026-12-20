@@ -72,6 +72,8 @@
   opacity: 1;
   font-weight: 700;
 }
+/* Kept in the layout while idle so the move buttons below never move (play-page.js). */
+.bd-play-note.targeting.idle { visibility: hidden; }
 
 .bd-play-error {
   margin: 0 0 0.5rem;
@@ -617,6 +619,8 @@
 }
 .bd-play-log-lines { display: grid; gap: 0.1rem; }
 .bd-play-log-line { font-size: 0.76rem; line-height: 1.35; }
+/* "the opposing X" opens a sentence in a mirror match; the game writes it with a capital. */
+.bd-play-log-line::first-letter { text-transform: uppercase; }
 .bd-play-log-line.side-0 { color: #bfdbfe; }
 .bd-play-log-line.side-1 { color: #fecaca; }
 .bd-play-log-line.hurt { opacity: 0.82; }

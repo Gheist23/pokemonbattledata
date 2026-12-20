@@ -97,6 +97,16 @@ const RESIDUAL_SAID = {
   // by another name" -- CONTACT_ANSWER), so rather than guess which Ability it was, the line
   // names the one the engine itself is named after.
   roughskin: "was hurt by Rough Skin",
+  // Named apart once the contact answer is paid at the moment of the hit (CHAMPIONS_RULES):
+  // the engine then knows which Ability it was.
+  ironbarbs: "was hurt by Iron Barbs",
+  // A move taken in by an Ability (CHAMPIONS_RULES): a quarter back, said at once.
+  voltabsorb: "restored HP using its Volt Absorb",
+  waterabsorb: "restored HP using its Water Absorb",
+  dryskin: "restored HP using its Dry Skin",
+  eartheater: "restored HP using its Earth Eater",
+  // Its partner's Hospitality, on that partner's entry (CHAMPIONS_RULES).
+  hospitality: "drank down all the matcha its partner made",
   shellbell: "restored a little health with its Shell Bell",
   seed: "had its health sapped by Leech Seed",
   sapped: "drank the sapped health",
@@ -224,7 +234,17 @@ export function sentenceFor(step, nameOf) {
     // be read off a health bar: nothing happened, and the reason differs every time.
     case "stage": {
       const label = { atk: "Attack", spa: "Sp. Atk", spe: "Speed", def: "Defense", spd: "Sp. Def" }[step.stat] || step.stat;
-      return `${who}'s ${label} ${step.by < 0 ? "fell" : "rose"}!`;
+      // HOW FAR, in the game's words: one stage rose or fell, two sharply rose or harshly fell,
+      // three or more drastically rose or severely fell. An Ability that moved it is named.
+      const size = Math.abs(Number(step.by) || 0);
+      if (step.cause) {
+        const how = size >= 3 ? "drastically " : size === 2 ? "sharply " : "";
+        return `${who}'s ${step.cause} ${how}${step.by < 0 ? "lowered" : "raised"} its ${label}!`;
+      }
+      const moved = step.by < 0
+        ? (size >= 3 ? "severely fell" : size === 2 ? "harshly fell" : "fell")
+        : (size >= 3 ? "rose drastically" : size === 2 ? "rose sharply" : "rose");
+      return `${who}'s ${label} ${moved}!`;
     }
     case "miss": return `It missed ${who}!`;
     case "protect": return `${who} protected itself!`;

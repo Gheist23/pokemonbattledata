@@ -209,11 +209,14 @@ ok("the Play log can say all three Intimidate outcomes",
   // the one whose stat moved, or the arrow floats off the wrong tile.
   ok("...on the side that was intimidated, not the side that did it",
     stages.every((step) => step.side === 1), JSON.stringify(stages));
-  // AND BEFORE THE SENTENCE, so the drop is seen as it is read rather than after it.
+  // CAUSE, THEN EFFECT -- the order the game shows it in: the Intimidate is named, then each
+  // Attack falls ("The opposing Dragonite's Attack fell!"), and the chip moves with that line.
+  // This used to ask for the stage first, so the drop was announced before anyone had used
+  // Intimidate; the stage still plays at once, straight after the line that caused it.
   const firstStage = stream.findIndex((step) => step.kind === "stage");
   const theLine = stream.findIndex((step) => step.kind === "note" && /lowered .*Attack/i.test(step.text || ""));
-  ok("...and ahead of the line that describes it", firstStage >= 0 && theLine > firstStage,
-    `stage at ${firstStage}, note at ${theLine}`);
+  ok("...straight after the line that says whose Intimidate it was", firstStage >= 0 && theLine >= 0 && theLine < firstStage,
+    `note at ${theLine}, stage at ${firstStage}`);
   notes.push(`opening stage steps: ${JSON.stringify(stages.map((s) => [s.side, s.tag, s.stat, s.by]))}`);
 }
 

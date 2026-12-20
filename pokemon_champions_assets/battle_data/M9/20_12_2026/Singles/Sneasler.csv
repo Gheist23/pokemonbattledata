@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sneasler,44,move,1,Close Combat,97.3%,,,,,,,,
+Sneasler,44,move,1,Close Combat,97.2%,,,,,,,,
 Sneasler,44,move,2,Dire Claw,91.8%,,,,,,,,
 Sneasler,44,move,3,Fake Out,54.0%,,,,,,,,
-Sneasler,44,move,4,Throat Chop,40.3%,,,,,,,,
-Sneasler,44,move,5,Swords Dance,24.8%,,,,,,,,
-Sneasler,44,move,6,Fire Punch,24.1%,,,,,,,,
+Sneasler,44,move,4,Throat Chop,40.2%,,,,,,,,
+Sneasler,44,move,5,Swords Dance,24.7%,,,,,,,,
+Sneasler,44,move,6,Fire Punch,24.0%,,,,,,,,
 Sneasler,44,move,7,U-turn,15.7%,,,,,,,,
 Sneasler,44,move,8,Acrobatics,10.1%,,,,,,,,
 Sneasler,44,move,9,Shadow Claw,6.3%,,,,,,,,
@@ -32,9 +32,9 @@ Sneasler,44,teammate,10,Charizard,,,,,,,,,
 Sneasler,44,stat_alignment,1,Adamant,74.0%,Attack,Sp. Atk,,,,,,
 Sneasler,44,stat_alignment,2,Jolly,20.9%,Speed,Sp. Atk,,,,,,
 Sneasler,44,stat_alignment,3,Naughty,1.4%,Attack,Sp. Def,,,,,,
-Sneasler,44,stat_alignment,4,Impish,0.8%,Defense,Sp. Atk,,,,,,
-Sneasler,44,stat_alignment,5,Lonely,0.8%,Attack,Defense,,,,,,
-Sneasler,44,stat_alignment,6,Naive,0.7%,Speed,Sp. Def,,,,,,
+Sneasler,44,stat_alignment,4,Lonely,0.8%,Attack,Defense,,,,,,
+Sneasler,44,stat_alignment,5,Impish,0.8%,Defense,Sp. Atk,,,,,,
+Sneasler,44,stat_alignment,6,Naive,0.6%,Speed,Sp. Def,,,,,,
 Sneasler,44,stat_alignment,7,Hasty,0.6%,Speed,Defense,,,,,,
 Sneasler,44,stat_alignment,8,Brave,0.2%,Attack,Speed,,,,,,
 Sneasler,44,stat_alignment,9,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
@@ -44,7 +44,7 @@ Sneasler,44,stat_points,2,,7.0%,,,0,32,2,0,0,32
 Sneasler,44,stat_points,3,,4.7%,,,0,32,0,0,2,32
 Sneasler,44,stat_points,4,,2.4%,,,0,32,0,0,0,32
 Sneasler,44,stat_points,5,,2.4%,,,32,32,2,0,0,0
-Sneasler,44,stat_points,6,,2.2%,,,32,32,0,0,0,2
+Sneasler,44,stat_points,6,,2.3%,,,32,32,0,0,0,2
 Sneasler,44,stat_points,7,,2.0%,,,29,32,0,0,0,5
 Sneasler,44,stat_points,8,,1.1%,,,32,17,17,0,0,0
 Sneasler,44,stat_points,9,,1.1%,,,28,32,0,0,0,6

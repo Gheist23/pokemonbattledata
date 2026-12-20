@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Furfrou,275,move,1,Snarl,42.5%,,,,,,,,
-Furfrou,275,move,2,Double-Edge,36.8%,,,,,,,,
-Furfrou,275,move,3,Psychic Fangs,35.9%,,,,,,,,
-Furfrou,275,move,4,Ice Fang,32.2%,,,,,,,,
-Furfrou,275,move,5,Last Resort,27.9%,,,,,,,,
-Furfrou,275,move,6,Hyper Voice,23.8%,,,,,,,,
-Furfrou,275,move,7,Thunder Wave,23.6%,,,,,,,,
-Furfrou,275,move,8,Cotton Guard,23.0%,,,,,,,,
+Furfrou,275,move,2,Psychic Fangs,36.9%,,,,,,,,
+Furfrou,275,move,3,Double-Edge,35.7%,,,,,,,,
+Furfrou,275,move,4,Ice Fang,31.0%,,,,,,,,
+Furfrou,275,move,5,Last Resort,27.0%,,,,,,,,
+Furfrou,275,move,6,Thunder Wave,25.0%,,,,,,,,
+Furfrou,275,move,7,Hyper Voice,24.7%,,,,,,,,
+Furfrou,275,move,8,Cotton Guard,22.8%,,,,,,,,
 Furfrou,275,move,9,U-turn,18.7%,,,,,,,,
 Furfrou,275,move,10,Baby-Doll Eyes,16.4%,,,,,,,,
-Furfrou,275,held_item,1,Leftovers,31.0%,,,,,,,,
-Furfrou,275,held_item,2,Choice Specs,18.0%,,,,,,,,
-Furfrou,275,held_item,3,Assault Vest,15.0%,,,,,,,,
-Furfrou,275,held_item,4,Life Orb,9.4%,,,,,,,,
+Furfrou,275,held_item,1,Leftovers,30.6%,,,,,,,,
+Furfrou,275,held_item,2,Choice Specs,17.3%,,,,,,,,
+Furfrou,275,held_item,3,Assault Vest,14.9%,,,,,,,,
+Furfrou,275,held_item,4,Life Orb,10.9%,,,,,,,,
 Furfrou,275,held_item,5,Sitrus Berry,8.8%,,,,,,,,
-Furfrou,275,held_item,6,Rocky Helmet,3.3%,,,,,,,,
-Furfrou,275,held_item,7,Mirror Herb,3.1%,,,,,,,,
-Furfrou,275,held_item,8,Chople Berry,2.5%,,,,,,,,
-Furfrou,275,held_item,9,Weakness Policy,2.1%,,,,,,,,
-Furfrou,275,held_item,10,Silk Scarf,1.2%,,,,,,,,
+Furfrou,275,held_item,6,Rocky Helmet,3.5%,,,,,,,,
+Furfrou,275,held_item,7,Mirror Herb,3.0%,,,,,,,,
+Furfrou,275,held_item,8,Chople Berry,2.4%,,,,,,,,
+Furfrou,275,held_item,9,Weakness Policy,2.0%,,,,,,,,
+Furfrou,275,held_item,10,Silk Scarf,1.1%,,,,,,,,
 Furfrou,275,teammate,1,Regidrago,,,,,,,,,
 Furfrou,275,teammate,2,Metagross,,,,,,,,,
 Furfrou,275,teammate,3,Registeel,,,,,,,,,
@@ -26,27 +26,27 @@ Furfrou,275,teammate,4,Wyrdeer,,,,,,,,,
 Furfrou,275,teammate,5,Swalot,,,,,,,,,
 Furfrou,275,teammate,6,Staraptor,,,,,,,,,
 Furfrou,275,teammate,7,Zoroark-Hisui,,,,,,,,,
-Furfrou,275,teammate,8,Houndoom,,,,,,,,,
-Furfrou,275,teammate,9,Espeon,,,,,,,,,
-Furfrou,275,teammate,10,Sinistcha,,,,,,,,,
-Furfrou,275,stat_alignment,1,Modest,22.3%,Sp. Atk,Attack,,,,,,
-Furfrou,275,stat_alignment,2,Adamant,20.6%,Attack,Sp. Atk,,,,,,
-Furfrou,275,stat_alignment,3,Jolly,14.9%,Speed,Sp. Atk,,,,,,
+Furfrou,275,teammate,8,Primarina,,,,,,,,,
+Furfrou,275,teammate,9,Sinistcha,,,,,,,,,
+Furfrou,275,teammate,10,Espeon,,,,,,,,,
+Furfrou,275,stat_alignment,1,Modest,23.2%,Sp. Atk,Attack,,,,,,
+Furfrou,275,stat_alignment,2,Adamant,20.0%,Attack,Sp. Atk,,,,,,
+Furfrou,275,stat_alignment,3,Jolly,14.8%,Speed,Sp. Atk,,,,,,
 Furfrou,275,stat_alignment,4,Careful,12.6%,Sp. Def,Sp. Atk,,,,,,
-Furfrou,275,stat_alignment,5,Impish,11.6%,Defense,Sp. Atk,,,,,,
+Furfrou,275,stat_alignment,5,Impish,11.5%,Defense,Sp. Atk,,,,,,
 Furfrou,275,stat_alignment,6,Calm,7.5%,Sp. Def,Attack,,,,,,
-Furfrou,275,stat_alignment,7,Timid,5.5%,Speed,Attack,,,,,,
+Furfrou,275,stat_alignment,7,Timid,5.3%,Speed,Attack,,,,,,
 Furfrou,275,stat_alignment,8,Sassy,2.0%,Sp. Def,Speed,,,,,,
 Furfrou,275,stat_alignment,9,Bold,0.6%,Defense,Attack,,,,,,
 Furfrou,275,stat_alignment,10,Hasty,0.5%,Speed,Defense,,,,,,
-Furfrou,275,stat_points,1,,18.2%,,,2,0,0,32,0,32
-Furfrou,275,stat_points,2,,7.7%,,,0,0,2,0,32,32
-Furfrou,275,stat_points,3,,7.2%,,,2,32,0,0,0,32
-Furfrou,275,stat_points,4,,5.3%,,,32,0,2,0,32,0
-Furfrou,275,stat_points,5,,5.3%,,,15,29,18,0,4,0
-Furfrou,275,stat_points,6,,3.3%,,,20,0,14,32,0,0
-Furfrou,275,stat_points,7,,3.1%,,,15,0,32,0,0,19
-Furfrou,275,stat_points,8,,3.0%,,,0,32,0,0,2,32
-Furfrou,275,stat_points,9,,2.9%,,,2,0,32,0,32,0
-Furfrou,275,stat_points,10,,2.9%,,,32,2,32,0,0,0
+Furfrou,275,stat_points,1,,17.5%,,,2,0,0,32,0,32
+Furfrou,275,stat_points,2,,7.4%,,,0,0,2,0,32,32
+Furfrou,275,stat_points,3,,6.9%,,,2,32,0,0,0,32
+Furfrou,275,stat_points,4,,5.1%,,,32,0,2,0,32,0
+Furfrou,275,stat_points,5,,5.1%,,,15,29,18,0,4,0
+Furfrou,275,stat_points,6,,4.9%,,,20,0,14,32,0,0
+Furfrou,275,stat_points,7,,3.0%,,,15,0,32,0,0,19
+Furfrou,275,stat_points,8,,2.9%,,,0,32,0,0,2,32
+Furfrou,275,stat_points,9,,2.8%,,,2,0,32,0,32,0
+Furfrou,275,stat_points,10,,2.7%,,,32,0,2,0,0,32
 Furfrou,275,ability,1,Fur Coat,100.0%,,,,,,,,

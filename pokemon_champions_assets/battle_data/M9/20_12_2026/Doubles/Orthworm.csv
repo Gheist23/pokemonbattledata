@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Orthworm,211,move,1,Body Press,81.5%,,,,,,,,
-Orthworm,211,move,2,Shed Tail,60.5%,,,,,,,,
-Orthworm,211,move,3,Heavy Slam,49.7%,,,,,,,,
-Orthworm,211,move,4,Iron Defense,48.0%,,,,,,,,
-Orthworm,211,move,5,Protect,36.9%,,,,,,,,
+Orthworm,211,move,2,Shed Tail,60.3%,,,,,,,,
+Orthworm,211,move,3,Heavy Slam,50.1%,,,,,,,,
+Orthworm,211,move,4,Iron Defense,48.2%,,,,,,,,
+Orthworm,211,move,5,Protect,36.8%,,,,,,,,
 Orthworm,211,move,6,Helping Hand,22.6%,,,,,,,,
-Orthworm,211,move,7,Iron Head,16.1%,,,,,,,,
-Orthworm,211,move,8,Coil,15.6%,,,,,,,,
-Orthworm,211,move,9,Iron Tail,10.1%,,,,,,,,
-Orthworm,211,move,10,Rock Slide,9.8%,,,,,,,,
-Orthworm,211,held_item,1,Sitrus Berry,51.7%,,,,,,,,
+Orthworm,211,move,7,Iron Head,16.0%,,,,,,,,
+Orthworm,211,move,8,Coil,15.4%,,,,,,,,
+Orthworm,211,move,9,Iron Tail,9.9%,,,,,,,,
+Orthworm,211,move,10,Rock Slide,9.6%,,,,,,,,
+Orthworm,211,held_item,1,Sitrus Berry,51.6%,,,,,,,,
 Orthworm,211,held_item,2,Leftovers,19.6%,,,,,,,,
-Orthworm,211,held_item,3,Rocky Helmet,3.2%,,,,,,,,
-Orthworm,211,held_item,4,Occa Berry,2.8%,,,,,,,,
-Orthworm,211,held_item,5,Choice Scarf,2.8%,,,,,,,,
+Orthworm,211,held_item,3,Rocky Helmet,3.1%,,,,,,,,
+Orthworm,211,held_item,4,Occa Berry,2.9%,,,,,,,,
+Orthworm,211,held_item,5,Choice Scarf,2.7%,,,,,,,,
 Orthworm,211,held_item,6,Assault Vest,2.5%,,,,,,,,
-Orthworm,211,held_item,7,Bright Powder,2.3%,,,,,,,,
+Orthworm,211,held_item,7,Bright Powder,2.2%,,,,,,,,
 Orthworm,211,held_item,8,Electric Seed,1.8%,,,,,,,,
 Orthworm,211,held_item,9,Chople Berry,1.2%,,,,,,,,
 Orthworm,211,held_item,10,Lum Berry,0.7%,,,,,,,,
@@ -23,31 +23,31 @@ Orthworm,211,teammate,1,Garchomp,,,,,,,,,
 Orthworm,211,teammate,2,Tyranitar,,,,,,,,,
 Orthworm,211,teammate,3,Whimsicott,,,,,,,,,
 Orthworm,211,teammate,4,Raichu,,,,,,,,,
-Orthworm,211,teammate,5,Excadrill,,,,,,,,,
-Orthworm,211,teammate,6,Heatran,,,,,,,,,
-Orthworm,211,teammate,7,Terrakion,,,,,,,,,
+Orthworm,211,teammate,5,Terrakion,,,,,,,,,
+Orthworm,211,teammate,6,Excadrill,,,,,,,,,
+Orthworm,211,teammate,7,Heatran,,,,,,,,,
 Orthworm,211,teammate,8,Salamence,,,,,,,,,
-Orthworm,211,teammate,9,Rillaboom,,,,,,,,,
-Orthworm,211,teammate,10,Regieleki,,,,,,,,,
-Orthworm,211,stat_alignment,1,Impish,33.0%,Defense,Sp. Atk,,,,,,
+Orthworm,211,teammate,9,Regieleki,,,,,,,,,
+Orthworm,211,teammate,10,Rillaboom,,,,,,,,,
+Orthworm,211,stat_alignment,1,Impish,32.9%,Defense,Sp. Atk,,,,,,
 Orthworm,211,stat_alignment,2,Careful,17.6%,Sp. Def,Sp. Atk,,,,,,
-Orthworm,211,stat_alignment,3,Relaxed,14.0%,Defense,Speed,,,,,,
-Orthworm,211,stat_alignment,4,Adamant,10.4%,Attack,Sp. Atk,,,,,,
-Orthworm,211,stat_alignment,5,Sassy,9.4%,Sp. Def,Speed,,,,,,
+Orthworm,211,stat_alignment,3,Relaxed,13.8%,Defense,Speed,,,,,,
+Orthworm,211,stat_alignment,4,Adamant,10.9%,Attack,Sp. Atk,,,,,,
+Orthworm,211,stat_alignment,5,Sassy,9.3%,Sp. Def,Speed,,,,,,
 Orthworm,211,stat_alignment,6,Jolly,6.1%,Speed,Sp. Atk,,,,,,
-Orthworm,211,stat_alignment,7,Brave,3.9%,Attack,Speed,,,,,,
-Orthworm,211,stat_alignment,8,Bold,2.5%,Defense,Attack,,,,,,
+Orthworm,211,stat_alignment,7,Brave,3.8%,Attack,Speed,,,,,,
+Orthworm,211,stat_alignment,8,Bold,2.4%,Defense,Attack,,,,,,
 Orthworm,211,stat_alignment,9,Gentle,2.2%,Sp. Def,Defense,,,,,,
 Orthworm,211,stat_alignment,10,Naughty,0.7%,Attack,Sp. Def,,,,,,
 Orthworm,211,stat_points,1,,17.7%,,,32,0,2,0,32,0
-Orthworm,211,stat_points,2,,12.4%,,,32,0,32,0,2,0
-Orthworm,211,stat_points,3,,8.0%,,,2,32,32,0,0,0
-Orthworm,211,stat_points,4,,6.3%,,,32,0,5,0,29,0
-Orthworm,211,stat_points,5,,5.1%,,,2,0,32,0,32,0
-Orthworm,211,stat_points,6,,3.5%,,,31,1,32,0,2,0
-Orthworm,211,stat_points,7,,3.5%,,,31,0,3,0,32,0
-Orthworm,211,stat_points,8,,2.9%,,,0,0,32,0,32,0
+Orthworm,211,stat_points,2,,12.5%,,,32,0,32,0,2,0
+Orthworm,211,stat_points,3,,8.3%,,,2,32,32,0,0,0
+Orthworm,211,stat_points,4,,6.2%,,,32,0,5,0,29,0
+Orthworm,211,stat_points,5,,5.0%,,,2,0,32,0,32,0
+Orthworm,211,stat_points,6,,3.5%,,,31,0,3,0,32,0
+Orthworm,211,stat_points,7,,3.5%,,,31,1,32,0,2,0
+Orthworm,211,stat_points,8,,2.8%,,,0,0,32,0,32,0
 Orthworm,211,stat_points,9,,2.3%,,,2,32,0,0,0,32
-Orthworm,211,stat_points,10,,2.3%,,,17,0,17,0,32,0
+Orthworm,211,stat_points,10,,2.2%,,,17,0,17,0,32,0
 Orthworm,211,ability,1,Earth Eater,99.3%,,,,,,,,
 Orthworm,211,ability,2,Sand Veil,0.7%,,,,,,,,

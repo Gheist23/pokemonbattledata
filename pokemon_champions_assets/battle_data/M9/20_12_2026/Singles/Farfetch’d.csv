@@ -1,23 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Farfetch’d,274,move,1,Leaf Blade,72.8%,,,,,,,,
-Farfetch’d,274,move,2,Brave Bird,63.9%,,,,,,,,
-Farfetch’d,274,move,3,First Impression,61.6%,,,,,,,,
+Farfetch’d,274,move,2,Brave Bird,64.0%,,,,,,,,
+Farfetch’d,274,move,3,First Impression,61.4%,,,,,,,,
 Farfetch’d,274,move,4,Slash,47.8%,,,,,,,,
-Farfetch’d,274,move,5,Close Combat,43.2%,,,,,,,,
-Farfetch’d,274,move,6,Night Slash,19.1%,,,,,,,,
-Farfetch’d,274,move,7,Quick Attack,18.0%,,,,,,,,
+Farfetch’d,274,move,5,Close Combat,43.0%,,,,,,,,
+Farfetch’d,274,move,6,Night Slash,19.2%,,,,,,,,
+Farfetch’d,274,move,7,Quick Attack,18.1%,,,,,,,,
 Farfetch’d,274,move,8,Flail,10.9%,,,,,,,,
 Farfetch’d,274,move,9,Feint,10.3%,,,,,,,,
 Farfetch’d,274,move,10,Poison Jab,8.5%,,,,,,,,
-Farfetch’d,274,held_item,1,Leek,72.7%,,,,,,,,
-Farfetch’d,274,held_item,2,Focus Sash,11.9%,,,,,,,,
-Farfetch’d,274,held_item,3,Choice Scarf,9.4%,,,,,,,,
-Farfetch’d,274,held_item,4,Quick Claw,3.1%,,,,,,,,
+Farfetch’d,274,held_item,1,Leek,72.8%,,,,,,,,
+Farfetch’d,274,held_item,2,Focus Sash,11.8%,,,,,,,,
+Farfetch’d,274,held_item,3,Choice Scarf,9.3%,,,,,,,,
+Farfetch’d,274,held_item,4,Quick Claw,3.0%,,,,,,,,
 Farfetch’d,274,held_item,5,Adrenaline Orb,1.2%,,,,,,,,
 Farfetch’d,274,held_item,6,Life Orb,0.6%,,,,,,,,
 Farfetch’d,274,held_item,7,Weakness Policy,0.4%,,,,,,,,
 Farfetch’d,274,held_item,8,Sharp Beak,0.1%,,,,,,,,
-Farfetch’d,274,held_item,9,Focus Band,0.0%,,,,,,,,
+Farfetch’d,274,held_item,9,Bright Powder,0.0%,,,,,,,,
+Farfetch’d,274,held_item,10,Focus Band,0.0%,,,,,,,,
 Farfetch’d,274,teammate,1,Basculegion,,,,,,,,,
 Farfetch’d,274,teammate,2,Garchomp,,,,,,,,,
 Farfetch’d,274,teammate,3,Kecleon,,,,,,,,,
@@ -29,25 +30,25 @@ Farfetch’d,274,teammate,8,Sneasler,,,,,,,,,
 Farfetch’d,274,teammate,9,Pawmot,,,,,,,,,
 Farfetch’d,274,teammate,10,Wyrdeer,,,,,,,,,
 Farfetch’d,274,stat_alignment,1,Adamant,57.5%,Attack,Sp. Atk,,,,,,
-Farfetch’d,274,stat_alignment,2,Jolly,22.4%,Speed,Sp. Atk,,,,,,
+Farfetch’d,274,stat_alignment,2,Jolly,22.3%,Speed,Sp. Atk,,,,,,
 Farfetch’d,274,stat_alignment,3,Lonely,13.9%,Attack,Defense,,,,,,
-Farfetch’d,274,stat_alignment,4,Brave,2.0%,Attack,Speed,,,,,,
+Farfetch’d,274,stat_alignment,4,Brave,2.1%,Attack,Speed,,,,,,
 Farfetch’d,274,stat_alignment,5,Naughty,1.0%,Attack,Sp. Def,,,,,,
 Farfetch’d,274,stat_alignment,6,Impish,0.9%,Defense,Sp. Atk,,,,,,
 Farfetch’d,274,stat_alignment,7,Naive,0.8%,Speed,Sp. Def,,,,,,
 Farfetch’d,274,stat_alignment,8,Hasty,0.6%,Speed,Defense,,,,,,
 Farfetch’d,274,stat_alignment,9,Careful,0.6%,Sp. Def,Sp. Atk,,,,,,
 Farfetch’d,274,stat_alignment,10,Sassy,0.1%,Sp. Def,Speed,,,,,,
-Farfetch’d,274,stat_points,1,,45.2%,,,2,32,0,0,0,32
+Farfetch’d,274,stat_points,1,,45.0%,,,2,32,0,0,0,32
 Farfetch’d,274,stat_points,2,,18.4%,,,32,32,2,0,0,0
-Farfetch’d,274,stat_points,3,,11.2%,,,0,32,0,0,2,32
+Farfetch’d,274,stat_points,3,,11.1%,,,0,32,0,0,2,32
 Farfetch’d,274,stat_points,4,,4.3%,,,32,32,0,0,0,2
-Farfetch’d,274,stat_points,5,,4.0%,,,26,32,0,0,0,8
-Farfetch’d,274,stat_points,6,,3.8%,,,0,32,0,0,0,32
-Farfetch’d,274,stat_points,7,,2.7%,,,0,32,0,2,0,32
+Farfetch’d,274,stat_points,5,,4.0%,,,0,32,0,0,0,32
+Farfetch’d,274,stat_points,6,,3.9%,,,26,32,0,0,0,8
+Farfetch’d,274,stat_points,7,,2.6%,,,0,32,0,2,0,32
 Farfetch’d,274,stat_points,8,,1.6%,,,0,32,2,0,0,32
 Farfetch’d,274,stat_points,9,,1.2%,,,32,0,0,0,2,32
-Farfetch’d,274,stat_points,10,,1.0%,,,32,32,0,0,2,0
-Farfetch’d,274,ability,1,Defiant,82.4%,,,,,,,,
-Farfetch’d,274,ability,2,Inner Focus,16.0%,,,,,,,,
+Farfetch’d,274,stat_points,10,,1.2%,,,32,32,0,0,2,0
+Farfetch’d,274,ability,1,Defiant,82.5%,,,,,,,,
+Farfetch’d,274,ability,2,Inner Focus,15.9%,,,,,,,,
 Farfetch’d,274,ability,3,Keen Eye,1.6%,,,,,,,,

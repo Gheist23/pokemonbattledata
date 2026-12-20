@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Falinks,252,move,1,Close Combat,85.9%,,,,,,,,
-Falinks,252,move,2,No Retreat,79.2%,,,,,,,,
-Falinks,252,move,3,Knock Off,54.0%,,,,,,,,
-Falinks,252,move,4,Poison Jab,52.8%,,,,,,,,
-Falinks,252,move,5,Iron Head,20.3%,,,,,,,,
-Falinks,252,move,6,First Impression,19.1%,,,,,,,,
-Falinks,252,move,7,High Horsepower,16.5%,,,,,,,,
-Falinks,252,move,8,Throat Chop,14.7%,,,,,,,,
-Falinks,252,move,9,Rock Slide,14.7%,,,,,,,,
-Falinks,252,move,10,Iron Defense,9.6%,,,,,,,,
-Falinks,252,held_item,1,Falinksite,87.6%,,,,,,,,
-Falinks,252,held_item,2,Focus Sash,2.8%,,,,,,,,
-Falinks,252,held_item,3,Leftovers,2.5%,,,,,,,,
-Falinks,252,held_item,4,Life Orb,2.3%,,,,,,,,
+Falinks,252,move,1,Close Combat,85.6%,,,,,,,,
+Falinks,252,move,2,No Retreat,79.3%,,,,,,,,
+Falinks,252,move,3,Knock Off,54.3%,,,,,,,,
+Falinks,252,move,4,Poison Jab,52.6%,,,,,,,,
+Falinks,252,move,5,Iron Head,20.0%,,,,,,,,
+Falinks,252,move,6,First Impression,19.4%,,,,,,,,
+Falinks,252,move,7,High Horsepower,16.1%,,,,,,,,
+Falinks,252,move,8,Rock Slide,15.2%,,,,,,,,
+Falinks,252,move,9,Throat Chop,14.5%,,,,,,,,
+Falinks,252,move,10,Iron Defense,9.4%,,,,,,,,
+Falinks,252,held_item,1,Falinksite,87.4%,,,,,,,,
+Falinks,252,held_item,2,Focus Sash,3.2%,,,,,,,,
+Falinks,252,held_item,3,Leftovers,2.4%,,,,,,,,
+Falinks,252,held_item,4,Life Orb,2.2%,,,,,,,,
 Falinks,252,held_item,5,Lum Berry,1.6%,,,,,,,,
-Falinks,252,held_item,6,Choice Band,1.2%,,,,,,,,
+Falinks,252,held_item,6,Choice Band,1.1%,,,,,,,,
 Falinks,252,held_item,7,Muscle Band,0.4%,,,,,,,,
 Falinks,252,held_item,8,Quick Claw,0.3%,,,,,,,,
 Falinks,252,held_item,9,Expert Belt,0.3%,,,,,,,,
@@ -28,10 +28,10 @@ Falinks,252,teammate,6,Latios,,,,,,,,,
 Falinks,252,teammate,7,Grimmsnarl,,,,,,,,,
 Falinks,252,teammate,8,Sneasler,,,,,,,,,
 Falinks,252,teammate,9,Mimikyu,,,,,,,,,
-Falinks,252,teammate,10,Cinderace,,,,,,,,,
-Falinks,252,stat_alignment,1,Adamant,59.9%,Attack,Sp. Atk,,,,,,
-Falinks,252,stat_alignment,2,Jolly,24.8%,Speed,Sp. Atk,,,,,,
-Falinks,252,stat_alignment,3,Impish,12.5%,Defense,Sp. Atk,,,,,,
+Falinks,252,teammate,10,Ninetales-Alola,,,,,,,,,
+Falinks,252,stat_alignment,1,Adamant,60.1%,Attack,Sp. Atk,,,,,,
+Falinks,252,stat_alignment,2,Jolly,24.7%,Speed,Sp. Atk,,,,,,
+Falinks,252,stat_alignment,3,Impish,12.3%,Defense,Sp. Atk,,,,,,
 Falinks,252,stat_alignment,4,Careful,1.0%,Sp. Def,Sp. Atk,,,,,,
 Falinks,252,stat_alignment,5,Naive,0.7%,Speed,Sp. Def,,,,,,
 Falinks,252,stat_alignment,6,Hasty,0.3%,Speed,Defense,,,,,,
@@ -40,14 +40,14 @@ Falinks,252,stat_alignment,8,Relaxed,0.2%,Defense,Speed,,,,,,
 Falinks,252,stat_alignment,9,Brave,0.1%,Attack,Speed,,,,,,
 Falinks,252,stat_alignment,10,Sassy,0.1%,Sp. Def,Speed,,,,,,
 Falinks,252,stat_points,1,,29.3%,,,2,32,0,0,0,32
-Falinks,252,stat_points,2,,9.9%,,,32,32,2,0,0,0
-Falinks,252,stat_points,3,,6.3%,,,0,32,0,0,2,32
-Falinks,252,stat_points,4,,4.4%,,,1,32,1,0,0,32
-Falinks,252,stat_points,5,,3.9%,,,4,32,0,0,0,30
+Falinks,252,stat_points,2,,9.7%,,,32,32,2,0,0,0
+Falinks,252,stat_points,3,,6.7%,,,0,32,0,0,2,32
+Falinks,252,stat_points,4,,4.5%,,,1,32,1,0,0,32
+Falinks,252,stat_points,5,,3.8%,,,4,32,0,0,0,30
 Falinks,252,stat_points,6,,3.4%,,,0,32,2,0,0,32
-Falinks,252,stat_points,7,,3.4%,,,10,25,0,0,0,31
+Falinks,252,stat_points,7,,3.3%,,,10,25,0,0,0,31
 Falinks,252,stat_points,8,,3.0%,,,1,32,0,0,1,32
-Falinks,252,stat_points,9,,2.4%,,,32,0,32,0,0,2
-Falinks,252,stat_points,10,,2.2%,,,2,32,32,0,0,0
-Falinks,252,ability,1,Defiant,91.0%,,,,,,,,
-Falinks,252,ability,2,Battle Armor,9.0%,,,,,,,,
+Falinks,252,stat_points,9,,2.3%,,,32,0,32,0,0,2
+Falinks,252,stat_points,10,,2.1%,,,2,32,32,0,0,0
+Falinks,252,ability,1,Defiant,91.1%,,,,,,,,
+Falinks,252,ability,2,Battle Armor,8.9%,,,,,,,,

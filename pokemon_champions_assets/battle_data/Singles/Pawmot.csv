@@ -1,9 +1,9 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pawmot,65,move,1,Double Shock,86.7%,,,,,,,,
 Pawmot,65,move,2,Revival Blessing,79.0%,,,,,,,,
-Pawmot,65,move,3,Close Combat,69.4%,,,,,,,,
-Pawmot,65,move,4,Ice Punch,61.1%,,,,,,,,
-Pawmot,65,move,5,Mach Punch,50.5%,,,,,,,,
+Pawmot,65,move,3,Close Combat,69.3%,,,,,,,,
+Pawmot,65,move,4,Ice Punch,61.2%,,,,,,,,
+Pawmot,65,move,5,Mach Punch,50.6%,,,,,,,,
 Pawmot,65,move,6,Nuzzle,15.2%,,,,,,,,
 Pawmot,65,move,7,Fire Punch,11.1%,,,,,,,,
 Pawmot,65,move,8,Encore,7.8%,,,,,,,,
@@ -36,12 +36,12 @@ Pawmot,65,stat_alignment,4,Hasty,0.8%,Speed,Defense,,,,,,
 Pawmot,65,stat_alignment,5,Naughty,0.4%,Attack,Sp. Def,,,,,,
 Pawmot,65,stat_alignment,6,Lonely,0.3%,Attack,Defense,,,,,,
 Pawmot,65,stat_alignment,7,Impish,0.3%,Defense,Sp. Atk,,,,,,
-Pawmot,65,stat_alignment,8,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
-Pawmot,65,stat_alignment,9,Timid,0.2%,Speed,Attack,,,,,,
+Pawmot,65,stat_alignment,8,Timid,0.2%,Speed,Attack,,,,,,
+Pawmot,65,stat_alignment,9,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
 Pawmot,65,stat_alignment,10,Lax,0.1%,Defense,Sp. Def,,,,,,
 Pawmot,65,stat_points,1,,71.8%,,,2,32,0,0,0,32
 Pawmot,65,stat_points,2,,9.9%,,,0,32,2,0,0,32
-Pawmot,65,stat_points,3,,5.3%,,,0,32,0,0,2,32
+Pawmot,65,stat_points,3,,5.4%,,,0,32,0,0,2,32
 Pawmot,65,stat_points,4,,2.8%,,,0,32,0,0,0,32
 Pawmot,65,stat_points,5,,1.0%,,,2,0,0,0,32,32
 Pawmot,65,stat_points,6,,0.9%,,,0,32,1,0,1,32
@@ -50,5 +50,5 @@ Pawmot,65,stat_points,8,,0.4%,,,4,32,0,0,0,30
 Pawmot,65,stat_points,9,,0.4%,,,32,2,0,0,0,32
 Pawmot,65,stat_points,10,,0.3%,,,1,32,0,0,0,32
 Pawmot,65,ability,1,Iron Fist,88.4%,,,,,,,,
-Pawmot,65,ability,2,Volt Absorb,10.3%,,,,,,,,
-Pawmot,65,ability,3,Natural Cure,1.3%,,,,,,,,
+Pawmot,65,ability,2,Volt Absorb,10.2%,,,,,,,,
+Pawmot,65,ability,3,Natural Cure,1.4%,,,,,,,,

@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Aggron,130,move,1,Body Press,74.1%,,,,,,,,
+Aggron,130,move,1,Body Press,74.2%,,,,,,,,
 Aggron,130,move,2,Iron Defense,59.3%,,,,,,,,
 Aggron,130,move,3,Heavy Slam,52.5%,,,,,,,,
 Aggron,130,move,4,Metal Burst,37.4%,,,,,,,,
-Aggron,130,move,5,Earthquake,27.6%,,,,,,,,
-Aggron,130,move,6,Avalanche,19.2%,,,,,,,,
-Aggron,130,move,7,Rest,16.9%,,,,,,,,
+Aggron,130,move,5,Earthquake,27.4%,,,,,,,,
+Aggron,130,move,6,Avalanche,19.1%,,,,,,,,
+Aggron,130,move,7,Rest,17.0%,,,,,,,,
 Aggron,130,move,8,Fire Punch,16.9%,,,,,,,,
-Aggron,130,move,9,Stealth Rock,12.9%,,,,,,,,
+Aggron,130,move,9,Stealth Rock,13.0%,,,,,,,,
 Aggron,130,move,10,Iron Head,12.8%,,,,,,,,
 Aggron,130,held_item,1,Aggronite,83.9%,,,,,,,,
 Aggron,130,held_item,2,Leftovers,3.6%,,,,,,,,
@@ -26,8 +26,8 @@ Aggron,130,teammate,4,Latios,,,,,,,,,
 Aggron,130,teammate,5,Rillaboom,,,,,,,,,
 Aggron,130,teammate,6,Gyarados,,,,,,,,,
 Aggron,130,teammate,7,Latias,,,,,,,,,
-Aggron,130,teammate,8,Dragonite,,,,,,,,,
-Aggron,130,teammate,9,Meowscarada,,,,,,,,,
+Aggron,130,teammate,8,Meowscarada,,,,,,,,,
+Aggron,130,teammate,9,Dragonite,,,,,,,,,
 Aggron,130,teammate,10,Basculegion,,,,,,,,,
 Aggron,130,stat_alignment,1,Impish,43.0%,Defense,Sp. Atk,,,,,,
 Aggron,130,stat_alignment,2,Adamant,19.3%,Attack,Sp. Atk,,,,,,
@@ -39,9 +39,9 @@ Aggron,130,stat_alignment,7,Jolly,2.2%,Speed,Sp. Atk,,,,,,
 Aggron,130,stat_alignment,8,Bold,2.0%,Defense,Attack,,,,,,
 Aggron,130,stat_alignment,9,Modest,0.7%,Sp. Atk,Attack,,,,,,
 Aggron,130,stat_alignment,10,Lonely,0.4%,Attack,Defense,,,,,,
-Aggron,130,stat_points,1,,16.0%,,,32,0,32,0,2,0
-Aggron,130,stat_points,2,,15.6%,,,32,0,2,0,32,0
-Aggron,130,stat_points,3,,7.4%,,,32,2,32,0,0,0
+Aggron,130,stat_points,1,,16.1%,,,32,0,32,0,2,0
+Aggron,130,stat_points,2,,15.5%,,,32,0,2,0,32,0
+Aggron,130,stat_points,3,,7.5%,,,32,2,32,0,0,0
 Aggron,130,stat_points,4,,5.7%,,,32,32,2,0,0,0
 Aggron,130,stat_points,5,,4.1%,,,32,32,0,0,0,2
 Aggron,130,stat_points,6,,3.6%,,,32,32,0,0,2,0

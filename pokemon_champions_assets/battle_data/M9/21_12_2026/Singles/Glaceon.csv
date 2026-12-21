@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Glaceon,163,move,1,Freeze-Dry,94.0%,,,,,,,,
-Glaceon,163,move,2,Ice Shard,47.4%,,,,,,,,
+Glaceon,163,move,2,Ice Shard,47.5%,,,,,,,,
 Glaceon,163,move,3,Mirror Coat,45.5%,,,,,,,,
-Glaceon,163,move,4,Mud Shot,44.3%,,,,,,,,
-Glaceon,163,move,5,Frost Breath,43.7%,,,,,,,,
-Glaceon,163,move,6,Shadow Ball,28.8%,,,,,,,,
-Glaceon,163,move,7,Yawn,20.0%,,,,,,,,
-Glaceon,163,move,8,Ice Beam,14.9%,,,,,,,,
+Glaceon,163,move,4,Mud Shot,44.4%,,,,,,,,
+Glaceon,163,move,5,Frost Breath,43.8%,,,,,,,,
+Glaceon,163,move,6,Shadow Ball,28.7%,,,,,,,,
+Glaceon,163,move,7,Yawn,20.1%,,,,,,,,
+Glaceon,163,move,8,Ice Beam,14.8%,,,,,,,,
 Glaceon,163,move,9,Blizzard,11.0%,,,,,,,,
 Glaceon,163,move,10,Calm Mind,6.7%,,,,,,,,
 Glaceon,163,held_item,1,Assault Vest,37.8%,,,,,,,,
@@ -31,7 +31,7 @@ Glaceon,163,teammate,9,Flareon,,,,,,,,,
 Glaceon,163,teammate,10,Meowscarada,,,,,,,,,
 Glaceon,163,stat_alignment,1,Modest,74.4%,Sp. Atk,Attack,,,,,,
 Glaceon,163,stat_alignment,2,Calm,6.7%,Sp. Def,Attack,,,,,,
-Glaceon,163,stat_alignment,3,Bold,6.0%,Defense,Attack,,,,,,
+Glaceon,163,stat_alignment,3,Bold,5.9%,Defense,Attack,,,,,,
 Glaceon,163,stat_alignment,4,Timid,4.2%,Speed,Attack,,,,,,
 Glaceon,163,stat_alignment,5,Rash,3.4%,Sp. Atk,Sp. Def,,,,,,
 Glaceon,163,stat_alignment,6,Quiet,2.7%,Sp. Atk,Speed,,,,,,
@@ -39,8 +39,8 @@ Glaceon,163,stat_alignment,7,Sassy,1.4%,Sp. Def,Speed,,,,,,
 Glaceon,163,stat_alignment,8,Mild,0.5%,Sp. Atk,Defense,,,,,,
 Glaceon,163,stat_alignment,9,Relaxed,0.3%,Defense,Speed,,,,,,
 Glaceon,163,stat_alignment,10,Naive,0.1%,Speed,Sp. Def,,,,,,
-Glaceon,163,stat_points,1,,8.0%,,,1,0,1,32,0,32
-Glaceon,163,stat_points,2,,6.6%,,,2,0,0,32,0,32
+Glaceon,163,stat_points,1,,8.1%,,,1,0,1,32,0,32
+Glaceon,163,stat_points,2,,6.7%,,,2,0,0,32,0,32
 Glaceon,163,stat_points,3,,6.0%,,,32,0,0,32,2,0
 Glaceon,163,stat_points,4,,5.4%,,,27,0,0,30,0,9
 Glaceon,163,stat_points,5,,5.3%,,,32,0,0,32,0,2
@@ -49,5 +49,5 @@ Glaceon,163,stat_points,7,,4.2%,,,31,0,0,32,0,3
 Glaceon,163,stat_points,8,,3.8%,,,27,0,1,30,0,8
 Glaceon,163,stat_points,9,,2.3%,,,23,0,0,32,0,11
 Glaceon,163,stat_points,10,,2.1%,,,25,0,0,32,0,9
-Glaceon,163,ability,1,Snow Cloak,69.9%,,,,,,,,
-Glaceon,163,ability,2,Ice Body,30.1%,,,,,,,,
+Glaceon,163,ability,1,Snow Cloak,69.8%,,,,,,,,
+Glaceon,163,ability,2,Ice Body,30.2%,,,,,,,,

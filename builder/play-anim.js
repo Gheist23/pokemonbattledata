@@ -118,6 +118,8 @@ const RESIDUAL_SAID = {
   // and the stream has no step for them, so the page finds them in the same end-of-turn pass.
   heal: "restored its health",
   hpcost: "paid with its own health",
+  // Substitute's quarter (CHAMPIONS_RULES), shown the moment it is paid.
+  substitute: "put in a substitute!",
   painsplit: "shared its health",
   // A REPLACEMENT'S WELCOME. `hazardDamage` passes the hazard's own name as the cause, exactly
   // the two words it already puts in its `hazardko` event, so these keys are its spelling and
@@ -237,6 +239,9 @@ export function sentenceFor(step, nameOf) {
       // HOW FAR, in the game's words: one stage rose or fell, two sharply rose or harshly fell,
       // three or more drastically rose or severely fell. An Ability that moved it is named.
       const size = Math.abs(Number(step.by) || 0);
+      // HAZE (CHAMPIONS_RULES) is said once, for everybody: "All stat changes were eliminated!".
+      // Its steps only move the chips.
+      if (step.cause === "haze") return "";
       if (step.cause) {
         const how = size >= 3 ? "drastically " : size === 2 ? "sharply " : "";
         return `${who}'s ${step.cause} ${how}${step.by < 0 ? "lowered" : "raised"} its ${label}!`;

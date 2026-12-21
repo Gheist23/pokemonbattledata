@@ -118,6 +118,10 @@ import {
 import {
   ITEM_TRIGGERS, itemTriggersOption, UNBURDEN_SPEED, TERRAIN_SEED_STAGE, HERB_RESTORES,
 } from "./item-triggers.js";
+import {
+  CHAMPIONS_MOVE_OPS, CHAMPIONS_MOVE_OP_NAMES, SELF_KO_ATTACKS, SELF_KO_IF_HIT, SUB_BYPASS,
+  INSTRUCT_REFUSES, DISABLE_TICKS_MOVED, DISABLE_TICKS_WAITING, YAWN_TICKS, PERISH_TICKS, DISABLE_IGNORES,
+} from "./champions-moves.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
  *
@@ -1690,7 +1694,14 @@ const STAT_FIELD = Object.freeze({
 });
 // The actions that are status moves (Taunt stops them; Encore locks a Pokémon that used one).
 /** The registry's words for an op aimed at the other side. Shared with the action generator. */
-export const AIMED_AT_FOE = new Set(["target", "foe_side", "all_others"]);
+// `any` is `champions-moves.js`'s word for a move aimed at ONE chosen Pokemon on either side --
+// After You, Quash and Instruct, used on a partner as often as on a foe. It is aimed, so it is
+// resolved against a target like the rest; `Solver.effectActions` adds the partner as a choice.
+export const AIMED_AT_FOE = new Set(["target", "foe_side", "all_others", "any"]);
+// The words the moves of `champions-moves.js` put in `did`: they say the move worked, and their
+// own events say what it did, so the move's line does not repeat them.
+const QUIET_DID = new Set(["haze", "perish", "yawn", "disable", "veiled", "substitute", "nosub",
+  "allyswitch", "quash", "after_you", "instruct"]);
 /**
  * The registry ops a played turn can carry out, and so the ones that make a move choosable.
  *
@@ -1744,7 +1755,11 @@ export const RUNNABLE_OPS = new Set(["status", "stage", "heal", "weather_heal", 
   // Magic Powder and Soak.
   "set_type",
   // Copycat.
-  "repeat_last_move"]);
+  "repeat_last_move",
+  // Haze, Perish Song, Yawn, Disable, Substitute, Ally Switch, Quash, After You and Instruct
+  // (CHAMPIONS_RULES). Never in the shipped registry: `moveInfo` writes them onto the move for an
+  // engine with the rule on, from `champions-moves.js`, so with the rule off nothing carries them.
+  ...CHAMPIONS_MOVE_OP_NAMES]);
 const STATUS_ACTIONS = new Set([TAILWIND, TRICK_ROOM, REDIRECT, PROTECT, HELPING_HAND, WIDE_GUARD, QUICK_GUARD, SLEEP, TAUNT, ENCORE, BURN, EFFECT]);
 
 /**
@@ -2796,11 +2811,21 @@ export class TournamentTest {
     // The compiled effects, and the two things read straight off the move rather than out of them.
     // `contact` decides whether Rough Skin answers; `counter` is the three moves priced from the
     // damage their user took, which have to miss the damage cache because that changes within a turn.
-    const fx = this.effectsOf(name);
+    // THE TEN MOVES A PLAYED GAME COULD NOT USE (CHAMPIONS_RULES): Haze, Yawn, Perish Song, Ally
+    // Switch, Quash, Instruct, Disable, Substitute and After You run the ops `champions-moves.js`
+    // writes for them, in place of the registry's (nothing, or Yawn's unrunnable `volatile`).
+    const own = this.championsOn ? CHAMPIONS_MOVE_OPS[k] : null;
+    const fx = own ? own.map((op) => ({ ...op })) : this.effectsOf(name);
     const flags = new Set((meta.flags || []).map((flag) => String(flag).toLowerCase().replace(/[^a-z0-9]+/g, "")));
     const contact = flags.has("contact");
     const counter = String(meta.special || "").toLowerCase() === "counter_damage";
-    const spread = Boolean(meta.spread) && this.format === "Doubles";
+    // A MOVE THAT KNOCKS OUT ITS OWN USER (CHAMPIONS_RULES): "always" for Explosion, Self-Destruct
+    // and Misty Explosion, "ifHit" for Memento. The three attacks hit every Pokemon next to their
+    // user, the partner included -- the move table lists them as single-target, which they are
+    // not in any game. They stay OUT of `attack`, so the planner never throws its user away;
+    // `Solver.slotCandidates` offers them, to the player and to the search's first turn.
+    const selfKo = !this.championsOn ? "" : SELF_KO_ATTACKS.has(k) ? "always" : SELF_KO_IF_HIT.has(k) ? "ifHit" : "";
+    const spread = (Boolean(meta.spread) || selfKo === "always") && this.format === "Doubles";
     const damaging = this.ev.damagingMove(name) && !NOT_ATTACKS.has(k);
     // A named variable-power attack (TOURNAMENT_VAR_POWER): the move table lists 0 power because the
     // power comes off the board, so `damagingMove` says no and the move was not an attack at all.
@@ -2814,7 +2839,12 @@ export class TournamentTest {
       // dropped it, so nothing downstream could count uses.
       pp: Math.max(0, Math.trunc(Number(meta.pp) || 0)),
       // "allAdjacent" (Earthquake, Surf, Discharge, Bulldoze...) hits the user's partner too.
-      allyHit: spread && meta.target === "allAdjacent",
+      allyHit: spread && (meta.target === "allAdjacent" || selfKo === "always"),
+      selfKo,
+      // How many times it strikes, for a Substitute that breaks part-way through (CHAMPIONS_RULES):
+      // a fixed count, or the 2-5 range `hitsOf` reads the way the damage engine's `hitCount` does.
+      hits: Math.max(0, Math.trunc(Number(meta.hits) || 0)),
+      hitRange: Array.isArray(meta.hit_range) && meta.hit_range.length >= 2 ? meta.hit_range.map(Number) : null,
       physical: category === "physical",
       special: category === "special",
       attack: (damaging || varPower) && !FIRST_TURN_ONLY.has(k) && !this.ev.selfDestructs(name) && !this.ev.excludedMoves.has(name.toLowerCase()),
@@ -3351,6 +3381,9 @@ export class TournamentTest {
       // the calculator's `actual_spread_targets_v445` is set to 1 on every calculator context and
       // the engine deliberately keeps the 0.75 there (V547).
       if (this.loneSpread) ctx.lone_target_v600 = true;
+      // EXPLOSION IS A SPREAD MOVE (CHAMPIONS_RULES): x0.75 with more than one target, like an
+      // Earthquake. The move table calls it single-target, so the damage engine would not know.
+      if (info.selfKo === "always" && this.format === "Doubles") ctx.spread_move = true;
       // The board is the only source of the field (TOURNAMENT_FIELD). Version 0 keeps a pinned
       // weather or terrain instead of the board's, and keeps the screens, Trick Room and Tailwind
       // the shared settings apply -- by settings SIDE, which the board has no way to model.
@@ -3972,6 +4005,13 @@ export class TournamentTest {
       // CHAMPIONS_RULES: the move it used last since it came in (`lastMove`, what an Encore
       // repeats), and the move an Encore holds it to with the turns of it still to run.
       lastMove: "", encoreMove: "", encoreTurns: 0,
+      // CHAMPIONS_RULES, the moves of `champions-moves.js`. End-of-turn ticks left on a Perish
+      // Song count (0: none) and on a Yawn's drowsiness; a Substitute's health as a share of its
+      // user's max HP; and how its last move was used -- the action kind, the slot, and the side
+      // and seat it was aimed at -- which is what Instruct has it do again. All scalars, for the
+      // reason `charging` is one: `solver.js cloneState` copies a row with `{ ...m }`.
+      perish: 0, drowsy: 0, subHp: 0, lastKind: 0, lastSlot: -1, lastAimS: -1, lastAimSeat: -1,
+      allySwitchChain: 0, allySwitched: false,
       idle: 0, sleep: false, burn: false, helped: false, taunted: false, acted: 0, runTag: 0,
       // What this turn's own moves owe their user, paid in `endOfTurn` (`oweSelf`, `self_cost`).
       selfOwed: 0,
@@ -4227,6 +4267,9 @@ export class TournamentTest {
       // Mega Evolution, so every Mega answered Intimidate with its base form's Ability.
       const target = this.championsOn ? foe.u.mon : foe.u.base || foe.u.mon;
       const ability = compact(target.ability);
+      // BEHIND A SUBSTITUTE it is not reached at all, before any Ability is asked (CHAMPIONS_RULES;
+      // Showdown's Intimidate stops at `target.volatiles['substitute']` and says "-immune").
+      if (this.championsOn && foe.subHp > 0) { unmoved.push(foe.u); continue; }
       if (ability === "hypercutter" || ability === "mirrorarmor") { unmoved.push(foe.u); continue; }
       if (ability === "guarddog") {
         foe.atk = clampStage(foe.atk + 1);
@@ -4332,10 +4375,22 @@ export class TournamentTest {
     if (target.commanding && this.commanderOn) return false;
     // A Protect stops it unless the move's own text says it can hit through one.
     if (target.guard && !(this.effectsOn && att.u.moves[hit.slot]?.bypassProtect)) return false;
+    let damage = this.hitDamage(att, hit, pre);
+    // A SUBSTITUTE (CHAMPIONS_RULES) takes the hit in its holder's place: no berry is eaten, no
+    // contact answers, no secondary lands, and the holder's health does not move. `"sub"` tells
+    // the caller the move landed -- its recoil and its own stat drops still happen -- on the
+    // substitute. A multi-hit move that breaks it hits the holder with the strikes left over.
+    if (this.championsOn && target.subHp > 0 && att !== target
+      && !this.passesSub(att, att.u.moves[hit.slot >= 0 ? hit.slot : hit.moveSlot])) {
+      if (damage <= 0) return false;
+      const left = this.hitSubstitute(att, target, hit, damage, events);
+      if (!(left > 0)) return "sub";
+      damage = left;
+    }
     // THE BERRY IS EATEN BY THE HIT IT HALVED (TOURNAMENT_RBERRY). `hit.rberry` is the damage
     // engine's own answer to "was the berry what halved this one", so no type chart is
-    // consulted here. Spent before the damage is rolled, which does not change this hit --
-    // the number already has the halving in it -- and makes every later one full.
+    // consulted here. Spent once the damage is known, which does not change this hit -- the
+    // number already has the halving in it -- and makes every later one full.
     const rberryEaten = Boolean(this.resistBerryOn && hit.rberry && target.rberry);
     if (this.resistBerryOn && hit.rberry && target.rberry) target.rberry = false;
     // Said, and gone for the battle (ITEM_TRIGGERS): "The Occa Berry weakened the damage".
@@ -4344,28 +4399,6 @@ export class TournamentTest {
     // not merely stood below -- a holder already under half must not bail out of every later
     // hit as well. Read here, before the damage is taken off.
     const wasAboveHalf = this.bailOn && target.k.emergencyExit && target.hp > 0.5;
-    let damage = this.rollHit(hit);
-    // What the attacker has left of its action. A Pokemon with a 30% chance of flinching does
-    // 70% of what it would have done -- the same multiplication accuracy has always used, applied
-    // at the one place every landed hit passes through.
-    if (this.effectsOn && att.outScale < 1) damage *= Math.max(0, att.outScale);
-    // A burn halves what a physical move does, in proportion to how burned its user is. Read
-    // from the FROZEN run, like `outScale` and `pre.atk` before it: a burn landed by the first
-    // action of a run must not reach the second one, or the two stop being simultaneous.
-    // ...and NOT a burn the board arrived with. `bakedStatus` says the condition was handed to
-    // the damage CALCULATOR as well (`Solver.unitFor` -> `mon.status = "Burned"`), and the
-    // calculator halves a burned physical attack itself -- and knows the two exceptions this
-    // line does not, Guts and Facade. Halving again here would price a board-burned attacker at
-    // a quarter and would halve Facade. A burn LANDED during the run has no baked side, so this
-    // is the only halving it gets.
-    // V583: ...or a burn a TWIN has handed to it, which is the same fact and was not possible
-    // before. Without this the twin and this line halve the same burn twice -- measured, a
-    // Facade user's hit read 0.1732 where the board's answer is 0.3463.
-    const burn = att.bakedStatus === "brn" || burnWasHandedToTheCalculator(att.u, this.midRunDamageOn)
-      ? 0 : ((pre || att).st?.brn || 0);
-    if (this.effectsOn && burn > 0 && att.u.moves[hit.slot]?.physical) {
-      damage *= 1 - 0.5 * burn;
-    }
     if (damage <= 0) return false;
     // DISGUISE, and before the sash: the hit does not land at all, so there is nothing for a
     // Focus Sash to survive. Capped at what it has left, exactly as the Companion caps it
@@ -4500,6 +4533,86 @@ export class TournamentTest {
     // outside it looked as though nothing happened.
     if (this.onHit) this.onHit(target, att, hit, events);
     return true;
+  }
+
+  /**
+   * The share of its max HP a landed hit takes off its target, before anything on the target's
+   * side answers it: the roll, what the attacker has left of its action, and a burn. Split out of
+   * `deal` unchanged, so a Substitute can be handed the same number (CHAMPIONS_RULES).
+   */
+  hitDamage(att, hit, pre) {
+    let damage = this.rollHit(hit);
+    // What the attacker has left of its action. A Pokemon with a 30% chance of flinching does
+    // 70% of what it would have done -- the same multiplication accuracy has always used, applied
+    // at the one place every landed hit passes through.
+    if (this.effectsOn && att.outScale < 1) damage *= Math.max(0, att.outScale);
+    // A burn halves what a physical move does, in proportion to how burned its user is. Read
+    // from the FROZEN run, like `outScale` and `pre.atk` before it: a burn landed by the first
+    // action of a run must not reach the second one, or the two stop being simultaneous.
+    // ...and NOT a burn the board arrived with. `bakedStatus` says the condition was handed to
+    // the damage CALCULATOR as well (`Solver.unitFor` -> `mon.status = "Burned"`), and the
+    // calculator halves a burned physical attack itself -- and knows the two exceptions this
+    // line does not, Guts and Facade. Halving again here would price a board-burned attacker at
+    // a quarter and would halve Facade. A burn LANDED during the run has no baked side, so this
+    // is the only halving it gets.
+    // V583: ...or a burn a TWIN has handed to it, which is the same fact and was not possible
+    // before. Without this the twin and this line halve the same burn twice -- measured, a
+    // Facade user's hit read 0.1732 where the board's answer is 0.3463.
+    const burn = att.bakedStatus === "brn" || burnWasHandedToTheCalculator(att.u, this.midRunDamageOn)
+      ? 0 : ((pre || att).st?.brn || 0);
+    if (this.effectsOn && burn > 0 && att.u.moves[hit.slot]?.physical) {
+      damage *= 1 - 0.5 * burn;
+    }
+    return damage;
+  }
+
+  /** How many times this move strikes: a fixed count, else the damage engine's reading of 2-5. */
+  hitsOf(att, info) {
+    if (!info) return 1;
+    if (info.hits > 0) return Math.min(10, info.hits);
+    const range = info.hitRange;
+    if (!range) return 1;
+    const ability = compact(att?.u?.mon?.ability || "");
+    if (ability === "skilllink") return Math.trunc(range[1]);
+    if (compact(att?.u?.mon?.item || "") === "loadeddice") return Math.max(Math.trunc(range[0]), Math.trunc(range[1]) - 1);
+    return 3;
+  }
+
+  /**
+   * A SUBSTITUTE TAKES A HIT (CHAMPIONS_RULES). `damage` is what the hit would have taken off its
+   * holder, a share of the holder's max HP -- the substitute's own health is on the same scale.
+   * It takes all of it up to what it has left; a multi-hit move that breaks it hits the holder
+   * with the strikes still to come, which is the number returned (0: nothing gets through).
+   *
+   * Recoil and a drain are worked out from what the substitute took, as the game does
+   * (`hit.subSelf`, read by `selfShare`); a Life Orb costs its tenth whatever it hit.
+   */
+  hitSubstitute(att, target, hit, damage, events) {
+    const info = att.u.moves[hit.slot >= 0 ? hit.slot : hit.moveSlot];
+    // A resist berry halved the number, and a substitute does not eat one: the full hit.
+    const full = this.resistBerryOn && hit.rberry && target.rberry ? damage * 2 : damage;
+    const n = hit.dart ? 1 : this.hitsOf(att, info);
+    const per = full / n;
+    const had = target.subHp;
+    const breaksOn = per > 0 ? Math.ceil(had / per - 1e-9) : n + 1;
+    const intoSub = Math.min(full, had);
+    const left = breaksOn < n ? (n - breaksOn) * (damage / n) : 0;
+    target.subHp = had - intoSub <= 1e-9 ? 0 : had - intoSub;
+    const self = this.selfShare(hit);
+    const orb = compact(att.u.mon.item || "") === "lifeorb" ? Math.min(self, LIFE_ORB) : 0;
+    hit.subSelf = orb + Math.max(0, self - orb) * Math.min(1, (intoSub + left) / Math.max(1e-9, full));
+    hit.subTook = true;
+    if (this.effectsOn && alive(att)) {
+      const drain = (info?.fx || []).find((fx) => fx.op === "drain");
+      if (drain) {
+        const rooted = this.abilityOpsOn && att.k.bigRoot ? 1.3 : 1;
+        const drained = intoSub * (target.k.maxHp / Math.max(1, att.k.maxHp)) * Math.max(0, Number(drain.fraction) || 0.5) * rooted;
+        att.resid -= drained;
+        this.chargeWhy(att, "drain", -drained);
+      }
+    }
+    events?.push({ s: target.s, kind: target.subHp > 0 ? "subhit" : "subbroke", actor: target.u, user: att.u, move: info?.name || "" });
+    return left;
   }
 
   /**
@@ -5234,6 +5347,9 @@ export class TournamentTest {
     const info = m.u.moves[a.slot];
     const roll = this.effectRoll;
     const did = [];
+    // Events to tell AFTER the move's own line (`statusMove` pushes them): what the moves of
+    // `champions-moves.js` did, which the game says once the move has been announced.
+    const later = [];
     // THE TWO LAYERS, IN ONE METHOD, AND THE RULE IS WHICHEVER ONE LENT US A ROLL.
     //
     // A TURN BEING PLAYED rolls: the move hits or it does not, once, for the whole move, and
@@ -5247,7 +5363,7 @@ export class TournamentTest {
     // with no roll lent to it a 90%-accurate Thunder Wave is nine tenths of a paralysis, which
     // is exactly how a 10% secondary burn has always been priced.
     const acc = this.accuracyOf(info, m, target);
-    if (roll && roll() >= acc) return { did, missed: true };
+    if (roll && roll() >= acc) return { did, missed: true, later };
     // REST FAILS AT FULL HEALTH, and on a Pokemon that cannot sleep. A rule of the game rather
     // than a scoring question: the search prices Rest at nothing there and drops it
     // (`Solver.effectValue`), but /play/ hands the player every legal move, and without this a
@@ -5261,7 +5377,7 @@ export class TournamentTest {
       && String(fx.target || "user") === "user")
       && ops.some((fx) => fx.op === "status" && String(fx.status || "").toLowerCase() === "sleep"
         && String(fx.target || "user") === "user");
-    if (restLike && (m.hp >= 1 || m.k.sleepProof)) return { did, missed: false };
+    if (restLike && (m.hp >= 1 || m.k.sleepProof)) return { did, missed: false, later };
     // AND A MOVE PAID FOR IN HP FAILS WHEN THE USER CANNOT PAY. Belly Drum and Clangorous Soul
     // both say so in their own text -- "This move fails if the user doesn't have enough
     // remaining HP" -- and without it the move knocked its own user out to buy a stat boost,
@@ -5275,7 +5391,7 @@ export class TournamentTest {
     for (const fx of ops) {
       if (fx.op !== "hp_cost" || fx.after_damage) continue;
       const share = Math.max(0, Math.min(1, Number(fx.fraction) || 0));
-      if (share > 0 && m.hp <= share) return { did, missed: false };
+      if (share > 0 && m.hp <= share) return { did, missed: false, later };
     }
     // How much condition this move has actually taken off, for the one op that is paid for it:
     // Purify heals its user only if the Pokemon it cured HAD something to cure.
@@ -5311,6 +5427,153 @@ export class TournamentTest {
       // the move did nothing and was refused on the sheet.
       // THE THREE THAT CHANGE AN ABILITY. Each rebuilds the unit, because the kit is computed
       // from the Ability when the unit is built (TOURNAMENT_ABILITY_OPS).
+      // ---- THE MOVES OF `champions-moves.js` (CHAMPIONS_RULES) ---------------------------------
+      // What each one did to the board is said by its own event, AFTER the line that announces
+      // the move (`later`, which `statusMove` pushes once its "used" line is out).
+      if (fx.op === "haze") {
+        // Every stat change on the field, both sides, the user's own included.
+        if (!this.championsOn) continue;
+        for (const row of active || []) {
+          for (const x of row || []) {
+            if (!alive(x)) continue;
+            for (const field of STAGE_FIELDS) {
+              const was = x[field] || 0;
+              x[field] = 0;
+              x[`${field}Part`] = 0;
+              if (was) this.stageMoved(x, field, was, "haze");
+            }
+          }
+        }
+        later.push({ s: m.s, kind: "haze", actor: m.u });
+        did.push("haze");
+        continue;
+      }
+      if (fx.op === "perish_song") {
+        // Every Pokemon that hears it, the singer included, faints at the end of the third turn
+        // after this one -- unless it leaves the field first. One already counting keeps its own
+        // count; Soundproof does not hear it. Nobody left to hear it: the move fails.
+        if (!this.championsOn) continue;
+        const deaf = [];
+        let heard = 0;
+        for (const row of active || []) {
+          for (const x of row || []) {
+            if (!alive(x) || x.perish > 0) continue;
+            if (x.k.soundProof) { deaf.push(x); continue; }
+            x.perish = PERISH_TICKS;
+            heard += 1;
+          }
+        }
+        if (!heard) continue;
+        later.push({ s: m.s, kind: "perishsong", actor: m.u });
+        for (const x of deaf) later.push({ s: x.s, kind: "blocked", actor: m.u, target: x.u, move: info?.name || "Perish Song", by: x.u.mon.ability });
+        did.push("perish");
+        continue;
+      }
+      if (fx.op === "yawn") {
+        // Drowsy now; asleep at the end of the NEXT turn (`endOfTurn`), if it can still fall
+        // asleep then. Fails on a Pokemon already drowsy, already with a condition, or that
+        // cannot sleep -- the terrains are refused earlier, by name (`statusBlock`).
+        if (!this.championsOn || !target || !alive(target)) continue;
+        if (target.drowsy > 0 || this.statusFree(target) <= 0 || target.k.sleepProof) continue;
+        target.drowsy = YAWN_TICKS;
+        later.push({ s: m.s, kind: "yawn", actor: m.u, target: target.u });
+        did.push("yawn");
+        continue;
+      }
+      if (fx.op === "disable") {
+        // The last move its target used, for four of its turns; fails on a Pokemon that has used
+        // nothing since it came in, on one already disabled, on a move with no PP left, and
+        // behind Aroma Veil (its holder's or its partner's).
+        if (!this.championsOn || !target || !alive(target)) continue;
+        const last = target.lastMove || "";
+        const slot = last ? target.u.moves.findIndex((x) => x?.name === last) : -1;
+        if (slot < 0 || compact(last) === "struggle" || target.disabledTurns > 0 || !this.hasPp(target, slot)) continue;
+        const veil = (active?.[target.s] || []).find((x) => x && alive(x) && compact(x.u.mon.ability || "") === "aromaveil");
+        if (veil && !m.u.moldBreaker) {
+          later.push({ s: m.s, kind: "blocked", actor: m.u, target: target.u, move: info?.name || "Disable", by: veil.u.mon.ability });
+          did.push("veiled");
+          continue;
+        }
+        target.disabledSlot = slot;
+        target.disabledTurns = this.pendingAction(target) ? DISABLE_TICKS_WAITING : DISABLE_TICKS_MOVED;
+        later.push({ s: m.s, kind: "disable", actor: m.u, target: target.u, move: last });
+        did.push("disable");
+        continue;
+      }
+      if (fx.op === "substitute") {
+        // A quarter of its max HP, rounded down, into a substitute that takes the hits for it
+        // (`deal`) until that much damage is done. Fails with one already up, and when the user
+        // has a quarter or less left.
+        if (!this.championsOn || !alive(m)) continue;
+        const maxHp = Math.max(1, Number(m.k.maxHp) || 1);
+        const cost = Math.max(1, Math.floor(maxHp / 4)) / maxHp;
+        if (m.subHp > 0) { later.push({ s: m.s, kind: "subfail", actor: m.u, why: "has" }); did.push("nosub"); continue; }
+        if (m.hp <= 0.25 + 1e-9) { later.push({ s: m.s, kind: "subfail", actor: m.u, why: "weak" }); did.push("nosub"); continue; }
+        // Paid at once and said at once: the `substitute` event carries the bar from and to, so
+        // it is not also charged to the end of the turn (`chargeWhy`), where it would be named
+        // a second time beside a Leftovers.
+        const was = m.hp;
+        m.hp = Math.max(0, m.hp - cost);
+        m.subHp = cost;
+        later.push({ s: m.s, kind: "substitute", actor: m.u, from: was, to: m.hp });
+        did.push("substitute");
+        continue;
+      }
+      if (fx.op === "ally_switch") {
+        // The user and its partner trade places. +2, and -- Champions' own text -- "with each
+        // consecutive use this move's chance of success becomes 1/3 of what it was before". The
+        // run is its own (`allySwitchChain`), not Protect's: the game keeps the two apart, and a
+        // turn without Ally Switch ends it. The roll comes first, so a use with no partner to
+        // trade with still counts towards the run -- and then fails.
+        //
+        // A move already aimed at either seat lands on whoever stands there now -- which is what
+        // the move is for. The partner's own move aimed at the user now points at itself, and
+        // fails ("just like in Scarlet/Violet", measured in Champions).
+        if (!this.championsOn) continue;
+        const row = active?.[m.s] || [];
+        const here = row.indexOf(m);
+        if (row.length < 2 || here < 0) continue;
+        const chain = m.allySwitchChain || 0;
+        if (chain > 0 && !(roll && roll() < 1 / 3 ** chain)) { m.allySwitchChain = 0; continue; }
+        m.allySwitched = true;
+        const there = 1 - here;
+        const ally = row[there] || null;
+        if (!ally || !alive(ally)) continue;
+        row[here] = ally;
+        row[there] = m;
+        const q = this.turnQueue;
+        for (let j = q ? q.i + 1 : 0; q && j < q.actions.length; j += 1) {
+          const x = q.actions[j];
+          if (!x.target || x.target.s !== m.s) continue;
+          if (x.target === m) x.target = ally;
+          else if (x.target === ally) x.target = m;
+        }
+        later.push({ s: m.s, kind: "allyswitch", actor: m.u, target: ally.u });
+        did.push("allyswitch");
+        continue;
+      }
+      if (fx.op === "quash" || fx.op === "after_you") {
+        // QUASH: the target moves after every other move this turn. AFTER YOU: it moves straight
+        // after the user. Both fail in Singles and on a Pokemon with no move still to come.
+        if (!this.championsOn || !target || !alive(target) || target === m) continue;
+        if ((active?.[m.s] || []).length < 2) continue;
+        const pending = this.pendingAction(target);
+        if (!pending || !this.placeAction(pending, fx.op === "quash" ? "last" : "next")) continue;
+        later.push({ s: m.s, kind: fx.op === "quash" ? "quashed" : "afteryou", actor: m.u, target: target.u });
+        did.push(fx.op);
+        continue;
+      }
+      if (fx.op === "instruct") {
+        // The target uses the last move it used again, straight away, at the seat it aimed at
+        // last time. Fails on a move Instruct will not repeat, one that charges or needs a
+        // recharge, one out of PP or disabled, and on a Pokemon that has used nothing.
+        if (!this.championsOn || !target || !alive(target) || target === m) continue;
+        const action = this.instructedAction(target, active);
+        if (!action || !this.placeAction(action, "next")) continue;
+        later.push({ s: m.s, kind: "instruct", actor: m.u, target: target.u, move: action.move });
+        did.push("instruct");
+        continue;
+      }
       // KNOCK OFF, TRICK, THIEF, COVET: the item changes hands, or goes altogether.
       if (fx.op === "remove_item") {
         if (!this.abilityOpsOn || !target) continue;
@@ -5354,6 +5617,7 @@ export class TournamentTest {
         if (!copiedOps.length) { did.push(`could not copy ${board.lastMove}`); continue; }
         const out = this.runEffectOps(m, target, { slot: a.slot, ops: copiedOps }, active, events, board);
         did.push(`copied ${board.lastMove}`, ...(out.did || []));
+        later.push(...(out.later || []));
         continue;
       }
       if (fx.op === "set_type") {
@@ -5662,7 +5926,7 @@ export class TournamentTest {
         }
       }
     }
-    return { did, missed: false };
+    return { did, missed: false, later };
   }
 
   /**
@@ -5678,6 +5942,8 @@ export class TournamentTest {
     const ally = mine.filter((x) => x && x !== m);
     switch (word) {
       case "target": return target ? [target] : [];
+      // After You, Quash, Instruct (`champions-moves.js`): the one Pokemon chosen, either side.
+      case "any": return target ? [target] : [];
       case "foe_side": return foes.filter(Boolean);
       case "all_others": return [...foes, ...ally].filter(Boolean);
       case "ally_side": return [m, ...ally];
@@ -5872,7 +6138,8 @@ export class TournamentTest {
    * use has to be missing from ALL of them or the search plans a turn the board refuses.
    */
   slotDisabled(m, slot) {
-    return Boolean(this.abilityOpsOn && m && m.disabledTurns > 0 && m.disabledSlot === slot);
+    // Disable itself (CHAMPIONS_RULES) uses the same two fields as Cursed Body.
+    return Boolean((this.abilityOpsOn || this.championsOn) && m && m.disabledTurns > 0 && m.disabledSlot === slot);
   }
 
   /**
@@ -5984,6 +6251,18 @@ export class TournamentTest {
       m.lastMove = "";
       m.encoreMove = "";
       m.encoreTurns = 0;
+      // A Perish Song count, a Yawn, a Substitute and a Disable all end when their Pokemon leaves
+      // the field (`champions-moves.js`) -- Cursed Body's disable included, which outlived a
+      // switch until now.
+      m.perish = 0;
+      m.drowsy = 0;
+      m.subHp = 0;
+      m.disabledSlot = -1;
+      m.disabledTurns = 0;
+      m.lastKind = 0;
+      m.lastSlot = -1;
+      m.lastAimS = -1;
+      m.lastAimSeat = -1;
       if (alive(m)) {
         const ability = compact(m.u.mon.ability || "");
         // REGENERATOR: a third of its health back as it goes, by switch or by pivot.
@@ -6026,16 +6305,79 @@ export class TournamentTest {
       const a = actions[j];
       if (a.m && !a.m.out) a.sp = this.speed(a.m, board);
     }
-    const rest = this.playedTies()
+    let rest = this.playedTies()
       ? this.orderPlayed(actions.slice(from), board.tr > 0)
       : orderActions(actions.slice(from), board.tr > 0, turn, this.seatRule);
+    // AN ACTION AFTER YOU, INSTRUCT OR QUASH MOVED KEEPS ITS PLACE (CHAMPIONS_RULES): "next" at
+    // the front, in the order they were put there, and "last" behind everything else -- in
+    // Speed order among themselves, as the game's queue puts every quashed Pokemon after every
+    // other move. Only `placeAction` sets `order`, so without those moves this is the sort above.
+    const pinned = rest.some((a) => a.order);
+    if (pinned) {
+      const next = rest.filter((a) => a.order === "next").sort((a, b) => a.orderSeq - b.orderSeq);
+      rest = [...next, ...rest.filter((a) => !a.order), ...rest.filter((a) => a.order === "last")];
+    }
     for (let j = from; j < actions.length; j += 1) actions[j] = rest[j - from];
     if (runs && this.playedTies()) {
       for (let j = from; j < actions.length; j += 1) runs[j] = j;
+    } else if (runs && pinned) {
+      this.recutRuns(actions, runs, from);
     } else if (runs) {
       const tail = tieRuns(rest);
       for (let j = from; j < actions.length; j += 1) runs[j] = tail[j - from] + from;
     }
+  }
+
+  /**
+   * The runs from `from` on, cut the way `tieRuns` cuts them -- twins of one priority and Speed
+   * act together -- except that an action placed by After You, Instruct or Quash is always a run
+   * of its own (CHAMPIONS_RULES). In a played turn every action is its own run anyway.
+   */
+  recutRuns(actions, runs, from) {
+    const played = this.playedTies();
+    for (let k = from; k < actions.length; k += 1) {
+      const a = actions[k];
+      const b = actions[k - 1];
+      const fresh = played || k === from || !b || a.order || b.order
+        || !(a.pr === b.pr && a.sp === b.sp && byIdentity(a.m.u, b.m.u) === 0);
+      runs[k] = fresh ? k : runs[k - 1];
+    }
+  }
+
+  /**
+   * AFTER YOU, INSTRUCT AND QUASH (CHAMPIONS_RULES): put `moved` -- an action still to come in
+   * the turn `plannedTurn` is playing, or a new one -- straight after the action being played
+   * (`"next"`, the game's "prioritise") or behind every other move (`"last"`). False when the
+   * action has already been played, or there is no turn being played to move it in.
+   */
+  placeAction(moved, where) {
+    const q = this.turnQueue;
+    if (!q || !moved) return false;
+    const { actions, runs } = q;
+    const at = actions.indexOf(moved);
+    if (at >= 0 && at <= q.i) return false;
+    if (at > q.i) {
+      actions.splice(at, 1);
+      if (runs) runs.splice(at, 1);
+    }
+    moved.order = where;
+    this.orderSeq = (this.orderSeq || 0) + 1;
+    moved.orderSeq = this.orderSeq;
+    const into = where === "next" ? q.i + 1 : actions.length;
+    actions.splice(into, 0, moved);
+    if (runs) {
+      runs.splice(into, 0, into);
+      this.recutRuns(actions, runs, q.i + 1);
+    }
+    return true;
+  }
+
+  /** The action `m` still has to play this turn, or null (it has moved, or it is not moving). */
+  pendingAction(m) {
+    const q = this.turnQueue;
+    if (!q || !m) return null;
+    for (let j = q.i + 1; j < q.actions.length; j += 1) if (q.actions[j].m === m) return q.actions[j];
+    return null;
   }
 
   /** Whether Speed ties are rolled: a played turn (`effectRoll`) under CHAMPIONS_RULES. */
@@ -6127,6 +6469,8 @@ export class TournamentTest {
     out.guardedLast = out.guard;
     // Leaving the field ends a run of protecting moves (CHAMPIONS_RULES).
     out.guardChain = 0;
+    out.allySwitchChain = 0;
+    out.allySwitched = false;
     out.stalled = false;
     out.guard = false;
     out.helped = false;
@@ -6181,11 +6525,16 @@ export class TournamentTest {
     m.destinyBond = false;
   }
 
-  /** One turn off a Cursed Body, at the end of the turn, beside the field's own counts. */
-  tickDisable(m) {
+  /** One turn off a Cursed Body or a Disable, at the end of the turn, beside the field's own
+   *  counts. Its end is said under CHAMPIONS_RULES, as the game says it. */
+  tickDisable(m, events = null) {
     if (!m || !(m.disabledTurns > 0)) return;
     m.disabledTurns -= 1;
-    if (m.disabledTurns <= 0) { m.disabledTurns = 0; m.disabledSlot = -1; }
+    if (m.disabledTurns <= 0) {
+      m.disabledTurns = 0;
+      m.disabledSlot = -1;
+      if (this.championsOn && alive(m)) events?.push({ s: m.s, kind: "disableend", actor: m.u });
+    }
   }
 
   /**
@@ -6323,6 +6672,8 @@ export class TournamentTest {
    */
   selfShare(hit) {
     if (!hit) return 0;
+    // Into a Substitute (CHAMPIONS_RULES): recoil from what it took, worked out in `hitSubstitute`.
+    if (hit.subTook) return hit.subSelf || 0;
     return this.selfRollOn ? (hit.selfFull || 0) : (hit.self || 0);
   }
 
@@ -6570,7 +6921,7 @@ export class TournamentTest {
   dart(hit) {
     if (!hit || !(hit.frac > 0)) return hit;
     return { ...hit, frac: hit.frac / 2, lo: hit.lo / 2, hi: hit.hi / 2,
-      rollLo: hit.rollLo / 2, rollHigh: hit.rollHigh / 2 };
+      rollLo: hit.rollLo / 2, rollHigh: hit.rollHigh / 2, dart: true };
   }
 
   /**
@@ -6730,8 +7081,93 @@ export class TournamentTest {
     if (!alive(target) || target.k.statusProof) return false;
     // THUNDER WAVE is the one status move a type is immune to: Ground (CHAMPIONS_RULES).
     if (this.championsOn && info?.key === "thunderwave" && (target.k.types || []).includes("Ground")) return false;
-    if (m.k.prankster && (target.k.dark || foes.some((f) => alive(f) && f.k.priorityBlock))) return false;
+    // Prankster's Dark-type immunity and Armor Tail's guard are against the OTHER side: a
+    // Prankster After You on a Dark-type partner works (CHAMPIONS_RULES).
+    const ally = this.championsOn && target.s === m.s;
+    if (m.k.prankster && !ally && (target.k.dark || foes.some((f) => alive(f) && f.k.priorityBlock))) return false;
     return !(info?.sound && target.k.soundProof);
+  }
+
+  /** Does this user's move go through a Substitute? Sound moves, `SUB_BYPASS`, Infiltrator. */
+  passesSub(user, info) {
+    if (!info) return false;
+    if (info.sound || SUB_BYPASS.has(info.key)) return true;
+    return compact(user?.u?.mon?.ability || "") === "infiltrator";
+  }
+
+  /** The Pokemon whose Damp stops an Explosion this turn, or null (Mold Breaker walks past it). */
+  dampHolder(m, active) {
+    if (m.u.moldBreaker) return null;
+    for (const row of active || []) {
+      for (const x of row || []) if (x && alive(x) && compact(x.u.mon.ability || "") === "damp") return x;
+    }
+    return null;
+  }
+
+  /**
+   * A Pokemon knocks itself out with its own move (CHAMPIONS_RULES): Explosion, Self-Destruct,
+   * Misty Explosion and Memento. Its faint is told BEFORE the knockouts the move caused (the
+   * events from `mark` on): the game faints the user first, so when both sides' last Pokemon go
+   * down together the user's side is the one that loses (`PlayGame.over`, last faint wins).
+   */
+  selfKnockOut(m, info, events, mark) {
+    if (!alive(m)) return;
+    m.hp = 0;
+    m.out = true;
+    if (!events) return;
+    const kos = [];
+    for (let j = events.length - 1; j >= mark; j -= 1) {
+      const kind = events[j]?.kind;
+      if (kind === "ko" || kind === "partnerko") kos.unshift(events.splice(j, 1)[0]);
+    }
+    events.push({ s: m.s, kind: "selfko", actor: m.u, move: info?.name || "" });
+    for (const e of kos) events.push(e);
+  }
+
+  /**
+   * INSTRUCT's action: `target`'s last move again, as it was used -- the same kind, the same
+   * slot, at the seat it aimed at then (a fainted one falls to the first foe standing, as an
+   * attack does). Null when Instruct fails: nothing used yet, a move Instruct refuses, a charge
+   * or recharge move, one out of PP, or a Pokemon in the middle of a charge. A DISABLED move is
+   * not a failure of Instruct's: the order is given, and Disable stops the move when it comes to
+   * be used (`plannedTurn`), as the game does.
+   */
+  instructedAction(target, active) {
+    const last = target.lastMove || "";
+    if (!last || target.charging) return null;
+    let slot = target.lastSlot >= 0 && target.u.moves[target.lastSlot]?.name === last ? target.lastSlot : -1;
+    if (slot < 0) slot = target.u.moves.findIndex((x) => x?.name === last);
+    const info = slot >= 0 ? target.u.moves[slot] : null;
+    if (!info || INSTRUCT_REFUSES.has(info.key) || info.charge || info.cooldown) return null;
+    if (!this.hasPp(target, slot)) return null;
+    const attack = info.attack || info.varPower || info.selfKo === "always";
+    // The kind it was used as; a board rebuilt for a search does not carry that, and then the
+    // move itself says -- an attack, or a move the registry runs.
+    const kind = target.lastKind || (attack ? ATTACK : EFFECT);
+    if (kind === EFFECT && !(info.fx || []).length) return null;
+    const seat = target.lastAimS >= 0 && target.lastAimSeat >= 0 ? (active[target.lastAimS] || [])[target.lastAimSeat] : null;
+    const aim = seat && alive(seat) ? seat : null;
+    const entry = {
+      m: target, s: target.s, kind, slot, move: info.name, target: aim, hit: null,
+      value: 0, pr: info.priority || 0, sp: this.speed(target, this.currentBoard), instructed: true,
+    };
+    if (kind === ATTACK || kind === SPEED_DROP) entry.hit = { slot, spread: Boolean(info.spread) };
+    if (kind === EFFECT) entry.ops = info.fx || [];
+    if (kind === PROTECT) entry.pr = 4;
+    if (kind === FAKE_OUT || kind === WIDE_GUARD || kind === QUICK_GUARD) entry.pr = 3;
+    if (kind === HELPING_HAND) {
+      entry.pr = 5;
+      entry.partner = (active[target.s] || []).find((x) => x && x !== target && alive(x)) || null;
+      if (!entry.partner) return null;
+    }
+    // A single-target move with nobody left at its seat goes to the first foe standing.
+    if (!entry.target && (kind === FAKE_OUT || kind === SLEEP || kind === TAUNT || kind === ENCORE || kind === BURN
+      || (kind === LOWER && !info.spread)
+      || (kind === EFFECT && entry.ops.some((fx) => AIMED_AT_FOE.has(String(fx.target || "")))))) {
+      entry.target = (active[1 - target.s] || []).find(alive) || null;
+      if (!entry.target) return null;
+    }
+    return entry;
   }
 
   /**
@@ -6742,8 +7178,9 @@ export class TournamentTest {
     if (!alive(target)) return "";
     if (target.k.statusProof) return String(target.u.mon.ability || "");
     if (info?.key === "thunderwave" && (target.k.types || []).includes("Ground")) return "immune";
-    if (m.k.prankster && target.k.dark) return "immune";
-    const holder = m.k.prankster ? foes.find((f) => alive(f) && f.k.priorityBlock) : null;
+    const ally = this.championsOn && target.s === m.s;
+    if (m.k.prankster && target.k.dark && !ally) return "immune";
+    const holder = m.k.prankster && !ally ? foes.find((f) => alive(f) && f.k.priorityBlock) : null;
     if (holder) return String(holder.u.mon.ability || "");
     if (info?.sound && target.k.soundProof) return String(target.u.mon.ability || "");
     return "";
@@ -7346,8 +7783,16 @@ export class TournamentTest {
     if (!alive(target)) return "gone";
     // Inside Dondozo's mouth it cannot be targeted at all (TOURNAMENT_COMMANDER).
     if (target.commanding && this.commanderOn) return "Commander";
-    if (target.guard) return "Protect";
-    if (a.pr > 0 && board.quick & (1 << target.s)) return "Quick Guard";
+    // AFTER YOU goes through a Protect and a Quick Guard: it has no Protect flag
+    // (`champions-moves.js` marks it `unblockable`).
+    const unblockable = this.championsOn && a.kind === EFFECT && (a.ops || []).length > 0
+      && a.ops.every((fx) => fx.unblockable);
+    if (target.guard && !unblockable) return "Protect";
+    if (a.pr > 0 && board.quick & (1 << target.s) && !unblockable) return "Quick Guard";
+    // A SUBSTITUTE turns away a status move aimed at its holder, unless the move goes through
+    // one: a sound move, the short list in `champions-moves.js`, or a user with Infiltrator.
+    if (this.championsOn && target.subHp > 0 && target !== a.m
+      && !this.passesSub(a.m, a.m?.u?.moves?.[a.slot] || null)) return "Substitute";
     // PSYCHIC TERRAIN stops a move with raised priority aimed at a grounded foe, a Prankster
     // status move included (CHAMPIONS_RULES). Only the damaging ones were refused, inside the
     // damage engine; a Prankster Thunder Wave or Taunt went straight through.
@@ -7359,9 +7804,10 @@ export class TournamentTest {
       // A registry move (Thunder Wave, Toxic, Yawn, Confuse Ray...) is an EFFECT whose ops say
       // what it does: it is refused when everything it does to the target is a condition.
       const aimed = a.kind === EFFECT ? (a.ops || []).filter((fx) => AIMED_AT_FOE.has(String(fx.target || ""))) : [];
-      const inflicts = aimed.length > 0 && aimed.every((fx) => fx.op === "status"
+      // `yawn` is `champions-moves.js`'s own op for Yawn, which runs in place of the registry's.
+      const inflicts = aimed.length > 0 && aimed.every((fx) => fx.op === "status" || fx.op === "yawn"
         || (fx.op === "volatile" && ["confusion", "yawn", "drowsy"].includes(String(fx.status || "").toLowerCase())));
-      const sleeps = a.kind === SLEEP || (inflicts && aimed.every((fx) => /sleep|yawn|drowsy/i.test(String(fx.status || ""))));
+      const sleeps = a.kind === SLEEP || (inflicts && aimed.every((fx) => fx.op === "yawn" || /sleep|yawn|drowsy/i.test(String(fx.status || ""))));
       if (board.t === MISTY && (a.kind === SLEEP || a.kind === BURN || inflicts)) return "Misty Terrain";
       if (board.t === ELECTRIC && sleeps) return "Electric Terrain";
     }
@@ -7481,10 +7927,15 @@ export class TournamentTest {
     const redirector = [null, null];
     // Who stood in for whom (`pivotNow`) is this turn's only.
     if (this.championsOn) for (const row of this.benchPool || []) for (const x of row || []) if (x) x.replacedBy = null;
+    // THE TURN BEING PLAYED, for the moves that change it (CHAMPIONS_RULES): After You, Instruct
+    // and Quash move an action in this queue (`placeAction`), Disable asks whether its target
+    // has still to move, and Ally Switch points the moves still to come at the seats' new holders.
+    this.turnQueue = this.championsOn ? { actions, runs, i: 0 } : null;
     for (let i = 0; i < actions.length; i += 1) {
       // THE ORDER IS DECIDED AS THE TURN IS PLAYED (champions-rules.js), between runs and never
       // inside one: see `reorderRest`.
       if (this.championsOn && i > 0 && (!runs || runs[i] !== runs[i - 1])) this.reorderRest(actions, i, board, turn, runs);
+      if (this.turnQueue) this.turnQueue.i = i;
       const a = actions[i];
       const { m, s } = a;
       // AIMED AT A SEAT, NOT AT A POKEMON (CHAMPIONS_RULES): a move chosen against a Pokemon
@@ -7497,6 +7948,18 @@ export class TournamentTest {
       if (runs && runs[i] === i) freezeRun(actions, runs, i, this.championsOn);
       const pre = a.pre || m;
       if (pre.out) continue;
+      // A SECOND ACTION IN ONE TURN (CHAMPIONS_RULES): a move Instruct had it use again, or its
+      // own move after one. A played turn's page says "X used Y" once per Pokemon per turn, so
+      // it is told this is a new move, and which (`again`).
+      if (this.championsOn && this.turnQueue) {
+        const done = this.turnQueue.acted || (this.turnQueue.acted = new Set());
+        if (done.has(m)) {
+          const slot = a.hit ? a.hit.slot : a.slot;
+          events?.push({ s, kind: "again", actor: m.u, move: a.move || m.u.moves[slot]?.name || "",
+            target: a.target?.u || null, targetS: a.target ? a.target.s : -1, spread: Boolean(a.hit?.spread) });
+        }
+        done.add(m);
+      }
       // ENCORED BEFORE IT MOVED (CHAMPIONS_RULES, played turns): the move it chose gives way to
       // the one it must repeat, aimed at random as the game aims it, in the place in the order
       // its own move had (`encoreOverride`, which the played game lends the engine).
@@ -7529,6 +7992,18 @@ export class TournamentTest {
       if (this.commanderOn) {
         this.commanderRelease(active, events);
         if (m.commanding) continue;
+      }
+      // DISABLED BEFORE ITS TURN CAME (CHAMPIONS_RULES): a move Disable shut off earlier this
+      // turn is not used, and costs no PP. After sleep and flinch, before paralysis -- the game's
+      // order. A charge already under way lands; only a move being chosen can be refused. Gigaton
+      // Hammer and Blood Moon go through (`DISABLE_IGNORES`), as they do in the game.
+      if (this.championsOn && !m.charging) {
+        const chosen = a.hit ? a.hit.slot : a.slot;
+        if (chosen >= 0 && this.slotDisabled(m, chosen) && !DISABLE_IGNORES.has(m.u.moves[chosen]?.key)) {
+          events?.push({ s, kind: "disabled", actor: m.u, move: m.u.moves[chosen]?.name || a.move });
+          m.acted = a.kind;
+          continue;
+        }
       }
       // What this action is worth, from the state as it stood before its run began: the chance
       // it was made to flinch, and every condition that costs it an action. Sleep and freeze
@@ -7572,7 +8047,16 @@ export class TournamentTest {
       this.lockChoice(m, a);
       // The move an Encore would repeat (CHAMPIONS_RULES): the last one it USED, from the same
       // place -- one that slept or flinched used nothing.
-      if (this.championsOn && a.move) m.lastMove = a.move;
+      if (this.championsOn && a.move) {
+        m.lastMove = a.move;
+        // ...and how it was used, which is what Instruct repeats: the kind, the slot, and the
+        // seat it was aimed at (a seat, because a seat is what the game remembers).
+        m.lastKind = a.kind;
+        m.lastSlot = a.hit ? a.hit.slot : a.slot;
+        const aim = a.target || null;
+        m.lastAimS = aim ? aim.s : -1;
+        m.lastAimSeat = aim ? (active[aim.s] || []).indexOf(aim) : -1;
+      }
       // LAST RESORT (TOURNAMENT_LAST_RESORT): refused if it got here before every other move
       // was used -- no generator offers it, but a cached or planned action can still arrive --
       // and otherwise this move now counts as used. Read before the mark, so Last Resort's own
@@ -7674,8 +8158,9 @@ export class TournamentTest {
         const target = a.target;
         if (target.out) continue;
         // FIRST TURN OUT ONLY (CHAMPIONS_RULES). The list never offers it later, but an Encore
-        // can hold a Pokemon to it, and then the game has it used and fail.
-        if (this.championsOn && !m.justIn) {
+        // can hold a Pokemon to it, and then the game has it used and fail. An INSTRUCTED one is
+        // not its user's first action of the turn either, and fails the same way.
+        if (this.championsOn && (!m.justIn || a.instructed)) {
           events?.push({ s, kind: "fails", actor: m.u, target: target.u, move: "Fake Out" });
           continue;
         }
@@ -7696,6 +8181,8 @@ export class TournamentTest {
         // Psychic Terrain or Armor Tail refused, did nothing at all -- the log said "had no
         // effect" and then "flinched", and the target lost its turn to a move that missed it.
         if (this.championsOn && !fakeLanded) continue;
+        // ...and none into a SUBSTITUTE, which took the hit (CHAMPIONS_RULES).
+        if (fakeLanded === "sub") continue;
         // INNER FOCUS, OWN TEMPO, SHIELD DUST, COVERT CLOAK: the 40 BP lands on all of them and
         // only the FLINCH is stopped. This was unconditional, and the only reason it never
         // showed was that slotCandidates refused to generate a Fake Out at a flinch-proof foe
@@ -7727,7 +8214,33 @@ export class TournamentTest {
         this.sayHerbs([...done.lowered, ...done.own].map((x) => x.m), events);
       } else if (a.kind === ATTACK || a.kind === LOWER) {
         const hit = a.hit || { slot: a.slot, spread: m.u.moves[a.slot].spread };
+        // EXPLOSION, SELF-DESTRUCT, MISTY EXPLOSION (CHAMPIONS_RULES): Damp anywhere on the field
+        // stops the move and nobody faints. Otherwise its user faints whatever the move does -- a
+        // miss, a Protect, an immunity, nobody left to hit (it fails, and the user faints anyway)
+        // -- and the faint is told before the knockouts it caused (`selfKnockOut`).
+        // FIRST IMPRESSION, INSTRUCTED (CHAMPIONS_RULES): not the first thing its user did on
+        // this turn, so it fails, as an instructed Fake Out does.
+        if (this.championsOn && a.instructed && m.u.moves[hit.slot]?.key === "firstimpression") {
+          events?.push({ s, kind: "fails", actor: m.u, move: m.u.moves[hit.slot].name });
+          continue;
+        }
+        const boom = this.championsOn && m.u.moves[hit.slot]?.selfKo === "always";
+        if (boom) {
+          const damp = this.dampHolder(m, active);
+          const name = a.move || m.u.moves[hit.slot].name;
+          if (damp) {
+            events?.push({ s, kind: "blocked", actor: m.u, move: name, by: damp.u.mon.ability });
+            continue;
+          }
+          if (![...foes, ...active[s]].some((x) => x && x !== m && alive(x))) {
+            events?.push({ s, kind: "fails", actor: m.u, move: name });
+            this.selfKnockOut(m, m.u.moves[hit.slot], events, events ? events.length : 0);
+            continue;
+          }
+        }
+        const mark = events ? events.length : 0;
         const done = this.attack(m, a.target || foes.find(alive) || null, hit, foes, active[s], board, redirector[1 - s], events, pre);
+        if (boom) this.selfKnockOut(m, m.u.moves[hit.slot], events, mark);
         // U-TURN, FLIP TURN, VOLT SWITCH: the attack lands and then its user leaves.
         if (this.markPivot(m, m.u.moves[hit.slot], this.benchPool, active)) {
           events?.push({ s, kind: "pivot", actor: m.u, move: m.u.moves[hit.slot]?.name || a.move });
@@ -7738,6 +8251,8 @@ export class TournamentTest {
         this.sayHerbs(drops.map((x) => x.m), events);
       }
     }
+    // The queue the moves above could rearrange is this turn's only.
+    this.turnQueue = null;
     board.wide = 0;
     board.quick = 0;
     // The last action of the turn can be the one that felled Dondozo.
@@ -7778,15 +8293,21 @@ export class TournamentTest {
     // has no target to resolve, redirect or be blocked by, so it is settled before any of that
     // is attempted. `redirected` on a null target would have aimed it at a foe.
     if (a.kind === EFFECT && !(a.ops || []).some((fx) => AIMED_AT_FOE.has(String(fx.target || "")))) {
-      const { did, missed } = this.runEffectOps(m, null, a, active, events, board);
+      const { did, missed, later } = this.runEffectOps(m, null, a, active, events, board);
       if (missed) events?.push({ s, kind: "missed", actor: m.u, target: null, move: a.move });
-      else events?.push({ s, kind: "effect", actor: m.u, target: null, move: a.move, did });
+      // Haze, Perish Song, Substitute and Ally Switch (CHAMPIONS_RULES) say what they did with
+      // events of their own (`later`); with nothing done, the move failed.
+      else if (!did.length && this.championsOn && CHAMPIONS_MOVE_OPS[info?.key]) {
+        events?.push({ s, kind: "fails", actor: m.u, target: null, move: a.move });
+      } else events?.push({ s, kind: "effect", actor: m.u, target: null, move: a.move, did: did.filter((word) => !QUIET_DID.has(word)) });
+      for (const e of later || []) events?.push(e);
       return;
     }
-    // Follow Me and Rage Powder draw single-target status moves too.
-    let target = this.redirected(m, a.target, redirector);
+    // Follow Me and Rage Powder draw single-target status moves too -- aimed at the other side.
+    // A move aimed at the user's own partner (After You, Instruct, Quash) is not drawn away.
+    let target = this.championsOn && a.target && a.target.s === m.s ? a.target : this.redirected(m, a.target, redirector);
     // ...and Lightning Rod a Thunder Wave (CHAMPIONS_RULES), which it then takes in.
-    if (this.championsOn && target && target === a.target) {
+    if (this.championsOn && target && target === a.target && target.s !== m.s) {
       const drawn = this.drawnTo(m, target, info, [foes, active[s]]);
       if (drawn !== target) {
         events?.push({ s: drawn.s, kind: "drawn", actor: drawn.u, ability: drawn.u.mon.ability, move: a.move, user: m.u, userS: m.s });
@@ -7895,7 +8416,7 @@ export class TournamentTest {
       target.burn = true;
       events?.push({ s, kind: "burn", actor: m.u, target: target.u, move: a.move });
     } else if (a.kind === EFFECT) {
-      const { did, missed } = this.runEffectOps(m, target, a, active, events, board);
+      const { did, missed, later } = this.runEffectOps(m, target, a, active, events, board);
       // PARTING SHOT, BATON PASS, CHILLY RECEPTION, TELEPORT: the move resolves and then its
       // user leaves. Not on a miss -- a move that did not happen does not switch anybody.
       if (!missed && this.markPivot(m, m.u.moves[a.slot], this.benchPool, active)) {
@@ -7904,11 +8425,16 @@ export class TournamentTest {
       }
       if (missed) events?.push({ s, kind: "missed", actor: m.u, target: target.u, move: a.move });
       else if (!did.length) events?.push({ s, kind: "fails", actor: m.u, target: target.u, move: a.move });
-      else events?.push({ s, kind: "effect", actor: m.u, target: target.u, move: a.move, did });
+      else events?.push({ s, kind: "effect", actor: m.u, target: target.u, move: a.move, did: did.filter((word) => !QUIET_DID.has(word)) });
+      for (const e of later || []) events?.push(e);
+      // MEMENTO (CHAMPIONS_RULES): its user faints once the move has landed -- not on a miss,
+      // and not when a Protect or a Substitute turned it away (those returned above).
+      if (!missed && info?.selfKo === "ifHit") this.selfKnockOut(m, info, events, events ? events.length : 0);
     } else if (a.kind === LOWER) {
       const stats = this.lowerStats(target, info.drop, true);
       if (stats.length) events?.push({ s, kind: "lower", actor: m.u, move: a.move, targets: [target.u], own: null, stats });
       this.sayHerbs([target], events);
+      if (info?.selfKo === "ifHit") this.selfKnockOut(m, info, events, events ? events.length : 0);
       // PARTING SHOT IS A `LOWER`, NOT AN `EFFECT`. It carries a `drop`, so slotCandidates files
       // it as a plain stat-drop move and it never reached the EFFECT branch above, which is the
       // only place `markPivot` was called from. The result: it lowered the target's Attack and
@@ -7957,10 +8483,13 @@ export class TournamentTest {
           if (!alive(foe)) continue;
           const h = strike(foe);
           if (h.priority > 0 && quick & (1 << foe.s)) continue;
-          if (!this.deal(m, foe, h, events, false, pre, allies, board)) continue;
+          // "sub": a Substitute took it (CHAMPIONS_RULES) -- landed, so its recoil and its own
+          // stat drops count, but a drop it carries for the target does not reach the holder.
+          const res = this.deal(m, foe, h, events, false, pre, allies, board);
+          if (!res) continue;
           selfCost = Math.max(selfCost, this.selfShare(h));
           landed = true;
-          const stats = this.afterHit(m, foe, info);
+          const stats = res === "sub" ? [] : this.afterHit(m, foe, info);
           if (stats.length) out.lowered.push({ m: foe, stats });
         }
       }
@@ -7968,10 +8497,11 @@ export class TournamentTest {
         for (const ally of allies) {
           if (!alive(ally) || ally === m) continue;
           const h = strike(ally);
-          if (!this.deal(m, ally, h, events, true, pre, allies, board)) continue;
+          const res = this.deal(m, ally, h, events, true, pre, allies, board);
+          if (!res) continue;
           selfCost = Math.max(selfCost, this.selfShare(h));
           landed = true;
-          const stats = this.afterHit(m, ally, info);
+          const stats = res === "sub" ? [] : this.afterHit(m, ally, info);
           if (stats.length) out.own.push({ m: ally, stats });
         }
       }
@@ -8006,12 +8536,13 @@ export class TournamentTest {
         for (const foe of takers) {
           const h = this.dart(this.hitOn(m, foe, slot, board, m.helped, pre));
           if (h.priority > 0 && quick & (1 << foe.s)) continue;
-          if (!this.deal(m, foe, h, events, false, pre, allies, board)) continue;
+          const res = this.deal(m, foe, h, events, false, pre, allies, board);
+          if (!res) continue;
           // Owed once for the move, not once per dart -- the same `Math.max` the spread branch
           // above uses, for the same reason.
           selfCost = Math.max(selfCost, this.selfShare(h));
           landed = true;
-          const stats = this.afterHit(m, foe, info);
+          const stats = res === "sub" ? [] : this.afterHit(m, foe, info);
           if (stats.length) out.lowered.push({ m: foe, stats });
         }
         this.oweSelf(m, selfCost);
@@ -8033,9 +8564,10 @@ export class TournamentTest {
       events?.push({ s: m.s, kind: "blocked", actor: m.u, target: aim.u, move: info.name, by: shield });
       return out;
     }
-    if (this.deal(m, aim, h, events, false, pre, allies, board)) {
+    const res = this.deal(m, aim, h, events, false, pre, allies, board);
+    if (res) {
       this.oweSelf(m, this.selfShare(h));
-      const stats = this.afterHit(m, aim, info);
+      const stats = res === "sub" ? [] : this.afterHit(m, aim, info);
       if (stats.length) out.lowered.push({ m: aim, stats });
       this.applySelfStat(m, info, events);
     }
@@ -8199,6 +8731,41 @@ export class TournamentTest {
         }
       }
     }
+    if (this.championsOn) this.drowsyAndPerish(active, events, board);
+  }
+
+  /**
+   * YAWN AND PERISH SONG at the end of the turn (CHAMPIONS_RULES), after the conditions' chip
+   * and in the game's order: every Yawn first, then every perish count, each in Speed order --
+   * the fastest first, the slowest first under Trick Room. The order is the result when both
+   * sides' last Pokemon reach 0 together: the one that faints last wins (`PlayGame.over`).
+   *
+   * A drowsy Pokemon falls asleep if it still can -- a condition since, or an Electric or Misty
+   * Terrain under it, and it stays awake (`applyStatus` refuses both); a played game rolls the
+   * sleep's length there. A perish count is told each turn, and at 0 its Pokemon faints.
+   */
+  drowsyAndPerish(active, events, board) {
+    const standing = [];
+    for (const row of active || []) for (const m of row || []) if (m && alive(m)) standing.push(m);
+    if (!standing.some((m) => m.drowsy > 0 || m.perish > 0)) return;
+    const field = board || this.currentBoard;
+    const pace = (m) => (field ? this.speed(m, field) : 0);
+    standing.sort((a, b) => (field?.tr > 0 ? pace(a) - pace(b) : pace(b) - pace(a)) || byIdentity(a.u, b.u));
+    for (const m of standing) {
+      if (!(m.drowsy > 0) || !alive(m)) continue;
+      m.drowsy -= 1;
+      if (m.drowsy > 0) continue;
+      m.drowsy = 0;
+      this.applyStatus(m, "sleep", 1);
+    }
+    for (const m of standing) {
+      if (!(m.perish > 0) || !alive(m)) continue;
+      m.perish -= 1;
+      events?.push({ s: m.s, kind: "perish", actor: m.u, value: m.perish });
+      if (m.perish > 0) continue;
+      m.hp = 0;
+      m.out = true;
+    }
   }
 
   /**
@@ -8295,6 +8862,9 @@ export class TournamentTest {
           // anything else, or a Protect that failed, ends the run.
           m.guardChain = m.stalled ? (m.guardChain || 0) + 1 : 0;
           m.stalled = false;
+          // Ally Switch's run, the same way and apart from Protect's (CHAMPIONS_RULES).
+          m.allySwitchChain = m.allySwitched ? (m.allySwitchChain || 0) + 1 : 0;
+          m.allySwitched = false;
           m.guard = false;
           m.helped = false;
           // A Taunt counts down a turn at a time (CHAMPIONS_RULES); without the rule it is over.

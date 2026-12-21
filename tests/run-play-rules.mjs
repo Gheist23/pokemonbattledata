@@ -32,7 +32,10 @@
 //      takes over a move not yet made; a Weakness Policy goes off; the last to move is not
 //      protected; Stomping Tantrum doubles after a move that failed, and only then; Justified and
 //      Weak Armor answer the hits they answer; Hospitality heals the partner on entry; Body Press
-//      counts its user's Defense boosts.
+//      counts its user's Defense boosts;
+//   9. the ten moves the game never offered (21 Dec 2026): Haze, Perish Song, Yawn, Disable,
+//      Substitute, Ally Switch, Quash, After You, Instruct and Explosion, and Memento with them --
+//      played as Champions plays them, and looked at by the search.
 //
 // Usage: node tests/run-play-rules.mjs
 
@@ -771,6 +774,192 @@ const streamOf = (game) => game.log[game.log.length - 1]?.stream || [];
   const t = game.solver.t;
   const est = (atk) => t.strike(corv.u, gambit.u, game.state.board, atk, 0).frac;
   ok("nor does it in the search's estimate", Math.abs(est(-1) - est(0)) < 1e-9, `${est(0).toFixed(3)} vs ${est(-1).toFixed(3)}`);
+}
+
+// ---------------------------------------------------------------------------
+// 9. THE TEN MOVES THE PLAYED GAME NEVER OFFERED (21 Dec 2026): Haze, Perish Song, Yawn,
+//    Disable, Substitute, Ally Switch, Quash, After You, Instruct and Explosion -- plus Memento,
+//    which faints its user the way Explosion does. Under the Champions rule only, so the
+//    published Tournament Test still has none of them.
+// ---------------------------------------------------------------------------
+const movesOf = (game, position) => [...new Set(game.options()[position].actions.map((a) => a.move))];
+const moverOrder = (game) => streamOf(game).filter((step) => step.kind === "move")
+  .map((step) => game.state.sides[step.side].find((m) => m.tag === step.tag)?.u?.species || "?");
+/** Our option id for an effect move aimed at our own partner (After You, Quash, Instruct). */
+const pickPartner = (game, position, what) => game.options()[position].actions
+  .find((a) => compact(a.move || "") === compact(what) && a.target < 0 && Number.isInteger(a.partner))?.id ?? null;
+{
+  const player = [setOf("Milotic", { ...BG, moves: ["Haze", "Scald", "Protect"] }), setOf("Regirock", { ...BG, moves: ["Explosion", "Perish Song", "Protect"] }), ...filler()];
+  const foe = [setOf("Gholdengo", { ...BG, moves: ["Protect"] }), setOf("Kingambit", { ...BG, moves: ["Protect"] }), ...filler()];
+  const offered = [...movesOf(newGame(player, foe, 2), 0), ...movesOf(newGame(player, foe, 2), 1)];
+  const without = [...movesOf(newGame(player, foe, 2, offSolver), 0), ...movesOf(newGame(player, foe, 2, offSolver), 1)];
+  ok("Haze, Explosion and Perish Song are offered under the Champions rule",
+    ["Haze", "Explosion", "Perish Song"].every((name) => offered.includes(name)), offered.join(","));
+  ok("...and not without it", !["Haze", "Explosion", "Perish Song"].some((name) => without.includes(name)), without.join(","));
+}
+{
+  // HAZE: every stage on the field back to zero, through Protect, said once.
+  const game = newGame([setOf("Milotic", { ...BG, moves: ["Haze", "Protect"] }), setOf("Garchomp", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()],
+    [setOf("Gholdengo", { ...BG, moves: ["Nasty Plot", "Protect"] }), setOf("Kingambit", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()], 2);
+  turn(game, [pick(game, 0, "Protect"), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Nasty Plot"), foeAction(game, 1, "Swords Dance")]);
+  const four = game.state.active.flat();
+  const raised = four.reduce((sum, m) => sum + (m.atk || 0) + (m.spa || 0), 0);
+  turn(game, [pick(game, 0, "Haze"), pick(game, 1, "Protect")], [foeAction(game, 0, "Protect"), foeAction(game, 1, "Protect")]);
+  ok("Haze resets every stage on the field, the protected ones too", raised === 6 && four.every((m) => !m.atk && !m.spa),
+    `${raised} -> ${four.map((m) => `${m.atk || 0}/${m.spa || 0}`).join(" ")}`);
+  const said = notesOf(streamOf(game));
+  ok("...and says so once", said.filter((text) => text === "All stat changes were eliminated!").length === 1, said.join(" | "));
+}
+{
+  // PERISH SONG: a count of three on all four, through Protect; all four faint three turns on.
+  const game = newGame([setOf("Politoed", { ...BG, ability: "Drizzle", moves: ["Perish Song", "Protect", "Scald"] }), setOf("Garchomp", { ...BG, moves: ["Protect", "Swords Dance"] }), ...filler()],
+    [setOf("Gholdengo", { ...BG, moves: ["Protect", "Nasty Plot"] }), setOf("Kingambit", { ...BG, moves: ["Protect", "Swords Dance"] }), ...filler()], 2);
+  const four = game.state.active.flat();
+  turn(game, [pick(game, 0, "Perish Song"), pick(game, 1, "Protect")], [foeAction(game, 0, "Protect"), foeAction(game, 1, "Protect")]);
+  ok("Perish Song gives all four a count of three, Protect or not", four.every((m) => m.perish === 3), four.map((m) => m.perish).join(","));
+  turn(game, [pick(game, 0, "Protect"), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Nasty Plot"), foeAction(game, 1, "Swords Dance")]);
+  turn(game, [pick(game, 0, "Scald", 1), pick(game, 1, "Protect")], [foeAction(game, 0, "Protect"), foeAction(game, 1, "Protect")]);
+  const standing = four.every((m) => !m.out);
+  turn(game, [pick(game, 0, "Protect"), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Nasty Plot"), foeAction(game, 1, "Swords Dance")]);
+  ok("...and all four faint at the end of the third turn after it", standing && four.every((m) => m.out),
+    four.map((m) => `${m.u.species}:${m.perish}:${m.out ? "out" : "in"}`).join(" "));
+  ok("...each told at its count of zero", notesOf(streamOf(game)).filter((text) => /perish count fell to 0/.test(text)).length === 4);
+}
+{
+  // YAWN: drowsy now, asleep at the end of the next turn.
+  const game = newGame([setOf("Hippowdon", { ...BG, moves: ["Yawn", "Protect"] }), setOf("Garchomp", { ...BG, moves: ["Protect", "Swords Dance"] }), ...filler()],
+    [setOf("Gholdengo", { ...BG, moves: ["Protect", "Nasty Plot"] }), setOf("Kingambit", { ...BG, moves: ["Protect", "Swords Dance"] }), ...filler()], 2);
+  const gambit = game.state.active[1][1];
+  turn(game, [pick(game, 0, "Yawn", 1), pick(game, 1, "Protect")], [foeAction(game, 0, "Nasty Plot"), foeAction(game, 1, "Swords Dance")]);
+  ok("Yawn makes its target drowsy and not yet asleep", gambit.drowsy > 0 && !(gambit.st?.slp > 0)
+    && notesOf(streamOf(game)).some((text) => /made .*Kingambit drowsy/.test(text)), `drowsy ${gambit.drowsy} slp ${gambit.st?.slp}`);
+  turn(game, [pick(game, 0, "Protect"), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Nasty Plot"), foeAction(game, 1, "Swords Dance")]);
+  ok("...and it falls asleep at the end of the next turn", gambit.st?.slp > 0 && !(gambit.drowsy > 0), `drowsy ${gambit.drowsy} slp ${gambit.st?.slp}`);
+}
+{
+  // DISABLE: fails with nothing used yet; then shuts off the move the target last used -- before
+  // it is used again, this turn -- for four turns, because the target had still to move.
+  const game = newGame([setOf("Gengar", { ...BG, moves: ["Disable", "Protect"] }), setOf("Garchomp", { ...BG, moves: ["Protect", "Swords Dance"] }), ...filler()],
+    [setOf("Kingambit", { ...BG, moves: ["Kowtow Cleave", "Swords Dance", "Protect"] }), setOf("Hippowdon", { ...BG, moves: ["Slack Off", "Protect"] }), ...filler()], 2);
+  const gambit = game.state.active[1][0];
+  turn(game, [pick(game, 0, "Disable", 0), pick(game, 1, "Protect")], [foeAction(game, 0, "Swords Dance"), foeAction(game, 1, "Slack Off")]);
+  ok("Disable fails on a Pokemon that has used nothing", notesOf(streamOf(game)).includes("Gengar's Disable failed"), notesOf(streamOf(game)).join(" | "));
+  turn(game, [pick(game, 0, "Protect"), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Kowtow Cleave", 0), foeAction(game, 1, "Slack Off")]);
+  turn(game, [pick(game, 0, "Disable", 0), pick(game, 1, "Protect")], [foeAction(game, 0, "Kowtow Cleave", 1), foeAction(game, 1, "Slack Off")]);
+  const said = notesOf(streamOf(game));
+  ok("Disable shuts off the move it last used, before it can use it again",
+    said.includes("Kingambit's Kowtow Cleave was disabled!") && said.includes("Kingambit's Kowtow Cleave is disabled!"), said.join(" | "));
+  ok("...for four turns, this one included", gambit.disabledTurns === 3, String(gambit.disabledTurns));
+  ok("...and the search no longer offers it", !game.solver.slotCandidates(game.state, 1, 0, { cap: 0 }).some((a) => a.move === "Kowtow Cleave"));
+  for (let n = 0; n < 3; n += 1) {
+    turn(game, [pick(game, 0, "Protect"), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Swords Dance"), foeAction(game, 1, "Slack Off")]);
+  }
+  ok("...until the end of the fourth", gambit.disabledTurns === 0 && notesOf(streamOf(game)).includes("Kingambit is no longer disabled!"), String(gambit.disabledTurns));
+}
+{
+  // SUBSTITUTE: a quarter of the bar, rounded down, into a doll that takes hits and blocks status.
+  const game = newGame([setOf("Heatran", { ...BG, moves: ["Substitute", "Protect", "Earth Power"] }), setOf("Garchomp", { ...BG, moves: ["Protect", "Swords Dance"] }), ...filler()],
+    [setOf("Incineroar", { ...BG, moves: ["Knock Off", "Protect"] }), setOf("Whimsicott", { item: "Focus Sash", ability: "Prankster", moves: ["Tailwind", "Thunder Wave"] }), ...filler()], 2);
+  const tran = game.state.active[0][0];
+  const cost = Math.floor(tran.k.maxHp / 4) / tran.k.maxHp;
+  turn(game, [pick(game, 0, "Substitute"), pick(game, 1, "Protect")], [foeAction(game, 0, "Knock Off", 1), foeAction(game, 1, "Tailwind")]);
+  ok("Substitute costs a quarter of max HP, rounded down", Math.abs(tran.hp - (1 - cost)) < 1e-9 && Math.abs(tran.subHp - cost) < 1e-9, `${tran.hp} ${tran.subHp}`);
+  turn(game, [pick(game, 0, "Substitute"), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Protect"), foeAction(game, 1, "Protect")]);
+  ok("...and fails with one already up", notesOf(streamOf(game)).includes("Heatran already has a substitute!"), notesOf(streamOf(game)).join(" | "));
+  const hp = tran.hp;
+  turn(game, [pick(game, 0, "Earth Power", 1), pick(game, 1, "Protect")], [foeAction(game, 0, "Knock Off", 0), foeAction(game, 1, "Thunder Wave", 0)]);
+  const said = notesOf(streamOf(game));
+  ok("Thunder Wave is blocked by the substitute", said.some((text) => /Thunder Wave was blocked by Substitute/.test(text)) && !(tran.st?.par > 0), said.join(" | "));
+  ok("...and Knock Off hits the doll, not Heatran or its item", Math.abs(tran.hp - hp) < 1e-9 && tran.u.mon.item === "Black Glasses"
+    && said.some((text) => /substitute (faded|took damage)/i.test(text)), `${hp} -> ${tran.hp}, ${tran.u.mon.item}, ${said.join(" | ")}`);
+}
+{
+  // ALLY SWITCH: the two trade seats, and what was aimed at the user's seat lands on the partner.
+  // A second in a row works one time in three, a third one in nine.
+  const game = newGame([setOf("Alakazam", { item: "Focus Sash", moves: ["Ally Switch", "Protect"] }), setOf("Garchomp", { ...BG, moves: ["Protect", "Swords Dance"] }), ...filler()],
+    [setOf("Kingambit", { ...BG, moves: ["Kowtow Cleave", "Swords Dance", "Protect"] }), setOf("Gholdengo", { ...BG, moves: ["Shadow Ball", "Nasty Plot", "Protect"] }), ...filler()], 2);
+  const zam = game.state.active[0][0];
+  turn(game, [pick(game, 0, "Ally Switch"), pick(game, 1, "Protect")], [foeAction(game, 0, "Kowtow Cleave", 0), foeAction(game, 1, "Shadow Ball", 0)]);
+  ok("Ally Switch trades seats, and the hits aimed at Alakazam's seat find the partner", game.state.active[0][1] === zam && zam.hp === 1,
+    `${game.state.active[0].map((m) => m.u.species)} ${zam.hp}`);
+  ok("...in the game's words", notesOf(streamOf(game)).includes("Alakazam and Garchomp switched places!"), notesOf(streamOf(game)).join(" | "));
+  const again = (roll) => {
+    const rng = game.rng;
+    game.rng = () => roll;
+    const at = game.state.active[0].indexOf(zam);
+    const ids = [0, 1].map((seat) => (seat === at ? pick(game, seat, "Ally Switch") : pick(game, seat, "Swords Dance")));
+    turn(game, ids, [foeAction(game, 0, "Swords Dance"), foeAction(game, 1, "Nasty Plot")]);
+    game.rng = rng;
+    return game.state.active[0].indexOf(zam) !== at;
+  };
+  ok("a second in a row works on a roll under a third", again(0.2));
+  ok("...and a third needs one under a ninth", !again(0.2));
+}
+{
+  // QUASH sends its target to the back of the turn; AFTER YOU brings its target up next.
+  const quash = newGame([setOf("Sableye", { ...BG, ability: "Prankster", moves: ["Quash", "Protect"] }), setOf("Torkoal", { item: "Charcoal", ability: "Drought", moves: ["Protect", "Heat Wave"] }), ...filler()],
+    [setOf("Dragapult", { ...BG, moves: ["Draco Meteor", "Protect"] }), setOf("Gholdengo", { ...BG, moves: ["Nasty Plot", "Protect"] }), ...filler()], 2);
+  turn(quash, [pick(quash, 0, "Quash", 0), pick(quash, 1, "Protect")], [foeAction(quash, 0, "Draco Meteor", 1), foeAction(quash, 1, "Nasty Plot")]);
+  const order = moverOrder(quash);
+  ok("Quash makes the fastest Pokemon move last", order.indexOf("Gholdengo") >= 0 && order.indexOf("Gholdengo") < order.indexOf("Dragapult")
+    && notesOf(streamOf(quash)).includes("Dragapult's move was postponed!"), order.join(" > "));
+  // Vileplume is the fastest here only in Torkoal's sun (Chlorophyll); Torkoal is the slowest.
+  const after = newGame([setOf("Vileplume", { ...BG, ability: "Chlorophyll", moves: ["After You", "Protect"] }), setOf("Torkoal", { ...BG, ability: "Drought", moves: ["Protect", "Heat Wave"] }), ...filler()],
+    [setOf("Dragonite", { ...BG, ability: "Multiscale", moves: ["Dragon Dance", "Protect"] }), setOf("Milotic", { ...BG, moves: ["Recover", "Protect"] }), ...filler()], 2);
+  turn(after, [pickPartner(after, 0, "After You"), pick(after, 1, "Heat Wave")], [foeAction(after, 0, "Dragon Dance"), foeAction(after, 1, "Recover")]);
+  const next = moverOrder(after);
+  ok("After You on the partner lets the slowest Pokemon on the field move next",
+    next[0] === "Torkoal" && next.includes("Dragonite") && notesOf(streamOf(after)).includes("Torkoal took the kind offer!"), next.join(" > "));
+}
+{
+  // INSTRUCT: the partner uses its last move again, at once -- and announces it again.
+  const game = newGame([setOf("Oranguru", { ...BG, ability: "Inner Focus", moves: ["Instruct", "Trick Room", "Protect"] }), setOf("Torkoal", { ...BG, ability: "White Smoke", moves: ["Heat Wave", "Protect"] }), ...filler()],
+    [setOf("Dragonite", { ...BG, moves: ["Protect", "Dragon Dance"] }), setOf("Milotic", { ...BG, moves: ["Protect", "Recover"] }), ...filler()], 2);
+  const kow = game.state.active[0][1];
+  turn(game, [pick(game, 0, "Trick Room"), pick(game, 1, "Heat Wave")], [foeAction(game, 0, "Protect"), foeAction(game, 1, "Protect")]);
+  const pp = kow.pp[0];
+  turn(game, [pickPartner(game, 0, "Instruct"), pick(game, 1, "Heat Wave")], [foeAction(game, 0, "Dragon Dance"), foeAction(game, 1, "Recover")]);
+  const twice = streamOf(game).filter((step) => step.kind === "move" && step.side === 0 && step.tag === kow.tag && step.move === "Heat Wave").length;
+  ok("Instruct has the partner use its move again, said as a move of its own", twice === 2
+    && notesOf(streamOf(game)).includes("Torkoal followed Oranguru's instructions!"), `${twice} ${notesOf(streamOf(game)).join(" | ")}`);
+  ok("...at the cost of its PP", kow.pp[0] === pp - 2, `${pp} -> ${kow.pp[0]}`);
+}
+{
+  // EXPLOSION hits everything around it and faints its user; Damp stops it, and nobody faints.
+  const boom = newGame([setOf("Regirock", { ...BG, moves: ["Explosion", "Protect"] }), setOf("Garchomp", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()],
+    [setOf("Gholdengo", { ...BG, moves: ["Nasty Plot", "Protect"] }), setOf("Kingambit", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()], 2);
+  const [rock, chomp] = boom.state.active[0];
+  const gambit = boom.state.active[1][1];
+  turn(boom, [pick(boom, 0, "Explosion"), pick(boom, 1, "Swords Dance")], [foeAction(boom, 0, "Nasty Plot"), foeAction(boom, 1, "Swords Dance")]);
+  ok("Explosion faints its user and hits its partner and the foe it can touch", rock.out && chomp.hp < 1 && gambit.hp < 1
+    && notesOf(streamOf(boom)).includes("Explosion had no effect on Gholdengo"), `${rock.out} ${chomp.hp} ${gambit.hp}`);
+  const damp = newGame([setOf("Regirock", { ...BG, moves: ["Explosion", "Protect"] }), setOf("Garchomp", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()],
+    [setOf("Politoed", { ...BG, ability: "Damp", moves: ["Protect", "Scald"] }), setOf("Kingambit", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()], 2);
+  const held = damp.state.active[0][0];
+  turn(damp, [pick(damp, 0, "Explosion"), pick(damp, 1, "Protect")], [foeAction(damp, 0, "Protect"), foeAction(damp, 1, "Swords Dance")]);
+  ok("Damp stops Explosion, and its user stays in", !held.out && held.hp === 1
+    && notesOf(streamOf(damp)).includes("Regirock's Explosion was blocked by Damp"), notesOf(streamOf(damp)).join(" | "));
+}
+{
+  // MEMENTO lowers the target's Attack and Sp. Atk two stages each, then its user faints.
+  const game = newGame([setOf("Whimsicott", { ...BG, moves: ["Memento", "Protect"] }), setOf("Garchomp", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()],
+    [setOf("Dragonite", { ...BG, ability: "Multiscale", moves: ["Dragon Dance", "Protect"] }), setOf("Milotic", { ...BG, moves: ["Recover", "Protect"] }), ...filler()], 2);
+  const cott = game.state.active[0][0];
+  const nite = game.state.active[1][0];
+  turn(game, [pick(game, 0, "Memento", 0), pick(game, 1, "Protect")], [foeAction(game, 0, "Protect"), foeAction(game, 1, "Recover")]);
+  ok("Memento into Protect does nothing, and its user stays", !cott.out && !nite.atk && !nite.spa, `${cott.out} ${nite.atk} ${nite.spa}`);
+  turn(game, [pick(game, 0, "Memento", 0), pick(game, 1, "Swords Dance")], [foeAction(game, 0, "Dragon Dance"), foeAction(game, 1, "Recover")]);
+  ok("...and into a foe that does not protect, it lowers both and its user faints", cott.out && nite.spa === -2 && nite.atk === -1,
+    `${cott.out} atk ${nite.atk} spa ${nite.spa}`);
+}
+{
+  // THE SEARCH LOOKS AT THEM: Perish Song against two +6 attackers was valued at nothing while
+  // both sides had a bench, and the search never played it.
+  const game = newGame([setOf("Garchomp", { ...BG, moves: ["Swords Dance", "Protect"] }), setOf("Kingambit", { ...BG, moves: ["Swords Dance", "Protect"] }), ...filler()],
+    [setOf("Politoed", { ...BG, ability: "Drizzle", moves: ["Perish Song", "Protect", "Scald"] }), setOf("Gholdengo", { ...BG, moves: ["Protect", "Shadow Ball"] }), ...filler()], 3);
+  game.state.active[0][0].atk = 6;
+  game.state.active[0][1].atk = 6;
+  ok("the search offers Perish Song against two +6 attackers", game.solver.slotCandidates(game.state, 1, 0, {}).some((a) => a.move === "Perish Song"));
 }
 
 ok("the sentences are the game's", itemSentence("Sneasler", { what: "herb", item: "White Herb" }) === "Sneasler returned its stats to normal using its White Herb!"

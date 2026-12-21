@@ -663,6 +663,24 @@ export class Solver {
         // How many protecting moves in a row, ending last turn (CHAMPIONS_RULES). A row that
         // only says it protected last turn is a run of one.
         m.guardChain = Math.max(0, Math.trunc(Number(row.guardChain) || (row.guardedLast ? 1 : 0)));
+        // THE MOVES OF `champions-moves.js` (CHAMPIONS_RULES): `PlayGame.rowOf` says why each.
+        // A disabled move is named, and found again here by name, as the Choice lock is.
+        m.perish = Math.max(0, Math.trunc(Number(row.perish) || 0));
+        m.drowsy = Math.max(0, Math.trunc(Number(row.drowsy) || 0));
+        m.subHp = Math.max(0, Math.min(1, Number(row.subHp) || 0));
+        m.allySwitchChain = Math.max(0, Math.trunc(Number(row.allySwitchChain) || 0));
+        if (typeof row.disabledMove === "string" && row.disabledMove && Number(row.disabledTurns) > 0) {
+          const slot = m.u.moves.findIndex((info) => info?.name === row.disabledMove);
+          if (slot >= 0) {
+            m.disabledSlot = slot;
+            m.disabledTurns = Math.trunc(Number(row.disabledTurns));
+          }
+        }
+        if (Number(row.lastKind) > 0) m.lastKind = Math.trunc(Number(row.lastKind));
+        if (Number.isInteger(row.lastAimS) && Number.isInteger(row.lastAimSeat)) {
+          m.lastAimS = row.lastAimS;
+          m.lastAimSeat = row.lastAimSeat;
+        }
         // A Focus Sash breaks once and a Sitrus Berry is eaten once. `fresh` sets both from the
         // KIT -- a fact about the set, not about this battle -- so a board describing a game in
         // progress has to be able to say they are gone.
@@ -985,6 +1003,22 @@ export class Solver {
         }
         return;
       }
+      // EXPLOSION, SELF-DESTRUCT, MISTY EXPLOSION (CHAMPIONS_RULES): an attack the planner never
+      // takes (`info.attack` leaves them out), offered here with their price. The user is gone
+      // whatever happens and the partner is hit as well, so the shortlist value is what it does
+      // to the foes less what it does to the partner and what the user was still worth. The
+      // search then plays it out like any other attack; the person playing always has it.
+      if (t.championsOn && info.selfKo === "always") {
+        const hits = liveFoes.reduce((sum, [foe]) => sum + t.hitScore(t.hitOn(m, foe, slot, state.board).frac, foe), 0);
+        const partner = info.allyHit ? t.partnerOf(m, mine) : null;
+        const friendly = partner ? t.hitScore(t.hitOn(m, partner, slot, state.board).frac, partner) : 0;
+        const value = hits - friendly - (2 + 8 * Math.max(0, m.hp));
+        if (value > 0 || cap === 0) {
+          add({ kind: ATTACK, slot, target: info.spread ? -1 : (liveFoes[0]?.[1] ?? 0), move: info.name,
+            spread: Boolean(info.spread), value: Math.max(0, value) });
+        }
+        return;
+      }
       if (info.attack || key === "firstimpression") {
         if (key === "firstimpression" && !m.justIn) return;
         if (info.spread) {
@@ -1195,19 +1229,66 @@ export class Solver {
     const ops = info.fx || [];
     if (!ops.length || !ops.every((fx) => RUNNABLE_OPS.has(String(fx.op || "")))) return [];
     const value = this.effectValue(m, info, ops, state, s);
+    // AFTER YOU, QUASH, INSTRUCT (CHAMPIONS_RULES) are priced per target below.
+    const either = this.t.championsOn && ops.some((fx) => fx.target === "any");
     // Worth nothing on this board -- a Recover at full health, a weather already up. The person
     // playing keeps the option anyway (`cap === 0` is their own uncut list, where every legal
     // move belongs); the search drops it, because for the search the board is fixed.
-    if (value <= 0 && cap > 0) return [];
+    if (value <= 0 && cap > 0 && !either) return [];
     const pr = (info.priority || 0) + (m.k.prankster ? 1 : 0);
     const aimed = ops.some((fx) => AIMED_AT_FOE.has(String(fx.target || "")));
     if (!aimed) return [{ kind: EFFECT, slot, ops, move: info.name, target: null, pr, value }];
     const out = [];
+    // AFTER YOU, QUASH, INSTRUCT (CHAMPIONS_RULES): aimed at a foe or at the partner, and worth a
+    // different thing at each -- so each target is priced on its own (`aimedValue`), and the
+    // partner is an action of its own, `partner` its seat (`planFor` reads it).
     state.active[1 - s].forEach((foe, i) => {
       if (!alive(foe)) return;
-      out.push({ kind: EFFECT, slot, ops, move: info.name, target: i, pr, value });
+      const worth = either ? this.aimedValue(m, ops, state, s, foe, false) * this.t.accuracyOf(info, m) : value;
+      if (either && worth <= 0 && cap > 0) return;
+      out.push({ kind: EFFECT, slot, ops, move: info.name, target: i, pr, value: worth });
     });
+    if (either && this.activeCount > 1) {
+      const partner = this.t.partnerOf(m, state.active[s]);
+      if (partner) {
+        const worth = this.aimedValue(m, ops, state, s, partner, true);
+        if (worth > 0 || cap === 0) {
+          out.push({ kind: EFFECT, slot, ops, move: info.name, target: -1, partner: state.active[s].indexOf(partner), pr, value: worth });
+        }
+      }
+    }
     return out;
+  }
+
+  /**
+   * What After You, Quash or Instruct is worth aimed at `at` -- a foe, or the user's partner
+   * (`ally`). A shortlist prior like `effectValue`; the search plays the turn out to find what
+   * it is really worth. After You and Instruct help a partner and do nothing for a foe; Quash
+   * holds a foe back and holds nobody of ours back usefully.
+   */
+  aimedValue(m, ops, state, s, at, ally) {
+    const t = this.t;
+    let value = 0;
+    for (const fx of ops) {
+      if (fx.op === "quash") {
+        // Worth something when the foe would move before the partner it holds up.
+        if (ally) continue;
+        const partner = t.partnerOf(m, state.active[s]);
+        value += partner && t.speed(at, state.board) > t.speed(partner, state.board) ? 2 : 0.5;
+      } else if (fx.op === "after_you") {
+        // Worth something when a foe would otherwise move before the partner.
+        if (!ally) continue;
+        const ahead = state.active[1 - s].some((foe) => alive(foe) && t.speed(foe, state.board) > t.speed(at, state.board));
+        value += ahead ? 2 : 0.5;
+      } else if (fx.op === "instruct") {
+        // The partner's last move again: an attack is worth a lot, a status move a little.
+        if (!ally || !at.lastMove) continue;
+        const info = at.u.moves.find((x) => x?.name === at.lastMove);
+        if (!info) continue;
+        value += info.attack || info.varPower ? (info.spread ? 4 : 3) : 1;
+      }
+    }
+    return value;
   }
 
   /**
@@ -1319,12 +1400,64 @@ export class Solver {
           ? BOARD_WEATHERS[state.board.w] === fx.weather
           : BOARD_TERRAINS[state.board.t] === fx.terrain;
         value += already ? 0 : 3;
+      } else if (fx.op === "haze") {
+        // THE MOVES OF `champions-moves.js` (CHAMPIONS_RULES). Haze: the stages it wipes, theirs
+        // up and ours down counting for it, at the 1.25 a stage `stage` above uses.
+        let net = 0;
+        for (let side = 0; side < 2; side += 1) {
+          for (const x of state.active[side]) {
+            if (!alive(x)) continue;
+            for (const field of ["atk", "spa", "def", "spd", "spe"]) {
+              const stage = Number(x[field]) || 0;
+              net += side === s ? -stage : stage;
+            }
+          }
+        }
+        value += Math.max(0, net) * 1.25;
+      } else if (fx.op === "perish_song") {
+        // A count on everything that hears it, the singer too. Worth most against a side with
+        // nothing left to switch to (no trapping on this site: a Pokemon can always leave) --
+        // and, where it can leave, against one with boosts to lose: leaving is the only way out,
+        // and it leaves its stages behind. Counted 0.6 a stage, half Haze's 1.25, because the
+        // boosts still have up to two turns to work. Without the stages two full benches came
+        // out at nothing, and the search never looked at Perish Song against two +6 attackers.
+        const hears = (x) => alive(x) && !(x.perish > 0) && !x.k.soundProof;
+        const benched = (side) => state.sides[side].some((x) => alive(x) && !state.active[side].includes(x));
+        const stake = (x, side) => {
+          if (!benched(side)) return 5;
+          let up = 0;
+          for (const field of ["atk", "spa", "def", "spd", "spe"]) up += Math.max(0, Number(x[field]) || 0);
+          return 1 + up * 0.6;
+        };
+        const sum = (side) => state.active[side].filter(hears).reduce((total, x) => total + stake(x, side), 0);
+        value += sum(1 - s) - sum(s);
+      } else if (fx.op === "yawn") {
+        // A sleep a turn late, on a foe that can still fall asleep.
+        const takers = foes.filter((f) => !(f.drowsy > 0) && t.statusFree(f) > 0 && !f.k.sleepProof);
+        value += takers.length ? STATUS_WORTH.sleep * 0.6 : 0;
+      } else if (fx.op === "disable") {
+        // The move a foe last used, while there is one and nothing is disabled yet.
+        value += foes.some((f) => f.lastMove && !(f.disabledTurns > 0)) ? 2 : 0;
+      } else if (fx.op === "substitute") {
+        // A quarter of the bar to buy a shield as big, while there is the quarter to pay.
+        if (m.subHp > 0 || m.hp <= 0.25) return 0;
+        value += 3;
+      } else if (fx.op === "ally_switch") {
+        // Its worth is where the foes' moves land, which only playing the turn out can say. A
+        // second one in a row works one time in three, and a board with no roll to hand counts
+        // it as failing -- so, as for Protect, the search leaves it out and the player keeps it.
+        value += t.partnerOf(m, state.active[s]) && !((m.allySwitchChain || 0) > 0) ? 1 : 0;
+      } else if (fx.op === "quash" || fx.op === "after_you" || fx.op === "instruct") {
+        // Priced per target in `aimedValue`.
+        value += 0;
       } else {
         // Everything else the registry can run -- Leech Seed, Pain Split, Psych Up, a pivot,
         // sweeping hazards away. Enough to be looked at, not enough to crowd out an attack.
         value += 2;
       }
     }
+    // MEMENTO (CHAMPIONS_RULES): its user faints once it lands, and was still worth something.
+    if (t.championsOn && info.selfKo === "ifHit") value -= 2 + 8 * Math.max(0, m.hp);
     return value * t.accuracyOf(info, m);
   }
 
@@ -1472,6 +1605,11 @@ export class Solver {
       // entry the move table cannot supply -- so a plan built without them ran a Thunder Wave
       // that did nothing and reported it as a move that failed.
       if (action.kind === EFFECT) entry.ops = action.ops || [];
+      // AIMED AT THE PARTNER (CHAMPIONS_RULES): After You, Quash or Instruct on our own side.
+      if (action.kind === EFFECT && Number.isInteger(action.partner) && action.partner >= 0) {
+        entry.target = state.active[s][action.partner];
+        if (!alive(entry.target) || entry.target === m) continue;
+      }
       if (action.kind === PROTECT) entry.pr = 4;
       if (action.kind === FAKE_OUT) entry.pr = 3;
       if (action.kind === WIDE_GUARD || action.kind === QUICK_GUARD) entry.pr = 3;
@@ -1527,9 +1665,28 @@ export class Solver {
       return Math.min(0.6, (st.brn || 0) * 0.18 + (st.psn || 0) * 0.2 + (st.tox || 0) * 0.28
         + (st.par || 0) * 0.2 + (st.slp || 0) * 0.3 + (st.frz || 0) * 0.3);
     };
-    const total = (list) => list.reduce((sum, m) => sum + Math.max(0, m.hp) * (1 - drag(m)), 0);
+    // THE MOVES OF `champions-moves.js` (CHAMPIONS_RULES), on the same footing. A Perish count
+    // is a knockout coming: close to certain with nowhere to switch to, a tempo cost with
+    // somewhere (there is no trapping on this site). Drowsy is most of a sleep. A Substitute is
+    // a shield worth about what it has left. All three are 0 on every board without them.
+    const URGENCY = [0, 0.9, 0.6, 0.35, 0.2];
+    const doom = (m, benched) => {
+      const p = Math.trunc(Number(m.perish) || 0);
+      if (!(p > 0)) return 0;
+      const u = URGENCY[Math.min(4, p)];
+      return benched ? u * 0.3 : u;
+    };
+    const total = (list, s) => {
+      const benched = list.some((m) => alive(m) && !state.active[s].includes(m));
+      return list.reduce((sum, m) => {
+        const hp = Math.max(0, m.hp);
+        const sleepy = m.drowsy > 0 && !(m.st?.slp > 0) ? 0.2 : 0;
+        const shield = alive(m) ? Math.max(0, Number(m.subHp) || 0) * 0.8 : 0;
+        return sum + hp * (1 - Math.min(0.9, drag(m) + sleepy)) * (1 - doom(m, benched)) + shield;
+      }, 0);
+    };
     const n = Math.max(1, state.sides[0].length, state.sides[1].length);
-    return Math.max(0, Math.min(100, 50 + (50 * (total(state.sides[0]) - total(state.sides[1]))) / n));
+    return Math.max(0, Math.min(100, 50 + (50 * (total(state.sides[0], 0) - total(state.sides[1], 1))) / n));
   }
 
   /**
@@ -1871,7 +2028,7 @@ export class Solver {
     if (board.tr) board.tr -= 1;
     this.t.tickField(board);
     // ...and one turn off any move a Cursed Body shut off (TOURNAMENT_ABILITY_OPS).
-    for (const side of active) for (const m of side) this.t.tickDisable(m);
+    for (const side of active) for (const m of side) this.t.tickDisable(m, events);
     for (const side of active) for (const m of side) this.t.tickVolatiles(m);
     // Standing through a turn spends "just switched in". Nothing used to clear it -- not
     // `refill`, not `fresh` -- so a Pokemon marked just-in was offered Fake Out and First
@@ -2172,7 +2329,8 @@ export class Solver {
         move: a.kind === SWITCH ? a.move : a.move,
         target: a.target >= 0 && state.active[1 - s][a.target]
           ? this.label(state.active[1 - s][a.target].u)
-          : a.kind === HELPING_HAND && state.active[s][a.partner]
+          // The partner, for a Helping Hand and for After You, Quash and Instruct (CHAMPIONS_RULES).
+          : Number.isInteger(a.partner) && a.partner >= 0 && state.active[s][a.partner]
             ? this.label(state.active[s][a.partner].u)
             : "",
         kind: a.kind,
@@ -2218,7 +2376,7 @@ export class Solver {
         // (TOURNAMENT_LAST_RESORT). Only a carrier ever writes it, so no other key moves.
         // `k`: inside Dondozo's mouth (TOURNAMENT_COMMANDER) -- no action and no target, which is
         // a different node from the same Pokemon standing free.
-        ? `${m.u.id}${m.out ? "x" : ""}${m.justIn ? "j" : ""}${m.guardedLast ? "g" : ""}${m.charging ? `c${m.charging}` : ""}${m.charged ? "e" : ""}${m.u.lastResortSlot >= 0 && this.t.lastResortReadyFor?.(m) ? "r" : ""}${m.commanding ? "k" : ""}`
+        ? `${m.u.id}${m.out ? "x" : ""}${m.justIn ? "j" : ""}${m.guardedLast ? "g" : ""}${m.charging ? `c${m.charging}` : ""}${m.charged ? "e" : ""}${m.u.lastResortSlot >= 0 && this.t.lastResortReadyFor?.(m) ? "r" : ""}${m.commanding ? "k" : ""}${m.subHp > 0 ? "s" : ""}${m.disabledTurns > 0 ? `d${m.disabledSlot}` : ""}`
         : "-")).join("."));
       parts.push(state.sides[s].map((m) => `${m.u.id}${m.out ? "x" : ""}`).join("."));
     }
@@ -2635,7 +2793,9 @@ export class Solver {
           move: a.move,
           target: a.target >= 0 && state.active[1 - s][a.target]
             ? this.label(state.active[1 - s][a.target].u)
-            : a.kind === HELPING_HAND && state.active[s][a.partner]
+            // The partner, for a Helping Hand -- and for After You, Quash and Instruct
+            // (CHAMPIONS_RULES), whose EFFECT action carries the partner's seat the same way.
+            : Number.isInteger(a.partner) && a.partner >= 0 && state.active[s][a.partner]
               ? this.label(state.active[s][a.partner].u)
               : "",
           kind: a.kind,

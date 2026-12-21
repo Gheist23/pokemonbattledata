@@ -207,8 +207,11 @@ const armarouge = setFor("Armarouge");
   const raw = code.filter((l) => /\b(h|hit|fakeHit)\.self\b/.test(l) && !/selfRollOn/.test(l));
   ok("every owe site goes through selfShare, none reads hit.self", raw.length === 0,
     JSON.stringify(raw.map((l) => l.trim())));
+  // Five owe sites, and since 21 Dec 2026 a sixth reader: `hitSubstitute` scales the share to
+  // what a Substitute took (CHAMPIONS_RULES), and the owe sites then read that through
+  // `selfShare` like any other.
   const shares = code.filter((l) => /this\.selfShare\(/.test(l));
-  ok("and there are the five of them", shares.length === 5, String(shares.length));
+  ok("and there are the six of them", shares.length === 6, String(shares.length));
   ok("selfFull is published exactly once", code.filter((l) => /selfFull =/.test(l)).length === 1);
 }
 

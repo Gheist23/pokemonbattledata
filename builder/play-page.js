@@ -543,15 +543,18 @@ function renderTeamCard(options, custom) {
       custom ? null : h("p", { class: "bd-play-note" },
         "On the ladder a team is what it is made of. Change a move, an item or a Pokémon and "
         + "it goes on as a new team, at the starting rating with no games behind it."),
-      // SAID OUT LOUD, because a player who brings Perish Song and watches it do nothing learns
-      // the wrong thing about their team. This engine has no trapping of any kind -- Perish
-      // Song, Shadow Tag, Arena Trap, Mean Look -- and a move that does nothing here is not a
-      // move that does nothing in the game. It belongs on the setup screen rather than in the
-      // log, because by the time it matters the turn has already been wasted.
+      // SAID OUT LOUD, because a player who brings a trapper and watches it do nothing learns
+      // the wrong thing about their team. This engine has no trapping of any kind -- Shadow
+      // Tag, Arena Trap, Mean Look -- and a move that does nothing here is not a move that does
+      // nothing in the game. Perish Song itself counts down and knocks out since 21 Dec 2026
+      // (CHAMPIONS_RULES), but without trapping anything can switch out of its count. It
+      // belongs on the setup screen rather than in the log, because by the time it matters the
+      // turn has already been wasted.
       h("p", { class: "bd-play-note" },
-        "Not modelled here: trapping. Perish Song, Shadow Tag, Arena Trap and Mean Look do "
-        + "nothing in this game, so a team built around them will read worse here than it "
-        + "plays. Everything else the Team Evaluation prices is priced the same way.")),
+        "Not modelled here: trapping. Shadow Tag, Arena Trap and Mean Look do nothing in this "
+        + "game, so a Pokémon can always switch out of a Perish Song count, and a team built "
+        + "around trapping will read worse here than it plays. Everything else the Team "
+        + "Evaluation prices is priced the same way.")),
     state.team.length ? null : h("p", { class: "bd-play-note" }, "Pick a team to go on."),
     h("div", { class: "bd-play-team-grid" }, state.team.map((set, index) => renderTeamSlot(set, index))),
     h("div", { class: "bd-play-team-actions" },
@@ -1530,8 +1533,9 @@ function renderMon(mon, side, position) {
     if (stage) chips.push(`${label} ${stage > 0 ? "+" : ""}${stage}`);
   }
   const targeting = state.targeting;
-  const canTarget = Boolean(targeting) && !state.animating && side === 1 && !mon.out
-    && targeting.targets.includes(position);
+  // A foe, or -- for After You, Quash and Instruct (CHAMPIONS_RULES) -- the partner beside it.
+  const canTarget = Boolean(targeting) && !state.animating && !mon.out
+    && (side === 1 ? targeting.targets.includes(position) : (targeting.allies || []).includes(position));
   return h("button", {
     type: "button",
     // The animation finds a Pokemon by these two: the side it is on and its tag, which stays the
@@ -1540,7 +1544,7 @@ function renderMon(mon, side, position) {
     "data-tag": String(mon.tag),
     class: `bd-play-mon${mon.out ? " down" : ""} active${canTarget ? " targetable" : ""}`,
     disabled: state.animating && !canTarget ? true : undefined,
-    onclick: canTarget ? () => chooseTarget(position) : () => showMon(state.view, side, mon.tag),
+    onclick: canTarget ? () => chooseTarget(position, side) : () => showMon(state.view, side, mon.tag),
     title: canTarget ? undefined : `Look at ${mon.name || mon.species}`,
   },
   // No item: `data.sprite` runs it through `battleForm`, which draws a Mega Stone holder as its
@@ -1558,10 +1562,12 @@ function renderMon(mon, side, position) {
 
 // --- choosing a turn -------------------------------------------------------------------------------
 
-function chooseTarget(position) {
+function chooseTarget(position, side = 1) {
   const { slot, action } = state.targeting;
+  // On our own side the seat is the action's `partner`, as for a Helping Hand.
   const pick = state.options[slot].actions.find((a) => a.move === action.move
-    && a.mega === action.mega && a.kind === action.kind && a.target === position);
+    && a.mega === action.mega && a.kind === action.kind
+    && (side === 1 ? a.target === position : a.target < 0 && a.partner === position));
   state.targeting = null;
   if (pick) state.chosen[slot] = pick.id;
   if (pick && askPivot(slot, pick)) return;
@@ -1745,7 +1751,7 @@ function renderSlotChoice(slot, view) {
       h("strong", {}, slot.name),
       picked
         ? h("span", { class: "bd-play-picked" },
-          `${picked.move}${picked.targetName ? ` → ${picked.targetName}` : ""}${picked.mega ? " + Mega" : ""}`)
+          `${picked.move}${picked.targetName || picked.partnerName ? ` → ${picked.targetName || picked.partnerName}` : ""}${picked.mega ? " + Mega" : ""}`)
         : h("span", { class: "bd-play-picked none" }, "nothing chosen"),
       canMega
         ? h("button", {
@@ -1816,13 +1822,15 @@ function renderSlotChoice(slot, view) {
             return;
           }
           const targets = group.filter((a) => a.target >= 0).map((a) => a.target);
-          if (targets.length > 1) {
+          // AFTER YOU, QUASH, INSTRUCT (CHAMPIONS_RULES): the partner is one of the targets.
+          const allies = group.filter((a) => a.target < 0 && a.ops && Number.isInteger(a.partner)).map((a) => a.partner);
+          if (targets.length + allies.length > 1) {
             // The old choice goes NOW, not when a target is picked. Without this the slot still
             // held the move being replaced, so `turnReady` counted it as chosen -- and the last
             // click of a turn started it with the OLD move while a prompt for the new one was
             // still on screen.
             state.chosen[slot.position] = undefined; if (state.pivoting?.slot === slot.position) state.pivoting = null;
-            state.targeting = { slot: slot.position, action: first, targets };
+            state.targeting = { slot: slot.position, action: first, targets, allies };
             render();
             return;
           }

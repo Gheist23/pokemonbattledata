@@ -865,6 +865,9 @@ export class PlayGame {
           intoName: a.into !== undefined && a.into !== null && this.state.sides[0][a.into]
             ? this.solver.label(this.state.sides[0][a.into].u) : "",
           partner: a.partner ?? null,
+          // AIMED AT THE PARTNER (CHAMPIONS_RULES): After You, Quash or Instruct on our own side.
+          partnerName: a.ops && Number.isInteger(a.partner) && this.state.active[0][a.partner]
+            ? this.solver.label(this.state.active[0][a.partner].u) : "",
           pr: a.pr ?? 0,
           // A choice that only sometimes works says how often (a Protect straight after one).
           odds: a.odds || "",
@@ -1012,6 +1015,20 @@ export class PlayGame {
       encoreTurns: m.encoreTurns > 0 ? m.encoreTurns : 0,
       faintedAllies: this.faintedOn(side),
       timesHit: m.timesHit || 0,
+      // THE MOVES OF `champions-moves.js` (CHAMPIONS_RULES), each a scalar on the Pokemon: a
+      // Perish Song's count, a Yawn's drowsiness, a Substitute's health (a share of max HP), a
+      // move shut off by Disable or Cursed Body -- by NAME, as `choiceLock` is -- and its turns,
+      // Ally Switch's run, and how the last move was used (Instruct repeats it). Without them
+      // the opponent searched a board with no Substitute up and no count running.
+      perish: m.perish || 0,
+      drowsy: m.drowsy || 0,
+      subHp: Math.max(0, Number(m.subHp) || 0),
+      disabledMove: m.disabledTurns > 0 ? (m.u?.moves?.[m.disabledSlot]?.name || "") : "",
+      disabledTurns: m.disabledTurns > 0 ? m.disabledTurns : 0,
+      allySwitchChain: m.allySwitchChain || 0,
+      lastKind: m.lastKind || 0,
+      lastAimS: Number.isInteger(m.lastAimS) ? m.lastAimS : -1,
+      lastAimSeat: Number.isInteger(m.lastAimSeat) ? m.lastAimSeat : -1,
       // The moves it has used since it came in, by NAME (TOURNAMENT_LAST_RESORT): a rolled set's
       // slots are not the live set's, and a name it does not carry simply matches nothing.
       // Without this every board the opponent searched handed its Last Resort back to waiting,
@@ -1789,6 +1806,15 @@ export class PlayGame {
       watch.last = step;
       events.push(step);
       const landed = was.apply(this, args);
+      if (target && landed === "sub") {
+        // INTO A SUBSTITUTE (CHAMPIONS_RULES): the move landed, on the substitute. No hit on
+        // the Pokemon -- its bar does not move -- and the `subhit` or `subbroke` event the
+        // engine pushed next says it.
+        step.landed = false;
+        step.refused = "substitute";
+        step.to = target.hp;
+        return landed;
+      }
       if (target) {
         step.landed = Boolean(landed);
         step.to = target.hp;
@@ -2323,6 +2349,39 @@ export class PlayGame {
         faint(victim);
         continue;
       }
+      // A SUBSTITUTE is paid for at once (CHAMPIONS_RULES): the move's line, then the bar.
+      if (event.kind === "substitute") {
+        const m = this.monFor(event.actor, event.s);
+        ensureMove(m);
+        if (m) {
+          const key = seatKey(m.s, m.tag);
+          const to = percent(event.to);
+          const from = hp.has(key) ? hp.get(key) : percent(event.from);
+          steps.push({ kind: "residual", side: m.s, tag: m.tag, from, to, cause: "substitute", causes: [] });
+          hp.set(key, to);
+        }
+        continue;
+      }
+      // EXPLOSION, MEMENTO (CHAMPIONS_RULES): the user faints, before the Pokemon it took down
+      // (the engine puts this event in front of their knockouts).
+      if (event.kind === "selfko") {
+        const m = this.monFor(event.actor, event.s);
+        ensureMove(m);
+        if (m) hp.set(seatKey(m.s, m.tag), 0);
+        faint(m);
+        continue;
+      }
+      // A PERISH COUNT (CHAMPIONS_RULES): said every turn, and at 0 its Pokemon faints.
+      if (event.kind === "perish") {
+        const m = this.monFor(event.actor, event.s);
+        const text = this.noteFor(event);
+        if (text) steps.push(m ? { kind: "note", text, side: m.s, tag: m.tag } : { kind: "note", text });
+        if (m && !(Number(event.value) > 0)) {
+          hp.set(seatKey(m.s, m.tag), 0);
+          faint(m);
+        }
+        continue;
+      }
       if (event.kind === "recoil" || event.kind === "residual" || event.kind === "burnout") {
         const victim = this.monFor(event.actor, event.s);
         if (victim) {
@@ -2390,6 +2449,24 @@ export class PlayGame {
       // Pokemon did nothing and here is why", animation and all.
       // AN ENCORE CHANGED THE MOVE before its Pokemon acted (CHAMPIONS_RULES): what it will be
       // announced as using is the move it must repeat, at the target the game drew.
+      // A SECOND MOVE IN ONE TURN (CHAMPIONS_RULES): Instruct, or the Pokemon's own move after
+      // an instructed one. Announced afresh, as the move it now is.
+      if (event.kind === "again") {
+        const m = this.monFor(event.actor, event.s);
+        if (m && declared?.[m.s]) {
+          const aim = event.target && event.targetS >= 0 ? this.monFor(event.target, event.targetS) : null;
+          const info = this.solver.t.moveInfo(event.move);
+          declared[m.s].set(m.tag, {
+            move: event.move,
+            attack: Boolean(info && (info.damaging || info.varPower)),
+            spread: Boolean(event.spread),
+            shared: Boolean(!aim && this.solver.t.splitsHits(info)),
+            target: aim ? { side: aim.s, tag: aim.tag } : null,
+          });
+          moved.delete(seatKey(m.s, m.tag));
+        }
+        continue;
+      }
       if (event.kind === "encored") {
         const m = this.monFor(event.actor, event.s);
         if (m && declared?.[m.s]) {
@@ -2484,8 +2561,14 @@ export class PlayGame {
       // to sit below `if (!text) continue`, so the moment Wide Guard's note was removed as a
       // duplicate its move step went with it and the move vanished from the log entirely.
       if (ACTING.has(event.kind)) ensureMove(actor);
+      // AN EFFECT MOVE ALREADY ANNOUNCED by a stage it moved (Haze, CHAMPIONS_RULES): the step
+      // "X used Haze" is out, so a note with nothing more to say would only repeat it.
+      if (event.kind === "effect" && actor && moved.has(seatKey(actor.s, actor.tag)) && !(event.did || []).length) continue;
       const text = this.noteFor(event);
       if (text) steps.push(actor ? { kind: "note", text, side: actor.s, tag: actor.tag } : { kind: "note", text });
+      // An effect move's note IS its "X used Y" (CHAMPIONS_RULES): what the move then did -- a
+      // Substitute's bar, Memento's faint -- must not announce the move a second time.
+      if (event.kind === "effect" && text && actor) moved.add(seatKey(actor.s, actor.tag));
       for (const change of event.stages || []) {
         for (const one of change.moved || []) {
           steps.push({
@@ -2686,6 +2769,24 @@ export class PlayGame {
       case "quickguard": return "";
       case "trickroom": return `${by} turned Trick Room ${event.on ? "on" : "off"}`;
       case "redirect": return `${by} drew the attacks in`;
+      // THE MOVES OF `champions-moves.js` (CHAMPIONS_RULES), in the game's own words. Each comes
+      // after the move's own line ("X used Haze"), which the `effect` event says.
+      case "haze": return "All stat changes were eliminated!";
+      case "perishsong": return "All Pokémon that heard the song will faint in three turns!";
+      case "perish": return `${by}'s perish count fell to ${Math.max(0, Number(event.value) || 0)}.`;
+      case "yawn": return `${by} made ${name(event.target)} drowsy!`;
+      case "disable": return `${name(event.target)}'s ${event.move} was disabled!`;
+      case "disabled": return `${by}'s ${event.move} is disabled!`;
+      case "disableend": return `${by} is no longer disabled!`;
+      case "subfail": return event.why === "has"
+        ? `${by} already has a substitute!`
+        : `${by} does not have enough HP left to make a substitute!`;
+      case "subhit": return `The substitute took damage for ${by}!`;
+      case "subbroke": return `${by}'s substitute faded!`;
+      case "allyswitch": return `${by} and ${name(event.target)} switched places!`;
+      case "quashed": return `${name(event.target)}'s move was postponed!`;
+      case "afteryou": return `${name(event.target)} took the kind offer!`;
+      case "instruct": return `${name(event.target)} followed ${by}'s instructions!`;
       default: return "";
     }
   }

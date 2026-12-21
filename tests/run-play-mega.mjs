@@ -180,7 +180,13 @@ if (holders.length === 2) {
       JSON.stringify(after.map((a) => Boolean(a.mega))));
 
     // ...and it really evolves, on the board, which is the thing the player was watching for.
-    const names = [0, 1].map((i) => `${game.state.active[0][i].u.species}/${game.state.active[0][i].u.form}`);
+    // THE TWO WHO STOOD THERE, held from before the turn. `applyMegas` swaps the unit on the
+    // same board entry, so its form can be read after the turn even if it was knocked out.
+    // Reading the SEAT read whoever came in instead: on 21 Dec 2026 the library's first team
+    // knocked out both leads on turn 1, the seat-1 check saw the replacement Sneasler, and the
+    // seat-0 check passed on the replacement Rillaboom, which proved nothing.
+    const stood = [0, 1].map((i) => game.state.active[0][i]);
+    const names = stood.map((m) => `${m.u.species}/${m.u.form}`);
     const foeOptions = [0, 1].map((p) => solver.slotCandidates(game.state, 1, p, { cap: 0 }));
     // THE CANDIDATES ARE THE JOINT. `resolve` plans both sides itself, so wrapping these in
     // `planFor` first handed it a plan where it wanted a joint: `planFor` reads
@@ -188,10 +194,10 @@ if (holders.length === 2) {
     // dropped on the floor. The opponent did NOTHING in this harness, which is why our side
     // swept every game and a knockout was so hard to come by.
     game.resolve(after, foeOptions.map((l) => l[0]).filter(Boolean));
-    const nowForm = (i) => String(game.state.active[0][i]?.u?.form || "");
-    ok("seat 1 is the one standing in its Mega form", /^mega\b/i.test(nowForm(1)),
+    const nowForm = (i) => String(stood[i]?.u?.form || "");
+    ok("seat 1's Pokemon is the one in its Mega form", /^mega\b/i.test(nowForm(1)),
       `${names[1]} -> ${nowForm(1)}`);
-    ok("and seat 0 is still its base form", !/^mega\b/i.test(nowForm(0)), `${names[0]} -> ${nowForm(0)}`);
+    ok("and seat 0's is still in its base form", !/^mega\b/i.test(nowForm(0)), `${names[0]} -> ${nowForm(0)}`);
     ok("the side's one Mega Evolution is spent", game.state.megaUsed[0] === true);
     notes.push(`armed seat 1: ${names[1]} -> ${nowForm(1)}, seat 0 stayed ${nowForm(0)}`);
   }

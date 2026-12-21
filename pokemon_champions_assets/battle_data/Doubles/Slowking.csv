@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Slowking,210,move,1,Trick Room,83.3%,,,,,,,,
 Slowking,210,move,2,Scald,57.7%,,,,,,,,
-Slowking,210,move,3,Chilly Reception,38.9%,,,,,,,,
-Slowking,210,move,4,Psychic,33.1%,,,,,,,,
-Slowking,210,move,5,Protect,23.6%,,,,,,,,
-Slowking,210,move,6,Expanding Force,23.0%,,,,,,,,
-Slowking,210,move,7,Heal Pulse,16.5%,,,,,,,,
-Slowking,210,move,8,Muddy Water,13.8%,,,,,,,,
+Slowking,210,move,3,Chilly Reception,38.8%,,,,,,,,
+Slowking,210,move,4,Psychic,33.2%,,,,,,,,
+Slowking,210,move,5,Protect,23.7%,,,,,,,,
+Slowking,210,move,6,Expanding Force,22.8%,,,,,,,,
+Slowking,210,move,7,Heal Pulse,16.6%,,,,,,,,
+Slowking,210,move,8,Muddy Water,13.9%,,,,,,,,
 Slowking,210,move,9,Surf,12.1%,,,,,,,,
-Slowking,210,move,10,Flamethrower,11.7%,,,,,,,,
-Slowking,210,held_item,1,Leftovers,21.9%,,,,,,,,
-Slowking,210,held_item,2,Sitrus Berry,19.9%,,,,,,,,
-Slowking,210,held_item,3,Life Orb,12.1%,,,,,,,,
-Slowking,210,held_item,4,Colbur Berry,8.8%,,,,,,,,
+Slowking,210,move,10,Flamethrower,11.6%,,,,,,,,
+Slowking,210,held_item,1,Leftovers,21.8%,,,,,,,,
+Slowking,210,held_item,2,Sitrus Berry,20.1%,,,,,,,,
+Slowking,210,held_item,3,Life Orb,11.9%,,,,,,,,
+Slowking,210,held_item,4,Colbur Berry,8.7%,,,,,,,,
 Slowking,210,held_item,5,Focus Sash,7.9%,,,,,,,,
-Slowking,210,held_item,6,Rindo Berry,4.1%,,,,,,,,
+Slowking,210,held_item,6,Rindo Berry,4.4%,,,,,,,,
 Slowking,210,held_item,7,Rocky Helmet,2.8%,,,,,,,,
-Slowking,210,held_item,8,Bright Powder,2.8%,,,,,,,,
-Slowking,210,held_item,9,Mental Herb,2.7%,,,,,,,,
+Slowking,210,held_item,8,Mental Herb,2.7%,,,,,,,,
+Slowking,210,held_item,9,Bright Powder,2.7%,,,,,,,,
 Slowking,210,held_item,10,Weakness Policy,1.9%,,,,,,,,
 Slowking,210,teammate,1,Regice,,,,,,,,,
 Slowking,210,teammate,2,Indeedee-F,,,,,,,,,
@@ -29,26 +29,26 @@ Slowking,210,teammate,7,Golisopod,,,,,,,,,
 Slowking,210,teammate,8,Glimmora,,,,,,,,,
 Slowking,210,teammate,9,Metagross,,,,,,,,,
 Slowking,210,teammate,10,Sinistcha,,,,,,,,,
-Slowking,210,stat_alignment,1,Quiet,32.7%,Sp. Atk,Speed,,,,,,
-Slowking,210,stat_alignment,2,Relaxed,22.1%,Defense,Speed,,,,,,
-Slowking,210,stat_alignment,3,Sassy,13.9%,Sp. Def,Speed,,,,,,
-Slowking,210,stat_alignment,4,Modest,13.2%,Sp. Atk,Attack,,,,,,
-Slowking,210,stat_alignment,5,Bold,9.7%,Defense,Attack,,,,,,
-Slowking,210,stat_alignment,6,Calm,5.5%,Sp. Def,Attack,,,,,,
-Slowking,210,stat_alignment,7,Impish,1.1%,Defense,Sp. Atk,,,,,,
+Slowking,210,stat_alignment,1,Quiet,32.6%,Sp. Atk,Speed,,,,,,
+Slowking,210,stat_alignment,2,Relaxed,22.3%,Defense,Speed,,,,,,
+Slowking,210,stat_alignment,3,Sassy,13.8%,Sp. Def,Speed,,,,,,
+Slowking,210,stat_alignment,4,Modest,13.0%,Sp. Atk,Attack,,,,,,
+Slowking,210,stat_alignment,5,Bold,9.8%,Defense,Attack,,,,,,
+Slowking,210,stat_alignment,6,Calm,5.6%,Sp. Def,Attack,,,,,,
+Slowking,210,stat_alignment,7,Impish,1.0%,Defense,Sp. Atk,,,,,,
 Slowking,210,stat_alignment,8,Careful,0.8%,Sp. Def,Sp. Atk,,,,,,
 Slowking,210,stat_alignment,9,Adamant,0.3%,Attack,Sp. Atk,,,,,,
 Slowking,210,stat_alignment,10,Mild,0.2%,Sp. Atk,Defense,,,,,,
-Slowking,210,stat_points,1,,12.4%,,,32,0,32,0,2,0
-Slowking,210,stat_points,2,,8.6%,,,32,0,2,32,0,0
-Slowking,210,stat_points,3,,7.2%,,,29,0,5,32,0,0
+Slowking,210,stat_points,1,,12.5%,,,32,0,32,0,2,0
+Slowking,210,stat_points,2,,8.5%,,,32,0,2,32,0,0
+Slowking,210,stat_points,3,,7.1%,,,29,0,5,32,0,0
 Slowking,210,stat_points,4,,5.1%,,,0,0,32,32,2,0
-Slowking,210,stat_points,5,,4.5%,,,32,0,0,32,2,0
-Slowking,210,stat_points,6,,4.3%,,,32,0,2,0,32,0
+Slowking,210,stat_points,5,,4.7%,,,32,0,0,32,2,0
+Slowking,210,stat_points,6,,4.2%,,,32,0,2,0,32,0
 Slowking,210,stat_points,7,,3.4%,,,32,0,32,2,0,0
-Slowking,210,stat_points,8,,3.4%,,,2,0,32,32,0,0
+Slowking,210,stat_points,8,,3.3%,,,2,0,32,32,0,0
 Slowking,210,stat_points,9,,2.6%,,,32,0,26,0,8,0
-Slowking,210,stat_points,10,,2.3%,,,32,0,14,0,20,0
-Slowking,210,ability,1,Regenerator,75.8%,,,,,,,,
-Slowking,210,ability,2,Oblivious,17.9%,,,,,,,,
-Slowking,210,ability,3,Own Tempo,6.4%,,,,,,,,
+Slowking,210,stat_points,10,,2.2%,,,32,0,14,0,20,0
+Slowking,210,ability,1,Regenerator,75.7%,,,,,,,,
+Slowking,210,ability,2,Oblivious,18.0%,,,,,,,,
+Slowking,210,ability,3,Own Tempo,6.3%,,,,,,,,

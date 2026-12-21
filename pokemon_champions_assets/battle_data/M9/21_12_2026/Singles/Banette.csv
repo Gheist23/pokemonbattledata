@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Banette,85,move,1,Destiny Bond,97.6%,,,,,,,,
 Banette,85,move,2,Poltergeist,96.6%,,,,,,,,
-Banette,85,move,3,Encore,69.1%,,,,,,,,
+Banette,85,move,3,Encore,69.0%,,,,,,,,
 Banette,85,move,4,Shadow Sneak,57.6%,,,,,,,,
 Banette,85,move,5,Taunt,27.1%,,,,,,,,
 Banette,85,move,6,Will-O-Wisp,15.9%,,,,,,,,
@@ -29,8 +29,8 @@ Banette,85,teammate,7,Archaludon,,,,,,,,,
 Banette,85,teammate,8,Mimikyu,,,,,,,,,
 Banette,85,teammate,9,Blaziken,,,,,,,,,
 Banette,85,teammate,10,Heatran,,,,,,,,,
-Banette,85,stat_alignment,1,Adamant,74.0%,Attack,Sp. Atk,,,,,,
-Banette,85,stat_alignment,2,Brave,18.2%,Attack,Speed,,,,,,
+Banette,85,stat_alignment,1,Adamant,73.9%,Attack,Sp. Atk,,,,,,
+Banette,85,stat_alignment,2,Brave,18.3%,Attack,Speed,,,,,,
 Banette,85,stat_alignment,3,Jolly,1.8%,Speed,Sp. Atk,,,,,,
 Banette,85,stat_alignment,4,Lonely,1.1%,Attack,Defense,,,,,,
 Banette,85,stat_alignment,5,Careful,0.9%,Sp. Def,Sp. Atk,,,,,,
@@ -39,10 +39,10 @@ Banette,85,stat_alignment,7,Impish,0.9%,Defense,Sp. Atk,,,,,,
 Banette,85,stat_alignment,8,Sassy,0.7%,Sp. Def,Speed,,,,,,
 Banette,85,stat_alignment,9,Relaxed,0.4%,Defense,Speed,,,,,,
 Banette,85,stat_alignment,10,Hasty,0.3%,Speed,Defense,,,,,,
-Banette,85,stat_points,1,,30.9%,,,32,32,2,0,0,0
+Banette,85,stat_points,1,,31.0%,,,32,32,2,0,0,0
 Banette,85,stat_points,2,,12.6%,,,32,32,0,0,2,0
-Banette,85,stat_points,3,,11.3%,,,32,32,0,0,0,2
-Banette,85,stat_points,4,,5.1%,,,2,32,0,0,0,32
+Banette,85,stat_points,3,,11.2%,,,32,32,0,0,0,2
+Banette,85,stat_points,4,,5.0%,,,2,32,0,0,0,32
 Banette,85,stat_points,5,,3.9%,,,32,32,1,0,1,0
 Banette,85,stat_points,6,,1.7%,,,26,30,0,0,0,10
 Banette,85,stat_points,7,,1.4%,,,32,32,0,0,0,0

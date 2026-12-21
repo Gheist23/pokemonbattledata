@@ -1,6 +1,6 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Latias,15,move,1,Mist Ball,76.0%,,,,,,,,
-Latias,15,move,2,Calm Mind,63.0%,,,,,,,,
+Latias,15,move,2,Calm Mind,62.9%,,,,,,,,
 Latias,15,move,3,Recover,62.8%,,,,,,,,
 Latias,15,move,4,Mystical Fire,52.5%,,,,,,,,
 Latias,15,move,5,Draco Meteor,31.4%,,,,,,,,
@@ -8,7 +8,7 @@ Latias,15,move,6,Aura Sphere,23.4%,,,,,,,,
 Latias,15,move,7,Thunderbolt,15.5%,,,,,,,,
 Latias,15,move,8,Psyshock,14.5%,,,,,,,,
 Latias,15,move,9,Ice Beam,10.0%,,,,,,,,
-Latias,15,move,10,Healing Wish,9.1%,,,,,,,,
+Latias,15,move,10,Healing Wish,9.2%,,,,,,,,
 Latias,15,held_item,1,Latiasite,54.2%,,,,,,,,
 Latias,15,held_item,2,Choice Specs,17.1%,,,,,,,,
 Latias,15,held_item,3,Rocky Helmet,8.4%,,,,,,,,
@@ -30,7 +30,7 @@ Latias,15,teammate,8,Mimikyu,,,,,,,,,
 Latias,15,teammate,9,Gliscor,,,,,,,,,
 Latias,15,teammate,10,Regieleki,,,,,,,,,
 Latias,15,stat_alignment,1,Timid,62.4%,Speed,Attack,,,,,,
-Latias,15,stat_alignment,2,Bold,20.6%,Defense,Attack,,,,,,
+Latias,15,stat_alignment,2,Bold,20.5%,Defense,Attack,,,,,,
 Latias,15,stat_alignment,3,Modest,10.6%,Sp. Atk,Attack,,,,,,
 Latias,15,stat_alignment,4,Calm,6.2%,Sp. Def,Attack,,,,,,
 Latias,15,stat_alignment,5,Impish,0.0%,Defense,Sp. Atk,,,,,,
@@ -45,7 +45,7 @@ Latias,15,stat_points,3,,7.1%,,,32,0,2,0,0,32
 Latias,15,stat_points,4,,6.5%,,,32,0,32,0,2,0
 Latias,15,stat_points,5,,3.6%,,,32,0,9,0,0,25
 Latias,15,stat_points,6,,3.1%,,,32,0,32,0,0,2
-Latias,15,stat_points,7,,3.0%,,,32,0,0,1,1,32
+Latias,15,stat_points,7,,2.9%,,,32,0,0,1,1,32
 Latias,15,stat_points,8,,2.0%,,,32,0,32,2,0,0
 Latias,15,stat_points,9,,1.9%,,,4,0,4,31,0,27
 Latias,15,stat_points,10,,1.6%,,,32,0,1,1,0,32

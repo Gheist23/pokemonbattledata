@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Froslass,90,move,1,Blizzard,94.8%,,,,,,,,
+Froslass,90,move,1,Blizzard,94.7%,,,,,,,,
 Froslass,90,move,2,Shadow Ball,77.6%,,,,,,,,
-Froslass,90,move,3,Aurora Veil,57.2%,,,,,,,,
+Froslass,90,move,3,Aurora Veil,57.1%,,,,,,,,
 Froslass,90,move,4,Thunderbolt,48.6%,,,,,,,,
 Froslass,90,move,5,Destiny Bond,35.1%,,,,,,,,
 Froslass,90,move,6,Will-O-Wisp,20.4%,,,,,,,,
@@ -29,7 +29,7 @@ Froslass,90,teammate,7,Dragonite,,,,,,,,,
 Froslass,90,teammate,8,Basculegion,,,,,,,,,
 Froslass,90,teammate,9,Regieleki,,,,,,,,,
 Froslass,90,teammate,10,Mimikyu,,,,,,,,,
-Froslass,90,stat_alignment,1,Timid,79.5%,Speed,Attack,,,,,,
+Froslass,90,stat_alignment,1,Timid,79.4%,Speed,Attack,,,,,,
 Froslass,90,stat_alignment,2,Modest,15.4%,Sp. Atk,Attack,,,,,,
 Froslass,90,stat_alignment,3,Bold,1.8%,Defense,Attack,,,,,,
 Froslass,90,stat_alignment,4,Hasty,0.8%,Speed,Defense,,,,,,
@@ -42,10 +42,10 @@ Froslass,90,stat_alignment,10,Naive,0.2%,Speed,Sp. Def,,,,,,
 Froslass,90,stat_points,1,,48.3%,,,2,0,0,32,0,32
 Froslass,90,stat_points,2,,6.3%,,,0,0,2,32,0,32
 Froslass,90,stat_points,3,,4.3%,,,0,0,0,32,2,32
-Froslass,90,stat_points,4,,2.7%,,,14,0,0,20,0,32
+Froslass,90,stat_points,4,,2.6%,,,14,0,0,20,0,32
 Froslass,90,stat_points,5,,2.2%,,,4,0,0,32,0,30
-Froslass,90,stat_points,6,,1.6%,,,32,0,5,6,0,23
-Froslass,90,stat_points,7,,1.6%,,,0,0,1,32,1,32
+Froslass,90,stat_points,6,,1.6%,,,0,0,1,32,1,32
+Froslass,90,stat_points,7,,1.6%,,,32,0,5,6,0,23
 Froslass,90,stat_points,8,,1.5%,,,32,0,0,2,0,32
 Froslass,90,stat_points,9,,1.1%,,,0,0,0,32,0,32
 Froslass,90,stat_points,10,,0.8%,,,8,0,1,32,0,25

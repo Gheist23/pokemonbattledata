@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dedenne,256,move,1,Dazzling Gleam,64.4%,,,,,,,,
-Dedenne,256,move,2,Protect,61.0%,,,,,,,,
-Dedenne,256,move,3,Thunderbolt,48.4%,,,,,,,,
-Dedenne,256,move,4,Entrainment,24.7%,,,,,,,,
-Dedenne,256,move,5,Super Fang,20.8%,,,,,,,,
-Dedenne,256,move,6,Electroweb,20.4%,,,,,,,,
-Dedenne,256,move,7,Helping Hand,18.8%,,,,,,,,
+Dedenne,256,move,1,Dazzling Gleam,64.3%,,,,,,,,
+Dedenne,256,move,2,Protect,60.7%,,,,,,,,
+Dedenne,256,move,3,Thunderbolt,47.5%,,,,,,,,
+Dedenne,256,move,4,Entrainment,24.6%,,,,,,,,
+Dedenne,256,move,5,Electroweb,21.4%,,,,,,,,
+Dedenne,256,move,6,Super Fang,20.6%,,,,,,,,
+Dedenne,256,move,7,Helping Hand,19.0%,,,,,,,,
 Dedenne,256,move,8,Parabolic Charge,15.7%,,,,,,,,
-Dedenne,256,move,9,Nuzzle,15.6%,,,,,,,,
-Dedenne,256,move,10,Endeavor,15.4%,,,,,,,,
-Dedenne,256,held_item,1,Sitrus Berry,39.5%,,,,,,,,
-Dedenne,256,held_item,2,Focus Sash,18.7%,,,,,,,,
-Dedenne,256,held_item,3,Life Orb,12.2%,,,,,,,,
-Dedenne,256,held_item,4,Choice Specs,7.2%,,,,,,,,
-Dedenne,256,held_item,5,Fairy Feather,4.1%,,,,,,,,
-Dedenne,256,held_item,6,Choice Scarf,4.0%,,,,,,,,
+Dedenne,256,move,9,Nuzzle,15.7%,,,,,,,,
+Dedenne,256,move,10,Endeavor,15.1%,,,,,,,,
+Dedenne,256,held_item,1,Sitrus Berry,40.3%,,,,,,,,
+Dedenne,256,held_item,2,Focus Sash,18.4%,,,,,,,,
+Dedenne,256,held_item,3,Life Orb,11.9%,,,,,,,,
+Dedenne,256,held_item,4,Choice Specs,7.0%,,,,,,,,
+Dedenne,256,held_item,5,Choice Scarf,4.3%,,,,,,,,
+Dedenne,256,held_item,6,Fairy Feather,4.0%,,,,,,,,
 Dedenne,256,held_item,7,Shuca Berry,3.2%,,,,,,,,
-Dedenne,256,held_item,8,Magnet,1.9%,,,,,,,,
+Dedenne,256,held_item,8,Magnet,1.8%,,,,,,,,
 Dedenne,256,held_item,9,Iron Ball,1.4%,,,,,,,,
 Dedenne,256,held_item,10,Air Balloon,1.1%,,,,,,,,
 Dedenne,256,teammate,1,Charizard,,,,,,,,,
@@ -29,26 +29,26 @@ Dedenne,256,teammate,7,Rillaboom,,,,,,,,,
 Dedenne,256,teammate,8,Mr. Mime,,,,,,,,,
 Dedenne,256,teammate,9,Regieleki,,,,,,,,,
 Dedenne,256,teammate,10,Latios,,,,,,,,,
-Dedenne,256,stat_alignment,1,Modest,51.3%,Sp. Atk,Attack,,,,,,
-Dedenne,256,stat_alignment,2,Timid,37.1%,Speed,Attack,,,,,,
-Dedenne,256,stat_alignment,3,Bold,3.7%,Defense,Attack,,,,,,
-Dedenne,256,stat_alignment,4,Jolly,2.3%,Speed,Sp. Atk,,,,,,
-Dedenne,256,stat_alignment,5,Calm,2.2%,Sp. Def,Attack,,,,,,
-Dedenne,256,stat_alignment,6,Quiet,1.7%,Sp. Atk,Speed,,,,,,
-Dedenne,256,stat_alignment,7,Mild,0.7%,Sp. Atk,Defense,,,,,,
+Dedenne,256,stat_alignment,1,Modest,50.8%,Sp. Atk,Attack,,,,,,
+Dedenne,256,stat_alignment,2,Timid,37.5%,Speed,Attack,,,,,,
+Dedenne,256,stat_alignment,3,Bold,3.8%,Defense,Attack,,,,,,
+Dedenne,256,stat_alignment,4,Calm,2.3%,Sp. Def,Attack,,,,,,
+Dedenne,256,stat_alignment,5,Jolly,2.2%,Speed,Sp. Atk,,,,,,
+Dedenne,256,stat_alignment,6,Quiet,1.6%,Sp. Atk,Speed,,,,,,
+Dedenne,256,stat_alignment,7,Mild,0.6%,Sp. Atk,Defense,,,,,,
 Dedenne,256,stat_alignment,8,Hasty,0.5%,Speed,Defense,,,,,,
 Dedenne,256,stat_alignment,9,Lonely,0.2%,Attack,Defense,,,,,,
 Dedenne,256,stat_alignment,10,Serious,0.2%,,,,,,,,
-Dedenne,256,stat_points,1,,29.5%,,,2,0,0,32,0,32
-Dedenne,256,stat_points,2,,12.0%,,,0,0,2,32,0,32
-Dedenne,256,stat_points,3,,8.7%,,,32,0,32,0,2,0
-Dedenne,256,stat_points,4,,6.9%,,,31,0,3,32,0,0
+Dedenne,256,stat_points,1,,29.1%,,,2,0,0,32,0,32
+Dedenne,256,stat_points,2,,11.7%,,,0,0,2,32,0,32
+Dedenne,256,stat_points,3,,8.5%,,,32,0,32,0,2,0
+Dedenne,256,stat_points,4,,6.8%,,,31,0,3,32,0,0
 Dedenne,256,stat_points,5,,4.5%,,,32,0,2,32,0,0
 Dedenne,256,stat_points,6,,3.6%,,,0,0,0,32,2,32
-Dedenne,256,stat_points,7,,3.1%,,,0,0,32,2,0,32
-Dedenne,256,stat_points,8,,3.1%,,,28,0,0,19,0,19
+Dedenne,256,stat_points,7,,3.3%,,,0,0,32,2,0,32
+Dedenne,256,stat_points,8,,3.0%,,,28,0,0,19,0,19
 Dedenne,256,stat_points,9,,2.5%,,,0,0,32,32,0,2
-Dedenne,256,stat_points,10,,2.1%,,,0,0,0,32,0,32
-Dedenne,256,ability,1,Plus,41.7%,,,,,,,,
-Dedenne,256,ability,2,Cheek Pouch,35.2%,,,,,,,,
-Dedenne,256,ability,3,Pickup,23.2%,,,,,,,,
+Dedenne,256,stat_points,10,,2.4%,,,0,0,0,32,0,32
+Dedenne,256,ability,1,Plus,41.4%,,,,,,,,
+Dedenne,256,ability,2,Cheek Pouch,35.5%,,,,,,,,
+Dedenne,256,ability,3,Pickup,23.1%,,,,,,,,

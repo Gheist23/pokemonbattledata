@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Liepard,236,move,1,Encore,72.2%,,,,,,,,
-Liepard,236,move,2,Foul Play,62.7%,,,,,,,,
-Liepard,236,move,3,Copycat,50.0%,,,,,,,,
-Liepard,236,move,4,Protect,38.3%,,,,,,,,
-Liepard,236,move,5,Substitute,19.8%,,,,,,,,
+Liepard,236,move,1,Encore,72.0%,,,,,,,,
+Liepard,236,move,2,Foul Play,62.6%,,,,,,,,
+Liepard,236,move,3,Copycat,49.8%,,,,,,,,
+Liepard,236,move,4,Protect,38.1%,,,,,,,,
+Liepard,236,move,5,Substitute,19.7%,,,,,,,,
 Liepard,236,move,6,Baton Pass,19.3%,,,,,,,,
 Liepard,236,move,7,Yawn,16.6%,,,,,,,,
 Liepard,236,move,8,Double Team,15.8%,,,,,,,,
-Liepard,236,move,9,Taunt,11.1%,,,,,,,,
+Liepard,236,move,9,Taunt,11.0%,,,,,,,,
 Liepard,236,move,10,Fake Out,9.6%,,,,,,,,
-Liepard,236,held_item,1,Focus Sash,43.5%,,,,,,,,
+Liepard,236,held_item,1,Focus Sash,43.2%,,,,,,,,
 Liepard,236,held_item,2,Bright Powder,14.0%,,,,,,,,
 Liepard,236,held_item,3,Leftovers,10.1%,,,,,,,,
-Liepard,236,held_item,4,Eject Button,6.5%,,,,,,,,
-Liepard,236,held_item,5,Choice Band,4.7%,,,,,,,,
-Liepard,236,held_item,6,Sitrus Berry,4.0%,,,,,,,,
+Liepard,236,held_item,4,Eject Button,6.4%,,,,,,,,
+Liepard,236,held_item,5,Choice Band,5.0%,,,,,,,,
+Liepard,236,held_item,6,Sitrus Berry,4.1%,,,,,,,,
 Liepard,236,held_item,7,Life Orb,2.8%,,,,,,,,
 Liepard,236,held_item,8,Air Balloon,2.6%,,,,,,,,
 Liepard,236,held_item,9,Iron Ball,1.2%,,,,,,,,
@@ -25,30 +25,30 @@ Liepard,236,teammate,3,Golisopod,,,,,,,,,
 Liepard,236,teammate,4,Basculegion,,,,,,,,,
 Liepard,236,teammate,5,Medicham,,,,,,,,,
 Liepard,236,teammate,6,Heatran,,,,,,,,,
-Liepard,236,teammate,7,Clefable,,,,,,,,,
-Liepard,236,teammate,8,Charizard,,,,,,,,,
-Liepard,236,teammate,9,Meowscarada,,,,,,,,,
-Liepard,236,teammate,10,Talonflame,,,,,,,,,
-Liepard,236,stat_alignment,1,Jolly,26.8%,Speed,Sp. Atk,,,,,,
-Liepard,236,stat_alignment,2,Impish,14.2%,Defense,Sp. Atk,,,,,,
+Liepard,236,teammate,7,Talonflame,,,,,,,,,
+Liepard,236,teammate,8,Meowscarada,,,,,,,,,
+Liepard,236,teammate,9,Clefable,,,,,,,,,
+Liepard,236,teammate,10,Charizard,,,,,,,,,
+Liepard,236,stat_alignment,1,Jolly,27.0%,Speed,Sp. Atk,,,,,,
+Liepard,236,stat_alignment,2,Impish,14.1%,Defense,Sp. Atk,,,,,,
 Liepard,236,stat_alignment,3,Bold,14.0%,Defense,Attack,,,,,,
-Liepard,236,stat_alignment,4,Timid,9.3%,Speed,Attack,,,,,,
-Liepard,236,stat_alignment,5,Adamant,6.8%,Attack,Sp. Atk,,,,,,
+Liepard,236,stat_alignment,4,Timid,9.2%,Speed,Attack,,,,,,
+Liepard,236,stat_alignment,5,Adamant,6.7%,Attack,Sp. Atk,,,,,,
 Liepard,236,stat_alignment,6,Relaxed,4.7%,Defense,Speed,,,,,,
-Liepard,236,stat_alignment,7,Hasty,4.1%,Speed,Defense,,,,,,
+Liepard,236,stat_alignment,7,Hasty,4.3%,Speed,Defense,,,,,,
 Liepard,236,stat_alignment,8,Calm,3.8%,Sp. Def,Attack,,,,,,
 Liepard,236,stat_alignment,9,Modest,3.5%,Sp. Atk,Attack,,,,,,
-Liepard,236,stat_alignment,10,Brave,3.5%,Attack,Speed,,,,,,
+Liepard,236,stat_alignment,10,Brave,3.4%,Attack,Speed,,,,,,
 Liepard,236,stat_points,1,,19.2%,,,2,32,0,0,0,32
-Liepard,236,stat_points,2,,17.1%,,,32,0,32,0,2,0
-Liepard,236,stat_points,3,,3.6%,,,32,0,0,0,2,32
-Liepard,236,stat_points,4,,3.5%,,,32,0,2,0,0,32
-Liepard,236,stat_points,5,,3.5%,,,0,32,0,2,0,32
+Liepard,236,stat_points,2,,16.9%,,,32,0,32,0,2,0
+Liepard,236,stat_points,3,,3.7%,,,32,0,0,0,2,32
+Liepard,236,stat_points,4,,3.6%,,,0,32,0,2,0,32
+Liepard,236,stat_points,5,,3.5%,,,32,0,2,0,0,32
 Liepard,236,stat_points,6,,3.1%,,,32,0,32,0,0,2
-Liepard,236,stat_points,7,,2.7%,,,2,0,0,32,0,32
-Liepard,236,stat_points,8,,2.6%,,,2,32,0,32,0,0
-Liepard,236,stat_points,9,,2.6%,,,30,0,2,0,2,32
-Liepard,236,stat_points,10,,2.2%,,,2,0,32,0,32,0
-Liepard,236,ability,1,Prankster,88.8%,,,,,,,,
+Liepard,236,stat_points,7,,2.6%,,,2,0,0,32,0,32
+Liepard,236,stat_points,8,,2.5%,,,2,32,0,32,0,0
+Liepard,236,stat_points,9,,2.5%,,,30,0,2,0,2,32
+Liepard,236,stat_points,10,,2.1%,,,2,0,32,0,32,0
+Liepard,236,ability,1,Prankster,88.9%,,,,,,,,
 Liepard,236,ability,2,Limber,6.6%,,,,,,,,
 Liepard,236,ability,3,Unburden,4.5%,,,,,,,,

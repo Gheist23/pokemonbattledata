@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Blastoise,79,move,1,Water Spout,76.4%,,,,,,,,
-Blastoise,79,move,2,Dark Pulse,60.9%,,,,,,,,
-Blastoise,79,move,3,Protect,53.6%,,,,,,,,
+Blastoise,79,move,2,Dark Pulse,60.8%,,,,,,,,
+Blastoise,79,move,3,Protect,53.5%,,,,,,,,
 Blastoise,79,move,4,Shell Smash,47.1%,,,,,,,,
 Blastoise,79,move,5,Aura Sphere,43.8%,,,,,,,,
 Blastoise,79,move,6,Fake Out,28.3%,,,,,,,,
-Blastoise,79,move,7,Ice Beam,19.7%,,,,,,,,
+Blastoise,79,move,7,Ice Beam,19.8%,,,,,,,,
 Blastoise,79,move,8,Water Pulse,15.3%,,,,,,,,
 Blastoise,79,move,9,Terrain Pulse,11.0%,,,,,,,,
 Blastoise,79,move,10,Dragon Pulse,10.9%,,,,,,,,
 Blastoise,79,held_item,1,Blastoisinite,84.7%,,,,,,,,
-Blastoise,79,held_item,2,White Herb,3.3%,,,,,,,,
+Blastoise,79,held_item,2,White Herb,3.4%,,,,,,,,
 Blastoise,79,held_item,3,Mystic Water,1.7%,,,,,,,,
 Blastoise,79,held_item,4,Leftovers,1.4%,,,,,,,,
 Blastoise,79,held_item,5,Assault Vest,1.3%,,,,,,,,
@@ -25,21 +25,21 @@ Blastoise,79,teammate,3,Rillaboom,,,,,,,,,
 Blastoise,79,teammate,4,Sneasler,,,,,,,,,
 Blastoise,79,teammate,5,Whimsicott,,,,,,,,,
 Blastoise,79,teammate,6,Incineroar,,,,,,,,,
-Blastoise,79,teammate,7,Torkoal,,,,,,,,,
-Blastoise,79,teammate,8,Sinistcha,,,,,,,,,
+Blastoise,79,teammate,7,Sinistcha,,,,,,,,,
+Blastoise,79,teammate,8,Torkoal,,,,,,,,,
 Blastoise,79,teammate,9,Pelipper,,,,,,,,,
 Blastoise,79,teammate,10,Regidrago,,,,,,,,,
-Blastoise,79,stat_alignment,1,Modest,57.8%,Sp. Atk,Attack,,,,,,
-Blastoise,79,stat_alignment,2,Quiet,21.9%,Sp. Atk,Speed,,,,,,
+Blastoise,79,stat_alignment,1,Modest,57.7%,Sp. Atk,Attack,,,,,,
+Blastoise,79,stat_alignment,2,Quiet,21.8%,Sp. Atk,Speed,,,,,,
 Blastoise,79,stat_alignment,3,Timid,13.7%,Speed,Attack,,,,,,
 Blastoise,79,stat_alignment,4,Calm,1.7%,Sp. Def,Attack,,,,,,
-Blastoise,79,stat_alignment,5,Bold,1.3%,Defense,Attack,,,,,,
+Blastoise,79,stat_alignment,5,Bold,1.4%,Defense,Attack,,,,,,
 Blastoise,79,stat_alignment,6,Relaxed,0.8%,Defense,Speed,,,,,,
 Blastoise,79,stat_alignment,7,Sassy,0.6%,Sp. Def,Speed,,,,,,
 Blastoise,79,stat_alignment,8,Adamant,0.6%,Attack,Sp. Atk,,,,,,
 Blastoise,79,stat_alignment,9,Brave,0.4%,Attack,Speed,,,,,,
-Blastoise,79,stat_alignment,10,Impish,0.3%,Defense,Sp. Atk,,,,,,
-Blastoise,79,stat_points,1,,23.4%,,,2,0,0,32,0,32
+Blastoise,79,stat_alignment,10,Mild,0.3%,Sp. Atk,Defense,,,,,,
+Blastoise,79,stat_points,1,,23.3%,,,2,0,0,32,0,32
 Blastoise,79,stat_points,2,,14.8%,,,32,0,2,32,0,0
 Blastoise,79,stat_points,3,,6.5%,,,32,0,0,32,2,0
 Blastoise,79,stat_points,4,,5.1%,,,1,0,1,32,0,32
@@ -49,5 +49,5 @@ Blastoise,79,stat_points,7,,1.8%,,,0,0,0,32,2,32
 Blastoise,79,stat_points,8,,1.5%,,,20,0,0,32,0,14
 Blastoise,79,stat_points,9,,1.1%,,,0,0,2,32,32,0
 Blastoise,79,stat_points,10,,1.0%,,,18,0,0,32,0,16
-Blastoise,79,ability,1,Rain Dish,62.2%,,,,,,,,
-Blastoise,79,ability,2,Torrent,37.8%,,,,,,,,
+Blastoise,79,ability,1,Rain Dish,62.1%,,,,,,,,
+Blastoise,79,ability,2,Torrent,37.9%,,,,,,,,

@@ -121,6 +121,7 @@ import {
 import {
   CHAMPIONS_MOVE_OPS, CHAMPIONS_MOVE_OP_NAMES, SELF_KO_ATTACKS, SELF_KO_IF_HIT, SUB_BYPASS,
   INSTRUCT_REFUSES, DISABLE_TICKS_MOVED, DISABLE_TICKS_WAITING, YAWN_TICKS, PERISH_TICKS, DISABLE_IGNORES,
+  RECHARGE_MOVES, RECHARGE_TICKS, THROAT_CHOP_TICKS, GUARD_CONTACT, GUARD_LETS_STATUS,
 } from "./champions-moves.js";
 
 /** Which slot of `st` a condition lives in, or "" for a word this model has no slot for.
@@ -1686,6 +1687,13 @@ const BURN = 15;
  * say what it does.
  */
 const EFFECT = 16;
+/**
+ * A turn spent recharging after a Hyper Beam, a Giga Impact or a Meteor Assault landed
+ * (CHAMPIONS_RULES, `RECHARGE_MOVES`). Not a move: the Pokemon is asked nothing, and its place in
+ * the order is where the game says "X must recharge!". `Solver.planFor` makes one of the wait a
+ * recharging Pokemon is given, `planSide` of a planned one.
+ */
+const RECHARGE = 17;
 /** The stat stages a row really carries, for telling whether a stat change did anything. */
 const STAGE_FIELDS = ["atk", "spa", "def", "spd", "spe"];
 /** The V525 table's stat names as the five fields a stage lives in (TOURNAMENT_SELF_STAT). */
@@ -1701,7 +1709,7 @@ export const AIMED_AT_FOE = new Set(["target", "foe_side", "all_others", "any"])
 // The words the moves of `champions-moves.js` put in `did`: they say the move worked, and their
 // own events say what it did, so the move's line does not repeat them.
 const QUIET_DID = new Set(["haze", "perish", "yawn", "disable", "veiled", "substitute", "nosub",
-  "allyswitch", "quash", "after_you", "instruct"]);
+  "allyswitch", "quash", "after_you", "instruct", "trick"]);
 /**
  * The registry ops a played turn can carry out, and so the ones that make a move choosable.
  *
@@ -1769,7 +1777,7 @@ const STATUS_ACTIONS = new Set([TAILWIND, TRICK_ROOM, REDIRECT, PROTECT, HELPING
  */
 export const ACTION_KINDS = Object.freeze({
   FAKE_OUT, TAILWIND, TRICK_ROOM, REDIRECT, SPEED_DROP, ATTACK, PROTECT,
-  HELPING_HAND, WIDE_GUARD, QUICK_GUARD, SLEEP, TAUNT, ENCORE, LOWER, BURN, EFFECT,
+  HELPING_HAND, WIDE_GUARD, QUICK_GUARD, SLEEP, TAUNT, ENCORE, LOWER, BURN, EFFECT, RECHARGE,
 });
 
 /** How many each side brings and how many stand on the field, by format. */
@@ -3488,7 +3496,10 @@ export class TournamentTest {
       // every turn and the real one does not. When TOURNAMENT_CHARGE is on, the engine spends
       // the charging turn for real -- so applying both charges the move twice over, and in the
       // Solver's rolling mode the halved `scale` becomes a 50% chance of doing nothing at all.
-      const amortize = this.chargeOn && info.charge
+      // ...and a RECHARGE move (CHAMPIONS_RULES) is not halved either: the turn it costs is
+      // spent for real (`mustRecharge`), so a played Hyper Beam lands at its own accuracy and the
+      // search plays the lost turn out instead of pricing half a move.
+      const amortize = (this.chargeOn && info.charge) || (this.championsOn && RECHARGE_MOVES.has(info.key))
         ? false
         : (info.cooldown === null ? this.ev.hasCooldown(info.name, result) : info.cooldown);
       if (amortize) scale /= 2;
@@ -4002,6 +4013,10 @@ export class TournamentTest {
       // that it switched in by choice this turn, so its first turn is still to come (`switchedIn`);
       // the turns of Taunt and Throat Chop still to run.
       guardChain: 0, stalled: false, choiceLock: -1, switchedIn: false, tauntTurns: 0, throatChop: 0,
+      // CHAMPIONS_RULES: end-of-turn ticks left before a Hyper Beam's recharge turn is over
+      // (`RECHARGE_TICKS`), and which protecting move is up this turn (`guardKind`: Spiky Shield
+      // and the rest answer a contact move they stop, and four of them let a status move through).
+      mustRecharge: 0, guardKind: "",
       // CHAMPIONS_RULES: the move it used last since it came in (`lastMove`, what an Encore
       // repeats), and the move an Encore holds it to with the turns of it still to run.
       lastMove: "", encoreMove: "", encoreTurns: 0,
@@ -4374,7 +4389,12 @@ export class TournamentTest {
     // ...and a Tatsugiri inside Dondozo's mouth (TOURNAMENT_COMMANDER), by the same door.
     if (target.commanding && this.commanderOn) return false;
     // A Protect stops it unless the move's own text says it can hit through one.
-    if (target.guard && !(this.effectsOn && att.u.moves[hit.slot]?.bypassProtect)) return false;
+    if (target.guard && !(this.effectsOn && att.u.moves[hit.slot]?.bypassProtect)) {
+      // SPIKY SHIELD, KING'S SHIELD, BANEFUL BUNKER, OBSTRUCT (CHAMPIONS_RULES): what the move
+      // that stopped this one does to a contact attacker.
+      if (this.championsOn) this.guardAnswer(att, target, att.u.moves[hit.slot >= 0 ? hit.slot : hit.moveSlot], events);
+      return false;
+    }
     let damage = this.hitDamage(att, hit, pre);
     // A SUBSTITUTE (CHAMPIONS_RULES) takes the hit in its holder's place: no berry is eaten, no
     // contact answers, no secondary lands, and the holder's health does not move. `"sub"` tells
@@ -4780,6 +4800,96 @@ export class TournamentTest {
   }
 
   /**
+   * TRICK AND SWITCHEROO under CHAMPIONS_RULES: the user and its target trade held items. Fails
+   * when neither holds one, when either holds a Mega Stone (the game will not let one go) and
+   * against Sticky Hold. Each item's Start runs on its new holder, so a Choice item's lock is gone
+   * from both -- one that receives a Choice item is locked by its NEXT move -- and Unburden wakes
+   * on a Pokemon that lost an item and got none back. Said after the move's own line, in the
+   * game's words: "X switched items with its target!", then "Y obtained one Z." for each.
+   */
+  swapItems(m, target, later = null) {
+    if (!this.abilityOpsOn || !alive(m) || !alive(target)) return false;
+    if (this.swapRefused(m, target)) return false;
+    const mine = m.u.mon.item || "";
+    const theirs = target.u.mon.item || "";
+    if (this.setItem(m, theirs) === null) return false;
+    if (this.setItem(target, mine) === null) {
+      this.setItem(m, mine);
+      return false;
+    }
+    for (const [x, had, got] of [[m, mine, theirs], [target, theirs, mine]]) {
+      // The new item's Start: a Choice item's lock is gone, and the next move sets a new one.
+      x.choiceLock = -1;
+      // Holding nothing now is holding nothing for the rest of the battle unless handed more.
+      x.itemGone = !got;
+      if (got) x.unburden = false;
+      else if (had && compact(x.u.mon.ability || "") === "unburden") x.unburden = true;
+    }
+    later?.push({ s: m.s, tag: m.tag, kind: "trick", actor: m.u, target: target.u, targetS: target.s,
+      targetTag: target.tag, gave: mine, got: theirs });
+    if (mine) later?.push({ s: target.s, tag: target.tag, kind: "obtained", actor: target.u, item: mine });
+    if (theirs) later?.push({ s: m.s, tag: m.tag, kind: "obtained", actor: m.u, item: theirs });
+    return true;
+  }
+
+  /**
+   * Whether the game refuses Trick or Switcheroo between these two: neither holds anything, the
+   * target's Sticky Hold, or a Mega Stone on either side. The Solver's `swapValue` asks the same
+   * question, so a swap the turn refuses is never priced as one that lands.
+   *
+   * A STONE IS HELD IN TWO PLACES. Before its holder Mega Evolves the unit carries it as `stone`
+   * and its item field is EMPTY; only the evolved unit holds it as the item. Reading the item
+   * field alone let Trick hand a Choice Scarf to a Charizard and take nothing -- a Charizardite Y
+   * the game never lets go of, and a Charizard that then could not Mega Evolve.
+   */
+  swapRefused(m, target) {
+    const mine = m.u.mon.item || "";
+    const theirs = target.u.mon.item || "";
+    if (!mine && !theirs) return true;
+    if (target.k.itemProof) return true;
+    const stone = (x, item) => Boolean(x.u.stone) || (Boolean(item) && this.ev.engine.isMegaStone(item));
+    return stone(m, mine) || stone(target, theirs);
+  }
+
+  /**
+   * Which protecting move this action is (CHAMPIONS_RULES): the registry's `protect` op names it
+   * -- "protect" for Protect and Detect, "spikyshield", "kingsshield" and so on. A planner's
+   * "Protect" names no slot, so it is the first protecting move the Pokemon has.
+   */
+  guardKindOf(m, a) {
+    const info = (a.slot >= 0 ? m.u.moves[a.slot] : null)
+      || m.u.moves.find((x) => x?.name && x.name === a.move)
+      || m.u.moves.find((x) => x && this.protectMoves.has(x.key));
+    const op = (info?.fx || []).find((fx) => fx?.op === "protect");
+    return String(op?.kind || info?.key || "protect");
+  }
+
+  /**
+   * WHAT A PROTECTING MOVE DOES TO A CONTACT MOVE IT STOPPED (CHAMPIONS_RULES, `GUARD_CONTACT`):
+   * an eighth of the attacker's max HP for Spiky Shield (none from a Magic Guard holder, which
+   * no indirect damage touches), a stage off for King's Shield, Obstruct and Silk Trap -- the
+   * other side's drop, so Clear Body, Defiant and a White Herb answer it -- and a poison or a
+   * burn for Baneful Bunker and Burning Bulwark, which an immunity refuses as it refuses any.
+   * Once per move per target: a stopped move reaches `deal` once for each Pokemon it was aimed at.
+   */
+  guardAnswer(att, target, info, events = null) {
+    if (!this.championsOn || !info?.contact || !alive(att) || !target) return;
+    const answer = GUARD_CONTACT[target.guardKind || ""];
+    if (!answer) return;
+    if (answer.hurt) {
+      if (att.k?.magicGuard) return;
+      const maxHp = Math.max(1, Number(att.k?.maxHp) || 1);
+      this.contactHurt(att, target.guardKind, Math.max(1, Math.floor(maxHp * answer.hurt)) / maxHp, target.u, events);
+      if (alive(att)) this.berry(att, [target]);
+    } else if (answer.stat) {
+      this.shiftStages(att, [answer.stat], answer.by);
+      this.sayHerbs([att], events);
+    } else if (answer.status) {
+      this.applyStatus(att, answer.status, 1, target);
+    }
+  }
+
+  /**
    * KNOCK OFF and THIEF under CHAMPIONS_RULES. A Mega Stone cannot be taken (the Pokemon can use
    * it), Sticky Hold keeps its item, and a user knocked out by the hit's own Rocky Helmet takes
    * nothing. The loss is said, and it wakes Unburden. Thief needs a free hand.
@@ -4842,6 +4952,13 @@ export class TournamentTest {
       // moves and are handled there; these two are handled here, and both call `setItem`.
       if (this.championsOn && (fx.op === "remove_item" || fx.op === "steal_item")) {
         this.takeItem(att, target, fx.op, events);
+        continue;
+      }
+      // THROAT CHOP (CHAMPIONS_RULES, `champions-moves.js`): no sound move for the rest of this
+      // turn and the whole of the next. Reached only by a hit that landed on a Pokemon still
+      // standing, past Sheer Force, Shield Dust and a Covert Cloak -- the games' own conditions.
+      if (fx.op === "throat_chop") {
+        if (this.championsOn) target.throatChop = THROAT_CHOP_TICKS;
         continue;
       }
       if (fx.op === "remove_item") {
@@ -5592,6 +5709,11 @@ export class TournamentTest {
         continue;
       }
       if (fx.op === "swap_items") {
+        // TRICK AND SWITCHEROO under CHAMPIONS_RULES: the game's rules and its own lines.
+        if (this.championsOn) {
+          if (target && target !== m && this.swapItems(m, target, later)) did.push("trick");
+          continue;
+        }
         if (!this.abilityOpsOn || !target) continue;
         if (target.k.itemProof) continue;
         const mineItem = m.u.mon.item || "";
@@ -6247,6 +6369,8 @@ export class TournamentTest {
       m.taunted = false;
       m.tauntTurns = 0;
       m.throatChop = 0;
+      // ...and a recharge it still owed: the Pokemon that comes back is not tired (CHAMPIONS_RULES).
+      m.mustRecharge = 0;
       m.flashFire = false;
       m.lastMove = "";
       m.encoreMove = "";
@@ -7527,6 +7651,11 @@ export class TournamentTest {
       const k = m.k;
       const a = { m, s, kind: 0, pr: 0, sp: this.speed(m, board), value: 0, target: null, hit: null, slot: -1, move: "" };
       plan.push(a);
+      // RECHARGING (CHAMPIONS_RULES): nothing to plan, and nothing a partner should plan around.
+      if (this.championsOn && m.mustRecharge === 1) {
+        a.kind = RECHARGE;
+        continue;
+      }
       if (firstTurn && k.fakeOut >= 0 && !foeBlocks) {
         let target = null;
         let targetScore = -1;
@@ -7787,7 +7916,10 @@ export class TournamentTest {
     // (`champions-moves.js` marks it `unblockable`).
     const unblockable = this.championsOn && a.kind === EFFECT && (a.ops || []).length > 0
       && a.ops.every((fx) => fx.unblockable);
-    if (target.guard && !unblockable) return "Protect";
+    // KING'S SHIELD, OBSTRUCT, SILK TRAP AND BURNING BULWARK stop attacks only (CHAMPIONS_RULES):
+    // a status move goes through them as though nothing stood there.
+    const letsStatus = this.championsOn && GUARD_LETS_STATUS.has(target.guardKind || "");
+    if (target.guard && !unblockable && !letsStatus) return "Protect";
     if (a.pr > 0 && board.quick & (1 << target.s) && !unblockable) return "Quick Guard";
     // A SUBSTITUTE turns away a status move aimed at its holder, unless the move goes through
     // one: a sound move, the short list in `champions-moves.js`, or a user with Infiltrator.
@@ -7948,6 +8080,16 @@ export class TournamentTest {
       if (runs && runs[i] === i) freezeRun(actions, runs, i, this.championsOn);
       const pre = a.pre || m;
       if (pre.out) continue;
+      // RECHARGING (CHAMPIONS_RULES): the turn after a Hyper Beam landed. First of every check,
+      // as in the games (`mustrecharge` is the first thing asked before a move): a sleep does not
+      // count down on it and a flinch has nothing to stop. Whatever was planned for a recharging
+      // Pokemon -- the search hands it a wait, which `planFor` makes a `RECHARGE` -- is spent here.
+      if (a.kind === RECHARGE || (this.championsOn && m.mustRecharge === 1)) {
+        if (this.championsOn) events?.push({ s, kind: "recharge", actor: m.u });
+        m.mustRecharge = 0;
+        m.acted = a.kind || RECHARGE;
+        continue;
+      }
       // A SECOND ACTION IN ONE TURN (CHAMPIONS_RULES): a move Instruct had it use again, or its
       // own move after one. A played turn's page says "X used Y" once per Pokemon per turn, so
       // it is told this is a new move, and which (`again`).
@@ -8001,6 +8143,17 @@ export class TournamentTest {
         const chosen = a.hit ? a.hit.slot : a.slot;
         if (chosen >= 0 && this.slotDisabled(m, chosen) && !DISABLE_IGNORES.has(m.u.moves[chosen]?.key)) {
           events?.push({ s, kind: "disabled", actor: m.u, move: m.u.moves[chosen]?.name || a.move });
+          m.acted = a.kind;
+          continue;
+        }
+      }
+      // THROAT CHOP (CHAMPIONS_RULES): a sound move chosen before the chop landed is refused when
+      // its turn comes -- after Disable's check and before Taunt's, the order the games ask them.
+      if (this.championsOn && m.throatChop > 0) {
+        const chosen = a.hit ? a.hit.slot : a.slot;
+        const info = chosen >= 0 ? m.u.moves[chosen] : null;
+        if (info?.sound) {
+          events?.push({ s, kind: "throatchopped", actor: m.u, move: info.name || a.move });
           m.acted = a.kind;
           continue;
         }
@@ -8138,6 +8291,9 @@ export class TournamentTest {
         }
         m.guard = true;
         m.stalled = true;
+        // WHICH protecting move (CHAMPIONS_RULES): what it does to a contact move it stops
+        // (`guardAnswer`), and whether a status move goes through it (`statusBlock`).
+        m.guardKind = this.championsOn ? this.guardKindOf(m, a) : "";
         events?.push({ s, kind: "protect", actor: m.u });
       } else if (a.kind === WIDE_GUARD) {
         board.wide |= 1 << s;
@@ -8167,6 +8323,10 @@ export class TournamentTest {
         const by = target.guard ? "Protect" : board.quick & (1 << target.s) ? "Quick Guard" : "";
         if (by) {
           events?.push({ s, kind: "blocked", actor: m.u, target: target.u, move: "Fake Out", by });
+          // Fake Out makes contact, so a Spiky Shield answers it like any other (CHAMPIONS_RULES).
+          if (by === "Protect" && this.championsOn) {
+            this.guardAnswer(m, target, m.u.moves[a.slot] || m.u.moves.find((info) => info?.key === "fakeout"), events);
+          }
           continue;
         }
         const shieldBy = this.priorityShield(m, target, active[1 - s], 3);
@@ -8320,7 +8480,8 @@ export class TournamentTest {
       events?.push({ s, kind: "blocked", actor: m.u, target: target.u, move: a.move, by });
       return;
     }
-    if (this.championsOn && target.s !== m.s && !target.guard && this.absorbs(m, target, info, events)) return;
+    if (this.championsOn && target.s !== m.s && (!target.guard || GUARD_LETS_STATUS.has(target.guardKind || ""))
+      && this.absorbs(m, target, info, events)) return;
     if (!this.canStatus(m, target, info, foes)) {
       // WHY, where the game says why (CHAMPIONS_RULES): a type that is immune ("It doesn't
       // affect..."), or the Ability that stopped it. Without the rule, the bare "failed".
@@ -8507,6 +8668,7 @@ export class TournamentTest {
       }
       this.oweSelf(m, selfCost);
       if (landed) this.applySelfStat(m, info, events);
+      if (landed) this.owesRecharge(m, info);
       return out;
     }
     // REDIRECTION IS RESOLVED FIRST, above the split. Follow Me and Rage Powder pull a
@@ -8547,6 +8709,7 @@ export class TournamentTest {
         }
         this.oweSelf(m, selfCost);
         if (landed) this.applySelfStat(m, info, events);
+        if (landed) this.owesRecharge(m, info);
         return out;
       }
       // Exactly one foe can take them, so it takes BOTH -- the single-target path below, aimed
@@ -8570,8 +8733,18 @@ export class TournamentTest {
       const stats = res === "sub" ? [] : this.afterHit(m, aim, info);
       if (stats.length) out.lowered.push({ m: aim, stats });
       this.applySelfStat(m, info, events);
+      this.owesRecharge(m, info);
     }
     return out;
+  }
+
+  /**
+   * HYPER BEAM AND ITS KIND (CHAMPIONS_RULES, `RECHARGE_MOVES`): a move that LANDED -- on the
+   * Pokemon, on its Substitute, or for a knockout -- costs its user the next turn. Called only
+   * from the three places an attack is known to have landed; a miss and a Protect reach none.
+   */
+  owesRecharge(m, info) {
+    if (this.championsOn && info && RECHARGE_MOVES.has(info.key) && alive(m)) m.mustRecharge = RECHARGE_TICKS;
   }
 
   /** The end of a turn: what this turn's own moves cost their user (`oweSelf`), then a burn
@@ -8872,6 +9045,11 @@ export class TournamentTest {
             m.tauntTurns -= 1;
             m.taunted = m.tauntTurns > 0;
           } else m.taunted = false;
+          // A recharge and a Throat Chop count down at the end of each turn (CHAMPIONS_RULES):
+          // two ticks each, so each covers the turn it began on and the one after.
+          if (this.championsOn && m.mustRecharge > 0) m.mustRecharge -= 1;
+          if (this.championsOn && m.throatChop > 0) m.throatChop -= 1;
+          m.guardKind = "";
           // AN ENCORE counts down the same way, and ends early once the move it repeats is out
           // of PP; the game says when it ends (CHAMPIONS_RULES).
           if (this.championsOn && m.encoreTurns > 0) {

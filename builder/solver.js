@@ -57,7 +57,15 @@ const HIT_ANSWERS = {
   thermalexchange: { types: ["Fire"], raise: [["atk", 1]] },
 };
 const { FAKE_OUT, TAILWIND, TRICK_ROOM, REDIRECT, ATTACK, PROTECT, HELPING_HAND,
-  WIDE_GUARD, QUICK_GUARD, SLEEP, TAUNT, ENCORE, LOWER, BURN, EFFECT } = ACTION_KINDS;
+  WIDE_GUARD, QUICK_GUARD, SLEEP, TAUNT, ENCORE, LOWER, BURN, EFFECT, RECHARGE } = ACTION_KINDS;
+
+// TRICK AND SWITCHEROO (CHAMPIONS_RULES), for `swapValue`: the items a Pokemon carries in order
+// to hand them over, and the Abilities that want an orb's condition rather than suffer it.
+const SWAP_CHOICE = new Set(["choicescarf", "choiceband", "choicespecs"]);
+const ORB_FANS = Object.freeze({
+  flameorb: new Set(["guts", "flareboost", "quickfeet", "marvelscale", "magicguard"]),
+  toxicorb: new Set(["guts", "poisonheal", "toxicboost", "quickfeet", "marvelscale", "magicguard"]),
+});
 
 /** A switch is not one of the turn's actions: it resolves before all of them. */
 export const SWITCH = -1;
@@ -669,6 +677,10 @@ export class Solver {
         m.drowsy = Math.max(0, Math.trunc(Number(row.drowsy) || 0));
         m.subHp = Math.max(0, Math.min(1, Number(row.subHp) || 0));
         m.allySwitchChain = Math.max(0, Math.trunc(Number(row.allySwitchChain) || 0));
+        // A recharge still owed after a Hyper Beam, and a Throat Chop still running: end-of-turn
+        // ticks, as the engine counts them (`champions-moves.js`).
+        m.mustRecharge = Math.max(0, Math.min(2, Math.trunc(Number(row.mustRecharge) || 0)));
+        m.throatChop = Math.max(0, Math.min(2, Math.trunc(Number(row.throatChop) || 0)));
         if (typeof row.disabledMove === "string" && row.disabledMove && Number(row.disabledTurns) > 0) {
           const slot = m.u.moves.findIndex((info) => info?.name === row.disabledMove);
           if (slot >= 0) {
@@ -903,6 +915,10 @@ export class Solver {
     // Feature-tested for the reason `lastResortReady` is: this file and tournament-test.js are
     // cached apart.
     if (m.commanding && t.commanderOn) return [{ position, kind: 0, label: "", value: 0, wait: true, commanding: true }];
+    // RECHARGING after a Hyper Beam landed (CHAMPIONS_RULES): nothing is asked -- no move and no
+    // switch. The wait carries `recharge`, so the played game can say why, and `planFor` makes
+    // it the turn it loses.
+    if (t.championsOn && m.mustRecharge > 0) return [{ position, kind: 0, label: "", value: 0, wait: true, recharge: true }];
     const u = m.u;
     const k = m.k;
     const foes = state.active[1 - s];
@@ -940,15 +956,17 @@ export class Solver {
     }
 
     const lockedTo = typeof t.choiceLockOf === "function" ? t.choiceLockOf(m) : "";
+    // THROAT CHOPPED (CHAMPIONS_RULES): no sound move can be chosen while it lasts.
+    const chopped = (info) => Boolean(t.championsOn && m.throatChop > 0 && info?.sound);
     const lockHolds = lockedTo && u.moves.some((info, slot) => info?.name === lockedTo && t.hasPp(m, slot) && !t.slotDisabled(m, slot)
-      && !(t.championsOn && (m.taunted || m.k.assaultVest) && !info.physical && !info.special));
+      && !(t.championsOn && (m.taunted || m.k.assaultVest) && !info.physical && !info.special) && !chopped(info));
     if (lockedTo && !lockHolds) m.choiceLock = -1;
     // HELD BY AN ENCORE (CHAMPIONS_RULES): the move it must repeat, and switching -- while that
     // move can still be chosen. One that cannot (out of PP, or a status move under a Taunt)
     // lets go of the list, as the Choice lock does; the Encore itself still runs out its turns.
     const encoredTo = t.championsOn && m.encoreTurns > 0 && typeof m.encoreMove === "string" ? m.encoreMove : "";
     const encoreHolds = encoredTo && u.moves.some((info, slot) => info?.name === encoredTo && t.hasPp(m, slot) && !t.slotDisabled(m, slot)
-      && !((m.taunted || m.k.assaultVest) && !info.physical && !info.special));
+      && !((m.taunted || m.k.assaultVest) && !info.physical && !info.special) && !chopped(info));
     u.moves.forEach((info, slot) => {
       if (!info || !info.name) return;
       // Out of PP, out of the list (TOURNAMENT_PP). With the rule off this is always true,
@@ -967,6 +985,7 @@ export class Solver {
       // The game's test is the CATEGORY, not "the engine prices it as an attack": Fake Out and
       // Explosion are physical, so a Taunt or a Vest leaves them alone.
       if (t.championsOn && (m.taunted || m.k.assaultVest) && !info.physical && !info.special) return;
+      if (chopped(info)) return;
       // LOCKED BY A CHOICE ITEM (CHAMPIONS_RULES): the one move it has been using, and switching.
       // Only while that move can still be chosen -- the game would make it Struggle, which this
       // engine has no move for, so a lock that has nothing left to offer lets go instead.
@@ -1286,8 +1305,35 @@ export class Solver {
         const info = at.u.moves.find((x) => x?.name === at.lastMove);
         if (!info) continue;
         value += info.attack || info.varPower ? (info.spread ? 4 : 3) : 1;
+      } else if (fx.op === "swap_items") {
+        value += this.swapValue(m, at, ally);
       }
     }
+    return value;
+  }
+
+  /**
+   * What Trick or Switcheroo is worth aimed at `at` (CHAMPIONS_RULES). A shortlist prior, like
+   * `aimedValue`: a foe handed a Choice item is held to one move from its next -- the worse for it
+   * the more status moves it has -- and one handed an orb whose condition it does not want is
+   * burned or poisoned by the end of the turn; what a foe loses counts, and so does a Choice item
+   * or an orb the user is handed back. A partner is worth handing only an orb it wants (Guts).
+   * Nothing where the game refuses the swap: no item on either side, a Mega Stone, Sticky Hold.
+   */
+  swapValue(m, at, ally) {
+    const t = this.t;
+    if (t.swapRefused(m, at)) return 0;
+    const mine = compact(m.u.mon.item || "");
+    const theirs = compact(at.u.mon.item || "");
+    const fan = (x, item) => Boolean(ORB_FANS[item]?.has(compact(x.u.mon.ability || "")));
+    if (ally) return ORB_FANS[mine] && fan(at, mine) && !fan(at, theirs) ? 2 : 0;
+    let value = 0;
+    if (SWAP_CHOICE.has(mine)) value += at.u.moves.some((info) => info && !info.physical && !info.special) ? 3 : 1.5;
+    else if (ORB_FANS[mine]) value += fan(at, mine) ? -2 : ((mine === "flameorb" ? at.k.burnImmune : at.k.poisonImmune) ? 0 : 2);
+    else if (mine === "ironball" || (mine === "blacksludge" && !(at.k.types || []).includes("Poison"))) value += 1;
+    if (theirs && !SWAP_CHOICE.has(theirs) && !ORB_FANS[theirs]) value += 1;
+    if (SWAP_CHOICE.has(theirs) && !SWAP_CHOICE.has(mine)) value -= 1;
+    if (ORB_FANS[theirs] && !fan(m, theirs)) value -= 2;
     return value;
   }
 
@@ -1580,7 +1626,17 @@ export class Solver {
   planFor(state, joint, s) {
     const plan = [];
     for (const action of joint) {
-      if (action.kind === SWITCH || action.wait || !action.kind) continue;
+      if (action.kind === SWITCH) continue;
+      if (action.wait || !action.kind) {
+        // RECHARGING (CHAMPIONS_RULES): the wait it was given is its turn, spent in its place in
+        // the order -- where the game says "X must recharge!" (`TournamentTest.plannedTurn`).
+        const m = Number.isInteger(action.position) ? state.active[s][action.position] : null;
+        if (this.t.championsOn && alive(m) && m.mustRecharge === 1) {
+          plan.push({ m, s, kind: RECHARGE, slot: -1, move: "", target: null, hit: null, value: 0, pr: 0,
+            sp: this.t.speed(m, state.board) });
+        }
+        continue;
+      }
       const m = state.active[s][action.position];
       if (!alive(m)) continue;
       const info = m.u.moves[action.slot];

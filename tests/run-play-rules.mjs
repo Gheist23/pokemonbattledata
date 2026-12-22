@@ -36,6 +36,11 @@
 //   9. the ten moves the game never offered (21 Dec 2026): Haze, Perish Song, Yawn, Disable,
 //      Substitute, Ally Switch, Quash, After You, Instruct and Explosion, and Memento with them --
 //      played as Champions plays them, and looked at by the search.
+//  10. four more the game played wrong (21 Dec 2026): a Hyper Beam that lands costs its user the
+//      next turn; Throat Chop shuts off sound moves for two turns; Spiky Shield, King's Shield and
+//      Baneful Bunker answer the contact move they stop, and King's Shield lets a status move
+//      through; Trick swaps the held items, frees its user's Choice lock and never moves a Mega
+//      Stone.
 //
 // Usage: node tests/run-play-rules.mjs
 
@@ -960,6 +965,99 @@ const pickPartner = (game, position, what) => game.options()[position].actions
   game.state.active[0][0].atk = 6;
   game.state.active[0][1].atk = 6;
   ok("the search offers Perish Song against two +6 attackers", game.solver.slotCandidates(game.state, 1, 0, {}).some((a) => a.move === "Perish Song"));
+}
+
+// ---------------------------------------------------------------------------
+// 10. RECHARGE, THROAT CHOP, THE PROTECTING MOVES THAT ANSWER CONTACT, AND TRICK (21 Dec 2026).
+//     Under the Champions rule only, so the published Tournament Test plays none of them.
+// ---------------------------------------------------------------------------
+{
+  // HYPER BEAM: a hit costs the next turn -- nothing to choose, "must recharge!" said in its
+  // place in the turn -- and the turn after that is free again.
+  const beam = () => [setOf("Porygon-Z", { ...BG, moves: ["Hyper Beam", "Protect", "Thunderbolt"] }), setOf("Whimsicott", { ...BG, moves: ["Protect", "Tailwind", "Moonblast"] }), ...filler()];
+  const wall = () => [setOf("Snorlax", { ...BG, moves: ["Protect", "Curse", "Calm Mind"] }), setOf("Garganacl", { ...BG, moves: ["Protect", "Iron Defense", "Calm Mind"] }), ...filler()];
+  const game = newGame(beam(), wall(), 2);
+  const zee = game.state.active[0][0];
+  const salt = game.state.active[1][1];
+  turn(game, [pick(game, 0, "Hyper Beam", 1), pick(game, 1, "Tailwind")], [foeAction(game, 0, "Calm Mind"), foeAction(game, 1, "Calm Mind")]);
+  const slot = game.options()[0];
+  ok("a Hyper Beam that lands leaves its user nothing to choose next turn", salt.hp < 1 && slot.empty && slot.recharge,
+    `${salt.hp} ${JSON.stringify(slot).slice(0, 120)}`);
+  turn(game, [undefined, pick(game, 1, "Moonblast", 0)], [foeAction(game, 0, "Calm Mind"), foeAction(game, 1, "Calm Mind")]);
+  const lines = streamOf(game).map((step) => step.text).filter(Boolean);
+  ok("...and it says so in that turn, using nothing", lines.includes("Porygon-Z must recharge!")
+    && !streamOf(game).some((step) => step.kind === "move" && step.side === 0 && step.tag === zee.tag), lines.join(" | "));
+  ok("...and the turn after, it is free again", movesOf(game, 0).includes("Hyper Beam"), movesOf(game, 0).join(","));
+  const blocked = newGame(beam(), wall(), 2);
+  turn(blocked, [pick(blocked, 0, "Hyper Beam", 0), pick(blocked, 1, "Tailwind")], [foeAction(blocked, 0, "Protect"), foeAction(blocked, 1, "Calm Mind")]);
+  ok("a Hyper Beam that Protect stopped costs nothing", !blocked.options()[0].empty, movesOf(blocked, 0).join(","));
+  const free = newGame(beam(), wall(), 2, offSolver);
+  turn(free, [pick(free, 0, "Hyper Beam", 1), pick(free, 1, "Tailwind")], [foeAction(free, 0, "Calm Mind"), foeAction(free, 1, "Calm Mind")]);
+  ok("...and without the Champions rule nothing recharges", !free.options()[0].empty, movesOf(free, 0).join(","));
+  // The opponent's own: its search is handed the recharge and nothing else.
+  const theirs = newGame(wall(), beam(), 2);
+  turn(theirs, [pick(theirs, 0, "Calm Mind"), pick(theirs, 1, "Calm Mind")], [foeAction(theirs, 0, "Hyper Beam", 1), foeAction(theirs, 1, "Tailwind")]);
+  const offered = theirs.solver.slotCandidates(theirs.state, 1, 0, {});
+  ok("the opponent's search is offered only the recharge", offered.length === 1 && offered[0].recharge, JSON.stringify(offered).slice(0, 160));
+}
+{
+  // THROAT CHOP: the target's sound moves stop for the rest of this turn and all of the next.
+  const game = newGame([setOf("Incineroar", { ...BG, moves: ["Throat Chop", "Protect", "Flare Blitz"] }), setOf("Whimsicott", { ...BG, moves: ["Protect", "Tailwind", "Moonblast"] }), ...filler()],
+    [setOf("Sylveon", { ...BG, moves: ["Hyper Voice", "Protect", "Moonblast"] }), setOf("Garganacl", { ...BG, moves: ["Protect", "Iron Defense", "Calm Mind"] }), ...filler()], 2);
+  const veon = game.state.active[1][0];
+  veon.spe = -2;
+  turn(game, [pick(game, 0, "Throat Chop", 0), pick(game, 1, "Tailwind")], [foeAction(game, 0, "Hyper Voice"), foeAction(game, 1, "Calm Mind")]);
+  ok("Throat Chop stops a sound move later in the same turn, in the game's words",
+    notesOf(streamOf(game)).includes("The effects of Throat Chop prevent Sylveon from using certain moves!")
+    && !streamOf(game).some((step) => step.kind === "move" && step.side === 1 && step.tag === veon.tag), notesOf(streamOf(game)).join(" | "));
+  const next = game.solver.slotCandidates(game.state, 1, 0, { cap: 0 }).map((a) => a.move);
+  ok("...and none can be chosen the turn after", !next.includes("Hyper Voice") && next.includes("Moonblast"), next.join(","));
+  turn(game, [pick(game, 0, "Protect"), pick(game, 1, "Moonblast", 0)], [foeAction(game, 0, "Moonblast", 0), foeAction(game, 1, "Calm Mind")]);
+  ok("...and then they are back", game.solver.slotCandidates(game.state, 1, 0, { cap: 0 }).some((a) => a.move === "Hyper Voice"));
+}
+{
+  // THE PROTECTING MOVES THAT ANSWER CONTACT.
+  const into = (guard, guardMove, attacker, seed = 2) => newGame([attacker, setOf("Whimsicott", { ...BG, moves: ["Protect", "Tailwind", "Thunder Wave"] }), ...filler()],
+    [setOf(guard, { ...BG, moves: [guardMove, "Protect", "Iron Defense"] }), setOf("Garganacl", { ...BG, moves: ["Protect", "Iron Defense", "Calm Mind"] }), ...filler()], seed);
+  const spiky = into("Chesnaught", "Spiky Shield", setOf("Kingambit", { ...BG, moves: ["Iron Head", "Protect"] }));
+  const gambit = spiky.state.active[0][0];
+  turn(spiky, [pick(spiky, 0, "Iron Head", 0), pick(spiky, 1, "Tailwind")], [foeAction(spiky, 0, "Spiky Shield"), foeAction(spiky, 1, "Calm Mind")]);
+  const eighth = 1 - Math.floor(gambit.k.maxHp / 8) / gambit.k.maxHp;
+  ok("Spiky Shield takes an eighth from the contact move it stopped", Math.abs(gambit.hp - eighth) < 1e-9, `${gambit.hp} vs ${eighth}`);
+  for (const [ability, want] of [["Pressure", -1], ["Defiant", 1]]) {
+    const kings = into("Aegislash", "King's Shield", setOf("Kingambit", { ...BG, ability, moves: ["Iron Head", "Protect"] }));
+    const struck = kings.state.active[0][0];
+    turn(kings, [pick(kings, 0, "Iron Head", 0), pick(kings, 1, "Tailwind")], [foeAction(kings, 0, "King's Shield"), foeAction(kings, 1, "Calm Mind")]);
+    ok(ability === "Defiant" ? "...and a Defiant holder answers the drop" : "King's Shield lowers the Attack of the contact move's user",
+      struck.atk === want && struck.hp === 1, `atk ${struck.atk} hp ${struck.hp}`);
+  }
+  const wave = into("Aegislash", "King's Shield", setOf("Kingambit", { ...BG, moves: ["Iron Head", "Protect"] }));
+  const aegis = wave.state.active[1][0];
+  turn(wave, [pick(wave, 0, "Protect"), pick(wave, 1, "Thunder Wave", 0)], [foeAction(wave, 0, "King's Shield"), foeAction(wave, 1, "Calm Mind")]);
+  ok("...and lets a status move through, as Protect does not", (aegis.st?.par || 0) >= 1, JSON.stringify(aegis.st));
+  const bunker = into("Toxapex", "Baneful Bunker", setOf("Garchomp", { ...BG, moves: ["Dragon Claw", "Protect"] }));
+  const chomp = bunker.state.active[0][0];
+  turn(bunker, [pick(bunker, 0, "Dragon Claw", 0), pick(bunker, 1, "Tailwind")], [foeAction(bunker, 0, "Baneful Bunker"), foeAction(bunker, 1, "Calm Mind")]);
+  ok("Baneful Bunker poisons the contact move's user", (chomp.st?.psn || 0) >= 1, JSON.stringify(chomp.st));
+}
+{
+  // TRICK: the two items change hands, both are said, and the user's Choice lock goes with the Scarf.
+  const game = newGame([setOf("Rotom-Heat", { moves: ["Trick", "Overheat", "Protect"], item: "Choice Scarf" }), setOf("Whimsicott", { ...BG, moves: ["Protect", "Tailwind", "Moonblast"] }), ...filler()],
+    [setOf("Snorlax", { moves: ["Protect", "Curse", "Calm Mind"], item: "Leftovers" }), setOf("Garganacl", { ...BG, moves: ["Protect", "Iron Defense", "Calm Mind"] }), ...filler()], 2);
+  const [rotom] = game.state.active[0];
+  const lax = game.state.active[1][0];
+  turn(game, [pick(game, 0, "Trick", 0), pick(game, 1, "Tailwind")], [foeAction(game, 0, "Calm Mind"), foeAction(game, 1, "Calm Mind")]);
+  const said = notesOf(streamOf(game));
+  ok("Trick swaps the two held items", rotom.u.mon.item === "Leftovers" && lax.u.mon.item === "Choice Scarf", `${rotom.u.mon.item} / ${lax.u.mon.item}`);
+  ok("...and says both, in the game's words", said.includes("Rotom Heat switched items with its target!")
+    && said.includes("Snorlax obtained one Choice Scarf.") && said.includes("Rotom Heat obtained one Leftovers."), said.join(" | "));
+  ok("...and its user is free of the Scarf's lock", ["Overheat", "Protect"].every((name) => movesOf(game, 0).includes(name)), movesOf(game, 0).join(","));
+  const stone = newGame([setOf("Rotom-Heat", { moves: ["Trick", "Overheat", "Protect"], item: "Choice Scarf" }), setOf("Whimsicott", { ...BG, moves: ["Protect", "Tailwind", "Moonblast"] }), ...filler()],
+    [setOf("Charizard", { moves: ["Air Slash", "Protect"], item: "Charizardite Y" }), setOf("Garganacl", { ...BG, moves: ["Protect", "Iron Defense", "Calm Mind"] }), ...filler()], 2);
+  const zard = stone.state.active[1][0];
+  turn(stone, [pick(stone, 0, "Trick", 0), pick(stone, 1, "Tailwind")], [foeAction(stone, 0, "Air Slash", 1), foeAction(stone, 1, "Calm Mind")]);
+  ok("...and never takes a Mega Stone, worn or not yet used", zard.u.stone === "Charizardite Y" && !zard.u.mon.item
+    && stone.state.active[0][0].u.mon.item === "Choice Scarf", `${zard.u.stone} / ${zard.u.mon.item}`);
 }
 
 ok("the sentences are the game's", itemSentence("Sneasler", { what: "herb", item: "White Herb" }) === "Sneasler returned its stats to normal using its White Herb!"

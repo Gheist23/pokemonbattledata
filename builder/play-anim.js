@@ -100,6 +100,8 @@ const RESIDUAL_SAID = {
   // Named apart once the contact answer is paid at the moment of the hit (CHAMPIONS_RULES):
   // the engine then knows which Ability it was.
   ironbarbs: "was hurt by Iron Barbs",
+  // A contact move a Spiky Shield stopped (CHAMPIONS_RULES): an eighth, at the moment it touched.
+  spikyshield: "was hurt by the Spiky Shield",
   // A move taken in by an Ability (CHAMPIONS_RULES): a quarter back, said at once.
   voltabsorb: "restored HP using its Volt Absorb",
   waterabsorb: "restored HP using its Water Absorb",

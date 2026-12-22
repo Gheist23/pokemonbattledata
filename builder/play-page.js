@@ -926,6 +926,17 @@ async function startGame() {
   render();
 }
 
+/**
+ * NOTHING TO CHOOSE, AND A TURN TO PLAY (CHAMPIONS_RULES): every Pokemon standing is recharging
+ * after a Hyper Beam -- in Singles, the only one there is. The game asks nothing and plays the
+ * turn, and so does this; `turnReady` would wait for a choice that cannot come.
+ */
+function playsItself() {
+  if (!state.gameId || state.view?.over || state.view?.replacement) return false;
+  const slots = state.options || [];
+  return slots.length > 0 && slots.every((slot) => slot.empty) && slots.some((slot) => slot.recharge);
+}
+
 /** Every Pokemon that has something to choose has had it chosen, and nothing is half-chosen. */
 function turnReady() {
   // A finished game has no next turn. `renderControls` shows the result instead of the choices,
@@ -1001,6 +1012,7 @@ async function sendReplacement(tag) {
   if (answer.view.over) finishGame(resultOf(answer.view.over));
   const log = document.querySelector(".bd-play-log");
   if (log) log.scrollTop = log.scrollHeight;
+  if (playsItself()) await sendTurn();
 }
 
 async function sendTurn() {
@@ -1052,6 +1064,7 @@ async function sendTurn() {
   if (answer.view.over) finishGame(resultOf(answer.view.over));
   const log = document.querySelector(".bd-play-log");
   if (log) log.scrollTop = log.scrollHeight;
+  if (playsItself()) await sendTurn();
 }
 
 /** Walk the turn's steps in front of the person. */
@@ -1524,6 +1537,9 @@ function renderMon(mon, side, position) {
   // V573: inside Dondozo's mouth (Commander). It cannot be hit and does not act, and the slot
   // offers nothing to choose -- this chip is the one place that says why.
   if (mon.commanding) chips.push("In Dondozo's mouth");
+  // The turn after a Hyper Beam (CHAMPIONS_RULES): its slot offers nothing, and this says why.
+  if (mon.mustRecharge) chips.push("Must recharge");
+  if (mon.throatChop) chips.push("Throat Chop");
   // Sp. Def was the one stage the tile never showed, although the row has carried it since
   // TOURNAMENT_EFFECTS and `monView` passes it on: an Acid Spray or a Calm Mind moved a stat
   // and the screen said nothing. The detail panel has listed all five all along (`stages`
@@ -1724,6 +1740,9 @@ function whyRefused(move, mon) {
   }
   if (name === "lastresort" && (mon.lastResortWaits || []).length) {
     return `Use ${mon.lastResortWaits.join(", ")} first`;
+  }
+  if ((mon.chopped || []).some((sound) => String(sound).toLowerCase().replace(/[^a-z]/g, "") === name)) {
+    return "Throat Chop stops its sound moves for now";
   }
   return "Not available this turn";
 }

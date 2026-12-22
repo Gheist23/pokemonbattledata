@@ -375,7 +375,8 @@ function monView(m, full, record, engine = null) {
     // have. This is the part of it the game has SHOWN us, and it is all a tile may reveal.
     revealed: full ? null : {
       moves: [...(record?.moves || [])],
-      item: record?.item || "",
+      // After a Trick, what it holds NOW (`holds`); the item it was brought with until then.
+      item: record?.holds !== undefined ? record.holds : record?.item || "",
       ability: record?.ability || "",
     },
     hp: percent(m.hp),
@@ -399,6 +400,12 @@ function monView(m, full, record, engine = null) {
     // Inside Dondozo's mouth (TOURNAMENT_COMMANDER): it cannot be hit and does not act, which is
     // the first thing anyone looking at the board needs to know about it.
     commanding: Boolean(m.commanding),
+    // Recharging after a Hyper Beam (CHAMPIONS_RULES): its slot asks nothing this turn, and this
+    // is what says why. A Throat Chop still running, and -- only for a side whose sheet we have,
+    // or it would name a foe's moves -- the sound moves it shuts off, so the move list can say why.
+    mustRecharge: Number(m.mustRecharge) > 0,
+    throatChop: Number(m.throatChop) > 0,
+    chopped: full && Number(m.throatChop) > 0 ? (m.u?.moves || []).filter((info) => info?.sound).map((info) => info.name) : [],
     atk: m.atk || 0,
     spa: m.spa || 0,
     spe: m.spe || 0,
@@ -847,6 +854,11 @@ export class PlayGame {
       if (actions.length && actions.every((a) => a.wait && a.commanding)) {
         return { position, empty: true, commanding: true, name: this.solver.label(m.u), tag: m.tag, actions: [] };
       }
+      // RECHARGING (CHAMPIONS_RULES): the same -- nothing to choose, and the turn plays its
+      // "must recharge" in this Pokemon's place (`Solver.planFor`).
+      if (actions.length && actions.every((a) => a.wait && a.recharge)) {
+        return { position, empty: true, recharge: true, name: this.solver.label(m.u), tag: m.tag, actions: [] };
+      }
       return {
         position,
         empty: false,
@@ -956,7 +968,9 @@ export class PlayGame {
         // Side 0 is the opponent in its own search, because the Solver scores side 0.
         sides: [
           foeRows.map((m) => this.rowOf(m, 1, this.setOf(m))),
-          playerRows.map((m, i) => this.rowOf(m, 0, rolled[i].set)),
+          // A Pokemon a Trick has handed an item holds THAT (`learnFrom`), whatever was rolled.
+          playerRows.map((m, i) => this.rowOf(m, 0, this.seen[m.tag]?.holds !== undefined
+            ? { ...rolled[i].set, item: this.seen[m.tag].holds } : rolled[i].set)),
         ],
         field: this.fieldOf(),
       });
@@ -1022,6 +1036,10 @@ export class PlayGame {
       // the opponent searched a board with no Substitute up and no count running.
       perish: m.perish || 0,
       drowsy: m.drowsy || 0,
+      // A recharge still owed after a Hyper Beam, and a Throat Chop still running: without them
+      // the opponent searched a board where the player's Hyper Beam user could act again at once.
+      mustRecharge: m.mustRecharge || 0,
+      throatChop: m.throatChop || 0,
       subHp: Math.max(0, Number(m.subHp) || 0),
       disabledMove: m.disabledTurns > 0 ? (m.u?.moves?.[m.disabledSlot]?.name || "") : "",
       disabledTurns: m.disabledTurns > 0 ? m.disabledTurns : 0,
@@ -1142,7 +1160,16 @@ export class PlayGame {
       if (!seen[key]) seen[key] = value;
     };
 
+    // TRICK AND SWITCHEROO (CHAMPIONS_RULES) change a Pokemon's Sash and berry flags without
+    // anything being used, so a Pokemon that swapped this turn is left to the `trick` event below.
+    const swapped = new Set();
+    for (const event of events || []) {
+      if (event?.kind !== "trick") continue;
+      if (event.s === side) swapped.add(event.tag);
+      if (event.targetS === side) swapped.add(event.targetTag);
+    }
     for (const m of this.state.sides[side]) {
+      if (swapped.has(m.tag)) continue;
       const was = heldBefore.get(m.tag);
       if (!was) continue;
       // A Mega Evolution shows the stone and the Mega's own Ability at once.
@@ -1167,7 +1194,26 @@ export class PlayGame {
       // because the herb and the seed rebuilt the unit as they went and `m.u.item` is now "".
       // Unburden is an Ability that says nothing in the game, and so shows nothing here.
       if (event.kind === "item") {
-        if (event.s === side) show(this.state.sides[side].find((x) => x.tag === event.tag), "item", event.item);
+        if (event.s !== side) continue;
+        const m = this.state.sides[side].find((x) => x.tag === event.tag);
+        // An item a Trick handed it is not the one it was brought with: it is simply gone now.
+        if (m && into[m.tag]?.holds !== undefined) into[m.tag].holds = "";
+        else show(m, "item", event.item);
+        continue;
+      }
+      // TRICK AND SWITCHEROO (CHAMPIONS_RULES): "X obtained one Y" tells both sides what each
+      // Pokemon holds now (`holds`) -- and, the first time, what it was brought with (`item`,
+      // which the rolled sets are pinned on), because that is what it handed over.
+      if (event.kind === "trick") {
+        const swap = [[event.s, event.tag, event.got, event.gave], [event.targetS, event.targetTag, event.gave, event.got]];
+        for (const [s, tag, got, gave] of swap) {
+          if (s !== side) continue;
+          const m = this.state.sides[side].find((x) => x.tag === tag);
+          if (!m) continue;
+          const seen = (into[m.tag] ||= { moves: [] });
+          if (seen.holds === undefined && gave && !seen.item) seen.item = gave;
+          seen.holds = got || "";
+        }
         continue;
       }
       if (!ABILITY_TELLS.has(event.kind)) continue;
@@ -2490,6 +2536,14 @@ export class PlayGame {
         }
         continue;
       }
+      // THE TURN AFTER A HYPER BEAM (CHAMPIONS_RULES): the same step, said where its move would
+      // have come. Not a `lostturn`: a recharge is not a failed move, so Stomping Tantrum is not
+      // doubled by it (`noteFailures`).
+      if (event.kind === "recharge") {
+        const m = this.monFor(event.actor, event.s);
+        if (m) steps.push({ kind: "flinch", side: m.s, tag: m.tag, text: this.noteFor(event) });
+        continue;
+      }
       if (event.kind === "fakeout") {
         ensureMove(this.monFor(event.actor, event.s));
         // Under CHAMPIONS_RULES the flinch is told at the flinched Pokemon's own turn (a
@@ -2615,7 +2669,7 @@ export class PlayGame {
       const m = event.actor ? this.monFor(event.actor, event.s) : null;
       if (!m) continue;
       if (event.kind === "missed" || event.kind === "fails" || event.kind === "encorefail" || event.kind === "taunted"
-        || event.kind === "lostturn") failed.add(m);
+        || event.kind === "lostturn" || event.kind === "disabled" || event.kind === "throatchopped") failed.add(m);
       else if (event.kind === "blocked") { if (!GUARDS.has(compact(event.by || ""))) failed.add(m); }
       else if (ACTING.has(event.kind)) worked.add(m);
     }
@@ -2787,6 +2841,11 @@ export class PlayGame {
       case "quashed": return `${name(event.target)}'s move was postponed!`;
       case "afteryou": return `${name(event.target)} took the kind offer!`;
       case "instruct": return `${name(event.target)} followed ${by}'s instructions!`;
+      // The four of 21 Dec 2026 (`champions-moves.js`), in the game's own words.
+      case "recharge": return `${by} must recharge!`;
+      case "throatchopped": return `The effects of Throat Chop prevent ${by} from using certain moves!`;
+      case "trick": return `${by} switched items with its target!`;
+      case "obtained": return `${by} obtained one ${event.item}.`;
       default: return "";
     }
   }

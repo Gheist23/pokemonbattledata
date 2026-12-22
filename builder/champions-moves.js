@@ -41,11 +41,19 @@ export const CHAMPIONS_MOVE_OPS = Object.freeze({
   quash: Object.freeze([{ op: "quash", target: "any" }]),
   afteryou: Object.freeze([{ op: "after_you", target: "any", unblockable: true }]),
   instruct: Object.freeze([{ op: "instruct", target: "any" }]),
+  // TRICK AND SWITCHEROO. The registry's `swap_items` names no target, so the move was offered
+  // with none and swapped nothing. The game lets either be used on the partner as well as on a
+  // foe (Trick onto a Guts partner's Flame Orb), so they are `any`, like Quash.
+  trick: Object.freeze([{ op: "swap_items", target: "any" }]),
+  switcheroo: Object.freeze([{ op: "swap_items", target: "any" }]),
+  // THROAT CHOP, a damaging move: its op is a secondary effect (`TournamentTest.secondaries`),
+  // so Sheer Force, Shield Dust and a Substitute stop it as they stop any other.
+  throatchop: Object.freeze([{ op: "throat_chop", target: "target", chance: 100 }]),
 });
 
-/** The op names above, for `RUNNABLE_OPS`. None of them appears in the shipped registry. */
+/** The op names above, for `RUNNABLE_OPS`. `swap_items` is the registry's own, listed there. */
 export const CHAMPIONS_MOVE_OP_NAMES = Object.freeze(["haze", "perish_song", "yawn", "disable",
-  "substitute", "ally_switch", "quash", "after_you", "instruct"]);
+  "substitute", "ally_switch", "quash", "after_you", "instruct", "throat_chop"]);
 
 /**
  * Attacks that knock out their own user. "Always": Explosion, Self-Destruct and Misty Explosion
@@ -101,3 +109,57 @@ export const PERISH_TICKS = 4;
 // `!move.flags['cantusetwice']`); the research thread lists it as a probable bug of the game's,
 // and it is the game's.
 export const DISABLE_IGNORES = new Set(["gigatonhammer", "bloodmoon"]);
+
+// Four more, added on 21 Dec 2026 after the ten above: moves the game offered and the engine
+// played wrong rather than not at all. Measured over the Doubles library: Trick is on 37.6% of
+// Rotom-Heat, 26% of Gholdengo and 24.5% of Indeedee; Throat Chop on 25.7% of Flamigo and 22.8%
+// of Incineroar; Spiky Shield on 78.6% of Glimmora and 76.3% of Chesnaught, King's Shield on
+// 87.9% of Aegislash, Baneful Bunker on 85.3% of Toxapex; Hyper Beam on 53% of Sylveon and
+// Meteor Assault on 71.4% of Sirfetch'd.
+
+/**
+ * HYPER BEAM AND ITS KIND: once one lands -- on the Pokemon, on its Substitute, or for a
+ * knockout -- its user spends its next turn recharging, with nothing to choose and no switch.
+ * A miss, or a Protect that stopped it, costs nothing. The games' `recharge` flag; the same ten
+ * `INSTRUCT_REFUSES` lists.
+ *
+ * Counted in end-of-turn ticks, as the games' own `mustrecharge` is (duration 2): set when the
+ * move lands, one tick at the end of that turn, and the turn after is the one it loses. The
+ * engine used to price these moves at half their damage every turn instead, which a battle that
+ * is played out turn by turn cannot be: a Hyper Beam missed one time in two and never recharged.
+ */
+export const RECHARGE_MOVES = new Set(["hyperbeam", "gigaimpact", "blastburn", "frenzyplant",
+  "hydrocannon", "rockwrecker", "roaroftime", "prismaticlaser", "eternabeam", "meteorassault"]);
+export const RECHARGE_TICKS = 2;
+
+/**
+ * THROAT CHOP: no sound move for the rest of the turn it lands on and the whole of the next
+ * (the games' `throatchop` volatile, duration 2). A sound move chosen before the chop landed is
+ * refused when its turn comes: "The effects of Throat Chop prevent X from using certain moves!"
+ */
+export const THROAT_CHOP_TICKS = 2;
+
+/**
+ * THE PROTECTING MOVES THAT ANSWER A CONTACT MOVE THEY STOP. Champions changes only their PP
+ * (5 for Spiky Shield, King's Shield, Baneful Bunker and Obstruct); what they do is Scarlet and
+ * Violet's: Spiky Shield takes an eighth of the attacker's max HP, King's Shield lowers its
+ * Attack by one, Obstruct its Defense by two, Silk Trap its Speed by one; Baneful Bunker poisons
+ * it and Burning Bulwark burns it. Silk Trap and Burning Bulwark are not in Champions and are
+ * listed so a set that carries one anyway is played right.
+ */
+// The stat and condition words are the registry's (`stageField`, `statusField`).
+export const GUARD_CONTACT = Object.freeze({
+  spikyshield: Object.freeze({ hurt: 1 / 8 }),
+  kingsshield: Object.freeze({ stat: "attack", by: -1 }),
+  obstruct: Object.freeze({ stat: "defense", by: -2 }),
+  silktrap: Object.freeze({ stat: "speed", by: -1 }),
+  banefulbunker: Object.freeze({ status: "poison" }),
+  burningbulwark: Object.freeze({ status: "burn" }),
+});
+
+/**
+ * The protecting moves that stop attacks only: a status move goes through them as though
+ * nothing stood there (the games' `checkMoveBypassesProtect(..., false)`). Protect, Detect,
+ * Spiky Shield and Baneful Bunker stop both.
+ */
+export const GUARD_LETS_STATUS = new Set(["kingsshield", "obstruct", "silktrap", "burningbulwark"]);

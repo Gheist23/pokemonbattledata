@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simisear,280,move,1,Flamethrower,46.0%,,,,,,,,
-Simisear,280,move,2,Scorching Sands,32.2%,,,,,,,,
-Simisear,280,move,3,Fake Out,23.0%,,,,,,,,
-Simisear,280,move,4,Flare Blitz,22.7%,,,,,,,,
-Simisear,280,move,5,Stuff Cheeks,21.4%,,,,,,,,
-Simisear,280,move,6,Gunk Shot,20.3%,,,,,,,,
-Simisear,280,move,7,Yawn,19.5%,,,,,,,,
+Simisear,280,move,1,Flamethrower,45.9%,,,,,,,,
+Simisear,280,move,2,Scorching Sands,32.3%,,,,,,,,
+Simisear,280,move,3,Fake Out,23.1%,,,,,,,,
+Simisear,280,move,4,Flare Blitz,22.8%,,,,,,,,
+Simisear,280,move,5,Stuff Cheeks,21.3%,,,,,,,,
+Simisear,280,move,6,Gunk Shot,20.1%,,,,,,,,
+Simisear,280,move,7,Yawn,19.4%,,,,,,,,
 Simisear,280,move,8,Grass Knot,18.3%,,,,,,,,
-Simisear,280,move,9,Belch,17.9%,,,,,,,,
-Simisear,280,move,10,Overheat,16.7%,,,,,,,,
-Simisear,280,held_item,1,Focus Sash,29.9%,,,,,,,,
-Simisear,280,held_item,2,Sitrus Berry,11.5%,,,,,,,,
-Simisear,280,held_item,3,Choice Band,6.1%,,,,,,,,
-Simisear,280,held_item,4,Choice Specs,6.1%,,,,,,,,
+Simisear,280,move,9,Belch,17.8%,,,,,,,,
+Simisear,280,move,10,Overheat,16.8%,,,,,,,,
+Simisear,280,held_item,1,Focus Sash,29.8%,,,,,,,,
+Simisear,280,held_item,2,Sitrus Berry,11.4%,,,,,,,,
+Simisear,280,held_item,3,Choice Band,6.2%,,,,,,,,
+Simisear,280,held_item,4,Choice Specs,6.0%,,,,,,,,
 Simisear,280,held_item,5,Life Orb,5.7%,,,,,,,,
-Simisear,280,held_item,6,Expert Belt,3.6%,,,,,,,,
+Simisear,280,held_item,6,Expert Belt,3.7%,,,,,,,,
 Simisear,280,held_item,7,Charcoal,2.7%,,,,,,,,
-Simisear,280,held_item,8,Assault Vest,2.5%,,,,,,,,
+Simisear,280,held_item,8,Assault Vest,2.6%,,,,,,,,
 Simisear,280,held_item,9,Focus Band,1.7%,,,,,,,,
 Simisear,280,held_item,10,Shuca Berry,1.6%,,,,,,,,
 Simisear,280,teammate,1,Simipour,,,,,,,,,
@@ -29,25 +29,25 @@ Simisear,280,teammate,7,Basculegion,,,,,,,,,
 Simisear,280,teammate,8,Garchomp,,,,,,,,,
 Simisear,280,teammate,9,Zangoose,,,,,,,,,
 Simisear,280,teammate,10,Latias,,,,,,,,,
-Simisear,280,stat_alignment,1,Timid,22.1%,Speed,Attack,,,,,,
-Simisear,280,stat_alignment,2,Modest,20.6%,Sp. Atk,Attack,,,,,,
+Simisear,280,stat_alignment,1,Timid,22.2%,Speed,Attack,,,,,,
+Simisear,280,stat_alignment,2,Modest,20.7%,Sp. Atk,Attack,,,,,,
 Simisear,280,stat_alignment,3,Adamant,18.4%,Attack,Sp. Atk,,,,,,
-Simisear,280,stat_alignment,4,Quiet,15.3%,Sp. Atk,Speed,,,,,,
+Simisear,280,stat_alignment,4,Quiet,15.2%,Sp. Atk,Speed,,,,,,
 Simisear,280,stat_alignment,5,Jolly,9.3%,Speed,Sp. Atk,,,,,,
-Simisear,280,stat_alignment,6,Bold,3.7%,Defense,Attack,,,,,,
+Simisear,280,stat_alignment,6,Bold,3.6%,Defense,Attack,,,,,,
 Simisear,280,stat_alignment,7,Impish,3.2%,Defense,Sp. Atk,,,,,,
 Simisear,280,stat_alignment,8,Naive,2.2%,Speed,Sp. Def,,,,,,
 Simisear,280,stat_alignment,9,Hasty,1.9%,Speed,Defense,,,,,,
 Simisear,280,stat_alignment,10,Naughty,1.0%,Attack,Sp. Def,,,,,,
-Simisear,280,stat_points,1,,17.4%,,,32,0,2,32,0,0
-Simisear,280,stat_points,2,,16.3%,,,2,0,0,32,0,32
-Simisear,280,stat_points,3,,9.8%,,,2,32,0,0,0,32
+Simisear,280,stat_points,1,,17.3%,,,32,0,2,32,0,0
+Simisear,280,stat_points,2,,16.4%,,,2,0,0,32,0,32
+Simisear,280,stat_points,3,,9.9%,,,2,32,0,0,0,32
 Simisear,280,stat_points,4,,5.5%,,,1,32,1,0,0,32
 Simisear,280,stat_points,5,,5.0%,,,1,0,1,32,0,32
 Simisear,280,stat_points,6,,3.8%,,,0,0,32,32,0,2
-Simisear,280,stat_points,7,,3.8%,,,0,0,0,32,2,32
+Simisear,280,stat_points,7,,3.7%,,,0,0,0,32,2,32
 Simisear,280,stat_points,8,,3.6%,,,1,0,0,32,1,32
 Simisear,280,stat_points,9,,3.3%,,,1,32,0,0,1,32
 Simisear,280,stat_points,10,,2.6%,,,0,32,0,2,0,32
-Simisear,280,ability,1,Blaze,72.8%,,,,,,,,
-Simisear,280,ability,2,Gluttony,27.2%,,,,,,,,
+Simisear,280,ability,1,Blaze,72.9%,,,,,,,,
+Simisear,280,ability,2,Gluttony,27.1%,,,,,,,,

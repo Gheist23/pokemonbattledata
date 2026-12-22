@@ -1,9 +1,9 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Umbreon,34,move,1,Foul Play,96.1%,,,,,,,,
-Umbreon,34,move,2,Protect,77.6%,,,,,,,,
+Umbreon,34,move,2,Protect,77.7%,,,,,,,,
 Umbreon,34,move,3,Wish,75.4%,,,,,,,,
-Umbreon,34,move,4,Yawn,61.0%,,,,,,,,
-Umbreon,34,move,5,Toxic,35.3%,,,,,,,,
+Umbreon,34,move,4,Yawn,61.1%,,,,,,,,
+Umbreon,34,move,5,Toxic,35.2%,,,,,,,,
 Umbreon,34,move,6,Moonlight,22.7%,,,,,,,,
 Umbreon,34,move,7,Detect,7.7%,,,,,,,,
 Umbreon,34,move,8,Skill Swap,3.7%,,,,,,,,
@@ -27,8 +27,8 @@ Umbreon,34,teammate,5,Salamence,,,,,,,,,
 Umbreon,34,teammate,6,Golisopod,,,,,,,,,
 Umbreon,34,teammate,7,Gliscor,,,,,,,,,
 Umbreon,34,teammate,8,Dragonite,,,,,,,,,
-Umbreon,34,teammate,9,Heatran,,,,,,,,,
-Umbreon,34,teammate,10,Lucario,,,,,,,,,
+Umbreon,34,teammate,9,Lucario,,,,,,,,,
+Umbreon,34,teammate,10,Heatran,,,,,,,,,
 Umbreon,34,stat_alignment,1,Bold,55.5%,Defense,Attack,,,,,,
 Umbreon,34,stat_alignment,2,Impish,21.8%,Defense,Sp. Atk,,,,,,
 Umbreon,34,stat_alignment,3,Calm,9.3%,Sp. Def,Attack,,,,,,
@@ -39,7 +39,7 @@ Umbreon,34,stat_alignment,7,Adamant,0.2%,Attack,Sp. Atk,,,,,,
 Umbreon,34,stat_alignment,8,Jolly,0.2%,Speed,Sp. Atk,,,,,,
 Umbreon,34,stat_alignment,9,Timid,0.2%,Speed,Attack,,,,,,
 Umbreon,34,stat_alignment,10,Brave,0.1%,Attack,Speed,,,,,,
-Umbreon,34,stat_points,1,,49.9%,,,32,0,32,0,2,0
+Umbreon,34,stat_points,1,,50.0%,,,32,0,32,0,2,0
 Umbreon,34,stat_points,2,,6.5%,,,31,0,32,0,3,0
 Umbreon,34,stat_points,3,,5.8%,,,32,0,2,0,32,0
 Umbreon,34,stat_points,4,,3.2%,,,32,0,32,0,1,1

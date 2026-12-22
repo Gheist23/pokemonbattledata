@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Samurott,266,move,1,Ice Beam,70.9%,,,,,,,,
-Samurott,266,move,2,Vacuum Wave,56.5%,,,,,,,,
-Samurott,266,move,3,Hydro Pump,44.7%,,,,,,,,
-Samurott,266,move,4,Encore,34.7%,,,,,,,,
-Samurott,266,move,5,Surf,34.5%,,,,,,,,
-Samurott,266,move,6,Grass Knot,34.3%,,,,,,,,
-Samurott,266,move,7,Aqua Jet,23.9%,,,,,,,,
-Samurott,266,move,8,Flip Turn,13.9%,,,,,,,,
-Samurott,266,move,9,Hydro Cannon,9.6%,,,,,,,,
-Samurott,266,move,10,Icy Wind,8.9%,,,,,,,,
-Samurott,266,held_item,1,Sitrus Berry,20.6%,,,,,,,,
-Samurott,266,held_item,2,Expert Belt,15.9%,,,,,,,,
-Samurott,266,held_item,3,Assault Vest,14.0%,,,,,,,,
+Samurott,266,move,1,Ice Beam,70.4%,,,,,,,,
+Samurott,266,move,2,Vacuum Wave,56.1%,,,,,,,,
+Samurott,266,move,3,Hydro Pump,45.0%,,,,,,,,
+Samurott,266,move,4,Grass Knot,34.5%,,,,,,,,
+Samurott,266,move,5,Encore,34.5%,,,,,,,,
+Samurott,266,move,6,Surf,34.3%,,,,,,,,
+Samurott,266,move,7,Aqua Jet,24.3%,,,,,,,,
+Samurott,266,move,8,Flip Turn,13.8%,,,,,,,,
+Samurott,266,move,9,Hydro Cannon,9.5%,,,,,,,,
+Samurott,266,move,10,Icy Wind,9.2%,,,,,,,,
+Samurott,266,held_item,1,Sitrus Berry,20.7%,,,,,,,,
+Samurott,266,held_item,2,Expert Belt,15.8%,,,,,,,,
+Samurott,266,held_item,3,Assault Vest,14.2%,,,,,,,,
 Samurott,266,held_item,4,Mystic Water,7.2%,,,,,,,,
 Samurott,266,held_item,5,Focus Sash,7.1%,,,,,,,,
 Samurott,266,held_item,6,Life Orb,5.8%,,,,,,,,
-Samurott,266,held_item,7,Choice Scarf,3.5%,,,,,,,,
+Samurott,266,held_item,7,Choice Scarf,3.4%,,,,,,,,
 Samurott,266,held_item,8,Rocky Helmet,3.0%,,,,,,,,
 Samurott,266,held_item,9,Quick Claw,2.6%,,,,,,,,
-Samurott,266,held_item,10,Choice Specs,2.5%,,,,,,,,
+Samurott,266,held_item,10,Choice Specs,2.6%,,,,,,,,
 Samurott,266,teammate,1,Serperior,,,,,,,,,
 Samurott,266,teammate,2,Emboar,,,,,,,,,
 Samurott,266,teammate,3,Eelektross,,,,,,,,,
@@ -31,7 +31,7 @@ Samurott,266,teammate,9,Dragonite,,,,,,,,,
 Samurott,266,teammate,10,Golisopod,,,,,,,,,
 Samurott,266,stat_alignment,1,Modest,63.8%,Sp. Atk,Attack,,,,,,
 Samurott,266,stat_alignment,2,Bold,5.8%,Defense,Attack,,,,,,
-Samurott,266,stat_alignment,3,Adamant,5.3%,Attack,Sp. Atk,,,,,,
+Samurott,266,stat_alignment,3,Adamant,5.5%,Attack,Sp. Atk,,,,,,
 Samurott,266,stat_alignment,4,Timid,4.5%,Speed,Attack,,,,,,
 Samurott,266,stat_alignment,5,Quiet,4.2%,Sp. Atk,Speed,,,,,,
 Samurott,266,stat_alignment,6,Brave,3.8%,Attack,Speed,,,,,,
@@ -39,15 +39,15 @@ Samurott,266,stat_alignment,7,Naughty,1.9%,Attack,Sp. Def,,,,,,
 Samurott,266,stat_alignment,8,Relaxed,1.6%,Defense,Speed,,,,,,
 Samurott,266,stat_alignment,9,Mild,1.5%,Sp. Atk,Defense,,,,,,
 Samurott,266,stat_alignment,10,Calm,1.4%,Sp. Def,Attack,,,,,,
-Samurott,266,stat_points,1,,10.1%,,,31,0,0,32,0,3
-Samurott,266,stat_points,2,,8.8%,,,22,0,3,32,9,0
-Samurott,266,stat_points,3,,5.2%,,,32,0,0,32,0,2
-Samurott,266,stat_points,4,,5.2%,,,32,0,2,32,0,0
+Samurott,266,stat_points,1,,10.0%,,,31,0,0,32,0,3
+Samurott,266,stat_points,2,,8.7%,,,22,0,3,32,9,0
+Samurott,266,stat_points,3,,5.2%,,,32,0,2,32,0,0
+Samurott,266,stat_points,4,,5.2%,,,32,0,0,32,0,2
 Samurott,266,stat_points,5,,4.5%,,,32,0,0,32,2,0
-Samurott,266,stat_points,6,,3.7%,,,2,0,0,32,0,32
+Samurott,266,stat_points,6,,3.8%,,,2,0,0,32,0,32
 Samurott,266,stat_points,7,,3.4%,,,19,0,15,32,0,0
-Samurott,266,stat_points,8,,2.5%,,,5,0,15,32,14,0
-Samurott,266,stat_points,9,,2.3%,,,0,0,32,32,2,0
-Samurott,266,stat_points,10,,2.3%,,,9,0,15,32,10,0
+Samurott,266,stat_points,8,,2.6%,,,9,0,15,32,10,0
+Samurott,266,stat_points,9,,2.5%,,,5,0,15,32,14,0
+Samurott,266,stat_points,10,,2.4%,,,0,0,32,32,2,0
 Samurott,266,ability,1,Shell Armor,60.8%,,,,,,,,
 Samurott,266,ability,2,Torrent,39.2%,,,,,,,,

@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Aggron,131,move,1,Body Press,74.3%,,,,,,,,
-Aggron,131,move,2,Iron Defense,59.4%,,,,,,,,
-Aggron,131,move,3,Heavy Slam,52.5%,,,,,,,,
-Aggron,131,move,4,Metal Burst,37.7%,,,,,,,,
+Aggron,131,move,2,Iron Defense,59.5%,,,,,,,,
+Aggron,131,move,3,Heavy Slam,52.4%,,,,,,,,
+Aggron,131,move,4,Metal Burst,37.8%,,,,,,,,
 Aggron,131,move,5,Earthquake,27.1%,,,,,,,,
 Aggron,131,move,6,Avalanche,19.0%,,,,,,,,
-Aggron,131,move,7,Rest,16.9%,,,,,,,,
+Aggron,131,move,7,Rest,16.8%,,,,,,,,
 Aggron,131,move,8,Fire Punch,16.7%,,,,,,,,
-Aggron,131,move,9,Stealth Rock,13.1%,,,,,,,,
+Aggron,131,move,9,Stealth Rock,13.2%,,,,,,,,
 Aggron,131,move,10,Iron Head,12.9%,,,,,,,,
-Aggron,131,held_item,1,Aggronite,83.8%,,,,,,,,
+Aggron,131,held_item,1,Aggronite,83.7%,,,,,,,,
 Aggron,131,held_item,2,Leftovers,3.7%,,,,,,,,
 Aggron,131,held_item,3,Rocky Helmet,2.5%,,,,,,,,
 Aggron,131,held_item,4,Red Card,2.2%,,,,,,,,
@@ -29,18 +29,18 @@ Aggron,131,teammate,7,Latias,,,,,,,,,
 Aggron,131,teammate,8,Meowscarada,,,,,,,,,
 Aggron,131,teammate,9,Dragonite,,,,,,,,,
 Aggron,131,teammate,10,Basculegion,,,,,,,,,
-Aggron,131,stat_alignment,1,Impish,43.0%,Defense,Sp. Atk,,,,,,
+Aggron,131,stat_alignment,1,Impish,42.9%,Defense,Sp. Atk,,,,,,
 Aggron,131,stat_alignment,2,Adamant,19.1%,Attack,Sp. Atk,,,,,,
 Aggron,131,stat_alignment,3,Careful,17.7%,Sp. Def,Sp. Atk,,,,,,
-Aggron,131,stat_alignment,4,Relaxed,6.7%,Defense,Speed,,,,,,
+Aggron,131,stat_alignment,4,Relaxed,6.8%,Defense,Speed,,,,,,
 Aggron,131,stat_alignment,5,Brave,3.8%,Attack,Speed,,,,,,
 Aggron,131,stat_alignment,6,Sassy,3.2%,Sp. Def,Speed,,,,,,
 Aggron,131,stat_alignment,7,Jolly,2.1%,Speed,Sp. Atk,,,,,,
-Aggron,131,stat_alignment,8,Bold,2.1%,Defense,Attack,,,,,,
-Aggron,131,stat_alignment,9,Modest,0.7%,Sp. Atk,Attack,,,,,,
+Aggron,131,stat_alignment,8,Bold,2.0%,Defense,Attack,,,,,,
+Aggron,131,stat_alignment,9,Modest,0.6%,Sp. Atk,Attack,,,,,,
 Aggron,131,stat_alignment,10,Lonely,0.3%,Attack,Defense,,,,,,
 Aggron,131,stat_points,1,,16.0%,,,32,0,32,0,2,0
-Aggron,131,stat_points,2,,15.7%,,,32,0,2,0,32,0
+Aggron,131,stat_points,2,,15.8%,,,32,0,2,0,32,0
 Aggron,131,stat_points,3,,7.6%,,,32,2,32,0,0,0
 Aggron,131,stat_points,4,,5.7%,,,32,32,2,0,0,0
 Aggron,131,stat_points,5,,4.1%,,,32,32,0,0,0,2
@@ -49,6 +49,6 @@ Aggron,131,stat_points,7,,3.5%,,,32,0,32,0,0,2
 Aggron,131,stat_points,8,,3.0%,,,32,2,0,0,32,0
 Aggron,131,stat_points,9,,1.5%,,,32,0,0,0,32,2
 Aggron,131,stat_points,10,,1.5%,,,2,32,0,0,0,32
-Aggron,131,ability,1,Sturdy,84.2%,,,,,,,,
-Aggron,131,ability,2,Heavy Metal,8.5%,,,,,,,,
+Aggron,131,ability,1,Sturdy,84.1%,,,,,,,,
+Aggron,131,ability,2,Heavy Metal,8.6%,,,,,,,,
 Aggron,131,ability,3,Rock Head,7.3%,,,,,,,,

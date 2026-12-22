@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Falinks,248,move,1,Close Combat,77.7%,,,,,,,,
-Falinks,248,move,2,No Retreat,73.7%,,,,,,,,
+Falinks,248,move,1,Close Combat,77.9%,,,,,,,,
+Falinks,248,move,2,No Retreat,74.0%,,,,,,,,
 Falinks,248,move,3,Protect,61.0%,,,,,,,,
-Falinks,248,move,4,Rock Slide,39.5%,,,,,,,,
-Falinks,248,move,5,Throat Chop,20.9%,,,,,,,,
-Falinks,248,move,6,Knock Off,17.7%,,,,,,,,
-Falinks,248,move,7,Upper Hand,16.3%,,,,,,,,
-Falinks,248,move,8,Iron Head,13.3%,,,,,,,,
-Falinks,248,move,9,Brick Break,12.6%,,,,,,,,
-Falinks,248,move,10,Rock Tomb,10.3%,,,,,,,,
-Falinks,248,held_item,1,Falinksite,82.2%,,,,,,,,
-Falinks,248,held_item,2,Choice Band,7.2%,,,,,,,,
+Falinks,248,move,4,Rock Slide,39.4%,,,,,,,,
+Falinks,248,move,5,Throat Chop,20.8%,,,,,,,,
+Falinks,248,move,6,Knock Off,17.6%,,,,,,,,
+Falinks,248,move,7,Upper Hand,16.0%,,,,,,,,
+Falinks,248,move,8,Iron Head,13.2%,,,,,,,,
+Falinks,248,move,9,Brick Break,12.5%,,,,,,,,
+Falinks,248,move,10,Poison Jab,10.3%,,,,,,,,
+Falinks,248,held_item,1,Falinksite,82.3%,,,,,,,,
+Falinks,248,held_item,2,Choice Band,7.1%,,,,,,,,
 Falinks,248,held_item,3,Metronome,2.7%,,,,,,,,
 Falinks,248,held_item,4,Life Orb,1.4%,,,,,,,,
 Falinks,248,held_item,5,Roseli Berry,1.3%,,,,,,,,
-Falinks,248,held_item,6,Focus Sash,1.1%,,,,,,,,
+Falinks,248,held_item,6,Focus Sash,1.2%,,,,,,,,
 Falinks,248,held_item,7,Mirror Herb,0.9%,,,,,,,,
-Falinks,248,held_item,8,Quick Claw,0.5%,,,,,,,,
-Falinks,248,held_item,9,Assault Vest,0.5%,,,,,,,,
+Falinks,248,held_item,8,Quick Claw,0.4%,,,,,,,,
+Falinks,248,held_item,9,Assault Vest,0.4%,,,,,,,,
 Falinks,248,held_item,10,Adrenaline Orb,0.4%,,,,,,,,
 Falinks,248,teammate,1,Rillaboom,,,,,,,,,
 Falinks,248,teammate,2,Regieleki,,,,,,,,,
@@ -26,13 +26,13 @@ Falinks,248,teammate,4,Latios,,,,,,,,,
 Falinks,248,teammate,5,Indeedee-F,,,,,,,,,
 Falinks,248,teammate,6,Talonflame,,,,,,,,,
 Falinks,248,teammate,7,Sinistcha,,,,,,,,,
-Falinks,248,teammate,8,Clefable,,,,,,,,,
-Falinks,248,teammate,9,Heatran,,,,,,,,,
-Falinks,248,teammate,10,Incineroar,,,,,,,,,
-Falinks,248,stat_alignment,1,Adamant,51.9%,Attack,Sp. Atk,,,,,,
-Falinks,248,stat_alignment,2,Jolly,29.5%,Speed,Sp. Atk,,,,,,
-Falinks,248,stat_alignment,3,Careful,8.2%,Sp. Def,Sp. Atk,,,,,,
-Falinks,248,stat_alignment,4,Naughty,3.9%,Attack,Sp. Def,,,,,,
+Falinks,248,teammate,8,Incineroar,,,,,,,,,
+Falinks,248,teammate,9,Clefable,,,,,,,,,
+Falinks,248,teammate,10,Heatran,,,,,,,,,
+Falinks,248,stat_alignment,1,Adamant,52.0%,Attack,Sp. Atk,,,,,,
+Falinks,248,stat_alignment,2,Jolly,29.4%,Speed,Sp. Atk,,,,,,
+Falinks,248,stat_alignment,3,Careful,8.1%,Sp. Def,Sp. Atk,,,,,,
+Falinks,248,stat_alignment,4,Naughty,4.0%,Attack,Sp. Def,,,,,,
 Falinks,248,stat_alignment,5,Brave,1.6%,Attack,Speed,,,,,,
 Falinks,248,stat_alignment,6,Impish,1.5%,Defense,Sp. Atk,,,,,,
 Falinks,248,stat_alignment,7,Sassy,1.3%,Sp. Def,Speed,,,,,,
@@ -42,9 +42,9 @@ Falinks,248,stat_alignment,10,Quirky,0.1%,,,,,,,,
 Falinks,248,stat_points,1,,21.6%,,,2,32,0,0,0,32
 Falinks,248,stat_points,2,,11.1%,,,0,32,2,0,0,32
 Falinks,248,stat_points,3,,8.1%,,,32,32,0,0,0,2
-Falinks,248,stat_points,4,,6.3%,,,0,29,0,0,11,26
-Falinks,248,stat_points,5,,3.9%,,,0,32,0,0,2,32
-Falinks,248,stat_points,6,,2.9%,,,3,27,1,0,5,30
+Falinks,248,stat_points,4,,6.2%,,,0,29,0,0,11,26
+Falinks,248,stat_points,5,,4.0%,,,0,32,0,0,2,32
+Falinks,248,stat_points,6,,2.8%,,,3,27,1,0,5,30
 Falinks,248,stat_points,7,,2.3%,,,32,32,0,0,2,0
 Falinks,248,stat_points,8,,2.0%,,,5,0,0,0,32,29
 Falinks,248,stat_points,9,,1.6%,,,0,32,0,0,14,20

@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Inteleon,148,move,1,Snipe Shot,96.9%,,,,,,,,
-Inteleon,148,move,2,Ice Beam,91.7%,,,,,,,,
-Inteleon,148,move,3,Vacuum Wave,63.1%,,,,,,,,
+Inteleon,148,move,1,Snipe Shot,96.8%,,,,,,,,
+Inteleon,148,move,2,Ice Beam,91.6%,,,,,,,,
+Inteleon,148,move,3,Vacuum Wave,62.9%,,,,,,,,
 Inteleon,148,move,4,Focus Energy,32.8%,,,,,,,,
 Inteleon,148,move,5,Air Slash,25.5%,,,,,,,,
 Inteleon,148,move,6,Dark Pulse,22.6%,,,,,,,,
@@ -9,15 +9,15 @@ Inteleon,148,move,7,Air Cutter,9.1%,,,,,,,,
 Inteleon,148,move,8,Shadow Ball,8.5%,,,,,,,,
 Inteleon,148,move,9,Aqua Jet,5.9%,,,,,,,,
 Inteleon,148,move,10,Taunt,5.3%,,,,,,,,
-Inteleon,148,held_item,1,Scope Lens,51.2%,,,,,,,,
+Inteleon,148,held_item,1,Scope Lens,51.1%,,,,,,,,
 Inteleon,148,held_item,2,Focus Sash,23.1%,,,,,,,,
 Inteleon,148,held_item,3,Choice Specs,5.7%,,,,,,,,
 Inteleon,148,held_item,4,Life Orb,4.5%,,,,,,,,
 Inteleon,148,held_item,5,Mystic Water,3.5%,,,,,,,,
 Inteleon,148,held_item,6,Choice Scarf,2.7%,,,,,,,,
 Inteleon,148,held_item,7,Expert Belt,1.2%,,,,,,,,
-Inteleon,148,held_item,8,Sitrus Berry,0.8%,,,,,,,,
-Inteleon,148,held_item,9,Wise Glasses,0.7%,,,,,,,,
+Inteleon,148,held_item,8,Wise Glasses,0.8%,,,,,,,,
+Inteleon,148,held_item,9,Sitrus Berry,0.8%,,,,,,,,
 Inteleon,148,held_item,10,Bright Powder,0.7%,,,,,,,,
 Inteleon,148,teammate,1,Garchomp,,,,,,,,,
 Inteleon,148,teammate,2,Cinderace,,,,,,,,,
@@ -36,13 +36,13 @@ Inteleon,148,stat_alignment,4,Hasty,1.2%,Speed,Defense,,,,,,
 Inteleon,148,stat_alignment,5,Mild,0.4%,Sp. Atk,Defense,,,,,,
 Inteleon,148,stat_alignment,6,Rash,0.2%,Sp. Atk,Sp. Def,,,,,,
 Inteleon,148,stat_alignment,7,Serious,0.2%,,,,,,,,
-Inteleon,148,stat_alignment,8,Gentle,0.2%,Sp. Def,Defense,,,,,,
+Inteleon,148,stat_alignment,8,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Inteleon,148,stat_alignment,9,Calm,0.1%,Sp. Def,Attack,,,,,,
-Inteleon,148,stat_alignment,10,Brave,0.1%,Attack,Speed,,,,,,
-Inteleon,148,stat_points,1,,79.1%,,,2,0,0,32,0,32
+Inteleon,148,stat_alignment,10,Adamant,0.1%,Attack,Sp. Atk,,,,,,
+Inteleon,148,stat_points,1,,79.0%,,,2,0,0,32,0,32
 Inteleon,148,stat_points,2,,4.9%,,,0,0,0,32,2,32
 Inteleon,148,stat_points,3,,3.8%,,,0,0,2,32,0,32
-Inteleon,148,stat_points,4,,2.4%,,,0,0,1,32,1,32
+Inteleon,148,stat_points,4,,2.3%,,,0,0,1,32,1,32
 Inteleon,148,stat_points,5,,1.9%,,,0,0,0,32,0,32
 Inteleon,148,stat_points,6,,1.2%,,,0,2,0,32,0,32
 Inteleon,148,stat_points,7,,0.3%,,,0,0,15,4,15,32

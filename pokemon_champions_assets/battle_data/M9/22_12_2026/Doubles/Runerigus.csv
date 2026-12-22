@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Runerigus,176,move,1,Trick Room,78.8%,,,,,,,,
 Runerigus,176,move,2,Poltergeist,54.1%,,,,,,,,
-Runerigus,176,move,3,Earthquake,40.9%,,,,,,,,
+Runerigus,176,move,3,Earthquake,40.8%,,,,,,,,
 Runerigus,176,move,4,Will-O-Wisp,39.2%,,,,,,,,
-Runerigus,176,move,5,Body Press,32.5%,,,,,,,,
-Runerigus,176,move,6,Ally Switch,25.0%,,,,,,,,
-Runerigus,176,move,7,Destiny Bond,14.0%,,,,,,,,
-Runerigus,176,move,8,Protect,14.0%,,,,,,,,
-Runerigus,176,move,9,Haze,11.2%,,,,,,,,
-Runerigus,176,move,10,Iron Defense,10.9%,,,,,,,,
-Runerigus,176,held_item,1,Sitrus Berry,23.1%,,,,,,,,
-Runerigus,176,held_item,2,Leftovers,16.5%,,,,,,,,
-Runerigus,176,held_item,3,Focus Sash,14.3%,,,,,,,,
+Runerigus,176,move,5,Body Press,32.4%,,,,,,,,
+Runerigus,176,move,6,Ally Switch,25.1%,,,,,,,,
+Runerigus,176,move,7,Protect,14.2%,,,,,,,,
+Runerigus,176,move,8,Destiny Bond,13.9%,,,,,,,,
+Runerigus,176,move,9,Haze,11.1%,,,,,,,,
+Runerigus,176,move,10,Iron Defense,11.0%,,,,,,,,
+Runerigus,176,held_item,1,Sitrus Berry,23.0%,,,,,,,,
+Runerigus,176,held_item,2,Leftovers,16.7%,,,,,,,,
+Runerigus,176,held_item,3,Focus Sash,14.2%,,,,,,,,
 Runerigus,176,held_item,4,Mental Herb,5.5%,,,,,,,,
-Runerigus,176,held_item,5,Rindo Berry,4.7%,,,,,,,,
+Runerigus,176,held_item,5,Rindo Berry,4.8%,,,,,,,,
 Runerigus,176,held_item,6,Assault Vest,4.7%,,,,,,,,
-Runerigus,176,held_item,7,Rocky Helmet,4.5%,,,,,,,,
-Runerigus,176,held_item,8,Colbur Berry,4.1%,,,,,,,,
+Runerigus,176,held_item,7,Rocky Helmet,4.6%,,,,,,,,
+Runerigus,176,held_item,8,Colbur Berry,4.0%,,,,,,,,
 Runerigus,176,held_item,9,Grassy Seed,3.1%,,,,,,,,
 Runerigus,176,held_item,10,Weakness Policy,2.9%,,,,,,,,
 Runerigus,176,teammate,1,Rillaboom,,,,,,,,,
@@ -24,8 +24,8 @@ Runerigus,176,teammate,2,Golisopod,,,,,,,,,
 Runerigus,176,teammate,3,Heatran,,,,,,,,,
 Runerigus,176,teammate,4,Bellibolt,,,,,,,,,
 Runerigus,176,teammate,5,Primarina,,,,,,,,,
-Runerigus,176,teammate,6,Incineroar,,,,,,,,,
-Runerigus,176,teammate,7,Indeedee-F,,,,,,,,,
+Runerigus,176,teammate,6,Indeedee-F,,,,,,,,,
+Runerigus,176,teammate,7,Incineroar,,,,,,,,,
 Runerigus,176,teammate,8,Tyranitar,,,,,,,,,
 Runerigus,176,teammate,9,Grimmsnarl,,,,,,,,,
 Runerigus,176,teammate,10,Charizard,,,,,,,,,
@@ -33,20 +33,20 @@ Runerigus,176,stat_alignment,1,Relaxed,25.3%,Defense,Speed,,,,,,
 Runerigus,176,stat_alignment,2,Brave,16.6%,Attack,Speed,,,,,,
 Runerigus,176,stat_alignment,3,Sassy,16.1%,Sp. Def,Speed,,,,,,
 Runerigus,176,stat_alignment,4,Careful,14.0%,Sp. Def,Sp. Atk,,,,,,
-Runerigus,176,stat_alignment,5,Impish,14.0%,Defense,Sp. Atk,,,,,,
+Runerigus,176,stat_alignment,5,Impish,13.9%,Defense,Sp. Atk,,,,,,
 Runerigus,176,stat_alignment,6,Adamant,7.8%,Attack,Sp. Atk,,,,,,
 Runerigus,176,stat_alignment,7,Bold,3.5%,Defense,Attack,,,,,,
 Runerigus,176,stat_alignment,8,Quiet,1.2%,Sp. Atk,Speed,,,,,,
 Runerigus,176,stat_alignment,9,Calm,0.9%,Sp. Def,Attack,,,,,,
-Runerigus,176,stat_alignment,10,Modest,0.2%,Sp. Atk,Attack,,,,,,
-Runerigus,176,stat_points,1,,11.3%,,,32,0,32,0,2,0
-Runerigus,176,stat_points,2,,9.0%,,,32,0,2,0,32,0
-Runerigus,176,stat_points,3,,8.1%,,,32,32,0,0,2,0
+Runerigus,176,stat_alignment,10,Modest,0.3%,Sp. Atk,Attack,,,,,,
+Runerigus,176,stat_points,1,,11.4%,,,32,0,32,0,2,0
+Runerigus,176,stat_points,2,,9.1%,,,32,0,2,0,32,0
+Runerigus,176,stat_points,3,,8.0%,,,32,32,0,0,2,0
 Runerigus,176,stat_points,4,,5.6%,,,2,0,32,0,32,0
 Runerigus,176,stat_points,5,,4.1%,,,0,32,32,0,2,0
-Runerigus,176,stat_points,6,,4.0%,,,32,0,15,0,19,0
+Runerigus,176,stat_points,6,,3.9%,,,32,0,15,0,19,0
 Runerigus,176,stat_points,7,,2.7%,,,2,32,32,0,0,0
-Runerigus,176,stat_points,8,,2.6%,,,2,32,0,0,32,0
-Runerigus,176,stat_points,9,,2.6%,,,0,32,2,0,32,0
+Runerigus,176,stat_points,8,,2.7%,,,0,32,2,0,32,0
+Runerigus,176,stat_points,9,,2.6%,,,2,32,0,0,32,0
 Runerigus,176,stat_points,10,,2.2%,,,32,0,10,0,24,0
 Runerigus,176,ability,1,Wandering Spirit,100.0%,,,,,,,,

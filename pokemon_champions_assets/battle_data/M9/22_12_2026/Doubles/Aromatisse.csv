@@ -1,19 +1,19 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Aromatisse,190,move,1,Trick Room,88.1%,,,,,,,,
-Aromatisse,190,move,2,Moonblast,63.4%,,,,,,,,
-Aromatisse,190,move,3,Heal Pulse,38.0%,,,,,,,,
+Aromatisse,190,move,2,Moonblast,63.2%,,,,,,,,
+Aromatisse,190,move,3,Heal Pulse,37.7%,,,,,,,,
 Aromatisse,190,move,4,Protect,35.5%,,,,,,,,
-Aromatisse,190,move,5,Dazzling Gleam,24.8%,,,,,,,,
-Aromatisse,190,move,6,Encore,16.0%,,,,,,,,
+Aromatisse,190,move,5,Dazzling Gleam,25.1%,,,,,,,,
+Aromatisse,190,move,6,Encore,16.4%,,,,,,,,
 Aromatisse,190,move,7,Ally Switch,15.7%,,,,,,,,
 Aromatisse,190,move,8,Helping Hand,10.7%,,,,,,,,
 Aromatisse,190,move,9,Thunderbolt,8.5%,,,,,,,,
-Aromatisse,190,move,10,Nasty Plot,7.9%,,,,,,,,
+Aromatisse,190,move,10,Nasty Plot,8.0%,,,,,,,,
 Aromatisse,190,held_item,1,Sitrus Berry,26.5%,,,,,,,,
-Aromatisse,190,held_item,2,Babiri Berry,21.0%,,,,,,,,
-Aromatisse,190,held_item,3,Leftovers,13.0%,,,,,,,,
-Aromatisse,190,held_item,4,Fairy Feather,6.3%,,,,,,,,
-Aromatisse,190,held_item,5,Focus Sash,6.1%,,,,,,,,
+Aromatisse,190,held_item,2,Babiri Berry,20.8%,,,,,,,,
+Aromatisse,190,held_item,3,Leftovers,12.9%,,,,,,,,
+Aromatisse,190,held_item,4,Fairy Feather,6.6%,,,,,,,,
+Aromatisse,190,held_item,5,Focus Sash,6.2%,,,,,,,,
 Aromatisse,190,held_item,6,Kebia Berry,5.9%,,,,,,,,
 Aromatisse,190,held_item,7,Choice Scarf,2.6%,,,,,,,,
 Aromatisse,190,held_item,8,Rocky Helmet,2.4%,,,,,,,,
@@ -29,8 +29,8 @@ Aromatisse,190,teammate,7,Golisopod,,,,,,,,,
 Aromatisse,190,teammate,8,Sinistcha,,,,,,,,,
 Aromatisse,190,teammate,9,Heatran,,,,,,,,,
 Aromatisse,190,teammate,10,Araquanid,,,,,,,,,
-Aromatisse,190,stat_alignment,1,Relaxed,40.6%,Defense,Speed,,,,,,
-Aromatisse,190,stat_alignment,2,Quiet,20.9%,Sp. Atk,Speed,,,,,,
+Aromatisse,190,stat_alignment,1,Relaxed,40.3%,Defense,Speed,,,,,,
+Aromatisse,190,stat_alignment,2,Quiet,21.2%,Sp. Atk,Speed,,,,,,
 Aromatisse,190,stat_alignment,3,Modest,13.1%,Sp. Atk,Attack,,,,,,
 Aromatisse,190,stat_alignment,4,Bold,11.0%,Defense,Attack,,,,,,
 Aromatisse,190,stat_alignment,5,Sassy,10.8%,Sp. Def,Speed,,,,,,
@@ -39,15 +39,15 @@ Aromatisse,190,stat_alignment,7,Timid,0.6%,Speed,Attack,,,,,,
 Aromatisse,190,stat_alignment,8,Mild,0.3%,Sp. Atk,Defense,,,,,,
 Aromatisse,190,stat_alignment,9,Impish,0.1%,Defense,Sp. Atk,,,,,,
 Aromatisse,190,stat_alignment,10,Jolly,0.0%,Speed,Sp. Atk,,,,,,
-Aromatisse,190,stat_points,1,,9.8%,,,32,0,0,32,2,0
-Aromatisse,190,stat_points,2,,6.6%,,,32,0,2,32,0,0
+Aromatisse,190,stat_points,1,,10.0%,,,32,0,0,32,2,0
+Aromatisse,190,stat_points,2,,6.7%,,,32,0,2,32,0,0
 Aromatisse,190,stat_points,3,,6.3%,,,32,0,32,0,2,0
-Aromatisse,190,stat_points,4,,4.9%,,,32,0,18,5,11,0
+Aromatisse,190,stat_points,4,,4.8%,,,32,0,18,5,11,0
 Aromatisse,190,stat_points,5,,4.6%,,,32,0,18,0,16,0
-Aromatisse,190,stat_points,6,,3.9%,,,32,0,2,0,32,0
-Aromatisse,190,stat_points,7,,3.2%,,,32,0,19,2,13,0
-Aromatisse,190,stat_points,8,,2.4%,,,32,0,18,2,14,0
-Aromatisse,190,stat_points,9,,2.4%,,,2,0,32,32,0,0
+Aromatisse,190,stat_points,6,,3.8%,,,32,0,2,0,32,0
+Aromatisse,190,stat_points,7,,3.1%,,,32,0,19,2,13,0
+Aromatisse,190,stat_points,8,,2.4%,,,2,0,32,32,0,0
+Aromatisse,190,stat_points,9,,2.4%,,,32,0,18,2,14,0
 Aromatisse,190,stat_points,10,,2.3%,,,32,0,28,0,6,0
-Aromatisse,190,ability,1,Aroma Veil,94.6%,,,,,,,,
-Aromatisse,190,ability,2,Healer,5.4%,,,,,,,,
+Aromatisse,190,ability,1,Aroma Veil,94.7%,,,,,,,,
+Aromatisse,190,ability,2,Healer,5.3%,,,,,,,,

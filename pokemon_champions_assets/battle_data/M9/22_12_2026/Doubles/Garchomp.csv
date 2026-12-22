@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Garchomp,11,move,1,Protect,64.5%,,,,,,,,
+Garchomp,11,move,1,Protect,64.4%,,,,,,,,
 Garchomp,11,move,2,Dragon Claw,63.2%,,,,,,,,
 Garchomp,11,move,3,Rock Slide,61.5%,,,,,,,,
 Garchomp,11,move,4,Stomping Tantrum,52.9%,,,,,,,,
 Garchomp,11,move,5,Earthquake,37.2%,,,,,,,,
-Garchomp,11,move,6,Earth Power,26.9%,,,,,,,,
+Garchomp,11,move,6,Earth Power,26.8%,,,,,,,,
 Garchomp,11,move,7,Power Gem,21.9%,,,,,,,,
 Garchomp,11,move,8,Draco Meteor,15.9%,,,,,,,,
-Garchomp,11,move,9,Poison Jab,15.0%,,,,,,,,
+Garchomp,11,move,9,Poison Jab,15.1%,,,,,,,,
 Garchomp,11,move,10,Dragon Pulse,12.8%,,,,,,,,
 Garchomp,11,held_item,1,Life Orb,28.6%,,,,,,,,
 Garchomp,11,held_item,2,Garchompite Z,28.1%,,,,,,,,
@@ -29,8 +29,8 @@ Garchomp,11,teammate,7,Froslass,,,,,,,,,
 Garchomp,11,teammate,8,Primarina,,,,,,,,,
 Garchomp,11,teammate,9,Basculegion,,,,,,,,,
 Garchomp,11,teammate,10,Incineroar,,,,,,,,,
-Garchomp,11,stat_alignment,1,Jolly,37.5%,Speed,Sp. Atk,,,,,,
-Garchomp,11,stat_alignment,2,Adamant,31.9%,Attack,Sp. Atk,,,,,,
+Garchomp,11,stat_alignment,1,Jolly,37.4%,Speed,Sp. Atk,,,,,,
+Garchomp,11,stat_alignment,2,Adamant,32.0%,Attack,Sp. Atk,,,,,,
 Garchomp,11,stat_alignment,3,Modest,21.5%,Sp. Atk,Attack,,,,,,
 Garchomp,11,stat_alignment,4,Timid,5.8%,Speed,Attack,,,,,,
 Garchomp,11,stat_alignment,5,Brave,0.7%,Attack,Speed,,,,,,
@@ -39,9 +39,9 @@ Garchomp,11,stat_alignment,7,Naive,0.4%,Speed,Sp. Def,,,,,,
 Garchomp,11,stat_alignment,8,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
 Garchomp,11,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
 Garchomp,11,stat_alignment,10,Lonely,0.2%,Attack,Defense,,,,,,
-Garchomp,11,stat_points,1,,32.5%,,,2,32,0,0,0,32
+Garchomp,11,stat_points,1,,32.6%,,,2,32,0,0,0,32
 Garchomp,11,stat_points,2,,15.4%,,,2,0,0,32,0,32
-Garchomp,11,stat_points,3,,4.1%,,,6,25,3,0,0,32
+Garchomp,11,stat_points,3,,4.0%,,,6,25,3,0,0,32
 Garchomp,11,stat_points,4,,3.4%,,,0,32,0,0,2,32
 Garchomp,11,stat_points,5,,2.8%,,,0,32,2,0,0,32
 Garchomp,11,stat_points,6,,1.6%,,,0,30,4,0,0,32

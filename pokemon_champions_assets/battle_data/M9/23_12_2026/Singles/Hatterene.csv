@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Hatterene,93,move,1,Draining Kiss,60.7%,,,,,,,,
-Hatterene,93,move,2,Trick Room,58.8%,,,,,,,,
-Hatterene,93,move,3,Mystical Fire,52.1%,,,,,,,,
+Hatterene,93,move,2,Trick Room,58.7%,,,,,,,,
+Hatterene,93,move,3,Mystical Fire,52.2%,,,,,,,,
 Hatterene,93,move,4,Psychic Noise,42.1%,,,,,,,,
 Hatterene,93,move,5,Calm Mind,34.3%,,,,,,,,
 Hatterene,93,move,6,Healing Wish,23.1%,,,,,,,,
@@ -9,15 +9,15 @@ Hatterene,93,move,7,Psychic,21.5%,,,,,,,,
 Hatterene,93,move,8,Dazzling Gleam,21.3%,,,,,,,,
 Hatterene,93,move,9,Misty Explosion,15.6%,,,,,,,,
 Hatterene,93,move,10,Giga Drain,11.6%,,,,,,,,
-Hatterene,93,held_item,1,Sitrus Berry,34.9%,,,,,,,,
+Hatterene,93,held_item,1,Sitrus Berry,34.7%,,,,,,,,
 Hatterene,93,held_item,2,Air Balloon,15.4%,,,,,,,,
 Hatterene,93,held_item,3,Focus Sash,15.3%,,,,,,,,
 Hatterene,93,held_item,4,Leftovers,11.0%,,,,,,,,
-Hatterene,93,held_item,5,Assault Vest,5.4%,,,,,,,,
-Hatterene,93,held_item,6,Big Root,2.7%,,,,,,,,
+Hatterene,93,held_item,5,Assault Vest,5.5%,,,,,,,,
+Hatterene,93,held_item,6,Big Root,2.8%,,,,,,,,
 Hatterene,93,held_item,7,Weakness Policy,2.0%,,,,,,,,
 Hatterene,93,held_item,8,Life Orb,1.6%,,,,,,,,
-Hatterene,93,held_item,9,Light Clay,1.4%,,,,,,,,
+Hatterene,93,held_item,9,Light Clay,1.5%,,,,,,,,
 Hatterene,93,held_item,10,Babiri Berry,1.4%,,,,,,,,
 Hatterene,93,teammate,1,Charizard,,,,,,,,,
 Hatterene,93,teammate,2,Garchomp,,,,,,,,,
@@ -31,7 +31,7 @@ Hatterene,93,teammate,9,Salamence,,,,,,,,,
 Hatterene,93,teammate,10,Gyarados,,,,,,,,,
 Hatterene,93,stat_alignment,1,Bold,35.9%,Defense,Attack,,,,,,
 Hatterene,93,stat_alignment,2,Modest,25.7%,Sp. Atk,Attack,,,,,,
-Hatterene,93,stat_alignment,3,Quiet,17.1%,Sp. Atk,Speed,,,,,,
+Hatterene,93,stat_alignment,3,Quiet,17.2%,Sp. Atk,Speed,,,,,,
 Hatterene,93,stat_alignment,4,Calm,8.8%,Sp. Def,Attack,,,,,,
 Hatterene,93,stat_alignment,5,Relaxed,8.4%,Defense,Speed,,,,,,
 Hatterene,93,stat_alignment,6,Sassy,2.9%,Sp. Def,Speed,,,,,,
@@ -42,7 +42,7 @@ Hatterene,93,stat_alignment,10,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Hatterene,93,stat_points,1,,22.1%,,,32,0,32,0,2,0
 Hatterene,93,stat_points,2,,10.2%,,,32,0,2,32,0,0
 Hatterene,93,stat_points,3,,4.9%,,,32,0,0,32,2,0
-Hatterene,93,stat_points,4,,4.8%,,,31,0,32,0,3,0
+Hatterene,93,stat_points,4,,4.7%,,,31,0,32,0,3,0
 Hatterene,93,stat_points,5,,4.7%,,,32,0,32,2,0,0
 Hatterene,93,stat_points,6,,2.6%,,,32,0,2,0,32,0
 Hatterene,93,stat_points,7,,2.3%,,,32,0,31,0,3,0

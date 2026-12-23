@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Chesnaught,180,move,1,Spiky Shield,76.2%,,,,,,,,
-Chesnaught,180,move,2,Wood Hammer,52.6%,,,,,,,,
-Chesnaught,180,move,3,Drain Punch,45.4%,,,,,,,,
+Chesnaught,180,move,1,Spiky Shield,76.0%,,,,,,,,
+Chesnaught,180,move,2,Wood Hammer,52.4%,,,,,,,,
+Chesnaught,180,move,3,Drain Punch,45.2%,,,,,,,,
 Chesnaught,180,move,4,Body Press,41.1%,,,,,,,,
 Chesnaught,180,move,5,Wide Guard,36.7%,,,,,,,,
 Chesnaught,180,move,6,Grassy Glide,23.9%,,,,,,,,
 Chesnaught,180,move,7,Belly Drum,21.4%,,,,,,,,
 Chesnaught,180,move,8,Iron Defense,12.2%,,,,,,,,
-Chesnaught,180,move,9,Leech Seed,11.7%,,,,,,,,
+Chesnaught,180,move,9,Leech Seed,11.6%,,,,,,,,
 Chesnaught,180,move,10,Seed Bomb,8.7%,,,,,,,,
 Chesnaught,180,held_item,1,Chesnaughtite,79.6%,,,,,,,,
-Chesnaught,180,held_item,2,Sitrus Berry,3.8%,,,,,,,,
-Chesnaught,180,held_item,3,Leftovers,3.2%,,,,,,,,
-Chesnaught,180,held_item,4,Rocky Helmet,2.0%,,,,,,,,
+Chesnaught,180,held_item,2,Sitrus Berry,3.7%,,,,,,,,
+Chesnaught,180,held_item,3,Leftovers,3.1%,,,,,,,,
+Chesnaught,180,held_item,4,Rocky Helmet,2.1%,,,,,,,,
 Chesnaught,180,held_item,5,Weakness Policy,1.5%,,,,,,,,
 Chesnaught,180,held_item,6,Big Root,1.1%,,,,,,,,
 Chesnaught,180,held_item,7,Life Orb,1.0%,,,,,,,,
-Chesnaught,180,held_item,8,Roseli Berry,0.9%,,,,,,,,
+Chesnaught,180,held_item,8,Roseli Berry,1.0%,,,,,,,,
 Chesnaught,180,held_item,9,Assault Vest,0.8%,,,,,,,,
 Chesnaught,180,held_item,10,Occa Berry,0.7%,,,,,,,,
 Chesnaught,180,teammate,1,Rillaboom,,,,,,,,,
@@ -28,26 +28,26 @@ Chesnaught,180,teammate,6,Heatran,,,,,,,,,
 Chesnaught,180,teammate,7,Sneasler,,,,,,,,,
 Chesnaught,180,teammate,8,Armarouge,,,,,,,,,
 Chesnaught,180,teammate,9,Pelipper,,,,,,,,,
-Chesnaught,180,teammate,10,Regieleki,,,,,,,,,
-Chesnaught,180,stat_alignment,1,Impish,23.1%,Defense,Sp. Atk,,,,,,
+Chesnaught,180,teammate,10,Slowking-Galar,,,,,,,,,
+Chesnaught,180,stat_alignment,1,Impish,23.2%,Defense,Sp. Atk,,,,,,
 Chesnaught,180,stat_alignment,2,Adamant,20.1%,Attack,Sp. Atk,,,,,,
-Chesnaught,180,stat_alignment,3,Brave,18.9%,Attack,Speed,,,,,,
-Chesnaught,180,stat_alignment,4,Careful,15.3%,Sp. Def,Sp. Atk,,,,,,
-Chesnaught,180,stat_alignment,5,Relaxed,14.1%,Defense,Speed,,,,,,
-Chesnaught,180,stat_alignment,6,Sassy,6.0%,Sp. Def,Speed,,,,,,
+Chesnaught,180,stat_alignment,3,Brave,18.8%,Attack,Speed,,,,,,
+Chesnaught,180,stat_alignment,4,Careful,15.1%,Sp. Def,Sp. Atk,,,,,,
+Chesnaught,180,stat_alignment,5,Relaxed,14.2%,Defense,Speed,,,,,,
+Chesnaught,180,stat_alignment,6,Sassy,6.1%,Sp. Def,Speed,,,,,,
 Chesnaught,180,stat_alignment,7,Bold,0.9%,Defense,Attack,,,,,,
 Chesnaught,180,stat_alignment,8,Jolly,0.8%,Speed,Sp. Atk,,,,,,
-Chesnaught,180,stat_alignment,9,Naughty,0.3%,Attack,Sp. Def,,,,,,
+Chesnaught,180,stat_alignment,9,Naughty,0.4%,Attack,Sp. Def,,,,,,
 Chesnaught,180,stat_alignment,10,Serious,0.2%,,,,,,,,
-Chesnaught,180,stat_points,1,,12.6%,,,32,32,0,0,2,0
-Chesnaught,180,stat_points,2,,6.9%,,,32,0,2,0,32,0
-Chesnaught,180,stat_points,3,,6.8%,,,32,0,8,0,26,0
+Chesnaught,180,stat_points,1,,12.5%,,,32,32,0,0,2,0
+Chesnaught,180,stat_points,2,,6.9%,,,32,0,8,0,26,0
+Chesnaught,180,stat_points,3,,6.8%,,,32,0,2,0,32,0
 Chesnaught,180,stat_points,4,,4.8%,,,32,0,32,0,2,0
 Chesnaught,180,stat_points,5,,4.0%,,,32,32,2,0,0,0
 Chesnaught,180,stat_points,6,,3.4%,,,32,2,0,0,32,0
 Chesnaught,180,stat_points,7,,3.0%,,,0,32,2,0,32,0
-Chesnaught,180,stat_points,8,,2.7%,,,2,32,0,0,32,0
-Chesnaught,180,stat_points,9,,2.3%,,,2,32,32,0,0,0
+Chesnaught,180,stat_points,8,,2.6%,,,2,32,0,0,32,0
+Chesnaught,180,stat_points,9,,2.4%,,,2,32,32,0,0,0
 Chesnaught,180,stat_points,10,,2.0%,,,2,0,32,0,32,0
 Chesnaught,180,ability,1,Bulletproof,90.1%,,,,,,,,
 Chesnaught,180,ability,2,Overgrow,9.9%,,,,,,,,

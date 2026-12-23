@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Blastoise,80,move,1,Water Spout,76.4%,,,,,,,,
-Blastoise,80,move,2,Dark Pulse,60.7%,,,,,,,,
+Blastoise,80,move,2,Dark Pulse,60.6%,,,,,,,,
 Blastoise,80,move,3,Protect,53.5%,,,,,,,,
-Blastoise,80,move,4,Shell Smash,47.1%,,,,,,,,
+Blastoise,80,move,4,Shell Smash,47.2%,,,,,,,,
 Blastoise,80,move,5,Aura Sphere,43.8%,,,,,,,,
 Blastoise,80,move,6,Fake Out,28.3%,,,,,,,,
-Blastoise,80,move,7,Ice Beam,19.8%,,,,,,,,
+Blastoise,80,move,7,Ice Beam,19.7%,,,,,,,,
 Blastoise,80,move,8,Water Pulse,15.2%,,,,,,,,
-Blastoise,80,move,9,Dragon Pulse,11.0%,,,,,,,,
-Blastoise,80,move,10,Terrain Pulse,10.9%,,,,,,,,
+Blastoise,80,move,9,Terrain Pulse,10.9%,,,,,,,,
+Blastoise,80,move,10,Dragon Pulse,10.9%,,,,,,,,
 Blastoise,80,held_item,1,Blastoisinite,84.6%,,,,,,,,
 Blastoise,80,held_item,2,White Herb,3.4%,,,,,,,,
 Blastoise,80,held_item,3,Mystic Water,1.7%,,,,,,,,
@@ -38,16 +38,16 @@ Blastoise,80,stat_alignment,6,Relaxed,0.8%,Defense,Speed,,,,,,
 Blastoise,80,stat_alignment,7,Adamant,0.6%,Attack,Sp. Atk,,,,,,
 Blastoise,80,stat_alignment,8,Sassy,0.6%,Sp. Def,Speed,,,,,,
 Blastoise,80,stat_alignment,9,Brave,0.4%,Attack,Speed,,,,,,
-Blastoise,80,stat_alignment,10,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
-Blastoise,80,stat_points,1,,23.2%,,,2,0,0,32,0,32
-Blastoise,80,stat_points,2,,14.8%,,,32,0,2,32,0,0
+Blastoise,80,stat_alignment,10,Mild,0.3%,Sp. Atk,Defense,,,,,,
+Blastoise,80,stat_points,1,,23.1%,,,2,0,0,32,0,32
+Blastoise,80,stat_points,2,,14.7%,,,32,0,2,32,0,0
 Blastoise,80,stat_points,3,,6.7%,,,32,0,0,32,2,0
 Blastoise,80,stat_points,4,,5.0%,,,1,0,1,32,0,32
-Blastoise,80,stat_points,5,,2.9%,,,32,0,0,32,0,2
+Blastoise,80,stat_points,5,,3.0%,,,32,0,0,32,0,2
 Blastoise,80,stat_points,6,,2.5%,,,0,0,2,32,0,32
-Blastoise,80,stat_points,7,,1.7%,,,0,0,0,32,2,32
-Blastoise,80,stat_points,8,,1.5%,,,20,0,0,32,0,14
+Blastoise,80,stat_points,7,,1.8%,,,0,0,0,32,2,32
+Blastoise,80,stat_points,8,,1.6%,,,20,0,0,32,0,14
 Blastoise,80,stat_points,9,,1.1%,,,0,0,2,32,32,0
 Blastoise,80,stat_points,10,,1.0%,,,18,0,0,32,0,16
-Blastoise,80,ability,1,Rain Dish,62.1%,,,,,,,,
-Blastoise,80,ability,2,Torrent,37.9%,,,,,,,,
+Blastoise,80,ability,1,Rain Dish,62.0%,,,,,,,,
+Blastoise,80,ability,2,Torrent,38.0%,,,,,,,,

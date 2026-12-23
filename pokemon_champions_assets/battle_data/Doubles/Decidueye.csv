@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Decidueye,245,move,1,Spirit Shackle,76.8%,,,,,,,,
+Decidueye,245,move,1,Spirit Shackle,76.7%,,,,,,,,
 Decidueye,245,move,2,Leaf Blade,67.4%,,,,,,,,
 Decidueye,245,move,3,Protect,37.6%,,,,,,,,
 Decidueye,245,move,4,Tailwind,37.3%,,,,,,,,
 Decidueye,245,move,5,Shadow Sneak,19.1%,,,,,,,,
-Decidueye,245,move,6,U-turn,17.5%,,,,,,,,
+Decidueye,245,move,6,U-turn,17.6%,,,,,,,,
 Decidueye,245,move,7,Sucker Punch,14.6%,,,,,,,,
-Decidueye,245,move,8,Haze,13.1%,,,,,,,,
+Decidueye,245,move,8,Haze,13.0%,,,,,,,,
 Decidueye,245,move,9,Brave Bird,8.3%,,,,,,,,
-Decidueye,245,move,10,Solar Blade,7.8%,,,,,,,,
-Decidueye,245,held_item,1,Focus Sash,23.6%,,,,,,,,
-Decidueye,245,held_item,2,Life Orb,13.9%,,,,,,,,
-Decidueye,245,held_item,3,Choice Scarf,9.4%,,,,,,,,
-Decidueye,245,held_item,4,Assault Vest,8.3%,,,,,,,,
-Decidueye,245,held_item,5,Expert Belt,6.7%,,,,,,,,
+Decidueye,245,move,10,Solar Blade,7.6%,,,,,,,,
+Decidueye,245,held_item,1,Focus Sash,23.4%,,,,,,,,
+Decidueye,245,held_item,2,Life Orb,13.7%,,,,,,,,
+Decidueye,245,held_item,3,Choice Scarf,9.3%,,,,,,,,
+Decidueye,245,held_item,4,Assault Vest,8.5%,,,,,,,,
+Decidueye,245,held_item,5,Expert Belt,6.6%,,,,,,,,
 Decidueye,245,held_item,6,Sitrus Berry,5.7%,,,,,,,,
 Decidueye,245,held_item,7,Spell Tag,4.4%,,,,,,,,
 Decidueye,245,held_item,8,Quick Claw,4.1%,,,,,,,,
 Decidueye,245,held_item,9,Leftovers,3.6%,,,,,,,,
-Decidueye,245,held_item,10,Scope Lens,2.7%,,,,,,,,
+Decidueye,245,held_item,10,Miracle Seed,2.7%,,,,,,,,
 Decidueye,245,teammate,1,Whimsicott,,,,,,,,,
 Decidueye,245,teammate,2,Charizard,,,,,,,,,
 Decidueye,245,teammate,3,Regieleki,,,,,,,,,
@@ -29,25 +29,25 @@ Decidueye,245,teammate,7,Heatran,,,,,,,,,
 Decidueye,245,teammate,8,Primarina,,,,,,,,,
 Decidueye,245,teammate,9,Delphox,,,,,,,,,
 Decidueye,245,teammate,10,Tinkaton,,,,,,,,,
-Decidueye,245,stat_alignment,1,Adamant,43.6%,Attack,Sp. Atk,,,,,,
+Decidueye,245,stat_alignment,1,Adamant,43.5%,Attack,Sp. Atk,,,,,,
 Decidueye,245,stat_alignment,2,Jolly,19.0%,Speed,Sp. Atk,,,,,,
-Decidueye,245,stat_alignment,3,Careful,10.5%,Sp. Def,Sp. Atk,,,,,,
-Decidueye,245,stat_alignment,4,Brave,8.9%,Attack,Speed,,,,,,
+Decidueye,245,stat_alignment,3,Careful,10.4%,Sp. Def,Sp. Atk,,,,,,
+Decidueye,245,stat_alignment,4,Brave,8.8%,Attack,Speed,,,,,,
 Decidueye,245,stat_alignment,5,Impish,5.2%,Defense,Sp. Atk,,,,,,
 Decidueye,245,stat_alignment,6,Timid,5.0%,Speed,Attack,,,,,,
-Decidueye,245,stat_alignment,7,Modest,2.0%,Sp. Atk,Attack,,,,,,
-Decidueye,245,stat_alignment,8,Hasty,1.5%,Speed,Defense,,,,,,
+Decidueye,245,stat_alignment,7,Modest,1.9%,Sp. Atk,Attack,,,,,,
+Decidueye,245,stat_alignment,8,Hasty,1.7%,Speed,Defense,,,,,,
 Decidueye,245,stat_alignment,9,Lonely,1.1%,Attack,Defense,,,,,,
-Decidueye,245,stat_alignment,10,Naughty,1.0%,Attack,Sp. Def,,,,,,
-Decidueye,245,stat_points,1,,24.2%,,,2,32,0,0,0,32
+Decidueye,245,stat_alignment,10,Naughty,0.9%,Attack,Sp. Def,,,,,,
+Decidueye,245,stat_points,1,,24.0%,,,2,32,0,0,0,32
 Decidueye,245,stat_points,2,,6.7%,,,32,32,2,0,0,0
 Decidueye,245,stat_points,3,,5.4%,,,2,0,0,32,0,32
-Decidueye,245,stat_points,4,,5.3%,,,32,32,0,0,2,0
-Decidueye,245,stat_points,5,,5.2%,,,0,32,2,0,0,32
-Decidueye,245,stat_points,6,,4.6%,,,2,32,0,0,32,0
-Decidueye,245,stat_points,7,,2.3%,,,1,32,0,0,0,32
+Decidueye,245,stat_points,4,,5.2%,,,32,32,0,0,2,0
+Decidueye,245,stat_points,5,,5.1%,,,0,32,2,0,0,32
+Decidueye,245,stat_points,6,,4.5%,,,2,32,0,0,32,0
+Decidueye,245,stat_points,7,,2.2%,,,1,32,0,0,0,32
 Decidueye,245,stat_points,8,,2.1%,,,0,32,0,0,32,2
-Decidueye,245,stat_points,9,,1.9%,,,2,32,32,0,0,0
-Decidueye,245,stat_points,10,,1.8%,,,14,32,20,0,0,0
-Decidueye,245,ability,1,Long Reach,72.8%,,,,,,,,
-Decidueye,245,ability,2,Overgrow,27.2%,,,,,,,,
+Decidueye,245,stat_points,9,,1.8%,,,2,32,32,0,0,0
+Decidueye,245,stat_points,10,,1.8%,,,0,32,0,0,2,32
+Decidueye,245,ability,1,Long Reach,72.7%,,,,,,,,
+Decidueye,245,ability,2,Overgrow,27.3%,,,,,,,,

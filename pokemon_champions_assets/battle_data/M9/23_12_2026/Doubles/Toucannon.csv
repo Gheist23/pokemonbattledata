@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Toucannon,246,move,1,Rock Blast,80.8%,,,,,,,,
-Toucannon,246,move,2,Bullet Seed,75.4%,,,,,,,,
-Toucannon,246,move,3,Beak Blast,70.0%,,,,,,,,
+Toucannon,246,move,1,Rock Blast,80.9%,,,,,,,,
+Toucannon,246,move,2,Bullet Seed,75.5%,,,,,,,,
+Toucannon,246,move,3,Beak Blast,70.2%,,,,,,,,
 Toucannon,246,move,4,Protect,49.1%,,,,,,,,
-Toucannon,246,move,5,Tailwind,13.2%,,,,,,,,
-Toucannon,246,move,6,Brave Bird,12.1%,,,,,,,,
-Toucannon,246,move,7,Heat Wave,9.4%,,,,,,,,
-Toucannon,246,move,8,Boomburst,9.1%,,,,,,,,
+Toucannon,246,move,5,Tailwind,13.3%,,,,,,,,
+Toucannon,246,move,6,Brave Bird,12.0%,,,,,,,,
+Toucannon,246,move,7,Heat Wave,9.3%,,,,,,,,
+Toucannon,246,move,8,Boomburst,9.0%,,,,,,,,
 Toucannon,246,move,9,Brick Break,8.8%,,,,,,,,
 Toucannon,246,move,10,Hurricane,7.8%,,,,,,,,
 Toucannon,246,held_item,1,Life Orb,24.0%,,,,,,,,
-Toucannon,246,held_item,2,Assault Vest,12.4%,,,,,,,,
-Toucannon,246,held_item,3,Focus Sash,11.7%,,,,,,,,
-Toucannon,246,held_item,4,Sitrus Berry,8.1%,,,,,,,,
-Toucannon,246,held_item,5,King's Rock,8.0%,,,,,,,,
-Toucannon,246,held_item,6,Choice Band,6.6%,,,,,,,,
-Toucannon,246,held_item,7,Expert Belt,4.9%,,,,,,,,
+Toucannon,246,held_item,2,Assault Vest,12.3%,,,,,,,,
+Toucannon,246,held_item,3,Focus Sash,11.8%,,,,,,,,
+Toucannon,246,held_item,4,King's Rock,8.0%,,,,,,,,
+Toucannon,246,held_item,5,Sitrus Berry,7.9%,,,,,,,,
+Toucannon,246,held_item,6,Choice Band,6.7%,,,,,,,,
+Toucannon,246,held_item,7,Expert Belt,5.0%,,,,,,,,
 Toucannon,246,held_item,8,Mirror Herb,3.1%,,,,,,,,
 Toucannon,246,held_item,9,Sharp Beak,2.7%,,,,,,,,
 Toucannon,246,held_item,10,Quick Claw,2.5%,,,,,,,,
@@ -28,12 +28,12 @@ Toucannon,246,teammate,6,Sylveon,,,,,,,,,
 Toucannon,246,teammate,7,Golisopod,,,,,,,,,
 Toucannon,246,teammate,8,Gardevoir,,,,,,,,,
 Toucannon,246,teammate,9,Rillaboom,,,,,,,,,
-Toucannon,246,teammate,10,Armarouge,,,,,,,,,
-Toucannon,246,stat_alignment,1,Adamant,42.8%,Attack,Sp. Atk,,,,,,
-Toucannon,246,stat_alignment,2,Brave,27.9%,Attack,Speed,,,,,,
+Toucannon,246,teammate,10,Garchomp,,,,,,,,,
+Toucannon,246,stat_alignment,1,Adamant,42.5%,Attack,Sp. Atk,,,,,,
+Toucannon,246,stat_alignment,2,Brave,28.2%,Attack,Speed,,,,,,
 Toucannon,246,stat_alignment,3,Impish,8.1%,Defense,Sp. Atk,,,,,,
 Toucannon,246,stat_alignment,4,Modest,7.7%,Sp. Atk,Attack,,,,,,
-Toucannon,246,stat_alignment,5,Jolly,4.5%,Speed,Sp. Atk,,,,,,
+Toucannon,246,stat_alignment,5,Jolly,4.6%,Speed,Sp. Atk,,,,,,
 Toucannon,246,stat_alignment,6,Careful,3.6%,Sp. Def,Sp. Atk,,,,,,
 Toucannon,246,stat_alignment,7,Relaxed,1.2%,Defense,Speed,,,,,,
 Toucannon,246,stat_alignment,8,Quiet,1.0%,Sp. Atk,Speed,,,,,,
@@ -41,14 +41,14 @@ Toucannon,246,stat_alignment,9,Bashful,0.6%,,,,,,,,
 Toucannon,246,stat_alignment,10,Naughty,0.5%,Attack,Sp. Def,,,,,,
 Toucannon,246,stat_points,1,,12.8%,,,32,32,2,0,0,0
 Toucannon,246,stat_points,2,,8.0%,,,0,32,2,0,32,0
-Toucannon,246,stat_points,3,,7.7%,,,32,32,0,0,2,0
-Toucannon,246,stat_points,4,,6.1%,,,32,32,0,0,0,2
-Toucannon,246,stat_points,5,,4.5%,,,2,0,0,32,0,32
-Toucannon,246,stat_points,6,,4.4%,,,2,32,32,0,0,0
-Toucannon,246,stat_points,7,,4.2%,,,32,10,16,0,8,0
+Toucannon,246,stat_points,3,,7.6%,,,32,32,0,0,2,0
+Toucannon,246,stat_points,4,,6.0%,,,32,32,0,0,0,2
+Toucannon,246,stat_points,5,,4.4%,,,2,0,0,32,0,32
+Toucannon,246,stat_points,6,,4.3%,,,2,32,32,0,0,0
+Toucannon,246,stat_points,7,,4.1%,,,32,10,16,0,8,0
 Toucannon,246,stat_points,8,,4.1%,,,0,32,2,0,0,32
-Toucannon,246,stat_points,9,,3.3%,,,2,32,0,0,0,32
+Toucannon,246,stat_points,9,,3.4%,,,2,32,0,0,0,32
 Toucannon,246,stat_points,10,,2.8%,,,2,32,19,0,13,0
-Toucannon,246,ability,1,Skill Link,82.6%,,,,,,,,
-Toucannon,246,ability,2,Sheer Force,15.8%,,,,,,,,
-Toucannon,246,ability,3,Keen Eye,1.6%,,,,,,,,
+Toucannon,246,ability,1,Skill Link,82.7%,,,,,,,,
+Toucannon,246,ability,2,Sheer Force,15.6%,,,,,,,,
+Toucannon,246,ability,3,Keen Eye,1.7%,,,,,,,,

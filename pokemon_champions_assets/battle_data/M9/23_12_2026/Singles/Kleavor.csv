@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Kleavor,95,move,1,Stone Axe,99.9%,,,,,,,,
 Kleavor,95,move,2,X-Scissor,71.8%,,,,,,,,
-Kleavor,95,move,3,Close Combat,56.4%,,,,,,,,
+Kleavor,95,move,3,Close Combat,56.3%,,,,,,,,
 Kleavor,95,move,4,Night Slash,41.9%,,,,,,,,
 Kleavor,95,move,5,U-turn,25.4%,,,,,,,,
 Kleavor,95,move,6,Feint,21.0%,,,,,,,,
@@ -9,7 +9,7 @@ Kleavor,95,move,7,Quick Attack,16.2%,,,,,,,,
 Kleavor,95,move,8,Counter,10.0%,,,,,,,,
 Kleavor,95,move,9,Tailwind,9.5%,,,,,,,,
 Kleavor,95,move,10,Brick Break,9.2%,,,,,,,,
-Kleavor,95,held_item,1,Focus Sash,59.2%,,,,,,,,
+Kleavor,95,held_item,1,Focus Sash,59.1%,,,,,,,,
 Kleavor,95,held_item,2,Choice Scarf,20.5%,,,,,,,,
 Kleavor,95,held_item,3,Red Card,4.7%,,,,,,,,
 Kleavor,95,held_item,4,Choice Band,4.0%,,,,,,,,
@@ -28,9 +28,9 @@ Kleavor,95,teammate,6,Lucario,,,,,,,,,
 Kleavor,95,teammate,7,Salamence,,,,,,,,,
 Kleavor,95,teammate,8,Charizard,,,,,,,,,
 Kleavor,95,teammate,9,Archaludon,,,,,,,,,
-Kleavor,95,teammate,10,Heatran,,,,,,,,,
+Kleavor,95,teammate,10,Greninja-Bond,,,,,,,,,
 Kleavor,95,stat_alignment,1,Adamant,57.4%,Attack,Sp. Atk,,,,,,
-Kleavor,95,stat_alignment,2,Jolly,33.9%,Speed,Sp. Atk,,,,,,
+Kleavor,95,stat_alignment,2,Jolly,33.8%,Speed,Sp. Atk,,,,,,
 Kleavor,95,stat_alignment,3,Careful,4.3%,Sp. Def,Sp. Atk,,,,,,
 Kleavor,95,stat_alignment,4,Impish,1.6%,Defense,Sp. Atk,,,,,,
 Kleavor,95,stat_alignment,5,Naughty,0.7%,Attack,Sp. Def,,,,,,
@@ -39,7 +39,7 @@ Kleavor,95,stat_alignment,7,Brave,0.4%,Attack,Speed,,,,,,
 Kleavor,95,stat_alignment,8,Lonely,0.3%,Attack,Defense,,,,,,
 Kleavor,95,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
 Kleavor,95,stat_alignment,10,Serious,0.2%,,,,,,,,
-Kleavor,95,stat_points,1,,60.6%,,,2,32,0,0,0,32
+Kleavor,95,stat_points,1,,60.5%,,,2,32,0,0,0,32
 Kleavor,95,stat_points,2,,8.7%,,,0,32,2,0,0,32
 Kleavor,95,stat_points,3,,5.5%,,,0,32,0,0,2,32
 Kleavor,95,stat_points,4,,2.0%,,,0,32,0,0,0,32

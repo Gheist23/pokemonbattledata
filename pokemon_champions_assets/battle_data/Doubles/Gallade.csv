@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gallade,78,move,1,Sacred Sword,90.9%,,,,,,,,
+Gallade,78,move,1,Sacred Sword,90.8%,,,,,,,,
 Gallade,78,move,2,Psycho Cut,79.9%,,,,,,,,
 Gallade,78,move,3,Leaf Blade,43.0%,,,,,,,,
 Gallade,78,move,4,Wide Guard,39.1%,,,,,,,,
 Gallade,78,move,5,Protect,32.6%,,,,,,,,
 Gallade,78,move,6,Night Slash,20.5%,,,,,,,,
-Gallade,78,move,7,Trick Room,20.1%,,,,,,,,
+Gallade,78,move,7,Trick Room,20.0%,,,,,,,,
 Gallade,78,move,8,Shadow Sneak,10.3%,,,,,,,,
-Gallade,78,move,9,Drain Punch,6.4%,,,,,,,,
-Gallade,78,move,10,Rock Slide,6.0%,,,,,,,,
+Gallade,78,move,9,Drain Punch,6.5%,,,,,,,,
+Gallade,78,move,10,Rock Slide,5.9%,,,,,,,,
 Gallade,78,held_item,1,Galladite,21.2%,,,,,,,,
 Gallade,78,held_item,2,Focus Sash,18.4%,,,,,,,,
 Gallade,78,held_item,3,Life Orb,12.5%,,,,,,,,
@@ -30,19 +30,19 @@ Gallade,78,teammate,8,Charizard,,,,,,,,,
 Gallade,78,teammate,9,Gardevoir,,,,,,,,,
 Gallade,78,teammate,10,Kingambit,,,,,,,,,
 Gallade,78,stat_alignment,1,Adamant,49.3%,Attack,Sp. Atk,,,,,,
-Gallade,78,stat_alignment,2,Jolly,25.2%,Speed,Sp. Atk,,,,,,
+Gallade,78,stat_alignment,2,Jolly,25.3%,Speed,Sp. Atk,,,,,,
 Gallade,78,stat_alignment,3,Brave,16.3%,Attack,Speed,,,,,,
 Gallade,78,stat_alignment,4,Impish,2.9%,Defense,Sp. Atk,,,,,,
 Gallade,78,stat_alignment,5,Sassy,1.7%,Sp. Def,Speed,,,,,,
 Gallade,78,stat_alignment,6,Relaxed,1.5%,Defense,Speed,,,,,,
 Gallade,78,stat_alignment,7,Careful,1.4%,Sp. Def,Sp. Atk,,,,,,
-Gallade,78,stat_alignment,8,Lonely,0.6%,Attack,Defense,,,,,,
+Gallade,78,stat_alignment,8,Lonely,0.7%,Attack,Defense,,,,,,
 Gallade,78,stat_alignment,9,Naughty,0.4%,Attack,Sp. Def,,,,,,
 Gallade,78,stat_alignment,10,Hasty,0.2%,Speed,Defense,,,,,,
-Gallade,78,stat_points,1,,28.9%,,,2,32,0,0,0,32
-Gallade,78,stat_points,2,,10.8%,,,32,32,2,0,0,0
-Gallade,78,stat_points,3,,5.5%,,,0,32,2,0,0,32
-Gallade,78,stat_points,4,,4.0%,,,0,32,0,0,2,32
+Gallade,78,stat_points,1,,28.8%,,,2,32,0,0,0,32
+Gallade,78,stat_points,2,,10.7%,,,32,32,2,0,0,0
+Gallade,78,stat_points,3,,5.6%,,,0,32,2,0,0,32
+Gallade,78,stat_points,4,,4.1%,,,0,32,0,0,2,32
 Gallade,78,stat_points,5,,2.9%,,,32,32,0,0,2,0
 Gallade,78,stat_points,6,,2.2%,,,32,32,0,0,0,2
 Gallade,78,stat_points,7,,1.5%,,,2,32,32,0,0,0
@@ -50,5 +50,5 @@ Gallade,78,stat_points,8,,1.4%,,,2,32,0,0,32,0
 Gallade,78,stat_points,9,,1.2%,,,32,32,0,0,0,0
 Gallade,78,stat_points,10,,1.1%,,,0,32,32,0,2,0
 Gallade,78,ability,1,Sharpness,89.7%,,,,,,,,
-Gallade,78,ability,2,Justified,7.4%,,,,,,,,
+Gallade,78,ability,2,Justified,7.5%,,,,,,,,
 Gallade,78,ability,3,Steadfast,2.8%,,,,,,,,

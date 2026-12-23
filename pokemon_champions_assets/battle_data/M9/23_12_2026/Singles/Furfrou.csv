@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Furfrou,258,move,1,Cotton Guard,65.4%,,,,,,,,
-Furfrou,258,move,2,Rest,35.0%,,,,,,,,
-Furfrou,258,move,3,Crunch,31.2%,,,,,,,,
-Furfrou,258,move,4,Thunder Wave,27.5%,,,,,,,,
+Furfrou,258,move,2,Rest,34.9%,,,,,,,,
+Furfrou,258,move,3,Crunch,31.1%,,,,,,,,
+Furfrou,258,move,4,Thunder Wave,27.4%,,,,,,,,
 Furfrou,258,move,5,Ice Fang,24.4%,,,,,,,,
 Furfrou,258,move,6,Roar,24.1%,,,,,,,,
-Furfrou,258,move,7,Psychic Fangs,23.9%,,,,,,,,
-Furfrou,258,move,8,Fire Fang,19.4%,,,,,,,,
+Furfrou,258,move,7,Psychic Fangs,24.0%,,,,,,,,
+Furfrou,258,move,8,Fire Fang,19.6%,,,,,,,,
 Furfrou,258,move,9,U-turn,17.8%,,,,,,,,
 Furfrou,258,move,10,Snarl,15.7%,,,,,,,,
-Furfrou,258,held_item,1,Rocky Helmet,49.0%,,,,,,,,
-Furfrou,258,held_item,2,Leftovers,18.2%,,,,,,,,
-Furfrou,258,held_item,3,Sitrus Berry,7.7%,,,,,,,,
+Furfrou,258,held_item,1,Rocky Helmet,48.9%,,,,,,,,
+Furfrou,258,held_item,2,Leftovers,18.3%,,,,,,,,
+Furfrou,258,held_item,3,Sitrus Berry,7.6%,,,,,,,,
 Furfrou,258,held_item,4,Chesto Berry,3.9%,,,,,,,,
 Furfrou,258,held_item,5,Assault Vest,3.2%,,,,,,,,
 Furfrou,258,held_item,6,Mirror Herb,1.2%,,,,,,,,
@@ -26,8 +26,8 @@ Furfrou,258,teammate,4,Primarina,,,,,,,,,
 Furfrou,258,teammate,5,Mimikyu,,,,,,,,,
 Furfrou,258,teammate,6,Heatran,,,,,,,,,
 Furfrou,258,teammate,7,Gliscor,,,,,,,,,
-Furfrou,258,teammate,8,Kecleon,,,,,,,,,
-Furfrou,258,teammate,9,Porygon-Z,,,,,,,,,
+Furfrou,258,teammate,8,Porygon-Z,,,,,,,,,
+Furfrou,258,teammate,9,Kecleon,,,,,,,,,
 Furfrou,258,teammate,10,Lopunny,,,,,,,,,
 Furfrou,258,stat_alignment,1,Impish,51.9%,Defense,Sp. Atk,,,,,,
 Furfrou,258,stat_alignment,2,Adamant,14.1%,Attack,Sp. Atk,,,,,,
@@ -39,7 +39,7 @@ Furfrou,258,stat_alignment,7,Timid,2.8%,Speed,Attack,,,,,,
 Furfrou,258,stat_alignment,8,Calm,2.2%,Sp. Def,Attack,,,,,,
 Furfrou,258,stat_alignment,9,Sassy,1.8%,Sp. Def,Speed,,,,,,
 Furfrou,258,stat_alignment,10,Relaxed,1.7%,Defense,Speed,,,,,,
-Furfrou,258,stat_points,1,,19.5%,,,32,0,32,0,2,0
+Furfrou,258,stat_points,1,,19.4%,,,32,0,32,0,2,0
 Furfrou,258,stat_points,2,,8.9%,,,32,2,32,0,0,0
 Furfrou,258,stat_points,3,,6.1%,,,0,32,32,0,2,0
 Furfrou,258,stat_points,4,,5.7%,,,2,32,0,0,0,32
@@ -48,5 +48,5 @@ Furfrou,258,stat_points,6,,3.8%,,,32,32,0,0,2,0
 Furfrou,258,stat_points,7,,3.8%,,,31,0,32,0,3,0
 Furfrou,258,stat_points,8,,3.2%,,,2,32,0,0,32,0
 Furfrou,258,stat_points,9,,2.4%,,,2,0,32,0,0,32
-Furfrou,258,stat_points,10,,2.2%,,,2,32,32,0,0,0
+Furfrou,258,stat_points,10,,2.2%,,,32,0,32,0,0,2
 Furfrou,258,ability,1,Fur Coat,100.0%,,,,,,,,

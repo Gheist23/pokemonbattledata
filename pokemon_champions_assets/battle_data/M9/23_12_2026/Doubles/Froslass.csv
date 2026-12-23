@@ -1,6 +1,6 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Froslass,12,move,1,Blizzard,99.7%,,,,,,,,
-Froslass,12,move,2,Shadow Ball,95.8%,,,,,,,,
+Froslass,12,move,2,Shadow Ball,95.7%,,,,,,,,
 Froslass,12,move,3,Protect,95.6%,,,,,,,,
 Froslass,12,move,4,Aurora Veil,90.9%,,,,,,,,
 Froslass,12,move,5,Haze,3.1%,,,,,,,,
@@ -18,7 +18,7 @@ Froslass,12,held_item,6,Never-Melt Ice,0.0%,,,,,,,,
 Froslass,12,held_item,7,Life Orb,0.0%,,,,,,,,
 Froslass,12,held_item,8,Quick Claw,0.0%,,,,,,,,
 Froslass,12,held_item,9,Sitrus Berry,0.0%,,,,,,,,
-Froslass,12,held_item,10,Wide Lens,0.0%,,,,,,,,
+Froslass,12,held_item,10,Assault Vest,0.0%,,,,,,,,
 Froslass,12,teammate,1,Rillaboom,,,,,,,,,
 Froslass,12,teammate,2,Heatran,,,,,,,,,
 Froslass,12,teammate,3,Regieleki,,,,,,,,,
@@ -30,7 +30,7 @@ Froslass,12,teammate,8,Regice,,,,,,,,,
 Froslass,12,teammate,9,Whimsicott,,,,,,,,,
 Froslass,12,teammate,10,Kingambit,,,,,,,,,
 Froslass,12,stat_alignment,1,Timid,74.8%,Speed,Attack,,,,,,
-Froslass,12,stat_alignment,2,Modest,23.8%,Sp. Atk,Attack,,,,,,
+Froslass,12,stat_alignment,2,Modest,23.7%,Sp. Atk,Attack,,,,,,
 Froslass,12,stat_alignment,3,Mild,0.3%,Sp. Atk,Defense,,,,,,
 Froslass,12,stat_alignment,4,Hasty,0.3%,Speed,Defense,,,,,,
 Froslass,12,stat_alignment,5,Calm,0.2%,Sp. Def,Attack,,,,,,
@@ -39,15 +39,15 @@ Froslass,12,stat_alignment,7,Jolly,0.2%,Speed,Sp. Atk,,,,,,
 Froslass,12,stat_alignment,8,Quiet,0.1%,Sp. Atk,Speed,,,,,,
 Froslass,12,stat_alignment,9,Naive,0.0%,Speed,Sp. Def,,,,,,
 Froslass,12,stat_alignment,10,Gentle,0.0%,Sp. Def,Defense,,,,,,
-Froslass,12,stat_points,1,,25.3%,,,2,0,0,32,0,32
-Froslass,12,stat_points,2,,6.0%,,,32,0,0,2,0,32
-Froslass,12,stat_points,3,,5.9%,,,4,0,12,20,0,30
+Froslass,12,stat_points,1,,25.4%,,,2,0,0,32,0,32
+Froslass,12,stat_points,2,,6.1%,,,32,0,0,2,0,32
+Froslass,12,stat_points,3,,5.8%,,,4,0,12,20,0,30
 Froslass,12,stat_points,4,,5.4%,,,32,0,0,0,2,32
 Froslass,12,stat_points,5,,3.5%,,,19,0,0,0,19,28
 Froslass,12,stat_points,6,,2.9%,,,0,0,0,32,2,32
 Froslass,12,stat_points,7,,2.7%,,,0,0,2,32,0,32
 Froslass,12,stat_points,8,,1.9%,,,31,0,0,0,3,32
-Froslass,12,stat_points,9,,1.9%,,,12,0,1,20,1,32
+Froslass,12,stat_points,9,,1.8%,,,12,0,1,20,1,32
 Froslass,12,stat_points,10,,1.4%,,,31,0,1,1,1,32
 Froslass,12,ability,1,Cursed Body,80.7%,,,,,,,,
 Froslass,12,ability,2,Snow Cloak,19.3%,,,,,,,,

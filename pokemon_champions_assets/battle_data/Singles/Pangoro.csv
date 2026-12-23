@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pangoro,239,move,1,Bullet Punch,60.1%,,,,,,,,
-Pangoro,239,move,2,Drain Punch,49.6%,,,,,,,,
-Pangoro,239,move,3,Darkest Lariat,45.9%,,,,,,,,
-Pangoro,239,move,4,Close Combat,38.6%,,,,,,,,
-Pangoro,239,move,5,Ice Punch,35.5%,,,,,,,,
-Pangoro,239,move,6,Comeuppance,20.6%,,,,,,,,
-Pangoro,239,move,7,Fire Punch,20.0%,,,,,,,,
-Pangoro,239,move,8,Headlong Rush,19.2%,,,,,,,,
-Pangoro,239,move,9,Gunk Shot,14.7%,,,,,,,,
-Pangoro,239,move,10,Knock Off,11.2%,,,,,,,,
-Pangoro,239,held_item,1,Focus Sash,35.8%,,,,,,,,
-Pangoro,239,held_item,2,Assault Vest,13.9%,,,,,,,,
+Pangoro,239,move,2,Drain Punch,49.7%,,,,,,,,
+Pangoro,239,move,3,Darkest Lariat,45.8%,,,,,,,,
+Pangoro,239,move,4,Close Combat,38.4%,,,,,,,,
+Pangoro,239,move,5,Ice Punch,35.1%,,,,,,,,
+Pangoro,239,move,6,Comeuppance,20.7%,,,,,,,,
+Pangoro,239,move,7,Fire Punch,19.9%,,,,,,,,
+Pangoro,239,move,8,Headlong Rush,19.1%,,,,,,,,
+Pangoro,239,move,9,Gunk Shot,14.8%,,,,,,,,
+Pangoro,239,move,10,Knock Off,11.1%,,,,,,,,
+Pangoro,239,held_item,1,Focus Sash,35.7%,,,,,,,,
+Pangoro,239,held_item,2,Assault Vest,13.8%,,,,,,,,
 Pangoro,239,held_item,3,Sitrus Berry,9.7%,,,,,,,,
 Pangoro,239,held_item,4,Choice Band,8.7%,,,,,,,,
-Pangoro,239,held_item,5,Expert Belt,7.8%,,,,,,,,
+Pangoro,239,held_item,5,Expert Belt,7.7%,,,,,,,,
 Pangoro,239,held_item,6,Life Orb,5.9%,,,,,,,,
-Pangoro,239,held_item,7,Leftovers,3.0%,,,,,,,,
-Pangoro,239,held_item,8,Roseli Berry,2.5%,,,,,,,,
-Pangoro,239,held_item,9,Choice Scarf,2.2%,,,,,,,,
-Pangoro,239,held_item,10,Lum Berry,1.8%,,,,,,,,
+Pangoro,239,held_item,7,Leftovers,2.9%,,,,,,,,
+Pangoro,239,held_item,8,Roseli Berry,2.6%,,,,,,,,
+Pangoro,239,held_item,9,Choice Scarf,2.3%,,,,,,,,
+Pangoro,239,held_item,10,Lum Berry,2.1%,,,,,,,,
 Pangoro,239,teammate,1,Sableye,,,,,,,,,
 Pangoro,239,teammate,2,Kingambit,,,,,,,,,
 Pangoro,239,teammate,3,Primarina,,,,,,,,,
@@ -30,25 +30,25 @@ Pangoro,239,teammate,8,Charizard,,,,,,,,,
 Pangoro,239,teammate,9,Blaziken,,,,,,,,,
 Pangoro,239,teammate,10,Corviknight,,,,,,,,,
 Pangoro,239,stat_alignment,1,Adamant,65.8%,Attack,Sp. Atk,,,,,,
-Pangoro,239,stat_alignment,2,Brave,13.8%,Attack,Speed,,,,,,
-Pangoro,239,stat_alignment,3,Impish,7.2%,Defense,Sp. Atk,,,,,,
-Pangoro,239,stat_alignment,4,Jolly,4.8%,Speed,Sp. Atk,,,,,,
+Pangoro,239,stat_alignment,2,Brave,13.9%,Attack,Speed,,,,,,
+Pangoro,239,stat_alignment,3,Impish,7.0%,Defense,Sp. Atk,,,,,,
+Pangoro,239,stat_alignment,4,Jolly,4.9%,Speed,Sp. Atk,,,,,,
 Pangoro,239,stat_alignment,5,Naughty,2.2%,Attack,Sp. Def,,,,,,
-Pangoro,239,stat_alignment,6,Bold,2.1%,Defense,Attack,,,,,,
+Pangoro,239,stat_alignment,6,Bold,2.2%,Defense,Attack,,,,,,
 Pangoro,239,stat_alignment,7,Careful,1.1%,Sp. Def,Sp. Atk,,,,,,
 Pangoro,239,stat_alignment,8,Lonely,1.0%,Attack,Defense,,,,,,
 Pangoro,239,stat_alignment,9,Relaxed,0.7%,Defense,Speed,,,,,,
 Pangoro,239,stat_alignment,10,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Pangoro,239,stat_points,1,,15.1%,,,1,32,1,0,0,32
-Pangoro,239,stat_points,2,,9.4%,,,32,32,2,0,0,0
-Pangoro,239,stat_points,3,,8.2%,,,2,32,0,0,0,32
-Pangoro,239,stat_points,4,,5.0%,,,0,32,32,0,2,0
+Pangoro,239,stat_points,1,,14.9%,,,1,32,1,0,0,32
+Pangoro,239,stat_points,2,,9.5%,,,32,32,2,0,0,0
+Pangoro,239,stat_points,3,,8.3%,,,2,32,0,0,0,32
+Pangoro,239,stat_points,4,,4.9%,,,0,32,32,0,2,0
 Pangoro,239,stat_points,5,,4.5%,,,32,32,0,0,2,0
 Pangoro,239,stat_points,6,,3.8%,,,32,32,0,0,0,2
-Pangoro,239,stat_points,7,,3.3%,,,32,0,32,0,0,0
+Pangoro,239,stat_points,7,,3.2%,,,32,0,32,0,0,0
 Pangoro,239,stat_points,8,,2.8%,,,0,32,2,0,0,32
-Pangoro,239,stat_points,9,,2.8%,,,2,32,32,0,0,0
-Pangoro,239,stat_points,10,,2.7%,,,0,32,32,0,0,2
-Pangoro,239,ability,1,Iron Fist,48.8%,,,,,,,,
-Pangoro,239,ability,2,Scrappy,25.9%,,,,,,,,
-Pangoro,239,ability,3,Mold Breaker,25.4%,,,,,,,,
+Pangoro,239,stat_points,9,,2.8%,,,0,32,32,0,0,2
+Pangoro,239,stat_points,10,,2.7%,,,2,32,32,0,0,0
+Pangoro,239,ability,1,Iron Fist,48.6%,,,,,,,,
+Pangoro,239,ability,2,Mold Breaker,25.8%,,,,,,,,
+Pangoro,239,ability,3,Scrappy,25.6%,,,,,,,,

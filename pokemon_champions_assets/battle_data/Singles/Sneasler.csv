@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Sneasler,43,move,1,Close Combat,97.0%,,,,,,,,
 Sneasler,43,move,2,Dire Claw,91.9%,,,,,,,,
-Sneasler,43,move,3,Fake Out,54.7%,,,,,,,,
+Sneasler,43,move,3,Fake Out,54.8%,,,,,,,,
 Sneasler,43,move,4,Throat Chop,39.8%,,,,,,,,
 Sneasler,43,move,5,Swords Dance,24.1%,,,,,,,,
-Sneasler,43,move,6,Fire Punch,23.4%,,,,,,,,
+Sneasler,43,move,6,Fire Punch,23.3%,,,,,,,,
 Sneasler,43,move,7,U-turn,15.7%,,,,,,,,
-Sneasler,43,move,8,Acrobatics,10.3%,,,,,,,,
+Sneasler,43,move,8,Acrobatics,10.4%,,,,,,,,
 Sneasler,43,move,9,Shadow Claw,6.5%,,,,,,,,
-Sneasler,43,move,10,Rock Slide,5.9%,,,,,,,,
+Sneasler,43,move,10,Rock Slide,5.8%,,,,,,,,
 Sneasler,43,held_item,1,Normal Gem,39.5%,,,,,,,,
 Sneasler,43,held_item,2,Focus Sash,13.1%,,,,,,,,
 Sneasler,43,held_item,3,Psychic Seed,11.4%,,,,,,,,
 Sneasler,43,held_item,4,White Herb,8.9%,,,,,,,,
-Sneasler,43,held_item,5,Choice Band,5.9%,,,,,,,,
+Sneasler,43,held_item,5,Choice Band,5.8%,,,,,,,,
 Sneasler,43,held_item,6,Air Balloon,5.5%,,,,,,,,
-Sneasler,43,held_item,7,Grassy Seed,2.7%,,,,,,,,
+Sneasler,43,held_item,7,Grassy Seed,2.6%,,,,,,,,
 Sneasler,43,held_item,8,Choice Scarf,2.6%,,,,,,,,
 Sneasler,43,held_item,9,Sitrus Berry,2.2%,,,,,,,,
 Sneasler,43,held_item,10,Assault Vest,2.0%,,,,,,,,
@@ -29,7 +29,7 @@ Sneasler,43,teammate,7,Heatran,,,,,,,,,
 Sneasler,43,teammate,8,Meowscarada,,,,,,,,,
 Sneasler,43,teammate,9,Basculegion,,,,,,,,,
 Sneasler,43,teammate,10,Charizard,,,,,,,,,
-Sneasler,43,stat_alignment,1,Adamant,73.5%,Attack,Sp. Atk,,,,,,
+Sneasler,43,stat_alignment,1,Adamant,73.4%,Attack,Sp. Atk,,,,,,
 Sneasler,43,stat_alignment,2,Jolly,21.4%,Speed,Sp. Atk,,,,,,
 Sneasler,43,stat_alignment,3,Naughty,1.5%,Attack,Sp. Def,,,,,,
 Sneasler,43,stat_alignment,4,Lonely,0.9%,Attack,Defense,,,,,,
@@ -43,12 +43,12 @@ Sneasler,43,stat_points,1,,42.4%,,,2,32,0,0,0,32
 Sneasler,43,stat_points,2,,7.1%,,,0,32,2,0,0,32
 Sneasler,43,stat_points,3,,4.9%,,,0,32,0,0,2,32
 Sneasler,43,stat_points,4,,2.5%,,,0,32,0,0,0,32
-Sneasler,43,stat_points,5,,2.3%,,,32,32,2,0,0,0
-Sneasler,43,stat_points,6,,2.3%,,,32,32,0,0,0,2
+Sneasler,43,stat_points,5,,2.3%,,,32,32,0,0,0,2
+Sneasler,43,stat_points,6,,2.3%,,,32,32,2,0,0,0
 Sneasler,43,stat_points,7,,1.9%,,,29,32,0,0,0,5
 Sneasler,43,stat_points,8,,1.1%,,,32,17,17,0,0,0
 Sneasler,43,stat_points,9,,1.1%,,,14,20,0,0,0,32
-Sneasler,43,stat_points,10,,1.0%,,,28,32,1,0,0,5
+Sneasler,43,stat_points,10,,1.0%,,,28,32,0,0,0,6
 Sneasler,43,ability,1,Unburden,78.6%,,,,,,,,
 Sneasler,43,ability,2,Poison Touch,20.7%,,,,,,,,
 Sneasler,43,ability,3,Pressure,0.7%,,,,,,,,

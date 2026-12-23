@@ -1,19 +1,19 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Scovillain,82,move,1,Rage Powder,91.2%,,,,,,,,
-Scovillain,82,move,2,Protect,89.0%,,,,,,,,
-Scovillain,82,move,3,Overheat,54.3%,,,,,,,,
-Scovillain,82,move,4,Leech Seed,52.4%,,,,,,,,
-Scovillain,82,move,5,Giga Drain,50.7%,,,,,,,,
-Scovillain,82,move,6,Flamethrower,30.6%,,,,,,,,
-Scovillain,82,move,7,Leaf Storm,4.2%,,,,,,,,
+Scovillain,82,move,2,Protect,89.1%,,,,,,,,
+Scovillain,82,move,3,Overheat,54.7%,,,,,,,,
+Scovillain,82,move,4,Leech Seed,52.2%,,,,,,,,
+Scovillain,82,move,5,Giga Drain,50.8%,,,,,,,,
+Scovillain,82,move,6,Flamethrower,30.4%,,,,,,,,
+Scovillain,82,move,7,Leaf Storm,4.3%,,,,,,,,
 Scovillain,82,move,8,Burning Jealousy,3.5%,,,,,,,,
 Scovillain,82,move,9,Spicy Extract,3.2%,,,,,,,,
-Scovillain,82,move,10,Fire Spin,3.2%,,,,,,,,
-Scovillain,82,held_item,1,Scovillainite,94.3%,,,,,,,,
+Scovillain,82,move,10,Fire Spin,3.1%,,,,,,,,
+Scovillain,82,held_item,1,Scovillainite,94.4%,,,,,,,,
 Scovillain,82,held_item,2,Leftovers,1.6%,,,,,,,,
 Scovillain,82,held_item,3,Life Orb,1.0%,,,,,,,,
-Scovillain,82,held_item,4,Big Root,0.4%,,,,,,,,
-Scovillain,82,held_item,5,Focus Sash,0.4%,,,,,,,,
+Scovillain,82,held_item,4,Focus Sash,0.4%,,,,,,,,
+Scovillain,82,held_item,5,Big Root,0.4%,,,,,,,,
 Scovillain,82,held_item,6,Sitrus Berry,0.4%,,,,,,,,
 Scovillain,82,held_item,7,Choice Scarf,0.3%,,,,,,,,
 Scovillain,82,held_item,8,Bright Powder,0.2%,,,,,,,,
@@ -24,24 +24,24 @@ Scovillain,82,teammate,2,Sneasler,,,,,,,,,
 Scovillain,82,teammate,3,Dondozo,,,,,,,,,
 Scovillain,82,teammate,4,Basculegion,,,,,,,,,
 Scovillain,82,teammate,5,Ninetales-Alola,,,,,,,,,
-Scovillain,82,teammate,6,Grimmsnarl,,,,,,,,,
-Scovillain,82,teammate,7,Garchomp,,,,,,,,,
-Scovillain,82,teammate,8,Regieleki,,,,,,,,,
-Scovillain,82,teammate,9,Rillaboom,,,,,,,,,
-Scovillain,82,teammate,10,Raichu,,,,,,,,,
-Scovillain,82,stat_alignment,1,Calm,40.4%,Sp. Def,Attack,,,,,,
-Scovillain,82,stat_alignment,2,Bold,37.0%,Defense,Attack,,,,,,
-Scovillain,82,stat_alignment,3,Modest,11.5%,Sp. Atk,Attack,,,,,,
-Scovillain,82,stat_alignment,4,Relaxed,2.9%,Defense,Speed,,,,,,
-Scovillain,82,stat_alignment,5,Sassy,2.8%,Sp. Def,Speed,,,,,,
+Scovillain,82,teammate,6,Garchomp,,,,,,,,,
+Scovillain,82,teammate,7,Grimmsnarl,,,,,,,,,
+Scovillain,82,teammate,8,Froslass,,,,,,,,,
+Scovillain,82,teammate,9,Raichu,,,,,,,,,
+Scovillain,82,teammate,10,Regieleki,,,,,,,,,
+Scovillain,82,stat_alignment,1,Calm,40.2%,Sp. Def,Attack,,,,,,
+Scovillain,82,stat_alignment,2,Bold,37.4%,Defense,Attack,,,,,,
+Scovillain,82,stat_alignment,3,Modest,11.4%,Sp. Atk,Attack,,,,,,
+Scovillain,82,stat_alignment,4,Relaxed,2.8%,Defense,Speed,,,,,,
+Scovillain,82,stat_alignment,5,Sassy,2.7%,Sp. Def,Speed,,,,,,
 Scovillain,82,stat_alignment,6,Timid,1.8%,Speed,Attack,,,,,,
 Scovillain,82,stat_alignment,7,Quiet,1.4%,Sp. Atk,Speed,,,,,,
 Scovillain,82,stat_alignment,8,Adamant,0.5%,Attack,Sp. Atk,,,,,,
 Scovillain,82,stat_alignment,9,Serious,0.4%,,,,,,,,
 Scovillain,82,stat_alignment,10,Mild,0.4%,Sp. Atk,Defense,,,,,,
-Scovillain,82,stat_points,1,,17.6%,,,32,0,19,0,15,0
-Scovillain,82,stat_points,2,,6.3%,,,32,0,15,0,19,0
-Scovillain,82,stat_points,3,,5.7%,,,32,0,20,0,14,0
+Scovillain,82,stat_points,1,,17.4%,,,32,0,19,0,15,0
+Scovillain,82,stat_points,2,,6.4%,,,32,0,20,0,14,0
+Scovillain,82,stat_points,3,,6.2%,,,32,0,15,0,19,0
 Scovillain,82,stat_points,4,,5.5%,,,31,0,21,1,13,0
 Scovillain,82,stat_points,5,,4.8%,,,31,0,20,0,15,0
 Scovillain,82,stat_points,6,,3.4%,,,32,0,32,0,2,0
@@ -49,6 +49,6 @@ Scovillain,82,stat_points,7,,2.8%,,,32,0,18,1,15,0
 Scovillain,82,stat_points,8,,1.8%,,,32,0,17,0,17,0
 Scovillain,82,stat_points,9,,1.6%,,,32,0,10,0,24,0
 Scovillain,82,stat_points,10,,1.5%,,,2,0,32,0,32,0
-Scovillain,82,ability,1,Moody,83.9%,,,,,,,,
+Scovillain,82,ability,1,Moody,84.0%,,,,,,,,
 Scovillain,82,ability,2,Chlorophyll,11.4%,,,,,,,,
 Scovillain,82,ability,3,Insomnia,4.7%,,,,,,,,

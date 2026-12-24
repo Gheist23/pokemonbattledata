@@ -264,6 +264,9 @@
 .bd-toolbar .wg-chip:hover { border-color: rgba(242, 207, 91, 0.95); }
 
 /* --- on the plans page (builder/wheel-plans.js) --- */
+/* Coming back from the checkout lands on #planCards, and the page's fixed header would cover the
+   first line of the banner there. */
+#planCards:has(.wg-banner) { scroll-margin-top: 48px; }
 .wg-banner {
   display: grid;
   gap: 0.25rem;

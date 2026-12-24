@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Charizard,13,move,1,Protect,94.1%,,,,,,,,
-Charizard,13,move,2,Heat Wave,94.1%,,,,,,,,
+Charizard,13,move,1,Heat Wave,94.1%,,,,,,,,
+Charizard,13,move,2,Protect,94.1%,,,,,,,,
 Charizard,13,move,3,Weather Ball,71.3%,,,,,,,,
 Charizard,13,move,4,Solar Beam,56.0%,,,,,,,,
 Charizard,13,move,5,Scorching Sands,40.9%,,,,,,,,
 Charizard,13,move,6,Ancient Power,9.0%,,,,,,,,
-Charizard,13,move,7,Air Slash,5.2%,,,,,,,,
-Charizard,13,move,8,Dragon Pulse,4.4%,,,,,,,,
+Charizard,13,move,7,Air Slash,5.3%,,,,,,,,
+Charizard,13,move,8,Dragon Pulse,4.3%,,,,,,,,
 Charizard,13,move,9,Hurricane,3.5%,,,,,,,,
 Charizard,13,move,10,Flare Blitz,2.5%,,,,,,,,
 Charizard,13,held_item,1,Charizardite Y,95.4%,,,,,,,,
@@ -30,7 +30,7 @@ Charizard,13,teammate,8,Basculegion,,,,,,,,,
 Charizard,13,teammate,9,Indeedee-F,,,,,,,,,
 Charizard,13,teammate,10,Metagross,,,,,,,,,
 Charizard,13,stat_alignment,1,Modest,68.5%,Sp. Atk,Attack,,,,,,
-Charizard,13,stat_alignment,2,Timid,23.4%,Speed,Attack,,,,,,
+Charizard,13,stat_alignment,2,Timid,23.3%,Speed,Attack,,,,,,
 Charizard,13,stat_alignment,3,Adamant,2.6%,Attack,Sp. Atk,,,,,,
 Charizard,13,stat_alignment,4,Quiet,1.8%,Sp. Atk,Speed,,,,,,
 Charizard,13,stat_alignment,5,Jolly,1.0%,Speed,Sp. Atk,,,,,,
@@ -40,12 +40,12 @@ Charizard,13,stat_alignment,8,Calm,0.3%,Sp. Def,Attack,,,,,,
 Charizard,13,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
 Charizard,13,stat_alignment,10,Brave,0.3%,Attack,Speed,,,,,,
 Charizard,13,stat_points,1,,23.0%,,,2,0,0,32,0,32
-Charizard,13,stat_points,2,,8.3%,,,28,0,14,3,0,21
+Charizard,13,stat_points,2,,8.2%,,,28,0,14,3,0,21
 Charizard,13,stat_points,3,,4.6%,,,0,0,2,32,0,32
 Charizard,13,stat_points,4,,1.8%,,,0,0,0,32,2,32
 Charizard,13,stat_points,5,,1.7%,,,21,0,15,11,0,19
 Charizard,13,stat_points,6,,1.7%,,,2,32,0,0,0,32
-Charizard,13,stat_points,7,,1.5%,,,16,0,16,21,0,13
+Charizard,13,stat_points,7,,1.6%,,,16,0,16,21,0,13
 Charizard,13,stat_points,8,,1.5%,,,32,0,2,32,0,0
 Charizard,13,stat_points,9,,1.4%,,,15,0,18,1,0,32
 Charizard,13,stat_points,10,,1.2%,,,22,0,20,11,0,13

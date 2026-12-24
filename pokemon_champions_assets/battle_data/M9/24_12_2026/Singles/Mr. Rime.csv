@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Mr. Rime,253,move,1,Freeze-Dry,82.0%,,,,,,,,
 Mr. Rime,253,move,2,Psychic,47.7%,,,,,,,,
-Mr. Rime,253,move,3,Ice Shard,22.1%,,,,,,,,
+Mr. Rime,253,move,3,Ice Shard,22.0%,,,,,,,,
 Mr. Rime,253,move,4,Sheer Cold,20.1%,,,,,,,,
-Mr. Rime,253,move,5,Mirror Coat,20.0%,,,,,,,,
+Mr. Rime,253,move,5,Mirror Coat,20.1%,,,,,,,,
 Mr. Rime,253,move,6,Focus Blast,15.3%,,,,,,,,
 Mr. Rime,253,move,7,Encore,13.8%,,,,,,,,
 Mr. Rime,253,move,8,Trick Room,13.2%,,,,,,,,
 Mr. Rime,253,move,9,Thunderbolt,12.9%,,,,,,,,
-Mr. Rime,253,move,10,Ice Beam,12.5%,,,,,,,,
+Mr. Rime,253,move,10,Ice Beam,12.4%,,,,,,,,
 Mr. Rime,253,held_item,1,Focus Sash,29.3%,,,,,,,,
-Mr. Rime,253,held_item,2,Assault Vest,12.0%,,,,,,,,
+Mr. Rime,253,held_item,2,Assault Vest,12.1%,,,,,,,,
 Mr. Rime,253,held_item,3,Choice Scarf,10.4%,,,,,,,,
-Mr. Rime,253,held_item,4,Sitrus Berry,7.8%,,,,,,,,
+Mr. Rime,253,held_item,4,Sitrus Berry,7.7%,,,,,,,,
 Mr. Rime,253,held_item,5,Quick Claw,7.3%,,,,,,,,
-Mr. Rime,253,held_item,6,Weakness Policy,6.9%,,,,,,,,
+Mr. Rime,253,held_item,6,Weakness Policy,6.8%,,,,,,,,
 Mr. Rime,253,held_item,7,Choice Specs,4.7%,,,,,,,,
 Mr. Rime,253,held_item,8,Leftovers,3.9%,,,,,,,,
 Mr. Rime,253,held_item,9,Colbur Berry,3.2%,,,,,,,,
@@ -25,8 +25,8 @@ Mr. Rime,253,teammate,3,Primarina,,,,,,,,,
 Mr. Rime,253,teammate,4,Cinderace,,,,,,,,,
 Mr. Rime,253,teammate,5,Golisopod,,,,,,,,,
 Mr. Rime,253,teammate,6,Rillaboom,,,,,,,,,
-Mr. Rime,253,teammate,7,Heatran,,,,,,,,,
-Mr. Rime,253,teammate,8,Dragapult,,,,,,,,,
+Mr. Rime,253,teammate,7,Dragapult,,,,,,,,,
+Mr. Rime,253,teammate,8,Heatran,,,,,,,,,
 Mr. Rime,253,teammate,9,Mimikyu,,,,,,,,,
 Mr. Rime,253,teammate,10,Dondozo,,,,,,,,,
 Mr. Rime,253,stat_alignment,1,Modest,45.8%,Sp. Atk,Attack,,,,,,
@@ -38,10 +38,10 @@ Mr. Rime,253,stat_alignment,6,Quiet,5.4%,Sp. Atk,Speed,,,,,,
 Mr. Rime,253,stat_alignment,7,Sassy,2.7%,Sp. Def,Speed,,,,,,
 Mr. Rime,253,stat_alignment,8,Relaxed,1.4%,Defense,Speed,,,,,,
 Mr. Rime,253,stat_alignment,9,Jolly,1.0%,Speed,Sp. Atk,,,,,,
-Mr. Rime,253,stat_alignment,10,Naive,0.6%,Speed,Sp. Def,,,,,,
+Mr. Rime,253,stat_alignment,10,Naive,0.7%,Speed,Sp. Def,,,,,,
 Mr. Rime,253,stat_points,1,,18.6%,,,2,0,0,32,0,32
 Mr. Rime,253,stat_points,2,,6.4%,,,32,0,0,32,2,0
-Mr. Rime,253,stat_points,3,,5.8%,,,32,0,2,32,0,0
+Mr. Rime,253,stat_points,3,,5.7%,,,32,0,2,32,0,0
 Mr. Rime,253,stat_points,4,,4.8%,,,32,0,0,32,0,2
 Mr. Rime,253,stat_points,5,,4.5%,,,32,0,32,0,2,0
 Mr. Rime,253,stat_points,6,,3.7%,,,0,0,2,32,0,32
@@ -49,6 +49,6 @@ Mr. Rime,253,stat_points,7,,3.7%,,,32,0,0,32,0,0
 Mr. Rime,253,stat_points,8,,3.6%,,,32,0,17,8,9,0
 Mr. Rime,253,stat_points,9,,3.1%,,,32,0,2,0,32,0
 Mr. Rime,253,stat_points,10,,3.1%,,,0,0,0,32,24,10
-Mr. Rime,253,ability,1,Screen Cleaner,87.0%,,,,,,,,
-Mr. Rime,253,ability,2,Ice Body,9.9%,,,,,,,,
-Mr. Rime,253,ability,3,Tangled Feet,3.1%,,,,,,,,
+Mr. Rime,253,ability,1,Screen Cleaner,86.9%,,,,,,,,
+Mr. Rime,253,ability,2,Ice Body,10.0%,,,,,,,,
+Mr. Rime,253,ability,3,Tangled Feet,3.2%,,,,,,,,

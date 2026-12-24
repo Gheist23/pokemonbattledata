@@ -42,7 +42,7 @@ export function paymentLink(id, url, cents, interval, more = {}) {
  * @param {Function} [options.checkoutUrl]  session id -> the address the buyer is sent to
  */
 export function stripeStub({ links, checkoutUrl = (id) => `https://checkout.stripe.com/c/pay/${id}` }) {
-  const stub = { links, coupons: new Map(), sessions: new Map(), calls: [], down: false };
+  const stub = { links, coupons: new Map(), sessions: new Map(), subscriptions: new Map(), calls: [], down: false };
   const answer = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
   const refuse = (status, code, message, param) => answer({ error: { type: "invalid_request_error", code, message, param } }, status);
 
@@ -92,6 +92,11 @@ export function stripeStub({ links, checkoutUrl = (id) => `https://checkout.stri
     const coupon = path.match(/^coupons\/([\w-]+)$/);
     if (method === "GET" && coupon) return stub.coupons.has(coupon[1]) ? answer(stub.coupons.get(coupon[1])) : refuse(404, "resource_missing", `No such coupon: '${coupon[1]}'`, "coupon");
 
+    const subscription = path.match(/^subscriptions\/(\w+)$/);
+    if (method === "GET" && subscription) {
+      return stub.subscriptions.has(subscription[1]) ? answer(stub.subscriptions.get(subscription[1])) : refuse(404, "resource_missing", `No such subscription: '${subscription[1]}'`, "id");
+    }
+
     if (method === "POST" && path === "checkout/sessions") return createSession(form);
     const one = path.match(/^checkout\/sessions\/(\w+)(\/expire)?$/);
     if (one) {
@@ -105,6 +110,27 @@ export function stripeStub({ links, checkoutUrl = (id) => `https://checkout.stri
       }
     }
     return refuse(404, "", `Unrecognized request URL (${method}: /v1/${path}).`);
+  };
+
+  /** What Stripe does when a buyer finishes: a subscription in its free week, and the event the
+   *  webhook is sent. A checkout that was made through the API has no Payment Link to name. */
+  stub.pay = (id, email) => {
+    const session = stub.sessions.get(id);
+    const end = Math.floor(Date.now() / 1000) + Number(session.form["subscription_data[trial_period_days]"] || 0) * 86400;
+    const subscription = {
+      id: `sub_${id}`, object: "subscription", status: "trialing", customer: `cus_${id}`,
+      items: { object: "list", data: [{ price: session.price, current_period_end: end }] },
+    };
+    stub.subscriptions.set(subscription.id, subscription);
+    Object.assign(session, { status: "complete", url: null });
+    return {
+      id: `evt_${id}`, object: "event", type: "checkout.session.completed",
+      data: { object: {
+        id, object: "checkout.session", mode: "subscription", status: "complete", payment_link: null, amount_total: 0,
+        client_reference_id: session.form.client_reference_id, customer: subscription.customer,
+        customer_details: { email }, subscription: subscription.id,
+      } },
+    };
   };
   return stub;
 }

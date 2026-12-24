@@ -440,6 +440,55 @@ for (const [plan, off] of [["monthly", 75], ["yearly", 75], ["monthly", 10], ["y
   at.stripe.down = false;
   same("...and the gift is as it was", (await at.claim({ stamp, plan: "monthly", off: 75 })).url, url);
 }
+
+// --- paid: the key comes out of the same chain every other sale goes through ---
+{
+  const webhook = await load(root, "functions", "api", "stripe", "webhook.js");
+  const keyPage = await load(root, "functions", "api", "license", "session.js");
+  const activate = await load(root, "functions", "api", "license", "activate.js");
+  const site = "https://championsbattledata.com/api";
+  const pair = await crypto.subtle.generateKey({ name: "Ed25519" }, true, ["sign", "verify"]);
+  const signingKey = Buffer.from(await crypto.subtle.exportKey("pkcs8", pair.privateKey)).toString("base64");
+  const bytes = (value) => new TextEncoder().encode(value);
+  const hook = "whsec_of_a_test";
+  const signature = async (body) => {
+    const key = await crypto.subtle.importKey("raw", bytes(hook), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+    const at = Math.floor(Date.now() / 1000);
+    return `t=${at},v1=${Buffer.from(await crypto.subtle.sign("HMAC", key, bytes(`${at}.${body}`))).toString("hex")}`;
+  };
+  for (const [plan, off] of [["yearly", 75], ["monthly", 75], ["yearly", 10], ["monthly", 10]]) {
+    const store = new Map();
+    const LICENSES = { get: async (key) => store.get(key) ?? null, put: async (key, value) => { store.set(key, value); } };
+    const at = world({ settings: { LICENSE_PRIVATE_KEY: signingKey, STRIPE_WEBHOOK_SECRET: hook, RESEND_API_KEY: "re_test", LICENSES } });
+    const stamp = await at.stamp("2026-12-05");
+    const id = (await at.claim({ stamp, plan, off, from: "builder" })).url.split("/").pop();
+    const mails = [];
+    globalThis.fetch = async (url, init) => {
+      if (!String(url).startsWith("https://api.resend.com/")) return at.stripe.fetch(url, init);
+      mails.push(JSON.parse(init.body));
+      return new Response("{}");
+    };
+    const event = JSON.stringify(at.stripe.pay(id, "Buyer@Example.com"));
+    const send = async () => webhook.onRequestPost({ env: at.env, request: new Request(`${site}/stripe/webhook`, { method: "POST", body: event, headers: { "stripe-signature": await signature(event) } }) });
+    const paid = await send();
+    const { issued = "" } = await paid.json();
+    const record = JSON.parse(store.get(`licence:${issued}`) || "{}");
+    const name = `${plan} at ${off}%, paid`;
+    same(`${name}: a licence for that plan, and where it came from`,
+      [paid.status, record.plan, record.status, record.email, record.source], [200, plan, "active", "buyer@example.com", `${plan}-wheel${off}-3w`]);
+    same(`${name}: the key is mailed to the buyer`, mails.map((mail) => [mail.to, mail.html.includes(issued)]), [[["buyer@example.com"], true]]);
+    const shown = await (await keyPage.onRequestGet({ env: at.env, request: new Request(`${site}/license/session?session_id=${id}`) })).json();
+    same(`${name}: the page they land on shows it`, [shown.ready, shown.key, shown.plan], [true, issued, plan]);
+    const app = await (await activate.onRequestPost({ env: at.env, request: new Request(`${site}/license/activate`, { method: "POST", body: JSON.stringify({ key: issued }) }) })).json();
+    const [payload = "", mac = ""] = String(app.token || "").split(".").map((part) => Buffer.from(part, "base64url"));
+    ok(`${name}: the key unlocks Pro`, await crypto.subtle.verify({ name: "Ed25519" }, pair.publicKey, mac, payload)
+      && JSON.parse(payload).edition === "pro" && JSON.parse(payload).plan === plan, JSON.stringify(app));
+    await send();
+    same(`${name}: Stripe sending it twice makes no second key`, [...store.keys()].filter((key) => key.startsWith("licence:")).length, 1);
+    const again = await at.claim({ stamp, plan, off });
+    same(`${name}: and the gift is used`, [again.status, again.error], [409, "used"]);
+  }
+}
 ok("faults are logged", logged.length > 0);
 ok("...without a secret in them", !logged.some((line) => line.includes("sk_test_do_not_log_me") || line.includes(SECRET)));
 

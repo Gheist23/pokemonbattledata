@@ -298,16 +298,19 @@ export function watchBlock(state, { onChange, regulation = "" } = {}) {
     // THE PICKER, above the address. A library is mostly experiments, and a
     // mail about one of those is worse than no mail at all -- so which teams
     // this is for is asked before the address, not after it.
-    teams.length > 1
-      ? chooser(() => {
+    //
+    // Spread, because `append(null)` writes the word "null" into the box, which is
+    // what everybody with ONE team read here from 26 Nov to 24 Dec 2026.
+    ...(teams.length > 1
+      ? [chooser(() => {
         subject.textContent = countPhrase(picked.size);
         // Stored as it is ticked, with no address and nothing sent anywhere:
         // the library re-renders for its own reasons (a team edited, a sync
         // arriving) and a selection held only in this closure would be thrown
         // away by one of them.
         write({ ...read(), picked: [...picked] });
-      })
-      : null,
+      })]
+      : []),
     h("div", { class: "bd-watch-row" }, input, button),
     h("p", { class: "bd-watch-small" },
       "One mail a week at most, only when something actually moved. We keep your address and the ",

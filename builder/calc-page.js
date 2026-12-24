@@ -321,7 +321,10 @@ function renderResults() {
       // V548: the modifiers behind that number, named. The engine publishes them as
       // `modifier_line` (and one `details` entry each) exactly when it applied them, so a
       // suppressed weather and a refused critical hit are absent rather than announced.
-      result.modifier_line ? h("p", { class: "bd-verdict-mods" }, result.modifier_line) : null,
+      //
+      // Spread, because `append(null)` writes the word "null" into the card, which is what
+      // every move with no modifier to name showed here from 1 Nov to 24 Dec 2026.
+      ...(result.modifier_line ? [h("p", { class: "bd-verdict-mods" }, result.modifier_line)] : []),
       h("p", { class: "bd-verdict-note" }, [result.ko, ...(result.warnings || []).slice(0, 2).map((w) => `Missing exact data: ${w}`)].filter(Boolean).join("  |  ")),
       h("p", { class: "bd-verdict-speed" }, speedLine(result, selectedSide)));
   } else {
@@ -329,7 +332,7 @@ function renderResults() {
     verdict.append(
       h("p", { class: "bd-verdict-eyebrow" }, "Matchup — no move selected"),
       h("h2", { class: "bd-verdict-title" }, outcome.headline || outcome.text),
-      outcome.detail ? h("p", { class: "bd-verdict-ko" }, outcome.detail) : null,
+      ...(outcome.detail ? [h("p", { class: "bd-verdict-ko" }, outcome.detail)] : []),
       h("p", { class: "bd-verdict-note" }, "Each side uses its best move every turn. Select a move to see its KO odds."));
   }
   const chips = model.effectChips(result);

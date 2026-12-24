@@ -509,6 +509,65 @@ await sleep(60);
 check("a reload comes back on the team that was picked", pickers().map(pickerValue), ["team_rain", "team_rain"]);
 check("with that team's chips", chipNames(teamChips()), ["Pelipper", "Basculegion", "Garchomp"]);
 
+// ----------------------------------------------------- what the result says
+//
+// A PART THAT IS MISSING IS NOT SPELLED OUT. The result is put together from parts that are not
+// always there -- the modifiers behind the number, the detail under a matchup -- and the browser's
+// own append() writes a missing one as the word "null". From 1 Nov to 24 Dec 2026 that word stood
+// under every move that had no modifier, on the live site. tests/run-empty-parts.mjs looks for the
+// pattern in every page script; this looks at what the page draws.
+{
+  const HITTING = {
+    id: "team_hit", title: "Hitting", archetype: "Balanced", updated: 50,
+    team: fill([slot("Basculegion", "Life Orb", "Basculegion", "Adaptability", ["Wave Crash", "Aqua Jet", "Ice Fang", "Protect"])]),
+    ev_spreads: {},
+  };
+  const WAITING = {
+    id: "team_wait", title: "Waiting", archetype: "Balanced", updated: 60,
+    team: fill([slot("Pelipper", "", "Pelipper", "Keen Eye", ["Tailwind", "Protect", "Roost", "Rain Dance"])]),
+    ev_spreads: {},
+  };
+  writeTeams([HITTING, WAITING], "team_hit");
+  await sleep(0);
+  const load = async (team, side) => {
+    await pick(team);
+    document.querySelector(`.bd-mon.bd-side-${side} .bd-import-chips`).querySelector(".bd-import-chip").click();
+    await sleep(0);
+  };
+  const result = () => document.querySelector(".bd-verdict");
+  const words = (node) => (node.nodeType === 3 ? [node.data.trim()] : node.childNodes.flatMap(words));
+  const spelledOut = () => words(result()).filter((word) => /^(?:null|undefined|false|NaN)$/.test(word));
+  const moves = () => document.querySelectorAll("button.bd-result-move");
+  const selected = () => document.querySelectorAll(".bd-result-row.selected").length;
+
+  await load("team_hit", "left");
+  await load("team_wait", "right");
+  check("Basculegion faces Pelipper", [monName("left"), monName("right")], ["Basculegion", "Pelipper"]);
+  if (selected()) { document.querySelector(".bd-result-row.selected button.bd-result-move").click(); await sleep(0); }
+  ok("with no move selected the result is the matchup", !selected() && /Basculegion wins/.test(result().textContent), result().textContent);
+  check("...and it spells out nothing that is missing", spelledOut(), []);
+
+  check("there are eight moves to select", moves().length, 8);
+  for (let i = 0; i < moves().length; i += 1) {
+    moves()[i].click();
+    await sleep(0);
+    const name = moves()[i].textContent;
+    ok(`${name} is selected and its result drawn`, selected() === 1 && result().textContent.includes("Damage: "), result().textContent);
+    ok(`...with no modifier to name (${name})`, !result().querySelector(".bd-verdict-mods"), result().textContent);
+    check(`...and it spells out nothing that is missing (${name})`, spelledOut(), []);
+  }
+  // The other way round: a modifier that IS there is still named.
+  document.querySelectorAll("button.bd-crit")[0].click();
+  await sleep(0);
+  ok("a critical hit is named under the damage", /Critical/.test(result().querySelector(".bd-verdict-mods")?.textContent || ""), result().textContent);
+  check("...and that result spells out nothing else", spelledOut(), []);
+
+  await load("team_wait", "left");
+  if (selected()) { document.querySelector(".bd-result-row.selected button.bd-result-move").click(); await sleep(0); }
+  ok("two Pokemon that cannot hurt each other have no winner", /Neither Pok.mon wins/.test(result().textContent), result().textContent);
+  check("...and that spells out nothing either, though it has no detail line", spelledOut(), []);
+}
+
 ok("the page logged no errors", pageErrors.length === 0, pageErrors.slice(0, 3).join(" | "));
 
 // On a DESKTOP none of the phone's folding exists: the heading is plain text (the

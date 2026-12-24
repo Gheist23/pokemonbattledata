@@ -392,7 +392,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
       h("div", { class: "wg-plans" }, cards),
       message,
       h("p", { class: "wg-note" }, "Cancel any time. The discount ends when the plan does. ",
-        h("a", { href: "/pro-tool/plans/?from=wheel", target: "_blank", rel: "noopener" }, "What Pro includes")));
+        h("a", { class: "wg-keep", href: "/pro-tool/plans/?from=wheel", target: "_blank", rel: "noopener" }, "What Pro includes")));
   }
 
   async function choose(plan, value, { card, cards, go, message }) {
@@ -404,7 +404,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
     const wait = (busy) => {
       for (const each of cards) each.disabled = busy;
       card.setAttribute("aria-busy", String(busy));
-      go.textContent = busy ? "Opening checkout…" : label;
+      go.textContent = busy ? "Opening…" : label;
     };
     message.textContent = "";
     wait(true);

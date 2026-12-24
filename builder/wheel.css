@@ -207,7 +207,9 @@
   background: linear-gradient(180deg, #98ffc4, #55d986);
   font-size: 0.9rem;
   font-weight: 800;
+  text-align: center;
 }
+.wg-keep { white-space: nowrap; }
 .is-main .wg-plan-go { color: #1f1500; background: linear-gradient(180deg, #ffe28a, #eab93a); }
 
 /* A modal dialog is above the page, so the confetti has to be inside it to be in front. */

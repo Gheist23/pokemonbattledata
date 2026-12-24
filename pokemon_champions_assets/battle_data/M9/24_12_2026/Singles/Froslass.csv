@@ -1,8 +1,8 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Froslass,89,move,1,Blizzard,94.7%,,,,,,,,
-Froslass,89,move,2,Shadow Ball,77.4%,,,,,,,,
+Froslass,89,move,2,Shadow Ball,77.3%,,,,,,,,
 Froslass,89,move,3,Aurora Veil,57.7%,,,,,,,,
-Froslass,89,move,4,Thunderbolt,48.4%,,,,,,,,
+Froslass,89,move,4,Thunderbolt,48.3%,,,,,,,,
 Froslass,89,move,5,Destiny Bond,35.0%,,,,,,,,
 Froslass,89,move,6,Will-O-Wisp,20.1%,,,,,,,,
 Froslass,89,move,7,Nasty Plot,14.2%,,,,,,,,
@@ -10,7 +10,7 @@ Froslass,89,move,8,Hex,10.7%,,,,,,,,
 Froslass,89,move,9,Ice Shard,6.8%,,,,,,,,
 Froslass,89,move,10,Taunt,6.0%,,,,,,,,
 Froslass,89,held_item,1,Froslassite,94.7%,,,,,,,,
-Froslass,89,held_item,2,Focus Sash,2.2%,,,,,,,,
+Froslass,89,held_item,2,Focus Sash,2.1%,,,,,,,,
 Froslass,89,held_item,3,Choice Scarf,0.9%,,,,,,,,
 Froslass,89,held_item,4,Sitrus Berry,0.5%,,,,,,,,
 Froslass,89,held_item,5,Quick Claw,0.4%,,,,,,,,
@@ -29,12 +29,12 @@ Froslass,89,teammate,7,Dragonite,,,,,,,,,
 Froslass,89,teammate,8,Basculegion,,,,,,,,,
 Froslass,89,teammate,9,Mimikyu,,,,,,,,,
 Froslass,89,teammate,10,Corviknight,,,,,,,,,
-Froslass,89,stat_alignment,1,Timid,79.4%,Speed,Attack,,,,,,
+Froslass,89,stat_alignment,1,Timid,79.3%,Speed,Attack,,,,,,
 Froslass,89,stat_alignment,2,Modest,15.4%,Sp. Atk,Attack,,,,,,
 Froslass,89,stat_alignment,3,Bold,1.8%,Defense,Attack,,,,,,
 Froslass,89,stat_alignment,4,Hasty,0.8%,Speed,Defense,,,,,,
 Froslass,89,stat_alignment,5,Jolly,0.7%,Speed,Sp. Atk,,,,,,
-Froslass,89,stat_alignment,6,Calm,0.5%,Sp. Def,Attack,,,,,,
+Froslass,89,stat_alignment,6,Calm,0.6%,Sp. Def,Attack,,,,,,
 Froslass,89,stat_alignment,7,Adamant,0.4%,Attack,Sp. Atk,,,,,,
 Froslass,89,stat_alignment,8,Mild,0.3%,Sp. Atk,Defense,,,,,,
 Froslass,89,stat_alignment,9,Relaxed,0.3%,Defense,Speed,,,,,,
@@ -42,12 +42,12 @@ Froslass,89,stat_alignment,10,Naive,0.2%,Speed,Sp. Def,,,,,,
 Froslass,89,stat_points,1,,49.0%,,,2,0,0,32,0,32
 Froslass,89,stat_points,2,,6.3%,,,0,0,2,32,0,32
 Froslass,89,stat_points,3,,4.3%,,,0,0,0,32,2,32
-Froslass,89,stat_points,4,,2.6%,,,14,0,0,20,0,32
+Froslass,89,stat_points,4,,2.5%,,,14,0,0,20,0,32
 Froslass,89,stat_points,5,,2.1%,,,4,0,0,32,0,30
 Froslass,89,stat_points,6,,1.6%,,,0,0,1,32,1,32
-Froslass,89,stat_points,7,,1.6%,,,32,0,0,2,0,32
+Froslass,89,stat_points,7,,1.5%,,,32,0,0,2,0,32
 Froslass,89,stat_points,8,,1.5%,,,32,0,5,6,0,23
-Froslass,89,stat_points,9,,1.1%,,,0,0,0,32,0,32
+Froslass,89,stat_points,9,,1.2%,,,0,0,0,32,0,32
 Froslass,89,stat_points,10,,0.7%,,,8,0,1,32,0,25
 Froslass,89,ability,1,Cursed Body,79.0%,,,,,,,,
 Froslass,89,ability,2,Snow Cloak,21.0%,,,,,,,,

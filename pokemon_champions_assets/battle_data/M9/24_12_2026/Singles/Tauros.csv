@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Tauros,261,move,1,Earthquake,45.2%,,,,,,,,
-Tauros,261,move,2,Iron Head,34.8%,,,,,,,,
+Tauros,261,move,2,Iron Head,34.9%,,,,,,,,
 Tauros,261,move,3,Ice Beam,32.8%,,,,,,,,
 Tauros,261,move,4,Fire Blast,31.1%,,,,,,,,
-Tauros,261,move,5,Close Combat,28.8%,,,,,,,,
-Tauros,261,move,6,Rock Slide,28.7%,,,,,,,,
+Tauros,261,move,5,Rock Slide,28.8%,,,,,,,,
+Tauros,261,move,6,Close Combat,28.7%,,,,,,,,
 Tauros,261,move,7,Throat Chop,28.5%,,,,,,,,
 Tauros,261,move,8,Raging Bull,26.0%,,,,,,,,
 Tauros,261,move,9,Body Slam,21.0%,,,,,,,,
@@ -29,7 +29,7 @@ Tauros,261,teammate,7,Swampert,,,,,,,,,
 Tauros,261,teammate,8,Golisopod,,,,,,,,,
 Tauros,261,teammate,9,Garchomp,,,,,,,,,
 Tauros,261,teammate,10,Pidgeot,,,,,,,,,
-Tauros,261,stat_alignment,1,Jolly,35.1%,Speed,Sp. Atk,,,,,,
+Tauros,261,stat_alignment,1,Jolly,35.0%,Speed,Sp. Atk,,,,,,
 Tauros,261,stat_alignment,2,Naive,20.5%,Speed,Sp. Def,,,,,,
 Tauros,261,stat_alignment,3,Adamant,18.9%,Attack,Sp. Atk,,,,,,
 Tauros,261,stat_alignment,4,Modest,9.5%,Sp. Atk,Attack,,,,,,
@@ -45,10 +45,10 @@ Tauros,261,stat_points,3,,5.5%,,,0,0,7,32,0,27
 Tauros,261,stat_points,4,,5.0%,,,2,0,0,32,0,32
 Tauros,261,stat_points,5,,4.7%,,,0,32,0,0,2,32
 Tauros,261,stat_points,6,,4.1%,,,1,1,0,32,0,32
-Tauros,261,stat_points,7,,3.9%,,,1,0,1,32,0,32
-Tauros,261,stat_points,8,,3.9%,,,1,32,1,0,0,32
+Tauros,261,stat_points,7,,3.9%,,,1,32,1,0,0,32
+Tauros,261,stat_points,8,,3.9%,,,1,0,1,32,0,32
 Tauros,261,stat_points,9,,3.6%,,,0,0,2,32,0,32
-Tauros,261,stat_points,10,,3.3%,,,1,32,0,0,1,32
+Tauros,261,stat_points,10,,3.4%,,,1,32,0,0,1,32
 Tauros,261,ability,1,Sheer Force,75.3%,,,,,,,,
 Tauros,261,ability,2,Intimidate,23.3%,,,,,,,,
 Tauros,261,ability,3,Anger Point,1.4%,,,,,,,,

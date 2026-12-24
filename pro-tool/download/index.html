@@ -126,6 +126,15 @@
         waiting.hidden = true;
         fallback.hidden = true;
         ready.hidden = false;
+        // A discount from the Team Builder's milestone wheel is on this plan now, so it is no
+        // longer waiting in this browser (builder/wheel-gift.js keeps it under this key).
+        try {
+          var wheel = JSON.parse(localStorage.getItem("cbd.wheel.v1") || "null");
+          if (wheel && wheel.gift) {
+            wheel.gift = null;
+            localStorage.setItem("cbd.wheel.v1", JSON.stringify(wheel));
+          }
+        } catch (error) { /* no storage: nothing was waiting in it either */ }
         if (data.plan) {
           planEl.textContent = data.plan === "yearly"
             ? "Pro yearly. Renews automatically; cancel any time from the link in your receipt."

@@ -68,6 +68,8 @@ const clientFiles = [
   // invisible here and the one check that matters -- is the step the client sends actually on
   // the server's whitelist -- silently stops covering it.
   ["builder/watch.js", read("builder", "watch.js")],
+  // So is the milestone wheel: shown, spun, main gift reached.
+  ["builder/wheel.js", read("builder", "wheel.js")],
   ["pro-tool/plans/index.html", plans],
   ["pro-tool/index.html", read("pro-tool", "index.html")],
 ];

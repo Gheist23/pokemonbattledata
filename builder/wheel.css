@@ -1,0 +1,277 @@
+/* The milestone wheel: the popup (builder/wheel.js), the button in the Team Builder's toolbar
+   that keeps a discount within reach, and the discounted plan cards on /pro-tool/plans/.
+
+   Only the tokens from styles.css are used, not the --bd-* ones, because the plans page does not
+   load builder.css. Nothing here styles anything that is not `.wg`. */
+
+.wg {
+  --wg-mono: "Cascadia Code", "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  --wg-line: rgba(114, 255, 171, 0.24);
+  width: min(900px, calc(100vw - 32px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 1px solid rgba(114, 255, 171, 0.34);
+  border-radius: 16px;
+  color: var(--text);
+  background:
+    radial-gradient(38rem 26rem at 22% 46%, rgba(50, 200, 107, 0.17), transparent 68%),
+    linear-gradient(180deg, #0d1b11, #050c08);
+  box-shadow: 0 36px 90px rgba(0, 0, 0, 0.65);
+  overflow: hidden;
+}
+.wg[open] { display: flex; flex-direction: column; }
+.wg-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden auto;
+  display: grid;
+  grid-template-columns: minmax(0, 25rem) minmax(0, 1fr);
+  /* Never less than their content: on a small screen the body scrolls instead of the wheel
+     sliding under the words. */
+  grid-auto-rows: max-content;
+  align-items: center;
+  gap: 0.5rem 2.4rem;
+  padding: 2rem 2.4rem 2rem 2rem;
+}
+.wg::backdrop { background: rgba(0, 4, 2, 0.76); backdrop-filter: blur(3px); }
+.wg.is-main { border-color: rgba(242, 207, 91, 0.6); }
+
+.wg-close {
+  position: absolute;
+  z-index: 2;
+  top: 0.7rem;
+  right: 0.7rem;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--wg-line);
+  border-radius: 9px;
+  color: var(--text);
+  background: rgba(7, 17, 11, 0.9);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.wg-close:hover { border-color: rgba(114, 255, 171, 0.55); }
+.wg :is(button, a):focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+
+.wg-preview {
+  grid-column: 1 / -1;
+  justify-self: center;
+  margin: -0.9rem 3rem 0.2rem;
+  padding: 0.22rem 0.8rem;
+  border-radius: 999px;
+  color: #1a1400;
+  background: var(--gold);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+/* --- the wheel --- */
+.wg-stage { display: grid; place-items: center; }
+.wg-wheel {
+  position: relative;
+  width: 100%;
+  max-width: 25rem;
+  aspect-ratio: 1;
+  /* The disc is a square that turns: without this its corners make the popup scroll. */
+  overflow: hidden;
+}
+.wg-wheel.can-spin { cursor: pointer; }
+.wg-disc, .wg-frame { position: absolute; inset: 0; }
+.wg-disc { will-change: transform; }
+.wg-disc svg, .wg-frame svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.wg-slice path { stroke: #07120b; stroke-width: 2.5; }
+.wg-slice text {
+  fill: #eff8ee;
+  font-family: var(--wg-mono);
+  font-size: 31px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-anchor: middle;
+}
+.wg-slice tspan { font-size: 0.7em; }
+.wg-slice-main text { fill: #221700; font-size: 41px; }
+.wg-slice { transition: opacity 0.35s ease; }
+.is-result .wg-slice:not(.is-on) { opacity: 0.38; }
+.is-result:not(.is-main) .wg-slice.is-on path { fill: #35b56d; }
+.wg-pegs circle { fill: #dff5e4; }
+
+.wg-rim { fill: none; stroke: #0b1c12; stroke-width: 30; }
+.wg-rim-line { fill: none; stroke: rgba(114, 255, 171, 0.42); stroke-width: 1.5; }
+.wg-bulbs circle { fill: #f2cf5b; opacity: 0.55; }
+.wg-bulbs circle:nth-child(even) { fill: #72ffab; }
+.wg-hub { fill: #07120b; stroke: #72ffab; stroke-width: 3.5; }
+.wg-pointer { transform-origin: 200px 12px; }
+.wg-pointer path { fill: #ff4d2e; stroke: #fff1dc; stroke-width: 3; stroke-linejoin: round; }
+.is-main .wg-rim-line, .is-main .wg-hub { stroke: #f2cf5b; }
+
+.is-spinning .wg-bulbs circle { animation: wg-bulb 0.36s steps(1) infinite; }
+.is-spinning .wg-bulbs circle:nth-child(even) { animation-delay: -0.18s; }
+.is-result .wg-bulbs circle { opacity: 1; animation: wg-bulb 0.5s steps(1) 5; }
+@keyframes wg-bulb { 0%, 100% { opacity: 1; } 50% { opacity: 0.16; } }
+
+/* --- the words --- */
+.wg-side { display: grid; align-content: center; gap: 0.85rem; min-height: 23.5rem; }
+.wg-eyebrow {
+  margin: 0;
+  color: var(--brand);
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+.is-main .wg-eyebrow { color: var(--gold); }
+.wg-side h2 {
+  margin: -0.35rem 0 0;
+  font-family: var(--wg-mono);
+  font-size: clamp(1.6rem, 3.6vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.wg-side h2:focus { outline: none; }
+/* styles.css colours every heading with !important. */
+.is-main .wg-side h2 { color: #ffdc6b !important; font-size: clamp(2rem, 5vw, 3rem); }
+.wg-text { margin: 0; color: var(--muted); line-height: 1.55; text-wrap: pretty; }
+.wg-note { margin: 0; color: var(--soft); font-size: 0.82rem; line-height: 1.5; }
+.wg-note a { color: var(--brand); }
+.wg-message { margin: 0; color: #ffc9a8; font-size: 0.88rem; line-height: 1.45; }
+.wg-message:empty { display: none; }
+
+.wg-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.wg-actions-quiet { gap: 1.2rem; }
+.wg-actions :is(.primary-button, .ghost-button) {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  min-height: 48px !important;
+  padding: 0 1.4rem !important;
+  border-radius: 9px !important;
+  font-size: 0.98rem !important;
+  font-weight: 800 !important;
+}
+.wg-actions :is(.primary-button, .ghost-button):disabled { opacity: 0.55; cursor: default; transform: none; }
+.wg-link {
+  justify-self: start;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  background: none;
+  font: inherit;
+  font-size: 0.88rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.wg-link:hover { color: var(--text); }
+
+/* --- the plans --- */
+.wg-buy { display: grid; gap: 0.6rem; }
+.wg-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
+.wg-plan {
+  display: grid;
+  align-content: space-between;
+  gap: 0.7rem;
+  padding: 0.95rem 1rem 0.85rem;
+  border: 1px solid var(--wg-line);
+  border-radius: 12px;
+  color: var(--text);
+  background: rgba(114, 255, 171, 0.05);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.wg-plan:hover:not(:disabled) { border-color: rgba(114, 255, 171, 0.62); background: rgba(114, 255, 171, 0.1); }
+.wg-plan:disabled { cursor: default; opacity: 0.6; }
+.wg-plan[aria-busy="true"] { opacity: 1; }
+.is-main .wg-plan { border-color: rgba(242, 207, 91, 0.42); background: rgba(242, 207, 91, 0.06); }
+.is-main .wg-plan:hover:not(:disabled) { border-color: rgba(242, 207, 91, 0.85); background: rgba(242, 207, 91, 0.11); }
+.wg-plan-name { font-weight: 800; font-size: 0.92rem; }
+.wg-plan-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.45rem; }
+.wg-plan-price s { flex-basis: 100%; color: var(--soft); font-size: 0.92rem; }
+.wg-plan-price strong { font-family: var(--wg-mono); font-size: 1.62rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.05em; }
+.wg-plan-price small { color: var(--muted); font-size: 0.88rem; }
+.wg-plan-price .wg-plan-trial { flex-basis: 100%; font-size: 0.82rem; }
+.wg-plan-go {
+  display: grid;
+  place-items: center;
+  min-height: 40px;
+  border-radius: 8px;
+  color: #041008;
+  background: linear-gradient(180deg, #98ffc4, #55d986);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+.is-main .wg-plan-go { color: #1f1500; background: linear-gradient(180deg, #ffe28a, #eab93a); }
+
+/* A modal dialog is above the page, so the confetti has to be inside it to be in front. */
+.wg-confetti { position: fixed; z-index: 3; inset: 0; width: 100vw; height: 100dvh; pointer-events: none; }
+.wg-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* --- opening --- */
+.wg[open]::backdrop { animation: wg-fade 0.3s ease-out; }
+.wg[open] { animation: wg-in 0.34s cubic-bezier(0.2, 0.9, 0.3, 1.1); }
+@keyframes wg-fade { from { opacity: 0; } }
+@keyframes wg-in { from { opacity: 0; transform: translateY(18px) scale(0.965); } }
+
+@media (max-width: 760px) {
+  .wg { width: min(30rem, calc(100vw - 20px)); }
+  .wg-body { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 1.3rem 1.05rem 1.2rem; }
+  .wg-wheel { width: min(66vw, 17rem, 38dvh); }
+  .wg-side { min-height: 0; gap: 0.7rem; }
+  .wg-eyebrow, .wg-side h2, .wg-text { text-align: center; }
+  .wg-side h2 { font-size: 1.7rem; }
+  .is-main .wg-side h2 { font-size: 2.1rem; }
+  .wg-actions { justify-content: center; }
+  .wg-actions:not(.wg-actions-quiet) :is(.primary-button, .ghost-button) { flex: 1 1 100%; }
+  .wg-link { justify-self: center; }
+  .wg-note { text-align: center; }
+  .wg-plans { grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); }
+  .wg-plan { padding: 0.8rem 0.75rem 0.75rem; }
+  .wg-plan-price strong { font-size: 1.4rem; }
+  .wg-plan-go { font-size: 0.84rem; }
+  .wg-preview { margin: -0.3rem 2.6rem 0; }
+  .wg-close { top: 0.55rem; right: 0.55rem; }
+}
+/* A phone on its side: beside each other again, and the wheel stays while the words scroll. */
+@media (max-height: 500px) and (min-width: 600px) {
+  .wg { width: calc(100vw - 20px); }
+  .wg-body { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); align-items: start; gap: 0.4rem 1.4rem; padding: 0.9rem 3.4rem 0.9rem 1rem; }
+  .wg-stage { position: sticky; top: 0.4rem; }
+  .wg-wheel { width: min(15rem, 74dvh); }
+  .wg-side { min-height: 0; gap: 0.5rem; }
+  .wg-eyebrow, .wg-side h2, .wg-text, .wg-note { text-align: left; }
+  .wg-side h2, .is-main .wg-side h2 { font-size: 1.5rem; }
+  .wg-actions { justify-content: flex-start; }
+  .wg-link { justify-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wg[open], .wg[open]::backdrop, .wg .wg-bulbs circle { animation: none; }
+  .wg-slice { transition: none; }
+}
+
+/* --- in the toolbar, until the discount is used --- */
+.bd-toolbar .wg-chip { border-color: rgba(242, 207, 91, 0.62); color: #ffdc6b; }
+.bd-toolbar .wg-chip:hover { border-color: rgba(242, 207, 91, 0.95); }
+
+/* --- on the plans page (builder/wheel-plans.js) --- */
+.wg-banner {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0 0 1.4rem;
+  padding: 0.95rem 1.15rem;
+  border: 1px solid rgba(242, 207, 91, 0.55);
+  border-radius: 12px;
+  background: rgba(242, 207, 91, 0.08);
+}
+.wg-banner strong { color: #ffdc6b; font-size: 1.08rem; }
+.wg-banner span { color: var(--muted); line-height: 1.5; }
+.plan-price .wg-was { margin-right: 0.35rem; color: var(--soft); font-size: 1.25rem; font-weight: 700; }
+.plan-card .wg-message { font-size: 0.86rem; }

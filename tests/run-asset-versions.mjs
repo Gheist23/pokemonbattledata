@@ -164,7 +164,7 @@ ok("editing one module moves the version",
 ok("renaming a module moves the version",
   hashOf(real.map(([n, t], i) => i === 0 ? [`zz-${n}`, t] : [n, t]).sort((a, b) => a[0] < b[0] ? -1 : 1)) !== VERSION);
 ok("adding a module moves the version", hashOf([...real, ["zz-new.js", "export const x = 1;\n"]]) !== VERSION);
-// ...and a stylesheet change does NOT, so the six builder .css keep their own per-file tokens
+// ...and a stylesheet change does NOT, so the seven builder .css keep their own per-file tokens
 // and a CSS fix does not make 70 modules refetch.
 ok("a builder stylesheet is not part of the graph version",
   !names.some((n) => n.endsWith(".css")) && VERSIONED_ASSETS.includes("builder/builder.css"));
@@ -234,7 +234,7 @@ ok("a builder stylesheet is not part of the graph version",
   ok("...with no version header, because a bare path has no version",
     !bare.headers.get("x-builder-version"));
 
-  // -- the six stylesheets are served HERE rather than delegated to next(),
+  // -- the seven stylesheets are served HERE rather than delegated to next(),
   // because they are render-blocking on all four app pages and a fall-through
   // that behaved unexpectedly would unstyle every one of them at once.
   const css = await call(["builder.css"], { query: "?v=cd997ebec2" });

@@ -37,6 +37,8 @@ import { cleanCampaignCode, installCampaignTeams } from "./campaign-teams.js";
 import { trackCampaign, trackSite } from "./campaign-track.js";
 import { watchBlock } from "./watch.js";
 import { OPTIMIZE_DEFAULTS, optimizeView, updateProgress } from "./optimize-view.js";
+import { MILESTONES, PLANS, discountedCents, euros } from "./milestones.js";
+import { alreadyShown, milestoneToShow, waitingGift } from "./wheel-gift.js";
 import { MESSAGES as SHARE_MESSAGES, ShareError, cardHost, evaluationDigest, shareButton, slotStats, teamDigest } from "./share-client.js";
 
 
@@ -320,6 +322,7 @@ function renderToolbar() {
     h("button", { type: "button", class: "bd-tab", onclick: () => openSyncDialog(data) }, "Sync with Companion"),
     // bd-tab-pro is the hook builder.css uses to drop this on a phone; see there for why.
     h("button", { type: "button", class: `bd-tab bd-tab-pro ${isPro() ? "on" : ""}`, onclick: openProDialog }, isPro() ? "Pro ✓" : "Get Pro"),
+    ...[giftButton()].filter(Boolean),
     h("span", { class: `bd-sync-state ${status.tone}` }, status.text),
   );
 }
@@ -995,6 +998,15 @@ const FEATURE_LABELS = { evaluation: "Team Evaluation", autobuild: "Auto Build",
  * checkout is a wall for a large part of it, which is why PayPal and Google Pay are on.
  */
 const PRO_TERMS = "Free for 7 days, then €9 a month or €89 a year. Cancel any time and you keep every team.";
+
+/** The same sentence for somebody with a discount from the milestone wheel waiting here: the
+ *  plans page the gate leads to will take it off, so the gate must not quote the full price. */
+function proTerms() {
+  const gift = isPro() ? null : waitingGift();
+  if (!gift?.off) return PRO_TERMS;
+  const price = (plan) => `${euros(discountedCents(plan, gift.off))} a ${PLANS[plan].per}`;
+  return `Your ${gift.off}% off is saved: free for 7 days, then ${price("monthly")} or ${price("yearly")}, for as long as you keep the plan.`;
+}
 //
 // RE-CHECKED AGAINST THE LIVE CHECKOUT, 20 Nov 2026, and it is now the same on both plans:
 //   both links offer Karte, PayPal, Amazon Pay, Klarna, Satispay, Link
@@ -1053,7 +1065,7 @@ function gate(feature) {
     h("h3", {}, `Keep using ${label} with Pro`),
     h("p", {}, `You've had the full result — Pro makes it unlimited${where}, and brings the Companion app with it.`),
     proBullets(),
-    h("p", { class: "bd-gate-terms" }, PRO_TERMS),
+    h("p", { class: "bd-gate-terms" }, proTerms()),
     h("div", { class: "bd-gate-actions" },
       // The button says what it DOES. "See Pro plans" asks somebody to go and read a page;
       // "Start the free trial" is the thing they would actually be choosing, and it is true.
@@ -1073,7 +1085,7 @@ function openGateDialog(feature) {
   const body = h("div", { class: "bd-list" },
     h("p", { class: "bd-confirm-text" }, `You've used your free runs of ${label}. The last result stays on screen; with Pro you can run it again as often as you like${where}.`),
     proBullets(),
-    h("p", { class: "bd-gate-terms" }, PRO_TERMS),
+    h("p", { class: "bd-gate-terms" }, proTerms()),
     h("p", { class: "bd-note" }, `${PRO_PAYMENT} Everything else in the Team Builder and the Damage Calculator stays free.`));
   const { close } = openDialog({
     title: `Keep using ${label} with Pro`,
@@ -2626,6 +2638,61 @@ async function handleAddParam() {
   }
 }
 
+// --- the milestone wheel --------------------------------------------------------------------
+//
+// Somebody who has used the Team Builder for 3 weeks, 3 months or a year and has no Pro is shown a
+// wheel with a discount on it, once each. The rules are in milestones.js and the popup in wheel.js;
+// what is decided here is WHEN, because a popup in the middle of something is a nuisance whatever
+// is on it.
+
+/** `?wheel=demo` (or demo-3m, demo-1y) plays the popup without keeping anything: for the owner, who
+ *  has Pro and would otherwise never see it. */
+const wheelDemo = (() => {
+  const wanted = /^demo(?:-(\w+))?$/.exec(new URLSearchParams(location.search).get("wheel") || "");
+  return wanted ? MILESTONES.find((entry) => entry.id === wanted[1]) || MILESTONES[0] : null;
+})();
+
+let lastTouch = 0;
+
+/** Nothing running, nothing open, nobody in the middle of typing, clicking or scrolling. */
+function quietMoment() {
+  const busy = view.evaluating || view.suggesting || view.auto.running || view.tour.running
+    || document.hidden || document.querySelector("dialog[open]")
+    || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || "");
+  return !busy && Date.now() - lastTouch > 2500;
+}
+
+async function openWheelPopup(options) {
+  const { openWheel } = await import("./wheel.js");
+  openWheel({ onChange: renderToolbar, onHaveKey: openProDialog, ...options });
+}
+
+async function offerWheel() {
+  if (wheelDemo) return openWheelPopup({ milestone: wheelDemo, preview: true });
+  if (isPro()) return;
+  const milestone = await milestoneToShow();
+  if (!milestone) return;
+  lastTouch = Date.now() + 4000;  // and never in the first seconds of a visit
+  for (const kind of ["pointerdown", "keydown", "wheel", "touchmove"]) {
+    addEventListener(kind, () => { lastTouch = Math.max(lastTouch, Date.now()); }, { passive: true, capture: true });
+  }
+  const timer = setInterval(() => {
+    if (!quietMoment()) return;
+    clearInterval(timer);
+    if (!isPro() && !alreadyShown(milestone)) openWheelPopup({ milestone }).catch((error) => console.error(error));
+  }, 500);
+}
+
+/** The way back to a spin or a discount that has not been used yet. */
+function giftButton() {
+  const gift = isPro() ? null : waitingGift();
+  if (!gift) return null;
+  return h("button", {
+    type: "button", class: "bd-tab wg-chip",
+    onclick: () => openWheelPopup(gift).catch((error) => { console.error(error); toast("That could not be opened. Reload the page and try again.", "error"); }),
+  }, gift.off ? `${gift.off}% off` : "Free spin");
+}
+
 // --- boot ----------------------------------------------------------------------------------
 
 async function main() {
@@ -2668,7 +2735,7 @@ async function main() {
       renderAll();
     }
     initSync(data);
-    refreshLicence().then(() => renderToolbar());
+    refreshLicence().then(() => { renderToolbar(); return offerWheel(); }).catch((error) => console.error(error));
     document.getElementById("addBanner")?.querySelectorAll("button[data-action]").forEach((button) => button.addEventListener("click", () => {
       view.tab = button.dataset.action;
       renderAll();

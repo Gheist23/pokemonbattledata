@@ -22,6 +22,7 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { PLANS } from "../builder/milestones.js";
 import { graphVersion } from "../tools/asset-version.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -84,6 +85,15 @@ const SENTENCES = [
 for (const [where, text, needle] of SENTENCES) {
   ok(`${where} quotes the current price`, text.includes(needle), needle);
 }
+
+/* ------------------------------------------------- 1b. the milestone wheel takes its discount off THIS price */
+// Two numbers and two links in builder/milestones.js. The popup, the discounted plans page and the
+// server's checkout all work from them, and the server refuses to show a wheel when Stripe
+// disagrees -- so a price change that forgets this file switches the wheel off without a word.
+ok("the milestone wheel discounts the current prices",
+  PLANS.monthly.cents === MONTHLY * 100 && PLANS.yearly.cents === YEARLY * 100, JSON.stringify(PLANS));
+ok("...and sells them through the current links",
+  PLANS.monthly.link === LINK_MONTHLY && PLANS.yearly.link === LINK_YEARLY, JSON.stringify(PLANS));
 
 /* ------------------------------------------------- 2. the plan cards agree */
 ok("the yearly card shows the yearly price",

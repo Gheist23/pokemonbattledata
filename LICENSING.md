@@ -186,6 +186,58 @@ npx wrangler kv key get --binding LICENSES "licence:PCT-..." --remote
 npx wrangler kv key get --binding LICENSES "email:them@example.com" --remote
 ```
 
+## The milestone wheel
+
+Somebody who has used the Team Builder for **3 weeks, 3 months or a year** and
+has no Pro is shown a wheel, once per milestone. The first spin gives 10%, which
+they can put on a plan straight away or pass up for a second free spin; the
+second gives the main gift, 75%. Either discount stays on the plan they pick for
+as long as they keep that plan.
+
+```
+  /team-builder/  -- POST /api/wheel --------->  a signed start date for this browser,
+        |                                        and later "this milestone is due"
+        |  the popup, two spins
+        v
+  a plan is chosen -- POST /api/wheel/claim -->  a Stripe checkout with the coupon on it
+        |
+        v
+  the usual chain: webhook, key, email, success page
+```
+
+**See it.** `https://championsbattledata.com/team-builder/?wheel=demo` plays it
+without saving, counting or charging anything, Pro or not. `demo-3m` and
+`demo-1y` are the other two.
+
+**Switch it off.** In `builder/milestones.js` set `WHEEL_ON = false`, run
+`node tools/stamp-assets.mjs`, commit and push. Nobody new sees the wheel, and a
+discount somebody already has keeps working. `CLAIMS_ON = false` refuses those
+too; that is for a mistake or abuse, not for ending the promotion. Subscriptions
+already bought keep their discount either way: it lives on the subscription in
+Stripe.
+
+**Change the price.** `PLANS` in the same file has the two prices and Payment
+Links. `tests/run-pricing.mjs` fails until they match the plans page, and the
+server shows no wheel while Stripe's price and this file disagree.
+
+**In Stripe** the two coupons are `cbd-wheel-10` and `cbd-wheel-75`, made by the
+site when first needed. Do not edit them: the site refuses a coupon that is not
+exactly 10% or 75%, forever, and stops showing the wheel. A sale from it has the
+source `monthly-wheel75-3w` on its licence record and `wheel` in the metadata of
+its subscription.
+
+**How long somebody has been here** is a date signed by the server and kept in
+their browser, because this site has no accounts. Another browser or cleared
+data starts again. Rotating `LICENSE_PRIVATE_KEY` starts everybody again. Until
+31 March 2027 a browser without that date may also show older evidence: its
+visits in the site's own counter since 19 November 2026, and the dates of its
+saved teams. The second is only the browser's word, so somebody who knows how
+could claim to have been here since September.
+
+**What is stored** is one small record in the R2 bucket for each gift that has
+opened a checkout, `wheel/<random id>/<milestone>`: the checkout, the plan and
+the discount. No visitor id and no address.
+
 ## The pieces
 
 | File | What it does |
@@ -195,6 +247,9 @@ npx wrangler kv key get --binding LICENSES "email:them@example.com" --remote
 | `functions/api/license/session.js` | checkout session → key, for the success page |
 | `functions/api/license/resend.js` | email → send the key again |
 | `functions/api/license/_lib.js` | key format, token minting, KV records |
+| `functions/api/wheel/` | the milestone wheel: signed start dates, discounted checkouts |
+| `builder/milestones.js` | the wheel's rules, prices and off switches, for browser and server |
+| `builder/wheel.js`, `wheel-gift.js`, `wheel-plans.js`, `wheel.css` | the popup, what a browser remembers of it, and the plans page with a discount |
 | `tools/make-license-keypair.mjs` | one-time keypair generation |
 | `pro-tool/download/` | the post-purchase page |
 | `pro-tool/key/` | the lost-key page |

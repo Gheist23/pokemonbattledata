@@ -121,7 +121,7 @@
  *
  * ## Why nothing live falls through to next()
  *
- * The six stylesheets are a render-blocking dependency of all four app pages, so
+ * The seven stylesheets are a render-blocking dependency of all four app pages, so
  * they are served HERE rather than delegated. A next() that behaved differently
  * from the documented fall-through would take the styling off every app page at
  * once, and that is not a risk worth carrying for a saving of four lines.

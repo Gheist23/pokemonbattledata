@@ -73,6 +73,11 @@ const STEPS = ["land", "builder", "evaluation", "autobuild",
   // actually asked for the mail, not when the box is merely shown -- "was it seen" is
   // already answered by `builder`, since the box lives in the Team Builder.
   "watch",
+  // THE MILESTONE WHEEL (builder/wheel.js): the popup was shown, the first spin taken, the main
+  // gift reached. A handful of people a day, each milestone once in a browser's life. `wheel` to
+  // `wheel_spin` says whether the popup is wanted; what it sold is in the licence records, whose
+  // source reads `monthly-wheel75-3w`.
+  "wheel", "wheel_spin", "wheel_won",
   // THE COMPANION PAGE. `companion` is a page view, which every other page here is deliberately
   // denied -- the note above explains why, and it still holds for the 2,717 content pages. This
   // one is the exception on volume and on worth: /pro-tool/ takes about 26 visits a day, so it

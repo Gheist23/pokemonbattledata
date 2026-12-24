@@ -74,6 +74,31 @@ function rememberArrival(code) {
   }
 }
 
+/**
+ * The campaign a sale made NOW belongs to, or "".
+ *
+ * The rule pro-tool/plans/index.html applies inline, for the one other place that opens a
+ * checkout: the milestone wheel (builder/wheel-gift.js). That page has to work without a module
+ * graph, so the two are separate copies and tests/run-wheel.mjs runs both over the same storage.
+ */
+const CAMPAIGN_DAYS = 90;
+const LEGACY_UNTIL = "2027-03-05";
+export function arrivedCampaign(now = Date.now()) {
+  try {
+    const arrival = JSON.parse(localStorage.getItem(ARRIVAL_KEY) || "null");
+    if (arrival && typeof arrival === "object") {
+      const at = Date.parse(arrival.at);
+      return !Number.isNaN(at) && now - at <= CAMPAIGN_DAYS * 86400000 ? cleanCampaignCode(arrival.code) : "";
+    }
+    // Before the arrival was recorded there was only the undated list of loaded campaigns.
+    if (new Date(now).toISOString().slice(0, 10) > LEGACY_UNTIL) return "";
+    const loaded = JSON.parse(localStorage.getItem(SEEN_KEY) || "[]");
+    return Array.isArray(loaded) && loaded.length ? cleanCampaignCode(loaded[loaded.length - 1]) : "";
+  } catch {
+    return "";
+  }
+}
+
 export async function loadCampaign(code) {
   // `cache: "no-store"`, not the usual default: this file is edited between the
   // page going up and the video going out, and a visitor who looked early must

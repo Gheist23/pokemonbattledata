@@ -16,6 +16,8 @@ import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { PLANS } from "../builder/milestones.js";
+import { paymentLink, stripeStub } from "./stripe-stub.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const port = Number(process.env.PORT || 8790);
@@ -83,7 +85,44 @@ function memoryBucket() {
   };
 }
 
+// The milestone wheel ends in a Stripe checkout. Here that is tests/stripe-stub.mjs and a plain page
+// on this server (`/__stripe/<session>`), so the whole way -- spin, plan, pay, licence key --
+// can be clicked through without an account, a card or the network.
+const stripe = stripeStub({
+  links: Object.entries(PLANS).map(([plan, { cents, per, link }]) => paymentLink(`plink_${plan}`, link, cents, per)),
+  checkoutUrl: (id) => `/__stripe/${id}`,
+});
+const licences = new Map();
+
+function fakeCheckout(url) {
+  const session = stripe.sessions.get(url.pathname.split("/")[2]);
+  if (!session) return new Response("no such session", { status: 404 });
+  const local = (address) => { const at = new URL(address); return at.pathname + at.search + at.hash; };
+  if (url.searchParams.get("pay") === "1" && session.status === "open") {
+    session.status = "complete";
+    const key = "PCT-LOCAL-DEVEL-OPMEN-TKEYS";
+    licences.set(`session:${session.id}`, key);
+    licences.set(`licence:${key}`, JSON.stringify({ key, plan: session.price.recurring.interval === "year" ? "yearly" : "monthly", status: "active" }));
+    return new Response(null, { status: 303, headers: { location: local(session.form.success_url.replace("{CHECKOUT_SESSION_ID}", session.id)) } });
+  }
+  const off = stripe.coupons.get(session.form["discounts[0][coupon]"]);
+  const cents = session.price.unit_amount;
+  const rows = Object.entries({ ...session.form, status: session.status }).map(([key, value]) => `<tr><td>${key}</td><td>${value}</td></tr>`).join("");
+  return new Response(`<!doctype html><meta charset="utf-8"><title>Local checkout</title>
+    <body style="font:16px/1.5 system-ui;max-width:46rem;margin:2rem auto;padding:0 1rem">
+    <h1>Local stand-in for Stripe's checkout</h1>
+    <p>${(cents / 100).toFixed(2)} EUR a ${session.price.recurring.interval}, ${off.percent_off}% off ${off.duration}:
+    <strong>${((cents * (100 - off.percent_off)) / 10000).toFixed(2)} EUR</strong> after ${session.form["subscription_data[trial_period_days]"]} days free</p>
+    <p><a href="?pay=1">Pay</a> · <a href="${local(session.form.cancel_url)}">Back</a></p><table>${rows}</table>`, { headers: { "content-type": "text/html; charset=utf-8" } });
+}
+
 const env = {
+  LICENSES: {
+    async get(key) { return licences.has(key) ? licences.get(key) : null; },
+    async put(key, value) { licences.set(key, String(value)); },
+  },
+  LICENSE_PRIVATE_KEY: "local-only-not-a-key",
+  STRIPE_SECRET_KEY: "sk_local_stub",
   SYNC: {
     async get(key) { return kv.has(key) ? kv.get(key) : null; },
     async put(key, value) { kv.set(key, String(value)); },
@@ -133,6 +172,7 @@ const watchDigest = await import(pathToFileURL(join(root, "functions/api/watch/d
 const realFetch = globalThis.fetch;
 globalThis.fetch = async (input, init = {}) => {
   const target = String(typeof input === "string" ? input : input?.url || "");
+  if (target.startsWith("https://api.stripe.com/")) return stripe.fetch(input, init);
   if (!target.startsWith("https://api.resend.com/")) return realFetch(input, init);
   let body = null;
   try { body = JSON.parse(init.body); } catch { /* not ours */ }
@@ -148,6 +188,9 @@ globalThis.fetch = async (input, init = {}) => {
   return new Response(JSON.stringify({ id: "local" }), { status: 200 });
 };
 
+const wheelIndex = await import(pathToFileURL(join(root, "functions/api/wheel/index.js")).href);
+const wheelClaim = await import(pathToFileURL(join(root, "functions/api/wheel/claim.js")).href);
+const licenceSession = await import(pathToFileURL(join(root, "functions/api/license/session.js")).href);
 const playReport = await import(pathToFileURL(join(root, "functions/api/play/report.js")).href);
 const playBoard = await import(pathToFileURL(join(root, "functions/api/play/leaderboard.js")).href);
 
@@ -221,6 +264,16 @@ createServer(async (req, res) => {
     if (url.pathname === "/api/watch/digest") {
       if (req.method !== "POST") return send(res, new Response("", { status: 405 }));
       return send(res, await watchDigest.onRequestPost({ request: await toRequest(req, url), env }));
+    }
+    // --- the milestone wheel, and the end of the purchase it leads to ---
+    if (url.pathname === "/api/wheel" || url.pathname === "/api/wheel/claim") {
+      if (req.method !== "POST") return send(res, new Response("", { status: 405 }));
+      const endpoint = url.pathname.endsWith("/claim") ? wheelClaim : wheelIndex;
+      return send(res, await endpoint.onRequestPost({ request: await toRequest(req, url), env }));
+    }
+    if (url.pathname.startsWith("/__stripe/")) return send(res, fakeCheckout(url));
+    if (url.pathname === "/api/license/session") {
+      return send(res, await licenceSession.onRequestGet({ request: await toRequest(req, url), env }));
     }
     // --- campaign counters: the creator-collaboration funnel ---
     const campaignOne = url.pathname.match(/^\/api\/campaign\/([^/]+)$/);

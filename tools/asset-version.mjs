@@ -30,7 +30,7 @@
  * four-hour TTL turned out to be a FLOOR and not a ceiling, so a year is simply
  * kept. There is nothing a conditional request on `app.js?v=<hash>` can
  * discover, and every visitor was making four of them per four hours to be told
- * so. The six `/builder/*.css` get the same from
+ * so. The seven `/builder/*.css` get the same from
  * `functions/builder/[[path]].js`, which -- unlike `_headers`, whose rules match
  * on PATH ONLY -- can see whether a token is present and so refuses to freeze
  * the bare path. That difference is why nothing on this site may name these four
@@ -61,7 +61,7 @@
  * `graphVersion()` below is that one version; the Function's header explains why
  * the worker is the case a page-only scheme gets wrong.
  *
- * The six `/builder/*.css` stay here on per-file tokens rather than moving under
+ * The seven `/builder/*.css` stay here on per-file tokens rather than moving under
  * the prefix: they are leaves loaded straight from the HTML, nothing imports
  * them, and a per-file token means a stylesheet change does not make 70 modules
  * refetch.
@@ -90,6 +90,7 @@ export const VERSIONED_ASSETS = [
   "builder/solver.css",
   "builder/suggest.css",
   "builder/tournament.css",
+  "builder/wheel.css",
 ];
 
 /**
@@ -149,7 +150,7 @@ export function graphVersion(root) {
  * Matches `/builder/<file>.js` with an optional existing `v/<hash>/` segment and
  * an optional query, so stamping is idempotent and also migrates the OLD
  * `?v=p9-89.1` form to the prefix. Anchored on `/builder/` and limited to `.js`,
- * so the six stylesheets (which keep their own per-file tokens) are not touched.
+ * so the seven stylesheets (which keep their own per-file tokens) are not touched.
  *
  * `.css` is excluded here rather than merely unlisted: a stylesheet under the
  * versioned prefix would still work, but it would tie every CSS change to the

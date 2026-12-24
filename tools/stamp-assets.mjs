@@ -109,8 +109,8 @@ export function stampAssets({ check = false, templateOnly = false } = {}) {
   const tokens = assetTokens(root);
   // The whole /builder/*.js graph shares one version, carried in the PATH rather
   // than a query so that every relative import, the dynamic import and the Worker
-  // URL inherit it. Only the four app pages name a module, so this is a no-op on
-  // the other 2,884.
+  // URL inherit it. Only the four app pages and the plans page name a module, so
+  // this is a no-op on the other 2,883.
   const version = graphVersion(root);
   const changed = [];
   const stale = [];

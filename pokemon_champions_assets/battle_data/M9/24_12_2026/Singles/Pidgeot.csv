@@ -2,12 +2,12 @@ pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_point
 Pidgeot,191,move,1,Hurricane,97.5%,,,,,,,,
 Pidgeot,191,move,2,Heat Wave,96.9%,,,,,,,,
 Pidgeot,191,move,3,Hyper Beam,60.4%,,,,,,,,
-Pidgeot,191,move,4,Roost,31.5%,,,,,,,,
+Pidgeot,191,move,4,Roost,31.6%,,,,,,,,
 Pidgeot,191,move,5,U-turn,27.3%,,,,,,,,
 Pidgeot,191,move,6,Substitute,24.4%,,,,,,,,
 Pidgeot,191,move,7,Quick Attack,21.5%,,,,,,,,
 Pidgeot,191,move,8,Tailwind,12.3%,,,,,,,,
-Pidgeot,191,move,9,Feather Dance,7.7%,,,,,,,,
+Pidgeot,191,move,9,Feather Dance,7.8%,,,,,,,,
 Pidgeot,191,move,10,Whirlwind,4.2%,,,,,,,,
 Pidgeot,191,held_item,1,Pidgeotite,94.3%,,,,,,,,
 Pidgeot,191,held_item,2,Bright Powder,2.4%,,,,,,,,
@@ -27,10 +27,10 @@ Pidgeot,191,teammate,5,Tinkaton,,,,,,,,,
 Pidgeot,191,teammate,6,Rillaboom,,,,,,,,,
 Pidgeot,191,teammate,7,Latios,,,,,,,,,
 Pidgeot,191,teammate,8,Venusaur,,,,,,,,,
-Pidgeot,191,teammate,9,Archaludon,,,,,,,,,
-Pidgeot,191,teammate,10,Golisopod,,,,,,,,,
-Pidgeot,191,stat_alignment,1,Timid,68.6%,Speed,Attack,,,,,,
-Pidgeot,191,stat_alignment,2,Modest,25.7%,Sp. Atk,Attack,,,,,,
+Pidgeot,191,teammate,9,Golisopod,,,,,,,,,
+Pidgeot,191,teammate,10,Archaludon,,,,,,,,,
+Pidgeot,191,stat_alignment,1,Timid,68.7%,Speed,Attack,,,,,,
+Pidgeot,191,stat_alignment,2,Modest,25.6%,Sp. Atk,Attack,,,,,,
 Pidgeot,191,stat_alignment,3,Jolly,1.1%,Speed,Sp. Atk,,,,,,
 Pidgeot,191,stat_alignment,4,Mild,0.8%,Sp. Atk,Defense,,,,,,
 Pidgeot,191,stat_alignment,5,Naive,0.8%,Speed,Sp. Def,,,,,,
@@ -43,7 +43,7 @@ Pidgeot,191,stat_points,1,,35.0%,,,2,0,0,32,0,32
 Pidgeot,191,stat_points,2,,18.0%,,,1,0,1,32,0,32
 Pidgeot,191,stat_points,3,,6.7%,,,1,0,0,32,1,32
 Pidgeot,191,stat_points,4,,4.9%,,,0,0,2,32,0,32
-Pidgeot,191,stat_points,5,,3.1%,,,0,0,0,32,2,32
+Pidgeot,191,stat_points,5,,3.2%,,,0,0,0,32,2,32
 Pidgeot,191,stat_points,6,,1.8%,,,0,0,1,32,0,32
 Pidgeot,191,stat_points,7,,1.7%,,,0,0,0,32,0,32
 Pidgeot,191,stat_points,8,,1.6%,,,11,0,0,32,1,22

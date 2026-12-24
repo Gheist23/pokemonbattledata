@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Inteleon,147,move,1,Snipe Shot,96.7%,,,,,,,,
 Inteleon,147,move,2,Ice Beam,91.3%,,,,,,,,
-Inteleon,147,move,3,Vacuum Wave,62.4%,,,,,,,,
+Inteleon,147,move,3,Vacuum Wave,62.3%,,,,,,,,
 Inteleon,147,move,4,Focus Energy,32.3%,,,,,,,,
 Inteleon,147,move,5,Air Slash,25.8%,,,,,,,,
 Inteleon,147,move,6,Dark Pulse,23.0%,,,,,,,,
@@ -36,9 +36,9 @@ Inteleon,147,stat_alignment,4,Hasty,1.2%,Speed,Defense,,,,,,
 Inteleon,147,stat_alignment,5,Mild,0.5%,Sp. Atk,Defense,,,,,,
 Inteleon,147,stat_alignment,6,Rash,0.3%,Sp. Atk,Sp. Def,,,,,,
 Inteleon,147,stat_alignment,7,Jolly,0.1%,Speed,Sp. Atk,,,,,,
-Inteleon,147,stat_alignment,8,Calm,0.1%,Sp. Def,Attack,,,,,,
-Inteleon,147,stat_alignment,9,Gentle,0.1%,Sp. Def,Defense,,,,,,
-Inteleon,147,stat_alignment,10,Serious,0.1%,,,,,,,,
+Inteleon,147,stat_alignment,8,Brave,0.1%,Attack,Speed,,,,,,
+Inteleon,147,stat_alignment,9,Calm,0.1%,Sp. Def,Attack,,,,,,
+Inteleon,147,stat_alignment,10,Gentle,0.1%,Sp. Def,Defense,,,,,,
 Inteleon,147,stat_points,1,,78.7%,,,2,0,0,32,0,32
 Inteleon,147,stat_points,2,,5.0%,,,0,0,0,32,2,32
 Inteleon,147,stat_points,3,,3.9%,,,0,0,2,32,0,32
@@ -49,5 +49,5 @@ Inteleon,147,stat_points,7,,0.3%,,,32,0,0,32,0,2
 Inteleon,147,stat_points,8,,0.3%,,,0,0,0,32,32,2
 Inteleon,147,stat_points,9,,0.2%,,,1,0,0,32,0,32
 Inteleon,147,stat_points,10,,0.2%,,,0,0,15,4,15,32
-Inteleon,147,ability,1,Sniper,93.9%,,,,,,,,
-Inteleon,147,ability,2,Torrent,6.1%,,,,,,,,
+Inteleon,147,ability,1,Sniper,93.8%,,,,,,,,
+Inteleon,147,ability,2,Torrent,6.2%,,,,,,,,

@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Furfrou,258,move,1,Cotton Guard,66.2%,,,,,,,,
 Furfrou,258,move,2,Rest,34.7%,,,,,,,,
-Furfrou,258,move,3,Crunch,30.8%,,,,,,,,
+Furfrou,258,move,3,Crunch,30.7%,,,,,,,,
 Furfrou,258,move,4,Thunder Wave,27.5%,,,,,,,,
 Furfrou,258,move,5,Ice Fang,25.1%,,,,,,,,
 Furfrou,258,move,6,Roar,24.8%,,,,,,,,
 Furfrou,258,move,7,Psychic Fangs,23.6%,,,,,,,,
-Furfrou,258,move,8,Fire Fang,19.6%,,,,,,,,
+Furfrou,258,move,8,Fire Fang,19.5%,,,,,,,,
 Furfrou,258,move,9,U-turn,17.4%,,,,,,,,
 Furfrou,258,move,10,Snarl,16.2%,,,,,,,,
 Furfrou,258,held_item,1,Rocky Helmet,48.2%,,,,,,,,
@@ -30,11 +30,11 @@ Furfrou,258,teammate,8,Kecleon,,,,,,,,,
 Furfrou,258,teammate,9,Gliscor,,,,,,,,,
 Furfrou,258,teammate,10,Grafaiai,,,,,,,,,
 Furfrou,258,stat_alignment,1,Impish,52.2%,Defense,Sp. Atk,,,,,,
-Furfrou,258,stat_alignment,2,Adamant,13.6%,Attack,Sp. Atk,,,,,,
+Furfrou,258,stat_alignment,2,Adamant,13.5%,Attack,Sp. Atk,,,,,,
 Furfrou,258,stat_alignment,3,Careful,10.1%,Sp. Def,Sp. Atk,,,,,,
 Furfrou,258,stat_alignment,4,Bold,4.9%,Defense,Attack,,,,,,
 Furfrou,258,stat_alignment,5,Jolly,4.7%,Speed,Sp. Atk,,,,,,
-Furfrou,258,stat_alignment,6,Modest,4.1%,Sp. Atk,Attack,,,,,,
+Furfrou,258,stat_alignment,6,Modest,4.0%,Sp. Atk,Attack,,,,,,
 Furfrou,258,stat_alignment,7,Timid,2.6%,Speed,Attack,,,,,,
 Furfrou,258,stat_alignment,8,Calm,2.3%,Sp. Def,Attack,,,,,,
 Furfrou,258,stat_alignment,9,Sassy,1.9%,Sp. Def,Speed,,,,,,
@@ -48,5 +48,5 @@ Furfrou,258,stat_points,6,,3.6%,,,20,0,14,32,0,0
 Furfrou,258,stat_points,7,,3.6%,,,32,32,0,0,2,0
 Furfrou,258,stat_points,8,,3.0%,,,2,32,0,0,32,0
 Furfrou,258,stat_points,9,,2.3%,,,2,0,32,0,0,32
-Furfrou,258,stat_points,10,,2.2%,,,32,0,2,0,32,0
+Furfrou,258,stat_points,10,,2.3%,,,32,0,32,0,0,2
 Furfrou,258,ability,1,Fur Coat,100.0%,,,,,,,,

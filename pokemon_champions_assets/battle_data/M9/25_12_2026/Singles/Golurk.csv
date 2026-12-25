@@ -1,8 +1,8 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Golurk,193,move,1,Poltergeist,75.3%,,,,,,,,
-Golurk,193,move,2,Ice Punch,65.3%,,,,,,,,
+Golurk,193,move,2,Ice Punch,65.4%,,,,,,,,
 Golurk,193,move,3,Headlong Rush,61.3%,,,,,,,,
-Golurk,193,move,4,Fire Punch,35.0%,,,,,,,,
+Golurk,193,move,4,Fire Punch,34.9%,,,,,,,,
 Golurk,193,move,5,Earthquake,34.5%,,,,,,,,
 Golurk,193,move,6,Drain Punch,20.7%,,,,,,,,
 Golurk,193,move,7,Dynamic Punch,19.7%,,,,,,,,
@@ -29,10 +29,10 @@ Golurk,193,teammate,7,Tyranitar,,,,,,,,,
 Golurk,193,teammate,8,Hatterene,,,,,,,,,
 Golurk,193,teammate,9,Corviknight,,,,,,,,,
 Golurk,193,teammate,10,Skarmory,,,,,,,,,
-Golurk,193,stat_alignment,1,Adamant,64.1%,Attack,Sp. Atk,,,,,,
+Golurk,193,stat_alignment,1,Adamant,64.0%,Attack,Sp. Atk,,,,,,
 Golurk,193,stat_alignment,2,Brave,20.9%,Attack,Speed,,,,,,
 Golurk,193,stat_alignment,3,Impish,4.3%,Defense,Sp. Atk,,,,,,
-Golurk,193,stat_alignment,4,Jolly,4.0%,Speed,Sp. Atk,,,,,,
+Golurk,193,stat_alignment,4,Jolly,4.1%,Speed,Sp. Atk,,,,,,
 Golurk,193,stat_alignment,5,Careful,3.9%,Sp. Def,Sp. Atk,,,,,,
 Golurk,193,stat_alignment,6,Naughty,0.9%,Attack,Sp. Def,,,,,,
 Golurk,193,stat_alignment,7,Relaxed,0.7%,Defense,Speed,,,,,,
@@ -40,7 +40,7 @@ Golurk,193,stat_alignment,8,Sassy,0.5%,Sp. Def,Speed,,,,,,
 Golurk,193,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
 Golurk,193,stat_alignment,10,Lonely,0.2%,Attack,Defense,,,,,,
 Golurk,193,stat_points,1,,14.5%,,,32,32,2,0,0,0
-Golurk,193,stat_points,2,,9.5%,,,32,32,0,0,2,0
+Golurk,193,stat_points,2,,9.6%,,,32,32,0,0,2,0
 Golurk,193,stat_points,3,,8.0%,,,2,32,0,0,0,32
 Golurk,193,stat_points,4,,6.7%,,,32,32,1,0,1,0
 Golurk,193,stat_points,5,,5.6%,,,32,32,0,0,0,2

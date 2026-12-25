@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Goodra,234,move,1,Sludge Bomb,44.0%,,,,,,,,
 Goodra,234,move,2,Dragon Pulse,42.6%,,,,,,,,
-Goodra,234,move,3,Flamethrower,36.7%,,,,,,,,
+Goodra,234,move,3,Flamethrower,36.6%,,,,,,,,
 Goodra,234,move,4,Thunderbolt,32.4%,,,,,,,,
 Goodra,234,move,5,Protect,26.1%,,,,,,,,
 Goodra,234,move,6,Ice Beam,22.4%,,,,,,,,
 Goodra,234,move,7,Draco Meteor,22.2%,,,,,,,,
-Goodra,234,move,8,Giga Drain,20.1%,,,,,,,,
+Goodra,234,move,8,Giga Drain,20.2%,,,,,,,,
 Goodra,234,move,9,Scald,14.7%,,,,,,,,
 Goodra,234,move,10,Blizzard,12.5%,,,,,,,,
-Goodra,234,held_item,1,Assault Vest,45.7%,,,,,,,,
+Goodra,234,held_item,1,Assault Vest,45.8%,,,,,,,,
 Goodra,234,held_item,2,Leftovers,18.9%,,,,,,,,
 Goodra,234,held_item,3,Sitrus Berry,4.6%,,,,,,,,
 Goodra,234,held_item,4,Life Orb,4.0%,,,,,,,,
@@ -42,7 +42,7 @@ Goodra,234,stat_alignment,10,Mild,0.9%,Sp. Atk,Defense,,,,,,
 Goodra,234,stat_points,1,,11.0%,,,32,0,2,32,0,0
 Goodra,234,stat_points,2,,7.9%,,,2,0,0,32,32,0
 Goodra,234,stat_points,3,,4.4%,,,32,0,32,0,2,0
-Goodra,234,stat_points,4,,3.8%,,,0,0,2,32,32,0
+Goodra,234,stat_points,4,,3.9%,,,0,0,2,32,32,0
 Goodra,234,stat_points,5,,3.4%,,,0,0,0,32,0,32
 Goodra,234,stat_points,6,,3.2%,,,2,0,32,32,0,0
 Goodra,234,stat_points,7,,3.0%,,,0,0,0,32,32,2
@@ -50,5 +50,5 @@ Goodra,234,stat_points,8,,2.7%,,,0,0,32,32,2,0
 Goodra,234,stat_points,9,,2.4%,,,32,0,0,32,0,2
 Goodra,234,stat_points,10,,2.3%,,,32,0,0,2,32,0
 Goodra,234,ability,1,Gooey,48.4%,,,,,,,,
-Goodra,234,ability,2,Sap Sipper,42.5%,,,,,,,,
+Goodra,234,ability,2,Sap Sipper,42.6%,,,,,,,,
 Goodra,234,ability,3,Hydration,9.1%,,,,,,,,

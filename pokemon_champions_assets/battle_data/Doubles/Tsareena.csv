@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Tsareena,62,move,1,Triple Axel,87.8%,,,,,,,,
 Tsareena,62,move,2,Power Whip,62.5%,,,,,,,,
-Tsareena,62,move,3,Protect,43.4%,,,,,,,,
-Tsareena,62,move,4,High Jump Kick,36.7%,,,,,,,,
-Tsareena,62,move,5,Trop Kick,36.6%,,,,,,,,
-Tsareena,62,move,6,Low Kick,26.9%,,,,,,,,
+Tsareena,62,move,3,Protect,43.5%,,,,,,,,
+Tsareena,62,move,4,High Jump Kick,36.8%,,,,,,,,
+Tsareena,62,move,5,Trop Kick,36.5%,,,,,,,,
+Tsareena,62,move,6,Low Kick,26.8%,,,,,,,,
 Tsareena,62,move,7,U-turn,21.6%,,,,,,,,
 Tsareena,62,move,8,Zen Headbutt,21.3%,,,,,,,,
 Tsareena,62,move,9,Taunt,13.7%,,,,,,,,
@@ -36,11 +36,11 @@ Tsareena,62,stat_alignment,4,Impish,1.9%,Defense,Sp. Atk,,,,,,
 Tsareena,62,stat_alignment,5,Careful,1.4%,Sp. Def,Sp. Atk,,,,,,
 Tsareena,62,stat_alignment,6,Lonely,0.6%,Attack,Defense,,,,,,
 Tsareena,62,stat_alignment,7,Naughty,0.5%,Attack,Sp. Def,,,,,,
-Tsareena,62,stat_alignment,8,Timid,0.3%,Speed,Attack,,,,,,
-Tsareena,62,stat_alignment,9,Relaxed,0.3%,Defense,Speed,,,,,,
+Tsareena,62,stat_alignment,8,Relaxed,0.3%,Defense,Speed,,,,,,
+Tsareena,62,stat_alignment,9,Timid,0.3%,Speed,Attack,,,,,,
 Tsareena,62,stat_alignment,10,Hasty,0.3%,Speed,Defense,,,,,,
 Tsareena,62,stat_points,1,,37.7%,,,2,32,0,0,0,32
-Tsareena,62,stat_points,2,,4.0%,,,0,32,0,0,2,32
+Tsareena,62,stat_points,2,,4.1%,,,0,32,0,0,2,32
 Tsareena,62,stat_points,3,,3.9%,,,0,32,2,0,0,32
 Tsareena,62,stat_points,4,,3.3%,,,32,32,0,0,2,0
 Tsareena,62,stat_points,5,,2.7%,,,32,32,2,0,0,0

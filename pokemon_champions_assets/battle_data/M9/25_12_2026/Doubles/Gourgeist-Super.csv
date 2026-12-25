@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Gourgeist-Super,232,move,1,Poltergeist,59.6%,,,,,,,,
 Gourgeist-Super,232,move,2,Explosion,53.2%,,,,,,,,
-Gourgeist-Super,232,move,3,Trick Room,44.1%,,,,,,,,
+Gourgeist-Super,232,move,3,Trick Room,44.2%,,,,,,,,
 Gourgeist-Super,232,move,4,Power Whip,29.7%,,,,,,,,
-Gourgeist-Super,232,move,5,Will-O-Wisp,27.0%,,,,,,,,
-Gourgeist-Super,232,move,6,Trick-or-Treat,25.0%,,,,,,,,
+Gourgeist-Super,232,move,5,Will-O-Wisp,27.2%,,,,,,,,
+Gourgeist-Super,232,move,6,Trick-or-Treat,25.1%,,,,,,,,
 Gourgeist-Super,232,move,7,Shadow Sneak,23.8%,,,,,,,,
-Gourgeist-Super,232,move,8,Leech Seed,18.0%,,,,,,,,
+Gourgeist-Super,232,move,8,Leech Seed,18.1%,,,,,,,,
 Gourgeist-Super,232,move,9,Protect,16.0%,,,,,,,,
-Gourgeist-Super,232,move,10,Destiny Bond,12.9%,,,,,,,,
-Gourgeist-Super,232,held_item,1,Focus Sash,19.5%,,,,,,,,
-Gourgeist-Super,232,held_item,2,Choice Band,15.6%,,,,,,,,
+Gourgeist-Super,232,move,10,Destiny Bond,12.8%,,,,,,,,
+Gourgeist-Super,232,held_item,1,Focus Sash,19.6%,,,,,,,,
+Gourgeist-Super,232,held_item,2,Choice Band,15.5%,,,,,,,,
 Gourgeist-Super,232,held_item,3,Normal Gem,12.3%,,,,,,,,
 Gourgeist-Super,232,held_item,4,Sitrus Berry,9.8%,,,,,,,,
 Gourgeist-Super,232,held_item,5,Occa Berry,6.2%,,,,,,,,
@@ -20,8 +20,8 @@ Gourgeist-Super,232,held_item,8,Leftovers,4.8%,,,,,,,,
 Gourgeist-Super,232,held_item,9,Weakness Policy,3.5%,,,,,,,,
 Gourgeist-Super,232,held_item,10,Assault Vest,3.3%,,,,,,,,
 Gourgeist-Super,232,teammate,1,Dondozo,,,,,,,,,
-Gourgeist-Super,232,teammate,2,Tatsugiri,,,,,,,,,
-Gourgeist-Super,232,teammate,3,Flamigo,,,,,,,,,
+Gourgeist-Super,232,teammate,2,Flamigo,,,,,,,,,
+Gourgeist-Super,232,teammate,3,Tatsugiri,,,,,,,,,
 Gourgeist-Super,232,teammate,4,Regieleki,,,,,,,,,
 Gourgeist-Super,232,teammate,5,Tyranitar,,,,,,,,,
 Gourgeist-Super,232,teammate,6,Kingambit,,,,,,,,,
@@ -29,17 +29,17 @@ Gourgeist-Super,232,teammate,7,Sableye,,,,,,,,,
 Gourgeist-Super,232,teammate,8,Latias,,,,,,,,,
 Gourgeist-Super,232,teammate,9,Heatran,,,,,,,,,
 Gourgeist-Super,232,teammate,10,Charizard,,,,,,,,,
-Gourgeist-Super,232,stat_alignment,1,Adamant,29.5%,Attack,Sp. Atk,,,,,,
-Gourgeist-Super,232,stat_alignment,2,Brave,17.3%,Attack,Speed,,,,,,
+Gourgeist-Super,232,stat_alignment,1,Adamant,29.4%,Attack,Sp. Atk,,,,,,
+Gourgeist-Super,232,stat_alignment,2,Brave,17.2%,Attack,Speed,,,,,,
 Gourgeist-Super,232,stat_alignment,3,Careful,13.5%,Sp. Def,Sp. Atk,,,,,,
 Gourgeist-Super,232,stat_alignment,4,Sassy,13.4%,Sp. Def,Speed,,,,,,
-Gourgeist-Super,232,stat_alignment,5,Jolly,10.9%,Speed,Sp. Atk,,,,,,
+Gourgeist-Super,232,stat_alignment,5,Jolly,11.0%,Speed,Sp. Atk,,,,,,
 Gourgeist-Super,232,stat_alignment,6,Relaxed,8.5%,Defense,Speed,,,,,,
-Gourgeist-Super,232,stat_alignment,7,Impish,3.4%,Defense,Sp. Atk,,,,,,
-Gourgeist-Super,232,stat_alignment,8,Lonely,1.1%,Attack,Defense,,,,,,
+Gourgeist-Super,232,stat_alignment,7,Impish,3.5%,Defense,Sp. Atk,,,,,,
+Gourgeist-Super,232,stat_alignment,8,Lonely,1.2%,Attack,Defense,,,,,,
 Gourgeist-Super,232,stat_alignment,9,Naive,0.7%,Speed,Sp. Def,,,,,,
 Gourgeist-Super,232,stat_alignment,10,Naughty,0.5%,Attack,Sp. Def,,,,,,
-Gourgeist-Super,232,stat_points,1,,13.9%,,,2,32,0,0,0,32
+Gourgeist-Super,232,stat_points,1,,14.0%,,,2,32,0,0,0,32
 Gourgeist-Super,232,stat_points,2,,12.2%,,,32,32,0,0,2,0
 Gourgeist-Super,232,stat_points,3,,10.2%,,,32,0,2,0,32,0
 Gourgeist-Super,232,stat_points,4,,3.2%,,,32,32,2,0,0,0
@@ -47,8 +47,8 @@ Gourgeist-Super,232,stat_points,5,,2.6%,,,32,0,32,0,2,0
 Gourgeist-Super,232,stat_points,6,,2.1%,,,0,32,0,0,32,0
 Gourgeist-Super,232,stat_points,7,,2.1%,,,32,9,0,0,25,0
 Gourgeist-Super,232,stat_points,8,,2.0%,,,32,2,0,0,32,0
-Gourgeist-Super,232,stat_points,9,,2.0%,,,2,32,32,0,0,0
-Gourgeist-Super,232,stat_points,10,,1.9%,,,31,32,0,0,3,0
+Gourgeist-Super,232,stat_points,9,,1.9%,,,2,32,32,0,0,0
+Gourgeist-Super,232,stat_points,10,,1.9%,,,2,32,0,0,32,0
 Gourgeist-Super,232,ability,1,Frisk,74.6%,,,,,,,,
 Gourgeist-Super,232,ability,2,Insomnia,18.2%,,,,,,,,
 Gourgeist-Super,232,ability,3,Pickup,7.2%,,,,,,,,

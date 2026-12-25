@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Avalugg,259,move,1,Body Press,84.8%,,,,,,,,
-Avalugg,259,move,2,Wide Guard,65.1%,,,,,,,,
+Avalugg,259,move,2,Wide Guard,65.0%,,,,,,,,
 Avalugg,259,move,3,Ice Spinner,38.2%,,,,,,,,
 Avalugg,259,move,4,Mirror Coat,32.5%,,,,,,,,
-Avalugg,259,move,5,Protect,26.1%,,,,,,,,
-Avalugg,259,move,6,Iron Defense,20.1%,,,,,,,,
-Avalugg,259,move,7,Recover,16.8%,,,,,,,,
+Avalugg,259,move,5,Protect,26.0%,,,,,,,,
+Avalugg,259,move,6,Iron Defense,20.0%,,,,,,,,
+Avalugg,259,move,7,Recover,17.0%,,,,,,,,
 Avalugg,259,move,8,Avalanche,14.6%,,,,,,,,
 Avalugg,259,move,9,Heavy Slam,13.6%,,,,,,,,
 Avalugg,259,move,10,High Horsepower,11.4%,,,,,,,,
-Avalugg,259,held_item,1,Leftovers,35.0%,,,,,,,,
+Avalugg,259,held_item,1,Leftovers,35.1%,,,,,,,,
 Avalugg,259,held_item,2,Weakness Policy,12.4%,,,,,,,,
-Avalugg,259,held_item,3,Rocky Helmet,12.0%,,,,,,,,
+Avalugg,259,held_item,3,Rocky Helmet,11.9%,,,,,,,,
 Avalugg,259,held_item,4,Sitrus Berry,11.0%,,,,,,,,
 Avalugg,259,held_item,5,Assault Vest,7.2%,,,,,,,,
 Avalugg,259,held_item,6,Grassy Seed,3.9%,,,,,,,,
@@ -29,11 +29,11 @@ Avalugg,259,teammate,7,Baxcalibur,,,,,,,,,
 Avalugg,259,teammate,8,Rillaboom,,,,,,,,,
 Avalugg,259,teammate,9,Abomasnow,,,,,,,,,
 Avalugg,259,teammate,10,Crabominable,,,,,,,,,
-Avalugg,259,stat_alignment,1,Relaxed,27.6%,Defense,Speed,,,,,,
-Avalugg,259,stat_alignment,2,Impish,24.1%,Defense,Sp. Atk,,,,,,
+Avalugg,259,stat_alignment,1,Relaxed,27.5%,Defense,Speed,,,,,,
+Avalugg,259,stat_alignment,2,Impish,24.3%,Defense,Sp. Atk,,,,,,
 Avalugg,259,stat_alignment,3,Brave,15.7%,Attack,Speed,,,,,,
 Avalugg,259,stat_alignment,4,Sassy,13.0%,Sp. Def,Speed,,,,,,
-Avalugg,259,stat_alignment,5,Careful,10.3%,Sp. Def,Sp. Atk,,,,,,
+Avalugg,259,stat_alignment,5,Careful,10.2%,Sp. Def,Sp. Atk,,,,,,
 Avalugg,259,stat_alignment,6,Adamant,7.9%,Attack,Sp. Atk,,,,,,
 Avalugg,259,stat_alignment,7,Calm,0.8%,Sp. Def,Attack,,,,,,
 Avalugg,259,stat_alignment,8,Naughty,0.3%,Attack,Sp. Def,,,,,,
@@ -41,7 +41,7 @@ Avalugg,259,stat_alignment,9,Jolly,0.1%,Speed,Sp. Atk,,,,,,
 Avalugg,259,stat_alignment,10,Lonely,0.1%,Attack,Defense,,,,,,
 Avalugg,259,stat_points,1,,15.3%,,,32,0,32,0,2,0
 Avalugg,259,stat_points,2,,14.5%,,,2,32,32,0,0,0
-Avalugg,259,stat_points,3,,13.1%,,,32,2,32,0,0,0
+Avalugg,259,stat_points,3,,13.0%,,,32,2,32,0,0,0
 Avalugg,259,stat_points,4,,8.7%,,,32,0,2,0,32,0
 Avalugg,259,stat_points,5,,4.6%,,,32,1,1,0,32,0
 Avalugg,259,stat_points,6,,4.0%,,,32,32,0,0,2,0
@@ -50,5 +50,5 @@ Avalugg,259,stat_points,8,,3.5%,,,0,32,32,0,2,0
 Avalugg,259,stat_points,9,,3.4%,,,32,2,0,0,32,0
 Avalugg,259,stat_points,10,,2.7%,,,2,32,0,0,32,0
 Avalugg,259,ability,1,Sturdy,58.8%,,,,,,,,
-Avalugg,259,ability,2,Ice Body,31.1%,,,,,,,,
+Avalugg,259,ability,2,Ice Body,31.2%,,,,,,,,
 Avalugg,259,ability,3,Own Tempo,10.0%,,,,,,,,

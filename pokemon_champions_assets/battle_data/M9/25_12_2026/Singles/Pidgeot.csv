@@ -1,8 +1,8 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pidgeot,191,move,1,Hurricane,97.5%,,,,,,,,
 Pidgeot,191,move,2,Heat Wave,96.9%,,,,,,,,
-Pidgeot,191,move,3,Hyper Beam,60.1%,,,,,,,,
-Pidgeot,191,move,4,Roost,31.4%,,,,,,,,
+Pidgeot,191,move,3,Hyper Beam,60.2%,,,,,,,,
+Pidgeot,191,move,4,Roost,31.3%,,,,,,,,
 Pidgeot,191,move,5,U-turn,27.0%,,,,,,,,
 Pidgeot,191,move,6,Substitute,24.4%,,,,,,,,
 Pidgeot,191,move,7,Quick Attack,21.9%,,,,,,,,
@@ -29,8 +29,8 @@ Pidgeot,191,teammate,7,Latios,,,,,,,,,
 Pidgeot,191,teammate,8,Venusaur,,,,,,,,,
 Pidgeot,191,teammate,9,Golisopod,,,,,,,,,
 Pidgeot,191,teammate,10,Archaludon,,,,,,,,,
-Pidgeot,191,stat_alignment,1,Timid,68.4%,Speed,Attack,,,,,,
-Pidgeot,191,stat_alignment,2,Modest,25.9%,Sp. Atk,Attack,,,,,,
+Pidgeot,191,stat_alignment,1,Timid,68.3%,Speed,Attack,,,,,,
+Pidgeot,191,stat_alignment,2,Modest,26.0%,Sp. Atk,Attack,,,,,,
 Pidgeot,191,stat_alignment,3,Jolly,1.1%,Speed,Sp. Atk,,,,,,
 Pidgeot,191,stat_alignment,4,Mild,0.8%,Sp. Atk,Defense,,,,,,
 Pidgeot,191,stat_alignment,5,Naive,0.7%,Speed,Sp. Def,,,,,,
@@ -39,8 +39,8 @@ Pidgeot,191,stat_alignment,7,Bold,0.6%,Defense,Attack,,,,,,
 Pidgeot,191,stat_alignment,8,Adamant,0.4%,Attack,Sp. Atk,,,,,,
 Pidgeot,191,stat_alignment,9,Impish,0.4%,Defense,Sp. Atk,,,,,,
 Pidgeot,191,stat_alignment,10,Rash,0.4%,Sp. Atk,Sp. Def,,,,,,
-Pidgeot,191,stat_points,1,,35.1%,,,2,0,0,32,0,32
-Pidgeot,191,stat_points,2,,17.7%,,,1,0,1,32,0,32
+Pidgeot,191,stat_points,1,,35.0%,,,2,0,0,32,0,32
+Pidgeot,191,stat_points,2,,17.6%,,,1,0,1,32,0,32
 Pidgeot,191,stat_points,3,,6.7%,,,1,0,0,32,1,32
 Pidgeot,191,stat_points,4,,5.1%,,,0,0,2,32,0,32
 Pidgeot,191,stat_points,5,,3.1%,,,0,0,0,32,2,32

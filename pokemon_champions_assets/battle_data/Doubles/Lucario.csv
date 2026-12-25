@@ -1,5 +1,5 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Lucario,68,move,1,Aura Sphere,73.1%,,,,,,,,
+Lucario,68,move,1,Aura Sphere,73.0%,,,,,,,,
 Lucario,68,move,2,Flash Cannon,65.2%,,,,,,,,
 Lucario,68,move,3,Detect,46.4%,,,,,,,,
 Lucario,68,move,4,Protect,28.3%,,,,,,,,
@@ -37,8 +37,8 @@ Lucario,68,stat_alignment,5,Naive,1.6%,Speed,Sp. Def,,,,,,
 Lucario,68,stat_alignment,6,Hasty,0.8%,Speed,Defense,,,,,,
 Lucario,68,stat_alignment,7,Brave,0.6%,Attack,Speed,,,,,,
 Lucario,68,stat_alignment,8,Calm,0.6%,Sp. Def,Attack,,,,,,
-Lucario,68,stat_alignment,9,Serious,0.5%,,,,,,,,
-Lucario,68,stat_alignment,10,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Lucario,68,stat_alignment,9,Naughty,0.5%,Attack,Sp. Def,,,,,,
+Lucario,68,stat_alignment,10,Serious,0.5%,,,,,,,,
 Lucario,68,stat_points,1,,32.2%,,,2,0,0,32,0,32
 Lucario,68,stat_points,2,,9.9%,,,2,32,0,0,0,32
 Lucario,68,stat_points,3,,4.1%,,,0,0,2,32,0,32

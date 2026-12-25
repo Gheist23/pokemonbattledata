@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Gourgeist-Large,286,move,1,Will-O-Wisp,57.3%,,,,,,,,
+Gourgeist-Large,286,move,1,Will-O-Wisp,57.4%,,,,,,,,
 Gourgeist-Large,286,move,2,Poltergeist,54.0%,,,,,,,,
-Gourgeist-Large,286,move,3,Leech Seed,38.7%,,,,,,,,
+Gourgeist-Large,286,move,3,Leech Seed,38.9%,,,,,,,,
 Gourgeist-Large,286,move,4,Power Whip,38.4%,,,,,,,,
-Gourgeist-Large,286,move,5,Protect,25.2%,,,,,,,,
-Gourgeist-Large,286,move,6,Trick Room,24.8%,,,,,,,,
+Gourgeist-Large,286,move,5,Protect,25.3%,,,,,,,,
+Gourgeist-Large,286,move,6,Trick Room,24.7%,,,,,,,,
 Gourgeist-Large,286,move,7,Explosion,21.9%,,,,,,,,
-Gourgeist-Large,286,move,8,Shadow Sneak,21.9%,,,,,,,,
+Gourgeist-Large,286,move,8,Shadow Sneak,21.8%,,,,,,,,
 Gourgeist-Large,286,move,9,Seed Bomb,18.5%,,,,,,,,
-Gourgeist-Large,286,move,10,Curse,16.0%,,,,,,,,
-Gourgeist-Large,286,held_item,1,Leftovers,31.7%,,,,,,,,
+Gourgeist-Large,286,move,10,Curse,15.9%,,,,,,,,
+Gourgeist-Large,286,held_item,1,Leftovers,31.8%,,,,,,,,
 Gourgeist-Large,286,held_item,2,Focus Sash,15.3%,,,,,,,,
 Gourgeist-Large,286,held_item,3,Sitrus Berry,10.9%,,,,,,,,
 Gourgeist-Large,286,held_item,4,Expert Belt,8.0%,,,,,,,,
@@ -29,26 +29,26 @@ Gourgeist-Large,286,teammate,7,Gengar,,,,,,,,,
 Gourgeist-Large,286,teammate,8,Gyarados,,,,,,,,,
 Gourgeist-Large,286,teammate,9,Heatran,,,,,,,,,
 Gourgeist-Large,286,teammate,10,Swampert,,,,,,,,,
-Gourgeist-Large,286,stat_alignment,1,Impish,28.7%,Defense,Sp. Atk,,,,,,
-Gourgeist-Large,286,stat_alignment,2,Adamant,19.6%,Attack,Sp. Atk,,,,,,
-Gourgeist-Large,286,stat_alignment,3,Brave,10.5%,Attack,Speed,,,,,,
-Gourgeist-Large,286,stat_alignment,4,Careful,9.1%,Sp. Def,Sp. Atk,,,,,,
+Gourgeist-Large,286,stat_alignment,1,Impish,28.8%,Defense,Sp. Atk,,,,,,
+Gourgeist-Large,286,stat_alignment,2,Adamant,19.5%,Attack,Sp. Atk,,,,,,
+Gourgeist-Large,286,stat_alignment,3,Brave,10.4%,Attack,Speed,,,,,,
+Gourgeist-Large,286,stat_alignment,4,Careful,9.0%,Sp. Def,Sp. Atk,,,,,,
 Gourgeist-Large,286,stat_alignment,5,Calm,8.1%,Sp. Def,Attack,,,,,,
-Gourgeist-Large,286,stat_alignment,6,Modest,7.8%,Sp. Atk,Attack,,,,,,
-Gourgeist-Large,286,stat_alignment,7,Naughty,4.1%,Attack,Sp. Def,,,,,,
+Gourgeist-Large,286,stat_alignment,6,Modest,7.7%,Sp. Atk,Attack,,,,,,
+Gourgeist-Large,286,stat_alignment,7,Naughty,4.2%,Attack,Sp. Def,,,,,,
 Gourgeist-Large,286,stat_alignment,8,Relaxed,3.4%,Defense,Speed,,,,,,
 Gourgeist-Large,286,stat_alignment,9,Sassy,2.1%,Sp. Def,Speed,,,,,,
 Gourgeist-Large,286,stat_alignment,10,Jolly,1.5%,Speed,Sp. Atk,,,,,,
 Gourgeist-Large,286,stat_points,1,,15.5%,,,32,32,2,0,0,0
-Gourgeist-Large,286,stat_points,2,,7.7%,,,32,0,2,32,0,0
+Gourgeist-Large,286,stat_points,2,,7.6%,,,32,0,2,32,0,0
 Gourgeist-Large,286,stat_points,3,,7.5%,,,0,32,0,0,32,2
 Gourgeist-Large,286,stat_points,4,,7.2%,,,32,0,0,0,29,5
 Gourgeist-Large,286,stat_points,5,,5.1%,,,32,0,32,0,2,0
-Gourgeist-Large,286,stat_points,6,,4.7%,,,32,0,32,0,0,2
+Gourgeist-Large,286,stat_points,6,,4.8%,,,32,0,32,0,0,2
 Gourgeist-Large,286,stat_points,7,,4.1%,,,32,0,29,0,0,5
 Gourgeist-Large,286,stat_points,8,,3.8%,,,32,32,0,0,0,2
 Gourgeist-Large,286,stat_points,9,,3.6%,,,22,15,28,0,0,1
 Gourgeist-Large,286,stat_points,10,,3.4%,,,31,0,32,0,0,2
 Gourgeist-Large,286,ability,1,Insomnia,63.7%,,,,,,,,
-Gourgeist-Large,286,ability,2,Frisk,34.3%,,,,,,,,
+Gourgeist-Large,286,ability,2,Frisk,34.2%,,,,,,,,
 Gourgeist-Large,286,ability,3,Pickup,2.0%,,,,,,,,

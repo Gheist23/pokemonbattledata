@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Annihilape,49,move,1,Rage Fist,83.8%,,,,,,,,
-Annihilape,49,move,2,Drain Punch,73.7%,,,,,,,,
-Annihilape,49,move,3,Protect,58.4%,,,,,,,,
-Annihilape,49,move,4,Bulk Up,44.6%,,,,,,,,
+Annihilape,49,move,2,Drain Punch,73.6%,,,,,,,,
+Annihilape,49,move,3,Protect,58.3%,,,,,,,,
+Annihilape,49,move,4,Bulk Up,44.5%,,,,,,,,
 Annihilape,49,move,5,Close Combat,19.7%,,,,,,,,
 Annihilape,49,move,6,Ice Punch,19.5%,,,,,,,,
 Annihilape,49,move,7,Rock Slide,15.6%,,,,,,,,
 Annihilape,49,move,8,Storm Throw,10.7%,,,,,,,,
 Annihilape,49,move,9,Phantom Force,9.6%,,,,,,,,
-Annihilape,49,move,10,Shadow Claw,6.6%,,,,,,,,
-Annihilape,49,held_item,1,Sitrus Berry,25.2%,,,,,,,,
+Annihilape,49,move,10,Gunk Shot,6.7%,,,,,,,,
+Annihilape,49,held_item,1,Sitrus Berry,25.1%,,,,,,,,
 Annihilape,49,held_item,2,Leftovers,21.8%,,,,,,,,
-Annihilape,49,held_item,3,Assault Vest,18.5%,,,,,,,,
+Annihilape,49,held_item,3,Assault Vest,18.6%,,,,,,,,
 Annihilape,49,held_item,4,Choice Scarf,10.4%,,,,,,,,
 Annihilape,49,held_item,5,Life Orb,4.8%,,,,,,,,
 Annihilape,49,held_item,6,Expert Belt,2.7%,,,,,,,,
-Annihilape,49,held_item,7,Focus Sash,2.0%,,,,,,,,
+Annihilape,49,held_item,7,Focus Sash,2.1%,,,,,,,,
 Annihilape,49,held_item,8,Choice Band,1.7%,,,,,,,,
-Annihilape,49,held_item,9,Adrenaline Orb,1.7%,,,,,,,,
+Annihilape,49,held_item,9,Adrenaline Orb,1.6%,,,,,,,,
 Annihilape,49,held_item,10,Weakness Policy,1.5%,,,,,,,,
 Annihilape,49,teammate,1,Rillaboom,,,,,,,,,
 Annihilape,49,teammate,2,Heatran,,,,,,,,,
@@ -27,11 +27,11 @@ Annihilape,49,teammate,5,Whimsicott,,,,,,,,,
 Annihilape,49,teammate,6,Latios,,,,,,,,,
 Annihilape,49,teammate,7,Froslass,,,,,,,,,
 Annihilape,49,teammate,8,Incineroar,,,,,,,,,
-Annihilape,49,teammate,9,Primarina,,,,,,,,,
-Annihilape,49,teammate,10,Indeedee-F,,,,,,,,,
+Annihilape,49,teammate,9,Indeedee-F,,,,,,,,,
+Annihilape,49,teammate,10,Primarina,,,,,,,,,
 Annihilape,49,stat_alignment,1,Adamant,54.1%,Attack,Sp. Atk,,,,,,
-Annihilape,49,stat_alignment,2,Careful,23.4%,Sp. Def,Sp. Atk,,,,,,
-Annihilape,49,stat_alignment,3,Jolly,13.2%,Speed,Sp. Atk,,,,,,
+Annihilape,49,stat_alignment,2,Careful,23.3%,Sp. Def,Sp. Atk,,,,,,
+Annihilape,49,stat_alignment,3,Jolly,13.3%,Speed,Sp. Atk,,,,,,
 Annihilape,49,stat_alignment,4,Brave,4.9%,Attack,Speed,,,,,,
 Annihilape,49,stat_alignment,5,Impish,2.5%,Defense,Sp. Atk,,,,,,
 Annihilape,49,stat_alignment,6,Sassy,0.5%,Sp. Def,Speed,,,,,,
@@ -43,9 +43,9 @@ Annihilape,49,stat_points,1,,11.5%,,,29,1,0,0,30,6
 Annihilape,49,stat_points,2,,10.4%,,,2,32,0,0,0,32
 Annihilape,49,stat_points,3,,4.0%,,,32,32,2,0,0,0
 Annihilape,49,stat_points,4,,3.3%,,,0,32,2,0,0,32
-Annihilape,49,stat_points,5,,2.8%,,,32,16,18,0,0,0
+Annihilape,49,stat_points,5,,2.9%,,,32,16,18,0,0,0
 Annihilape,49,stat_points,6,,2.6%,,,32,32,0,0,0,2
-Annihilape,49,stat_points,7,,2.6%,,,32,32,0,0,2,0
+Annihilape,49,stat_points,7,,2.5%,,,32,32,0,0,2,0
 Annihilape,49,stat_points,8,,2.1%,,,24,32,0,0,10,0
 Annihilape,49,stat_points,9,,1.8%,,,32,0,2,0,32,0
 Annihilape,49,stat_points,10,,1.7%,,,0,32,0,0,2,32

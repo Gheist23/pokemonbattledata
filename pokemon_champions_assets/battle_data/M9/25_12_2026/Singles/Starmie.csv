@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Starmie,65,move,1,Aqua Jet,81.1%,,,,,,,,
+Starmie,65,move,1,Aqua Jet,81.0%,,,,,,,,
 Starmie,65,move,2,Ice Spinner,72.5%,,,,,,,,
-Starmie,65,move,3,Liquidation,71.1%,,,,,,,,
-Starmie,65,move,4,Flip Turn,66.0%,,,,,,,,
+Starmie,65,move,3,Liquidation,71.0%,,,,,,,,
+Starmie,65,move,4,Flip Turn,65.9%,,,,,,,,
 Starmie,65,move,5,Psycho Cut,44.3%,,,,,,,,
-Starmie,65,move,6,Zen Headbutt,15.2%,,,,,,,,
-Starmie,65,move,7,Minimize,7.3%,,,,,,,,
-Starmie,65,move,8,Recover,6.9%,,,,,,,,
-Starmie,65,move,9,Substitute,5.8%,,,,,,,,
-Starmie,65,move,10,Waterfall,5.4%,,,,,,,,
+Starmie,65,move,6,Zen Headbutt,15.3%,,,,,,,,
+Starmie,65,move,7,Minimize,7.4%,,,,,,,,
+Starmie,65,move,8,Recover,7.0%,,,,,,,,
+Starmie,65,move,9,Substitute,5.9%,,,,,,,,
+Starmie,65,move,10,Waterfall,5.5%,,,,,,,,
 Starmie,65,held_item,1,Starminite,94.6%,,,,,,,,
 Starmie,65,held_item,2,Bright Powder,2.1%,,,,,,,,
 Starmie,65,held_item,3,Leftovers,0.6%,,,,,,,,
@@ -36,11 +36,11 @@ Starmie,65,stat_alignment,4,Modest,1.0%,Sp. Atk,Attack,,,,,,
 Starmie,65,stat_alignment,5,Naive,0.5%,Speed,Sp. Def,,,,,,
 Starmie,65,stat_alignment,6,Naughty,0.4%,Attack,Sp. Def,,,,,,
 Starmie,65,stat_alignment,7,Bold,0.3%,Defense,Attack,,,,,,
-Starmie,65,stat_alignment,8,Hasty,0.2%,Speed,Defense,,,,,,
+Starmie,65,stat_alignment,8,Hasty,0.3%,Speed,Defense,,,,,,
 Starmie,65,stat_alignment,9,Careful,0.2%,Sp. Def,Sp. Atk,,,,,,
 Starmie,65,stat_alignment,10,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Starmie,65,stat_points,1,,50.9%,,,2,32,0,0,0,32
-Starmie,65,stat_points,2,,6.5%,,,4,32,0,0,0,30
+Starmie,65,stat_points,2,,6.4%,,,4,32,0,0,0,30
 Starmie,65,stat_points,3,,3.0%,,,6,30,0,0,0,30
 Starmie,65,stat_points,4,,1.9%,,,0,32,2,0,0,32
 Starmie,65,stat_points,5,,1.8%,,,2,0,0,32,0,32
@@ -51,4 +51,4 @@ Starmie,65,stat_points,9,,1.1%,,,8,32,3,0,0,23
 Starmie,65,stat_points,10,,1.1%,,,24,24,0,0,18,0
 Starmie,65,ability,1,Natural Cure,88.6%,,,,,,,,
 Starmie,65,ability,2,Illuminate,5.7%,,,,,,,,
-Starmie,65,ability,3,Analytic,5.7%,,,,,,,,
+Starmie,65,ability,3,Analytic,5.6%,,,,,,,,

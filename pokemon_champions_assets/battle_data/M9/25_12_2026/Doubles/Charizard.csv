@@ -1,5 +1,5 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Charizard,13,move,1,Heat Wave,94.1%,,,,,,,,
+Charizard,13,move,1,Heat Wave,94.0%,,,,,,,,
 Charizard,13,move,2,Protect,94.0%,,,,,,,,
 Charizard,13,move,3,Weather Ball,70.9%,,,,,,,,
 Charizard,13,move,4,Solar Beam,56.2%,,,,,,,,
@@ -7,7 +7,7 @@ Charizard,13,move,5,Scorching Sands,41.0%,,,,,,,,
 Charizard,13,move,6,Ancient Power,9.0%,,,,,,,,
 Charizard,13,move,7,Air Slash,5.3%,,,,,,,,
 Charizard,13,move,8,Dragon Pulse,4.4%,,,,,,,,
-Charizard,13,move,9,Hurricane,3.5%,,,,,,,,
+Charizard,13,move,9,Hurricane,3.4%,,,,,,,,
 Charizard,13,move,10,Flare Blitz,2.5%,,,,,,,,
 Charizard,13,held_item,1,Charizardite Y,95.3%,,,,,,,,
 Charizard,13,held_item,2,Charizardite X,3.5%,,,,,,,,
@@ -40,7 +40,7 @@ Charizard,13,stat_alignment,8,Calm,0.3%,Sp. Def,Attack,,,,,,
 Charizard,13,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
 Charizard,13,stat_alignment,10,Brave,0.3%,Attack,Speed,,,,,,
 Charizard,13,stat_points,1,,23.0%,,,2,0,0,32,0,32
-Charizard,13,stat_points,2,,8.0%,,,28,0,14,3,0,21
+Charizard,13,stat_points,2,,7.9%,,,28,0,14,3,0,21
 Charizard,13,stat_points,3,,4.6%,,,0,0,2,32,0,32
 Charizard,13,stat_points,4,,1.8%,,,0,0,0,32,2,32
 Charizard,13,stat_points,5,,1.7%,,,16,0,16,21,0,13

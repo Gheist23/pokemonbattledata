@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pelipper,64,move,1,Hurricane,97.0%,,,,,,,,
 Pelipper,64,move,2,U-turn,85.3%,,,,,,,,
-Pelipper,64,move,3,Ice Beam,69.1%,,,,,,,,
+Pelipper,64,move,3,Ice Beam,69.0%,,,,,,,,
 Pelipper,64,move,4,Surf,47.7%,,,,,,,,
-Pelipper,64,move,5,Weather Ball,39.2%,,,,,,,,
+Pelipper,64,move,5,Weather Ball,39.1%,,,,,,,,
 Pelipper,64,move,6,Roost,16.6%,,,,,,,,
 Pelipper,64,move,7,Tailwind,13.8%,,,,,,,,
-Pelipper,64,move,8,Hydro Pump,9.8%,,,,,,,,
+Pelipper,64,move,8,Hydro Pump,9.9%,,,,,,,,
 Pelipper,64,move,9,Quick Attack,4.5%,,,,,,,,
 Pelipper,64,move,10,Rain Dance,4.1%,,,,,,,,
 Pelipper,64,held_item,1,Damp Rock,68.0%,,,,,,,,
@@ -24,14 +24,14 @@ Pelipper,64,teammate,2,Swampert,,,,,,,,,
 Pelipper,64,teammate,3,Golisopod,,,,,,,,,
 Pelipper,64,teammate,4,Basculegion,,,,,,,,,
 Pelipper,64,teammate,5,Garchomp,,,,,,,,,
-Pelipper,64,teammate,6,Meganium,,,,,,,,,
-Pelipper,64,teammate,7,Regieleki,,,,,,,,,
+Pelipper,64,teammate,6,Regieleki,,,,,,,,,
+Pelipper,64,teammate,7,Meganium,,,,,,,,,
 Pelipper,64,teammate,8,Meowscarada,,,,,,,,,
 Pelipper,64,teammate,9,Primarina,,,,,,,,,
 Pelipper,64,teammate,10,Heatran,,,,,,,,,
-Pelipper,64,stat_alignment,1,Modest,38.1%,Sp. Atk,Attack,,,,,,
+Pelipper,64,stat_alignment,1,Modest,38.0%,Sp. Atk,Attack,,,,,,
 Pelipper,64,stat_alignment,2,Relaxed,20.4%,Defense,Speed,,,,,,
-Pelipper,64,stat_alignment,3,Bold,14.6%,Defense,Attack,,,,,,
+Pelipper,64,stat_alignment,3,Bold,14.7%,Defense,Attack,,,,,,
 Pelipper,64,stat_alignment,4,Quiet,9.5%,Sp. Atk,Speed,,,,,,
 Pelipper,64,stat_alignment,5,Timid,8.8%,Speed,Attack,,,,,,
 Pelipper,64,stat_alignment,6,Calm,4.2%,Sp. Def,Attack,,,,,,
@@ -40,7 +40,7 @@ Pelipper,64,stat_alignment,8,Mild,0.4%,Sp. Atk,Defense,,,,,,
 Pelipper,64,stat_alignment,9,Rash,0.3%,Sp. Atk,Sp. Def,,,,,,
 Pelipper,64,stat_alignment,10,Hasty,0.2%,Speed,Defense,,,,,,
 Pelipper,64,stat_points,1,,14.8%,,,2,0,0,32,0,32
-Pelipper,64,stat_points,2,,13.1%,,,32,0,32,0,2,0
+Pelipper,64,stat_points,2,,13.2%,,,32,0,32,0,2,0
 Pelipper,64,stat_points,3,,7.9%,,,32,0,2,32,0,0
 Pelipper,64,stat_points,4,,6.0%,,,32,0,0,32,2,0
 Pelipper,64,stat_points,5,,4.9%,,,32,0,32,2,0,0

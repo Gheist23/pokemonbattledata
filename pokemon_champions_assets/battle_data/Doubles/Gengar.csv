@@ -1,8 +1,8 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Gengar,38,move,1,Shadow Ball,94.6%,,,,,,,,
-Gengar,38,move,2,Protect,89.9%,,,,,,,,
+Gengar,38,move,2,Protect,89.8%,,,,,,,,
 Gengar,38,move,3,Sludge Bomb,79.5%,,,,,,,,
-Gengar,38,move,4,Perish Song,52.8%,,,,,,,,
+Gengar,38,move,4,Perish Song,52.9%,,,,,,,,
 Gengar,38,move,5,Icy Wind,16.9%,,,,,,,,
 Gengar,38,move,6,Disable,13.0%,,,,,,,,
 Gengar,38,move,7,Destiny Bond,7.4%,,,,,,,,
@@ -18,11 +18,11 @@ Gengar,38,held_item,6,Air Balloon,0.2%,,,,,,,,
 Gengar,38,held_item,7,Wise Glasses,0.2%,,,,,,,,
 Gengar,38,held_item,8,Bright Powder,0.1%,,,,,,,,
 Gengar,38,held_item,9,Sitrus Berry,0.1%,,,,,,,,
-Gengar,38,held_item,10,Spell Tag,0.1%,,,,,,,,
+Gengar,38,held_item,10,Quick Claw,0.1%,,,,,,,,
 Gengar,38,teammate,1,Rillaboom,,,,,,,,,
 Gengar,38,teammate,2,Incineroar,,,,,,,,,
-Gengar,38,teammate,3,Regidrago,,,,,,,,,
-Gengar,38,teammate,4,Primarina,,,,,,,,,
+Gengar,38,teammate,3,Primarina,,,,,,,,,
+Gengar,38,teammate,4,Regidrago,,,,,,,,,
 Gengar,38,teammate,5,Sneasler,,,,,,,,,
 Gengar,38,teammate,6,Kingambit,,,,,,,,,
 Gengar,38,teammate,7,Dondozo,,,,,,,,,
@@ -30,7 +30,7 @@ Gengar,38,teammate,8,Whimsicott,,,,,,,,,
 Gengar,38,teammate,9,Politoed,,,,,,,,,
 Gengar,38,teammate,10,Tatsugiri,,,,,,,,,
 Gengar,38,stat_alignment,1,Timid,62.5%,Speed,Attack,,,,,,
-Gengar,38,stat_alignment,2,Modest,31.7%,Sp. Atk,Attack,,,,,,
+Gengar,38,stat_alignment,2,Modest,31.6%,Sp. Atk,Attack,,,,,,
 Gengar,38,stat_alignment,3,Calm,2.5%,Sp. Def,Attack,,,,,,
 Gengar,38,stat_alignment,4,Bold,1.3%,Defense,Attack,,,,,,
 Gengar,38,stat_alignment,5,Quiet,0.7%,Sp. Atk,Speed,,,,,,
@@ -40,7 +40,7 @@ Gengar,38,stat_alignment,8,Jolly,0.2%,Speed,Sp. Atk,,,,,,
 Gengar,38,stat_alignment,9,Naive,0.2%,Speed,Sp. Def,,,,,,
 Gengar,38,stat_alignment,10,Relaxed,0.1%,Defense,Speed,,,,,,
 Gengar,38,stat_points,1,,23.6%,,,2,0,0,32,0,32
-Gengar,38,stat_points,2,,5.0%,,,9,0,0,25,0,32
+Gengar,38,stat_points,2,,4.9%,,,9,0,0,25,0,32
 Gengar,38,stat_points,3,,3.3%,,,32,0,1,1,24,8
 Gengar,38,stat_points,4,,2.7%,,,10,0,0,26,0,30
 Gengar,38,stat_points,5,,2.3%,,,0,0,2,32,0,32

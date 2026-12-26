@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragonite,51,move,1,Extreme Speed,48.1%,,,,,,,,
+Dragonite,51,move,1,Extreme Speed,48.2%,,,,,,,,
 Dragonite,51,move,2,Protect,47.1%,,,,,,,,
 Dragonite,51,move,3,Dragon Pulse,31.8%,,,,,,,,
 Dragonite,51,move,4,Tailwind,30.0%,,,,,,,,
 Dragonite,51,move,5,Dragon Claw,25.6%,,,,,,,,
 Dragonite,51,move,6,Heat Wave,20.9%,,,,,,,,
 Dragonite,51,move,7,Ice Spinner,16.8%,,,,,,,,
-Dragonite,51,move,8,Stomping Tantrum,15.6%,,,,,,,,
-Dragonite,51,move,9,Hurricane,13.9%,,,,,,,,
+Dragonite,51,move,8,Stomping Tantrum,15.5%,,,,,,,,
+Dragonite,51,move,9,Hurricane,13.8%,,,,,,,,
 Dragonite,51,move,10,Draco Meteor,13.5%,,,,,,,,
-Dragonite,51,held_item,1,Dragoninite,46.3%,,,,,,,,
+Dragonite,51,held_item,1,Dragoninite,46.2%,,,,,,,,
 Dragonite,51,held_item,2,Choice Band,13.4%,,,,,,,,
 Dragonite,51,held_item,3,Life Orb,10.9%,,,,,,,,
 Dragonite,51,held_item,4,Weakness Policy,8.6%,,,,,,,,
@@ -30,7 +30,7 @@ Dragonite,51,teammate,8,Regieleki,,,,,,,,,
 Dragonite,51,teammate,9,Primarina,,,,,,,,,
 Dragonite,51,teammate,10,Archaludon,,,,,,,,,
 Dragonite,51,stat_alignment,1,Adamant,40.8%,Attack,Sp. Atk,,,,,,
-Dragonite,51,stat_alignment,2,Modest,40.8%,Sp. Atk,Attack,,,,,,
+Dragonite,51,stat_alignment,2,Modest,40.7%,Sp. Atk,Attack,,,,,,
 Dragonite,51,stat_alignment,3,Jolly,5.7%,Speed,Sp. Atk,,,,,,
 Dragonite,51,stat_alignment,4,Timid,5.3%,Speed,Attack,,,,,,
 Dragonite,51,stat_alignment,5,Brave,1.4%,Attack,Speed,,,,,,
@@ -39,7 +39,7 @@ Dragonite,51,stat_alignment,7,Careful,0.9%,Sp. Def,Sp. Atk,,,,,,
 Dragonite,51,stat_alignment,8,Mild,0.6%,Sp. Atk,Defense,,,,,,
 Dragonite,51,stat_alignment,9,Impish,0.6%,Defense,Sp. Atk,,,,,,
 Dragonite,51,stat_alignment,10,Calm,0.4%,Sp. Def,Attack,,,,,,
-Dragonite,51,stat_points,1,,20.3%,,,2,0,0,32,0,32
+Dragonite,51,stat_points,1,,20.2%,,,2,0,0,32,0,32
 Dragonite,51,stat_points,2,,12.1%,,,2,32,0,0,0,32
 Dragonite,51,stat_points,3,,2.8%,,,32,32,0,0,0,2
 Dragonite,51,stat_points,4,,2.5%,,,32,0,0,32,0,2

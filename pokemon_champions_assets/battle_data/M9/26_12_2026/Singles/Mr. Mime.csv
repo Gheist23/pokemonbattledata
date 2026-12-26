@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Mr. Mime,263,move,1,Dazzling Gleam,63.4%,,,,,,,,
-Mr. Mime,263,move,2,Psychic,47.2%,,,,,,,,
+Mr. Mime,263,move,1,Dazzling Gleam,63.0%,,,,,,,,
+Mr. Mime,263,move,2,Psychic,47.3%,,,,,,,,
 Mr. Mime,263,move,3,Mystical Fire,38.9%,,,,,,,,
 Mr. Mime,263,move,4,Icy Wind,26.4%,,,,,,,,
-Mr. Mime,263,move,5,Encore,20.3%,,,,,,,,
-Mr. Mime,263,move,6,Thunderbolt,15.0%,,,,,,,,
+Mr. Mime,263,move,5,Encore,20.2%,,,,,,,,
+Mr. Mime,263,move,6,Thunderbolt,14.8%,,,,,,,,
 Mr. Mime,263,move,7,Focus Blast,14.4%,,,,,,,,
-Mr. Mime,263,move,8,Reflect,14.0%,,,,,,,,
+Mr. Mime,263,move,8,Reflect,14.2%,,,,,,,,
 Mr. Mime,263,move,9,Light Screen,12.6%,,,,,,,,
-Mr. Mime,263,move,10,Calm Mind,12.0%,,,,,,,,
+Mr. Mime,263,move,10,Calm Mind,12.2%,,,,,,,,
 Mr. Mime,263,held_item,1,Focus Sash,18.0%,,,,,,,,
-Mr. Mime,263,held_item,2,Choice Scarf,12.8%,,,,,,,,
-Mr. Mime,263,held_item,3,Assault Vest,10.0%,,,,,,,,
-Mr. Mime,263,held_item,4,Weakness Policy,6.4%,,,,,,,,
-Mr. Mime,263,held_item,5,Sitrus Berry,6.0%,,,,,,,,
+Mr. Mime,263,held_item,2,Choice Scarf,12.6%,,,,,,,,
+Mr. Mime,263,held_item,3,Assault Vest,9.9%,,,,,,,,
+Mr. Mime,263,held_item,4,Weakness Policy,6.3%,,,,,,,,
+Mr. Mime,263,held_item,5,Sitrus Berry,5.9%,,,,,,,,
 Mr. Mime,263,held_item,6,Leftovers,5.8%,,,,,,,,
 Mr. Mime,263,held_item,7,Choice Specs,5.6%,,,,,,,,
-Mr. Mime,263,held_item,8,Life Orb,5.2%,,,,,,,,
+Mr. Mime,263,held_item,8,Life Orb,5.1%,,,,,,,,
 Mr. Mime,263,held_item,9,Light Clay,4.7%,,,,,,,,
 Mr. Mime,263,held_item,10,Bright Powder,3.7%,,,,,,,,
 Mr. Mime,263,teammate,1,Garchomp,,,,,,,,,
@@ -26,29 +26,29 @@ Mr. Mime,263,teammate,4,Dragonite,,,,,,,,,
 Mr. Mime,263,teammate,5,Regieleki,,,,,,,,,
 Mr. Mime,263,teammate,6,Primarina,,,,,,,,,
 Mr. Mime,263,teammate,7,Cinderace,,,,,,,,,
-Mr. Mime,263,teammate,8,Grafaiai,,,,,,,,,
-Mr. Mime,263,teammate,9,Scolipede,,,,,,,,,
-Mr. Mime,263,teammate,10,Charizard,,,,,,,,,
-Mr. Mime,263,stat_alignment,1,Modest,44.2%,Sp. Atk,Attack,,,,,,
-Mr. Mime,263,stat_alignment,2,Calm,19.0%,Sp. Def,Attack,,,,,,
-Mr. Mime,263,stat_alignment,3,Timid,16.5%,Speed,Attack,,,,,,
-Mr. Mime,263,stat_alignment,4,Bold,13.5%,Defense,Attack,,,,,,
-Mr. Mime,263,stat_alignment,5,Mild,2.2%,Sp. Atk,Defense,,,,,,
+Mr. Mime,263,teammate,8,Charizard,,,,,,,,,
+Mr. Mime,263,teammate,9,Grafaiai,,,,,,,,,
+Mr. Mime,263,teammate,10,Scolipede,,,,,,,,,
+Mr. Mime,263,stat_alignment,1,Modest,44.1%,Sp. Atk,Attack,,,,,,
+Mr. Mime,263,stat_alignment,2,Calm,18.9%,Sp. Def,Attack,,,,,,
+Mr. Mime,263,stat_alignment,3,Timid,16.6%,Speed,Attack,,,,,,
+Mr. Mime,263,stat_alignment,4,Bold,13.7%,Defense,Attack,,,,,,
+Mr. Mime,263,stat_alignment,5,Mild,2.1%,Sp. Atk,Defense,,,,,,
 Mr. Mime,263,stat_alignment,6,Jolly,1.5%,Speed,Sp. Atk,,,,,,
-Mr. Mime,263,stat_alignment,7,Quiet,0.8%,Sp. Atk,Speed,,,,,,
+Mr. Mime,263,stat_alignment,7,Quiet,0.7%,Sp. Atk,Speed,,,,,,
 Mr. Mime,263,stat_alignment,8,Sassy,0.6%,Sp. Def,Speed,,,,,,
 Mr. Mime,263,stat_alignment,9,Gentle,0.5%,Sp. Def,Defense,,,,,,
 Mr. Mime,263,stat_alignment,10,Impish,0.4%,Defense,Sp. Atk,,,,,,
-Mr. Mime,263,stat_points,1,,33.7%,,,2,0,0,32,0,32
-Mr. Mime,263,stat_points,2,,4.5%,,,0,0,0,32,2,32
+Mr. Mime,263,stat_points,1,,33.5%,,,2,0,0,32,0,32
+Mr. Mime,263,stat_points,2,,4.8%,,,0,0,0,32,2,32
 Mr. Mime,263,stat_points,3,,4.0%,,,32,0,2,0,32,0
-Mr. Mime,263,stat_points,4,,3.4%,,,0,0,0,32,0,32
-Mr. Mime,263,stat_points,5,,3.2%,,,32,0,0,0,32,2
-Mr. Mime,263,stat_points,6,,3.2%,,,32,0,32,0,2,0
-Mr. Mime,263,stat_points,7,,3.1%,,,2,0,0,32,32,0
-Mr. Mime,263,stat_points,8,,2.9%,,,0,0,2,32,0,32
-Mr. Mime,263,stat_points,9,,2.4%,,,32,0,32,0,0,2
+Mr. Mime,263,stat_points,4,,3.4%,,,32,0,32,0,2,0
+Mr. Mime,263,stat_points,5,,3.4%,,,0,0,0,32,0,32
+Mr. Mime,263,stat_points,6,,3.2%,,,32,0,0,0,32,2
+Mr. Mime,263,stat_points,7,,3.2%,,,2,0,0,32,32,0
+Mr. Mime,263,stat_points,8,,2.8%,,,0,0,2,32,0,32
+Mr. Mime,263,stat_points,9,,2.3%,,,32,0,32,0,0,2
 Mr. Mime,263,stat_points,10,,2.3%,,,32,0,0,0,2,32
-Mr. Mime,263,ability,1,Filter,59.2%,,,,,,,,
+Mr. Mime,263,ability,1,Filter,58.9%,,,,,,,,
 Mr. Mime,263,ability,2,Soundproof,21.5%,,,,,,,,
-Mr. Mime,263,ability,3,Technician,19.3%,,,,,,,,
+Mr. Mime,263,ability,3,Technician,19.5%,,,,,,,,

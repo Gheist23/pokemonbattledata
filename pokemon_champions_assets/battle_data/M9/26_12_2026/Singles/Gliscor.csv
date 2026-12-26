@@ -1,9 +1,9 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Gliscor,20,move,1,Earthquake,92.9%,,,,,,,,
 Gliscor,20,move,2,Protect,91.6%,,,,,,,,
-Gliscor,20,move,3,Toxic,83.1%,,,,,,,,
+Gliscor,20,move,3,Toxic,83.0%,,,,,,,,
 Gliscor,20,move,4,Substitute,46.4%,,,,,,,,
-Gliscor,20,move,5,U-turn,23.2%,,,,,,,,
+Gliscor,20,move,5,U-turn,23.1%,,,,,,,,
 Gliscor,20,move,6,Stealth Rock,16.1%,,,,,,,,
 Gliscor,20,move,7,Toxic Spikes,7.9%,,,,,,,,
 Gliscor,20,move,8,Throat Chop,7.6%,,,,,,,,
@@ -30,7 +30,7 @@ Gliscor,20,teammate,8,Corviknight,,,,,,,,,
 Gliscor,20,teammate,9,Salamence,,,,,,,,,
 Gliscor,20,teammate,10,Latios,,,,,,,,,
 Gliscor,20,stat_alignment,1,Impish,49.8%,Defense,Sp. Atk,,,,,,
-Gliscor,20,stat_alignment,2,Careful,26.9%,Sp. Def,Sp. Atk,,,,,,
+Gliscor,20,stat_alignment,2,Careful,27.0%,Sp. Def,Sp. Atk,,,,,,
 Gliscor,20,stat_alignment,3,Jolly,15.1%,Speed,Sp. Atk,,,,,,
 Gliscor,20,stat_alignment,4,Adamant,5.5%,Attack,Sp. Atk,,,,,,
 Gliscor,20,stat_alignment,5,Bold,1.0%,Defense,Attack,,,,,,
@@ -40,7 +40,7 @@ Gliscor,20,stat_alignment,8,Sassy,0.2%,Sp. Def,Speed,,,,,,
 Gliscor,20,stat_alignment,9,Timid,0.2%,Speed,Attack,,,,,,
 Gliscor,20,stat_alignment,10,Brave,0.1%,Attack,Speed,,,,,,
 Gliscor,20,stat_points,1,,9.4%,,,29,0,15,0,22,0
-Gliscor,20,stat_points,2,,8.0%,,,32,0,32,0,2,0
+Gliscor,20,stat_points,2,,7.9%,,,32,0,32,0,2,0
 Gliscor,20,stat_points,3,,6.1%,,,29,0,5,0,32,0
 Gliscor,20,stat_points,4,,4.2%,,,27,0,15,0,24,0
 Gliscor,20,stat_points,5,,3.3%,,,32,0,2,0,32,0

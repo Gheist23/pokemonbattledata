@@ -10,21 +10,23 @@
 //
 // Usage: node tools/deploy.mjs [--project-name <name>] [--keep <relative/path>]
 //        [--exclude <relative/path>] [--dry-run] [-- <extra wrangler args>]
+//        node tools/deploy.mjs --restore-only   put back what a killed deploy left parked
 
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readdirSync, renameSync, rmSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, renameSync, rmSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { excludedPathsFor } from "./pages-excludes.mjs";
 
 const cwd = process.cwd();
 const parkRoot = join(cwd, ".wrangler", "deploy-excluded");
+const strandedRoot = join(cwd, ".wrangler", "deploy-stranded");
 const pagesFileLimit = 20000;
 
-// What a deployment leaves out, shared with the Pages build so the two cannot publish
-// different sites (tools/pages-excludes.mjs).
-const defaultExcludedPaths = excludedPathsFor((dir) => readdirSync(dir), cwd.split(/[\\/]/).join("/"));
-
 function parseArgs(argv) {
+  // What a deployment leaves out, shared with the Pages build so the two cannot publish
+  // different sites (tools/pages-excludes.mjs). Read only after putBackParked(): the dated
+  // snapshots are chosen by listing the tree, and one that is still parked is not in it.
+  const defaultExcludedPaths = excludedPathsFor((dir) => readdirSync(dir), cwd.split(/[\\/]/).join("/"));
   const options = { projectName: "pokemonbattledata", excluded: [...defaultExcludedPaths], extra: [], dryRun: false };
   for (let index = 0; index < argv.length; index += 1) {
     const arg = argv[index];
@@ -92,19 +94,45 @@ function move(from, to) {
   renameSync(from, to);
 }
 
-// Anything still parked belongs to an interrupted run; put it back before doing
-// anything else so a crashed deploy can never leave the tree incomplete.
-function restore(relativePath) {
-  const parked = parkedPathFor(relativePath);
-  if (!existsSync(parked)) return false;
-  const live = livePathFor(relativePath);
-  if (existsSync(live)) {
-    console.error(`DEPLOY: ${relativePath} exists in both places; leaving the parked copy at ${parked}`);
-    return false;
+// Every file under a path, unlike countFiles, which skips what wrangler skips.
+function filesUnder(path) {
+  if (!statSync(path).isDirectory()) return 1;
+  return readdirSync(path).reduce((total, name) => total + filesUnder(join(path, name)), 0);
+}
+
+// Moves back whatever the live tree does not have, and only that: a folder that exists on
+// both sides is entered rather than skipped. Returns how many files it moved.
+function putBack(parked, live) {
+  if (!existsSync(live)) {
+    const files = filesUnder(parked);
+    if (files) move(parked, live);
+    return files;
   }
-  move(parked, live);
-  console.log(`DEPLOY: restored ${relativePath}`);
-  return true;
+  if (!statSync(parked).isDirectory() || !statSync(live).isDirectory()) return 0;
+  return readdirSync(parked).reduce((total, name) => total + putBack(join(parked, name), join(live, name)), 0);
+}
+
+// Anything parked belongs to this run or to one that was killed mid-upload; either way the
+// live tree gets back every file it is missing.
+//
+// A file that is ALSO live stays as it is, and its parked copy is moved to
+// .wrangler/deploy-stranded, never deleted and never left behind. Left behind, it broke every
+// later deploy: a deploy died on 24 Dec 2026 with 16 snapshots parked, the publisher then wrote
+// those snapshots afresh, and parking them again is a rename onto a folder that is not empty --
+// EPERM, exit 1, on every publish until 26 Dec 2026.
+function putBackParked() {
+  if (!existsSync(parkRoot)) return;
+  const restored = putBack(parkRoot, cwd);
+  if (restored) console.log(`DEPLOY: put back ${restored.toLocaleString()} parked file(s)`);
+  if (!existsSync(parkRoot)) return;
+  const stranded = filesUnder(parkRoot);
+  if (stranded) {
+    const aside = join(strandedRoot, new Date().toISOString().replace(/[:.]/g, "-"));
+    move(parkRoot, aside);
+    console.log(`DEPLOY: ${stranded.toLocaleString()} parked file(s) were already back in the tree; moved the spare copies to ${aside}`);
+  } else {
+    rmSync(parkRoot, { recursive: true, force: true });     // empty folders only
+  }
 }
 
 function park(relativePath) {
@@ -116,17 +144,15 @@ function park(relativePath) {
   return true;
 }
 
+putBackParked();
+if (process.argv.includes("--restore-only")) process.exit(0);
+
 const options = parseArgs(process.argv.slice(2));
 const excluded = options.excluded.filter(Boolean);
 
-for (const relativePath of excluded) restore(relativePath);
-
-const parked = [];
 let status = 1;
 try {
-  for (const relativePath of excluded) {
-    if (park(relativePath)) parked.push(relativePath);
-  }
+  for (const relativePath of excluded) park(relativePath);
 
   const fileCount = countFiles(cwd, { applyRootIgnores: true });
   console.log(`DEPLOY: uploading ${fileCount.toLocaleString()} files (Cloudflare Pages allows ${pagesFileLimit.toLocaleString()})`);
@@ -151,10 +177,7 @@ try {
     status = result.status ?? 1;
   }
 } finally {
-  for (const relativePath of parked.reverse()) restore(relativePath);
-  // Restoring leaves the empty parent chain behind; drop it, but only once no
-  // parked file is left to lose.
-  if (existsSync(parkRoot) && countFiles(parkRoot) === 0) rmSync(parkRoot, { recursive: true, force: true });
+  putBackParked();
 }
 
 process.exit(status);

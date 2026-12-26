@@ -2,9 +2,9 @@ pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_point
 Tauros,261,move,1,Earthquake,45.1%,,,,,,,,
 Tauros,261,move,2,Iron Head,35.8%,,,,,,,,
 Tauros,261,move,3,Ice Beam,32.3%,,,,,,,,
-Tauros,261,move,4,Fire Blast,30.1%,,,,,,,,
+Tauros,261,move,4,Fire Blast,30.0%,,,,,,,,
 Tauros,261,move,5,Close Combat,29.4%,,,,,,,,
-Tauros,261,move,6,Rock Slide,29.1%,,,,,,,,
+Tauros,261,move,6,Rock Slide,29.0%,,,,,,,,
 Tauros,261,move,7,Throat Chop,28.0%,,,,,,,,
 Tauros,261,move,8,Raging Bull,26.4%,,,,,,,,
 Tauros,261,move,9,Body Slam,20.4%,,,,,,,,
@@ -29,17 +29,17 @@ Tauros,261,teammate,7,Swampert,,,,,,,,,
 Tauros,261,teammate,8,Garchomp,,,,,,,,,
 Tauros,261,teammate,9,Pidgeot,,,,,,,,,
 Tauros,261,teammate,10,Golisopod,,,,,,,,,
-Tauros,261,stat_alignment,1,Jolly,34.2%,Speed,Sp. Atk,,,,,,
+Tauros,261,stat_alignment,1,Jolly,34.1%,Speed,Sp. Atk,,,,,,
 Tauros,261,stat_alignment,2,Naive,20.8%,Speed,Sp. Def,,,,,,
-Tauros,261,stat_alignment,3,Adamant,19.1%,Attack,Sp. Atk,,,,,,
+Tauros,261,stat_alignment,3,Adamant,19.2%,Attack,Sp. Atk,,,,,,
 Tauros,261,stat_alignment,4,Modest,9.2%,Sp. Atk,Attack,,,,,,
 Tauros,261,stat_alignment,5,Rash,4.9%,Sp. Atk,Sp. Def,,,,,,
 Tauros,261,stat_alignment,6,Timid,3.8%,Speed,Attack,,,,,,
 Tauros,261,stat_alignment,7,Hasty,1.9%,Speed,Defense,,,,,,
-Tauros,261,stat_alignment,8,Naughty,1.9%,Attack,Sp. Def,,,,,,
+Tauros,261,stat_alignment,8,Naughty,1.8%,Attack,Sp. Def,,,,,,
 Tauros,261,stat_alignment,9,Mild,1.8%,Sp. Atk,Defense,,,,,,
 Tauros,261,stat_alignment,10,Impish,0.8%,Defense,Sp. Atk,,,,,,
-Tauros,261,stat_points,1,,29.0%,,,2,32,0,0,0,32
+Tauros,261,stat_points,1,,29.1%,,,2,32,0,0,0,32
 Tauros,261,stat_points,2,,8.3%,,,0,2,0,32,0,32
 Tauros,261,stat_points,3,,5.7%,,,2,0,0,32,0,32
 Tauros,261,stat_points,4,,4.9%,,,0,0,7,32,0,27
@@ -51,4 +51,4 @@ Tauros,261,stat_points,9,,3.5%,,,1,0,1,32,0,32
 Tauros,261,stat_points,10,,3.4%,,,0,0,2,32,0,32
 Tauros,261,ability,1,Sheer Force,75.4%,,,,,,,,
 Tauros,261,ability,2,Intimidate,23.1%,,,,,,,,
-Tauros,261,ability,3,Anger Point,1.4%,,,,,,,,
+Tauros,261,ability,3,Anger Point,1.5%,,,,,,,,

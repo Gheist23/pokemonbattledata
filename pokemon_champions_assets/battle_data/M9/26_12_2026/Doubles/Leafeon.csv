@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Leafeon,220,move,1,Solar Blade,63.7%,,,,,,,,
 Leafeon,220,move,2,Leaf Blade,63.2%,,,,,,,,
-Leafeon,220,move,3,Knock Off,53.7%,,,,,,,,
-Leafeon,220,move,4,Play Rough,51.0%,,,,,,,,
+Leafeon,220,move,3,Knock Off,53.6%,,,,,,,,
+Leafeon,220,move,4,Play Rough,50.9%,,,,,,,,
 Leafeon,220,move,5,Detect,34.5%,,,,,,,,
 Leafeon,220,move,6,X-Scissor,31.4%,,,,,,,,
 Leafeon,220,move,7,Protect,24.6%,,,,,,,,
 Leafeon,220,move,8,Swords Dance,9.2%,,,,,,,,
 Leafeon,220,move,9,Quick Attack,6.0%,,,,,,,,
-Leafeon,220,move,10,Leech Seed,5.3%,,,,,,,,
+Leafeon,220,move,10,Leech Seed,5.4%,,,,,,,,
 Leafeon,220,held_item,1,Life Orb,28.4%,,,,,,,,
 Leafeon,220,held_item,2,Miracle Seed,11.8%,,,,,,,,
 Leafeon,220,held_item,3,Choice Band,11.0%,,,,,,,,
@@ -17,7 +17,7 @@ Leafeon,220,held_item,5,Assault Vest,7.8%,,,,,,,,
 Leafeon,220,held_item,6,Scope Lens,5.0%,,,,,,,,
 Leafeon,220,held_item,7,Rocky Helmet,3.9%,,,,,,,,
 Leafeon,220,held_item,8,Sitrus Berry,2.7%,,,,,,,,
-Leafeon,220,held_item,9,Muscle Band,2.5%,,,,,,,,
+Leafeon,220,held_item,9,Muscle Band,2.6%,,,,,,,,
 Leafeon,220,held_item,10,Occa Berry,2.1%,,,,,,,,
 Leafeon,220,teammate,1,Charizard,,,,,,,,,
 Leafeon,220,teammate,2,Sylveon,,,,,,,,,
@@ -35,13 +35,13 @@ Leafeon,220,stat_alignment,3,Brave,5.2%,Attack,Speed,,,,,,
 Leafeon,220,stat_alignment,4,Careful,3.9%,Sp. Def,Sp. Atk,,,,,,
 Leafeon,220,stat_alignment,5,Lonely,3.9%,Attack,Defense,,,,,,
 Leafeon,220,stat_alignment,6,Bold,2.9%,Defense,Attack,,,,,,
-Leafeon,220,stat_alignment,7,Naive,2.1%,Speed,Sp. Def,,,,,,
+Leafeon,220,stat_alignment,7,Naive,2.0%,Speed,Sp. Def,,,,,,
 Leafeon,220,stat_alignment,8,Impish,1.6%,Defense,Sp. Atk,,,,,,
 Leafeon,220,stat_alignment,9,Serious,1.0%,,,,,,,,
 Leafeon,220,stat_alignment,10,Naughty,0.7%,Attack,Sp. Def,,,,,,
 Leafeon,220,stat_points,1,,25.0%,,,2,32,0,0,0,32
 Leafeon,220,stat_points,2,,6.7%,,,0,32,0,0,2,32
-Leafeon,220,stat_points,3,,5.1%,,,0,32,2,0,0,32
+Leafeon,220,stat_points,3,,5.0%,,,0,32,2,0,0,32
 Leafeon,220,stat_points,4,,4.6%,,,32,32,0,0,2,0
 Leafeon,220,stat_points,5,,3.4%,,,9,32,0,0,25,0
 Leafeon,220,stat_points,6,,3.1%,,,32,0,32,0,2,0

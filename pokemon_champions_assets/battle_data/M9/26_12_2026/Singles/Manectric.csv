@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Manectric,196,move,1,Volt Switch,89.9%,,,,,,,,
 Manectric,196,move,2,Thunderbolt,88.6%,,,,,,,,
-Manectric,196,move,3,Overheat,65.1%,,,,,,,,
+Manectric,196,move,3,Overheat,65.0%,,,,,,,,
 Manectric,196,move,4,Snarl,46.8%,,,,,,,,
 Manectric,196,move,5,Flamethrower,33.2%,,,,,,,,
 Manectric,196,move,6,Protect,11.7%,,,,,,,,
@@ -49,6 +49,6 @@ Manectric,196,stat_points,7,,1.2%,,,0,0,1,32,1,32
 Manectric,196,stat_points,8,,1.2%,,,0,0,0,32,0,32
 Manectric,196,stat_points,9,,0.9%,,,0,0,32,32,0,2
 Manectric,196,stat_points,10,,0.8%,,,0,2,0,32,0,32
-Manectric,196,ability,1,Lightning Rod,89.6%,,,,,,,,
+Manectric,196,ability,1,Lightning Rod,89.5%,,,,,,,,
 Manectric,196,ability,2,Static,9.3%,,,,,,,,
-Manectric,196,ability,3,Minus,1.1%,,,,,,,,
+Manectric,196,ability,3,Minus,1.2%,,,,,,,,

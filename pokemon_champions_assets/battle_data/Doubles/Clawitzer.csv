@@ -1,5 +1,5 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Clawitzer,184,move,1,Aura Sphere,84.2%,,,,,,,,
+Clawitzer,184,move,1,Aura Sphere,84.1%,,,,,,,,
 Clawitzer,184,move,2,Water Pulse,82.6%,,,,,,,,
 Clawitzer,184,move,3,Dark Pulse,81.6%,,,,,,,,
 Clawitzer,184,move,4,Protect,43.7%,,,,,,,,
@@ -8,8 +8,8 @@ Clawitzer,184,move,6,Ice Beam,24.1%,,,,,,,,
 Clawitzer,184,move,7,Terrain Pulse,15.7%,,,,,,,,
 Clawitzer,184,move,8,Heal Pulse,9.0%,,,,,,,,
 Clawitzer,184,move,9,Sludge Bomb,5.7%,,,,,,,,
-Clawitzer,184,move,10,Surf,3.6%,,,,,,,,
-Clawitzer,184,held_item,1,Life Orb,35.2%,,,,,,,,
+Clawitzer,184,move,10,Surf,3.5%,,,,,,,,
+Clawitzer,184,held_item,1,Life Orb,35.1%,,,,,,,,
 Clawitzer,184,held_item,2,Expert Belt,23.3%,,,,,,,,
 Clawitzer,184,held_item,3,Choice Specs,9.5%,,,,,,,,
 Clawitzer,184,held_item,4,Assault Vest,8.7%,,,,,,,,
@@ -30,7 +30,7 @@ Clawitzer,184,teammate,8,Camerupt,,,,,,,,,
 Clawitzer,184,teammate,9,Whimsicott,,,,,,,,,
 Clawitzer,184,teammate,10,Archaludon,,,,,,,,,
 Clawitzer,184,stat_alignment,1,Quiet,49.1%,Sp. Atk,Speed,,,,,,
-Clawitzer,184,stat_alignment,2,Modest,40.3%,Sp. Atk,Attack,,,,,,
+Clawitzer,184,stat_alignment,2,Modest,40.2%,Sp. Atk,Attack,,,,,,
 Clawitzer,184,stat_alignment,3,Timid,5.7%,Speed,Attack,,,,,,
 Clawitzer,184,stat_alignment,4,Calm,1.5%,Sp. Def,Attack,,,,,,
 Clawitzer,184,stat_alignment,5,Bold,1.0%,Defense,Attack,,,,,,
@@ -47,6 +47,6 @@ Clawitzer,184,stat_points,5,,2.7%,,,0,0,2,32,32,0
 Clawitzer,184,stat_points,6,,2.7%,,,0,0,18,32,16,0
 Clawitzer,184,stat_points,7,,2.4%,,,2,0,0,32,32,0
 Clawitzer,184,stat_points,8,,2.1%,,,32,0,0,32,0,2
-Clawitzer,184,stat_points,9,,1.8%,,,2,0,32,32,0,0
+Clawitzer,184,stat_points,9,,1.9%,,,2,0,32,32,0,0
 Clawitzer,184,stat_points,10,,1.7%,,,0,0,0,32,2,32
 Clawitzer,184,ability,1,Mega Launcher,100.0%,,,,,,,,

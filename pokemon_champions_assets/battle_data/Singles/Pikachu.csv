@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pikachu,194,move,1,Thunderbolt,40.8%,,,,,,,,
 Pikachu,194,move,2,Quick Attack,35.6%,,,,,,,,
-Pikachu,194,move,3,Volt Tackle,33.5%,,,,,,,,
+Pikachu,194,move,3,Volt Tackle,33.4%,,,,,,,,
 Pikachu,194,move,4,Surf,30.5%,,,,,,,,
 Pikachu,194,move,5,Endeavor,28.0%,,,,,,,,
 Pikachu,194,move,6,Fake Out,27.4%,,,,,,,,
-Pikachu,194,move,7,Grass Knot,25.8%,,,,,,,,
+Pikachu,194,move,7,Grass Knot,25.9%,,,,,,,,
 Pikachu,194,move,8,Encore,20.9%,,,,,,,,
 Pikachu,194,move,9,Alluring Voice,19.4%,,,,,,,,
 Pikachu,194,move,10,Nuzzle,16.2%,,,,,,,,
-Pikachu,194,held_item,1,Light Ball,60.7%,,,,,,,,
+Pikachu,194,held_item,1,Light Ball,60.6%,,,,,,,,
 Pikachu,194,held_item,2,Focus Sash,28.8%,,,,,,,,
 Pikachu,194,held_item,3,Lum Berry,6.9%,,,,,,,,
 Pikachu,194,held_item,4,Choice Scarf,0.4%,,,,,,,,
@@ -32,7 +32,7 @@ Pikachu,194,teammate,10,Gyarados,,,,,,,,,
 Pikachu,194,stat_alignment,1,Timid,30.7%,Speed,Attack,,,,,,
 Pikachu,194,stat_alignment,2,Jolly,24.6%,Speed,Sp. Atk,,,,,,
 Pikachu,194,stat_alignment,3,Modest,12.2%,Sp. Atk,Attack,,,,,,
-Pikachu,194,stat_alignment,4,Naive,7.0%,Speed,Sp. Def,,,,,,
+Pikachu,194,stat_alignment,4,Naive,7.1%,Speed,Sp. Def,,,,,,
 Pikachu,194,stat_alignment,5,Adamant,6.1%,Attack,Sp. Atk,,,,,,
 Pikachu,194,stat_alignment,6,Brave,5.9%,Attack,Speed,,,,,,
 Pikachu,194,stat_alignment,7,Hasty,5.9%,Speed,Defense,,,,,,
@@ -43,7 +43,7 @@ Pikachu,194,stat_points,1,,28.8%,,,2,0,0,32,0,32
 Pikachu,194,stat_points,2,,19.8%,,,2,32,0,0,0,32
 Pikachu,194,stat_points,3,,9.8%,,,1,0,1,32,0,32
 Pikachu,194,stat_points,4,,4.4%,,,0,32,2,0,0,32
-Pikachu,194,stat_points,5,,3.9%,,,1,32,1,0,0,32
+Pikachu,194,stat_points,5,,4.0%,,,1,32,1,0,0,32
 Pikachu,194,stat_points,6,,3.4%,,,0,32,2,32,0,0
 Pikachu,194,stat_points,7,,3.2%,,,0,32,0,2,0,32
 Pikachu,194,stat_points,8,,2.8%,,,0,32,0,0,0,32

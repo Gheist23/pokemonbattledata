@@ -1,11 +1,11 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Farfetch’d,271,move,1,Leaf Blade,71.1%,,,,,,,,
+Farfetch’d,271,move,1,Leaf Blade,71.0%,,,,,,,,
 Farfetch’d,271,move,2,Brave Bird,65.6%,,,,,,,,
 Farfetch’d,271,move,3,First Impression,58.5%,,,,,,,,
 Farfetch’d,271,move,4,Slash,47.0%,,,,,,,,
 Farfetch’d,271,move,5,Close Combat,37.3%,,,,,,,,
 Farfetch’d,271,move,6,Night Slash,20.9%,,,,,,,,
-Farfetch’d,271,move,7,Quick Attack,17.6%,,,,,,,,
+Farfetch’d,271,move,7,Quick Attack,17.5%,,,,,,,,
 Farfetch’d,271,move,8,Knock Off,13.2%,,,,,,,,
 Farfetch’d,271,move,9,Flail,11.7%,,,,,,,,
 Farfetch’d,271,move,10,Feint,10.4%,,,,,,,,
@@ -34,7 +34,7 @@ Farfetch’d,271,stat_alignment,2,Jolly,22.6%,Speed,Sp. Atk,,,,,,
 Farfetch’d,271,stat_alignment,3,Lonely,10.5%,Attack,Defense,,,,,,
 Farfetch’d,271,stat_alignment,4,Brave,2.0%,Attack,Speed,,,,,,
 Farfetch’d,271,stat_alignment,5,Naughty,1.7%,Attack,Sp. Def,,,,,,
-Farfetch’d,271,stat_alignment,6,Hasty,1.4%,Speed,Defense,,,,,,
+Farfetch’d,271,stat_alignment,6,Hasty,1.3%,Speed,Defense,,,,,,
 Farfetch’d,271,stat_alignment,7,Naive,0.8%,Speed,Sp. Def,,,,,,
 Farfetch’d,271,stat_alignment,8,Impish,0.6%,Defense,Sp. Atk,,,,,,
 Farfetch’d,271,stat_alignment,9,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
@@ -46,7 +46,7 @@ Farfetch’d,271,stat_points,4,,5.4%,,,0,32,0,0,0,32
 Farfetch’d,271,stat_points,5,,3.6%,,,32,32,0,0,0,2
 Farfetch’d,271,stat_points,6,,2.8%,,,26,32,0,0,0,8
 Farfetch’d,271,stat_points,7,,2.2%,,,32,2,0,0,0,32
-Farfetch’d,271,stat_points,8,,1.9%,,,0,32,0,2,0,32
+Farfetch’d,271,stat_points,8,,1.8%,,,0,32,0,2,0,32
 Farfetch’d,271,stat_points,9,,1.7%,,,32,0,2,0,0,32
 Farfetch’d,271,stat_points,10,,1.6%,,,0,32,2,0,0,32
 Farfetch’d,271,ability,1,Defiant,84.0%,,,,,,,,

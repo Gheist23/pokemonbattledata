@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Houndoom,191,move,1,Heat Wave,91.1%,,,,,,,,
-Houndoom,191,move,2,Dark Pulse,84.7%,,,,,,,,
-Houndoom,191,move,3,Protect,81.1%,,,,,,,,
+Houndoom,191,move,2,Dark Pulse,84.6%,,,,,,,,
+Houndoom,191,move,3,Protect,81.0%,,,,,,,,
 Houndoom,191,move,4,Scorching Sands,36.8%,,,,,,,,
 Houndoom,191,move,5,Solar Beam,16.0%,,,,,,,,
 Houndoom,191,move,6,Snarl,15.1%,,,,,,,,
@@ -39,9 +39,9 @@ Houndoom,191,stat_alignment,7,Quiet,1.1%,Sp. Atk,Speed,,,,,,
 Houndoom,191,stat_alignment,8,Naive,1.0%,Speed,Sp. Def,,,,,,
 Houndoom,191,stat_alignment,9,Relaxed,0.4%,Defense,Speed,,,,,,
 Houndoom,191,stat_alignment,10,Sassy,0.3%,Sp. Def,Speed,,,,,,
-Houndoom,191,stat_points,1,,50.3%,,,2,0,0,32,0,32
+Houndoom,191,stat_points,1,,50.4%,,,2,0,0,32,0,32
 Houndoom,191,stat_points,2,,7.5%,,,1,0,1,32,0,32
-Houndoom,191,stat_points,3,,6.5%,,,0,0,2,32,0,32
+Houndoom,191,stat_points,3,,6.4%,,,0,0,2,32,0,32
 Houndoom,191,stat_points,4,,5.3%,,,0,0,0,32,2,32
 Houndoom,191,stat_points,5,,3.4%,,,1,0,0,32,1,32
 Houndoom,191,stat_points,6,,2.1%,,,0,0,0,32,0,32
@@ -49,6 +49,6 @@ Houndoom,191,stat_points,7,,1.1%,,,32,0,0,32,0,2
 Houndoom,191,stat_points,8,,1.0%,,,2,0,32,32,0,0
 Houndoom,191,stat_points,9,,0.8%,,,6,0,0,32,0,28
 Houndoom,191,stat_points,10,,0.8%,,,0,0,2,32,32,0
-Houndoom,191,ability,1,Flash Fire,90.0%,,,,,,,,
+Houndoom,191,ability,1,Flash Fire,89.9%,,,,,,,,
 Houndoom,191,ability,2,Unnerve,6.7%,,,,,,,,
 Houndoom,191,ability,3,Early Bird,3.4%,,,,,,,,

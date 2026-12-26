@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Crabominable,180,move,1,Drain Punch,80.1%,,,,,,,,
 Crabominable,180,move,2,Ice Hammer,74.3%,,,,,,,,
-Crabominable,180,move,3,Protect,59.7%,,,,,,,,
+Crabominable,180,move,3,Protect,59.6%,,,,,,,,
 Crabominable,180,move,4,Mach Punch,53.7%,,,,,,,,
 Crabominable,180,move,5,Thunder Punch,29.1%,,,,,,,,
-Crabominable,180,move,6,Ice Punch,16.2%,,,,,,,,
+Crabominable,180,move,6,Ice Punch,16.1%,,,,,,,,
 Crabominable,180,move,7,Close Combat,16.1%,,,,,,,,
 Crabominable,180,move,8,Wide Guard,15.1%,,,,,,,,
 Crabominable,180,move,9,Knock Off,11.4%,,,,,,,,
@@ -22,15 +22,15 @@ Crabominable,180,held_item,10,Iron Ball,0.5%,,,,,,,,
 Crabominable,180,teammate,1,Farigiraf,,,,,,,,,
 Crabominable,180,teammate,2,Camerupt,,,,,,,,,
 Crabominable,180,teammate,3,Incineroar,,,,,,,,,
-Crabominable,180,teammate,4,Rillaboom,,,,,,,,,
-Crabominable,180,teammate,5,Indeedee-F,,,,,,,,,
+Crabominable,180,teammate,4,Indeedee-F,,,,,,,,,
+Crabominable,180,teammate,5,Rillaboom,,,,,,,,,
 Crabominable,180,teammate,6,Torkoal,,,,,,,,,
 Crabominable,180,teammate,7,Primarina,,,,,,,,,
 Crabominable,180,teammate,8,Mr. Rime,,,,,,,,,
 Crabominable,180,teammate,9,Heatran,,,,,,,,,
 Crabominable,180,teammate,10,Sinistcha,,,,,,,,,
-Crabominable,180,stat_alignment,1,Brave,76.3%,Attack,Speed,,,,,,
-Crabominable,180,stat_alignment,2,Adamant,14.4%,Attack,Sp. Atk,,,,,,
+Crabominable,180,stat_alignment,1,Brave,76.2%,Attack,Speed,,,,,,
+Crabominable,180,stat_alignment,2,Adamant,14.5%,Attack,Sp. Atk,,,,,,
 Crabominable,180,stat_alignment,3,Careful,2.2%,Sp. Def,Sp. Atk,,,,,,
 Crabominable,180,stat_alignment,4,Impish,2.1%,Defense,Sp. Atk,,,,,,
 Crabominable,180,stat_alignment,5,Sassy,2.0%,Sp. Def,Speed,,,,,,
@@ -40,7 +40,7 @@ Crabominable,180,stat_alignment,8,Lonely,0.4%,Attack,Defense,,,,,,
 Crabominable,180,stat_alignment,9,Naive,0.4%,Speed,Sp. Def,,,,,,
 Crabominable,180,stat_alignment,10,Naughty,0.1%,Attack,Sp. Def,,,,,,
 Crabominable,180,stat_points,1,,33.2%,,,32,32,0,0,2,0
-Crabominable,180,stat_points,2,,18.0%,,,32,32,2,0,0,0
+Crabominable,180,stat_points,2,,18.1%,,,32,32,2,0,0,0
 Crabominable,180,stat_points,3,,3.2%,,,29,32,4,0,1,0
 Crabominable,180,stat_points,4,,2.6%,,,2,32,32,0,0,0
 Crabominable,180,stat_points,5,,2.1%,,,2,32,0,0,32,0

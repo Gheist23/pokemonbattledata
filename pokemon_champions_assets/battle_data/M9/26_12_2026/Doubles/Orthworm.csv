@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Orthworm,212,move,1,Body Press,82.3%,,,,,,,,
 Orthworm,212,move,2,Shed Tail,59.0%,,,,,,,,
-Orthworm,212,move,3,Heavy Slam,52.2%,,,,,,,,
+Orthworm,212,move,3,Heavy Slam,52.3%,,,,,,,,
 Orthworm,212,move,4,Iron Defense,49.1%,,,,,,,,
 Orthworm,212,move,5,Protect,33.8%,,,,,,,,
 Orthworm,212,move,6,Helping Hand,19.6%,,,,,,,,
 Orthworm,212,move,7,Iron Head,17.0%,,,,,,,,
-Orthworm,212,move,8,Coil,16.0%,,,,,,,,
+Orthworm,212,move,8,Coil,15.9%,,,,,,,,
 Orthworm,212,move,9,Bulldoze,9.4%,,,,,,,,
 Orthworm,212,move,10,Iron Tail,9.2%,,,,,,,,
 Orthworm,212,held_item,1,Sitrus Berry,48.4%,,,,,,,,
@@ -31,7 +31,7 @@ Orthworm,212,teammate,9,Excadrill,,,,,,,,,
 Orthworm,212,teammate,10,Kleavor,,,,,,,,,
 Orthworm,212,stat_alignment,1,Impish,33.3%,Defense,Sp. Atk,,,,,,
 Orthworm,212,stat_alignment,2,Careful,18.5%,Sp. Def,Sp. Atk,,,,,,
-Orthworm,212,stat_alignment,3,Adamant,12.9%,Attack,Sp. Atk,,,,,,
+Orthworm,212,stat_alignment,3,Adamant,12.8%,Attack,Sp. Atk,,,,,,
 Orthworm,212,stat_alignment,4,Relaxed,12.3%,Defense,Speed,,,,,,
 Orthworm,212,stat_alignment,5,Sassy,8.5%,Sp. Def,Speed,,,,,,
 Orthworm,212,stat_alignment,6,Jolly,5.0%,Speed,Sp. Atk,,,,,,
@@ -40,7 +40,7 @@ Orthworm,212,stat_alignment,8,Bold,2.1%,Defense,Attack,,,,,,
 Orthworm,212,stat_alignment,9,Gentle,1.5%,Sp. Def,Defense,,,,,,
 Orthworm,212,stat_alignment,10,Naughty,1.4%,Attack,Sp. Def,,,,,,
 Orthworm,212,stat_points,1,,16.9%,,,32,0,2,0,32,0
-Orthworm,212,stat_points,2,,13.0%,,,32,0,32,0,2,0
+Orthworm,212,stat_points,2,,13.1%,,,32,0,32,0,2,0
 Orthworm,212,stat_points,3,,9.2%,,,2,32,32,0,0,0
 Orthworm,212,stat_points,4,,5.4%,,,32,0,5,0,29,0
 Orthworm,212,stat_points,5,,4.9%,,,2,0,32,0,32,0

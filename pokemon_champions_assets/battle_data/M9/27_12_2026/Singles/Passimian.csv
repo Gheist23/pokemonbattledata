@@ -1,24 +1,24 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Passimian,274,move,1,Drain Punch,58.1%,,,,,,,,
-Passimian,274,move,2,Gunk Shot,44.8%,,,,,,,,
+Passimian,274,move,2,Gunk Shot,44.7%,,,,,,,,
 Passimian,274,move,3,Close Combat,43.8%,,,,,,,,
-Passimian,274,move,4,Earthquake,34.2%,,,,,,,,
-Passimian,274,move,5,Knock Off,33.8%,,,,,,,,
-Passimian,274,move,6,Rock Slide,27.8%,,,,,,,,
+Passimian,274,move,4,Knock Off,33.9%,,,,,,,,
+Passimian,274,move,5,Earthquake,33.7%,,,,,,,,
+Passimian,274,move,6,Rock Slide,27.5%,,,,,,,,
 Passimian,274,move,7,Counter,20.5%,,,,,,,,
-Passimian,274,move,8,Bulk Up,17.7%,,,,,,,,
-Passimian,274,move,9,Acrobatics,14.6%,,,,,,,,
-Passimian,274,move,10,U-turn,13.4%,,,,,,,,
-Passimian,274,held_item,1,Choice Scarf,18.7%,,,,,,,,
-Passimian,274,held_item,2,Sitrus Berry,18.0%,,,,,,,,
-Passimian,274,held_item,3,Focus Sash,16.4%,,,,,,,,
+Passimian,274,move,8,Bulk Up,17.8%,,,,,,,,
+Passimian,274,move,9,Acrobatics,14.8%,,,,,,,,
+Passimian,274,move,10,U-turn,13.5%,,,,,,,,
+Passimian,274,held_item,1,Choice Scarf,18.4%,,,,,,,,
+Passimian,274,held_item,2,Sitrus Berry,17.8%,,,,,,,,
+Passimian,274,held_item,3,Focus Sash,16.7%,,,,,,,,
 Passimian,274,held_item,4,Choice Band,9.1%,,,,,,,,
 Passimian,274,held_item,5,Expert Belt,7.8%,,,,,,,,
 Passimian,274,held_item,6,Assault Vest,7.1%,,,,,,,,
-Passimian,274,held_item,7,Black Belt,3.3%,,,,,,,,
-Passimian,274,held_item,8,Life Orb,2.6%,,,,,,,,
-Passimian,274,held_item,9,Muscle Band,2.0%,,,,,,,,
-Passimian,274,held_item,10,Rocky Helmet,1.8%,,,,,,,,
+Passimian,274,held_item,7,Black Belt,3.2%,,,,,,,,
+Passimian,274,held_item,8,Life Orb,2.5%,,,,,,,,
+Passimian,274,held_item,9,Rocky Helmet,2.0%,,,,,,,,
+Passimian,274,held_item,10,Muscle Band,2.0%,,,,,,,,
 Passimian,274,teammate,1,Primarina,,,,,,,,,
 Passimian,274,teammate,2,Garchomp,,,,,,,,,
 Passimian,274,teammate,3,Golisopod,,,,,,,,,
@@ -30,24 +30,24 @@ Passimian,274,teammate,8,Archaludon,,,,,,,,,
 Passimian,274,teammate,9,Tinkaton,,,,,,,,,
 Passimian,274,teammate,10,Basculegion,,,,,,,,,
 Passimian,274,stat_alignment,1,Adamant,56.4%,Attack,Sp. Atk,,,,,,
-Passimian,274,stat_alignment,2,Jolly,26.1%,Speed,Sp. Atk,,,,,,
+Passimian,274,stat_alignment,2,Jolly,26.3%,Speed,Sp. Atk,,,,,,
 Passimian,274,stat_alignment,3,Impish,8.6%,Defense,Sp. Atk,,,,,,
-Passimian,274,stat_alignment,4,Careful,5.7%,Sp. Def,Sp. Atk,,,,,,
+Passimian,274,stat_alignment,4,Careful,5.6%,Sp. Def,Sp. Atk,,,,,,
 Passimian,274,stat_alignment,5,Relaxed,1.6%,Defense,Speed,,,,,,
 Passimian,274,stat_alignment,6,Hasty,0.4%,Speed,Defense,,,,,,
 Passimian,274,stat_alignment,7,Naughty,0.3%,Attack,Sp. Def,,,,,,
 Passimian,274,stat_alignment,8,Lonely,0.2%,Attack,Defense,,,,,,
 Passimian,274,stat_alignment,9,Bold,0.2%,Defense,Attack,,,,,,
 Passimian,274,stat_alignment,10,Lax,0.2%,Defense,Sp. Def,,,,,,
-Passimian,274,stat_points,1,,36.4%,,,2,32,0,0,0,32
-Passimian,274,stat_points,2,,7.8%,,,0,32,2,0,0,32
-Passimian,274,stat_points,3,,7.7%,,,32,0,32,0,0,2
-Passimian,274,stat_points,4,,6.0%,,,1,32,1,0,0,32
-Passimian,274,stat_points,5,,4.6%,,,0,32,0,0,2,32
-Passimian,274,stat_points,6,,4.2%,,,20,32,0,0,13,1
-Passimian,274,stat_points,7,,3.1%,,,32,32,0,0,0,2
-Passimian,274,stat_points,8,,3.1%,,,2,32,32,0,0,0
+Passimian,274,stat_points,1,,36.0%,,,2,32,0,0,0,32
+Passimian,274,stat_points,2,,8.1%,,,0,32,2,0,0,32
+Passimian,274,stat_points,3,,7.6%,,,32,0,32,0,0,2
+Passimian,274,stat_points,4,,5.9%,,,1,32,1,0,0,32
+Passimian,274,stat_points,5,,4.8%,,,0,32,0,0,2,32
+Passimian,274,stat_points,6,,4.1%,,,20,32,0,0,13,1
+Passimian,274,stat_points,7,,3.2%,,,32,32,0,0,0,2
+Passimian,274,stat_points,8,,3.0%,,,2,32,32,0,0,0
 Passimian,274,stat_points,9,,2.5%,,,0,1,32,0,32,1
 Passimian,274,stat_points,10,,2.4%,,,4,32,0,0,0,30
-Passimian,274,ability,1,Defiant,98.6%,,,,,,,,
-Passimian,274,ability,2,Receiver,1.4%,,,,,,,,
+Passimian,274,ability,1,Defiant,98.7%,,,,,,,,
+Passimian,274,ability,2,Receiver,1.3%,,,,,,,,

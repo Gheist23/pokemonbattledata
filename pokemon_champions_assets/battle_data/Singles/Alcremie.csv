@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Alcremie,222,move,1,Calm Mind,76.1%,,,,,,,,
 Alcremie,222,move,2,Acid Armor,66.9%,,,,,,,,
-Alcremie,222,move,3,Recover,56.9%,,,,,,,,
+Alcremie,222,move,3,Recover,56.8%,,,,,,,,
 Alcremie,222,move,4,Alluring Voice,44.9%,,,,,,,,
-Alcremie,222,move,5,Draining Kiss,41.5%,,,,,,,,
+Alcremie,222,move,5,Draining Kiss,41.6%,,,,,,,,
 Alcremie,222,move,6,Mystical Fire,35.4%,,,,,,,,
 Alcremie,222,move,7,Stored Power,19.6%,,,,,,,,
-Alcremie,222,move,8,Giga Drain,11.9%,,,,,,,,
+Alcremie,222,move,8,Giga Drain,11.8%,,,,,,,,
 Alcremie,222,move,9,Dazzling Gleam,6.9%,,,,,,,,
-Alcremie,222,move,10,Psychic,5.1%,,,,,,,,
+Alcremie,222,move,10,Psychic,5.2%,,,,,,,,
 Alcremie,222,held_item,1,Leftovers,56.9%,,,,,,,,
 Alcremie,222,held_item,2,Sitrus Berry,12.3%,,,,,,,,
 Alcremie,222,held_item,3,Assault Vest,4.7%,,,,,,,,
@@ -27,9 +27,9 @@ Alcremie,222,teammate,5,Primarina,,,,,,,,,
 Alcremie,222,teammate,6,Staraptor,,,,,,,,,
 Alcremie,222,teammate,7,Mimikyu,,,,,,,,,
 Alcremie,222,teammate,8,Gyarados,,,,,,,,,
-Alcremie,222,teammate,9,Latios,,,,,,,,,
-Alcremie,222,teammate,10,Dragapult,,,,,,,,,
-Alcremie,222,stat_alignment,1,Bold,50.6%,Defense,Attack,,,,,,
+Alcremie,222,teammate,9,Dragapult,,,,,,,,,
+Alcremie,222,teammate,10,Latios,,,,,,,,,
+Alcremie,222,stat_alignment,1,Bold,50.7%,Defense,Attack,,,,,,
 Alcremie,222,stat_alignment,2,Calm,24.7%,Sp. Def,Attack,,,,,,
 Alcremie,222,stat_alignment,3,Modest,15.2%,Sp. Atk,Attack,,,,,,
 Alcremie,222,stat_alignment,4,Timid,5.6%,Speed,Attack,,,,,,
@@ -39,8 +39,8 @@ Alcremie,222,stat_alignment,7,Relaxed,0.8%,Defense,Speed,,,,,,
 Alcremie,222,stat_alignment,8,Impish,0.4%,Defense,Sp. Atk,,,,,,
 Alcremie,222,stat_alignment,9,Gentle,0.3%,Sp. Def,Defense,,,,,,
 Alcremie,222,stat_alignment,10,Hasty,0.1%,Speed,Defense,,,,,,
-Alcremie,222,stat_points,1,,23.1%,,,32,0,32,0,2,0
-Alcremie,222,stat_points,2,,4.4%,,,32,0,2,0,32,0
+Alcremie,222,stat_points,1,,23.2%,,,32,0,32,0,2,0
+Alcremie,222,stat_points,2,,4.5%,,,32,0,2,0,32,0
 Alcremie,222,stat_points,3,,3.8%,,,32,0,0,2,32,0
 Alcremie,222,stat_points,4,,3.6%,,,32,0,32,2,0,0
 Alcremie,222,stat_points,5,,2.8%,,,0,0,2,32,0,32
@@ -49,5 +49,5 @@ Alcremie,222,stat_points,7,,2.3%,,,2,0,32,0,32,0
 Alcremie,222,stat_points,8,,1.9%,,,31,0,18,0,17,0
 Alcremie,222,stat_points,9,,1.8%,,,0,0,32,2,32,0
 Alcremie,222,stat_points,10,,1.8%,,,32,0,32,0,0,2
-Alcremie,222,ability,1,Aroma Veil,74.6%,,,,,,,,
-Alcremie,222,ability,2,Sweet Veil,25.4%,,,,,,,,
+Alcremie,222,ability,1,Aroma Veil,74.7%,,,,,,,,
+Alcremie,222,ability,2,Sweet Veil,25.3%,,,,,,,,

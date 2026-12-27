@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Audino,128,move,1,Trick Room,74.5%,,,,,,,,
-Audino,128,move,2,Simple Beam,61.1%,,,,,,,,
-Audino,128,move,3,Protect,47.6%,,,,,,,,
+Audino,128,move,2,Simple Beam,61.2%,,,,,,,,
+Audino,128,move,3,Protect,47.7%,,,,,,,,
 Audino,128,move,4,Heal Pulse,43.2%,,,,,,,,
 Audino,128,move,5,Life Dew,43.1%,,,,,,,,
 Audino,128,move,6,Yawn,23.7%,,,,,,,,
@@ -30,20 +30,20 @@ Audino,128,teammate,8,Registeel,,,,,,,,,
 Audino,128,teammate,9,Dondozo,,,,,,,,,
 Audino,128,teammate,10,Whimsicott,,,,,,,,,
 Audino,128,stat_alignment,1,Relaxed,35.0%,Defense,Speed,,,,,,
-Audino,128,stat_alignment,2,Sassy,28.5%,Sp. Def,Speed,,,,,,
+Audino,128,stat_alignment,2,Sassy,28.4%,Sp. Def,Speed,,,,,,
 Audino,128,stat_alignment,3,Bold,14.2%,Defense,Attack,,,,,,
-Audino,128,stat_alignment,4,Calm,11.1%,Sp. Def,Attack,,,,,,
+Audino,128,stat_alignment,4,Calm,11.0%,Sp. Def,Attack,,,,,,
 Audino,128,stat_alignment,5,Modest,4.5%,Sp. Atk,Attack,,,,,,
 Audino,128,stat_alignment,6,Quiet,2.0%,Sp. Atk,Speed,,,,,,
-Audino,128,stat_alignment,7,Timid,1.7%,Speed,Attack,,,,,,
+Audino,128,stat_alignment,7,Timid,1.8%,Speed,Attack,,,,,,
 Audino,128,stat_alignment,8,Impish,0.9%,Defense,Sp. Atk,,,,,,
 Audino,128,stat_alignment,9,Lonely,0.6%,Attack,Defense,,,,,,
 Audino,128,stat_alignment,10,Serious,0.3%,,,,,,,,
 Audino,128,stat_points,1,,16.5%,,,32,0,32,0,2,0
 Audino,128,stat_points,2,,7.9%,,,32,0,24,0,10,0
-Audino,128,stat_points,3,,6.2%,,,32,0,14,0,20,0
+Audino,128,stat_points,3,,6.1%,,,32,0,14,0,20,0
 Audino,128,stat_points,4,,5.4%,,,32,0,20,0,14,0
-Audino,128,stat_points,5,,5.3%,,,32,0,2,0,32,0
+Audino,128,stat_points,5,,5.2%,,,32,0,2,0,32,0
 Audino,128,stat_points,6,,3.9%,,,32,0,10,0,24,0
 Audino,128,stat_points,7,,3.5%,,,2,0,32,0,32,0
 Audino,128,stat_points,8,,3.5%,,,32,0,9,0,25,0
@@ -51,4 +51,4 @@ Audino,128,stat_points,9,,2.7%,,,31,0,21,0,14,0
 Audino,128,stat_points,10,,2.7%,,,32,0,17,0,17,0
 Audino,128,ability,1,Healer,53.7%,,,,,,,,
 Audino,128,ability,2,Regenerator,44.2%,,,,,,,,
-Audino,128,ability,3,Klutz,2.0%,,,,,,,,
+Audino,128,ability,3,Klutz,2.1%,,,,,,,,

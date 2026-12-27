@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Meganium,63,move,1,Solar Beam,95.6%,,,,,,,,
 Meganium,63,move,2,Weather Ball,91.3%,,,,,,,,
-Meganium,63,move,3,Dazzling Gleam,82.8%,,,,,,,,
+Meganium,63,move,3,Dazzling Gleam,82.9%,,,,,,,,
 Meganium,63,move,4,Protect,81.8%,,,,,,,,
 Meganium,63,move,5,Earth Power,30.4%,,,,,,,,
 Meganium,63,move,6,Synthesis,7.3%,,,,,,,,
@@ -12,7 +12,7 @@ Meganium,63,move,10,Curse,0.9%,,,,,,,,
 Meganium,63,held_item,1,Meganiumite,99.5%,,,,,,,,
 Meganium,63,held_item,2,Leftovers,0.1%,,,,,,,,
 Meganium,63,held_item,3,Life Orb,0.1%,,,,,,,,
-Meganium,63,held_item,4,Big Root,0.1%,,,,,,,,
+Meganium,63,held_item,4,Big Root,0.0%,,,,,,,,
 Meganium,63,held_item,5,Sitrus Berry,0.0%,,,,,,,,
 Meganium,63,held_item,6,Light Clay,0.0%,,,,,,,,
 Meganium,63,held_item,7,Assault Vest,0.0%,,,,,,,,
@@ -30,8 +30,8 @@ Meganium,63,teammate,8,Talonflame,,,,,,,,,
 Meganium,63,teammate,9,Heatran,,,,,,,,,
 Meganium,63,teammate,10,Kingambit,,,,,,,,,
 Meganium,63,stat_alignment,1,Modest,80.0%,Sp. Atk,Attack,,,,,,
-Meganium,63,stat_alignment,2,Quiet,8.4%,Sp. Atk,Speed,,,,,,
-Meganium,63,stat_alignment,3,Timid,8.0%,Speed,Attack,,,,,,
+Meganium,63,stat_alignment,2,Quiet,8.3%,Sp. Atk,Speed,,,,,,
+Meganium,63,stat_alignment,3,Timid,7.9%,Speed,Attack,,,,,,
 Meganium,63,stat_alignment,4,Calm,1.1%,Sp. Def,Attack,,,,,,
 Meganium,63,stat_alignment,5,Bold,1.0%,Defense,Attack,,,,,,
 Meganium,63,stat_alignment,6,Mild,0.8%,Sp. Atk,Defense,,,,,,
@@ -39,8 +39,8 @@ Meganium,63,stat_alignment,7,Sassy,0.3%,Sp. Def,Speed,,,,,,
 Meganium,63,stat_alignment,8,Relaxed,0.2%,Defense,Speed,,,,,,
 Meganium,63,stat_alignment,9,Hasty,0.1%,Speed,Defense,,,,,,
 Meganium,63,stat_alignment,10,Serious,0.1%,,,,,,,,
-Meganium,63,stat_points,1,,14.5%,,,32,0,0,32,0,2
-Meganium,63,stat_points,2,,8.7%,,,2,0,0,32,0,32
+Meganium,63,stat_points,1,,14.4%,,,32,0,0,32,0,2
+Meganium,63,stat_points,2,,8.6%,,,2,0,0,32,0,32
 Meganium,63,stat_points,3,,5.7%,,,26,0,0,27,0,13
 Meganium,63,stat_points,4,,5.6%,,,32,0,0,32,2,0
 Meganium,63,stat_points,5,,5.5%,,,32,0,2,32,0,0

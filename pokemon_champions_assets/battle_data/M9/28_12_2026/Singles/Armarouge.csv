@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Armarouge,111,move,1,Armor Cannon,94.9%,,,,,,,,
-Armarouge,111,move,2,Destiny Bond,56.2%,,,,,,,,
+Armarouge,111,move,2,Destiny Bond,56.0%,,,,,,,,
 Armarouge,111,move,3,Expanding Force,52.5%,,,,,,,,
-Armarouge,111,move,4,Endure,32.8%,,,,,,,,
+Armarouge,111,move,4,Endure,32.7%,,,,,,,,
 Armarouge,111,move,5,Psychic,31.9%,,,,,,,,
-Armarouge,111,move,6,Aura Sphere,24.6%,,,,,,,,
+Armarouge,111,move,6,Aura Sphere,24.7%,,,,,,,,
 Armarouge,111,move,7,Psychic Terrain,23.8%,,,,,,,,
-Armarouge,111,move,8,Energy Ball,19.1%,,,,,,,,
+Armarouge,111,move,8,Energy Ball,19.2%,,,,,,,,
 Armarouge,111,move,9,Scorching Sands,7.4%,,,,,,,,
 Armarouge,111,move,10,Psyshock,5.4%,,,,,,,,
-Armarouge,111,held_item,1,Focus Sash,53.2%,,,,,,,,
-Armarouge,111,held_item,2,Weakness Policy,26.4%,,,,,,,,
-Armarouge,111,held_item,3,Lum Berry,2.4%,,,,,,,,
+Armarouge,111,held_item,1,Focus Sash,53.0%,,,,,,,,
+Armarouge,111,held_item,2,Weakness Policy,26.5%,,,,,,,,
+Armarouge,111,held_item,3,Lum Berry,2.5%,,,,,,,,
 Armarouge,111,held_item,4,Shuca Berry,2.0%,,,,,,,,
 Armarouge,111,held_item,5,Assault Vest,1.9%,,,,,,,,
 Armarouge,111,held_item,6,Choice Specs,1.7%,,,,,,,,
@@ -29,10 +29,10 @@ Armarouge,111,teammate,7,Salamence,,,,,,,,,
 Armarouge,111,teammate,8,Archaludon,,,,,,,,,
 Armarouge,111,teammate,9,Meowscarada,,,,,,,,,
 Armarouge,111,teammate,10,Basculegion,,,,,,,,,
-Armarouge,111,stat_alignment,1,Modest,73.5%,Sp. Atk,Attack,,,,,,
-Armarouge,111,stat_alignment,2,Timid,15.4%,Speed,Attack,,,,,,
+Armarouge,111,stat_alignment,1,Modest,73.4%,Sp. Atk,Attack,,,,,,
+Armarouge,111,stat_alignment,2,Timid,15.3%,Speed,Attack,,,,,,
 Armarouge,111,stat_alignment,3,Bold,3.8%,Defense,Attack,,,,,,
-Armarouge,111,stat_alignment,4,Quiet,2.2%,Sp. Atk,Speed,,,,,,
+Armarouge,111,stat_alignment,4,Quiet,2.3%,Sp. Atk,Speed,,,,,,
 Armarouge,111,stat_alignment,5,Gentle,1.1%,Sp. Def,Defense,,,,,,
 Armarouge,111,stat_alignment,6,Calm,1.0%,Sp. Def,Attack,,,,,,
 Armarouge,111,stat_alignment,7,Rash,0.7%,Sp. Atk,Sp. Def,,,,,,
@@ -40,10 +40,10 @@ Armarouge,111,stat_alignment,8,Mild,0.6%,Sp. Atk,Defense,,,,,,
 Armarouge,111,stat_alignment,9,Sassy,0.5%,Sp. Def,Speed,,,,,,
 Armarouge,111,stat_alignment,10,Relaxed,0.4%,Defense,Speed,,,,,,
 Armarouge,111,stat_points,1,,40.4%,,,2,0,0,32,0,32
-Armarouge,111,stat_points,2,,8.8%,,,1,0,1,32,0,32
-Armarouge,111,stat_points,3,,8.7%,,,1,0,0,32,1,32
+Armarouge,111,stat_points,2,,8.7%,,,1,0,1,32,0,32
+Armarouge,111,stat_points,3,,8.6%,,,1,0,0,32,1,32
 Armarouge,111,stat_points,4,,4.9%,,,0,0,2,32,0,32
-Armarouge,111,stat_points,5,,4.3%,,,0,0,0,32,2,32
+Armarouge,111,stat_points,5,,4.2%,,,0,0,0,32,2,32
 Armarouge,111,stat_points,6,,1.7%,,,0,0,0,32,0,32
 Armarouge,111,stat_points,7,,1.6%,,,32,0,0,32,2,0
 Armarouge,111,stat_points,8,,1.5%,,,2,0,0,32,32,0

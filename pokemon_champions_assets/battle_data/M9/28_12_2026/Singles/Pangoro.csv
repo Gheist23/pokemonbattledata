@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Pangoro,235,move,1,Bullet Punch,63.3%,,,,,,,,
-Pangoro,235,move,2,Drain Punch,50.8%,,,,,,,,
-Pangoro,235,move,3,Darkest Lariat,47.8%,,,,,,,,
-Pangoro,235,move,4,Close Combat,35.9%,,,,,,,,
-Pangoro,235,move,5,Ice Punch,34.3%,,,,,,,,
-Pangoro,235,move,6,Comeuppance,20.3%,,,,,,,,
-Pangoro,235,move,7,Headlong Rush,19.8%,,,,,,,,
+Pangoro,235,move,1,Bullet Punch,63.4%,,,,,,,,
+Pangoro,235,move,2,Drain Punch,50.9%,,,,,,,,
+Pangoro,235,move,3,Darkest Lariat,48.0%,,,,,,,,
+Pangoro,235,move,4,Close Combat,35.8%,,,,,,,,
+Pangoro,235,move,5,Ice Punch,34.2%,,,,,,,,
+Pangoro,235,move,6,Comeuppance,20.4%,,,,,,,,
+Pangoro,235,move,7,Headlong Rush,19.7%,,,,,,,,
 Pangoro,235,move,8,Fire Punch,19.0%,,,,,,,,
 Pangoro,235,move,9,Gunk Shot,13.4%,,,,,,,,
-Pangoro,235,move,10,Thunder Punch,13.1%,,,,,,,,
-Pangoro,235,held_item,1,Focus Sash,36.6%,,,,,,,,
+Pangoro,235,move,10,Thunder Punch,13.2%,,,,,,,,
+Pangoro,235,held_item,1,Focus Sash,36.5%,,,,,,,,
 Pangoro,235,held_item,2,Assault Vest,12.9%,,,,,,,,
-Pangoro,235,held_item,3,Choice Band,10.5%,,,,,,,,
-Pangoro,235,held_item,4,Sitrus Berry,8.0%,,,,,,,,
+Pangoro,235,held_item,3,Choice Band,10.6%,,,,,,,,
+Pangoro,235,held_item,4,Sitrus Berry,7.9%,,,,,,,,
 Pangoro,235,held_item,5,Life Orb,6.3%,,,,,,,,
-Pangoro,235,held_item,6,Expert Belt,6.2%,,,,,,,,
+Pangoro,235,held_item,6,Expert Belt,6.1%,,,,,,,,
 Pangoro,235,held_item,7,Leftovers,2.9%,,,,,,,,
 Pangoro,235,held_item,8,Lum Berry,2.4%,,,,,,,,
-Pangoro,235,held_item,9,Choice Scarf,2.2%,,,,,,,,
+Pangoro,235,held_item,9,Choice Scarf,2.3%,,,,,,,,
 Pangoro,235,held_item,10,Roseli Berry,2.0%,,,,,,,,
 Pangoro,235,teammate,1,Sableye,,,,,,,,,
 Pangoro,235,teammate,2,Primarina,,,,,,,,,
@@ -27,28 +27,28 @@ Pangoro,235,teammate,5,Basculegion,,,,,,,,,
 Pangoro,235,teammate,6,Meowscarada,,,,,,,,,
 Pangoro,235,teammate,7,Garchomp,,,,,,,,,
 Pangoro,235,teammate,8,Charizard,,,,,,,,,
-Pangoro,235,teammate,9,Incineroar,,,,,,,,,
-Pangoro,235,teammate,10,Archaludon,,,,,,,,,
-Pangoro,235,stat_alignment,1,Adamant,67.4%,Attack,Sp. Atk,,,,,,
+Pangoro,235,teammate,9,Archaludon,,,,,,,,,
+Pangoro,235,teammate,10,Incineroar,,,,,,,,,
+Pangoro,235,stat_alignment,1,Adamant,67.3%,Attack,Sp. Atk,,,,,,
 Pangoro,235,stat_alignment,2,Brave,12.7%,Attack,Speed,,,,,,
 Pangoro,235,stat_alignment,3,Impish,5.9%,Defense,Sp. Atk,,,,,,
-Pangoro,235,stat_alignment,4,Jolly,5.2%,Speed,Sp. Atk,,,,,,
-Pangoro,235,stat_alignment,5,Naughty,2.2%,Attack,Sp. Def,,,,,,
-Pangoro,235,stat_alignment,6,Bold,1.9%,Defense,Attack,,,,,,
+Pangoro,235,stat_alignment,4,Jolly,5.3%,Speed,Sp. Atk,,,,,,
+Pangoro,235,stat_alignment,5,Naughty,2.1%,Attack,Sp. Def,,,,,,
+Pangoro,235,stat_alignment,6,Bold,1.8%,Defense,Attack,,,,,,
 Pangoro,235,stat_alignment,7,Careful,1.5%,Sp. Def,Sp. Atk,,,,,,
-Pangoro,235,stat_alignment,8,Lonely,0.9%,Attack,Defense,,,,,,
+Pangoro,235,stat_alignment,8,Lonely,1.0%,Attack,Defense,,,,,,
 Pangoro,235,stat_alignment,9,Relaxed,0.8%,Defense,Speed,,,,,,
 Pangoro,235,stat_alignment,10,Gentle,0.6%,Sp. Def,Defense,,,,,,
 Pangoro,235,stat_points,1,,12.8%,,,1,32,1,0,0,32
-Pangoro,235,stat_points,2,,10.6%,,,32,32,2,0,0,0
+Pangoro,235,stat_points,2,,10.7%,,,32,32,2,0,0,0
 Pangoro,235,stat_points,3,,9.5%,,,2,32,0,0,0,32
-Pangoro,235,stat_points,4,,5.6%,,,32,32,0,0,2,0
-Pangoro,235,stat_points,5,,3.6%,,,0,32,32,0,2,0
-Pangoro,235,stat_points,6,,3.5%,,,1,32,22,0,4,7
+Pangoro,235,stat_points,4,,5.7%,,,32,32,0,0,2,0
+Pangoro,235,stat_points,5,,3.6%,,,1,32,22,0,4,7
+Pangoro,235,stat_points,6,,3.6%,,,0,32,32,0,2,0
 Pangoro,235,stat_points,7,,3.3%,,,32,32,0,0,0,2
 Pangoro,235,stat_points,8,,3.2%,,,0,32,32,0,0,2
 Pangoro,235,stat_points,9,,2.8%,,,0,32,2,0,0,32
 Pangoro,235,stat_points,10,,2.3%,,,32,0,32,0,0,0
-Pangoro,235,ability,1,Iron Fist,47.3%,,,,,,,,
-Pangoro,235,ability,2,Scrappy,29.6%,,,,,,,,
-Pangoro,235,ability,3,Mold Breaker,23.1%,,,,,,,,
+Pangoro,235,ability,1,Iron Fist,47.4%,,,,,,,,
+Pangoro,235,ability,2,Scrappy,29.7%,,,,,,,,
+Pangoro,235,ability,3,Mold Breaker,23.0%,,,,,,,,

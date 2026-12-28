@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Perrserker,265,move,1,Iron Head,78.7%,,,,,,,,
-Perrserker,265,move,2,Fake Out,40.9%,,,,,,,,
-Perrserker,265,move,3,Close Combat,32.3%,,,,,,,,
-Perrserker,265,move,4,Play Rough,24.5%,,,,,,,,
-Perrserker,265,move,5,U-turn,20.3%,,,,,,,,
-Perrserker,265,move,6,Iron Defense,17.4%,,,,,,,,
-Perrserker,265,move,7,Knock Off,17.3%,,,,,,,,
-Perrserker,265,move,8,Crunch,17.1%,,,,,,,,
-Perrserker,265,move,9,Metal Burst,17.1%,,,,,,,,
-Perrserker,265,move,10,Baton Pass,15.1%,,,,,,,,
-Perrserker,265,held_item,1,Focus Sash,23.8%,,,,,,,,
-Perrserker,265,held_item,2,Choice Scarf,14.0%,,,,,,,,
-Perrserker,265,held_item,3,Choice Band,13.9%,,,,,,,,
-Perrserker,265,held_item,4,Assault Vest,9.9%,,,,,,,,
-Perrserker,265,held_item,5,Sitrus Berry,8.8%,,,,,,,,
-Perrserker,265,held_item,6,Life Orb,5.5%,,,,,,,,
+Perrserker,265,move,1,Iron Head,78.4%,,,,,,,,
+Perrserker,265,move,2,Fake Out,40.6%,,,,,,,,
+Perrserker,265,move,3,Close Combat,32.5%,,,,,,,,
+Perrserker,265,move,4,Play Rough,24.4%,,,,,,,,
+Perrserker,265,move,5,U-turn,20.6%,,,,,,,,
+Perrserker,265,move,6,Metal Burst,17.4%,,,,,,,,
+Perrserker,265,move,7,Iron Defense,17.4%,,,,,,,,
+Perrserker,265,move,8,Knock Off,17.2%,,,,,,,,
+Perrserker,265,move,9,Crunch,16.9%,,,,,,,,
+Perrserker,265,move,10,Baton Pass,15.2%,,,,,,,,
+Perrserker,265,held_item,1,Focus Sash,24.2%,,,,,,,,
+Perrserker,265,held_item,2,Choice Band,13.9%,,,,,,,,
+Perrserker,265,held_item,3,Choice Scarf,13.8%,,,,,,,,
+Perrserker,265,held_item,4,Assault Vest,9.7%,,,,,,,,
+Perrserker,265,held_item,5,Sitrus Berry,8.9%,,,,,,,,
+Perrserker,265,held_item,6,Life Orb,5.4%,,,,,,,,
 Perrserker,265,held_item,7,Weakness Policy,4.3%,,,,,,,,
 Perrserker,265,held_item,8,Air Balloon,2.3%,,,,,,,,
 Perrserker,265,held_item,9,Leftovers,1.9%,,,,,,,,
@@ -26,29 +26,29 @@ Perrserker,265,teammate,4,Metagross,,,,,,,,,
 Perrserker,265,teammate,5,Lopunny,,,,,,,,,
 Perrserker,265,teammate,6,Mimikyu,,,,,,,,,
 Perrserker,265,teammate,7,Latios,,,,,,,,,
-Perrserker,265,teammate,8,Charizard,,,,,,,,,
-Perrserker,265,teammate,9,Clefable,,,,,,,,,
+Perrserker,265,teammate,8,Clefable,,,,,,,,,
+Perrserker,265,teammate,9,Charizard,,,,,,,,,
 Perrserker,265,teammate,10,Salamence,,,,,,,,,
 Perrserker,265,stat_alignment,1,Adamant,44.0%,Attack,Sp. Atk,,,,,,
-Perrserker,265,stat_alignment,2,Jolly,15.1%,Speed,Sp. Atk,,,,,,
-Perrserker,265,stat_alignment,3,Brave,11.7%,Attack,Speed,,,,,,
-Perrserker,265,stat_alignment,4,Impish,10.0%,Defense,Sp. Atk,,,,,,
-Perrserker,265,stat_alignment,5,Careful,8.0%,Sp. Def,Sp. Atk,,,,,,
+Perrserker,265,stat_alignment,2,Jolly,15.2%,Speed,Sp. Atk,,,,,,
+Perrserker,265,stat_alignment,3,Brave,11.5%,Attack,Speed,,,,,,
+Perrserker,265,stat_alignment,4,Impish,9.9%,Defense,Sp. Atk,,,,,,
+Perrserker,265,stat_alignment,5,Careful,8.1%,Sp. Def,Sp. Atk,,,,,,
 Perrserker,265,stat_alignment,6,Relaxed,2.0%,Defense,Speed,,,,,,
 Perrserker,265,stat_alignment,7,Timid,2.0%,Speed,Attack,,,,,,
 Perrserker,265,stat_alignment,8,Sassy,1.8%,Sp. Def,Speed,,,,,,
 Perrserker,265,stat_alignment,9,Naughty,1.7%,Attack,Sp. Def,,,,,,
-Perrserker,265,stat_alignment,10,Calm,1.3%,Sp. Def,Attack,,,,,,
-Perrserker,265,stat_points,1,,17.7%,,,2,32,0,0,0,32
-Perrserker,265,stat_points,2,,16.3%,,,32,32,0,0,2,0
-Perrserker,265,stat_points,3,,11.9%,,,32,32,2,0,0,0
+Perrserker,265,stat_alignment,10,Calm,1.4%,Sp. Def,Attack,,,,,,
+Perrserker,265,stat_points,1,,17.5%,,,2,32,0,0,0,32
+Perrserker,265,stat_points,2,,16.1%,,,32,32,0,0,2,0
+Perrserker,265,stat_points,3,,11.8%,,,32,32,2,0,0,0
 Perrserker,265,stat_points,4,,6.4%,,,32,0,2,0,32,0
 Perrserker,265,stat_points,5,,5.3%,,,32,0,32,0,2,0
-Perrserker,265,stat_points,6,,5.0%,,,32,32,0,0,0,2
-Perrserker,265,stat_points,7,,2.9%,,,0,32,0,0,32,2
-Perrserker,265,stat_points,8,,2.9%,,,2,32,32,0,0,0
-Perrserker,265,stat_points,9,,2.2%,,,2,32,0,0,32,0
-Perrserker,265,stat_points,10,,2.2%,,,18,0,16,0,32,0
-Perrserker,265,ability,1,Steely Spirit,43.3%,,,,,,,,
-Perrserker,265,ability,2,Tough Claws,41.3%,,,,,,,,
+Perrserker,265,stat_points,6,,4.9%,,,32,32,0,0,0,2
+Perrserker,265,stat_points,7,,2.8%,,,0,32,0,0,32,2
+Perrserker,265,stat_points,8,,2.8%,,,2,32,32,0,0,0
+Perrserker,265,stat_points,9,,2.2%,,,18,0,16,0,32,0
+Perrserker,265,stat_points,10,,2.2%,,,2,32,0,0,32,0
+Perrserker,265,ability,1,Steely Spirit,43.4%,,,,,,,,
+Perrserker,265,ability,2,Tough Claws,41.0%,,,,,,,,
 Perrserker,265,ability,3,Battle Armor,15.5%,,,,,,,,

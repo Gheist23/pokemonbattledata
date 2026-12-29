@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Regidrago,82,move,1,Dragon Energy,93.3%,,,,,,,,
 Regidrago,82,move,2,Draco Meteor,75.2%,,,,,,,,
-Regidrago,82,move,3,Earth Power,71.0%,,,,,,,,
+Regidrago,82,move,3,Earth Power,70.9%,,,,,,,,
 Regidrago,82,move,4,Dragon Pulse,49.1%,,,,,,,,
 Regidrago,82,move,5,Hyper Beam,32.6%,,,,,,,,
-Regidrago,82,move,6,Ancient Power,20.0%,,,,,,,,
+Regidrago,82,move,6,Ancient Power,19.9%,,,,,,,,
 Regidrago,82,move,7,Explosion,11.6%,,,,,,,,
 Regidrago,82,move,8,Earthquake,6.1%,,,,,,,,
-Regidrago,82,move,9,Protect,5.8%,,,,,,,,
+Regidrago,82,move,9,Protect,5.9%,,,,,,,,
 Regidrago,82,move,10,Outrage,5.6%,,,,,,,,
 Regidrago,82,held_item,1,Choice Scarf,68.6%,,,,,,,,
 Regidrago,82,held_item,2,Choice Specs,10.3%,,,,,,,,
@@ -39,7 +39,7 @@ Regidrago,82,stat_alignment,7,Quiet,1.0%,Sp. Atk,Speed,,,,,,
 Regidrago,82,stat_alignment,8,Mild,0.5%,Sp. Atk,Defense,,,,,,
 Regidrago,82,stat_alignment,9,Rash,0.4%,Sp. Atk,Sp. Def,,,,,,
 Regidrago,82,stat_alignment,10,Serious,0.3%,,,,,,,,
-Regidrago,82,stat_points,1,,71.1%,,,2,0,0,32,0,32
+Regidrago,82,stat_points,1,,71.2%,,,2,0,0,32,0,32
 Regidrago,82,stat_points,2,,5.4%,,,0,0,1,32,1,32
 Regidrago,82,stat_points,3,,4.5%,,,0,0,2,32,0,32
 Regidrago,82,stat_points,4,,2.1%,,,2,32,0,0,0,32
@@ -48,5 +48,5 @@ Regidrago,82,stat_points,6,,1.6%,,,0,0,0,32,0,32
 Regidrago,82,stat_points,7,,1.4%,,,0,2,0,32,0,32
 Regidrago,82,stat_points,8,,0.6%,,,0,32,1,0,1,32
 Regidrago,82,stat_points,9,,0.5%,,,0,0,32,32,2,0
-Regidrago,82,stat_points,10,,0.4%,,,0,0,3,32,0,31
+Regidrago,82,stat_points,10,,0.4%,,,32,0,0,32,0,2
 Regidrago,82,ability,1,Dragon's Maw,100.0%,,,,,,,,

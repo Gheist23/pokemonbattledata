@@ -1,5 +1,5 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Emolga,200,move,1,Tailwind,79.9%,,,,,,,,
+Emolga,200,move,1,Tailwind,80.0%,,,,,,,,
 Emolga,200,move,2,Encore,55.3%,,,,,,,,
 Emolga,200,move,3,Protect,46.6%,,,,,,,,
 Emolga,200,move,4,Nuzzle,34.3%,,,,,,,,
@@ -29,7 +29,7 @@ Emolga,200,teammate,7,Primarina,,,,,,,,,
 Emolga,200,teammate,8,Heatran,,,,,,,,,
 Emolga,200,teammate,9,Tatsugiri-Droopy,,,,,,,,,
 Emolga,200,teammate,10,Froslass,,,,,,,,,
-Emolga,200,stat_alignment,1,Timid,70.6%,Speed,Attack,,,,,,
+Emolga,200,stat_alignment,1,Timid,70.7%,Speed,Attack,,,,,,
 Emolga,200,stat_alignment,2,Jolly,13.3%,Speed,Sp. Atk,,,,,,
 Emolga,200,stat_alignment,3,Modest,5.9%,Sp. Atk,Attack,,,,,,
 Emolga,200,stat_alignment,4,Naughty,2.2%,Attack,Sp. Def,,,,,,
@@ -40,14 +40,14 @@ Emolga,200,stat_alignment,8,Naive,0.7%,Speed,Sp. Def,,,,,,
 Emolga,200,stat_alignment,9,Hardy,0.6%,,,,,,,,
 Emolga,200,stat_alignment,10,Calm,0.6%,Sp. Def,Attack,,,,,,
 Emolga,200,stat_points,1,,31.0%,,,2,0,0,32,0,32
-Emolga,200,stat_points,2,,11.9%,,,1,0,1,32,0,32
-Emolga,200,stat_points,3,,4.9%,,,32,0,1,0,1,32
-Emolga,200,stat_points,4,,4.9%,,,32,0,2,0,0,32
+Emolga,200,stat_points,2,,11.8%,,,1,0,1,32,0,32
+Emolga,200,stat_points,3,,5.0%,,,32,0,1,0,1,32
+Emolga,200,stat_points,4,,4.8%,,,32,0,2,0,0,32
 Emolga,200,stat_points,5,,4.0%,,,2,32,0,0,0,32
 Emolga,200,stat_points,6,,4.0%,,,32,0,0,2,0,32
-Emolga,200,stat_points,7,,3.4%,,,0,32,2,0,0,32
-Emolga,200,stat_points,8,,2.5%,,,0,0,1,32,1,32
-Emolga,200,stat_points,9,,2.5%,,,0,0,2,32,0,32
+Emolga,200,stat_points,7,,3.3%,,,0,32,2,0,0,32
+Emolga,200,stat_points,8,,2.6%,,,0,0,2,32,0,32
+Emolga,200,stat_points,9,,2.5%,,,0,0,1,32,1,32
 Emolga,200,stat_points,10,,2.3%,,,32,0,0,0,2,32
 Emolga,200,ability,1,Motor Drive,90.0%,,,,,,,,
 Emolga,200,ability,2,Static,10.0%,,,,,,,,

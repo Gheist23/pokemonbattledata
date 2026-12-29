@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Wyrdeer,256,move,1,Psyshield Bash,77.5%,,,,,,,,
-Wyrdeer,256,move,2,Earthquake,49.3%,,,,,,,,
-Wyrdeer,256,move,3,Trick Room,33.1%,,,,,,,,
-Wyrdeer,256,move,4,Wild Charge,20.3%,,,,,,,,
-Wyrdeer,256,move,5,Earth Power,18.2%,,,,,,,,
-Wyrdeer,256,move,6,Lunge,18.0%,,,,,,,,
-Wyrdeer,256,move,7,Thunderbolt,14.8%,,,,,,,,
+Wyrdeer,256,move,1,Psyshield Bash,77.7%,,,,,,,,
+Wyrdeer,256,move,2,Earthquake,49.6%,,,,,,,,
+Wyrdeer,256,move,3,Trick Room,33.6%,,,,,,,,
+Wyrdeer,256,move,4,Wild Charge,20.9%,,,,,,,,
+Wyrdeer,256,move,5,Earth Power,18.0%,,,,,,,,
+Wyrdeer,256,move,6,Lunge,17.9%,,,,,,,,
+Wyrdeer,256,move,7,Thunderbolt,14.7%,,,,,,,,
 Wyrdeer,256,move,8,Megahorn,11.9%,,,,,,,,
-Wyrdeer,256,move,9,Thunder Wave,10.3%,,,,,,,,
-Wyrdeer,256,move,10,Body Slam,9.9%,,,,,,,,
-Wyrdeer,256,held_item,1,Sitrus Berry,33.1%,,,,,,,,
-Wyrdeer,256,held_item,2,Leftovers,15.1%,,,,,,,,
-Wyrdeer,256,held_item,3,Rocky Helmet,11.0%,,,,,,,,
-Wyrdeer,256,held_item,4,Assault Vest,10.1%,,,,,,,,
+Wyrdeer,256,move,9,Thunder Wave,10.2%,,,,,,,,
+Wyrdeer,256,move,10,Body Slam,9.8%,,,,,,,,
+Wyrdeer,256,held_item,1,Sitrus Berry,33.6%,,,,,,,,
+Wyrdeer,256,held_item,2,Leftovers,15.0%,,,,,,,,
+Wyrdeer,256,held_item,3,Rocky Helmet,10.8%,,,,,,,,
+Wyrdeer,256,held_item,4,Assault Vest,10.0%,,,,,,,,
 Wyrdeer,256,held_item,5,Light Clay,3.7%,,,,,,,,
 Wyrdeer,256,held_item,6,Choice Scarf,3.4%,,,,,,,,
 Wyrdeer,256,held_item,7,Quick Claw,3.0%,,,,,,,,
 Wyrdeer,256,held_item,8,Life Orb,2.0%,,,,,,,,
-Wyrdeer,256,held_item,9,Choice Specs,1.9%,,,,,,,,
+Wyrdeer,256,held_item,9,Choice Specs,1.8%,,,,,,,,
 Wyrdeer,256,held_item,10,Focus Sash,1.5%,,,,,,,,
 Wyrdeer,256,teammate,1,Basculegion,,,,,,,,,
 Wyrdeer,256,teammate,2,Garchomp,,,,,,,,,
@@ -25,30 +25,30 @@ Wyrdeer,256,teammate,3,Mawile,,,,,,,,,
 Wyrdeer,256,teammate,4,Charizard,,,,,,,,,
 Wyrdeer,256,teammate,5,Golisopod,,,,,,,,,
 Wyrdeer,256,teammate,6,Primarina,,,,,,,,,
-Wyrdeer,256,teammate,7,Gallade,,,,,,,,,
-Wyrdeer,256,teammate,8,Kecleon,,,,,,,,,
-Wyrdeer,256,teammate,9,Metagross,,,,,,,,,
-Wyrdeer,256,teammate,10,Sneasler,,,,,,,,,
-Wyrdeer,256,stat_alignment,1,Adamant,36.4%,Attack,Sp. Atk,,,,,,
-Wyrdeer,256,stat_alignment,2,Impish,11.0%,Defense,Sp. Atk,,,,,,
-Wyrdeer,256,stat_alignment,3,Modest,10.5%,Sp. Atk,Attack,,,,,,
-Wyrdeer,256,stat_alignment,4,Brave,8.0%,Attack,Speed,,,,,,
-Wyrdeer,256,stat_alignment,5,Relaxed,7.0%,Defense,Speed,,,,,,
+Wyrdeer,256,teammate,7,Kecleon,,,,,,,,,
+Wyrdeer,256,teammate,8,Gallade,,,,,,,,,
+Wyrdeer,256,teammate,9,Vanilluxe,,,,,,,,,
+Wyrdeer,256,teammate,10,Metagross,,,,,,,,,
+Wyrdeer,256,stat_alignment,1,Adamant,36.5%,Attack,Sp. Atk,,,,,,
+Wyrdeer,256,stat_alignment,2,Impish,11.3%,Defense,Sp. Atk,,,,,,
+Wyrdeer,256,stat_alignment,3,Modest,10.4%,Sp. Atk,Attack,,,,,,
+Wyrdeer,256,stat_alignment,4,Brave,8.1%,Attack,Speed,,,,,,
+Wyrdeer,256,stat_alignment,5,Relaxed,6.9%,Defense,Speed,,,,,,
 Wyrdeer,256,stat_alignment,6,Jolly,5.6%,Speed,Sp. Atk,,,,,,
-Wyrdeer,256,stat_alignment,7,Careful,4.6%,Sp. Def,Sp. Atk,,,,,,
-Wyrdeer,256,stat_alignment,8,Sassy,4.5%,Sp. Def,Speed,,,,,,
-Wyrdeer,256,stat_alignment,9,Quiet,3.4%,Sp. Atk,Speed,,,,,,
+Wyrdeer,256,stat_alignment,7,Careful,4.5%,Sp. Def,Sp. Atk,,,,,,
+Wyrdeer,256,stat_alignment,8,Sassy,4.4%,Sp. Def,Speed,,,,,,
+Wyrdeer,256,stat_alignment,9,Quiet,3.3%,Sp. Atk,Speed,,,,,,
 Wyrdeer,256,stat_alignment,10,Bold,2.8%,Defense,Attack,,,,,,
 Wyrdeer,256,stat_points,1,,7.3%,,,32,32,2,0,0,0
-Wyrdeer,256,stat_points,2,,6.5%,,,21,32,6,0,7,0
+Wyrdeer,256,stat_points,2,,6.7%,,,21,32,6,0,7,0
 Wyrdeer,256,stat_points,3,,4.1%,,,2,32,0,0,0,32
-Wyrdeer,256,stat_points,4,,3.9%,,,32,0,32,0,0,2
+Wyrdeer,256,stat_points,4,,3.8%,,,32,0,32,0,0,2
 Wyrdeer,256,stat_points,5,,3.8%,,,32,32,0,0,2,0
-Wyrdeer,256,stat_points,6,,3.1%,,,0,32,32,0,2,0
-Wyrdeer,256,stat_points,7,,3.1%,,,32,0,32,0,2,0
+Wyrdeer,256,stat_points,6,,3.1%,,,32,0,32,0,2,0
+Wyrdeer,256,stat_points,7,,3.1%,,,0,32,32,0,2,0
 Wyrdeer,256,stat_points,8,,3.0%,,,32,2,32,0,0,0
 Wyrdeer,256,stat_points,9,,2.7%,,,32,0,2,32,0,0
-Wyrdeer,256,stat_points,10,,2.3%,,,1,32,0,0,0,32
-Wyrdeer,256,ability,1,Intimidate,83.8%,,,,,,,,
-Wyrdeer,256,ability,2,Sap Sipper,9.2%,,,,,,,,
+Wyrdeer,256,stat_points,10,,2.3%,,,32,32,0,0,0,2
+Wyrdeer,256,ability,1,Intimidate,83.9%,,,,,,,,
+Wyrdeer,256,ability,2,Sap Sipper,9.1%,,,,,,,,
 Wyrdeer,256,ability,3,Frisk,7.0%,,,,,,,,

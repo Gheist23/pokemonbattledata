@@ -1,11 +1,11 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Latios,10,move,1,Luster Purge,95.7%,,,,,,,,
 Latios,10,move,2,Draco Meteor,91.7%,,,,,,,,
-Latios,10,move,3,Mystical Fire,48.1%,,,,,,,,
+Latios,10,move,3,Mystical Fire,48.0%,,,,,,,,
 Latios,10,move,4,Thunderbolt,46.7%,,,,,,,,
 Latios,10,move,5,Flip Turn,29.0%,,,,,,,,
 Latios,10,move,6,Aura Sphere,28.8%,,,,,,,,
-Latios,10,move,7,Ice Beam,18.1%,,,,,,,,
+Latios,10,move,7,Ice Beam,18.2%,,,,,,,,
 Latios,10,move,8,Trick,10.7%,,,,,,,,
 Latios,10,move,9,Surf,9.5%,,,,,,,,
 Latios,10,move,10,Dragon Pulse,4.2%,,,,,,,,
@@ -43,8 +43,8 @@ Latios,10,stat_points,1,,83.0%,,,2,0,0,32,0,32
 Latios,10,stat_points,2,,2.5%,,,0,0,2,32,0,32
 Latios,10,stat_points,3,,1.0%,,,0,0,0,32,2,32
 Latios,10,stat_points,4,,0.9%,,,32,0,2,32,0,0
-Latios,10,stat_points,5,,0.7%,,,0,0,1,32,1,32
-Latios,10,stat_points,6,,0.7%,,,4,0,1,32,1,28
+Latios,10,stat_points,5,,0.8%,,,4,0,1,32,1,28
+Latios,10,stat_points,6,,0.7%,,,0,0,1,32,1,32
 Latios,10,stat_points,7,,0.7%,,,14,0,0,32,0,20
 Latios,10,stat_points,8,,0.7%,,,9,0,0,32,0,25
 Latios,10,stat_points,9,,0.7%,,,32,0,0,32,2,0

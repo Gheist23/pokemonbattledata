@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pidgeot,228,move,1,Hurricane,91.5%,,,,,,,,
-Pidgeot,228,move,2,Heat Wave,81.2%,,,,,,,,
-Pidgeot,228,move,3,Protect,73.7%,,,,,,,,
-Pidgeot,228,move,4,Tailwind,64.9%,,,,,,,,
+Pidgeot,228,move,2,Heat Wave,81.4%,,,,,,,,
+Pidgeot,228,move,3,Protect,73.8%,,,,,,,,
+Pidgeot,228,move,4,Tailwind,64.8%,,,,,,,,
 Pidgeot,228,move,5,Hyper Beam,26.7%,,,,,,,,
 Pidgeot,228,move,6,Brave Bird,7.9%,,,,,,,,
-Pidgeot,228,move,7,Roost,7.8%,,,,,,,,
-Pidgeot,228,move,8,Feather Dance,6.8%,,,,,,,,
+Pidgeot,228,move,7,Roost,7.7%,,,,,,,,
+Pidgeot,228,move,8,Feather Dance,6.9%,,,,,,,,
 Pidgeot,228,move,9,U-turn,6.0%,,,,,,,,
-Pidgeot,228,move,10,Round,5.7%,,,,,,,,
-Pidgeot,228,held_item,1,Pidgeotite,86.7%,,,,,,,,
+Pidgeot,228,move,10,Round,5.6%,,,,,,,,
+Pidgeot,228,held_item,1,Pidgeotite,86.8%,,,,,,,,
 Pidgeot,228,held_item,2,Sharp Beak,2.8%,,,,,,,,
 Pidgeot,228,held_item,3,Bright Powder,2.1%,,,,,,,,
 Pidgeot,228,held_item,4,Choice Band,2.0%,,,,,,,,
@@ -17,21 +17,21 @@ Pidgeot,228,held_item,5,Focus Sash,1.9%,,,,,,,,
 Pidgeot,228,held_item,6,Life Orb,0.6%,,,,,,,,
 Pidgeot,228,held_item,7,Expert Belt,0.6%,,,,,,,,
 Pidgeot,228,held_item,8,Assault Vest,0.4%,,,,,,,,
-Pidgeot,228,held_item,9,Choice Scarf,0.4%,,,,,,,,
+Pidgeot,228,held_item,9,Choice Scarf,0.3%,,,,,,,,
 Pidgeot,228,held_item,10,Quick Claw,0.3%,,,,,,,,
 Pidgeot,228,teammate,1,Rillaboom,,,,,,,,,
 Pidgeot,228,teammate,2,Whimsicott,,,,,,,,,
-Pidgeot,228,teammate,3,Charizard,,,,,,,,,
-Pidgeot,228,teammate,4,Garchomp,,,,,,,,,
-Pidgeot,228,teammate,5,Sylveon,,,,,,,,,
-Pidgeot,228,teammate,6,Sneasler,,,,,,,,,
-Pidgeot,228,teammate,7,Raichu,,,,,,,,,
-Pidgeot,228,teammate,8,Farigiraf,,,,,,,,,
-Pidgeot,228,teammate,9,Tyranitar,,,,,,,,,
+Pidgeot,228,teammate,3,Garchomp,,,,,,,,,
+Pidgeot,228,teammate,4,Charizard,,,,,,,,,
+Pidgeot,228,teammate,5,Raichu,,,,,,,,,
+Pidgeot,228,teammate,6,Sylveon,,,,,,,,,
+Pidgeot,228,teammate,7,Sneasler,,,,,,,,,
+Pidgeot,228,teammate,8,Tyranitar,,,,,,,,,
+Pidgeot,228,teammate,9,Farigiraf,,,,,,,,,
 Pidgeot,228,teammate,10,Excadrill,,,,,,,,,
-Pidgeot,228,stat_alignment,1,Timid,51.6%,Speed,Attack,,,,,,
-Pidgeot,228,stat_alignment,2,Modest,36.3%,Sp. Atk,Attack,,,,,,
-Pidgeot,228,stat_alignment,3,Adamant,3.6%,Attack,Sp. Atk,,,,,,
+Pidgeot,228,stat_alignment,1,Timid,51.8%,Speed,Attack,,,,,,
+Pidgeot,228,stat_alignment,2,Modest,36.1%,Sp. Atk,Attack,,,,,,
+Pidgeot,228,stat_alignment,3,Adamant,3.5%,Attack,Sp. Atk,,,,,,
 Pidgeot,228,stat_alignment,4,Jolly,3.1%,Speed,Sp. Atk,,,,,,
 Pidgeot,228,stat_alignment,5,Mild,2.1%,Sp. Atk,Defense,,,,,,
 Pidgeot,228,stat_alignment,6,Rash,1.0%,Sp. Atk,Sp. Def,,,,,,
@@ -43,12 +43,12 @@ Pidgeot,228,stat_points,1,,41.9%,,,2,0,0,32,0,32
 Pidgeot,228,stat_points,2,,9.6%,,,0,0,0,32,2,32
 Pidgeot,228,stat_points,3,,6.7%,,,0,0,2,32,0,32
 Pidgeot,228,stat_points,4,,4.5%,,,2,32,0,0,0,32
-Pidgeot,228,stat_points,5,,2.1%,,,32,0,0,2,0,32
+Pidgeot,228,stat_points,5,,2.3%,,,32,0,0,2,0,32
 Pidgeot,228,stat_points,6,,2.0%,,,0,0,4,20,10,32
 Pidgeot,228,stat_points,7,,1.7%,,,0,0,24,0,10,32
-Pidgeot,228,stat_points,8,,1.7%,,,0,0,0,32,0,32
-Pidgeot,228,stat_points,9,,1.4%,,,17,0,5,32,10,2
+Pidgeot,228,stat_points,8,,1.6%,,,0,0,0,32,0,32
+Pidgeot,228,stat_points,9,,1.5%,,,17,0,5,32,10,2
 Pidgeot,228,stat_points,10,,1.3%,,,0,0,24,10,10,22
-Pidgeot,228,ability,1,Keen Eye,45.6%,,,,,,,,
-Pidgeot,228,ability,2,Big Pecks,42.4%,,,,,,,,
-Pidgeot,228,ability,3,Tangled Feet,12.0%,,,,,,,,
+Pidgeot,228,ability,1,Keen Eye,45.7%,,,,,,,,
+Pidgeot,228,ability,2,Big Pecks,42.2%,,,,,,,,
+Pidgeot,228,ability,3,Tangled Feet,12.1%,,,,,,,,

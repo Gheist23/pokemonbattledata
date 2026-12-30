@@ -1,9 +1,9 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Indeedee,52,move,1,Expanding Force,98.6%,,,,,,,,
 Indeedee,52,move,2,Trick Room,42.5%,,,,,,,,
-Indeedee,52,move,3,Mystical Fire,41.9%,,,,,,,,
+Indeedee,52,move,3,Mystical Fire,42.0%,,,,,,,,
 Indeedee,52,move,4,Protect,36.5%,,,,,,,,
-Indeedee,52,move,5,Dazzling Gleam,28.7%,,,,,,,,
+Indeedee,52,move,5,Dazzling Gleam,28.8%,,,,,,,,
 Indeedee,52,move,6,Hyper Voice,23.6%,,,,,,,,
 Indeedee,52,move,7,Imprison,23.5%,,,,,,,,
 Indeedee,52,move,8,Trick,23.4%,,,,,,,,
@@ -29,7 +29,7 @@ Indeedee,52,teammate,7,Armarouge,,,,,,,,,
 Indeedee,52,teammate,8,Rillaboom,,,,,,,,,
 Indeedee,52,teammate,9,Gardevoir,,,,,,,,,
 Indeedee,52,teammate,10,Tyranitar,,,,,,,,,
-Indeedee,52,stat_alignment,1,Modest,43.4%,Sp. Atk,Attack,,,,,,
+Indeedee,52,stat_alignment,1,Modest,43.5%,Sp. Atk,Attack,,,,,,
 Indeedee,52,stat_alignment,2,Timid,40.6%,Speed,Attack,,,,,,
 Indeedee,52,stat_alignment,3,Quiet,5.5%,Sp. Atk,Speed,,,,,,
 Indeedee,52,stat_alignment,4,Bold,3.9%,Defense,Attack,,,,,,
@@ -40,7 +40,7 @@ Indeedee,52,stat_alignment,8,Sassy,0.7%,Sp. Def,Speed,,,,,,
 Indeedee,52,stat_alignment,9,Hasty,0.5%,Speed,Defense,,,,,,
 Indeedee,52,stat_alignment,10,Naive,0.3%,Speed,Sp. Def,,,,,,
 Indeedee,52,stat_points,1,,45.7%,,,2,0,0,32,0,32
-Indeedee,52,stat_points,2,,8.6%,,,0,0,2,32,0,32
+Indeedee,52,stat_points,2,,8.7%,,,0,0,2,32,0,32
 Indeedee,52,stat_points,3,,7.8%,,,0,0,0,32,2,32
 Indeedee,52,stat_points,4,,2.8%,,,32,0,2,32,0,0
 Indeedee,52,stat_points,5,,2.3%,,,0,0,0,32,0,32

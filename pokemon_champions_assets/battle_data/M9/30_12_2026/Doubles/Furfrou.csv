@@ -1,20 +1,20 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Furfrou,270,move,1,Snarl,50.5%,,,,,,,,
-Furfrou,270,move,2,Cotton Guard,37.0%,,,,,,,,
-Furfrou,270,move,3,Psychic Fangs,30.0%,,,,,,,,
-Furfrou,270,move,4,Double-Edge,29.9%,,,,,,,,
-Furfrou,270,move,5,Protect,21.4%,,,,,,,,
-Furfrou,270,move,6,Thunder Wave,21.4%,,,,,,,,
+Furfrou,270,move,2,Cotton Guard,37.3%,,,,,,,,
+Furfrou,270,move,3,Psychic Fangs,29.9%,,,,,,,,
+Furfrou,270,move,4,Double-Edge,29.6%,,,,,,,,
+Furfrou,270,move,5,Protect,21.6%,,,,,,,,
+Furfrou,270,move,6,Thunder Wave,21.3%,,,,,,,,
 Furfrou,270,move,7,Crunch,20.7%,,,,,,,,
-Furfrou,270,move,8,Ice Fang,20.3%,,,,,,,,
-Furfrou,270,move,9,Hyper Voice,20.1%,,,,,,,,
-Furfrou,270,move,10,Helping Hand,18.1%,,,,,,,,
-Furfrou,270,held_item,1,Leftovers,24.7%,,,,,,,,
+Furfrou,270,move,8,Ice Fang,20.2%,,,,,,,,
+Furfrou,270,move,9,Hyper Voice,20.0%,,,,,,,,
+Furfrou,270,move,10,Helping Hand,18.5%,,,,,,,,
+Furfrou,270,held_item,1,Leftovers,24.8%,,,,,,,,
 Furfrou,270,held_item,2,Sitrus Berry,17.1%,,,,,,,,
-Furfrou,270,held_item,3,Choice Specs,14.3%,,,,,,,,
-Furfrou,270,held_item,4,Assault Vest,14.0%,,,,,,,,
-Furfrou,270,held_item,5,Rocky Helmet,6.7%,,,,,,,,
-Furfrou,270,held_item,6,Life Orb,5.1%,,,,,,,,
+Furfrou,270,held_item,3,Choice Specs,14.2%,,,,,,,,
+Furfrou,270,held_item,4,Assault Vest,13.9%,,,,,,,,
+Furfrou,270,held_item,5,Rocky Helmet,6.8%,,,,,,,,
+Furfrou,270,held_item,6,Life Orb,5.0%,,,,,,,,
 Furfrou,270,held_item,7,Chople Berry,2.7%,,,,,,,,
 Furfrou,270,held_item,8,Mirror Herb,2.0%,,,,,,,,
 Furfrou,270,held_item,9,King's Rock,1.7%,,,,,,,,
@@ -28,11 +28,11 @@ Furfrou,270,teammate,6,Venusaur,,,,,,,,,
 Furfrou,270,teammate,7,Regidrago,,,,,,,,,
 Furfrou,270,teammate,8,Golisopod,,,,,,,,,
 Furfrou,270,teammate,9,Primarina,,,,,,,,,
-Furfrou,270,teammate,10,Dragapult,,,,,,,,,
-Furfrou,270,stat_alignment,1,Modest,18.1%,Sp. Atk,Attack,,,,,,
-Furfrou,270,stat_alignment,2,Careful,18.0%,Sp. Def,Sp. Atk,,,,,,
+Furfrou,270,teammate,10,Hawlucha,,,,,,,,,
+Furfrou,270,stat_alignment,1,Careful,18.4%,Sp. Def,Sp. Atk,,,,,,
+Furfrou,270,stat_alignment,2,Modest,18.0%,Sp. Atk,Attack,,,,,,
 Furfrou,270,stat_alignment,3,Adamant,17.9%,Attack,Sp. Atk,,,,,,
-Furfrou,270,stat_alignment,4,Jolly,14.3%,Speed,Sp. Atk,,,,,,
+Furfrou,270,stat_alignment,4,Jolly,14.2%,Speed,Sp. Atk,,,,,,
 Furfrou,270,stat_alignment,5,Impish,11.4%,Defense,Sp. Atk,,,,,,
 Furfrou,270,stat_alignment,6,Calm,6.7%,Sp. Def,Attack,,,,,,
 Furfrou,270,stat_alignment,7,Timid,4.1%,Speed,Attack,,,,,,
@@ -40,13 +40,13 @@ Furfrou,270,stat_alignment,8,Sassy,2.8%,Sp. Def,Speed,,,,,,
 Furfrou,270,stat_alignment,9,Bold,1.7%,Defense,Attack,,,,,,
 Furfrou,270,stat_alignment,10,Rash,0.9%,Sp. Atk,Sp. Def,,,,,,
 Furfrou,270,stat_points,1,,15.7%,,,32,0,2,0,32,0
-Furfrou,270,stat_points,2,,14.4%,,,2,0,0,32,0,32
-Furfrou,270,stat_points,3,,5.9%,,,2,32,0,0,0,32
-Furfrou,270,stat_points,4,,4.7%,,,0,0,2,0,32,32
+Furfrou,270,stat_points,2,,14.3%,,,2,0,0,32,0,32
+Furfrou,270,stat_points,3,,5.8%,,,2,32,0,0,0,32
+Furfrou,270,stat_points,4,,4.6%,,,0,0,2,0,32,32
 Furfrou,270,stat_points,5,,3.9%,,,2,0,32,0,32,0
 Furfrou,270,stat_points,6,,2.4%,,,20,0,14,32,0,0
 Furfrou,270,stat_points,7,,2.2%,,,32,0,2,0,0,32
 Furfrou,270,stat_points,8,,2.2%,,,15,29,18,0,4,0
 Furfrou,270,stat_points,9,,2.1%,,,32,32,0,0,2,0
-Furfrou,270,stat_points,10,,2.0%,,,32,2,32,0,0,0
+Furfrou,270,stat_points,10,,2.0%,,,32,0,12,0,22,0
 Furfrou,270,ability,1,Fur Coat,100.0%,,,,,,,,

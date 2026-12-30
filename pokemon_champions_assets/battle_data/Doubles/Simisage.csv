@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Simisage,288,move,1,Fake Out,77.8%,,,,,,,,
-Simisage,288,move,2,Seed Bomb,40.2%,,,,,,,,
-Simisage,288,move,3,Protect,36.8%,,,,,,,,
-Simisage,288,move,4,Rock Slide,30.8%,,,,,,,,
-Simisage,288,move,5,Gunk Shot,28.4%,,,,,,,,
-Simisage,288,move,6,Helping Hand,19.3%,,,,,,,,
-Simisage,288,move,7,Leaf Storm,18.0%,,,,,,,,
-Simisage,288,move,8,Solar Blade,15.4%,,,,,,,,
-Simisage,288,move,9,Taunt,13.6%,,,,,,,,
-Simisage,288,move,10,Shadow Claw,11.8%,,,,,,,,
-Simisage,288,held_item,1,Focus Sash,18.8%,,,,,,,,
-Simisage,288,held_item,2,Life Orb,11.9%,,,,,,,,
-Simisage,288,held_item,3,Sitrus Berry,10.5%,,,,,,,,
-Simisage,288,held_item,4,Coba Berry,8.0%,,,,,,,,
-Simisage,288,held_item,5,Choice Band,7.2%,,,,,,,,
-Simisage,288,held_item,6,Miracle Seed,6.0%,,,,,,,,
+Simisage,288,move,1,Fake Out,78.0%,,,,,,,,
+Simisage,288,move,2,Seed Bomb,40.5%,,,,,,,,
+Simisage,288,move,3,Protect,36.9%,,,,,,,,
+Simisage,288,move,4,Rock Slide,30.5%,,,,,,,,
+Simisage,288,move,5,Gunk Shot,28.1%,,,,,,,,
+Simisage,288,move,6,Helping Hand,19.5%,,,,,,,,
+Simisage,288,move,7,Leaf Storm,18.1%,,,,,,,,
+Simisage,288,move,8,Solar Blade,15.3%,,,,,,,,
+Simisage,288,move,9,Taunt,13.5%,,,,,,,,
+Simisage,288,move,10,Shadow Claw,11.7%,,,,,,,,
+Simisage,288,held_item,1,Focus Sash,18.6%,,,,,,,,
+Simisage,288,held_item,2,Life Orb,11.8%,,,,,,,,
+Simisage,288,held_item,3,Sitrus Berry,10.4%,,,,,,,,
+Simisage,288,held_item,4,Coba Berry,7.9%,,,,,,,,
+Simisage,288,held_item,5,Choice Band,7.1%,,,,,,,,
+Simisage,288,held_item,6,Miracle Seed,6.4%,,,,,,,,
 Simisage,288,held_item,7,Eject Button,5.7%,,,,,,,,
-Simisage,288,held_item,8,Red Card,5.5%,,,,,,,,
+Simisage,288,held_item,8,Red Card,5.4%,,,,,,,,
 Simisage,288,held_item,9,Leftovers,5.1%,,,,,,,,
 Simisage,288,held_item,10,Rindo Berry,4.9%,,,,,,,,
 Simisage,288,teammate,1,Simisear,,,,,,,,,
@@ -29,25 +29,25 @@ Simisage,288,teammate,7,Barbaracle,,,,,,,,,
 Simisage,288,teammate,8,Delphox,,,,,,,,,
 Simisage,288,teammate,9,Venusaur,,,,,,,,,
 Simisage,288,teammate,10,Squawkabilly-Yellow,,,,,,,,,
-Simisage,288,stat_alignment,1,Jolly,41.3%,Speed,Sp. Atk,,,,,,
-Simisage,288,stat_alignment,2,Adamant,25.5%,Attack,Sp. Atk,,,,,,
-Simisage,288,stat_alignment,3,Timid,10.6%,Speed,Attack,,,,,,
+Simisage,288,stat_alignment,1,Jolly,41.2%,Speed,Sp. Atk,,,,,,
+Simisage,288,stat_alignment,2,Adamant,25.7%,Attack,Sp. Atk,,,,,,
+Simisage,288,stat_alignment,3,Timid,10.5%,Speed,Attack,,,,,,
 Simisage,288,stat_alignment,4,Modest,7.7%,Sp. Atk,Attack,,,,,,
 Simisage,288,stat_alignment,5,Rash,4.9%,Sp. Atk,Sp. Def,,,,,,
 Simisage,288,stat_alignment,6,Naive,2.7%,Speed,Sp. Def,,,,,,
 Simisage,288,stat_alignment,7,Quiet,1.2%,Sp. Atk,Speed,,,,,,
 Simisage,288,stat_alignment,8,Lonely,1.1%,Attack,Defense,,,,,,
-Simisage,288,stat_alignment,9,Relaxed,1.0%,Defense,Speed,,,,,,
+Simisage,288,stat_alignment,9,Relaxed,1.1%,Defense,Speed,,,,,,
 Simisage,288,stat_alignment,10,Mild,0.9%,Sp. Atk,Defense,,,,,,
-Simisage,288,stat_points,1,,22.9%,,,2,32,0,0,0,32
-Simisage,288,stat_points,2,,12.0%,,,2,0,0,32,0,32
-Simisage,288,stat_points,3,,10.4%,,,0,32,1,0,1,32
+Simisage,288,stat_points,1,,23.0%,,,2,32,0,0,0,32
+Simisage,288,stat_points,2,,11.9%,,,2,0,0,32,0,32
+Simisage,288,stat_points,3,,10.3%,,,0,32,1,0,1,32
 Simisage,288,stat_points,4,,6.9%,,,3,32,0,0,0,31
 Simisage,288,stat_points,5,,6.1%,,,1,32,1,0,0,32
 Simisage,288,stat_points,6,,6.0%,,,0,32,0,32,0,2
 Simisage,288,stat_points,7,,5.2%,,,32,0,0,32,0,2
 Simisage,288,stat_points,8,,4.8%,,,32,32,0,0,0,2
 Simisage,288,stat_points,9,,3.0%,,,32,0,0,0,0,32
-Simisage,288,stat_points,10,,2.3%,,,0,0,2,0,32,32
-Simisage,288,ability,1,Overgrow,90.2%,,,,,,,,
-Simisage,288,ability,2,Gluttony,9.8%,,,,,,,,
+Simisage,288,stat_points,10,,2.2%,,,0,0,2,0,32,32
+Simisage,288,ability,1,Overgrow,90.3%,,,,,,,,
+Simisage,288,ability,2,Gluttony,9.7%,,,,,,,,

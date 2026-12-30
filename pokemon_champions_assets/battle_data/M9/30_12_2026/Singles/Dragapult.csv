@@ -1,19 +1,19 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragapult,50,move,1,Dragon Darts,55.0%,,,,,,,,
-Dragapult,50,move,2,U-turn,44.0%,,,,,,,,
-Dragapult,50,move,3,Phantom Force,38.0%,,,,,,,,
-Dragapult,50,move,4,Shadow Ball,33.7%,,,,,,,,
-Dragapult,50,move,5,Sucker Punch,30.9%,,,,,,,,
-Dragapult,50,move,6,Draco Meteor,30.6%,,,,,,,,
-Dragapult,50,move,7,Flamethrower,22.7%,,,,,,,,
-Dragapult,50,move,8,Will-O-Wisp,19.7%,,,,,,,,
-Dragapult,50,move,9,Thunderbolt,18.9%,,,,,,,,
+Dragapult,50,move,1,Dragon Darts,54.8%,,,,,,,,
+Dragapult,50,move,2,U-turn,43.8%,,,,,,,,
+Dragapult,50,move,3,Phantom Force,37.8%,,,,,,,,
+Dragapult,50,move,4,Shadow Ball,33.9%,,,,,,,,
+Dragapult,50,move,5,Draco Meteor,30.9%,,,,,,,,
+Dragapult,50,move,6,Sucker Punch,30.8%,,,,,,,,
+Dragapult,50,move,7,Flamethrower,22.6%,,,,,,,,
+Dragapult,50,move,8,Will-O-Wisp,19.6%,,,,,,,,
+Dragapult,50,move,9,Thunderbolt,19.0%,,,,,,,,
 Dragapult,50,move,10,Curse,15.3%,,,,,,,,
-Dragapult,50,held_item,1,Choice Band,20.8%,,,,,,,,
-Dragapult,50,held_item,2,Life Orb,20.5%,,,,,,,,
+Dragapult,50,held_item,1,Life Orb,20.9%,,,,,,,,
+Dragapult,50,held_item,2,Choice Band,20.7%,,,,,,,,
 Dragapult,50,held_item,3,Choice Specs,16.2%,,,,,,,,
 Dragapult,50,held_item,4,Light Clay,12.7%,,,,,,,,
-Dragapult,50,held_item,5,Focus Sash,12.5%,,,,,,,,
+Dragapult,50,held_item,5,Focus Sash,12.4%,,,,,,,,
 Dragapult,50,held_item,6,Choice Scarf,8.0%,,,,,,,,
 Dragapult,50,held_item,7,Leftovers,1.2%,,,,,,,,
 Dragapult,50,held_item,8,Dragon Fang,1.0%,,,,,,,,
@@ -25,30 +25,30 @@ Dragapult,50,teammate,3,Garchomp,,,,,,,,,
 Dragapult,50,teammate,4,Gyarados,,,,,,,,,
 Dragapult,50,teammate,5,Heatran,,,,,,,,,
 Dragapult,50,teammate,6,Meganium,,,,,,,,,
-Dragapult,50,teammate,7,Charizard,,,,,,,,,
-Dragapult,50,teammate,8,Tyranitar,,,,,,,,,
+Dragapult,50,teammate,7,Tyranitar,,,,,,,,,
+Dragapult,50,teammate,8,Charizard,,,,,,,,,
 Dragapult,50,teammate,9,Archaludon,,,,,,,,,
 Dragapult,50,teammate,10,Meowscarada,,,,,,,,,
 Dragapult,50,stat_alignment,1,Timid,24.4%,Speed,Attack,,,,,,
-Dragapult,50,stat_alignment,2,Jolly,23.6%,Speed,Sp. Atk,,,,,,
-Dragapult,50,stat_alignment,3,Adamant,21.0%,Attack,Sp. Atk,,,,,,
-Dragapult,50,stat_alignment,4,Modest,14.8%,Sp. Atk,Attack,,,,,,
+Dragapult,50,stat_alignment,2,Jolly,23.5%,Speed,Sp. Atk,,,,,,
+Dragapult,50,stat_alignment,3,Adamant,20.9%,Attack,Sp. Atk,,,,,,
+Dragapult,50,stat_alignment,4,Modest,15.1%,Sp. Atk,Attack,,,,,,
 Dragapult,50,stat_alignment,5,Naive,6.1%,Speed,Sp. Def,,,,,,
 Dragapult,50,stat_alignment,6,Naughty,2.9%,Attack,Sp. Def,,,,,,
 Dragapult,50,stat_alignment,7,Hasty,1.9%,Speed,Defense,,,,,,
 Dragapult,50,stat_alignment,8,Lonely,1.3%,Attack,Defense,,,,,,
 Dragapult,50,stat_alignment,9,Rash,1.1%,Sp. Atk,Sp. Def,,,,,,
 Dragapult,50,stat_alignment,10,Calm,0.8%,Sp. Def,Attack,,,,,,
-Dragapult,50,stat_points,1,,29.5%,,,2,32,0,0,0,32
+Dragapult,50,stat_points,1,,29.4%,,,2,32,0,0,0,32
 Dragapult,50,stat_points,2,,17.9%,,,2,0,0,32,0,32
 Dragapult,50,stat_points,3,,3.9%,,,0,32,2,0,0,32
 Dragapult,50,stat_points,4,,3.1%,,,0,32,0,0,2,32
 Dragapult,50,stat_points,5,,2.6%,,,32,0,0,0,20,14
-Dragapult,50,stat_points,6,,2.0%,,,28,0,6,32,0,0
-Dragapult,50,stat_points,7,,2.0%,,,0,32,0,2,0,32
+Dragapult,50,stat_points,6,,2.3%,,,28,0,6,32,0,0
+Dragapult,50,stat_points,7,,1.9%,,,0,32,0,2,0,32
 Dragapult,50,stat_points,8,,1.4%,,,0,0,2,32,0,32
 Dragapult,50,stat_points,9,,1.4%,,,0,32,0,0,0,32
 Dragapult,50,stat_points,10,,1.2%,,,32,0,2,0,0,32
-Dragapult,50,ability,1,Infiltrator,70.4%,,,,,,,,
+Dragapult,50,ability,1,Infiltrator,70.5%,,,,,,,,
 Dragapult,50,ability,2,Cursed Body,15.5%,,,,,,,,
-Dragapult,50,ability,3,Clear Body,14.1%,,,,,,,,
+Dragapult,50,ability,3,Clear Body,14.0%,,,,,,,,

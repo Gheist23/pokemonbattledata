@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Sirfetch’d,143,move,1,Leaf Blade,84.7%,,,,,,,,
-Sirfetch’d,143,move,2,Meteor Assault,75.7%,,,,,,,,
+Sirfetch’d,143,move,2,Meteor Assault,75.6%,,,,,,,,
 Sirfetch’d,143,move,3,First Impression,71.6%,,,,,,,,
 Sirfetch’d,143,move,4,Close Combat,47.0%,,,,,,,,
 Sirfetch’d,143,move,5,Night Slash,25.1%,,,,,,,,
-Sirfetch’d,143,move,6,Feint,22.0%,,,,,,,,
+Sirfetch’d,143,move,6,Feint,21.9%,,,,,,,,
 Sirfetch’d,143,move,7,Quick Attack,15.5%,,,,,,,,
 Sirfetch’d,143,move,8,Brave Bird,12.9%,,,,,,,,
 Sirfetch’d,143,move,9,Knock Off,9.6%,,,,,,,,
@@ -29,7 +29,7 @@ Sirfetch’d,143,teammate,7,Heatran,,,,,,,,,
 Sirfetch’d,143,teammate,8,Salamence,,,,,,,,,
 Sirfetch’d,143,teammate,9,Mimikyu,,,,,,,,,
 Sirfetch’d,143,teammate,10,Basculegion,,,,,,,,,
-Sirfetch’d,143,stat_alignment,1,Adamant,84.0%,Attack,Sp. Atk,,,,,,
+Sirfetch’d,143,stat_alignment,1,Adamant,83.9%,Attack,Sp. Atk,,,,,,
 Sirfetch’d,143,stat_alignment,2,Jolly,5.4%,Speed,Sp. Atk,,,,,,
 Sirfetch’d,143,stat_alignment,3,Brave,3.6%,Attack,Speed,,,,,,
 Sirfetch’d,143,stat_alignment,4,Naughty,1.8%,Attack,Sp. Def,,,,,,
@@ -40,9 +40,9 @@ Sirfetch’d,143,stat_alignment,8,Naive,0.5%,Speed,Sp. Def,,,,,,
 Sirfetch’d,143,stat_alignment,9,Hasty,0.3%,Speed,Defense,,,,,,
 Sirfetch’d,143,stat_alignment,10,Relaxed,0.2%,Defense,Speed,,,,,,
 Sirfetch’d,143,stat_points,1,,22.7%,,,2,32,0,0,0,32
-Sirfetch’d,143,stat_points,2,,14.4%,,,32,32,0,0,0,2
-Sirfetch’d,143,stat_points,3,,7.2%,,,32,32,2,0,0,0
-Sirfetch’d,143,stat_points,4,,6.8%,,,32,32,0,0,2,0
+Sirfetch’d,143,stat_points,2,,14.5%,,,32,32,0,0,0,2
+Sirfetch’d,143,stat_points,3,,7.1%,,,32,32,2,0,0,0
+Sirfetch’d,143,stat_points,4,,6.9%,,,32,32,0,0,2,0
 Sirfetch’d,143,stat_points,5,,3.4%,,,22,32,0,0,0,12
 Sirfetch’d,143,stat_points,6,,3.3%,,,0,32,2,0,0,32
 Sirfetch’d,143,stat_points,7,,2.6%,,,0,32,0,0,2,32

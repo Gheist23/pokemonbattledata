@@ -1,6 +1,6 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Starmie,66,move,1,Aqua Jet,79.9%,,,,,,,,
-Starmie,66,move,2,Ice Spinner,71.1%,,,,,,,,
+Starmie,66,move,2,Ice Spinner,71.0%,,,,,,,,
 Starmie,66,move,3,Liquidation,70.6%,,,,,,,,
 Starmie,66,move,4,Flip Turn,64.4%,,,,,,,,
 Starmie,66,move,5,Psycho Cut,44.4%,,,,,,,,
@@ -30,7 +30,7 @@ Starmie,66,teammate,8,Golisopod,,,,,,,,,
 Starmie,66,teammate,9,Indeedee,,,,,,,,,
 Starmie,66,teammate,10,Meowscarada,,,,,,,,,
 Starmie,66,stat_alignment,1,Jolly,48.6%,Speed,Sp. Atk,,,,,,
-Starmie,66,stat_alignment,2,Adamant,42.7%,Attack,Sp. Atk,,,,,,
+Starmie,66,stat_alignment,2,Adamant,42.6%,Attack,Sp. Atk,,,,,,
 Starmie,66,stat_alignment,3,Timid,4.9%,Speed,Attack,,,,,,
 Starmie,66,stat_alignment,4,Modest,1.1%,Sp. Atk,Attack,,,,,,
 Starmie,66,stat_alignment,5,Naughty,0.6%,Attack,Sp. Def,,,,,,
@@ -42,7 +42,7 @@ Starmie,66,stat_alignment,10,Impish,0.2%,Defense,Sp. Atk,,,,,,
 Starmie,66,stat_points,1,,50.5%,,,2,32,0,0,0,32
 Starmie,66,stat_points,2,,6.1%,,,4,32,0,0,0,30
 Starmie,66,stat_points,3,,3.2%,,,6,30,0,0,0,30
-Starmie,66,stat_points,4,,1.9%,,,0,32,1,0,1,32
+Starmie,66,stat_points,4,,2.0%,,,0,32,1,0,1,32
 Starmie,66,stat_points,5,,1.9%,,,0,32,2,0,0,32
 Starmie,66,stat_points,6,,1.9%,,,2,0,0,32,0,32
 Starmie,66,stat_points,7,,1.7%,,,0,32,0,0,2,32

@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Aurorus,206,move,1,Aurora Veil,75.2%,,,,,,,,
-Aurorus,206,move,2,Stealth Rock,60.2%,,,,,,,,
-Aurorus,206,move,3,Freeze-Dry,53.5%,,,,,,,,
+Aurorus,206,move,2,Stealth Rock,60.3%,,,,,,,,
+Aurorus,206,move,3,Freeze-Dry,53.4%,,,,,,,,
 Aurorus,206,move,4,Blizzard,49.9%,,,,,,,,
 Aurorus,206,move,5,Encore,31.1%,,,,,,,,
 Aurorus,206,move,6,Mirror Coat,24.0%,,,,,,,,
-Aurorus,206,move,7,Ancient Power,22.7%,,,,,,,,
-Aurorus,206,move,8,Earth Power,20.0%,,,,,,,,
+Aurorus,206,move,7,Ancient Power,22.6%,,,,,,,,
+Aurorus,206,move,8,Earth Power,19.9%,,,,,,,,
 Aurorus,206,move,9,Hyper Voice,9.9%,,,,,,,,
 Aurorus,206,move,10,Thunder Wave,8.1%,,,,,,,,
 Aurorus,206,held_item,1,Light Clay,56.4%,,,,,,,,
@@ -31,7 +31,7 @@ Aurorus,206,teammate,9,Lucario,,,,,,,,,
 Aurorus,206,teammate,10,Tyranitar,,,,,,,,,
 Aurorus,206,stat_alignment,1,Bold,39.0%,Defense,Attack,,,,,,
 Aurorus,206,stat_alignment,2,Modest,29.8%,Sp. Atk,Attack,,,,,,
-Aurorus,206,stat_alignment,3,Calm,11.9%,Sp. Def,Attack,,,,,,
+Aurorus,206,stat_alignment,3,Calm,12.0%,Sp. Def,Attack,,,,,,
 Aurorus,206,stat_alignment,4,Timid,6.8%,Speed,Attack,,,,,,
 Aurorus,206,stat_alignment,5,Quiet,5.6%,Sp. Atk,Speed,,,,,,
 Aurorus,206,stat_alignment,6,Sassy,2.4%,Sp. Def,Speed,,,,,,
@@ -39,15 +39,15 @@ Aurorus,206,stat_alignment,7,Relaxed,2.2%,Defense,Speed,,,,,,
 Aurorus,206,stat_alignment,8,Rash,0.5%,Sp. Atk,Sp. Def,,,,,,
 Aurorus,206,stat_alignment,9,Mild,0.4%,Sp. Atk,Defense,,,,,,
 Aurorus,206,stat_alignment,10,Careful,0.3%,Sp. Def,Sp. Atk,,,,,,
-Aurorus,206,stat_points,1,,8.5%,,,32,0,2,32,0,0
+Aurorus,206,stat_points,1,,8.4%,,,32,0,2,32,0,0
 Aurorus,206,stat_points,2,,7.3%,,,32,0,32,0,2,0
 Aurorus,206,stat_points,3,,6.9%,,,2,0,0,32,0,32
 Aurorus,206,stat_points,4,,6.8%,,,25,0,32,4,0,5
 Aurorus,206,stat_points,5,,3.2%,,,32,0,2,0,32,0
-Aurorus,206,stat_points,6,,3.0%,,,29,0,32,0,0,5
+Aurorus,206,stat_points,6,,2.9%,,,29,0,32,0,0,5
 Aurorus,206,stat_points,7,,1.9%,,,32,0,0,32,2,0
-Aurorus,206,stat_points,8,,1.9%,,,32,0,32,2,0,0
-Aurorus,206,stat_points,9,,1.9%,,,1,0,1,32,0,32
+Aurorus,206,stat_points,8,,1.9%,,,1,0,1,32,0,32
+Aurorus,206,stat_points,9,,1.9%,,,32,0,32,2,0,0
 Aurorus,206,stat_points,10,,1.8%,,,2,0,32,32,0,0
 Aurorus,206,ability,1,Snow Warning,87.4%,,,,,,,,
 Aurorus,206,ability,2,Refrigerate,12.6%,,,,,,,,

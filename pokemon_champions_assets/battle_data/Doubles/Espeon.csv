@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Espeon,200,move,1,Expanding Force,51.0%,,,,,,,,
-Espeon,200,move,2,Power Gem,48.3%,,,,,,,,
-Espeon,200,move,3,Psychic,45.1%,,,,,,,,
-Espeon,200,move,4,Dazzling Gleam,40.1%,,,,,,,,
+Espeon,200,move,1,Expanding Force,50.9%,,,,,,,,
+Espeon,200,move,2,Power Gem,48.2%,,,,,,,,
+Espeon,200,move,3,Psychic,45.2%,,,,,,,,
+Espeon,200,move,4,Dazzling Gleam,40.3%,,,,,,,,
 Espeon,200,move,5,Shadow Ball,33.8%,,,,,,,,
-Espeon,200,move,6,Protect,25.0%,,,,,,,,
-Espeon,200,move,7,Detect,24.9%,,,,,,,,
+Espeon,200,move,6,Detect,25.0%,,,,,,,,
+Espeon,200,move,7,Protect,24.9%,,,,,,,,
 Espeon,200,move,8,Trick Room,20.1%,,,,,,,,
-Espeon,200,move,9,Calm Mind,6.8%,,,,,,,,
-Espeon,200,move,10,Grass Knot,6.5%,,,,,,,,
-Espeon,200,held_item,1,Focus Sash,22.3%,,,,,,,,
+Espeon,200,move,9,Calm Mind,6.7%,,,,,,,,
+Espeon,200,move,10,Grass Knot,6.6%,,,,,,,,
+Espeon,200,held_item,1,Focus Sash,22.4%,,,,,,,,
 Espeon,200,held_item,2,Life Orb,15.3%,,,,,,,,
 Espeon,200,held_item,3,Choice Scarf,12.3%,,,,,,,,
-Espeon,200,held_item,4,Choice Specs,8.5%,,,,,,,,
-Espeon,200,held_item,5,Twisted Spoon,6.1%,,,,,,,,
+Espeon,200,held_item,4,Choice Specs,8.4%,,,,,,,,
+Espeon,200,held_item,5,Twisted Spoon,6.0%,,,,,,,,
 Espeon,200,held_item,6,Sitrus Berry,4.3%,,,,,,,,
-Espeon,200,held_item,7,Light Clay,3.7%,,,,,,,,
-Espeon,200,held_item,8,Expert Belt,3.7%,,,,,,,,
-Espeon,200,held_item,9,Psychic Seed,3.3%,,,,,,,,
+Espeon,200,held_item,7,Expert Belt,3.8%,,,,,,,,
+Espeon,200,held_item,8,Light Clay,3.7%,,,,,,,,
+Espeon,200,held_item,9,Psychic Seed,3.2%,,,,,,,,
 Espeon,200,held_item,10,Mirror Herb,3.1%,,,,,,,,
 Espeon,200,teammate,1,Indeedee-F,,,,,,,,,
 Espeon,200,teammate,2,Umbreon,,,,,,,,,
@@ -29,9 +29,9 @@ Espeon,200,teammate,7,Vaporeon,,,,,,,,,
 Espeon,200,teammate,8,Sneasler,,,,,,,,,
 Espeon,200,teammate,9,Leafeon,,,,,,,,,
 Espeon,200,teammate,10,Charizard,,,,,,,,,
-Espeon,200,stat_alignment,1,Timid,47.2%,Speed,Attack,,,,,,
-Espeon,200,stat_alignment,2,Modest,32.5%,Sp. Atk,Attack,,,,,,
-Espeon,200,stat_alignment,3,Quiet,5.7%,Sp. Atk,Speed,,,,,,
+Espeon,200,stat_alignment,1,Timid,47.3%,Speed,Attack,,,,,,
+Espeon,200,stat_alignment,2,Modest,32.4%,Sp. Atk,Attack,,,,,,
+Espeon,200,stat_alignment,3,Quiet,5.6%,Sp. Atk,Speed,,,,,,
 Espeon,200,stat_alignment,4,Bold,4.1%,Defense,Attack,,,,,,
 Espeon,200,stat_alignment,5,Mild,3.1%,Sp. Atk,Defense,,,,,,
 Espeon,200,stat_alignment,6,Calm,2.7%,Sp. Def,Attack,,,,,,
@@ -39,15 +39,15 @@ Espeon,200,stat_alignment,7,Relaxed,1.6%,Defense,Speed,,,,,,
 Espeon,200,stat_alignment,8,Hasty,1.4%,Speed,Defense,,,,,,
 Espeon,200,stat_alignment,9,Sassy,0.5%,Sp. Def,Speed,,,,,,
 Espeon,200,stat_alignment,10,Brave,0.5%,Attack,Speed,,,,,,
-Espeon,200,stat_points,1,,31.7%,,,2,0,0,32,0,32
+Espeon,200,stat_points,1,,31.8%,,,2,0,0,32,0,32
 Espeon,200,stat_points,2,,13.1%,,,0,0,0,32,2,32
-Espeon,200,stat_points,3,,10.2%,,,0,0,2,32,0,32
+Espeon,200,stat_points,3,,10.1%,,,0,0,2,32,0,32
 Espeon,200,stat_points,4,,3.2%,,,32,0,2,32,0,0
-Espeon,200,stat_points,5,,2.4%,,,0,0,0,32,0,32
-Espeon,200,stat_points,6,,2.4%,,,32,0,0,32,2,0
+Espeon,200,stat_points,5,,2.4%,,,32,0,0,32,2,0
+Espeon,200,stat_points,6,,2.4%,,,0,0,0,32,0,32
 Espeon,200,stat_points,7,,2.2%,,,32,0,2,0,0,32
 Espeon,200,stat_points,8,,2.1%,,,32,0,0,32,0,2
 Espeon,200,stat_points,9,,1.8%,,,0,0,32,32,2,0
-Espeon,200,stat_points,10,,1.6%,,,0,0,20,31,15,0
-Espeon,200,ability,1,Magic Bounce,94.1%,,,,,,,,
-Espeon,200,ability,2,Synchronize,5.9%,,,,,,,,
+Espeon,200,stat_points,10,,1.5%,,,0,0,20,31,15,0
+Espeon,200,ability,1,Magic Bounce,94.2%,,,,,,,,
+Espeon,200,ability,2,Synchronize,5.8%,,,,,,,,

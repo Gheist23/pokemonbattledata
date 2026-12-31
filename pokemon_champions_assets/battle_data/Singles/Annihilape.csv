@@ -1,13 +1,13 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Annihilape,73,move,1,Rage Fist,96.2%,,,,,,,,
-Annihilape,73,move,2,Drain Punch,88.2%,,,,,,,,
+Annihilape,73,move,2,Drain Punch,88.1%,,,,,,,,
 Annihilape,73,move,3,Bulk Up,69.5%,,,,,,,,
 Annihilape,73,move,4,Taunt,50.6%,,,,,,,,
 Annihilape,73,move,5,Ice Punch,17.2%,,,,,,,,
 Annihilape,73,move,6,Fire Punch,11.0%,,,,,,,,
 Annihilape,73,move,7,Stealth Rock,8.9%,,,,,,,,
-Annihilape,73,move,8,Gunk Shot,7.8%,,,,,,,,
-Annihilape,73,move,9,Encore,7.7%,,,,,,,,
+Annihilape,73,move,8,Encore,7.8%,,,,,,,,
+Annihilape,73,move,9,Gunk Shot,7.7%,,,,,,,,
 Annihilape,73,move,10,Thunder Punch,4.6%,,,,,,,,
 Annihilape,73,held_item,1,Leftovers,40.3%,,,,,,,,
 Annihilape,73,held_item,2,Sitrus Berry,24.3%,,,,,,,,
@@ -29,7 +29,7 @@ Annihilape,73,teammate,7,Dragapult,,,,,,,,,
 Annihilape,73,teammate,8,Salamence,,,,,,,,,
 Annihilape,73,teammate,9,Meowscarada,,,,,,,,,
 Annihilape,73,teammate,10,Heatran,,,,,,,,,
-Annihilape,73,stat_alignment,1,Adamant,45.2%,Attack,Sp. Atk,,,,,,
+Annihilape,73,stat_alignment,1,Adamant,45.1%,Attack,Sp. Atk,,,,,,
 Annihilape,73,stat_alignment,2,Jolly,23.3%,Speed,Sp. Atk,,,,,,
 Annihilape,73,stat_alignment,3,Careful,14.5%,Sp. Def,Sp. Atk,,,,,,
 Annihilape,73,stat_alignment,4,Impish,14.3%,Defense,Sp. Atk,,,,,,
@@ -42,8 +42,8 @@ Annihilape,73,stat_alignment,10,Naive,0.2%,Speed,Sp. Def,,,,,,
 Annihilape,73,stat_points,1,,9.3%,,,32,32,2,0,0,0
 Annihilape,73,stat_points,2,,8.5%,,,24,0,0,0,10,32
 Annihilape,73,stat_points,3,,4.6%,,,32,32,0,0,0,2
-Annihilape,73,stat_points,4,,3.7%,,,2,32,0,0,0,32
-Annihilape,73,stat_points,5,,2.8%,,,32,32,0,0,2,0
+Annihilape,73,stat_points,4,,3.8%,,,2,32,0,0,0,32
+Annihilape,73,stat_points,5,,2.7%,,,32,32,0,0,2,0
 Annihilape,73,stat_points,6,,2.6%,,,32,2,0,0,0,32
 Annihilape,73,stat_points,7,,2.4%,,,32,2,32,0,0,0
 Annihilape,73,stat_points,8,,2.3%,,,32,0,2,0,32,0

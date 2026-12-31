@@ -1,7 +1,7 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Banette,172,move,1,Poltergeist,70.1%,,,,,,,,
-Banette,172,move,2,Destiny Bond,64.4%,,,,,,,,
-Banette,172,move,3,Encore,49.9%,,,,,,,,
+Banette,172,move,2,Destiny Bond,64.3%,,,,,,,,
+Banette,172,move,3,Encore,50.0%,,,,,,,,
 Banette,172,move,4,Will-O-Wisp,31.2%,,,,,,,,
 Banette,172,move,5,Swagger,24.9%,,,,,,,,
 Banette,172,move,6,Trick Room,19.6%,,,,,,,,
@@ -10,14 +10,14 @@ Banette,172,move,8,Protect,14.7%,,,,,,,,
 Banette,172,move,9,Disable,14.5%,,,,,,,,
 Banette,172,move,10,Sucker Punch,8.7%,,,,,,,,
 Banette,172,held_item,1,Banettite,95.7%,,,,,,,,
-Banette,172,held_item,2,Focus Sash,3.1%,,,,,,,,
+Banette,172,held_item,2,Focus Sash,3.0%,,,,,,,,
 Banette,172,held_item,3,Quick Claw,0.2%,,,,,,,,
 Banette,172,held_item,4,Mental Herb,0.2%,,,,,,,,
 Banette,172,held_item,5,Life Orb,0.1%,,,,,,,,
 Banette,172,held_item,6,Leftovers,0.1%,,,,,,,,
 Banette,172,held_item,7,Mirror Herb,0.1%,,,,,,,,
 Banette,172,held_item,8,Spell Tag,0.1%,,,,,,,,
-Banette,172,held_item,9,Kasib Berry,0.1%,,,,,,,,
+Banette,172,held_item,9,Kasib Berry,0.0%,,,,,,,,
 Banette,172,held_item,10,Bright Powder,0.0%,,,,,,,,
 Banette,172,teammate,1,Sneasler,,,,,,,,,
 Banette,172,teammate,2,Rillaboom,,,,,,,,,
@@ -30,22 +30,22 @@ Banette,172,teammate,8,Kingambit,,,,,,,,,
 Banette,172,teammate,9,Heatran,,,,,,,,,
 Banette,172,teammate,10,Sylveon,,,,,,,,,
 Banette,172,stat_alignment,1,Adamant,38.2%,Attack,Sp. Atk,,,,,,
-Banette,172,stat_alignment,2,Brave,16.4%,Attack,Speed,,,,,,
+Banette,172,stat_alignment,2,Brave,16.3%,Attack,Speed,,,,,,
 Banette,172,stat_alignment,3,Relaxed,14.2%,Defense,Speed,,,,,,
-Banette,172,stat_alignment,4,Careful,11.0%,Sp. Def,Sp. Atk,,,,,,
+Banette,172,stat_alignment,4,Careful,11.1%,Sp. Def,Sp. Atk,,,,,,
 Banette,172,stat_alignment,5,Impish,9.3%,Defense,Sp. Atk,,,,,,
 Banette,172,stat_alignment,6,Jolly,3.7%,Speed,Sp. Atk,,,,,,
 Banette,172,stat_alignment,7,Sassy,3.2%,Sp. Def,Speed,,,,,,
-Banette,172,stat_alignment,8,Timid,1.2%,Speed,Attack,,,,,,
+Banette,172,stat_alignment,8,Timid,1.1%,Speed,Attack,,,,,,
 Banette,172,stat_alignment,9,Naughty,0.7%,Attack,Sp. Def,,,,,,
 Banette,172,stat_alignment,10,Lonely,0.4%,Attack,Defense,,,,,,
 Banette,172,stat_points,1,,12.7%,,,32,32,0,0,2,0
 Banette,172,stat_points,2,,9.4%,,,32,32,2,0,0,0
 Banette,172,stat_points,3,,8.3%,,,32,0,30,0,4,0
-Banette,172,stat_points,4,,4.1%,,,32,0,15,0,19,0
+Banette,172,stat_points,4,,4.0%,,,32,0,15,0,19,0
 Banette,172,stat_points,5,,4.0%,,,32,32,0,0,0,2
-Banette,172,stat_points,6,,4.0%,,,32,3,30,0,1,0
-Banette,172,stat_points,7,,3.5%,,,32,0,32,0,2,0
+Banette,172,stat_points,6,,3.9%,,,32,3,30,0,1,0
+Banette,172,stat_points,7,,3.6%,,,32,0,32,0,2,0
 Banette,172,stat_points,8,,3.5%,,,2,32,0,0,0,32
 Banette,172,stat_points,9,,2.1%,,,32,0,17,0,17,0
 Banette,172,stat_points,10,,1.6%,,,32,0,16,0,18,0

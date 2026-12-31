@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Swampert,45,move,1,Protect,82.7%,,,,,,,,
 Swampert,45,move,2,Wave Crash,78.8%,,,,,,,,
-Swampert,45,move,3,Ice Punch,74.0%,,,,,,,,
+Swampert,45,move,3,Ice Punch,74.1%,,,,,,,,
 Swampert,45,move,4,High Horsepower,50.8%,,,,,,,,
 Swampert,45,move,5,Earthquake,46.1%,,,,,,,,
 Swampert,45,move,6,Liquidation,10.8%,,,,,,,,
 Swampert,45,move,7,Wide Guard,8.9%,,,,,,,,
 Swampert,45,move,8,Flip Turn,6.1%,,,,,,,,
 Swampert,45,move,9,Rock Slide,6.0%,,,,,,,,
-Swampert,45,move,10,Waterfall,4.0%,,,,,,,,
-Swampert,45,held_item,1,Swampertite,85.4%,,,,,,,,
+Swampert,45,move,10,Waterfall,3.9%,,,,,,,,
+Swampert,45,held_item,1,Swampertite,85.5%,,,,,,,,
 Swampert,45,held_item,2,Sitrus Berry,3.1%,,,,,,,,
 Swampert,45,held_item,3,Leftovers,2.8%,,,,,,,,
 Swampert,45,held_item,4,Life Orb,1.7%,,,,,,,,
@@ -30,7 +30,7 @@ Swampert,45,teammate,8,Sableye,,,,,,,,,
 Swampert,45,teammate,9,Sinistcha,,,,,,,,,
 Swampert,45,teammate,10,Farigiraf,,,,,,,,,
 Swampert,45,stat_alignment,1,Adamant,80.5%,Attack,Sp. Atk,,,,,,
-Swampert,45,stat_alignment,2,Jolly,7.4%,Speed,Sp. Atk,,,,,,
+Swampert,45,stat_alignment,2,Jolly,7.3%,Speed,Sp. Atk,,,,,,
 Swampert,45,stat_alignment,3,Brave,3.5%,Attack,Speed,,,,,,
 Swampert,45,stat_alignment,4,Modest,2.0%,Sp. Atk,Attack,,,,,,
 Swampert,45,stat_alignment,5,Careful,1.5%,Sp. Def,Sp. Atk,,,,,,
@@ -39,7 +39,7 @@ Swampert,45,stat_alignment,7,Lonely,0.7%,Attack,Defense,,,,,,
 Swampert,45,stat_alignment,8,Naughty,0.7%,Attack,Sp. Def,,,,,,
 Swampert,45,stat_alignment,9,Relaxed,0.5%,Defense,Speed,,,,,,
 Swampert,45,stat_alignment,10,Sassy,0.4%,Sp. Def,Speed,,,,,,
-Swampert,45,stat_points,1,,28.2%,,,2,32,0,0,0,32
+Swampert,45,stat_points,1,,28.3%,,,2,32,0,0,0,32
 Swampert,45,stat_points,2,,4.0%,,,32,32,2,0,0,0
 Swampert,45,stat_points,3,,3.9%,,,18,30,0,0,0,18
 Swampert,45,stat_points,4,,3.5%,,,12,32,0,0,0,22

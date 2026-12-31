@@ -1,14 +1,14 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Abomasnow,141,move,1,Blizzard,94.4%,,,,,,,,
 Abomasnow,141,move,2,Protect,69.0%,,,,,,,,
-Abomasnow,141,move,3,Earth Power,58.1%,,,,,,,,
-Abomasnow,141,move,4,Giga Drain,49.6%,,,,,,,,
-Abomasnow,141,move,5,Aurora Veil,34.1%,,,,,,,,
-Abomasnow,141,move,6,Energy Ball,30.6%,,,,,,,,
-Abomasnow,141,move,7,Ice Shard,14.3%,,,,,,,,
+Abomasnow,141,move,3,Earth Power,58.0%,,,,,,,,
+Abomasnow,141,move,4,Giga Drain,49.5%,,,,,,,,
+Abomasnow,141,move,5,Aurora Veil,34.0%,,,,,,,,
+Abomasnow,141,move,6,Energy Ball,30.7%,,,,,,,,
+Abomasnow,141,move,7,Ice Shard,14.4%,,,,,,,,
 Abomasnow,141,move,8,Leech Seed,8.2%,,,,,,,,
 Abomasnow,141,move,9,Wood Hammer,8.1%,,,,,,,,
-Abomasnow,141,move,10,Leaf Storm,5.8%,,,,,,,,
+Abomasnow,141,move,10,Leaf Storm,5.7%,,,,,,,,
 Abomasnow,141,held_item,1,Abomasite,78.0%,,,,,,,,
 Abomasnow,141,held_item,2,Focus Sash,5.2%,,,,,,,,
 Abomasnow,141,held_item,3,Light Clay,3.1%,,,,,,,,
@@ -29,17 +29,17 @@ Abomasnow,141,teammate,7,Heatran,,,,,,,,,
 Abomasnow,141,teammate,8,Armarouge,,,,,,,,,
 Abomasnow,141,teammate,9,Rillaboom,,,,,,,,,
 Abomasnow,141,teammate,10,Garchomp,,,,,,,,,
-Abomasnow,141,stat_alignment,1,Quiet,59.9%,Sp. Atk,Speed,,,,,,
-Abomasnow,141,stat_alignment,2,Modest,24.1%,Sp. Atk,Attack,,,,,,
-Abomasnow,141,stat_alignment,3,Sassy,3.0%,Sp. Def,Speed,,,,,,
+Abomasnow,141,stat_alignment,1,Quiet,59.8%,Sp. Atk,Speed,,,,,,
+Abomasnow,141,stat_alignment,2,Modest,24.2%,Sp. Atk,Attack,,,,,,
+Abomasnow,141,stat_alignment,3,Sassy,2.9%,Sp. Def,Speed,,,,,,
 Abomasnow,141,stat_alignment,4,Timid,2.8%,Speed,Attack,,,,,,
-Abomasnow,141,stat_alignment,5,Relaxed,2.2%,Defense,Speed,,,,,,
+Abomasnow,141,stat_alignment,5,Relaxed,2.3%,Defense,Speed,,,,,,
 Abomasnow,141,stat_alignment,6,Brave,2.1%,Attack,Speed,,,,,,
 Abomasnow,141,stat_alignment,7,Bold,1.6%,Defense,Attack,,,,,,
 Abomasnow,141,stat_alignment,8,Adamant,1.2%,Attack,Sp. Atk,,,,,,
 Abomasnow,141,stat_alignment,9,Mild,1.1%,Sp. Atk,Defense,,,,,,
 Abomasnow,141,stat_alignment,10,Calm,0.9%,Sp. Def,Attack,,,,,,
-Abomasnow,141,stat_points,1,,27.1%,,,32,0,2,32,0,0
+Abomasnow,141,stat_points,1,,27.2%,,,32,0,2,32,0,0
 Abomasnow,141,stat_points,2,,14.4%,,,32,0,0,32,2,0
 Abomasnow,141,stat_points,3,,6.6%,,,32,0,0,32,0,2
 Abomasnow,141,stat_points,4,,3.9%,,,32,0,1,32,1,0
@@ -47,7 +47,7 @@ Abomasnow,141,stat_points,5,,2.8%,,,2,0,0,32,32,0
 Abomasnow,141,stat_points,6,,2.4%,,,32,2,0,32,0,0
 Abomasnow,141,stat_points,7,,2.2%,,,29,0,5,32,0,0
 Abomasnow,141,stat_points,8,,2.0%,,,2,0,0,32,0,32
-Abomasnow,141,stat_points,9,,1.9%,,,2,0,32,32,0,0
+Abomasnow,141,stat_points,9,,2.0%,,,2,0,32,32,0,0
 Abomasnow,141,stat_points,10,,1.5%,,,25,0,9,32,0,0
 Abomasnow,141,ability,1,Snow Warning,95.8%,,,,,,,,
 Abomasnow,141,ability,2,Soundproof,4.2%,,,,,,,,

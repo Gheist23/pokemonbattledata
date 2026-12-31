@@ -1,22 +1,22 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Pangoro,245,move,1,Darkest Lariat,44.0%,,,,,,,,
-Pangoro,245,move,2,Knock Off,41.1%,,,,,,,,
-Pangoro,245,move,3,Drain Punch,40.5%,,,,,,,,
-Pangoro,245,move,4,Bullet Punch,32.0%,,,,,,,,
-Pangoro,245,move,5,Detect,28.9%,,,,,,,,
-Pangoro,245,move,6,Close Combat,27.4%,,,,,,,,
-Pangoro,245,move,7,Storm Throw,25.9%,,,,,,,,
-Pangoro,245,move,8,Headlong Rush,22.2%,,,,,,,,
-Pangoro,245,move,9,Protect,19.9%,,,,,,,,
-Pangoro,245,move,10,Ice Punch,19.6%,,,,,,,,
-Pangoro,245,held_item,1,Life Orb,20.4%,,,,,,,,
+Pangoro,245,move,2,Knock Off,41.0%,,,,,,,,
+Pangoro,245,move,3,Drain Punch,40.7%,,,,,,,,
+Pangoro,245,move,4,Bullet Punch,32.1%,,,,,,,,
+Pangoro,245,move,5,Detect,28.8%,,,,,,,,
+Pangoro,245,move,6,Close Combat,27.3%,,,,,,,,
+Pangoro,245,move,7,Storm Throw,25.7%,,,,,,,,
+Pangoro,245,move,8,Headlong Rush,22.1%,,,,,,,,
+Pangoro,245,move,9,Protect,20.0%,,,,,,,,
+Pangoro,245,move,10,Ice Punch,19.5%,,,,,,,,
+Pangoro,245,held_item,1,Life Orb,20.6%,,,,,,,,
 Pangoro,245,held_item,2,Assault Vest,17.9%,,,,,,,,
-Pangoro,245,held_item,3,Focus Sash,12.8%,,,,,,,,
-Pangoro,245,held_item,4,Choice Band,11.3%,,,,,,,,
-Pangoro,245,held_item,5,Expert Belt,7.6%,,,,,,,,
+Pangoro,245,held_item,3,Focus Sash,12.7%,,,,,,,,
+Pangoro,245,held_item,4,Choice Band,11.2%,,,,,,,,
+Pangoro,245,held_item,5,Expert Belt,7.7%,,,,,,,,
 Pangoro,245,held_item,6,Black Belt,3.6%,,,,,,,,
-Pangoro,245,held_item,7,Roseli Berry,3.6%,,,,,,,,
-Pangoro,245,held_item,8,Sitrus Berry,3.6%,,,,,,,,
+Pangoro,245,held_item,7,Sitrus Berry,3.6%,,,,,,,,
+Pangoro,245,held_item,8,Roseli Berry,3.6%,,,,,,,,
 Pangoro,245,held_item,9,Chople Berry,3.5%,,,,,,,,
 Pangoro,245,held_item,10,White Herb,2.1%,,,,,,,,
 Pangoro,245,teammate,1,Farigiraf,,,,,,,,,
@@ -25,30 +25,30 @@ Pangoro,245,teammate,3,Rillaboom,,,,,,,,,
 Pangoro,245,teammate,4,Heatran,,,,,,,,,
 Pangoro,245,teammate,5,Regieleki,,,,,,,,,
 Pangoro,245,teammate,6,Drampa,,,,,,,,,
-Pangoro,245,teammate,7,Primarina,,,,,,,,,
-Pangoro,245,teammate,8,Froslass,,,,,,,,,
+Pangoro,245,teammate,7,Froslass,,,,,,,,,
+Pangoro,245,teammate,8,Primarina,,,,,,,,,
 Pangoro,245,teammate,9,Staraptor,,,,,,,,,
 Pangoro,245,teammate,10,Camerupt,,,,,,,,,
-Pangoro,245,stat_alignment,1,Adamant,55.0%,Attack,Sp. Atk,,,,,,
+Pangoro,245,stat_alignment,1,Adamant,55.1%,Attack,Sp. Atk,,,,,,
 Pangoro,245,stat_alignment,2,Brave,26.4%,Attack,Speed,,,,,,
 Pangoro,245,stat_alignment,3,Jolly,6.2%,Speed,Sp. Atk,,,,,,
-Pangoro,245,stat_alignment,4,Careful,3.8%,Sp. Def,Sp. Atk,,,,,,
+Pangoro,245,stat_alignment,4,Careful,3.7%,Sp. Def,Sp. Atk,,,,,,
 Pangoro,245,stat_alignment,5,Sassy,2.4%,Sp. Def,Speed,,,,,,
 Pangoro,245,stat_alignment,6,Naughty,1.5%,Attack,Sp. Def,,,,,,
 Pangoro,245,stat_alignment,7,Impish,1.4%,Defense,Sp. Atk,,,,,,
-Pangoro,245,stat_alignment,8,Relaxed,1.2%,Defense,Speed,,,,,,
+Pangoro,245,stat_alignment,8,Relaxed,1.1%,Defense,Speed,,,,,,
 Pangoro,245,stat_alignment,9,Gentle,0.6%,Sp. Def,Defense,,,,,,
 Pangoro,245,stat_alignment,10,Lonely,0.5%,Attack,Defense,,,,,,
-Pangoro,245,stat_points,1,,16.2%,,,32,32,2,0,0,0
-Pangoro,245,stat_points,2,,15.0%,,,32,32,0,0,2,0
+Pangoro,245,stat_points,1,,16.3%,,,32,32,2,0,0,0
+Pangoro,245,stat_points,2,,15.2%,,,32,32,0,0,2,0
 Pangoro,245,stat_points,3,,5.5%,,,2,32,0,0,0,32
 Pangoro,245,stat_points,4,,4.2%,,,0,32,2,0,32,0
 Pangoro,245,stat_points,5,,3.6%,,,0,32,0,0,2,32
 Pangoro,245,stat_points,6,,2.7%,,,28,26,0,0,12,0
-Pangoro,245,stat_points,7,,2.5%,,,2,32,32,0,0,0
+Pangoro,245,stat_points,7,,2.4%,,,2,32,32,0,0,0
 Pangoro,245,stat_points,8,,2.3%,,,0,32,2,0,0,32
 Pangoro,245,stat_points,9,,2.2%,,,12,32,11,0,11,0
 Pangoro,245,stat_points,10,,2.0%,,,32,32,0,0,0,2
-Pangoro,245,ability,1,Scrappy,66.9%,,,,,,,,
-Pangoro,245,ability,2,Iron Fist,30.4%,,,,,,,,
+Pangoro,245,ability,1,Scrappy,66.7%,,,,,,,,
+Pangoro,245,ability,2,Iron Fist,30.6%,,,,,,,,
 Pangoro,245,ability,3,Mold Breaker,2.7%,,,,,,,,

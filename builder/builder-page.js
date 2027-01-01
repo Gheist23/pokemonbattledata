@@ -37,7 +37,7 @@ import { cleanCampaignCode, installCampaignTeams } from "./campaign-teams.js";
 import { trackCampaign, trackSite } from "./campaign-track.js";
 import { watchBlock } from "./watch.js";
 import { OPTIMIZE_DEFAULTS, optimizeView, updateProgress } from "./optimize-view.js";
-import { MILESTONES, PLANS, discountedCents, euros } from "./milestones.js";
+import { MAIN_GIFT, PLANS, discountedCents, euros } from "./milestones.js";
 import { alreadyShown, milestoneToShow, waitingGift } from "./wheel-gift.js";
 import { MESSAGES as SHARE_MESSAGES, ShareError, cardHost, evaluationDigest, shareButton, slotStats, teamDigest } from "./share-client.js";
 
@@ -1000,10 +1000,12 @@ const FEATURE_LABELS = { evaluation: "Team Evaluation", autobuild: "Auto Build",
 const PRO_TERMS = "Free for 7 days, then €9 a month or €89 a year. Cancel any time and you keep every team.";
 
 /** The same sentence for somebody with a discount from the milestone wheel waiting here: the
- *  plans page the gate leads to will take it off, so the gate must not quote the full price. */
+ *  plans page the gate leads to will take it off, so the gate must not quote the full price. The
+ *  main gift is shown on that page only, so for that one the gate quotes no price at all. */
 function proTerms() {
   const gift = isPro() ? null : waitingGift();
   if (!gift?.off) return PRO_TERMS;
+  if (gift.off === MAIN_GIFT) return "Free for 7 days. Cancel any time and you keep every team.";
   const price = (plan) => `${euros(discountedCents(plan, gift.off))} a ${PLANS[plan].per}`;
   return `Your ${gift.off}% off is saved: free for 7 days, then ${price("monthly")} or ${price("yearly")}, for as long as you keep the plan.`;
 }
@@ -2645,12 +2647,9 @@ async function handleAddParam() {
 // what is decided here is WHEN, because a popup in the middle of something is a nuisance whatever
 // is on it.
 
-/** `?wheel=demo` (or demo-3m, demo-1y) plays the popup without keeping anything: for the owner, who
- *  has Pro and would otherwise never see it. */
-const wheelDemo = (() => {
-  const wanted = /^demo(?:-(\w+))?$/.exec(new URLSearchParams(location.search).get("wheel") || "");
-  return wanted ? MILESTONES.find((entry) => entry.id === wanted[1]) || MILESTONES[0] : null;
-})();
+/** `?wheel=demo` plays the popup without keeping anything: for the owner, who has Pro and would
+ *  otherwise never see it. */
+const wheelDemo = /^demo\b/.test(new URLSearchParams(location.search).get("wheel") || "");
 
 let lastTouch = 0;
 
@@ -2664,11 +2663,11 @@ function quietMoment() {
 
 async function openWheelPopup(options) {
   const { openWheel } = await import("./wheel.js");
-  openWheel({ onChange: renderToolbar, onHaveKey: openProDialog, ...options });
+  openWheel({ onChange: renderToolbar, ...options });
 }
 
 async function offerWheel() {
-  if (wheelDemo) return openWheelPopup({ milestone: wheelDemo, preview: true });
+  if (wheelDemo) return openWheelPopup({ preview: true });
   if (isPro()) return;
   const milestone = await milestoneToShow();
   if (!milestone) return;
@@ -2683,10 +2682,11 @@ async function offerWheel() {
   }, 500);
 }
 
-/** The way back to a spin or a discount that has not been used yet. */
+/** The way back to a spin that has not been taken yet. Somebody with the main gift has none left,
+ *  and finds their discount on the plans page. */
 function giftButton() {
   const gift = isPro() ? null : waitingGift();
-  if (!gift) return null;
+  if (!gift || gift.off === MAIN_GIFT) return null;
   return h("button", {
     type: "button", class: "bd-tab wg-chip",
     onclick: () => openWheelPopup(gift).catch((error) => { console.error(error); toast("That could not be opened. Reload the page and try again.", "error"); }),

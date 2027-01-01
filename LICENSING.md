@@ -189,10 +189,14 @@ npx wrangler kv key get --binding LICENSES "email:them@example.com" --remote
 ## The milestone wheel
 
 Somebody who has used the Team Builder for **3 weeks, 3 months or a year** and
-has no Pro is shown a wheel, once per milestone. The first spin gives 10%, which
+has no Pro is shown a wheel, once per milestone. The first spin gives 5%, which
 they can put on a plan straight away or pass up for a second free spin; the
-second gives the main gift, 75%. Either discount stays on the plan they pick for
-as long as they keep that plan.
+second stops on the gift box and gives the main gift, 75%. Either discount stays
+on the plan they pick for as long as they keep that plan.
+
+Closing the popup loses nothing. A spin not taken yet, and the 5%, wait behind a
+button in the Team Builder's toolbar. The 75% waits on `/pro-tool/plans/`, on
+both cards, and is shown nowhere else.
 
 ```
   /team-builder/  -- POST /api/wheel --------->  a signed start date for this browser,
@@ -206,8 +210,8 @@ as long as they keep that plan.
 ```
 
 **See it.** `https://championsbattledata.com/team-builder/?wheel=demo` plays it
-without saving, counting or charging anything, Pro or not. `demo-3m` and
-`demo-1y` are the other two.
+without saving, counting or charging anything, Pro or not. Reload the page to
+play it again.
 
 **Switch it off.** In `builder/milestones.js` set `WHEEL_ON = false`, run
 `node tools/stamp-assets.mjs`, commit and push. Nobody new sees the wheel, and a
@@ -216,15 +220,21 @@ too; that is for a mistake or abuse, not for ending the promotion. Subscriptions
 already bought keep their discount either way: it lives on the subscription in
 Stripe.
 
+**Change a discount.** `SPINS` in the same file. Put the old number into
+`DISCOUNTS` and leave it on the wheel (`SLICES`), or whoever has already been
+told it loses it.
+
 **Change the price.** `PLANS` in the same file has the two prices and Payment
 Links. `tests/run-pricing.mjs` fails until they match the plans page, and the
 server shows no wheel while Stripe's price and this file disagree.
 
-**In Stripe** the two coupons are `cbd-wheel-10` and `cbd-wheel-75`, made by the
+**In Stripe** the two coupons are `cbd-wheel-5` and `cbd-wheel-75`, made by the
 site when first needed. Do not edit them: the site refuses a coupon that is not
-exactly 10% or 75%, forever, and stops showing the wheel. A sale from it has the
-source `monthly-wheel75-3w` on its licence record and `wheel` in the metadata of
-its subscription.
+exactly 5% or 75%, forever, and stops showing the wheel. `cbd-wheel-10` is from
+before 1 January 2027, when the first spin gave 10%; people who were told 10% can
+still use it, so leave it there. A sale from the wheel has the source
+`monthly-wheel75-3w` on its licence record and `wheel` in the metadata of its
+subscription.
 
 **How long somebody has been here** is a date signed by the server and kept in
 their browser, because this site has no accounts. Another browser or cleared

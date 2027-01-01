@@ -7,17 +7,18 @@
 // are exactly what they were. The rules are in milestones.js, the server half in
 // functions/api/wheel/.
 //
-//   cbd.wheel.v1  { stamp, seen: { "3w": "2026-12-26" }, gift: null | 0 | 10 | 75 }
+//   cbd.wheel.v1  { stamp, seen: { "3w": "2026-12-26" }, gift: null | 0 | 5 | 10 | 75 }
 //
 //   stamp   the signed start date. Sent back as it came; only the day in it is read here
 //   seen    the milestones whose wheel has been shown, with the day
-//   gift    null: nothing waiting. 0: a free spin not taken yet. 10 or 75: percent off, not used yet
+//   gift    null: nothing waiting. 0: a free spin not taken yet. Otherwise percent off, not used
+//           yet: one of DISCOUNTS in milestones.js
 //
 // THE GIFT HAS NO EXPIRY, because the popup does not mention one. It leaves this browser only by
 // being used, and pro-tool/download/index.html clears it once a licence key has arrived.
 
 import {
-  CLAIMS_ON, MILESTONES, SPINS, WHEEL_ON, cleanDay, dayOf, dueMilestone,
+  CLAIMS_ON, DISCOUNTS, MILESTONES, SPINS, WHEEL_ON, cleanDay, dayOf, dueMilestone,
 } from "./milestones.js";
 import { ARRIVAL_KEY, arrivedCampaign } from "./campaign-teams.js";
 
@@ -168,7 +169,7 @@ export function waitingGift() {
   if (!CLAIMS_ON) return null;
   const { stamp, seen, gift } = read();
   if (!stamp || typeof gift !== "number") return null;
-  const off = SPINS.includes(gift) ? gift : 0;
+  const off = DISCOUNTS.includes(gift) ? gift : 0;
   if (!off && !WHEEL_ON) return null;
   const milestone = MILESTONES.filter((entry) => seen?.[entry.id]).pop();
   return milestone ? { off, milestone } : null;

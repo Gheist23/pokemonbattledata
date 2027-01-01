@@ -1,6 +1,6 @@
 // The plans page, for somebody with a discount from the milestone wheel waiting in this browser
 // (wheel-gift.js): both Pro cards show the price they will really pay, and their buttons open a
-// checkout that charges it.
+// checkout that charges it. For the main gift this is the only page that says so.
 //
 // Everybody else gets the page exactly as it is written: this file reads one localStorage key,
 // finds nothing and stops. It is a module of its own, beside the page's inline script, so that a

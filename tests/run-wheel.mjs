@@ -1,7 +1,7 @@
 // THE MILESTONE WHEEL: WHO GETS IT, WHAT IT GIVES, AND THAT THE CHECKOUT CHARGES WHAT IT SAID.
 //
 // After 3 weeks, 3 months and a year in the Team Builder somebody without Pro is shown a wheel
-// once: 10% on the first spin, 75% on the second, and either one stays on the plan they pick.
+// once: 5% on the first spin, 75% on the second, and either one stays on the plan they pick.
 // Three things in that can go wrong without anything looking broken, so they are what is checked
 // here:
 //
@@ -15,9 +15,13 @@
 //   HONESTY.  Everybody gets the same two results. The words may not talk of luck, the wheel may
 //   not carry a number bigger than the main gift, and it stops on the slice it says.
 //
+// And THE WORDS ARE THE OWNER'S: the start screen is one sentence and one button, and the main gift
+// is a gift box until it has been spun, then a number in the popup and on the plans page only.
+//
 // Everything is RUN: the browser's half (builder/wheel-gift.js) with a localStorage stand-in talks
 // to the real endpoints, which talk to tests/stripe-stub.mjs, a stand-in that refuses what Stripe
-// refuses. The popup itself is checked by eye, at /team-builder/?wheel=demo.
+// refuses. The popup is drawn on a stand-in for a page and its words are read from that; how it
+// looks is checked by eye, at /team-builder/?wheel=demo.
 //
 //   node tests/run-wheel.mjs
 //   node tests/run-wheel.mjs --verbose
@@ -53,8 +57,8 @@ const source = (...parts) => readFileSync(join(root, ...parts), "utf8");
 const { ARRIVAL_KEY, arrivedCampaign } = await load(root, "builder", "campaign-teams.js");
 const rules = await load(root, "builder", "milestones.js");
 const {
-  MILESTONES, PLANS, SLICES, SPINS, addDays, addMonths, cleanDay, dayOf, discountedCents,
-  dueMilestone, euros, milestoneDay, reachedMilestone,
+  DISCOUNTS, MAIN_GIFT, MILESTONES, PLANS, SLICES, SPINS, addDays, addMonths, cleanDay, dayOf,
+  discountedCents, dueMilestone, euros, milestoneDay, reachedMilestone,
 } = rules;
 const MAIN = Math.max(...SPINS);
 
@@ -80,7 +84,7 @@ for (const [from, months, want] of [
   ["2026-12-24", 3, "2027-03-24"], ["2026-11-30", 3, "2027-02-28"], ["2027-11-30", 3, "2028-02-29"],
   ["2026-10-31", 1, "2026-11-30"], ["2026-12-24", 12, "2027-12-24"], ["2028-02-29", 12, "2029-02-28"],
 ]) same(`${from} plus ${months} month(s)`, addMonths(from, months), want);
-same("the three milestones are the three that were asked for", MILESTONES.map((entry) => entry.label), ["3 weeks", "3 months", "1 year"]);
+same("the three milestones are the three that were asked for", MILESTONES, [{ id: "3w", days: 21 }, { id: "3m", months: 3 }, { id: "1y", months: 12 }]);
 
 const START = "2026-12-24";
 for (const [today, want] of [
@@ -104,8 +108,10 @@ same("back after four months: one wheel, for three months", dueMilestone(START, 
 // 2. WHAT IT GIVES, and a wheel that says so
 // ---------------------------------------------------------------------------------------------
 
-same("10% first, then 75%", SPINS, [10, 75]);
-ok("both results are on the wheel, once each", SPINS.every((off) => SLICES.filter((slice) => slice === off).length === 1), SLICES.join(" "));
+same("5% first, then 75%, the main gift", [SPINS, MAIN_GIFT], [[5, 75], 75]);
+same("...and the 10% a first spin gave before 1 January 2027 still counts", DISCOUNTS, [5, 75, 10]);
+ok("every one of them is on the wheel, once (the popup can open standing on it)",
+  DISCOUNTS.every((off) => SLICES.filter((slice) => slice === off).length === 1), SLICES.join(" "));
 ok("no slice is worth more than the main gift", Math.max(...SLICES) === MAIN, SLICES.join(" "));
 ok("no number is on the wheel twice", new Set(SLICES).size === SLICES.length);
 {
@@ -115,7 +121,10 @@ ok("no number is on the wheel twice", new Set(SLICES).size === SLICES.length);
 }
 {
   // The whole of Stripe's arithmetic for one line and one percent-off coupon.
-  for (const [plan, off, want] of [["monthly", 10, "€8.10"], ["yearly", 10, "€80.10"], ["monthly", 75, "€2.25"], ["yearly", 75, "€22.25"]]) {
+  for (const [plan, off, want] of [
+    ["monthly", 5, "€8.55"], ["yearly", 5, "€84.55"], ["monthly", 75, "€2.25"], ["yearly", 75, "€22.25"],
+    ["monthly", 10, "€8.10"], ["yearly", 10, "€80.10"],
+  ]) {
     same(`${plan} with ${off}% off`, euros(discountedCents(plan, off)), want);
   }
   same("whole euros are written the way the site writes them", euros(900), "€9");
@@ -302,7 +311,7 @@ const spoiled = {
   "the link sells two things": (at) => { at.stripe.links[1].line_items.data.push(at.stripe.links[2].line_items.data[0]); },
   "somebody edited the coupon": (at) => { at.stripe.coupons.set("cbd-wheel-75", { id: "cbd-wheel-75", percent_off: 50, duration: "forever", valid: true }); },
   "the coupon only covers one invoice": (at) => { at.stripe.coupons.set("cbd-wheel-75", { id: "cbd-wheel-75", percent_off: 75, duration: "once", valid: true }); },
-  "the coupon has run out": (at) => { at.stripe.coupons.set("cbd-wheel-10", { id: "cbd-wheel-10", percent_off: 10, duration: "forever", valid: false }); },
+  "the coupon has run out": (at) => { at.stripe.coupons.set("cbd-wheel-5", { id: "cbd-wheel-5", percent_off: 5, duration: "forever", valid: false }); },
   "Stripe does not answer": (at) => { at.stripe.down = true; },
   "there is no Stripe key": (at) => { delete at.env.STRIPE_SECRET_KEY; },
   "there is no bucket": (at) => { delete at.env.SHARES; },
@@ -313,7 +322,7 @@ for (const [what, spoil] of Object.entries(spoiled)) {
   spoil(at);
   const answer = await at.wheel({ stamp });
   same(`${what}: no wheel, and the stamp is safe`, [answer.status, answer.ready, answer.stamp], [200, false, stamp]);
-  const claim = await at.claim({ stamp, plan: "monthly", off: what.includes("10") || what.includes("run out") ? 10 : 75 });
+  const claim = await at.claim({ stamp, plan: "monthly", off: what.includes("run out") ? 5 : 75 });
   ok(`${what}: no checkout either`, claim.status >= 500 && !claim.url && at.stripe.sessions.size === 0, JSON.stringify(claim));
 }
 same("without the licence secret there are no stamps at all", (await world({ settings: { LICENSE_PRIVATE_KEY: "" } }).wheel({})).status, 503);
@@ -346,7 +355,8 @@ same("without the licence secret there are no stamps at all", (await world({ set
   }
   same("...before Stripe hears of it", at.stripe.calls, []);
 }
-for (const [plan, off] of [["monthly", 75], ["yearly", 75], ["monthly", 10], ["yearly", 10]]) {
+const SALES = DISCOUNTS.flatMap((off) => Object.keys(PLANS).map((plan) => [plan, off]));
+for (const [plan, off] of SALES) {
   const at = world();
   const { status, url } = await at.claim({ stamp: await at.stamp("2026-12-05"), plan, off, from: "builder" });
   const form = at.form(url);
@@ -402,7 +412,7 @@ for (const [plan, off] of [["monthly", 75], ["yearly", 75], ["monthly", 10], ["y
   same("...only this", Object.keys(JSON.parse([...at.SHARES.store.values()][0])).sort(), ["at", "count", "off", "plan", "session"]);
 
   at.session(second.url).status = "complete";
-  for (const [plan, off] of [["yearly", 75], ["monthly", 75], ["monthly", 10]]) {
+  for (const [plan, off] of SALES) {
     const refused = await at.claim({ stamp, plan, off });
     same(`paid: ${plan} at ${off}% is refused`, [refused.status, refused.error], [409, "used"]);
   }
@@ -456,7 +466,7 @@ for (const [plan, off] of [["monthly", 75], ["yearly", 75], ["monthly", 10], ["y
     const at = Math.floor(Date.now() / 1000);
     return `t=${at},v1=${Buffer.from(await crypto.subtle.sign("HMAC", key, bytes(`${at}.${body}`))).toString("hex")}`;
   };
-  for (const [plan, off] of [["yearly", 75], ["monthly", 75], ["yearly", 10], ["monthly", 10]]) {
+  for (const [plan, off] of SALES) {
     const store = new Map();
     const LICENSES = { get: async (key) => store.get(key) ?? null, put: async (key, value) => { store.set(key, value); } };
     const at = world({ settings: { LICENSE_PRIVATE_KEY: signingKey, STRIPE_WEBHOOK_SECRET: hook, RESEND_API_KEY: "re_test", LICENSES } });
@@ -551,7 +561,7 @@ function browser({ initial = {}, at = world(), storage = memoryStorage(initial),
   same("the next day it does not come back, and nobody is asked", [await page.milestoneToShow(), one.requests.length], [null, 2]);
   same("...but the spin is still there", page.waitingGift()?.off, 0);
   page.recordSpin(0);
-  same("the first spin gives 10%", page.waitingGift().off, 10);
+  same("the first spin gives 5%", page.waitingGift().off, 5);
   page.recordSpin(1);
   same("the second gives 75%", page.waitingGift().off, 75);
 
@@ -567,6 +577,19 @@ function browser({ initial = {}, at = world(), storage = memoryStorage(initial),
   page.recordSpin(0);
   same("a first spin never takes a better discount away", page.waitingGift().off, 75);
   same("a year in: the last one", (await (await one.visit("2027-12-26")).milestoneToShow())?.id, "1y");
+}
+{
+  // Told 10% before 1 January 2027, when that was what a first spin gave.
+  const one = browser();
+  one.storage.setItem("cbd.wheel.v1", JSON.stringify({ stamp: await one.at.stamp("2026-12-01"), seen: { "3w": "2026-12-24" }, gift: 10 }));
+  const page = await one.visit("2027-01-02");
+  same("10% from before is still 10%", page.waitingGift()?.off, 10);
+  const url = await page.claimGift({ plan: "monthly", off: 10 });
+  same("...and still reaches the checkout", one.at.form(url)["discounts[0][coupon]"], "cbd-wheel-10");
+  page.recordSpin(0);
+  same("...a 5% from the next wheel does not replace it", page.waitingGift().off, 10);
+  page.recordSpin(1);
+  same("...and their second spin gives the main gift like everybody's", page.waitingGift().off, 75);
 }
 {
   // Two tabs on the same day: both were told the wheel is due, only one may show it.
@@ -696,7 +719,182 @@ try {
 }
 
 // ---------------------------------------------------------------------------------------------
-// 7. THE WORDS, and the places this hangs on to
+// 7. ON SCREEN: what the popup, the Team Builder around it and the plans page say
+// ---------------------------------------------------------------------------------------------
+
+/** As much of a page's element as these three files touch. The wheel is set as innerHTML: that
+ *  stays a string, and whatever has a class in it can be found like any other element. */
+class Part {
+  constructor(tag, text = "") {
+    Object.assign(this, { tag, text, parts: [], attrs: {}, style: {}, dataset: {}, heard: {}, classes: new Set(), drawing: "", open: false });
+    this.classList = {
+      add: (...names) => names.forEach((name) => this.classes.add(name)),
+      remove: (...names) => names.forEach((name) => this.classes.delete(name)),
+      contains: (name) => this.classes.has(name),
+      toggle: (name, on) => this.classList[on ? "add" : "remove"](name),
+    };
+  }
+  set className(value) { this.classes = new Set(value.split(" ").filter(Boolean)); }
+  set innerHTML(value) {
+    this.drawing = value;
+    for (const [, tag, names, off] of value.matchAll(/<(\w+) class="([^"]*)"(?: data-off="(\d+)")?/g)) {
+      const part = Object.assign(new Part(tag), { className: names });
+      part.dataset.off = off;
+      this.append(part);
+    }
+  }
+  setAttribute(name, value) { this.attrs[name] = String(value); }
+  getAttribute(name) { return this.attrs[name] ?? null; }
+  get firstChild() { return this.parts[0]; }
+  get textContent() { return this.text + this.parts.map((part) => part.textContent).join(""); }
+  set textContent(value) { this.text = value; this.parts = []; }
+  put(at, parts) { this.parts.splice(at, 0, ...parts.map((part) => Object.assign(part instanceof Part ? part : new Part("", part), { parent: this }))); }
+  append(...parts) { this.put(this.parts.length, parts); }
+  before(...parts) { this.parent.put(this.parent.parts.indexOf(this), parts); }
+  after(...parts) { this.parent.put(this.parent.parts.indexOf(this) + 1, parts); }
+  removeChild(part) { this.parts.splice(this.parts.indexOf(part), 1); }
+  remove() { this.parent?.removeChild(this); }
+  closest(selector) { return this.fits(selector) ? this : this.parent?.closest(selector); }
+  fits(selector) { return selector[0] === "." ? this.classes.has(selector.slice(1)) : selector[0] === "[" ? selector.slice(1, -1) in this.attrs : this.tag === selector; }
+  querySelectorAll(selector) { return this.parts.flatMap((part) => [...(part.fits(selector) ? [part] : []), ...part.querySelectorAll(selector)]); }
+  querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
+  addEventListener(kind, run) { (this.heard[kind] ||= []).push(run); }
+  say(kind) { for (const run of this.heard[kind] || []) run({ preventDefault() {} }); }
+  click() { if (!this.disabled) this.say("click"); }
+  focus() {}
+  showModal() { this.open = true; }
+  close() { this.open = false; this.say("close"); }
+}
+/** Everything there is to read, piece by piece, without what only a screen reader is told. */
+const words = (part) => (part.classes.has("wg-hidden") ? [] : [part.text, ...part.parts.flatMap(words)].map((text) => text.trim()).filter(Boolean));
+
+const places = {};
+Object.assign(globalThis, {
+  Node: Part,
+  window: { matchMedia: () => ({ matches: true }) },  // no animation: the result is there after half a second
+  document: {
+    body: new Part("body"),
+    createElement: (tag) => new Part(tag),
+    createTextNode: (text) => new Part("", text),
+    querySelector: (selector) => places[selector] || null,
+  },
+});
+const { openWheel } = await load(root, "builder", "wheel.js");
+const { h } = await load(root, "builder", "ui.js");
+
+const START_SCREEN = ["We have a gift for you, thank you for using Champions Battle Data!", "Spin the wheel"];
+const firstScreen = (off) => ["First spin", `${off}% off Pro`,
+  `Put your ${off}% on a plan now, or take your second free spin. You keep the better of the two.`,
+  "Spin again for free", `Use my ${off}% now`];
+const planCards = (off) => [
+  ...["yearly", "monthly"].flatMap((plan) => [`Pro ${plan}`, euros(PLANS[plan].cents), euros(discountedCents(plan, off)), `a ${PLANS[plan].per}`, "after 7 days free", `Choose ${plan}`]),
+  "Cancel any time. The discount ends when the plan does.", "What Pro includes",
+];
+{
+  const storage = memoryStorage({ "cbd.wheel.v1": { stamp: await world().stamp("2026-12-01") } });
+  const sent = [];
+  globalThis.localStorage = storage;
+  globalThis.fetch = async (url, init) => { sent.push(JSON.parse(init.body).step); return new Response("{}"); };
+  const kept = () => JSON.parse(storage.getItem("cbd.wheel.v1"));
+  const popup = (options) => {
+    const dialog = openWheel(options);
+    const side = dialog.querySelector(".wg-side");
+    return {
+      dialog, side,
+      cross: dialog.querySelector(".wg-close"),
+      press: async (label) => {
+        const button = side.querySelectorAll("button").find((entry) => entry.textContent === label);
+        ok(`the popup has the button "${label}"`, button, words(side).join(" | "));
+        button?.click();
+        while (dialog.classList.contains("is-spinning")) await new Promise((resolve) => setTimeout(resolve, 20));
+      },
+      standsOn: () => sliceAt(Number(dialog.querySelector(".wg-disc").style.transform.match(/-?[\d.]+/)[0])),
+    };
+  };
+  // The demo first: after a visitor's two spins there would be nothing left for it to spoil.
+  for (const preview of [true, false]) {
+    const who = preview ? "the demo" : "a visitor";
+    const before = storage.getItem("cbd.wheel.v1");
+    sent.length = 0;
+    const { dialog, side, cross, press, standsOn } = popup({ milestone: preview ? undefined : MILESTONES[0], preview });
+    same(`${who}, before the spin: one sentence, one button and the cross`, words(dialog), ["×", ...START_SCREEN]);
+    const disc = dialog.querySelector(".wg-disc").drawing;
+    const gift = disc.slice(disc.indexOf(`data-off="${MAIN}"`));
+    same(`${who}: every slice says its discount, but the main gift is a gift box`,
+      [[...disc.matchAll(/>(\d+)<tspan>%/g)].map((match) => Number(match[1])), disc.split('class="wg-gift"').length, gift.includes('class="wg-gift"') && !gift.includes("<text")],
+      [SLICES.filter((off) => off !== MAIN), 2, true]);
+    await press("Spin the wheel");
+    same(`${who}, after the first spin`, words(dialog), ["×", ...firstScreen(5)]);
+    same(`${who}: ...standing on it`, standsOn(), 5);
+    await press("Use my 5% now");
+    same(`${who}, the plans with it`, words(side), ["First spin", "5% off Pro", "Pick a plan. The 5% stays on it for as long as you keep it.", ...planCards(5), "Take my second free spin instead"]);
+    await press("Take my second free spin instead");
+    same(`${who}, after the second spin: the gift, the plans and nothing else`, words(dialog),
+      ["×", "Second spin: the main gift", "75% off Pro", "It goes on the plan you pick next, and it stays for as long as you keep that plan.", ...planCards(75)]);
+    same(`${who}: ...standing on the gift box`, standsOn(), MAIN);
+    same(`${who}: what is kept and counted`, preview ? [storage.getItem("cbd.wheel.v1") === before, sent] : [kept().gift, sent], preview ? [true, []] : [75, ["wheel", "wheel_spin", "wheel_won"]]);
+    cross.click();
+    same(`${who}: the cross closes it, whatever it looks like`, [dialog.open, document.body.parts.length, cross.getAttribute("aria-label")], [false, 0, "Close"]);
+  }
+
+  const early = popup({ milestone: MILESTONES[0], off: 10 });
+  same("somebody who still has 10%: that, and their second spin", [words(early.side), early.standsOn()], [firstScreen(10), 10]);
+  await early.press("Use my 10% now");
+  same("...on both plans", words(early.side).slice(3, -1), planCards(10));
+  early.dialog.close();
+}
+{
+  // The Team Builder around the popup: its two functions, run with each thing that can be waiting.
+  const page = source("builder", "builder-page.js");
+  const cut = (name) => page.match(new RegExp(`function ${name}\\(\\) \\{[\\s\\S]*?\\n\\}`))?.[0] || "";
+  const around = new Function("has", "h", `
+    const { DISCOUNTS, MAIN_GIFT, PLANS, discountedCents, euros } = has.rules;
+    const PRO_TERMS = "the regular price";
+    const isPro = () => has.pro, waitingGift = () => has.gift;
+    ${cut("proTerms")}
+    ${cut("giftButton")}
+    return [giftButton()?.textContent ?? null, proTerms()];`);
+  const saved = (off, month, year) => `Your ${off}% off is saved: free for 7 days, then ${month} a month or ${year} a year, for as long as you keep the plan.`;
+  for (const [what, off, button, terms] of [
+    ["nothing", null, null, "the regular price"],
+    ["a spin not taken yet", 0, "Free spin", "the regular price"],
+    ["5%", 5, "5% off", saved(5, "€8.55", "€84.55")],
+    ["10% from before", 10, "10% off", saved(10, "€8.10", "€80.10")],
+    // Neither the number nor a price they will not be asked to pay.
+    ["the main gift", 75, null, "Free for 7 days. Cancel any time and you keep every team."],
+  ]) {
+    const gift = off === null ? null : { off, milestone: MILESTONES[0] };
+    same(`${what} waiting: the toolbar's button and the gate's price`, around({ rules, gift, pro: false }, h), [button, terms]);
+    same(`${what} waiting, but they have Pro`, around({ rules, gift, pro: true }, h), [null, "the regular price"]);
+  }
+}
+for (const off of [null, 0, ...DISCOUNTS]) {
+  // For a main gift still waiting, the plans page is the one place left that shows it.
+  const terms = h("strong", {}, "the regular price");
+  const cards = Object.keys(PLANS).map((plan) => h("div", { class: "plan-card" },
+    h("span", { class: "plan-amount" }, euros(PLANS[plan].cents)), h("p", { class: "plan-price-note" }, "a note"),
+    h("a", { class: "plan-button", href: PLANS[plan].link }, "Start the trial")));
+  const grid = h("div", {}, cards);
+  const section = h("section", {}, grid);
+  Object.assign(places, { ".hero-terms strong": terms, "#planCards .plan-grid": grid });
+  Object.keys(PLANS).forEach((plan, index) => { places[`a[data-plan="${plan}"]`] = cards[index].querySelector("a"); });
+  globalThis.localStorage = memoryStorage({ "cbd.wheel.v1": { stamp: await world().stamp("2026-12-01"), seen: { "3w": "2026-12-24" }, gift: off } });
+  const regular = JSON.stringify(words(section));
+  await import(`${pathToFileURL(join(root, "builder", "wheel-plans.js")).href}?gift=${off}`);
+  if (!off) {
+    same(`the plans page with ${off === null ? "nothing" : "only a spin"} waiting is as it is written`, [JSON.stringify(words(section)), terms.textContent], [regular, "the regular price"]);
+    continue;
+  }
+  const price = (plan) => euros(discountedCents(plan, off));
+  same(`the plans page with ${off}% waiting: on both cards, above them and in the sentence at the top`, [words(section), terms.textContent], [[
+    `Your ${off}% off is on both Pro plans below.`, "It goes on the plan you choose and stays on it for as long as you keep that plan. Both still start with 7 days free.",
+    ...Object.entries(PLANS).flatMap(([plan, { cents, per }]) => [euros(cents), price(plan), `${off}% off, for as long as you keep this plan`, `Start free, then ${price(plan)} a ${per}`]),
+  ], `Free for 7 days, then ${price("monthly")} a month or ${price("yearly")} a year with your ${off}% off.`]);
+  same(`...and no button there leads to the full price`, cards.map((card) => card.querySelector("a").getAttribute("href")), ["#planCards", "#planCards"]);
+}
+
+// ---------------------------------------------------------------------------------------------
+// 8. THE WORDS in general, and the places this hangs on to
 // ---------------------------------------------------------------------------------------------
 
 {

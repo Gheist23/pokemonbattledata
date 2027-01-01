@@ -18,7 +18,7 @@
 //   stripe      502   Stripe did not answer, or no longer sells what the wheel promises
 //   unavailable 503   the project is missing a binding or a secret
 
-import { CLAIMS_ON, PLANS, SPINS, dayOf, reachedMilestone } from "../../../builder/milestones.js";
+import { CLAIMS_ON, DISCOUNTS, PLANS, dayOf, reachedMilestone } from "../../../builder/milestones.js";
 import { MAX_CHECKOUTS, json, openCheckout, readBody, readClaim, readStamp } from "./_lib.js";
 
 /** The campaign that brought this buyer, cleaned like every other label that ends up in the
@@ -35,7 +35,7 @@ export async function onRequestPost({ request, env }) {
   const body = await readBody(request);
   const off = Number(body.off);
   const plan = String(body.plan || "");
-  if (!SPINS.includes(off) || !Object.hasOwn(PLANS, plan)) return json({ error: "bad-request" }, 400);
+  if (!DISCOUNTS.includes(off) || !Object.hasOwn(PLANS, plan)) return json({ error: "bad-request" }, 400);
 
   const stamp = await readStamp(env, body.stamp);
   const milestone = stamp && reachedMilestone(stamp.first, dayOf(Date.now()));

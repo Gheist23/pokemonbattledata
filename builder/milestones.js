@@ -8,11 +8,11 @@
 // nothing imported, which is what lets a Pages Function use the same file.
 //
 // THE OFFER.  Somebody who has used the Team Builder for 3 weeks, 3 months or a year and has no
-// Pro is shown a wheel, once per milestone. The first spin gives 10%, and they can put that on a
+// Pro is shown a wheel, once per milestone. The first spin gives 5%, and they can put that on a
 // plan straight away or take a second free spin. The second gives the main gift, 75%. Either
 // discount stays on the plan they pick for as long as they keep that plan.
 //
-// THE RESULTS ARE FIXED, SO THE WORDS MUST NOT SAY OTHERWISE.  Everybody gets 10% and then 75%.
+// THE RESULTS ARE FIXED, SO THE WORDS MUST NOT SAY OTHERWISE.  Everybody gets 5% and then 75%.
 // That is a loyalty gift with an animation, not a game of chance, and the copy never mentions
 // luck, odds or winning against them. Two rules keep it honest and tests/run-wheel.mjs holds
 // them: no slice is worth more than the main gift, and the price shown is the price charged.
@@ -27,19 +27,25 @@
 export const WHEEL_ON = true;
 export const CLAIMS_ON = true;
 
-/** In order of tenure. `label` is what the popup calls it. */
+/** In order of tenure: 3 weeks, 3 months, 1 year. */
 export const MILESTONES = [
-  { id: "3w", label: "3 weeks", days: 21 },
-  { id: "3m", label: "3 months", months: 3 },
-  { id: "1y", label: "1 year", months: 12 },
+  { id: "3w", days: 21 },
+  { id: "3m", months: 3 },
+  { id: "1y", months: 12 },
 ];
 
 /** What the first and the second spin give, in percent. */
-export const SPINS = [10, 75];
+export const SPINS = [5, 75];
+export const MAIN_GIFT = SPINS[1];
 
-/** The wheel, clockwise from the top. Both results are on it, the main gift is the largest
- *  number on it, and the two are not neighbours: a pointer stopping one slice short of 75%
- *  would be a near miss that was drawn, not one that happened. */
+/** Every discount a plan can be bought with: the two results, and the 10% the first spin gave
+ *  until 1 January 2027. Whoever was told 10% keeps it. */
+export const DISCOUNTS = [...SPINS, 10];
+
+/** The wheel, clockwise from the top. The main gift is drawn as a gift box, no number on the
+ *  wheel is larger than what is in it, and it is not the neighbour of the first spin's result: a
+ *  pointer stopping one slice short of it would be a near miss that was drawn, not one that
+ *  happened. */
 export const SLICES = [75, 15, 40, 5, 50, 10, 30, 20];
 
 /** The two plans, their price in cents, and the Stripe Payment Link each normally goes to.

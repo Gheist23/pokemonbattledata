@@ -4,26 +4,29 @@
 //
 // Loaded with import() on the day it is needed, so nobody else downloads it.
 //
-//   a free spin     -> 10% off: put it on a plan now, or take the second free spin
-//   the second spin -> 75% off, the main gift, with confetti
+//   a free spin     -> 5% off: put it on a plan now, or take the second free spin
+//   the second spin -> the gift box on the wheel: 75% off, the main gift, with confetti
 //   a plan          -> Stripe's checkout with the discount already on it
 //
+// THE START SCREEN SAYS ONE SENTENCE AND HAS ONE BUTTON, and the gift box does not say what is in
+// it. That is the owner's choice (1 January 2027), so nothing is added there.
+//
 // IT NEVER TRAPS ANYBODY. The cross and Escape close it at every point, including while the wheel
-// is turning, and what has been spun so far stays in this browser behind a button in the
-// toolbar. A click beside the popup does not close it, because this one is shown once and a
-// click meant for the page underneath should not be what ends it.
+// is turning, and what has been spun so far stays in this browser: a spin not taken yet behind a
+// button in the Team Builder's toolbar, the main gift on the plans page. A click beside the popup
+// does not close it, because this one is shown once and a click meant for the page underneath
+// should not be what ends it.
 //
 // PREVIEW (`/team-builder/?wheel=demo`) is the same popup for looking at: it keeps nothing,
 // counts nothing and its plan buttons say what would happen instead of doing it. The owner has
 // Pro, so without it the one person who has to see this never could.
 
 import { trackSite } from "./campaign-track.js";
-import { PLANS, SLICES, SPINS, discountedCents, euros } from "./milestones.js";
+import { MAIN_GIFT, PLANS, SLICES, SPINS, discountedCents, euros } from "./milestones.js";
 import { clear, h } from "./ui.js";
 import { claimGift, recordSpin, wheelShown } from "./wheel-gift.js";
 
 const STEP = 360 / SLICES.length;
-const MAIN = SPINS[SPINS.length - 1];
 
 // --- where it stops --------------------------------------------------------------------------
 
@@ -67,15 +70,28 @@ function sliceColour(off) {
   return `rgb(${from.map((value, index) => Math.round(value + (to[index] - value) * share)).join(" ")})`;
 }
 
+/** The main gift, drawn where the slice at the top is. As big as the room between the pointer's tip
+ *  and the hub allows, which is wider than the slice. */
+const GIFT = `<g class="wg-gift">
+  <path class="wg-gift-box" d="M160 93h80v44a6 6 0 0 1-6 6h-68a6 6 0 0 1-6-6Z"/>
+  <path class="wg-gift-shade" d="M161 94h78v7h-78Z"/>
+  <rect class="wg-gift-lid" x="152" y="73" width="96" height="21" rx="4.5"/>
+  <path class="wg-gift-ribbon" d="M191 73h18v70h-18Z"/>
+  <path class="wg-gift-ribbon" d="M200 73c-8-17-27-26-36-18-9 9 7 19 36 18Zm0 0c8-17 27-26 36-18 9 9-7 19-36 18Z"/>
+  <circle class="wg-gift-ribbon" cx="200" cy="71" r="7"/>
+</g>`;
+
 function discSvg() {
   const slices = SLICES.map((off, index) => {
     const middle = index * STEP;
-    const main = off === MAIN;
+    const main = off === MAIN_GIFT;
     return `<g class="wg-slice ${main ? "wg-slice-main" : ""}" data-off="${off}">
       <path d="M200 200L${point(166, middle - STEP / 2)}A166 166 0 0 1 ${point(166, middle + STEP / 2)}Z" fill="${main ? "url(#wgGold)" : sliceColour(off)}"/>
-      <text x="200" y="${main ? 92 : 86}" transform="rotate(${middle} 200 200)">${off}<tspan>%</tspan></text>
+      <g transform="rotate(${middle} 200 200)">${main ? GIFT : `<text x="200" y="86">${off}<tspan>%</tspan></text>`}</g>
     </g>`;
-  }).join("");
+  });
+  // Drawn last, because the gift box reaches over the slices beside it.
+  const [main] = slices.splice(SLICES.indexOf(MAIN_GIFT), 1);
   const pegs = SLICES.map((_, index) => {
     const [x, y] = point(163, (index + 0.5) * STEP).split(" ");
     return `<circle cx="${x}" cy="${y}" r="4.2"/>`;
@@ -83,7 +99,7 @@ function discSvg() {
   return `<svg viewBox="0 0 400 400" aria-hidden="true" focusable="false">
     <defs><radialGradient id="wgGold" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="166">
       <stop offset="0.2" stop-color="#e09a1f"/><stop offset="1" stop-color="#ffdc6b"/></radialGradient></defs>
-    ${slices}<g class="wg-pegs">${pegs}</g></svg>`;
+    ${slices.join("")}${main}<g class="wg-pegs">${pegs}</g></svg>`;
 }
 
 // The Pro flame from the site's own navigation, so the wheel is recognisably about Pro.
@@ -196,14 +212,14 @@ function throwConfetti(dialog, wheel) {
  * Open the wheel.
  *
  * @param {object}   options
- * @param {object}   options.milestone  from milestones.js; its label is in the heading
- * @param {number}  [options.off]       a discount already spun: 0 starts with the first spin,
- *                                      10 offers the second, 75 goes straight to the plans
+ * @param {object}  [options.milestone] from milestones.js: the one this showing is for. Only a
+ *                                      preview has none
+ * @param {number}  [options.off]       what the first spin gave, for somebody who still has the
+ *                                      second to take. 0 starts with the first
  * @param {boolean} [options.preview]   look, do not touch (see the top of this file)
  * @param {Function} [options.onChange] the gift in this browser changed, or the popup closed
- * @param {Function} [options.onHaveKey] "I already have Pro" was pressed
  */
-export function openWheel({ milestone, off = 0, preview = false, onChange, onHaveKey } = {}) {
+export function openWheel({ milestone, off = 0, preview = false, onChange } = {}) {
   const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const disc = h("div", { class: "wg-disc", html: discSvg() });
   const wheel = h("div", { class: "wg-wheel", onclick: () => spinButton?.click() },
@@ -212,9 +228,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
   const status = h("p", { class: "wg-hidden", role: "status" });
   const side = h("div", { class: "wg-side" });
   // Only the body scrolls, so on a small screen the cross stays where it is.
-  const body = h("div", { class: "wg-body" },
-    preview ? h("p", { class: "wg-preview" }, "Preview: nothing is saved or charged") : null,
-    h("div", { class: "wg-stage" }, wheel), side);
+  const body = h("div", { class: "wg-body" }, h("div", { class: "wg-stage" }, wheel), side);
   const dialog = h("dialog", { class: "wg", "aria-labelledby": "wgTitle" },
     h("button", { type: "button", class: "wg-close", "aria-label": "Close", onclick: () => dialog.close() }, "×"),
     body, status);
@@ -238,7 +252,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
     side.querySelector("h2")?.focus({ preventScroll: true });
   };
   const heading = (small, big) => [
-    h("p", { class: "wg-eyebrow" }, small),
+    small && h("p", { class: "wg-eyebrow" }, small),
     h("h2", { id: "wgTitle", tabindex: "-1" }, big),
   ];
   const spinAction = (label, number) => h("button", {
@@ -304,15 +318,15 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
     dialog.classList.remove("is-spinning");
     if (!dialog.open) return;
     mark(SPINS[number]);
-    if (number) mainGift({ fresh: true });
-    else firstResult();
+    if (number) mainGift();
+    else firstResult(SPINS[0]);
     onChange?.();
   }
 
   /** Light up the slice the pointer is on. */
   function mark(value) {
     dialog.classList.add("is-result");
-    dialog.classList.toggle("is-main", value === MAIN);
+    dialog.classList.toggle("is-main", value === MAIN_GIFT);
     for (const slice of disc.querySelectorAll(".wg-slice")) slice.classList.toggle("is-on", Number(slice.dataset.off) === value);
   }
 
@@ -320,25 +334,21 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
 
   function intro() {
     say(
-      heading(`${milestone.label} of team building`, "You have a free spin"),
-      h("p", { class: "wg-text" }, "Thank you for sticking with the Team Builder. Spin the wheel for a discount on Pro. It lasts for as long as you keep the plan."),
-      h("div", { class: "wg-actions" }, spinAction("Spin the wheel", 0)),
-      h("p", { class: "wg-note" }, "Pro makes Team Evaluation, Auto Build, the Tournament Test and the Solver unlimited, and adds Live Mode in the Companion app."),
-      haveKey());
+      heading("", "We have a gift for you, thank you for using Champions Battle Data!"),
+      h("div", { class: "wg-actions" }, spinAction("Spin the wheel", 0)));
   }
 
-  function firstResult() {
-    const value = SPINS[0];
+  // `value` is what they hold: a first spin from before 2027 gave more than one does today.
+  function firstResult(value) {
     say(
       heading("First spin", `${value}% off Pro`),
       h("p", { class: "wg-text" }, `Put your ${value}% on a plan now, or take your second free spin. You keep the better of the two.`),
       h("div", { class: "wg-actions" },
         spinAction("Spin again for free", 1),
-        h("button", { type: "button", class: "ghost-button", onclick: () => firstPlans() }, `Use my ${value}% now`)));
+        h("button", { type: "button", class: "ghost-button", onclick: () => firstPlans(value) }, `Use my ${value}% now`)));
   }
 
-  function firstPlans() {
-    const value = SPINS[0];
+  function firstPlans(value) {
     say(
       heading("First spin", `${value}% off Pro`),
       h("p", { class: "wg-text" }, `Pick a plan. The ${value}% stays on it for as long as you keep it.`),
@@ -347,26 +357,12 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
         h("button", { type: "button", class: "wg-link", "data-spin": "1", onclick: () => spin(1) }, "Take my second free spin instead")));
   }
 
-  function mainGift({ fresh = false } = {}) {
+  function mainGift() {
     say(
-      heading(fresh ? "Second spin: the main gift" : "Your main gift", `${MAIN}% off Pro`),
-      h("p", { class: "wg-text" }, `It goes on the plan you pick next, and it stays for as long as you keep that plan.`),
-      planCards(MAIN),
-      h("div", { class: "wg-actions wg-actions-quiet" },
-        h("button", { type: "button", class: "wg-link", onclick: () => dialog.close() }, "Decide later"),
-        preview ? h("button", { type: "button", class: "wg-link", onclick: startOver }, "Play it again") : null),
-      h("p", { class: "wg-note" }, `If you decide later, your ${MAIN}% waits in this browser, under "${MAIN}% off" in the toolbar.`));
-    if (fresh && !calm) throwConfetti(dialog, wheel);
-  }
-
-  function haveKey() {
-    if (!onHaveKey) return null;
-    return h("button", { type: "button", class: "wg-link", onclick: () => { dialog.close(); onHaveKey(); } }, "I already have Pro");
-  }
-
-  function startOver() {
-    dialog.classList.remove("is-result", "is-main");
-    intro();
+      heading("Second spin: the main gift", `${MAIN_GIFT}% off Pro`),
+      h("p", { class: "wg-text" }, "It goes on the plan you pick next, and it stays for as long as you keep that plan."),
+      planCards(MAIN_GIFT));
+    if (!calm) throwConfetti(dialog, wheel);
   }
 
   // --- the plans ---
@@ -435,16 +431,12 @@ export function openWheel({ milestone, off = 0, preview = false, onChange, onHav
     dialog.remove();
     onChange?.();
   });
-  if (off === MAIN) {
-    turn(restingAngle(0, MAIN));
-    mark(MAIN);
-    mainGift();
-  } else if (off) {
+  if (off) {
     turn(restingAngle(0, off));
     mark(off);
-    firstResult();
+    firstResult(off);
   } else {
-    turn(restingAngle(0, SLICES[2]));
+    turn(restingAngle(0, MAIN_GIFT));  // the one angle at which the gift box stands upright
     intro();
   }
   document.body.append(dialog);

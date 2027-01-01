@@ -1,6 +1,6 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sceptile,115,move,1,Dragon Pulse,81.9%,,,,,,,,
-Sceptile,115,move,2,Earth Power,81.0%,,,,,,,,
+Sceptile,115,move,1,Dragon Pulse,81.8%,,,,,,,,
+Sceptile,115,move,2,Earth Power,80.9%,,,,,,,,
 Sceptile,115,move,3,Leaf Storm,68.9%,,,,,,,,
 Sceptile,115,move,4,Shed Tail,39.3%,,,,,,,,
 Sceptile,115,move,5,Vacuum Wave,24.3%,,,,,,,,
@@ -30,7 +30,7 @@ Sceptile,115,teammate,8,Golisopod,,,,,,,,,
 Sceptile,115,teammate,9,Charizard,,,,,,,,,
 Sceptile,115,teammate,10,Mimikyu,,,,,,,,,
 Sceptile,115,stat_alignment,1,Timid,63.8%,Speed,Attack,,,,,,
-Sceptile,115,stat_alignment,2,Modest,21.3%,Sp. Atk,Attack,,,,,,
+Sceptile,115,stat_alignment,2,Modest,21.2%,Sp. Atk,Attack,,,,,,
 Sceptile,115,stat_alignment,3,Adamant,3.4%,Attack,Sp. Atk,,,,,,
 Sceptile,115,stat_alignment,4,Hasty,2.8%,Speed,Defense,,,,,,
 Sceptile,115,stat_alignment,5,Naive,1.8%,Speed,Sp. Def,,,,,,
@@ -39,7 +39,7 @@ Sceptile,115,stat_alignment,7,Jolly,1.1%,Speed,Sp. Atk,,,,,,
 Sceptile,115,stat_alignment,8,Rash,1.0%,Sp. Atk,Sp. Def,,,,,,
 Sceptile,115,stat_alignment,9,Calm,0.6%,Sp. Def,Attack,,,,,,
 Sceptile,115,stat_alignment,10,Quiet,0.4%,Sp. Atk,Speed,,,,,,
-Sceptile,115,stat_points,1,,57.5%,,,2,0,0,32,0,32
+Sceptile,115,stat_points,1,,57.4%,,,2,0,0,32,0,32
 Sceptile,115,stat_points,2,,5.6%,,,0,0,2,32,0,32
 Sceptile,115,stat_points,3,,5.4%,,,0,0,0,32,2,32
 Sceptile,115,stat_points,4,,2.3%,,,2,0,1,32,0,31

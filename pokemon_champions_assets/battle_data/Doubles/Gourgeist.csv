@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Gourgeist,272,move,1,Explosion,64.2%,,,,,,,,
-Gourgeist,272,move,2,Poltergeist,61.3%,,,,,,,,
-Gourgeist,272,move,3,Will-O-Wisp,40.1%,,,,,,,,
-Gourgeist,272,move,4,Power Whip,39.2%,,,,,,,,
-Gourgeist,272,move,5,Trick-or-Treat,23.2%,,,,,,,,
-Gourgeist,272,move,6,Trick Room,20.0%,,,,,,,,
-Gourgeist,272,move,7,Protect,16.6%,,,,,,,,
-Gourgeist,272,move,8,Leech Seed,16.4%,,,,,,,,
+Gourgeist,272,move,2,Poltergeist,61.2%,,,,,,,,
+Gourgeist,272,move,3,Will-O-Wisp,40.0%,,,,,,,,
+Gourgeist,272,move,4,Power Whip,39.1%,,,,,,,,
+Gourgeist,272,move,5,Trick-or-Treat,23.1%,,,,,,,,
+Gourgeist,272,move,6,Trick Room,20.1%,,,,,,,,
+Gourgeist,272,move,7,Protect,16.7%,,,,,,,,
+Gourgeist,272,move,8,Leech Seed,16.3%,,,,,,,,
 Gourgeist,272,move,9,Phantom Force,12.3%,,,,,,,,
-Gourgeist,272,move,10,Trick,12.1%,,,,,,,,
+Gourgeist,272,move,10,Trick,12.0%,,,,,,,,
 Gourgeist,272,held_item,1,Choice Scarf,28.2%,,,,,,,,
-Gourgeist,272,held_item,2,Focus Sash,25.5%,,,,,,,,
+Gourgeist,272,held_item,2,Focus Sash,25.4%,,,,,,,,
 Gourgeist,272,held_item,3,Choice Band,7.7%,,,,,,,,
-Gourgeist,272,held_item,4,Normal Gem,7.5%,,,,,,,,
+Gourgeist,272,held_item,4,Normal Gem,7.6%,,,,,,,,
 Gourgeist,272,held_item,5,Assault Vest,5.6%,,,,,,,,
 Gourgeist,272,held_item,6,Leftovers,5.4%,,,,,,,,
-Gourgeist,272,held_item,7,Sitrus Berry,3.0%,,,,,,,,
+Gourgeist,272,held_item,7,Sitrus Berry,2.9%,,,,,,,,
 Gourgeist,272,held_item,8,Wide Lens,2.9%,,,,,,,,
 Gourgeist,272,held_item,9,Iron Ball,2.4%,,,,,,,,
 Gourgeist,272,held_item,10,Quick Claw,1.8%,,,,,,,,
@@ -29,8 +29,8 @@ Gourgeist,272,teammate,7,Rillaboom,,,,,,,,,
 Gourgeist,272,teammate,8,Camerupt,,,,,,,,,
 Gourgeist,272,teammate,9,Indeedee-F,,,,,,,,,
 Gourgeist,272,teammate,10,Regieleki,,,,,,,,,
-Gourgeist,272,stat_alignment,1,Adamant,42.5%,Attack,Sp. Atk,,,,,,
-Gourgeist,272,stat_alignment,2,Jolly,29.0%,Speed,Sp. Atk,,,,,,
+Gourgeist,272,stat_alignment,1,Adamant,42.4%,Attack,Sp. Atk,,,,,,
+Gourgeist,272,stat_alignment,2,Jolly,29.1%,Speed,Sp. Atk,,,,,,
 Gourgeist,272,stat_alignment,3,Sassy,7.1%,Sp. Def,Speed,,,,,,
 Gourgeist,272,stat_alignment,4,Careful,6.0%,Sp. Def,Sp. Atk,,,,,,
 Gourgeist,272,stat_alignment,5,Brave,4.7%,Attack,Speed,,,,,,
@@ -39,16 +39,16 @@ Gourgeist,272,stat_alignment,7,Naive,1.6%,Speed,Sp. Def,,,,,,
 Gourgeist,272,stat_alignment,8,Lonely,1.4%,Attack,Defense,,,,,,
 Gourgeist,272,stat_alignment,9,Timid,1.2%,Speed,Attack,,,,,,
 Gourgeist,272,stat_alignment,10,Calm,1.2%,Sp. Def,Attack,,,,,,
-Gourgeist,272,stat_points,1,,45.9%,,,2,32,0,0,0,32
-Gourgeist,272,stat_points,2,,4.4%,,,0,32,0,0,0,32
+Gourgeist,272,stat_points,1,,45.7%,,,2,32,0,0,0,32
+Gourgeist,272,stat_points,2,,4.5%,,,0,32,0,0,0,32
 Gourgeist,272,stat_points,3,,3.9%,,,0,32,0,0,2,32
-Gourgeist,272,stat_points,4,,3.6%,,,32,32,0,0,2,0
-Gourgeist,272,stat_points,5,,2.9%,,,0,32,2,0,0,32
-Gourgeist,272,stat_points,6,,2.9%,,,32,0,2,0,32,0
+Gourgeist,272,stat_points,4,,3.5%,,,32,32,0,0,2,0
+Gourgeist,272,stat_points,5,,2.9%,,,32,0,2,0,32,0
+Gourgeist,272,stat_points,6,,2.9%,,,0,32,2,0,0,32
 Gourgeist,272,stat_points,7,,2.3%,,,8,0,26,0,32,0
 Gourgeist,272,stat_points,8,,2.1%,,,2,0,32,0,32,0
 Gourgeist,272,stat_points,9,,2.1%,,,32,32,0,0,0,2
-Gourgeist,272,stat_points,10,,2.0%,,,20,20,10,0,16,0
-Gourgeist,272,ability,1,Frisk,75.6%,,,,,,,,
-Gourgeist,272,ability,2,Insomnia,19.1%,,,,,,,,
+Gourgeist,272,stat_points,10,,1.9%,,,20,20,10,0,16,0
+Gourgeist,272,ability,1,Frisk,75.7%,,,,,,,,
+Gourgeist,272,ability,2,Insomnia,19.0%,,,,,,,,
 Gourgeist,272,ability,3,Pickup,5.3%,,,,,,,,

@@ -1,12 +1,12 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Blaziken,32,move,1,Flare Blitz,84.9%,,,,,,,,
 Blaziken,32,move,2,Close Combat,75.5%,,,,,,,,
-Blaziken,32,move,3,Thunder Punch,47.0%,,,,,,,,
+Blaziken,32,move,3,Thunder Punch,47.1%,,,,,,,,
 Blaziken,32,move,4,Detect,42.1%,,,,,,,,
 Blaziken,32,move,5,Swords Dance,34.0%,,,,,,,,
 Blaziken,32,move,6,Protect,31.9%,,,,,,,,
-Blaziken,32,move,7,High Jump Kick,12.7%,,,,,,,,
-Blaziken,32,move,8,Baton Pass,12.7%,,,,,,,,
+Blaziken,32,move,7,Baton Pass,12.7%,,,,,,,,
+Blaziken,32,move,8,High Jump Kick,12.7%,,,,,,,,
 Blaziken,32,move,9,Knock Off,11.6%,,,,,,,,
 Blaziken,32,move,10,Stone Edge,6.3%,,,,,,,,
 Blaziken,32,held_item,1,Blazikenite,65.6%,,,,,,,,
@@ -29,7 +29,7 @@ Blaziken,32,teammate,7,Rillaboom,,,,,,,,,
 Blaziken,32,teammate,8,Mimikyu,,,,,,,,,
 Blaziken,32,teammate,9,Dragonite,,,,,,,,,
 Blaziken,32,teammate,10,Gyarados,,,,,,,,,
-Blaziken,32,stat_alignment,1,Adamant,73.6%,Attack,Sp. Atk,,,,,,
+Blaziken,32,stat_alignment,1,Adamant,73.5%,Attack,Sp. Atk,,,,,,
 Blaziken,32,stat_alignment,2,Jolly,16.4%,Speed,Sp. Atk,,,,,,
 Blaziken,32,stat_alignment,3,Impish,2.8%,Defense,Sp. Atk,,,,,,
 Blaziken,32,stat_alignment,4,Naughty,1.6%,Attack,Sp. Def,,,,,,
@@ -40,9 +40,9 @@ Blaziken,32,stat_alignment,8,Modest,0.7%,Sp. Atk,Attack,,,,,,
 Blaziken,32,stat_alignment,9,Timid,0.5%,Speed,Attack,,,,,,
 Blaziken,32,stat_alignment,10,Hasty,0.4%,Speed,Defense,,,,,,
 Blaziken,32,stat_points,1,,56.8%,,,2,32,0,0,0,32
-Blaziken,32,stat_points,2,,4.7%,,,0,32,2,0,0,32
+Blaziken,32,stat_points,2,,4.6%,,,0,32,2,0,0,32
 Blaziken,32,stat_points,3,,2.9%,,,0,32,0,0,2,32
-Blaziken,32,stat_points,4,,2.6%,,,0,32,1,0,1,32
+Blaziken,32,stat_points,4,,2.5%,,,0,32,1,0,1,32
 Blaziken,32,stat_points,5,,2.5%,,,4,32,0,0,0,30
 Blaziken,32,stat_points,6,,1.8%,,,0,32,0,0,0,32
 Blaziken,32,stat_points,7,,1.7%,,,16,32,0,0,0,18

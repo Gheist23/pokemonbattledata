@@ -1,15 +1,15 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Alcremie,153,move,1,Decorate,90.5%,,,,,,,,
 Alcremie,153,move,2,Dazzling Gleam,63.3%,,,,,,,,
-Alcremie,153,move,3,Protect,48.7%,,,,,,,,
-Alcremie,153,move,4,Helping Hand,30.7%,,,,,,,,
-Alcremie,153,move,5,Mystical Fire,26.1%,,,,,,,,
+Alcremie,153,move,3,Protect,48.6%,,,,,,,,
+Alcremie,153,move,4,Helping Hand,30.8%,,,,,,,,
+Alcremie,153,move,5,Mystical Fire,26.2%,,,,,,,,
 Alcremie,153,move,6,Draining Kiss,16.5%,,,,,,,,
-Alcremie,153,move,7,Recover,13.7%,,,,,,,,
-Alcremie,153,move,8,Psych Up,13.5%,,,,,,,,
+Alcremie,153,move,7,Recover,13.6%,,,,,,,,
+Alcremie,153,move,8,Psych Up,13.6%,,,,,,,,
 Alcremie,153,move,9,Alluring Voice,9.8%,,,,,,,,
-Alcremie,153,move,10,Encore,9.5%,,,,,,,,
-Alcremie,153,held_item,1,Sitrus Berry,20.9%,,,,,,,,
+Alcremie,153,move,10,Encore,9.6%,,,,,,,,
+Alcremie,153,held_item,1,Sitrus Berry,21.0%,,,,,,,,
 Alcremie,153,held_item,2,Leftovers,17.8%,,,,,,,,
 Alcremie,153,held_item,3,Focus Sash,8.3%,,,,,,,,
 Alcremie,153,held_item,4,Choice Scarf,7.6%,,,,,,,,
@@ -30,11 +30,11 @@ Alcremie,153,teammate,8,Heatran,,,,,,,,,
 Alcremie,153,teammate,9,Incineroar,,,,,,,,,
 Alcremie,153,teammate,10,Regieleki,,,,,,,,,
 Alcremie,153,stat_alignment,1,Bold,44.6%,Defense,Attack,,,,,,
-Alcremie,153,stat_alignment,2,Timid,14.2%,Speed,Attack,,,,,,
+Alcremie,153,stat_alignment,2,Timid,14.1%,Speed,Attack,,,,,,
 Alcremie,153,stat_alignment,3,Relaxed,11.5%,Defense,Speed,,,,,,
 Alcremie,153,stat_alignment,4,Calm,10.1%,Sp. Def,Attack,,,,,,
 Alcremie,153,stat_alignment,5,Modest,10.0%,Sp. Atk,Attack,,,,,,
-Alcremie,153,stat_alignment,6,Quiet,5.1%,Sp. Atk,Speed,,,,,,
+Alcremie,153,stat_alignment,6,Quiet,5.0%,Sp. Atk,Speed,,,,,,
 Alcremie,153,stat_alignment,7,Sassy,2.7%,Sp. Def,Speed,,,,,,
 Alcremie,153,stat_alignment,8,Mild,0.9%,Sp. Atk,Defense,,,,,,
 Alcremie,153,stat_alignment,9,Jolly,0.2%,Speed,Sp. Atk,,,,,,
@@ -45,7 +45,7 @@ Alcremie,153,stat_points,3,,3.0%,,,32,0,32,2,0,0
 Alcremie,153,stat_points,4,,2.7%,,,2,0,32,0,32,0
 Alcremie,153,stat_points,5,,2.4%,,,32,0,2,0,32,0
 Alcremie,153,stat_points,6,,2.2%,,,2,0,0,32,0,32
-Alcremie,153,stat_points,7,,2.0%,,,32,0,2,32,0,0
+Alcremie,153,stat_points,7,,2.1%,,,32,0,2,32,0,0
 Alcremie,153,stat_points,8,,1.8%,,,32,0,32,0,0,0
 Alcremie,153,stat_points,9,,1.6%,,,0,0,32,32,2,0
 Alcremie,153,stat_points,10,,1.6%,,,32,0,32,0,0,2

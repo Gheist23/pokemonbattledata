@@ -1,17 +1,17 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Sceptile,116,move,1,Dragon Pulse,82.1%,,,,,,,,
-Sceptile,116,move,2,Earth Power,81.1%,,,,,,,,
-Sceptile,116,move,3,Leaf Storm,69.1%,,,,,,,,
+Sceptile,116,move,1,Dragon Pulse,81.9%,,,,,,,,
+Sceptile,116,move,2,Earth Power,81.0%,,,,,,,,
+Sceptile,116,move,3,Leaf Storm,69.0%,,,,,,,,
 Sceptile,116,move,4,Shed Tail,39.4%,,,,,,,,
 Sceptile,116,move,5,Vacuum Wave,24.3%,,,,,,,,
 Sceptile,116,move,6,Energy Ball,23.9%,,,,,,,,
-Sceptile,116,move,7,Substitute,9.0%,,,,,,,,
+Sceptile,116,move,7,Substitute,9.1%,,,,,,,,
 Sceptile,116,move,8,Giga Drain,9.0%,,,,,,,,
 Sceptile,116,move,9,Endeavor,8.5%,,,,,,,,
 Sceptile,116,move,10,Focus Blast,7.7%,,,,,,,,
 Sceptile,116,held_item,1,Sceptilite,76.3%,,,,,,,,
 Sceptile,116,held_item,2,Focus Sash,8.2%,,,,,,,,
-Sceptile,116,held_item,3,Sitrus Berry,3.9%,,,,,,,,
+Sceptile,116,held_item,3,Sitrus Berry,4.0%,,,,,,,,
 Sceptile,116,held_item,4,White Herb,2.9%,,,,,,,,
 Sceptile,116,held_item,5,Weakness Policy,1.4%,,,,,,,,
 Sceptile,116,held_item,6,Choice Scarf,1.2%,,,,,,,,
@@ -22,26 +22,26 @@ Sceptile,116,held_item,10,Miracle Seed,0.5%,,,,,,,,
 Sceptile,116,teammate,1,Primarina,,,,,,,,,
 Sceptile,116,teammate,2,Garchomp,,,,,,,,,
 Sceptile,116,teammate,3,Blaziken,,,,,,,,,
-Sceptile,116,teammate,4,Corviknight,,,,,,,,,
-Sceptile,116,teammate,5,Salamence,,,,,,,,,
+Sceptile,116,teammate,4,Salamence,,,,,,,,,
+Sceptile,116,teammate,5,Corviknight,,,,,,,,,
 Sceptile,116,teammate,6,Heatran,,,,,,,,,
 Sceptile,116,teammate,7,Cinderace,,,,,,,,,
 Sceptile,116,teammate,8,Golisopod,,,,,,,,,
 Sceptile,116,teammate,9,Charizard,,,,,,,,,
 Sceptile,116,teammate,10,Mimikyu,,,,,,,,,
-Sceptile,116,stat_alignment,1,Timid,63.9%,Speed,Attack,,,,,,
+Sceptile,116,stat_alignment,1,Timid,63.8%,Speed,Attack,,,,,,
 Sceptile,116,stat_alignment,2,Modest,21.3%,Sp. Atk,Attack,,,,,,
 Sceptile,116,stat_alignment,3,Adamant,3.4%,Attack,Sp. Atk,,,,,,
 Sceptile,116,stat_alignment,4,Hasty,2.8%,Speed,Defense,,,,,,
 Sceptile,116,stat_alignment,5,Naive,1.9%,Speed,Sp. Def,,,,,,
-Sceptile,116,stat_alignment,6,Mild,1.5%,Sp. Atk,Defense,,,,,,
-Sceptile,116,stat_alignment,7,Rash,1.0%,Sp. Atk,Sp. Def,,,,,,
-Sceptile,116,stat_alignment,8,Jolly,1.0%,Speed,Sp. Atk,,,,,,
+Sceptile,116,stat_alignment,6,Mild,1.6%,Sp. Atk,Defense,,,,,,
+Sceptile,116,stat_alignment,7,Jolly,1.1%,Speed,Sp. Atk,,,,,,
+Sceptile,116,stat_alignment,8,Rash,1.0%,Sp. Atk,Sp. Def,,,,,,
 Sceptile,116,stat_alignment,9,Calm,0.6%,Sp. Def,Attack,,,,,,
 Sceptile,116,stat_alignment,10,Quiet,0.4%,Sp. Atk,Speed,,,,,,
-Sceptile,116,stat_points,1,,57.9%,,,2,0,0,32,0,32
+Sceptile,116,stat_points,1,,57.6%,,,2,0,0,32,0,32
 Sceptile,116,stat_points,2,,5.6%,,,0,0,2,32,0,32
-Sceptile,116,stat_points,3,,5.3%,,,0,0,0,32,2,32
+Sceptile,116,stat_points,3,,5.4%,,,0,0,0,32,2,32
 Sceptile,116,stat_points,4,,2.3%,,,2,0,1,32,0,31
 Sceptile,116,stat_points,5,,2.2%,,,2,32,0,0,0,32
 Sceptile,116,stat_points,6,,2.0%,,,1,0,1,32,0,32
@@ -49,5 +49,5 @@ Sceptile,116,stat_points,7,,1.8%,,,0,0,0,32,0,32
 Sceptile,116,stat_points,8,,1.5%,,,0,2,0,32,0,32
 Sceptile,116,stat_points,9,,0.9%,,,4,0,0,32,0,30
 Sceptile,116,stat_points,10,,0.9%,,,1,0,0,32,1,32
-Sceptile,116,ability,1,Overgrow,71.6%,,,,,,,,
-Sceptile,116,ability,2,Unburden,28.4%,,,,,,,,
+Sceptile,116,ability,1,Overgrow,71.5%,,,,,,,,
+Sceptile,116,ability,2,Unburden,28.5%,,,,,,,,

@@ -1,16 +1,16 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Scizor,43,move,1,Bullet Punch,99.5%,,,,,,,,
-Scizor,43,move,2,U-turn,77.4%,,,,,,,,
-Scizor,43,move,3,Close Combat,58.3%,,,,,,,,
-Scizor,43,move,4,Knock Off,50.2%,,,,,,,,
-Scizor,43,move,5,Roost,34.5%,,,,,,,,
+Scizor,43,move,2,U-turn,77.3%,,,,,,,,
+Scizor,43,move,3,Close Combat,58.2%,,,,,,,,
+Scizor,43,move,4,Knock Off,50.1%,,,,,,,,
+Scizor,43,move,5,Roost,34.6%,,,,,,,,
 Scizor,43,move,6,Swords Dance,28.5%,,,,,,,,
 Scizor,43,move,7,Dual Wingbeat,17.9%,,,,,,,,
 Scizor,43,move,8,Curse,5.4%,,,,,,,,
 Scizor,43,move,9,Bug Bite,4.1%,,,,,,,,
-Scizor,43,move,10,Defog,3.4%,,,,,,,,
-Scizor,43,held_item,1,Choice Band,40.3%,,,,,,,,
-Scizor,43,held_item,2,Scizorite,23.9%,,,,,,,,
+Scizor,43,move,10,Brick Break,3.4%,,,,,,,,
+Scizor,43,held_item,1,Choice Band,40.1%,,,,,,,,
+Scizor,43,held_item,2,Scizorite,24.0%,,,,,,,,
 Scizor,43,held_item,3,Rocky Helmet,18.9%,,,,,,,,
 Scizor,43,held_item,4,Life Orb,5.1%,,,,,,,,
 Scizor,43,held_item,5,Sitrus Berry,2.7%,,,,,,,,
@@ -32,7 +32,7 @@ Scizor,43,teammate,10,Meowscarada,,,,,,,,,
 Scizor,43,stat_alignment,1,Adamant,74.8%,Attack,Sp. Atk,,,,,,
 Scizor,43,stat_alignment,2,Impish,11.7%,Defense,Sp. Atk,,,,,,
 Scizor,43,stat_alignment,3,Relaxed,4.7%,Defense,Speed,,,,,,
-Scizor,43,stat_alignment,4,Brave,4.5%,Attack,Speed,,,,,,
+Scizor,43,stat_alignment,4,Brave,4.6%,Attack,Speed,,,,,,
 Scizor,43,stat_alignment,5,Careful,2.0%,Sp. Def,Sp. Atk,,,,,,
 Scizor,43,stat_alignment,6,Jolly,1.2%,Speed,Sp. Atk,,,,,,
 Scizor,43,stat_alignment,7,Naughty,0.2%,Attack,Sp. Def,,,,,,
@@ -40,15 +40,15 @@ Scizor,43,stat_alignment,8,Sassy,0.2%,Sp. Def,Speed,,,,,,
 Scizor,43,stat_alignment,9,Lonely,0.1%,Attack,Defense,,,,,,
 Scizor,43,stat_alignment,10,Bold,0.1%,Defense,Attack,,,,,,
 Scizor,43,stat_points,1,,19.0%,,,32,32,2,0,0,0
-Scizor,43,stat_points,2,,9.7%,,,32,2,32,0,0,0
-Scizor,43,stat_points,3,,9.7%,,,32,32,0,0,2,0
+Scizor,43,stat_points,2,,9.7%,,,32,32,0,0,2,0
+Scizor,43,stat_points,3,,9.7%,,,32,2,32,0,0,0
 Scizor,43,stat_points,4,,7.5%,,,32,32,0,0,0,2
-Scizor,43,stat_points,5,,7.5%,,,30,32,0,0,0,4
+Scizor,43,stat_points,5,,7.4%,,,30,32,0,0,0,4
 Scizor,43,stat_points,6,,3.7%,,,32,0,32,0,2,0
 Scizor,43,stat_points,7,,2.1%,,,2,32,0,0,0,32
 Scizor,43,stat_points,8,,1.6%,,,32,32,1,0,1,0
 Scizor,43,stat_points,9,,1.1%,,,32,1,32,0,1,0
-Scizor,43,stat_points,10,,0.9%,,,2,32,32,0,0,0
+Scizor,43,stat_points,10,,1.0%,,,2,32,32,0,0,0
 Scizor,43,ability,1,Technician,98.6%,,,,,,,,
 Scizor,43,ability,2,Swarm,0.8%,,,,,,,,
 Scizor,43,ability,3,Light Metal,0.6%,,,,,,,,

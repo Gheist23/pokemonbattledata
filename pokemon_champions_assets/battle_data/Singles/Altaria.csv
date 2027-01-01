@@ -1,23 +1,23 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Altaria,146,move,1,Roost,82.0%,,,,,,,,
-Altaria,146,move,2,Hyper Voice,70.1%,,,,,,,,
-Altaria,146,move,3,Cotton Guard,63.7%,,,,,,,,
-Altaria,146,move,4,Flamethrower,47.2%,,,,,,,,
-Altaria,146,move,5,Earthquake,18.9%,,,,,,,,
-Altaria,146,move,6,Fire Blast,17.1%,,,,,,,,
+Altaria,146,move,2,Hyper Voice,70.0%,,,,,,,,
+Altaria,146,move,3,Cotton Guard,63.9%,,,,,,,,
+Altaria,146,move,4,Flamethrower,46.9%,,,,,,,,
+Altaria,146,move,5,Earthquake,18.7%,,,,,,,,
+Altaria,146,move,6,Fire Blast,17.3%,,,,,,,,
 Altaria,146,move,7,Dragon Dance,15.7%,,,,,,,,
-Altaria,146,move,8,Body Slam,11.3%,,,,,,,,
-Altaria,146,move,9,Fire Spin,7.7%,,,,,,,,
-Altaria,146,move,10,Draco Meteor,7.7%,,,,,,,,
-Altaria,146,held_item,1,Altarianite,92.7%,,,,,,,,
-Altaria,146,held_item,2,Lum Berry,3.1%,,,,,,,,
-Altaria,146,held_item,3,Leftovers,0.8%,,,,,,,,
-Altaria,146,held_item,4,Sitrus Berry,0.8%,,,,,,,,
-Altaria,146,held_item,5,Rocky Helmet,0.5%,,,,,,,,
+Altaria,146,move,8,Body Slam,11.2%,,,,,,,,
+Altaria,146,move,9,Fire Spin,7.8%,,,,,,,,
+Altaria,146,move,10,Will-O-Wisp,7.6%,,,,,,,,
+Altaria,146,held_item,1,Altarianite,92.2%,,,,,,,,
+Altaria,146,held_item,2,Lum Berry,3.5%,,,,,,,,
+Altaria,146,held_item,3,Leftovers,0.9%,,,,,,,,
+Altaria,146,held_item,4,Sitrus Berry,0.7%,,,,,,,,
+Altaria,146,held_item,5,Rocky Helmet,0.6%,,,,,,,,
 Altaria,146,held_item,6,Binding Band,0.3%,,,,,,,,
-Altaria,146,held_item,7,Focus Sash,0.3%,,,,,,,,
-Altaria,146,held_item,8,Wide Lens,0.2%,,,,,,,,
-Altaria,146,held_item,9,Yache Berry,0.2%,,,,,,,,
+Altaria,146,held_item,7,Wide Lens,0.3%,,,,,,,,
+Altaria,146,held_item,8,Yache Berry,0.3%,,,,,,,,
+Altaria,146,held_item,9,Focus Sash,0.2%,,,,,,,,
 Altaria,146,held_item,10,Life Orb,0.1%,,,,,,,,
 Altaria,146,teammate,1,Garchomp,,,,,,,,,
 Altaria,146,teammate,2,Primarina,,,,,,,,,
@@ -29,25 +29,25 @@ Altaria,146,teammate,7,Rillaboom,,,,,,,,,
 Altaria,146,teammate,8,Heatran,,,,,,,,,
 Altaria,146,teammate,9,Kingambit,,,,,,,,,
 Altaria,146,teammate,10,Tyranitar,,,,,,,,,
-Altaria,146,stat_alignment,1,Modest,48.9%,Sp. Atk,Attack,,,,,,
-Altaria,146,stat_alignment,2,Calm,13.3%,Sp. Def,Attack,,,,,,
+Altaria,146,stat_alignment,1,Modest,49.0%,Sp. Atk,Attack,,,,,,
+Altaria,146,stat_alignment,2,Calm,13.4%,Sp. Def,Attack,,,,,,
 Altaria,146,stat_alignment,3,Bold,11.5%,Defense,Attack,,,,,,
-Altaria,146,stat_alignment,4,Adamant,7.4%,Attack,Sp. Atk,,,,,,
+Altaria,146,stat_alignment,4,Adamant,7.3%,Attack,Sp. Atk,,,,,,
 Altaria,146,stat_alignment,5,Careful,4.3%,Sp. Def,Sp. Atk,,,,,,
 Altaria,146,stat_alignment,6,Jolly,3.4%,Speed,Sp. Atk,,,,,,
 Altaria,146,stat_alignment,7,Impish,2.1%,Defense,Sp. Atk,,,,,,
-Altaria,146,stat_alignment,8,Timid,1.9%,Speed,Attack,,,,,,
+Altaria,146,stat_alignment,8,Timid,1.8%,Speed,Attack,,,,,,
 Altaria,146,stat_alignment,9,Quiet,1.4%,Sp. Atk,Speed,,,,,,
 Altaria,146,stat_alignment,10,Serious,1.1%,,,,,,,,
-Altaria,146,stat_points,1,,13.5%,,,32,0,0,32,0,2
-Altaria,146,stat_points,2,,5.7%,,,32,0,2,0,32,0
-Altaria,146,stat_points,3,,3.4%,,,32,0,2,32,0,0
+Altaria,146,stat_points,1,,13.8%,,,32,0,0,32,0,2
+Altaria,146,stat_points,2,,5.9%,,,32,0,2,0,32,0
+Altaria,146,stat_points,3,,3.3%,,,32,0,2,32,0,0
 Altaria,146,stat_points,4,,3.2%,,,32,0,0,27,3,4
 Altaria,146,stat_points,5,,3.1%,,,32,0,0,32,2,0
 Altaria,146,stat_points,6,,1.7%,,,31,0,0,32,0,3
 Altaria,146,stat_points,7,,1.6%,,,2,32,0,0,0,32
 Altaria,146,stat_points,8,,1.5%,,,32,0,0,2,32,0
-Altaria,146,stat_points,9,,1.5%,,,32,0,0,0,32,2
+Altaria,146,stat_points,9,,1.4%,,,32,0,0,0,32,2
 Altaria,146,stat_points,10,,1.4%,,,32,0,32,0,2,0
-Altaria,146,ability,1,Natural Cure,58.4%,,,,,,,,
-Altaria,146,ability,2,Cloud Nine,41.6%,,,,,,,,
+Altaria,146,ability,1,Natural Cure,58.3%,,,,,,,,
+Altaria,146,ability,2,Cloud Nine,41.7%,,,,,,,,

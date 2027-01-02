@@ -8,8 +8,9 @@
 //   the second spin -> the gift box on the wheel: 75% off, the main gift, with confetti
 //   a plan          -> Stripe's checkout with the discount already on it
 //
-// THE START SCREEN SAYS ONE SENTENCE AND HAS ONE BUTTON, and the gift box does not say what is in
-// it. That is the owner's choice (1 January 2027), so nothing is added there.
+// THE START SCREEN SAYS ONE SENTENCE AND HAS ONE BUTTON, the gift box does not say what is in it,
+// and no screen has a title above its result ("First spin", "Second spin"). That is the owner's
+// choice (1 and 2 January 2027), so nothing is added there.
 //
 // IT NEVER TRAPS ANYBODY. The cross and Escape close it at every point, including while the wheel
 // is turning, and what has been spun so far stays in this browser: a spin not taken yet behind a
@@ -70,15 +71,16 @@ function sliceColour(off) {
   return `rgb(${from.map((value, index) => Math.round(value + (to[index] - value) * share)).join(" ")})`;
 }
 
-/** The main gift, drawn where the slice at the top is. As big as the room between the pointer's tip
- *  and the hub allows, which is wider than the slice. */
+/** The main gift, drawn where the slice at the top is: as large as fits between the slice's two
+ *  edges and clear of the pointer wherever in the slice that stops. Narrower at the bottom,
+ *  because the slice is. */
 const GIFT = `<g class="wg-gift">
-  <path class="wg-gift-box" d="M160 93h80v44a6 6 0 0 1-6 6h-68a6 6 0 0 1-6-6Z"/>
-  <path class="wg-gift-shade" d="M161 94h78v7h-78Z"/>
-  <rect class="wg-gift-lid" x="152" y="73" width="96" height="21" rx="4.5"/>
-  <path class="wg-gift-ribbon" d="M191 73h18v70h-18Z"/>
-  <path class="wg-gift-ribbon" d="M200 73c-8-17-27-26-36-18-9 9 7 19 36 18Zm0 0c8-17 27-26 36-18 9 9-7 19-36 18Z"/>
-  <circle class="wg-gift-ribbon" cx="200" cy="71" r="7"/>
+  <path class="wg-gift-box" d="M172.5 94h55l-3.5 30.4a4.1 4.1 0 0 1-4.1 4.1h-39.8a4.1 4.1 0 0 1-4.1-4.1Z"/>
+  <path class="wg-gift-shade" d="M173.5 94.5h53l-.5 4.8h-52Z"/>
+  <rect class="wg-gift-lid" x="167" y="80.2" width="66" height="14.5" rx="3.1"/>
+  <path class="wg-gift-ribbon" d="M193.8 80.2h12.4v48.3h-12.4Z"/>
+  <path class="wg-gift-ribbon" d="M200 80.2c-5.5-11.7-18.6-17.9-24.8-12.4-6.2 6.2 4.8 13.1 24.8 12.4Zm0 0c5.5-11.7 18.6-17.9 24.8-12.4 6.2 6.2-4.8 13.1-24.8 12.4Z"/>
+  <circle class="wg-gift-ribbon" cx="200" cy="78.8" r="4.8"/>
 </g>`;
 
 function discSvg() {
@@ -89,9 +91,7 @@ function discSvg() {
       <path d="M200 200L${point(166, middle - STEP / 2)}A166 166 0 0 1 ${point(166, middle + STEP / 2)}Z" fill="${main ? "url(#wgGold)" : sliceColour(off)}"/>
       <g transform="rotate(${middle} 200 200)">${main ? GIFT : `<text x="200" y="86">${off}<tspan>%</tspan></text>`}</g>
     </g>`;
-  });
-  // Drawn last, because the gift box reaches over the slices beside it.
-  const [main] = slices.splice(SLICES.indexOf(MAIN_GIFT), 1);
+  }).join("");
   const pegs = SLICES.map((_, index) => {
     const [x, y] = point(163, (index + 0.5) * STEP).split(" ");
     return `<circle cx="${x}" cy="${y}" r="4.2"/>`;
@@ -99,7 +99,7 @@ function discSvg() {
   return `<svg viewBox="0 0 400 400" aria-hidden="true" focusable="false">
     <defs><radialGradient id="wgGold" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="166">
       <stop offset="0.2" stop-color="#e09a1f"/><stop offset="1" stop-color="#ffdc6b"/></radialGradient></defs>
-    ${slices.join("")}${main}<g class="wg-pegs">${pegs}</g></svg>`;
+    ${slices}<g class="wg-pegs">${pegs}</g></svg>`;
 }
 
 // The Pro flame from the site's own navigation, so the wheel is recognisably about Pro.
@@ -251,10 +251,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange } = {}
     body.scrollTop = 0;
     side.querySelector("h2")?.focus({ preventScroll: true });
   };
-  const heading = (small, big) => [
-    small && h("p", { class: "wg-eyebrow" }, small),
-    h("h2", { id: "wgTitle", tabindex: "-1" }, big),
-  ];
+  const heading = (text, kind) => h("h2", { id: "wgTitle", class: kind, tabindex: "-1" }, text);
   const spinAction = (label, number) => h("button", {
     type: "button", class: "primary-button", "data-spin": String(number), autofocus: number === 0, onclick: () => spin(number),
   }, label);
@@ -334,14 +331,14 @@ export function openWheel({ milestone, off = 0, preview = false, onChange } = {}
 
   function intro() {
     say(
-      heading("", "We have a gift for you, thank you for using Champions Battle Data!"),
+      heading("We have a gift for you, thank you for using Champions Battle Data!", "wg-sentence"),
       h("div", { class: "wg-actions" }, spinAction("Spin the wheel", 0)));
   }
 
   // `value` is what they hold: a first spin from before 2027 gave more than one does today.
   function firstResult(value) {
     say(
-      heading("First spin", `${value}% off Pro`),
+      heading(`${value}% off Pro`),
       h("p", { class: "wg-text" }, `Put your ${value}% on a plan now, or take your second free spin. You keep the better of the two.`),
       h("div", { class: "wg-actions" },
         spinAction("Spin again for free", 1),
@@ -350,7 +347,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange } = {}
 
   function firstPlans(value) {
     say(
-      heading("First spin", `${value}% off Pro`),
+      heading(`${value}% off Pro`),
       h("p", { class: "wg-text" }, `Pick a plan. The ${value}% stays on it for as long as you keep it.`),
       planCards(value),
       h("div", { class: "wg-actions wg-actions-quiet" },
@@ -359,7 +356,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange } = {}
 
   function mainGift() {
     say(
-      heading("Second spin: the main gift", `${MAIN_GIFT}% off Pro`),
+      heading(`${MAIN_GIFT}% off Pro`),
       h("p", { class: "wg-text" }, "It goes on the plan you pick next, and it stays for as long as you keep that plan."),
       planCards(MAIN_GIFT));
     if (!calm) throwConfetti(dialog, wheel);
@@ -416,7 +413,7 @@ export function openWheel({ milestone, off = 0, preview = false, onChange } = {}
       if (!error.gone) return;
       // Used in another tab, or the offer is over: nothing here may promise a discount any more.
       say(
-        heading("Milestone wheel", "Nothing left to claim"),
+        heading("Nothing left to claim"),
         h("p", { class: "wg-text" }, error.message),
         h("div", { class: "wg-actions" }, h("button", { type: "button", class: "ghost-button", onclick: () => dialog.close() }, "Close")));
       onChange?.();

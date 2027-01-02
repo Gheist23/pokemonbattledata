@@ -15,8 +15,9 @@
 //   HONESTY.  Everybody gets the same two results. The words may not talk of luck, the wheel may
 //   not carry a number bigger than the main gift, and it stops on the slice it says.
 //
-// And THE WORDS ARE THE OWNER'S: the start screen is one sentence and one button, and the main gift
-// is a gift box until it has been spun, then a number in the popup and on the plans page only.
+// And THE WORDS ARE THE OWNER'S: the start screen is one sentence and one button, no screen has a
+// title above its result, and the main gift is a gift box until it has been spun, then a number in
+// the popup and on the plans page only. The gift box stays inside its slice, clear of the pointer.
 //
 // Everything is RUN: the browser's half (builder/wheel-gift.js) with a localStorage stand-in talks
 // to the real endpoints, which talk to tests/stripe-stub.mjs, a stand-in that refuses what Stripe
@@ -783,13 +784,44 @@ const { openWheel } = await load(root, "builder", "wheel.js");
 const { h } = await load(root, "builder", "ui.js");
 
 const START_SCREEN = ["We have a gift for you, thank you for using Champions Battle Data!", "Spin the wheel"];
-const firstScreen = (off) => ["First spin", `${off}% off Pro`,
+const firstScreen = (off) => [`${off}% off Pro`,
   `Put your ${off}% on a plan now, or take your second free spin. You keep the better of the two.`,
   "Spin again for free", `Use my ${off}% now`];
 const planCards = (off) => [
   ...["yearly", "monthly"].flatMap((plan) => [`Pro ${plan}`, euros(PLANS[plan].cents), euros(discountedCents(plan, off)), `a ${PLANS[plan].per}`, "after 7 days free", `Choose ${plan}`]),
   "Cancel any time. The discount ends when the plan does.", "What Pro includes",
 ];
+/** Corners and control points of a drawing made of paths, one rect and one circle. No curve leaves
+ *  the outline of its control points, so when all of these are inside something, the drawing is. */
+function outline(svg) {
+  const points = [];
+  for (const [tag, kind] of svg.matchAll(/<(path|rect|circle) [^>]*>/g)) {
+    const at = (name) => Number(tag.match(new RegExp(` ${name}="([^"]+)"`))[1]);
+    if (kind === "rect") for (const x of [0, at("width")]) for (const y of [0, at("height")]) points.push([at("x") + x, at("y") + y]);
+    if (kind === "circle") for (const x of [-1, 1]) for (const y of [-1, 1]) points.push([at("cx") + x * at("r"), at("cy") + y * at("r")]);
+    if (kind !== "path") continue;
+    let x = 0;
+    let y = 0;
+    const visit = (dx, dy) => points.push([x + dx, y + dy]);
+    for (const [, letter, rest] of tag.match(/ d="([^"]+)"/)[1].matchAll(/([a-z])([^a-z]*)/gi)) {
+      const values = (rest.match(/-?(?:\d+(?:\.\d+)?|\.\d+)/g) || []).map(Number);
+      const size = { M: 2, m: 2, h: 1, v: 1, l: 2, c: 6, a: 7, Z: 0 }[letter];
+      if (size === undefined) throw new Error(`the gift box uses "${letter}", which this test cannot follow`);
+      for (let index = 0; size && index < values.length; index += size) {
+        const step = values.slice(index, index + size);
+        if (letter === "M") [x, y] = [0, 0];
+        if (letter === "c") { visit(step[0], step[1]); visit(step[2], step[3]); }
+        const [dx, dy] = letter === "h" ? [step[0], 0] : letter === "v" ? [0, step[0]] : step.slice(-2);
+        if (letter === "a") { visit(dx, 0); visit(0, dy); }  // a rounded corner stays inside the square one
+        x += dx;
+        y += dy;
+        visit(0, 0);
+      }
+    }
+  }
+  return points;
+}
+
 {
   const storage = memoryStorage({ "cbd.wheel.v1": { stamp: await world().stamp("2026-12-01") } });
   const sent = [];
@@ -819,18 +851,26 @@ const planCards = (off) => [
     const { dialog, side, cross, press, standsOn } = popup({ milestone: preview ? undefined : MILESTONES[0], preview });
     same(`${who}, before the spin: one sentence, one button and the cross`, words(dialog), ["×", ...START_SCREEN]);
     const disc = dialog.querySelector(".wg-disc").drawing;
-    const gift = disc.slice(disc.indexOf(`data-off="${MAIN}"`));
+    const gift = disc.split("data-off=").find((slice) => slice.startsWith(`"${MAIN}"`));
     same(`${who}: every slice says its discount, but the main gift is a gift box`,
       [[...disc.matchAll(/>(\d+)<tspan>%/g)].map((match) => Number(match[1])), disc.split('class="wg-gift"').length, gift.includes('class="wg-gift"') && !gift.includes("<text")],
       [SLICES.filter((off) => off !== MAIN), 2, true]);
+    // Drawn for the slice at the top, whose edges run from the middle of the wheel to both sides of it.
+    const half = Math.PI / SLICES.length;
+    const box = outline(gift.slice(gift.indexOf('class="wg-gift"'), gift.indexOf("</g>")));
+    const room = Math.min(...box.map(([x, y]) => (200 - y) * Math.sin(half) - Math.abs(x - 200) * Math.cos(half)));
+    ok(`${who}: the gift box is inside its slice, lines included`, box.length > 20 && room > 2.5, `${box.length} points, ${room.toFixed(1)} to spare`);
+    const tip = 200 - Number(dialog.querySelector(".wg-frame").drawing.match(/class="wg-pointer"><path d="M200 (\d+)/)[1]);
+    const gap = tip - Math.max(...box.map(([x, y]) => Math.hypot(x - 200, y - 200)));
+    ok(`${who}: ...and the pointer does not touch it, wherever in the slice that stops`, gap > 2.5, `${gap.toFixed(1)} to spare`);
     await press("Spin the wheel");
     same(`${who}, after the first spin`, words(dialog), ["×", ...firstScreen(5)]);
     same(`${who}: ...standing on it`, standsOn(), 5);
     await press("Use my 5% now");
-    same(`${who}, the plans with it`, words(side), ["First spin", "5% off Pro", "Pick a plan. The 5% stays on it for as long as you keep it.", ...planCards(5), "Take my second free spin instead"]);
+    same(`${who}, the plans with it`, words(side), ["5% off Pro", "Pick a plan. The 5% stays on it for as long as you keep it.", ...planCards(5), "Take my second free spin instead"]);
     await press("Take my second free spin instead");
     same(`${who}, after the second spin: the gift, the plans and nothing else`, words(dialog),
-      ["×", "Second spin: the main gift", "75% off Pro", "It goes on the plan you pick next, and it stays for as long as you keep that plan.", ...planCards(75)]);
+      ["×", "75% off Pro", "It goes on the plan you pick next, and it stays for as long as you keep that plan.", ...planCards(75)]);
     same(`${who}: ...standing on the gift box`, standsOn(), MAIN);
     same(`${who}: what is kept and counted`, preview ? [storage.getItem("cbd.wheel.v1") === before, sent] : [kept().gift, sent], preview ? [true, []] : [75, ["wheel", "wheel_spin", "wheel_won"]]);
     cross.click();
@@ -840,7 +880,7 @@ const planCards = (off) => [
   const early = popup({ milestone: MILESTONES[0], off: 10 });
   same("somebody who still has 10%: that, and their second spin", [words(early.side), early.standsOn()], [firstScreen(10), 10]);
   await early.press("Use my 10% now");
-  same("...on both plans", words(early.side).slice(3, -1), planCards(10));
+  same("...on both plans", words(early.side).slice(2, -1), planCards(10));
   early.dialog.close();
 }
 {

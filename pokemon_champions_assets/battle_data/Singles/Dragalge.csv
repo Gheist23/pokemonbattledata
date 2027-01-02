@@ -1,5 +1,5 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
-Dragalge,90,move,1,Flip Turn,89.4%,,,,,,,,
+Dragalge,90,move,1,Flip Turn,89.3%,,,,,,,,
 Dragalge,90,move,2,Draco Meteor,88.6%,,,,,,,,
 Dragalge,90,move,3,Toxic,39.3%,,,,,,,,
 Dragalge,90,move,4,Toxic Spikes,33.9%,,,,,,,,
@@ -18,7 +18,7 @@ Dragalge,90,held_item,6,Air Balloon,0.2%,,,,,,,,
 Dragalge,90,held_item,7,Leftovers,0.2%,,,,,,,,
 Dragalge,90,held_item,8,Quick Claw,0.1%,,,,,,,,
 Dragalge,90,held_item,9,Focus Sash,0.1%,,,,,,,,
-Dragalge,90,held_item,10,White Herb,0.1%,,,,,,,,
+Dragalge,90,held_item,10,Dragon Fang,0.1%,,,,,,,,
 Dragalge,90,teammate,1,Corviknight,,,,,,,,,
 Dragalge,90,teammate,2,Primarina,,,,,,,,,
 Dragalge,90,teammate,3,Zangoose,,,,,,,,,
@@ -37,9 +37,9 @@ Dragalge,90,stat_alignment,5,Relaxed,4.3%,Defense,Speed,,,,,,
 Dragalge,90,stat_alignment,6,Bold,4.1%,Defense,Attack,,,,,,
 Dragalge,90,stat_alignment,7,Careful,0.4%,Sp. Def,Sp. Atk,,,,,,
 Dragalge,90,stat_alignment,8,Timid,0.2%,Speed,Attack,,,,,,
-Dragalge,90,stat_alignment,9,Gentle,0.1%,Sp. Def,Defense,,,,,,
-Dragalge,90,stat_alignment,10,Mild,0.1%,Sp. Atk,Defense,,,,,,
-Dragalge,90,stat_points,1,,24.2%,,,32,0,2,0,32,0
+Dragalge,90,stat_alignment,9,Mild,0.1%,Sp. Atk,Defense,,,,,,
+Dragalge,90,stat_alignment,10,Gentle,0.1%,Sp. Def,Defense,,,,,,
+Dragalge,90,stat_points,1,,24.1%,,,32,0,2,0,32,0
 Dragalge,90,stat_points,2,,8.9%,,,32,0,0,2,32,0
 Dragalge,90,stat_points,3,,5.7%,,,31,0,3,0,32,0
 Dragalge,90,stat_points,4,,3.5%,,,32,0,32,0,2,0
@@ -47,7 +47,7 @@ Dragalge,90,stat_points,5,,3.0%,,,31,0,0,3,32,0
 Dragalge,90,stat_points,6,,2.9%,,,32,0,0,32,2,0
 Dragalge,90,stat_points,7,,2.7%,,,31,0,6,0,29,0
 Dragalge,90,stat_points,8,,2.6%,,,31,0,19,0,16,0
-Dragalge,90,stat_points,9,,2.6%,,,32,0,2,32,0,0
+Dragalge,90,stat_points,9,,2.5%,,,32,0,2,32,0,0
 Dragalge,90,stat_points,10,,2.5%,,,32,0,17,0,17,0
 Dragalge,90,ability,1,Adaptability,65.8%,,,,,,,,
 Dragalge,90,ability,2,Poison Point,29.8%,,,,,,,,

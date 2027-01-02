@@ -1,21 +1,21 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Goodra,230,move,1,Dragon Pulse,42.6%,,,,,,,,
-Goodra,230,move,2,Sludge Bomb,41.6%,,,,,,,,
+Goodra,230,move,2,Sludge Bomb,41.7%,,,,,,,,
 Goodra,230,move,3,Flamethrower,36.3%,,,,,,,,
-Goodra,230,move,4,Thunderbolt,32.7%,,,,,,,,
-Goodra,230,move,5,Protect,24.3%,,,,,,,,
-Goodra,230,move,6,Ice Beam,23.5%,,,,,,,,
-Goodra,230,move,7,Draco Meteor,21.5%,,,,,,,,
-Goodra,230,move,8,Giga Drain,19.9%,,,,,,,,
-Goodra,230,move,9,Scald,15.8%,,,,,,,,
-Goodra,230,move,10,Muddy Water,11.2%,,,,,,,,
-Goodra,230,held_item,1,Assault Vest,42.2%,,,,,,,,
+Goodra,230,move,4,Thunderbolt,32.6%,,,,,,,,
+Goodra,230,move,5,Protect,24.2%,,,,,,,,
+Goodra,230,move,6,Ice Beam,23.6%,,,,,,,,
+Goodra,230,move,7,Draco Meteor,21.6%,,,,,,,,
+Goodra,230,move,8,Giga Drain,20.1%,,,,,,,,
+Goodra,230,move,9,Scald,15.9%,,,,,,,,
+Goodra,230,move,10,Muddy Water,11.1%,,,,,,,,
+Goodra,230,held_item,1,Assault Vest,42.3%,,,,,,,,
 Goodra,230,held_item,2,Leftovers,18.2%,,,,,,,,
 Goodra,230,held_item,3,Sitrus Berry,6.7%,,,,,,,,
 Goodra,230,held_item,4,Life Orb,4.0%,,,,,,,,
 Goodra,230,held_item,5,Weakness Policy,3.0%,,,,,,,,
 Goodra,230,held_item,6,Expert Belt,2.5%,,,,,,,,
-Goodra,230,held_item,7,White Herb,2.4%,,,,,,,,
+Goodra,230,held_item,7,White Herb,2.5%,,,,,,,,
 Goodra,230,held_item,8,Bright Powder,2.0%,,,,,,,,
 Goodra,230,held_item,9,Haban Berry,1.8%,,,,,,,,
 Goodra,230,held_item,10,Rocky Helmet,1.8%,,,,,,,,
@@ -25,22 +25,22 @@ Goodra,230,teammate,3,Milotic,,,,,,,,,
 Goodra,230,teammate,4,Incineroar,,,,,,,,,
 Goodra,230,teammate,5,Lucario,,,,,,,,,
 Goodra,230,teammate,6,Pelipper,,,,,,,,,
-Goodra,230,teammate,7,Charizard,,,,,,,,,
-Goodra,230,teammate,8,Swampert,,,,,,,,,
+Goodra,230,teammate,7,Swampert,,,,,,,,,
+Goodra,230,teammate,8,Charizard,,,,,,,,,
 Goodra,230,teammate,9,Sylveon,,,,,,,,,
 Goodra,230,teammate,10,Whimsicott,,,,,,,,,
-Goodra,230,stat_alignment,1,Modest,38.3%,Sp. Atk,Attack,,,,,,
-Goodra,230,stat_alignment,2,Bold,17.3%,Defense,Attack,,,,,,
+Goodra,230,stat_alignment,1,Modest,38.4%,Sp. Atk,Attack,,,,,,
+Goodra,230,stat_alignment,2,Bold,17.1%,Defense,Attack,,,,,,
 Goodra,230,stat_alignment,3,Calm,15.6%,Sp. Def,Attack,,,,,,
-Goodra,230,stat_alignment,4,Quiet,7.0%,Sp. Atk,Speed,,,,,,
-Goodra,230,stat_alignment,5,Relaxed,5.1%,Defense,Speed,,,,,,
-Goodra,230,stat_alignment,6,Timid,4.7%,Speed,Attack,,,,,,
-Goodra,230,stat_alignment,7,Sassy,4.4%,Sp. Def,Speed,,,,,,
+Goodra,230,stat_alignment,4,Quiet,6.9%,Sp. Atk,Speed,,,,,,
+Goodra,230,stat_alignment,5,Relaxed,5.0%,Defense,Speed,,,,,,
+Goodra,230,stat_alignment,6,Timid,4.8%,Speed,Attack,,,,,,
+Goodra,230,stat_alignment,7,Sassy,4.5%,Sp. Def,Speed,,,,,,
 Goodra,230,stat_alignment,8,Adamant,2.7%,Attack,Sp. Atk,,,,,,
-Goodra,230,stat_alignment,9,Impish,1.2%,Defense,Sp. Atk,,,,,,
+Goodra,230,stat_alignment,9,Impish,1.1%,Defense,Sp. Atk,,,,,,
 Goodra,230,stat_alignment,10,Mild,1.0%,Sp. Atk,Defense,,,,,,
-Goodra,230,stat_points,1,,11.6%,,,32,0,2,32,0,0
-Goodra,230,stat_points,2,,6.5%,,,2,0,0,32,32,0
+Goodra,230,stat_points,1,,11.5%,,,32,0,2,32,0,0
+Goodra,230,stat_points,2,,6.4%,,,2,0,0,32,32,0
 Goodra,230,stat_points,3,,4.8%,,,0,0,2,32,32,0
 Goodra,230,stat_points,4,,4.7%,,,32,0,32,0,2,0
 Goodra,230,stat_points,5,,3.4%,,,0,0,0,32,32,2
@@ -48,7 +48,7 @@ Goodra,230,stat_points,6,,3.4%,,,2,0,32,32,0,0
 Goodra,230,stat_points,7,,3.2%,,,0,0,32,32,2,0
 Goodra,230,stat_points,8,,2.4%,,,0,0,0,32,0,32
 Goodra,230,stat_points,9,,2.3%,,,32,0,0,32,2,0
-Goodra,230,stat_points,10,,1.8%,,,32,0,0,2,32,0
+Goodra,230,stat_points,10,,1.9%,,,32,0,0,2,32,0
 Goodra,230,ability,1,Gooey,46.0%,,,,,,,,
-Goodra,230,ability,2,Sap Sipper,43.2%,,,,,,,,
+Goodra,230,ability,2,Sap Sipper,43.1%,,,,,,,,
 Goodra,230,ability,3,Hydration,10.8%,,,,,,,,

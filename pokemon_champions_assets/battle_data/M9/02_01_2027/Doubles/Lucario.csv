@@ -1,8 +1,8 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Lucario,69,move,1,Aura Sphere,73.2%,,,,,,,,
 Lucario,69,move,2,Flash Cannon,64.9%,,,,,,,,
-Lucario,69,move,3,Detect,44.3%,,,,,,,,
-Lucario,69,move,4,Protect,29.3%,,,,,,,,
+Lucario,69,move,3,Detect,44.2%,,,,,,,,
+Lucario,69,move,4,Protect,29.4%,,,,,,,,
 Lucario,69,move,5,Dark Pulse,27.4%,,,,,,,,
 Lucario,69,move,6,Close Combat,16.3%,,,,,,,,
 Lucario,69,move,7,Meteor Mash,13.8%,,,,,,,,
@@ -37,7 +37,7 @@ Lucario,69,stat_alignment,5,Naive,1.6%,Speed,Sp. Def,,,,,,
 Lucario,69,stat_alignment,6,Hasty,0.8%,Speed,Defense,,,,,,
 Lucario,69,stat_alignment,7,Brave,0.7%,Attack,Speed,,,,,,
 Lucario,69,stat_alignment,8,Naughty,0.6%,Attack,Sp. Def,,,,,,
-Lucario,69,stat_alignment,9,Bold,0.5%,Defense,Attack,,,,,,
+Lucario,69,stat_alignment,9,Bold,0.6%,Defense,Attack,,,,,,
 Lucario,69,stat_alignment,10,Serious,0.5%,,,,,,,,
 Lucario,69,stat_points,1,,32.6%,,,2,0,0,32,0,32
 Lucario,69,stat_points,2,,9.8%,,,2,32,0,0,0,32
@@ -48,7 +48,7 @@ Lucario,69,stat_points,6,,2.0%,,,0,0,0,32,0,32
 Lucario,69,stat_points,7,,1.2%,,,0,32,2,0,0,32
 Lucario,69,stat_points,8,,1.2%,,,0,32,0,0,0,32
 Lucario,69,stat_points,9,,1.2%,,,32,0,0,2,0,32
-Lucario,69,stat_points,10,,1.2%,,,15,0,0,32,0,19
+Lucario,69,stat_points,10,,1.2%,,,0,32,0,0,2,32
 Lucario,69,ability,1,Inner Focus,84.9%,,,,,,,,
 Lucario,69,ability,2,Steadfast,7.9%,,,,,,,,
 Lucario,69,ability,3,Justified,7.2%,,,,,,,,

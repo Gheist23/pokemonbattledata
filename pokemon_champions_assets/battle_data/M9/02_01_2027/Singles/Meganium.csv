@@ -1,10 +1,10 @@
 pokemon,column_position,category,rank,name,percentage,stat_up,stat_down,hp_points,attack_points,defense_points,sp_atk_points,sp_def_points,speed_points
 Meganium,36,move,1,Weather Ball,98.3%,,,,,,,,
 Meganium,36,move,2,Solar Beam,95.6%,,,,,,,,
-Meganium,36,move,3,Dazzling Gleam,86.4%,,,,,,,,
+Meganium,36,move,3,Dazzling Gleam,86.5%,,,,,,,,
 Meganium,36,move,4,Earth Power,59.9%,,,,,,,,
 Meganium,36,move,5,Synthesis,39.6%,,,,,,,,
-Meganium,36,move,6,Substitute,4.7%,,,,,,,,
+Meganium,36,move,6,Substitute,4.8%,,,,,,,,
 Meganium,36,move,7,Trailblaze,4.5%,,,,,,,,
 Meganium,36,move,8,Leaf Storm,2.7%,,,,,,,,
 Meganium,36,move,9,Protect,2.3%,,,,,,,,
@@ -30,7 +30,7 @@ Meganium,36,teammate,8,Latios,,,,,,,,,
 Meganium,36,teammate,9,Gliscor,,,,,,,,,
 Meganium,36,teammate,10,Baxcalibur,,,,,,,,,
 Meganium,36,stat_alignment,1,Modest,86.7%,Sp. Atk,Attack,,,,,,
-Meganium,36,stat_alignment,2,Timid,6.9%,Speed,Attack,,,,,,
+Meganium,36,stat_alignment,2,Timid,6.8%,Speed,Attack,,,,,,
 Meganium,36,stat_alignment,3,Bold,3.5%,Defense,Attack,,,,,,
 Meganium,36,stat_alignment,4,Calm,2.0%,Sp. Def,Attack,,,,,,
 Meganium,36,stat_alignment,5,Quiet,0.5%,Sp. Atk,Speed,,,,,,
@@ -40,12 +40,12 @@ Meganium,36,stat_alignment,8,Adamant,0.0%,Attack,Sp. Atk,,,,,,
 Meganium,36,stat_alignment,9,Jolly,0.0%,Speed,Sp. Atk,,,,,,
 Meganium,36,stat_alignment,10,Sassy,0.0%,Sp. Def,Speed,,,,,,
 Meganium,36,stat_points,1,,20.2%,,,32,0,0,32,0,2
-Meganium,36,stat_points,2,,12.7%,,,2,0,0,32,0,32
-Meganium,36,stat_points,3,,4.9%,,,32,0,2,32,0,0
+Meganium,36,stat_points,2,,12.6%,,,2,0,0,32,0,32
+Meganium,36,stat_points,3,,5.0%,,,32,0,2,32,0,0
 Meganium,36,stat_points,4,,4.1%,,,20,0,0,32,0,14
 Meganium,36,stat_points,5,,3.7%,,,32,0,1,32,1,0
 Meganium,36,stat_points,6,,3.4%,,,32,0,0,32,2,0
-Meganium,36,stat_points,7,,2.0%,,,18,0,0,32,0,16
+Meganium,36,stat_points,7,,1.9%,,,18,0,0,32,0,16
 Meganium,36,stat_points,8,,1.6%,,,4,0,0,32,0,30
 Meganium,36,stat_points,9,,1.4%,,,26,0,0,32,0,8
 Meganium,36,stat_points,10,,1.1%,,,21,0,0,32,0,13
